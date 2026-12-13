@@ -1,0 +1,3193 @@
+[
+  {
+    "id": "2024-May-P2-1-Q1",
+    "source": "2024 May P2 TZ1 · Q1",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 1,
+    "section": "A",
+    "marks": 7,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.2",
+    "subtopicName": "Histograms, Cumulative Frequency & Box Plots",
+    "archetype": "Box Plots & Distribution Comparison",
+    "difficulty": "Easy",
+    "pdfFile": "2024-May-P2-1.pdf",
+    "pdfPage": 3,
+    "msFile": "2024-May-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-May-P2-1_p3.png",
+      "assets/pages/2024-May-P2-1_p4.png"
+    ],
+    "statementLatex": "Janie claims that rabbits in Australia have longer ears than rabbits in Spain. To test her claim, a randomly selected sample of rabbits was collected in each country. The length of one ear of each rabbit was measured and the value recorded correct to the nearest millimetre ($\\text{mm}$). In the Australian sample, the median recorded value was $80\\text{ mm}$ and the interquartile range was $11\\text{ mm}$. The recorded values for the Spanish sample are shown in the box and whisker diagram (scale $44$ to $92\\text{ mm}$).",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Complete the following table for the recorded values of the lengths of the rabbits' ears in each sample:$$\\begin{array}{|l|c|c|} \\hline & \\text{Australia} & \\text{Spain} \\\\ \\hline \\text{Median (mm)} & 80 & \\\\ \\hline \\text{Interquartile range (mm)} & 11 & \\\\ \\hline \\end{array}$$"
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Justifying your answers, compare the distributions of the lengths of rabbits' ears in Australia and Spain using (i) the median; (ii) the interquartile range."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Read the Spanish median and quartiles from the box plot",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "From the box and whisker diagram for Spain, the median is $75\\text{ mm}$, the lower quartile is $Q_1 = 68\\text{ mm}$, and the upper quartile is $Q_3 = 84\\text{ mm}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Compute the Spanish interquartile range",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$\\text{IQR} = Q_3 - Q_1 = 84 - 68 = 16\\text{ mm}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Compare the distributions using the median",
+        "marks": [
+          "R1",
+          "A1"
+        ],
+        "contentLatex": "(i) Since $80 > 75$ (Australia has a higher median than Spain), on average (in general), rabbits in Australia have longer ears than rabbits in Spain.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Compare the distributions using the interquartile range",
+        "marks": [
+          "R1",
+          "A1"
+        ],
+        "contentLatex": "(ii) Since $16 > 11$ (Spain has a higher IQR than Australia), there is greater variation/spread in the middle $50\\%$ of rabbit ear lengths in Spain than in Australia.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Spain: $\\text{Median} = 75\\text{ mm}$, $\\text{IQR} = 16\\text{ mm}$ &nbsp; (b)(i) $80 > 75$, so Australian rabbits have longer ears on average &nbsp; (b)(ii) $16 > 11$, so Spanish rabbit ear lengths have greater spread",
+    "msNotes": "In (b), award R0A1 for a correct conclusion without reasoning; reasoning and conclusion must be consistent with (a)."
+  },
+  {
+    "id": "2024-May-P2-1-Q2",
+    "source": "2024 May P2 TZ1 · Q2",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 2,
+    "section": "A",
+    "marks": 7,
+    "calculator": true,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.4",
+    "subtopicName": "Financial Applications",
+    "archetype": "Compound Depreciation & Decay Time",
+    "difficulty": "Medium",
+    "pdfFile": "2024-May-P2-1.pdf",
+    "pdfPage": 5,
+    "msFile": "2024-May-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Darren buys a car for USD $35\\,000$. The value of the car decreases by $15\\%$ in the first year.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the value of the car at the end of the first year."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "After the first year, the value of the car decreases by $11\\%$ in each subsequent year. Find the value of Darren's car $10$ years after he buys it, giving your answer to the nearest dollar."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "When Darren has owned the car for $n$ complete years, the value of the car is less than $10\\%$ of its original value. Find the least value of $n$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Apply the 15% first-year depreciation",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "A $15\\%$ decrease leaves $85\\%$ of the original value: $0.85 \\times 35\\,000 = 29\\,750$, so USD $29\\,750$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Apply 11% annual depreciation for the remaining 9 years",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "After $9$ subsequent years at an $11\\%$ annual decrease, the value is $29\\,750 \\times 0.89^9 = 10\\,423.45\\dots$, which rounds to USD $10\\,423$ to the nearest dollar.",
+        "gdcTip": "Alternatively use the TVM Finance app with $N=9$, $I\\%=-11$, $PV=29750$, $PMT=0$, $P/Y=C/Y=1$ to find $FV$."
+      },
+      {
+        "part": "(c)",
+        "title": "Set up and solve the depreciation inequality",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "After $n$ complete years ($n \\ge 1$), the value is $29\\,750 \\times 0.89^{n-1}$. Solving $29\\,750 \\times 0.89^{n-1} < 0.10 \\times 35\\,000 = 3500$ gives $0.89^{n-1} < \\frac{3500}{29\\,750} \\implies n - 1 > \\frac{\\ln(3500/29\\,750)}{\\ln 0.89} \\approx 18.3643$, so $n > 19.3643\\dots$.",
+        "gdcTip": "Can also check a table of values: $n=19 \\implies 3651.80$, $n=20 \\implies 3250.10$."
+      },
+      {
+        "part": "(c)",
+        "title": "State the least integer value of n",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Since $n$ is an integer, the least value is $n = 20$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) USD $29\\,750$ &nbsp; (b) USD $10\\,423$ &nbsp; (c) $n = 20$",
+    "msNotes": "In (a), accept USD 29800 (3 sf); in (b) final answer must be rounded to the nearest dollar (accept USD 10441 from 3 sf answer in (a))."
+  },
+  {
+    "id": "2024-May-P2-1-Q3",
+    "source": "2024 May P2 TZ1 · Q3",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 3,
+    "section": "A",
+    "marks": 5,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.3",
+    "subtopicName": "Applications of Trigonometry",
+    "archetype": "Angle of Elevation & Cone Volume",
+    "difficulty": "Easy",
+    "pdfFile": "2024-May-P2-1.pdf",
+    "pdfPage": 6,
+    "msFile": "2024-May-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-May-P2-1_p6.png"
+    ],
+    "statementLatex": "A monument is in the shape of a right cone with a vertical height of $20\\text{ metres}$. Oliver stands $5\\text{ metres}$ from the base of the monument. His eye level is $1.8\\text{ metres}$ above the ground and the angle of elevation from Oliver's eye level to the vertex of the cone is $58^\\circ$, as shown on the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find the radius of the base of the cone."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Find the volume of the monument."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use right-triangle trigonometry for the horizontal distance",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The vertical height from Oliver's eye level to the vertex is $20 - 1.8 = 18.2\\text{ m}$, and the horizontal distance from Oliver to the centre of the base is $r + 5\\text{ m}$. Thus $\\tan 58^\\circ = \\frac{18.2}{r + 5}$, giving $r + 5 = \\frac{18.2}{\\tan 58^\\circ} = 11.3726\\dots\\text{ m}$.",
+        "gdcTip": "Ensure GDC is set to Degree mode."
+      },
+      {
+        "part": "(a)",
+        "title": "Solve for the radius",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$r = 11.3726\\dots - 5 = 6.37262\\dots \\approx 6.37\\text{ m}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Substitute into the volume of a cone formula",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Using $V = \\frac{1}{3}\\pi r^2 h$ with $h = 20$ and $r = 6.37262\\dots$: $$V = \\frac{1}{3}\\pi (6.37262\\dots)^2 (20) = 850.540\\dots \\approx 851\\text{ m}^3.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $6.37\\text{ m}$ &nbsp; (b) $851\\text{ m}^3$",
+    "msNotes": "In (b), accept 850 obtained from using r = 6.37."
+  },
+  {
+    "id": "2024-May-P2-1-Q4",
+    "source": "2024 May P2 TZ1 · Q4",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 4,
+    "section": "A",
+    "marks": 4,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.9",
+    "subtopicName": "Normal Distribution & Inverse Normal",
+    "archetype": "Normal Probabilities & Standard Deviations",
+    "difficulty": "Easy",
+    "pdfFile": "2024-May-P2-1.pdf",
+    "pdfPage": 7,
+    "msFile": "2024-May-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The random variable $X$ is normally distributed with mean $10$ and standard deviation $2$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the probability that $X$ is more than $1.5$ standard deviations above the mean."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The probability that $X$ is more than $k$ standard deviations above the mean is $0.1$, where $k \\in \\mathbb{R}$. Find the value of $k$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identify the boundary and compute the upper-tail probability",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$1.5$ standard deviations above the mean corresponds to $X > 10 + 1.5(2) = 13$ (or $Z > 1.5$). Using the normal distribution: $P(X > 13) = P(Z > 1.5) = 0.0668072\\dots \\approx 0.0668$.",
+        "gdcTip": "Use `normalcdf(13, 1E99, 10, 2)` or `normalcdf(1.5, 1E99, 0, 1)`."
+      },
+      {
+        "part": "(b)",
+        "title": "Use inverse normal to find the z-score k",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "We need $P(X > 10 + 2k) = 0.1$, which is equivalent to $P(Z > k) = 0.1$ or $P(Z < k) = 0.9$. Applying inverse normal gives $k = 1.28155\\dots \\approx 1.28$.",
+        "gdcTip": "Use `invNorm(0.9, 0, 1)` (or `invNorm(0.1, 0, 1, RIGHT)`)."
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.0668$ &nbsp; (b) $k = 1.28$",
+    "msNotes": ""
+  },
+  {
+    "id": "2024-May-P2-1-Q5",
+    "source": "2024 May P2 TZ1 · Q5",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 5,
+    "section": "A",
+    "marks": 6,
+    "calculator": true,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.9",
+    "subtopicName": "Kinematics",
+    "archetype": "Velocity Graph & Displacement Integral",
+    "difficulty": "Medium",
+    "pdfFile": "2024-May-P2-1.pdf",
+    "pdfPage": 8,
+    "msFile": "2024-May-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-May-P2-1_p8.png"
+    ],
+    "statementLatex": "A particle moves in a straight line such that it passes through a fixed point $O$ at time $t = 0$, where $t$ represents time measured in seconds after passing $O$. For $0 \\le t \\le 10$ its velocity, $v$ metres per second, is given by $v = 2\\sin(0.5t) + 0.3t - 2$. The graph of $v$ is shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the smallest value of $t$ when the particle changes direction."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The displacement of the particle is measured in metres from $O$. Find the range of values of $t$ for which the displacement of the particle is increasing."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Find the displacement of the particle relative to $O$ when $t = 10$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find the first zero of velocity",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The particle changes direction when $v(t) = 0$ and changes sign. Solving $2\\sin(0.5t) + 0.3t - 2 = 0$ on $0 \\le t \\le 10$ gives the smallest root $t = 1.68694\\dots \\approx 1.69\\text{ s}$.",
+        "gdcTip": "Graph $Y_1 = 2\\sin(0.5x) + 0.3x - 2$ in Radian mode and use Zero."
+      },
+      {
+        "part": "(b)",
+        "title": "Identify the interval where v > 0",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The displacement is increasing when $v(t) > 0$. From the graph, $v(t) = 0$ at $t = 1.68694\\dots$ and $t = 6.11857\\dots$, and $v(t) > 0$ between these roots: $1.69 < t < 6.12$.",
+        "gdcTip": "Find the second x-intercept of $Y_1$ in $[0, 10]$."
+      },
+      {
+        "part": "(c)",
+        "title": "Integrate velocity from 0 to 10",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Total displacement relative to $O$ is $\\int_0^{10} v(t)\\,dt = \\int_0^{10} \\left(2\\sin(0.5t) + 0.3t - 2\\right) dt = -2.13464\\dots \\approx -2.13\\text{ m}$.",
+        "gdcTip": "Use `fnInt(Y1, x, 0, 10)` on the GDC."
+      }
+    ],
+    "finalAnswerLatex": "(a) $t = 1.69$ &nbsp; (b) $1.69 < t < 6.12$ &nbsp; (c) $-2.13\\text{ m}$",
+    "msNotes": "In (c), award (M1)A0 if -2.13 is followed by +2.13."
+  },
+  {
+    "id": "2024-May-P2-1-Q6",
+    "source": "2024 May P2 TZ1 · Q6",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 6,
+    "section": "A",
+    "marks": 7,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.10",
+    "subtopicName": "Regression Line x on y",
+    "archetype": "Linear Correlation & Regression Lines (y on x, x on y)",
+    "difficulty": "Medium",
+    "pdfFile": "2024-May-P2-1.pdf",
+    "pdfPage": 9,
+    "msFile": "2024-May-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-May-P2-1_p9.png",
+      "assets/pages/2024-May-P2-1_p10.png"
+    ],
+    "statementLatex": "A class is given two tests, Test A and Test B. Each test is scored out of a total of $100$ marks. The scores of the students are shown in the following table:$$\\begin{array}{|l|c|c|c|c|c|c|c|c|c|c|} \\hline \\text{Student} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\\\ \\hline \\text{Test A} & 52 & 71 & 100 & 93 & 81 & 80 & 88 & 100 & 70 & 61 \\\\ \\hline \\text{Test B} & 58 & 80 & 92 & 98 & 90 & 82 & 100 & 100 & 65 & 74 \\\\ \\hline \\end{array}$$Let $x$ be the score on Test A and $y$ be the score on Test B. The teacher finds that the equation of the regression line of $y$ on $x$ for these scores is $y = 0.822x + 18.4$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the value of Pearson's product-moment correlation coefficient, $r$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Giovanni was absent for Test A and Paulo was absent for Test B. The teacher uses the regression line of $y$ on $x$ to estimate the missing scores. Paulo scored $10$ on Test A. The teacher estimated his score on Test B to be $27$ to the nearest integer using $y = 0.822(10) + 18.4 \\approx 27$. Give a reason why this method is not appropriate for Paulo."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Giovanni scored $90$ on Test B. The teacher estimated his score on Test A to be $87$ to the nearest integer using $90 = 0.822x + 18.4$, so $x \\approx \\frac{90 - 18.4}{0.822} \\approx 87$. (i) Give a reason why this method is not appropriate for Giovanni. (ii) Use an appropriate method to show that the estimated Test A score for Giovanni is $86$ to the nearest integer."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compute Pearson's correlation coefficient r",
+        "marks": [
+          "A2"
+        ],
+        "contentLatex": "Entering the $10$ pairs $(x, y)$ into the GDC gives $r = 0.901017\\dots \\approx 0.901$.",
+        "gdcTip": "Enter Test A in $L_1$ and Test B in $L_2$, then run `LinReg(ax+b)` with Diagnostics On."
+      },
+      {
+        "part": "(b)",
+        "title": "Explain why y-on-x prediction is invalid for Paulo",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "One should not extrapolate: $x = 10$ lies well outside the range of the observed Test A scores ($52 \\le x \\le 100$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Explain why y-on-x regression cannot be inverted to predict x",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "(i) One should not use the regression line of $y$ on $x$ to predict $x$ from $y$; instead, the regression line of $x$ on $y$ must be used.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Find the regression line of x on y and evaluate at y = 90",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(ii) Computing the linear regression of $x$ on $y$ (swapping $x$ and $y$ lists) gives $$x = 0.987124\\dots y - 3.21970\\dots \\approx 0.987y - 3.22.$$ Substituting $y = 90$ yields $$x = 0.987124\\dots(90) - 3.21970\\dots = 85.6214\\dots = 86 \\text{ to the nearest integer.}$$",
+        "gdcTip": "Run `LinReg(ax+b)` with $L_2$ as Xlist and $L_1$ as Ylist."
+      }
+    ],
+    "finalAnswerLatex": "(a) $r = 0.901$ &nbsp; (b) Should not extrapolate ($10$ is outside $[52, 100]$) &nbsp; (c)(i) Should not use $y$-on-$x$ line to predict $x$ from $y$ &nbsp; (c)(ii) $x = 0.987y - 3.22 \\implies 86$",
+    "msNotes": "In (c)(ii), condone notation for x and y switched if values are correct."
+  },
+  {
+    "id": "2024-May-P2-1-Q7",
+    "source": "2024 May P2 TZ1 · Q7",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 7,
+    "section": "B",
+    "marks": 12,
+    "calculator": true,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.5",
+    "subtopicName": "Composite & Inverse Functions",
+    "archetype": "Exponential Inverse, Transformations & Intersections",
+    "difficulty": "Hard",
+    "pdfFile": "2024-May-P2-1.pdf",
+    "pdfPage": 12,
+    "msFile": "2024-May-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-May-P2-1_p12.png"
+    ],
+    "statementLatex": "Consider the function defined by $f(x) = \\frac{3}{2}e^{x-2}$, $0 \\le x \\le 4$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that the inverse function is given by $f^{-1}(x) = 2 + \\ln\\left(\\frac{2x}{3}\\right)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "The graphs of $f$ and $f^{-1}$ intersect at two points $P$ and $Q$, as shown on the diagram. Find $PQ$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The graph of $f$ is reflected in the $x$-axis and then translated parallel to the $y$-axis by $5$ units in the positive direction to give the graph of a function $g$. Write down (i) an expression for $g(x)$; (ii) the domain of $g$."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "Solve the equation $f(x) = g(x)$. Give your answer in the form $x = a + \\ln b$, where $a, b \\in \\mathbb{Q}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Interchange x and y and solve for y",
+        "marks": [
+          "M1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Setting $y = \\frac{3}{2}e^{x-2}$ and interchanging $x$ and $y$ gives $x = \\frac{3}{2}e^{y-2}$, so $e^{y-2} = \\frac{2x}{3}$. Taking the natural logarithm of both sides yields $y - 2 = \\ln\\left(\\frac{2x}{3}\\right)$, hence $f^{-1}(x) = 2 + \\ln\\left(\\frac{2x}{3}\\right)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find the intersection points P and Q along y = x",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Since $f$ is strictly increasing, $f$ and $f^{-1}$ intersect on $y = x$. Solving $\\frac{3}{2}e^{x-2} = x$ for $0 \\le x \\le 4$ gives $P(0.264456\\dots, 0.264456\\dots)$ and $Q(2.51799\\dots, 2.51799\\dots)$.",
+        "gdcTip": "Graph $Y_1 = 1.5e^{x-2}$ and $Y_2 = x$ to find the two intersections."
+      },
+      {
+        "part": "(b)",
+        "title": "Compute the distance PQ",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Using the distance formula: $$PQ = \\sqrt{(2.51799\\dots - 0.264456\\dots)^2 + (2.51799\\dots - 0.264456\\dots)^2} = \\sqrt{2}(2.51799\\dots - 0.264456\\dots) = 3.18689\\dots \\approx 3.19.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Write down the expression and domain of g",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) Reflecting in the $x$-axis gives $-f(x)$, and translating $+5$ vertically gives $g(x) = -\\frac{3}{2}e^{x-2} + 5$. (ii) Vertical transformations do not change the domain, so $0 \\le x \\le 4$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Solve f(x) = g(x) analytically",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Equating $f(x) = g(x)$ gives $\\frac{3}{2}e^{x-2} = -\\frac{3}{2}e^{x-2} + 5 \\implies 3e^{x-2} = 5 \\implies e^{x-2} = \\frac{5}{3}$. Taking $\\ln$ gives $x = 2 + \\ln\\left(\\frac{5}{3}\\right)$, so $a = 2$ and $b = \\frac{5}{3}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown ($2 + \\ln\\left(\\frac{2x}{3}\\right)$) &nbsp; (b) $3.19$ &nbsp; (c)(i) $g(x) = -\\frac{3}{2}e^{x-2} + 5$, (ii) $0 \\le x \\le 4$ &nbsp; (d) $x = 2 + \\ln\\left(\\frac{5}{3}\\right)$",
+    "msNotes": "In (a), verifying f(f^{-1}(x)) = x is also accepted. In (d), exact rational values a = 2, b = 5/3 are required."
+  },
+  {
+    "id": "2024-May-P2-1-Q8",
+    "source": "2024 May P2 TZ1 · Q8",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 8,
+    "section": "B",
+    "marks": 16,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.7",
+    "subtopicName": "Circular Functions & Sinusoidal Modelling",
+    "archetype": "Sinusoidal Tidal Modelling & Intersections",
+    "difficulty": "Hard",
+    "pdfFile": "2024-May-P2-1.pdf",
+    "pdfPage": 13,
+    "msFile": "2024-May-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-May-P2-1_p13.png",
+      "assets/pages/2024-May-P2-1_p14.png"
+    ],
+    "statementLatex": "Sule Skerry and Rockall are small islands in the Atlantic Ocean, in the same time zone. On a given day, the height of water in metres at Sule Skerry is modelled by the function $H(t) = 1.63\\sin\\left(0.513(t - 8.20)\\right) + 2.13$, where $t$ is the number of hours after midnight. The graph shows the height of the water for $15$ hours, starting at midnight. At low tide the height of the water is $0.50\\text{ m}$. At high tide the height of the water is $3.76\\text{ m}$. All heights are given correct to two decimal places.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "The length of time between the first low tide and the first high tide is $6$ hours and $m$ minutes. Find the value of $m$ to the nearest integer."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Between two consecutive high tides, determine the length of time, in hours, for which the height of the water is less than $1\\text{ metre}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Find the rate of change of the height of the water when $t = 13$, giving your answer in metres per hour."
+      },
+      {
+        "label": "(d)",
+        "marks": 7,
+        "promptLatex": "On the same day, the height of water at the second island, Rockall, is modelled by $h(t) = a\\sin(b(t - c)) + d$, where $t$ is the number of hours after midnight, and $a, b, c, d > 0$. The first low tide occurs at $02:41$ when the height of the water is $0.40\\text{ m}$. The first high tide occurs at $09:02$ when the height of the water is $2.74\\text{ m}$. Find the values of $a$, $b$, $c$ and $d$."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "When $t = T$, the height of the water at Sule Skerry is the same as the height of the water at Rockall for the first time. Find the value of $T$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find half of the period and convert fractional hours to minutes",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "The time from low tide to high tide is half the period: $\\frac{1}{2} \\cdot \\frac{2\\pi}{0.513} = 6.12396\\dots\\text{ hours}$ (or $11.2619\\dots - 5.13801\\dots = 6.12396\\dots$). Converting the decimal part to minutes: $m = (6.12396\\dots - 6) \\times 60 = 7.437\\dots$, so $m = 7$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Solve H(t) = 1 and find the duration below 1 m",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Solving $H(t) = 1$ gives consecutive solutions $t_1 = 3.56919\\dots$ and $t_2 = 6.70684\\dots$ (or $15.8171\\dots$ and $18.9547\\dots$). The duration is $6.70684\\dots - 3.56919\\dots = 3.13764\\dots \\approx 3.14\\text{ hours}$.",
+        "gdcTip": "Graph $Y_1 = H(t)$ and $Y_2 = 1$ in Radian mode to find the intersections."
+      },
+      {
+        "part": "(c)",
+        "title": "Evaluate H'(13)",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The rate of change at $t = 13$ is $H'(13) = -0.650622\\dots \\approx -0.651\\text{ m/h}$.",
+        "gdcTip": "Use `nDeriv(Y1, x, 13)` on the GDC."
+      },
+      {
+        "part": "(d)",
+        "title": "Find amplitude a and midline d",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$a = \\frac{2.74 - 0.40}{2} = 1.17$, and $d = \\frac{2.74 + 0.40}{2} = 1.57$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Find angular frequency b from the half-period",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "From $02:41$ to $09:02$ is $6$ hours $21$ minutes $= 6.35\\text{ hours}$, so the full period is $12.7\\text{ hours}$. Thus $b = \\frac{2\\pi}{12.7} = \\frac{60\\pi}{381} = 0.494739\\dots \\approx 0.495$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Find horizontal shift c",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The midline crossing going upward occurs halfway between the first low tide ($2 + \\frac{41}{60}$) and first high tide ($9 + \\frac{2}{60}$): $$c = \\frac{1}{2}\\left(2\\frac{41}{60} + 9\\frac{2}{60}\\right) = 5.85833\\dots \\approx 5.86.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Find the first intersection T of H(t) and h(t)",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Solving $H(t) = h(t)$ for $t > 0$ gives the first intersection at $T = 4.16292\\dots \\approx 4.16$ (or $4.16417\\dots \\approx 4.16$ using $3$ sf values).",
+        "gdcTip": "Graph both $H(x)$ and $h(x)$ and use Intersect near $x = 4$."
+      }
+    ],
+    "finalAnswerLatex": "(a) $m = 7$ &nbsp; (b) $3.14\\text{ hours}$ &nbsp; (c) $-0.651\\text{ m/h}$ &nbsp; (d) $a = 1.17, \\, b = 0.495, \\, c = 5.86, \\, d = 1.57$ &nbsp; (e) $T = 4.16$",
+    "msNotes": "In (d), award (M1)A1 for c = 18.6, and (M1)A0 for c = -6.84."
+  },
+  {
+    "id": "2024-May-P2-1-Q9",
+    "source": "2024 May P2 TZ1 · Q9",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 9,
+    "section": "B",
+    "marks": 16,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.2",
+    "subtopicName": "Sine Rule, Cosine Rule & Area of a Triangle",
+    "archetype": "Ambiguous Case & Coupled Sine/Cosine Rule",
+    "difficulty": "Hard",
+    "pdfFile": "2024-May-P2-1.pdf",
+    "pdfPage": 15,
+    "msFile": "2024-May-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-May-P2-1_p15.png",
+      "assets/pages/2024-May-P2-1_p16.png"
+    ],
+    "statementLatex": "All angles in this question are given in degrees. A farmer owns land which lies between a wall and a hedge. The wall has a length of $50\\text{ m}$ and lies between points $O$ and $A$. The hedge meets the wall at $O$ and the angle between the wall and the hedge is $28^\\circ$. The farmer plans to form a triangular field for her prizewinning goats by placing a fence with a fixed length of $25\\text{ metres}$ from point $A$ to the hedge. The fence meets the hedge at a point $B$, as shown on the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 8,
+        "promptLatex": "(i) Find the two possible sizes of $\\widehat{OAB}$, giving your answers in degrees. (ii) Hence, find the two possible areas of the triangular field."
+      },
+      {
+        "label": "(b)",
+        "marks": 5,
+        "promptLatex": "One of the goats, Brenda, fights with the other goats. The farmer plans to place a second fence with a fixed length of $10\\text{ metres}$ between the wall and the hedge to form a small triangular field inside $OAB$ for Brenda. The small triangular field $OCD$ has an area of $60\\text{ m}^2$. Let $x$ be the distance $OC$ and let $y$ be the distance $OD$. Show that $x^2 + y^2 = 100 + \\frac{240}{\\tan 28^\\circ}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Hence, determine the two possible lengths of $OC$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use the sine rule to find the two possible values of angle ABO",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) By the sine rule in $\\triangle OAB$: $\\frac{25}{\\sin 28^\\circ} = \\frac{50}{\\sin \\widehat{ABO}} \\implies \\sin \\widehat{ABO} = 2\\sin 28^\\circ$. Thus $\\widehat{ABO} = 69.8748\\dots^\\circ$ or $180^\\circ - 69.8748\\dots^\\circ = 110.125\\dots^\\circ$.",
+        "gdcTip": "Ensure GDC is in Degree mode."
+      },
+      {
+        "part": "(a)",
+        "title": "Find the two possible sizes of angle OAB",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Using the angle sum of $\\triangle OAB$: $\\widehat{OAB} = 180^\\circ - 28^\\circ - 69.8748\\dots^\\circ = 82.1251\\dots^\\circ \\approx 82.1^\\circ$, or $\\widehat{OAB} = 180^\\circ - 28^\\circ - 110.125\\dots^\\circ = 41.8748\\dots^\\circ \\approx 41.9^\\circ$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Find the two possible areas of triangle OAB",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(ii) Using $\\text{Area} = \\frac{1}{2}(OA)(AB)\\sin\\widehat{OAB}$: $$\\frac{1}{2}(50)(25)\\sin(82.1251\\dots^\\circ) = 619.106\\dots \\approx 619\\text{ m}^2,$$ $$\\frac{1}{2}(50)(25)\\sin(41.8748\\dots^\\circ) = 417.190\\dots \\approx 417\\text{ m}^2.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Apply the cosine rule and area formula in triangle OCD",
+        "marks": [
+          "M1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "By the cosine rule in $\\triangle OCD$: $10^2 = x^2 + y^2 - 2xy\\cos 28^\\circ$. By the area formula: $\\frac{1}{2}xy\\sin 28^\\circ = 60 \\implies xy = \\frac{120}{\\sin 28^\\circ}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Substitute xy to prove the identity",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Substituting $xy = \\frac{120}{\\sin 28^\\circ}$ into the cosine rule equation gives $100 = x^2 + y^2 - \\frac{240\\cos 28^\\circ}{\\sin 28^\\circ}$, hence $x^2 + y^2 = 100 + \\frac{240}{\\tan 28^\\circ}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Eliminate y and solve for the two possible lengths of OC",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Substituting $y = \\frac{120}{x\\sin 28^\\circ}$ gives $x^2 + \\left(\\frac{120}{x\\sin 28^\\circ}\\right)^2 = 100 + \\frac{240}{\\tan 28^\\circ}$. Solving graphically or numerically gives $x = 13.1300\\dots$ or $x = 19.4673\\dots$, so $OC = 13.1\\text{ m}$ or $19.5\\text{ m}$.",
+        "gdcTip": "Graph LHS and RHS as functions of $x$ and find the two positive intersections."
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $82.1^\\circ, \\, 41.9^\\circ$ &nbsp; (a)(ii) $619\\text{ m}^2, \\, 417\\text{ m}^2$ &nbsp; (b) Shown &nbsp; (c) $13.1\\text{ m}, \\, 19.5\\text{ m}$",
+    "msNotes": "In (a)(i), Method 2 finds OB = 52.7491... or 35.5455... via the cosine rule first."
+  },
+  {
+    "id": "2024-May-P2-2-Q1",
+    "source": "2024 May P2 TZ2 · Q1",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "section": "A",
+    "marks": 6,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.1",
+    "subtopicName": "Sampling, Populations & Outliers",
+    "archetype": "Quartiles, IQR & Outlier Fence Test",
+    "difficulty": "Easy",
+    "pdfFile": "2024-May-P2-2.pdf",
+    "pdfPage": 3,
+    "msFile": "2024-May-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "In a study, the mobile phone usage of a random sample of ten students was examined on a particular day. The length of time, $t$ hours, that the ten students used their phones for are listed below: $$0.7, \\quad 1.2, \\quad 1.9, \\quad 4.0, \\quad 4.4, \\quad 4.5, \\quad 4.9, \\quad 5.7, \\quad 6.5, \\quad 11.7$$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "For these data, find the (i) median; (ii) interquartile range."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "An outlier is a value that is less than $Q_1 - 1.5 \\times \\text{IQR}$ or greater than $Q_3 + 1.5 \\times \\text{IQR}$. Show that $11.7$ is an outlier."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find the median and quartiles",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) With $10$ ordered values, the median is the mean of the $5$th and $6$th values: $\\frac{4.4 + 4.5}{2} = 4.45\\text{ hours}$. (ii) $Q_1 = 1.9$ and $Q_3 = 5.7$, so $\\text{IQR} = 5.7 - 1.9 = 3.8\\text{ hours}$.",
+        "gdcTip": "Enter the $10$ values into $L_1$ and run `1-Var Stats` to verify $\\text{Med}=4.45$, $Q_1=1.9$, $Q_3=5.7$."
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate the upper fence and compare with 11.7",
+        "marks": [
+          "M1",
+          "A1",
+          "R1"
+        ],
+        "contentLatex": "The upper fence is $Q_3 + 1.5 \\times \\text{IQR} = 5.7 + 1.5(3.8) = 11.4$. Since $11.7 > 11.4$, $11.7$ is an outlier.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $4.45\\text{ hours}$, (ii) $3.8\\text{ hours}$ &nbsp; (b) Upper fence $= 11.4 < 11.7$, so $11.7$ is an outlier",
+    "msNotes": ""
+  },
+  {
+    "id": "2024-May-P2-2-Q2",
+    "source": "2024 May P2 TZ2 · Q2",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 2,
+    "section": "A",
+    "marks": 6,
+    "calculator": true,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.11",
+    "subtopicName": "Definite Integrals & Area Under / Between Curves",
+    "archetype": "Area Between Exponential & Quadratic Curves",
+    "difficulty": "Medium",
+    "pdfFile": "2024-May-P2-2.pdf",
+    "pdfPage": 4,
+    "msFile": "2024-May-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The functions $f$ and $g$ are both defined for $-1 \\le x \\le 0$ by $f(x) = 1 - e^{2x}$ and $g(x) = x^2$. The graphs of $f$ and $g$ intersect at $x = a$ and $x = b$, where $a < b$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find the value of $a$ and the value of $b$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Find the area of the region enclosed by the graphs of $f$ and $g$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find the intersection points on the GDC",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Solving $1 - e^{2x} = x^2$ on $-1 \\le x \\le 0$ gives $a = -0.916562\\dots \\approx -0.917$ and $b = 0$.",
+        "gdcTip": "Graph $Y_1 = 1 - e^{2x}$ and $Y_2 = x^2$ for $x \\in [-1, 0]$ and use Intersect."
+      },
+      {
+        "part": "(b)",
+        "title": "Integrate the difference between the curves",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "On $[a, b]$, $f(x) \\ge g(x)$, so the enclosed area is $$A = \\int_{-0.916562\\dots}^0 \\left(1 - e^{2x} - x^2\\right) dx = 0.239855\\dots \\approx 0.240.$$",
+        "gdcTip": "Use `fnInt(Y1 - Y2, x, a, 0)` storing the exact intersection in `A`."
+      }
+    ],
+    "finalAnswerLatex": "(a) $a = -0.917, \\, b = 0$ &nbsp; (b) $0.240$",
+    "msNotes": "In (b), showing a graph with the required area shaded also earns the first (M1)."
+  },
+  {
+    "id": "2024-May-P2-2-Q3",
+    "source": "2024 May P2 TZ2 · Q3",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 3,
+    "section": "A",
+    "marks": 5,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.4",
+    "subtopicName": "Linear Correlation & Regression (y on x)",
+    "archetype": "Regression Line Through Mean Point",
+    "difficulty": "Easy",
+    "pdfFile": "2024-May-P2-2.pdf",
+    "pdfPage": 5,
+    "msFile": "2024-May-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the following bivariate data set where $p, q \\in \\mathbb{Z}^+$:$$\\begin{array}{|l|c|c|c|c|c|} \\hline x & 5 & 6 & 6 & 8 & 10 \\\\ \\hline y & 9 & 13 & p & q & 21 \\\\ \\hline \\end{array}$$The regression line of $y$ on $x$ has equation $y = 2.1875x + 0.6875$. The regression line passes through the mean point $(\\bar{x}, \\bar{y})$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Given that $\\bar{x} = 7$, verify that $\\bar{y} = 16$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Given that $q - p = 3$, find the value of $p$ and the value of $q$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Substitute x-bar into the regression line",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Substituting $\\bar{x} = 7$ into $y = 2.1875x + 0.6875$: $$\\bar{y} = 2.1875(7) + 0.6875 = 15.3125 + 0.6875 = 16.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Form a linear equation from the mean of y",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Using $\\bar{y} = \\frac{\\sum y}{n} = 16$: $$\\frac{9 + 13 + p + q + 21}{5} = 16 \\implies 43 + p + q = 80 \\implies p + q = 37.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Solve the simultaneous equations for p and q",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Adding $p + q = 37$ and $q - p = 3$ (or substituting $q = p + 3$) gives $2p + 46 = 80 \\implies p = 17$, and $q = 20$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Verified ($\\bar{y} = 16$) &nbsp; (b) $p = 17, \\, q = 20$",
+    "msNotes": ""
+  },
+  {
+    "id": "2024-May-P2-2-Q4",
+    "source": "2024 May P2 TZ2 · Q4",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 4,
+    "section": "A",
+    "marks": 6,
+    "calculator": true,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.9",
+    "subtopicName": "Exponential & Logarithmic Functions",
+    "archetype": "Logarithmic Decibel Scale Modelling",
+    "difficulty": "Easy",
+    "pdfFile": "2024-May-P2-2.pdf",
+    "pdfPage": 6,
+    "msFile": "2024-May-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The loudness of a sound, $L$, measured in decibels, is related to its intensity, $I$ units, by $L = 10\\log_{10}(I \\times 10^{12})$. Consider two sounds, $S_1$ and $S_2$. $S_1$ has an intensity of $10^{-6}$ units and a loudness of $60$ decibels. $S_2$ has an intensity that is twice that of $S_1$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State the intensity of $S_2$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Determine the loudness of $S_2$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The maximum loudness of thunder in a thunderstorm was measured to be $115$ decibels. Find the corresponding intensity, $I$, of the thunder."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Double the intensity of S1",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$I = 2 \\times 10^{-6}\\text{ units}$ (or $\\frac{1}{500\\,000}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Substitute into the loudness formula",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$L = 10\\log_{10}(2 \\times 10^{-6} \\times 10^{12}) = 10\\log_{10}(2 \\times 10^6) = 63.0102\\dots \\approx 63.0\\text{ decibels}$ (or $60 + 10\\log_{10} 2$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Solve the logarithmic equation for I",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Setting $115 = 10\\log_{10}(I \\times 10^{12})$ gives $\\log_{10}(I \\times 10^{12}) = 11.5$, so $I \\times 10^{12} = 10^{11.5}$. Thus $I = 10^{-0.5} = \\frac{1}{\\sqrt{10}} = 0.316227\\dots \\approx 0.316\\text{ units}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $2 \\times 10^{-6}\\text{ units}$ &nbsp; (b) $63.0\\text{ decibels}$ &nbsp; (c) $0.316\\text{ units}$ ($10^{-0.5}$)",
+    "msNotes": "In (b), accept 60 + 10 log_10(2), and do not award A1 for L = 0 from 10^{-12}. In (c), accept exact 10^{-0.5} or 1/sqrt(10)."
+  },
+  {
+    "id": "2024-May-P2-2-Q5",
+    "source": "2024 May P2 TZ2 · Q5",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "section": "A",
+    "marks": 6,
+    "calculator": true,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.9",
+    "subtopicName": "Kinematics",
+    "archetype": "GDC Kinematics: Extrema & Turning Acceleration",
+    "difficulty": "Medium",
+    "pdfFile": "2024-May-P2-2.pdf",
+    "pdfPage": 7,
+    "msFile": "2024-May-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A particle moves in a straight line such that its velocity, $v\\text{ m s}^{-1}$, at time $t$ seconds is given by $v(t) = 1 + e^{-t} - e^{-\\sin 2t}$ for $0 \\le t \\le 2$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Find the velocity of the particle at $t = 2$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Find the maximum velocity of the particle."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Find the acceleration of the particle at the instant it changes direction."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Evaluate v(2)",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$v(2) = 1 + e^{-2} - e^{-\\sin 4} = -0.996114\\dots \\approx -0.996\\text{ m s}^{-1}$.",
+        "gdcTip": "Ensure GDC is in Radian mode."
+      },
+      {
+        "part": "(b)",
+        "title": "Find the maximum of v(t) on [0, 2]",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Setting $v'(t) = 0$ (or inspecting the graph of $v$) gives a maximum at $t = 0.405833\\dots$, where $v_{\\max} = 1.18230\\dots \\approx 1.18\\text{ m s}^{-1}$.",
+        "gdcTip": "Graph $Y_1 = 1 + e^{-x} - e^{-\\sin(2x)}$ for $x \\in [0, 2]$ and use Maximum."
+      },
+      {
+        "part": "(c)",
+        "title": "Find the turning time and evaluate acceleration",
+        "marks": [
+          "M1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The particle changes direction when $v(t) = 0$, which occurs at $t = 1.65840\\dots$. Evaluating the derivative at this time gives $a = v'(1.65840\\dots) = -2.53487\\dots \\approx -2.53\\text{ m s}^{-2}$.",
+        "gdcTip": "Find the root of $Y_1 = 0$, store it in `T`, and compute `nDeriv(Y1, x, T)`."
+      }
+    ],
+    "finalAnswerLatex": "(a) $-0.996\\text{ m s}^{-1}$ &nbsp; (b) $1.18\\text{ m s}^{-1}$ &nbsp; (c) $-2.53\\text{ m s}^{-2}$",
+    "msNotes": ""
+  },
+  {
+    "id": "2024-May-P2-2-Q6",
+    "source": "2024 May P2 TZ2 · Q6",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 6,
+    "section": "A",
+    "marks": 5,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.8",
+    "subtopicName": "Binomial Distribution",
+    "archetype": "Binomial Sample Size (At Least One Success)",
+    "difficulty": "Medium",
+    "pdfFile": "2024-May-P2-2.pdf",
+    "pdfPage": 8,
+    "msFile": "2024-May-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider a random variable $X$ such that $X \\sim B(n, 0.25)$. Determine the least value of $n$ such that $P(X \\ge 1) > 0.99$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Use the complement event P(X = 0)",
+        "marks": [
+          "A1",
+          "M1"
+        ],
+        "contentLatex": "Since $P(X \\ge 1) = 1 - P(X = 0)$, the condition becomes $1 - 0.75^n > 0.99$, or $0.75^n < 0.01$.",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Solve for n using logarithms or a GDC table",
+        "marks": [
+          "A2",
+          "A1"
+        ],
+        "contentLatex": "Taking logarithms gives $n > \\frac{\\ln 0.01}{\\ln 0.75} = 16.0078\\dots$ (or checking $n=16 \\implies P(X \\ge 1) = 0.989977\\dots < 0.99$ and $n=17 \\implies P(X \\ge 1) = 0.992483\\dots > 0.99$). Thus the least value is $n = 17$.",
+        "gdcTip": "Can also use a GDC table for $Y_1 = 1 - \\text{binompdf}(x, 0.25, 0)$ or `1 - 0.75^x`."
+      }
+    ],
+    "finalAnswerLatex": "$n = 17$",
+    "msNotes": "A pure binomial cdf table approach comparing n=16 (0.989977...) and n=17 (0.992483...) also earns full marks."
+  },
+  {
+    "id": "2024-May-P2-2-Q7",
+    "source": "2024 May P2 TZ2 · Q7",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 7,
+    "section": "B",
+    "marks": 14,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.9",
+    "subtopicName": "Normal Distribution & Inverse Normal",
+    "archetype": "Normal Distribution Combined with Binomial Sample",
+    "difficulty": "Hard",
+    "pdfFile": "2024-May-P2-2.pdf",
+    "pdfPage": 9,
+    "msFile": "2024-May-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A lake contains a type of fish called carp. The lengths, $L\\text{ cm}$, of the carp can be modelled by a normal distribution with mean $45.6\\text{ cm}$ and standard deviation $4.2\\text{ cm}$. According to this model, carp with a length between $41.4\\text{ cm}$ and $k\\text{ cm}$ lie within one standard deviation of the mean.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Write down the value of $k$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Find the probability that a randomly selected carp is greater than $48\\text{ cm}$ in length."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "It is known that $99\\%$ of carp in the lake have a length greater than $x\\text{ cm}$. Find the value of $x$."
+      },
+      {
+        "label": "(d)",
+        "marks": 5,
+        "promptLatex": "Consider a random sample of $100$ carp from the lake. (i) Find the expected number of carp with lengths between $40\\text{ cm}$ and $56\\text{ cm}$. (ii) Find the probability that in this sample, exactly $95$ carp have a length between $40\\text{ cm}$ and $56\\text{ cm}$."
+      },
+      {
+        "label": "(e)",
+        "marks": 3,
+        "promptLatex": "A large sample of carp from the lake is studied. The length of each fish is measured and recorded correct to the nearest $0.1\\text{ cm}$. Find the probability that a randomly selected carp has a length recorded as $45.6\\text{ cm}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Add one standard deviation to the mean",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$k = \\mu + \\sigma = 45.6 + 4.2 = 49.8\\text{ cm}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Compute P(L > 48)",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$P(L > 48) = 0.283854\\dots \\approx 0.284$.",
+        "gdcTip": "Use `normalcdf(48, 1E99, 45.6, 4.2)`."
+      },
+      {
+        "part": "(c)",
+        "title": "Use inverse normal for upper 99%",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$P(L > x) = 0.99 \\iff P(L < x) = 0.01$, giving $x = 35.8293\\dots \\approx 35.8\\text{ cm}$.",
+        "gdcTip": "Use `invNorm(0.01, 45.6, 4.2)`."
+      },
+      {
+        "part": "(d)",
+        "title": "Find the expected number in the sample",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "(i) $P(40 < L < 56) = 0.902149\\dots$, so the expected number is $100 \\times 0.902149\\dots = 90.2149\\dots \\approx 90.2$.",
+        "gdcTip": "Use `normalcdf(40, 56, 45.6, 4.2)` and store in `P`."
+      },
+      {
+        "part": "(d)",
+        "title": "Find the binomial probability of exactly 95 carp",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "(ii) Let $X \\sim B(100, 0.902149\\dots)$. Then $P(X = 95) = 0.038105\\dots \\approx 0.0381$.",
+        "gdcTip": "Use `binompdf(100, P, 95)`."
+      },
+      {
+        "part": "(e)",
+        "title": "Use rounding bounds around 45.6 cm",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "A length recorded as $45.6\\text{ cm}$ to the nearest $0.1\\text{ cm}$ lies in $[45.55, 45.65)$. Thus $P(45.55 \\le L < 45.65) = 0.009498\\dots \\approx 0.00950$.",
+        "gdcTip": "Use `normalcdf(45.55, 45.65, 45.6, 4.2)`."
+      }
+    ],
+    "finalAnswerLatex": "(a) $49.8\\text{ cm}$ &nbsp; (b) $0.284$ &nbsp; (c) $35.8\\text{ cm}$ &nbsp; (d)(i) $90.2$, (ii) $0.0381$ &nbsp; (e) $0.00950$",
+    "msNotes": "In (d)(i), accept 90 or 91."
+  },
+  {
+    "id": "2024-May-P2-2-Q8",
+    "source": "2024 May P2 TZ2 · Q8",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 8,
+    "section": "B",
+    "marks": 15,
+    "calculator": true,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.8",
+    "subtopicName": "Local Extrema, Optimization & Points of Inflection",
+    "archetype": "2D Geometric Optimization (Perimeter Constraint)",
+    "difficulty": "Medium",
+    "pdfFile": "2024-May-P2-2.pdf",
+    "pdfPage": 10,
+    "msFile": "2024-May-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-May-P2-2_p10.png"
+    ],
+    "statementLatex": "A window is designed in the shape of a semicircle attached to a rectangle. The rectangular section of the window has dimensions $2x\\text{ metres}$ by $h\\text{ metres}$, as shown in the diagram. Let the area of the window be $A\\text{ square metres}$ and the perimeter of the window be $P\\text{ metres}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Write down an expression for $A$ in terms of $x$ and $h$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Given that $P = 10$, show that $h = \\frac{1}{2}(10 - 2x - \\pi x)$."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "The window is designed to let in the maximum amount of light. The rectangular section consists of clear glass and lets in three units of light per square metre. The semicircular section consists of tinted glass and lets in one unit of light per square metre. Show that the amount of light, $L\\text{ units}$, let in by the window is given by $L = 30x - 6x^2 - \\frac{5}{2}\\pi x^2$."
+      },
+      {
+        "label": "(d)",
+        "marks": 7,
+        "promptLatex": "(i) Find an expression for $\\frac{dL}{dx}$. (ii) Find the value of $x$ so that the window lets in the maximum amount of light. Justify that this value of $x$ gives a maximum. (iii) Find the value of $h$ so that the window lets in the maximum amount of light."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Combine the areas of the rectangle and semicircle",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "The rectangle has area $2xh$ and the semicircle (radius $x$) has area $\\frac{1}{2}\\pi x^2$, so $A = 2xh + \\frac{1}{2}\\pi x^2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Express the perimeter and isolate h",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The outer perimeter is base $+ 2 \\times \\text{height} + \\text{semicircular arc}$: $P = 2x + 2h + \\pi x = 10$, so $2h = 10 - 2x - \\pi x \\implies h = \\frac{1}{2}(10 - 2x - \\pi x)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Form L and substitute h",
+        "marks": [
+          "M1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Weighting the two regions gives $L = 3(2xh) + 1\\left(\\frac{1}{2}\\pi x^2\\right) = 6xh + \\frac{1}{2}\\pi x^2$. Substituting $h = \\frac{1}{2}(10 - 2x - \\pi x)$: $$L = 3x(10 - 2x - \\pi x) + \\frac{1}{2}\\pi x^2 = 30x - 6x^2 - 3\\pi x^2 + \\frac{1}{2}\\pi x^2 = 30x - 6x^2 - \\frac{5}{2}\\pi x^2.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Differentiate L with respect to x",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "(i) $\\frac{dL}{dx} = 30 - 12x - 5\\pi x = 30 - (12 + 5\\pi)x$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Find the stationary point and justify maximum",
+        "marks": [
+          "M1",
+          "A1",
+          "R1"
+        ],
+        "contentLatex": "(ii) Setting $\\frac{dL}{dx} = 0$ gives $x = \\frac{30}{12 + 5\\pi} = 1.08272\\dots \\approx 1.08\\text{ m}$. This gives a maximum because $\\frac{d^2L}{dx^2} = -12 - 5\\pi = -27.7079\\dots < 0$ (equivalently, $L$ is a downward-opening quadratic or $\\frac{dL}{dx}$ changes from positive to negative).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Calculate the corresponding height h",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "(iii) Substituting $x = 1.08272\\dots$ into $h = \\frac{1}{2}(10 - 2x - \\pi x)$ gives $h = \\frac{30 + 10\\pi}{12 + 5\\pi} = 2.21654\\dots \\approx 2.22\\text{ m}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $2xh + \\frac{1}{2}\\pi x^2$ &nbsp; (b) Shown &nbsp; (c) Shown &nbsp; (d)(i) $30 - 12x - 5\\pi x$, (ii) $x = 1.08\\text{ m}$, (iii) $h = 2.22\\text{ m}$",
+    "msNotes": "In (d)(i), accept dL/dx = 30 - 27.7x."
+  },
+  {
+    "id": "2024-May-P2-2-Q9",
+    "source": "2024 May P2 TZ2 · Q9",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 9,
+    "section": "B",
+    "marks": 17,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.4",
+    "subtopicName": "Radians, Arc Length & Sector Area",
+    "archetype": "Circular Geometry, Radian Rate & Sine Rule Modelling",
+    "difficulty": "Hard",
+    "pdfFile": "2024-May-P2-2.pdf",
+    "pdfPage": 11,
+    "msFile": "2024-May-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-May-P2-2_p11.png",
+      "assets/pages/2024-May-P2-2_p12.png"
+    ],
+    "statementLatex": "A rotating sprinkler is at a fixed point $S$. It waters all points inside and on a circle of radius $20\\text{ metres}$. Point $S$ is $14\\text{ metres}$ from the edge of a path which runs in a north-south direction. The edge of the path intersects the circle at points $A$ and $B$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that $AB = 28.57$, correct to four significant figures."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The sprinkler rotates at a constant rate of one revolution every $16\\text{ seconds}$. Show that the sprinkler rotates through an angle of $\\frac{\\pi}{8}$ radians in one second."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Let $T$ seconds be the time that $[AB]$ is watered in each revolution. Find the value of $T$."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Consider one clockwise revolution of the sprinkler. At $t = 0$, the water crosses the edge of the path at $A$. At time $t$ seconds, the water crosses the edge of the path at a movable point $D$ which is a distance $d\\text{ metres}$ south of point $A$. Let $\\alpha = \\widehat{ASD}$ and $\\beta = \\widehat{SAB}$, where $\\alpha, \\beta$ are measured in radians. Write down an expression for $\\alpha$ in terms of $t$."
+      },
+      {
+        "label": "(e)",
+        "marks": 3,
+        "promptLatex": "It is known that $\\beta = 0.7754$ radians, correct to four significant figures. By using the sine rule in $\\triangle ASD$, show that the distance, $d$, at time $t$, can be modelled by $d(t) = \\frac{20\\sin\\left(\\frac{\\pi}{8}t\\right)}{\\sin\\left(2.37 - \\frac{\\pi}{8}t\\right)}$."
+      },
+      {
+        "label": "(f)",
+        "marks": 1,
+        "promptLatex": "A turtle walks south along the edge of the path. At time $t$ seconds, the turtle's distance, $g$ metres south of $A$, can be modelled by $g(t) = 0.05t^2 + 1.1t + 18$, where $t \\ge 0$. At $t = 0$, state how far south the turtle is from $A$."
+      },
+      {
+        "label": "(g)",
+        "marks": 4,
+        "promptLatex": "Let $w$ represent the distance between the turtle and point $D$ at time $t$ seconds. (i) Use the expressions for $g(t)$ and $d(t)$ to write down an expression for $w$ in terms of $t$. (ii) Hence find when and where on the path the water first reaches the turtle."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use Pythagoras' theorem on half the chord AB",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Let $M$ be the midpoint of $[AB]$, so $SM \\perp AB$ and $SM = 14\\text{ m}$. Then $AM = \\sqrt{20^2 - 14^2} = \\sqrt{204} = 14.2828\\dots\\text{ m}$, and $AB = 2AM = 28.5657\\dots = 28.57\\text{ m}$ ($4$ sf).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Compute angular speed in radians per second",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "One full revolution is $2\\pi$ radians in $16\\text{ s}$, so in $1\\text{ s}$ the sprinkler rotates through $\\frac{2\\pi}{16} = \\frac{\\pi}{8}\\text{ radians}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Find angle ASB and divide by angular speed",
+        "marks": [
+          "M1",
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "In right triangle $ASM$, $\\theta = \\widehat{ASM} = \\cos^{-1}\\left(\\frac{14}{20}\\right) = 0.795398\\dots\\text{ rad}$, so $\\widehat{ASB} = 2\\theta = 1.59079\\dots\\text{ rad}$. Thus $T = \\frac{1.59079\\dots}{\\pi/8} = 4.05093\\dots \\approx 4.05\\text{ s}$.",
+        "gdcTip": "Ensure GDC is in Radian mode."
+      },
+      {
+        "part": "(d)",
+        "title": "Express alpha as a function of t",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$\\alpha = \\frac{\\pi}{8}t$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Apply the sine rule in triangle ASD",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "By the sine rule in $\\triangle ASD$: $\\frac{d}{\\sin\\alpha} = \\frac{20}{\\sin\\widehat{ADS}}$. Since $\\widehat{ADS} = \\pi - \\beta - \\alpha = \\pi - 0.7754 - \\alpha = 2.366\\dots - \\alpha \\approx 2.37 - \\alpha$, substituting $\\alpha = \\frac{\\pi}{8}t$ gives $$d(t) = \\frac{20\\sin\\left(\\frac{\\pi}{8}t\\right)}{\\sin\\left(2.37 - \\frac{\\pi}{8}t\\right)}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Evaluate g(0)",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "At $t = 0$, $g(0) = 18\\text{ m}$ south of $A$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)",
+        "title": "Write w(t) and solve w(t) = 0",
+        "marks": [
+          "A1",
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) $w(t) = 0.05t^2 + 1.1t + 18 - \\frac{20\\sin\\left(\\frac{\\pi}{8}t\\right)}{\\sin\\left(2.37 - \\frac{\\pi}{8}t\\right)}$ (or $|g(t) - d(t)|$). (ii) Solving $w(t) = 0$ for $t > 0$ gives the first intersection at $t = 3.34880\\dots \\approx 3.35\\text{ s}$, at distance $g(3.34880\\dots) = 22.2444\\dots \\approx 22.2\\text{ m}$ south of $A$.",
+        "gdcTip": "Graph $Y_1 = 0.05x^2 + 1.1x + 18$ and $Y_2 = 20\\sin(\\pi x/8)/\\sin(2.37 - \\pi x/8)$ in Radian mode and find the first intersection for $x \\in (0, 6)$."
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown ($28.57\\text{ m}$) &nbsp; (b) Shown ($\\frac{\\pi}{8}$) &nbsp; (c) $4.05\\text{ s}$ &nbsp; (d) $\\frac{\\pi}{8}t$ &nbsp; (e) Shown &nbsp; (f) $18\\text{ m}$ &nbsp; (g)(i) $0.05t^2 + 1.1t + 18 - \\frac{20\\sin(\\frac{\\pi}{8}t)}{\\sin(2.37 - \\frac{\\pi}{8}t)}$, (ii) $t = 3.35\\text{ s}$, $22.2\\text{ m}$ south of $A$",
+    "msNotes": "In (g)(i), accept d(t) - g(t) as well; in (g)(ii), the second root t = 12.7765... is ignored because we want the first time the water reaches the turtle (and D is past B)."
+  },
+  {
+    "id": "2024-Nov-P2-1-Q1",
+    "source": "2024 Nov P2 TZ1 · Q1",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 1,
+    "section": "A",
+    "marks": 7,
+    "calculator": true,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.4",
+    "subtopicName": "Key Features of Graphs & Intersections",
+    "archetype": "GDC Curve Sketching & Key Features",
+    "difficulty": "Easy",
+    "pdfFile": "2024-Nov-P2-1.pdf",
+    "pdfPage": 3,
+    "msFile": "2024-Nov-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-Nov-P2-1_p3.png",
+      "assets/pages/2024-Nov-P2-1_p4.png"
+    ],
+    "statementLatex": "Consider the function $f(x) = 7\\sqrt{x} - x - 7$, where $0 \\le x \\le 60$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the value of (i) $f(0)$; (ii) $f(60)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Find the two roots of $f(x) = 0$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Sketch the graph of $y = f(x)$ on the grid provided ($0 \\le x \\le 60$, $-15 \\le y \\le 5$)."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Evaluate the endpoints f(0) and f(60)",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) $f(0) = -7$. (ii) $f(60) = 7\\sqrt{60} - 67 = 14\\sqrt{15} - 67 = -12.7782\\dots \\approx -12.8$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find the two x-intercepts on the GDC",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Solving $7\\sqrt{x} - x - 7 = 0$ gives $x = 1.46098\\dots \\approx 1.46$ and $x = 33.5390\\dots \\approx 33.5$.",
+        "gdcTip": "Graph $Y_1 = 7\\sqrt{x} - x - 7$ on $[0, 60] \\times [-15, 10]$ and use Zero."
+      },
+      {
+        "part": "(c)",
+        "title": "Plot key features and sketch the smooth curve",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Plot the endpoints $(0, -7)$ and $(60, -12.8)$, the $x$-intercepts at $(1.46, 0)$ and $(33.5, 0)$, and the local maximum at approximately $(12.25, 5.25)$, then join with a smooth concave-down curve on $[0, 60]$.",
+        "gdcTip": "Use Maximum on the GDC to locate $(12.25, 5.25)$ accurately."
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $-7$, (ii) $-12.8$ &nbsp; (b) $x = 1.46, \\, 33.5$ &nbsp; (c) Smooth curve through $(0, -7)$, $(1.46, 0)$, max $(12.3, 5.25)$, $(33.5, 0)$, $(60, -12.8)$",
+    "msNotes": "In (c), endpoints within -8 < y < -6 at x=0 and -13 < y < -12 at x=60; x-intercepts in (0,2) and (32,34); maximum in x in (10,14), y in (4.5,6)."
+  },
+  {
+    "id": "2024-Nov-P2-1-Q2",
+    "source": "2024 Nov P2 TZ1 · Q2",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 2,
+    "section": "A",
+    "marks": 4,
+    "calculator": true,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.9",
+    "subtopicName": "Binomial Theorem",
+    "archetype": "Binomial Coefficient of Specific Term",
+    "difficulty": "Easy",
+    "pdfFile": "2024-Nov-P2-1.pdf",
+    "pdfPage": 5,
+    "msFile": "2024-Nov-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Find the coefficient of $x^8$ in the expansion of $(2x - 5)^{11}$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Select the term containing x^8",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Using the general term $\\binom{11}{r}(2x)^{11-r}(-5)^r$, we require $11 - r = 8 \\implies r = 3$ (equivalently $\\binom{11}{8}(2x)^8(-5)^3$): $$\\binom{11}{3}(2x)^8(-5)^3 = 165 \\cdot 256 x^8 \\cdot (-125).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Multiply to obtain the coefficient",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$165 \\times 256 \\times (-125) = -5\\,280\\,000$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$-5\\,280\\,000$",
+    "msNotes": "Award A0 for a final answer of -5280000x^8 (the question asks for the coefficient, not the term)."
+  },
+  {
+    "id": "2024-Nov-P2-1-Q3",
+    "source": "2024 Nov P2 TZ1 · Q3",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 3,
+    "section": "A",
+    "marks": 6,
+    "calculator": true,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.10",
+    "subtopicName": "Indefinite Integration & Substitution / Inspection",
+    "archetype": "Indefinite Integral & Initial Value Problem",
+    "difficulty": "Easy",
+    "pdfFile": "2024-Nov-P2-1.pdf",
+    "pdfPage": 6,
+    "msFile": "2024-Nov-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the integral and differential equation below.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find $\\int \\left(e^{3x} + 5\\right) dx$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "It is given that $h'(x) = e^{3x} + 5$ and $h(2.1) = 185$. Find $h(x)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Integrate term by term",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$\\int \\left(e^{3x} + 5\\right) dx = \\frac{1}{3}e^{3x} + 5x + c$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Use the initial condition to find the constant c",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Since $h(x) = \\int h'(x)\\,dx = \\frac{1}{3}e^{3x} + 5x + c$, substituting $h(2.1) = 185$ gives $$\\frac{1}{3}e^{3(2.1)} + 5(2.1) + c = 185 \\implies c = -7.02397\\dots \\quad \\left(\\text{exact: } 174.5 - \\frac{1}{3}e^{6.3}\\right).$$ Hence $h(x) = \\frac{1}{3}e^{3x} + 5x - 7.02$ (or $\\frac{1}{3}e^{3x} + 5x + 174.5 - \\frac{1}{3}e^{6.3}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\frac{1}{3}e^{3x} + 5x + c$ &nbsp; (b) $h(x) = \\frac{1}{3}e^{3x} + 5x - 7.02$",
+    "msNotes": "In (a), 1 mark is awarded for each term (including +c)."
+  },
+  {
+    "id": "2024-Nov-P2-1-Q4",
+    "source": "2024 Nov P2 TZ1 · Q4",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 4,
+    "section": "A",
+    "marks": 5,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.7",
+    "subtopicName": "Discrete Random Variables & Expected Value",
+    "archetype": "Discrete Probability Distribution & Expectation",
+    "difficulty": "Easy",
+    "pdfFile": "2024-Nov-P2-1.pdf",
+    "pdfPage": 8,
+    "msFile": "2024-Nov-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A discrete random variable, $X$, has the following probability distribution: $$P(X = x) = \\frac{kx}{15} \\quad \\text{for } x \\in \\{2, 4, 7, 10\\}.$$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the value of $k$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Find $E(X)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Sum probabilities to 1 and solve for k",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Using $\\sum P(X = x) = 1$: $$\\frac{2k}{15} + \\frac{4k}{15} + \\frac{7k}{15} + \\frac{10k}{15} = 1 \\implies \\frac{23k}{15} = 1 \\implies k = \\frac{15}{23} = 0.652173\\dots \\approx 0.652.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate the expected value E(X)",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The probabilities are $\\frac{2}{23}, \\frac{4}{23}, \\frac{7}{23}, \\frac{10}{23}$. Using $E(X) = \\sum x P(X=x)$: $$E(X) = 2\\left(\\frac{2}{23}\\right) + 4\\left(\\frac{4}{23}\\right) + 7\\left(\\frac{7}{23}\\right) + 10\\left(\\frac{10}{23}\\right) = \\frac{169}{23} = 7.34782\\dots \\approx 7.35.$$",
+        "gdcTip": "Enter values in $L_1$ and probabilities in $L_2$, then run `1-Var Stats L1, L2`."
+      }
+    ],
+    "finalAnswerLatex": "(a) $k = \\frac{15}{23}$ ($0.652$) &nbsp; (b) $\\frac{169}{23}$ ($7.35$)",
+    "msNotes": ""
+  },
+  {
+    "id": "2024-Nov-P2-1-Q5",
+    "source": "2024 Nov P2 TZ1 · Q5",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 5,
+    "section": "A",
+    "marks": 8,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.3",
+    "subtopicName": "Applications of Trigonometry",
+    "archetype": "Right-Triangle Trigonometry in Roof Cross-Section",
+    "difficulty": "Medium",
+    "pdfFile": "2024-Nov-P2-1.pdf",
+    "pdfPage": 9,
+    "msFile": "2024-Nov-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-Nov-P2-1_p9.png",
+      "assets/pages/2024-Nov-P2-1_p10.png"
+    ],
+    "statementLatex": "The diagram shows the cross section of the roof of a house. The cross section is symmetrical about the vertical line through points $A$ and $E$. The gradient of $[BA]$ is $\\frac{4}{15}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find the size of $\\widehat{BAE}$, expressing your answer in degrees."
+      },
+      {
+        "label": "(b)",
+        "marks": 5,
+        "promptLatex": "A builder requires the lengths of the sides $[BA]$ and $[CE]$. The builder has the following measurements: $\\widehat{ABC} = \\widehat{BCE} = 90^\\circ$, $DC = 40\\text{ cm}$, $BC = 20\\text{ cm}$, and $DF = 700\\text{ cm}$. Find (i) $CE$; (ii) $BA$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use the gradient to find angle BAE",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Since $[BA]$ has gradient $\\frac{4}{15}$ (rise $4$, run $15$), the angle with the horizontal is $\\tan^{-1}\\left(\\frac{4}{15}\\right)$ and the angle with the vertical line $AE$ satisfies $\\tan \\widehat{BAE} = \\frac{15}{4}$ (or $\\tan(90^\\circ - \\widehat{BAE}) = \\frac{4}{15}$). Thus $\\widehat{BAE} = 75.0685\\dots^\\circ \\approx 75.1^\\circ$.",
+        "gdcTip": "Ensure GDC is in Degree mode."
+      },
+      {
+        "part": "(b)",
+        "title": "Find DE and add DC to get CE",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) By symmetry, the horizontal distance from $D$ to the vertical axis $AE$ is $\\frac{700}{2} = 350\\text{ cm}$. Since $DE$ is parallel to $BA$, $\\widehat{DEA} = \\widehat{BAE} = 75.0685\\dots^\\circ$. Thus $\\sin 75.0685\\dots^\\circ = \\frac{350}{DE} \\implies DE = 362.230\\dots\\text{ cm}$, and $CE = DE + DC = 362.230\\dots + 40 = 402.230\\dots \\approx 402\\text{ cm}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find the extra projection x and add to CE to get BA",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(ii) Since $\\widehat{ABC} = \\widehat{BCE} = 90^\\circ$, extending $C$ perpendicularly to $BA$ forms a right triangle with leg $BC = 20\\text{ cm}$ and overhang $x$ satisfying $\\frac{x}{20} = \\frac{4}{15}$ (or $\\tan 75.0685\\dots^\\circ = \\frac{20}{x}$), giving $x = \\frac{80}{15} = 5.33333\\dots\\text{ cm}$. Hence $BA = CE + x = 402.230\\dots + 5.33333\\dots = 407.564\\dots \\approx 408\\text{ cm}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $75.1^\\circ$ &nbsp; (b)(i) $402\\text{ cm}$, (ii) $408\\text{ cm}$",
+    "msNotes": "In (a), award (M1)(A1)A0 for 1.31 radians. In (b)(ii), accept 407 from using the 3 sf answer 402."
+  },
+  {
+    "id": "2024-Nov-P2-1-Q6",
+    "source": "2024 Nov P2 TZ1 · Q6",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 6,
+    "section": "A",
+    "marks": 5,
+    "calculator": true,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.7",
+    "subtopicName": "Quadratic Equations, Inequalities & Discriminant",
+    "archetype": "Logarithm Domain & Positive Definite Quadratic",
+    "difficulty": "Medium",
+    "pdfFile": "2024-Nov-P2-1.pdf",
+    "pdfPage": 12,
+    "msFile": "2024-Nov-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the function $h(x) = \\log_{10}(3x^2 - rx + r - 2)$, where $x \\in \\mathbb{R}$. Find the possible values of $r$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Require the logarithm argument to be strictly positive",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "Since $h(x)$ is defined for all $x \\in \\mathbb{R}$, we require $3x^2 - rx + r - 2 > 0$ for all $x \\in \\mathbb{R}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Apply the negative discriminant condition",
+        "marks": [
+          "A1",
+          "M1"
+        ],
+        "contentLatex": "Because the leading coefficient $3 > 0$, the quadratic is always positive when its discriminant $\\Delta < 0$: $$\\Delta = (-r)^2 - 4(3)(r - 2) = r^2 - 12r + 24 < 0.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Solve the quadratic inequality for r",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "The roots of $r^2 - 12r + 24 = 0$ are $r = \\frac{12 \\pm \\sqrt{144 - 96}}{2} = 6 \\pm 2\\sqrt{3}$ ($2.53589\\dots$ and $9.46410\\dots$). Thus $6 - 2\\sqrt{3} < r < 6 + 2\\sqrt{3}$ (or $2.54 < r < 9.46$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$6 - 2\\sqrt{3} < r < 6 + 2\\sqrt{3}$ ($2.54 < r < 9.46$)",
+    "msNotes": "Accept 2.54 <= r <= 9.46."
+  },
+  {
+    "id": "2024-Nov-P2-1-Q7",
+    "source": "2024 Nov P2 TZ1 · Q7",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 7,
+    "section": "B",
+    "marks": 14,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.3",
+    "subtopicName": "Mean, Median, Variance, Standard Deviation & Shifts",
+    "archetype": "Grouped Data Mean/Variance, Binomial & Conditional Probability",
+    "difficulty": "Hard",
+    "pdfFile": "2024-Nov-P2-1.pdf",
+    "pdfPage": 13,
+    "msFile": "2024-Nov-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-Nov-P2-1_p13.png",
+      "assets/pages/2024-Nov-P2-1_p14.png"
+    ],
+    "statementLatex": "MyLife is a social media platform with $89.8\\text{ million}$ users, all aged $12\\text{ years old}$ and above. The following frequency table shows the number of users by age group:$$\\begin{array}{|l|c|} \\hline \\text{Age, } a \\text{ (years)} & \\text{Millions of users} \\\\ \\hline 12 \\le a < 18 & 5.8 \\\\ 18 \\le a < 35 & 42.7 \\\\ 35 \\le a < 55 & 26.3 \\\\ 55 \\le a < 75 & 12.9 \\\\ 75 \\le a < 95 & 2.1 \\\\ \\hline \\text{Total} & 89.8 \\\\ \\hline \\end{array}$$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Find the percentage of MyLife users aged $55$ years or older."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "A sample of $1000$ MyLife users is chosen at random. Find the probability that fewer than $150$ of them are aged $55$ years or older."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Given that a MyLife user chosen at random is $55$ years or older, find the probability that they are $75$ years or older."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "List the mid-interval value for each class interval."
+      },
+      {
+        "label": "(e)",
+        "marks": 3,
+        "promptLatex": "Hence, for MyLife users, estimate (i) the mean age; (ii) the variance of the ages."
+      },
+      {
+        "label": "(f)",
+        "marks": 2,
+        "promptLatex": "A different social media platform, SmallTalk, reports that its users have a mean age of $29.9\\text{ years}$ and a variance of $137\\text{ years}^2$. Four diagrams (A, B, C, D) represent age distributions. (i) Identify the diagram which best represents the age distributions for the users of MyLife and SmallTalk. (ii) In your chosen diagram, identify which social media platform is represented by the dotted line."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find percentage of users aged 55 or older",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$\\frac{12.9 + 2.1}{89.8} \\times 100\\% = \\frac{15.0}{89.8} \\times 100\\% = 16.7037\\dots\\% \\approx 16.7\\%$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Compute binomial probability P(X < 150)",
+        "marks": [
+          "M1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Let $X \\sim B(1000, 0.167037\\dots)$. Then $P(X < 150) = P(X \\le 149) = 0.0669378\\dots \\approx 0.0669$.",
+        "gdcTip": "Use `binomcdf(1000, 15/89.8, 149)`."
+      },
+      {
+        "part": "(c)",
+        "title": "Compute conditional probability",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$P(\\text{age} \\ge 75 \\mid \\text{age} \\ge 55) = \\frac{P(\\text{age} \\ge 75)}{P(\\text{age} \\ge 55)} = \\frac{2.1}{12.9 + 2.1} = \\frac{2.1}{15.0} = \\frac{7}{50} = 0.14$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "List mid-interval values",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The mid-interval values are $15, \\, 26.5, \\, 45, \\, 65, \\, 85$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Estimate mean and variance using GDC",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "(i) Entering mid-intervals and frequencies gives $\\bar{x} = 38.0740\\dots \\approx 38.1$. (ii) Using $\\sigma = 16.3639\\dots$, the estimated variance is $\\sigma^2 = (16.3639\\dots)^2 = 267.778\\dots \\approx 268$.",
+        "gdcTip": "Enter mid-intervals in $L_1$ and frequencies in $L_2$, then run `1-Var Stats L1, L2` and square $\\sigma_x$."
+      },
+      {
+        "part": "(f)",
+        "title": "Match distributions to the diagram",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) Graph D (where one curve has lower mean $29.9$ and smaller spread/variance $137$, hence taller/narrower peak, and the other has higher mean $38.1$ and larger variance $268$, hence wider/lower peak). (ii) The dotted line represents SmallTalk.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $16.7\\%$ &nbsp; (b) $0.0669$ &nbsp; (c) $0.14$ &nbsp; (d) $15, \\, 26.5, \\, 45, \\, 65, \\, 85$ &nbsp; (e)(i) $38.1$, (ii) $268$ &nbsp; (f)(i) Graph D, (ii) SmallTalk",
+    "msNotes": "In (b), accept 0.0673 from using 0.167. In (f), FT applies from incorrect values in (e)."
+  },
+  {
+    "id": "2024-Nov-P2-1-Q8",
+    "source": "2024 Nov P2 TZ1 · Q8",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 8,
+    "section": "B",
+    "marks": 15,
+    "calculator": true,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.9",
+    "subtopicName": "Exponential & Logarithmic Functions",
+    "archetype": "Population Modelling Comparison (Linear, Exponential, Logistic)",
+    "difficulty": "Hard",
+    "pdfFile": "2024-Nov-P2-1.pdf",
+    "pdfPage": 15,
+    "msFile": "2024-Nov-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-Nov-P2-1_p15.png",
+      "assets/pages/2024-Nov-P2-1_p16.png"
+    ],
+    "statementLatex": "The following table shows the population of Canada $t$ years after the year $2000$:$$\\begin{array}{|l|c|c|c|c|c|} \\hline t \\text{ (years after 2000)} & 0 & 5 & 10 & 15 & 20 \\\\ \\hline p \\text{ (population in millions)} & 30.6 & 32.3 & 34.1 & 35.6 & 38.0 \\\\ \\hline \\end{array}$$A student uses linear regression to model the population of Canada using these data. The student model is $p = at + b$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "(i) Write down the value of $a$ and the value of $b$. (ii) Interpret, in context, the value of $a$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The student uses this model to predict the population of Canada in the year $2030$, where $t = 30$, and calculates a population of approximately $41.4$ million people. Comment on the reliability of the student's prediction."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "A data scientist, Benoit, uses additional information to develop an exponential model for Canada's future population: $B(t) = 30.6(1.007)^t$, where $25 \\le t \\le 100$. (i) Use Benoit's model to predict the population of Canada in the year $2100$. (ii) Interpret, in context, the value $1.007$ in Benoit's model."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Another data scientist, Cecilia, develops a third model for the Canadian population: $C(t) = \\frac{61}{1 + e^{-0.03t}}$, where $25 \\le t \\le 100$. Use Cecilia's model to predict the population of Canada in the year $2100$."
+      },
+      {
+        "label": "(e)",
+        "marks": 3,
+        "promptLatex": "Determine the year in which the difference between the predictions from Benoit's model and Cecilia's model is greatest."
+      },
+      {
+        "label": "(f)",
+        "marks": 2,
+        "promptLatex": "Find the value of (i) $B'(40)$; (ii) $C'(40)$."
+      },
+      {
+        "label": "(g)",
+        "marks": 2,
+        "promptLatex": "Compare and interpret, in context, the values of $B'(40)$ and $C'(40)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find linear regression coefficients and interpret slope",
+        "marks": [
+          "A1",
+          "A1",
+          "R1"
+        ],
+        "contentLatex": "(i) Using linear regression on the GDC: $a = 0.362$ (exact) and $b = 30.5$ (exact). (ii) $a$ represents the average rate of increase in population ($0.362$ million people per year).",
+        "gdcTip": "Run `LinReg(ax+b)` on $(t, p)$."
+      },
+      {
+        "part": "(b)",
+        "title": "Comment on extrapolation",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "It is unreliable because $2030$ ($t = 30$) is outside the range of the given data ($0 \\le t \\le 20$), so this is extrapolation.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Predict 2100 population and interpret growth factor",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) For $2100$, $t = 100$: $B(100) = 30.6(1.007)^{100} = 61.4707\\dots \\approx 61.5\\text{ million}$ ($61\\,500\\,000$). (ii) $1.007$ indicates an annual population growth rate of $0.7\\%$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Predict 2100 population with Cecilia's model",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$C(100) = \\frac{61}{1 + e^{-3}} = 58.1070\\dots \\approx 58.1\\text{ million}$ ($58\\,100\\,000$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Maximize the difference between C(t) and B(t)",
+        "marks": [
+          "M1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Considering $|C(t) - B(t)|$ (or $C(t) - B(t)$) on $25 \\le t \\le 100$, the maximum occurs at $t = 45.9583\\dots$, which corresponds to the year $2045$ (accept $2046$).",
+        "gdcTip": "Graph $Y_3 = |C(x) - B(x)|$ for $x \\in [25, 100]$ and use Maximum."
+      },
+      {
+        "part": "(f)",
+        "title": "Evaluate B'(40) and C'(40)",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) $B'(40) = 0.282151\\dots \\approx 0.282$. (ii) $C'(40) = 0.325546\\dots \\approx 0.326$.",
+        "gdcTip": "Use `nDeriv` on $B(x)$ and $C(x)$ at $x = 40$."
+      },
+      {
+        "part": "(g)",
+        "title": "Compare and interpret the growth rates in 2040",
+        "marks": [
+          "A1",
+          "R1"
+        ],
+        "contentLatex": "Since $B'(40) < C'(40)$, the population in Cecilia's model is increasing at a faster rate than in Benoit's model in the year $2040$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $a = 0.362, \\, b = 30.5$, (ii) $0.362\\text{ million/year}$ &nbsp; (b) Unreliable (extrapolation) &nbsp; (c)(i) $61.5\\text{ million}$, (ii) $0.7\\%$ annual growth &nbsp; (d) $58.1\\text{ million}$ &nbsp; (e) $2045$ (or $2046$) &nbsp; (f)(i) $0.282$, (ii) $0.326$ &nbsp; (g) $B'(40) < C'(40)$; Cecilia's model grows faster in $2040$",
+    "msNotes": "In (e), accept both 2045 and 2046."
+  },
+  {
+    "id": "2024-Nov-P2-1-Q9",
+    "source": "2024 Nov P2 TZ1 · Q9",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 9,
+    "section": "B",
+    "marks": 16,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.7",
+    "subtopicName": "Circular Functions & Sinusoidal Modelling",
+    "archetype": "Wave Superposition & Sinusoidal Kinematics",
+    "difficulty": "Hard",
+    "pdfFile": "2024-Nov-P2-1.pdf",
+    "pdfPage": 17,
+    "msFile": "2024-Nov-P2-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-Nov-P2-1_p17.png"
+    ],
+    "statementLatex": "In this question all values of $x$ and $t$ are in radians. Consider the function $f(x) = 3\\sin(4\\pi x)$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "(i) Write down the amplitude of the graph of $f$. (ii) Find the period of $f$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Consider a second function $g(x) = -4\\cos(4\\pi x)$. The sum of these functions can be expressed in the form $f(x) + g(x) = a\\cos(b(x - c))$, where $a, b, c > 0$. By considering the graph of $y = f(x) + g(x)$, determine (i) the value of $a$; (ii) the value of $b$; (iii) the smallest possible value of $c$."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "A car is travelling along a straight residential street with speed bumps placed at regular intervals on the road to encourage safer driving. The car travels at a minimum velocity when passing over speed bumps and reaches a maximum velocity in between speed bumps. Its velocity, in $\\text{m s}^{-1}$, can be modelled by the function $v(t) = -3.5\\cos\\left(\\frac{\\pi}{14}(t - 5)\\right) + 9$, where $t$ is measured in seconds. Find the time at which the car first reaches its maximum velocity."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Find the number of speed bumps the car passes over in the first two minutes of motion."
+      },
+      {
+        "label": "(e)",
+        "marks": 4,
+        "promptLatex": "(i) Find $v'(t)$. (ii) Hence, or otherwise, write down the maximum acceleration of the car."
+      },
+      {
+        "label": "(f)",
+        "marks": 3,
+        "promptLatex": "Find the distance, in metres, between consecutive speed bumps."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "State amplitude and period of f",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "(i) Amplitude is $3$. (ii) Period $= \\frac{2\\pi}{4\\pi} = \\frac{1}{2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Identify a, b, and c from the combined sinusoid",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Graphing $y = 3\\sin(4\\pi x) - 4\\cos(4\\pi x)$: (i) the amplitude is $a = 5$ ($\\sqrt{3^2 + 4^2}$); (ii) the angular frequency is unchanged so $b = 4\\pi$; (iii) the first positive maximum occurs at $c = 0.198792\\dots \\approx 0.199$.",
+        "gdcTip": "Graph $Y_1 = 3\\sin(4\\pi x) - 4\\cos(4\\pi x)$ in Radian mode and find the first maximum for $x > 0$."
+      },
+      {
+        "part": "(c)",
+        "title": "Find the first time of maximum velocity",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The maximum occurs when $\\cos\\left(\\frac{\\pi}{14}(t - 5)\\right) = -1$, so $\\frac{\\pi}{14}(t - 5) = \\pi \\implies t = 19\\text{ seconds}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Count minimum-velocity times in [0, 120]",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The period is $\\frac{2\\pi}{\\pi/14} = 28\\text{ s}$, with speed bumps (minima) at $t = 5, 33, 61, 89, 117$. In the first $120\\text{ s}$ there are $5$ speed bumps.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Differentiate v(t) and state maximum acceleration",
+        "marks": [
+          "M1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "(i) Using the chain rule: $$v'(t) = 3.5\\left(\\frac{\\pi}{14}\\right)\\sin\\left(\\frac{\\pi}{14}(t - 5)\\right) = \\frac{\\pi}{4}\\sin\\left(\\frac{\\pi}{14}(t - 5)\\right) \\approx 0.785\\sin\\left(\\frac{\\pi}{14}(t - 5)\\right).$$ (ii) Since $a(t) = v'(t)$, the maximum acceleration is $\\frac{\\pi}{4} \\approx 0.785\\text{ m s}^{-2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Integrate velocity over one full period",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "The distance between consecutive speed bumps is the integral of $v(t)$ over one period ($28\\text{ s}$), e.g. from $t = 5$ to $t = 33$: $$\\int_5^{33} v(t)\\,dt = \\int_k^{k+28} v(t)\\,dt = 252\\text{ m}.$$",
+        "gdcTip": "Use `fnInt` on $v(t)$ from $5$ to $33$."
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $3$, (ii) $\\frac{1}{2}$ &nbsp; (b) $a = 5, \\, b = 4\\pi, \\, c = 0.199$ &nbsp; (c) $19\\text{ s}$ &nbsp; (d) $5$ &nbsp; (e)(i) $\\frac{\\pi}{4}\\sin\\left(\\frac{\\pi}{14}(t-5)\\right)$, (ii) $\\frac{\\pi}{4}\\text{ m s}^{-2}$ ($0.785$) &nbsp; (f) $252\\text{ m}$",
+    "msNotes": ""
+  },
+  {
+    "id": "2024-Nov-P2-2-Q1",
+    "source": "2024 Nov P2 TZ2 · Q1",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "section": "A",
+    "marks": 7,
+    "calculator": true,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.4",
+    "subtopicName": "Key Features of Graphs & Intersections",
+    "archetype": "GDC Curve Sketching & Key Features",
+    "difficulty": "Easy",
+    "pdfFile": "2024-Nov-P2-2.pdf",
+    "pdfPage": 3,
+    "msFile": "2024-Nov-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-Nov-P2-2_p3.png",
+      "assets/pages/2024-Nov-P2-2_p4.png"
+    ],
+    "statementLatex": "Consider the function $f(x) = 11\\sqrt{x} - 2x - 11$, where $0 \\le x \\le 20$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the value of (i) $f(0)$; (ii) $f(20)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Find the two roots of $f(x) = 0$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Sketch the graph of $y = f(x)$ on the grid provided ($0 \\le x \\le 20$, $-15 \\le y \\le 5$)."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Evaluate the endpoints f(0) and f(20)",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) $f(0) = -11$. (ii) $f(20) = 11\\sqrt{20} - 51 = 22\\sqrt{5} - 51 = -1.80650\\dots \\approx -1.81$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find the two x-intercepts on the GDC",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Solving $11\\sqrt{x} - 2x - 11 = 0$ gives $x = 1.72622\\dots \\approx 1.73$ and $x = 17.5237\\dots \\approx 17.5$.",
+        "gdcTip": "Graph $Y_1 = 11\\sqrt{x} - 2x - 11$ on $[0, 20] \\times [-15, 10]$ and use Zero."
+      },
+      {
+        "part": "(c)",
+        "title": "Plot key features and sketch the smooth curve",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Plot the endpoints $(0, -11)$ and $(20, -1.81)$, the $x$-intercepts at $(1.73, 0)$ and $(17.5, 0)$, and the local maximum at approximately $(7.56, 4.13)$, then join with a smooth concave-down curve on $[0, 20]$.",
+        "gdcTip": "Use Maximum on the GDC to locate $(7.5625, 4.125)$ accurately."
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $-11$, (ii) $-1.81$ &nbsp; (b) $x = 1.73, \\, 17.5$ &nbsp; (c) Smooth curve through $(0, -11)$, $(1.73, 0)$, max $(7.6, 4.1)$, $(17.5, 0)$, $(20, -1.8)$",
+    "msNotes": "In (c), endpoints within -12 < y < -10 at x=0 and -2 < y < -1 at x=20; x-intercepts in (1,2) and (17,18); maximum in x in (6.5,8.5), y in (3.5,5)."
+  },
+  {
+    "id": "2024-Nov-P2-2-Q2",
+    "source": "2024 Nov P2 TZ2 · Q2",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 2,
+    "section": "A",
+    "marks": 4,
+    "calculator": true,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.9",
+    "subtopicName": "Binomial Theorem",
+    "archetype": "Binomial Coefficient of Specific Term",
+    "difficulty": "Easy",
+    "pdfFile": "2024-Nov-P2-2.pdf",
+    "pdfPage": 5,
+    "msFile": "2024-Nov-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Find the coefficient of $x^6$ in the expansion of $(2x - 5)^9$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Select the term containing x^6",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Using the general term $\\binom{9}{r}(2x)^{9-r}(-5)^r$, we require $9 - r = 6 \\implies r = 3$ (equivalently $\\binom{9}{6}(2x)^6(-5)^3$): $$\\binom{9}{3}(2x)^6(-5)^3 = 84 \\cdot 64 x^6 \\cdot (-125).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Multiply to obtain the coefficient",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$84 \\times 64 \\times (-125) = -672\\,000$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$-672\\,000$",
+    "msNotes": "Award A0 for a final answer of -672000x^6."
+  },
+  {
+    "id": "2024-Nov-P2-2-Q3",
+    "source": "2024 Nov P2 TZ2 · Q3",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 3,
+    "section": "A",
+    "marks": 6,
+    "calculator": true,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.10",
+    "subtopicName": "Indefinite Integration & Substitution / Inspection",
+    "archetype": "Indefinite Integral & Initial Value Problem",
+    "difficulty": "Easy",
+    "pdfFile": "2024-Nov-P2-2.pdf",
+    "pdfPage": 6,
+    "msFile": "2024-Nov-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the integral and differential equation below.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find $\\int \\left(e^{4x} + 6\\right) dx$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "It is given that $h'(x) = e^{4x} + 6$ and $h(1.5) = 105$. Find $h(x)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Integrate term by term",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$\\int \\left(e^{4x} + 6\\right) dx = \\frac{1}{4}e^{4x} + 6x + c$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Use the initial condition to find the constant c",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Since $h(x) = \\int h'(x)\\,dx = \\frac{1}{4}e^{4x} + 6x + c$, substituting $h(1.5) = 105$ gives $$\\frac{1}{4}e^{4(1.5)} + 6(1.5) + c = 105 \\implies c = -4.85719\\dots \\quad \\left(\\text{exact: } 96 - \\frac{1}{4}e^6\\right).$$ Hence $h(x) = \\frac{1}{4}e^{4x} + 6x - 4.86$ (or $\\frac{1}{4}e^{4x} + 6x + 96 - \\frac{1}{4}e^6$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\frac{1}{4}e^{4x} + 6x + c$ &nbsp; (b) $h(x) = \\frac{1}{4}e^{4x} + 6x - 4.86$",
+    "msNotes": "In (a), 1 mark is awarded for each term (including +c)."
+  },
+  {
+    "id": "2024-Nov-P2-2-Q4",
+    "source": "2024 Nov P2 TZ2 · Q4",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 4,
+    "section": "A",
+    "marks": 5,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.7",
+    "subtopicName": "Discrete Random Variables & Expected Value",
+    "archetype": "Discrete Probability Distribution & Expectation",
+    "difficulty": "Easy",
+    "pdfFile": "2024-Nov-P2-2.pdf",
+    "pdfPage": 8,
+    "msFile": "2024-Nov-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A discrete random variable, $X$, has the following probability distribution: $$P(X = x) = \\frac{kx}{20} \\quad \\text{for } x \\in \\{3, 5, 8, 11\\}.$$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the value of $k$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Find $E(X)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Sum probabilities to 1 and solve for k",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Using $\\sum P(X = x) = 1$: $$\\frac{3k}{20} + \\frac{5k}{20} + \\frac{8k}{20} + \\frac{11k}{20} = 1 \\implies \\frac{27k}{20} = 1 \\implies k = \\frac{20}{27} = 0.740740\\dots \\approx 0.741.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate the expected value E(X)",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The probabilities are $\\frac{3}{27}, \\frac{5}{27}, \\frac{8}{27}, \\frac{11}{27}$. Using $E(X) = \\sum x P(X=x)$: $$E(X) = 3\\left(\\frac{3}{27}\\right) + 5\\left(\\frac{5}{27}\\right) + 8\\left(\\frac{8}{27}\\right) + 11\\left(\\frac{11}{27}\\right) = \\frac{219}{27} = \\frac{73}{9} = 8.11111\\dots \\approx 8.11.$$",
+        "gdcTip": "Enter values in $L_1$ and probabilities in $L_2$, then run `1-Var Stats L1, L2`."
+      }
+    ],
+    "finalAnswerLatex": "(a) $k = \\frac{20}{27}$ ($0.741$) &nbsp; (b) $\\frac{73}{9}$ ($8.11$)",
+    "msNotes": ""
+  },
+  {
+    "id": "2024-Nov-P2-2-Q5",
+    "source": "2024 Nov P2 TZ2 · Q5",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "section": "A",
+    "marks": 8,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.3",
+    "subtopicName": "Applications of Trigonometry",
+    "archetype": "Right-Triangle Trigonometry in Roof Cross-Section",
+    "difficulty": "Medium",
+    "pdfFile": "2024-Nov-P2-2.pdf",
+    "pdfPage": 9,
+    "msFile": "2024-Nov-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-Nov-P2-2_p9.png",
+      "assets/pages/2024-Nov-P2-2_p10.png"
+    ],
+    "statementLatex": "The diagram shows the cross section of the roof of a house. The cross section is symmetrical about the vertical line through points $A$ and $E$. The gradient of $[BA]$ is $\\frac{7}{12}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find the size of $\\widehat{BAE}$, expressing your answer in degrees."
+      },
+      {
+        "label": "(b)",
+        "marks": 5,
+        "promptLatex": "A builder requires the lengths of the sides $[BA]$ and $[CE]$. The builder has the following measurements: $\\widehat{ABC} = \\widehat{BCE} = 90^\\circ$, $DC = 50\\text{ cm}$, $BC = 30\\text{ cm}$, and $DF = 700\\text{ cm}$. Find (i) $CE$; (ii) $BA$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use the gradient to find angle BAE",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Since $[BA]$ has gradient $\\frac{7}{12}$, $\\tan \\widehat{BAE} = \\frac{12}{7}$ (or $\\tan(90^\\circ - \\widehat{BAE}) = \\frac{7}{12}$). Thus $\\widehat{BAE} = 59.7435\\dots^\\circ \\approx 59.7^\\circ$.",
+        "gdcTip": "Ensure GDC is in Degree mode."
+      },
+      {
+        "part": "(b)",
+        "title": "Find DE and add DC to get CE",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) By symmetry, the horizontal distance from $D$ to the vertical axis $AE$ is $\\frac{700}{2} = 350\\text{ cm}$. Since $DE \\parallel BA$, $\\widehat{DEA} = \\widehat{BAE} = 59.7435\\dots^\\circ$. Thus $\\sin 59.7435\\dots^\\circ = \\frac{350}{DE} \\implies DE = 405.196\\dots\\text{ cm}$, and $CE = DE + DC = 405.196\\dots + 50 = 455.196\\dots \\approx 455\\text{ cm}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find the extra projection x and add to CE to get BA",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(ii) Using $\\tan(59.7435\\dots^\\circ) = \\frac{30}{x}$ (or $\\frac{x}{30} = \\frac{7}{12}$) gives $x = 17.5\\text{ cm}$. Hence $BA = CE + x = 455.196\\dots + 17.5 = 472.696\\dots \\approx 473\\text{ cm}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $59.7^\\circ$ &nbsp; (b)(i) $455\\text{ cm}$, (ii) $473\\text{ cm}$",
+    "msNotes": "In (a), award (M1)(A1)A0 for 1.04 radians."
+  },
+  {
+    "id": "2024-Nov-P2-2-Q6",
+    "source": "2024 Nov P2 TZ2 · Q6",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 6,
+    "section": "A",
+    "marks": 5,
+    "calculator": true,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.7",
+    "subtopicName": "Quadratic Equations, Inequalities & Discriminant",
+    "archetype": "Logarithm Domain & Positive Definite Quadratic",
+    "difficulty": "Medium",
+    "pdfFile": "2024-Nov-P2-2.pdf",
+    "pdfPage": 12,
+    "msFile": "2024-Nov-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the function $h(x) = \\log_{10}(4x^2 - rx + r - 1)$, where $x \\in \\mathbb{R}$. Find the possible values of $r$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Require the logarithm argument to be strictly positive",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "Since $h(x)$ is defined for all $x \\in \\mathbb{R}$, we require $4x^2 - rx + r - 1 > 0$ for all $x \\in \\mathbb{R}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Apply the negative discriminant condition",
+        "marks": [
+          "A1",
+          "M1"
+        ],
+        "contentLatex": "Because the leading coefficient $4 > 0$, the quadratic is always positive when $\\Delta < 0$: $$\\Delta = (-r)^2 - 4(4)(r - 1) = r^2 - 16r + 16 < 0.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Solve the quadratic inequality for r",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "The roots of $r^2 - 16r + 16 = 0$ are $r = \\frac{16 \\pm \\sqrt{256 - 64}}{2} = 8 \\pm 4\\sqrt{3}$ ($1.07179\\dots$ and $14.9282\\dots$). Thus $8 - 4\\sqrt{3} < r < 8 + 4\\sqrt{3}$ (or $1.07 < r < 14.9$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$8 - 4\\sqrt{3} < r < 8 + 4\\sqrt{3}$ ($1.07 < r < 14.9$)",
+    "msNotes": "Accept 1.08 <= r <= 14.9."
+  },
+  {
+    "id": "2024-Nov-P2-2-Q7",
+    "source": "2024 Nov P2 TZ2 · Q7",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 7,
+    "section": "B",
+    "marks": 14,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.3",
+    "subtopicName": "Mean, Median, Variance, Standard Deviation & Shifts",
+    "archetype": "Grouped Data Mean/Variance, Binomial & Conditional Probability",
+    "difficulty": "Hard",
+    "pdfFile": "2024-Nov-P2-2.pdf",
+    "pdfPage": 13,
+    "msFile": "2024-Nov-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-Nov-P2-2_p13.png",
+      "assets/pages/2024-Nov-P2-2_p14.png"
+    ],
+    "statementLatex": "MyLife is a social media platform with $93.6\\text{ million}$ users, all aged $13\\text{ years old}$ and above. The following frequency table shows the number of users by age group:$$\\begin{array}{|l|c|} \\hline \\text{Age, } a \\text{ (years)} & \\text{Millions of users} \\\\ \\hline 13 \\le a < 18 & 5.5 \\\\ 18 \\le a < 25 & 23.6 \\\\ 25 \\le a < 45 & 43.5 \\\\ 45 \\le a < 65 & 17.3 \\\\ 65 \\le a < 85 & 3.7 \\\\ \\hline \\text{Total} & 93.6 \\\\ \\hline \\end{array}$$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Find the percentage of MyLife users aged $45$ years or older."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "A sample of $1000$ MyLife users is chosen at random. Find the probability that fewer than $200$ of them are aged $45$ years or older."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Given that a MyLife user chosen at random is $45$ years or older, find the probability that they are $65$ years or older."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "List the mid-interval value for each class interval."
+      },
+      {
+        "label": "(e)",
+        "marks": 3,
+        "promptLatex": "Hence, for MyLife users, estimate (i) the mean age; (ii) the variance of the ages."
+      },
+      {
+        "label": "(f)",
+        "marks": 2,
+        "promptLatex": "A different social media platform, SmallTalk, reports that its users have a mean age of $29.9\\text{ years}$ and a variance of $137\\text{ years}^2$. Four diagrams (A, B, C, D) represent age distributions. (i) Identify the diagram which best represents the age distributions for the users of MyLife and SmallTalk. (ii) In your chosen diagram, identify which social media platform is represented by the solid line."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find percentage of users aged 45 or older",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$\\frac{17.3 + 3.7}{93.6} \\times 100\\% = \\frac{21.0}{93.6} \\times 100\\% = 22.4358\\dots\\% \\approx 22.4\\%$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Compute binomial probability P(X < 200)",
+        "marks": [
+          "M1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Let $X \\sim B(1000, 0.224358\\dots)$. Then $P(X < 200) = P(X \\le 199) = 0.0284945\\dots \\approx 0.0285$.",
+        "gdcTip": "Use `binomcdf(1000, 21/93.6, 199)`."
+      },
+      {
+        "part": "(c)",
+        "title": "Compute conditional probability",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$P(\\text{age} \\ge 65 \\mid \\text{age} \\ge 45) = \\frac{P(\\text{age} \\ge 65)}{P(\\text{age} \\ge 45)} = \\frac{3.7}{17.3 + 3.7} = \\frac{3.7}{21.0} = \\frac{37}{210} = 0.176190\\dots \\approx 0.176$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "List mid-interval values",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The mid-interval values are $15.5, \\, 21.5, \\, 35, \\, 55, \\, 75$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Estimate mean and variance using GDC",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "(i) Entering mid-intervals and frequencies gives $\\bar{x} = 35.7280\\dots \\approx 35.7$. (ii) Using $\\sigma = 14.3159\\dots$, the estimated variance is $\\sigma^2 = (14.3159\\dots)^2 = 204.945\\dots \\approx 205$.",
+        "gdcTip": "Enter mid-intervals in $L_1$ and frequencies in $L_2$, then run `1-Var Stats L1, L2` and square $\\sigma_x$."
+      },
+      {
+        "part": "(f)",
+        "title": "Match distributions to the diagram",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) Graph C (where SmallTalk has lower mean $29.9$ and smaller variance $137$, while MyLife has higher mean $35.7$ and larger variance $205$). (ii) The solid line represents MyLife.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $22.4\\%$ &nbsp; (b) $0.0285$ &nbsp; (c) $0.176$ ($\\frac{37}{210}$) &nbsp; (d) $15.5, \\, 21.5, \\, 35, \\, 55, \\, 75$ &nbsp; (e)(i) $35.7$, (ii) $205$ &nbsp; (f)(i) Graph C, (ii) MyLife",
+    "msNotes": "In (b), accept 0.0303 from using 0.224. In (f), FT applies from incorrect values in (e)."
+  },
+  {
+    "id": "2024-Nov-P2-2-Q8",
+    "source": "2024 Nov P2 TZ2 · Q8",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 8,
+    "section": "B",
+    "marks": 15,
+    "calculator": true,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.9",
+    "subtopicName": "Exponential & Logarithmic Functions",
+    "archetype": "Population Modelling Comparison (Linear, Exponential, Logistic)",
+    "difficulty": "Hard",
+    "pdfFile": "2024-Nov-P2-2.pdf",
+    "pdfPage": 15,
+    "msFile": "2024-Nov-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-Nov-P2-2_p15.png",
+      "assets/pages/2024-Nov-P2-2_p16.png"
+    ],
+    "statementLatex": "The following table shows the population of Canada $t$ years after the year $2000$:$$\\begin{array}{|l|c|c|c|c|c|} \\hline t \\text{ (years after 2000)} & 0 & 5 & 10 & 15 & 20 \\\\ \\hline p \\text{ (population in millions)} & 30.7 & 32.2 & 34.0 & 35.7 & 37.9 \\\\ \\hline \\end{array}$$A student uses linear regression to model the population of Canada using these data. The student model is $p = at + b$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "(i) Write down the value of $a$ and the value of $b$. (ii) Interpret, in context, the value of $a$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The student uses this model to predict the population of Canada in the year $2030$, where $t = 30$, and calculates a population of approximately $41.3$ million people. Comment on the reliability of the student's prediction."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "A data scientist, Benoit, uses additional information to develop an exponential model for Canada's future population: $B(t) = 33.5(1.005)^t$, where $25 \\le t \\le 100$. (i) Use Benoit's model to predict the population of Canada in the year $2100$. (ii) Interpret, in context, the value $1.005$ in Benoit's model."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Another data scientist, Cecilia, develops a third model for the Canadian population: $C(t) = \\frac{62}{1 + e^{-0.02t}}$, where $25 \\le t \\le 100$. Use Cecilia's model to predict the population of Canada in the year $2100$."
+      },
+      {
+        "label": "(e)",
+        "marks": 3,
+        "promptLatex": "Determine the year in which the difference between the predictions from Benoit's model and Cecilia's model is greatest."
+      },
+      {
+        "label": "(f)",
+        "marks": 2,
+        "promptLatex": "Find the value of (i) $B'(75)$; (ii) $C'(75)$."
+      },
+      {
+        "label": "(g)",
+        "marks": 2,
+        "promptLatex": "Compare and interpret, in context, the values of $B'(75)$ and $C'(75)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find linear regression coefficients and interpret slope",
+        "marks": [
+          "A1",
+          "A1",
+          "R1"
+        ],
+        "contentLatex": "(i) Using linear regression on the GDC: $a = 0.358$ (exact) and $b = 30.5$ (exact $30.52$). (ii) $a$ represents the average rate of increase in population ($0.358$ million people per year).",
+        "gdcTip": "Run `LinReg(ax+b)` on $(t, p)$."
+      },
+      {
+        "part": "(b)",
+        "title": "Comment on extrapolation",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "It is unreliable because $2030$ ($t = 30$) is outside the range of the given data ($0 \\le t \\le 20$), so this is extrapolation.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Predict 2100 population and interpret growth factor",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) For $2100$, $t = 100$: $B(100) = 33.5(1.005)^{100} = 55.1633\\dots \\approx 55.2\\text{ million}$ ($55\\,200\\,000$). (ii) $1.005$ indicates an annual population growth rate of $0.5\\%$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Predict 2100 population with Cecilia's model",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$C(100) = \\frac{62}{1 + e^{-2}} = 54.6094\\dots \\approx 54.6\\text{ million}$ ($54\\,600\\,000$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Maximize the difference between C(t) and B(t)",
+        "marks": [
+          "M1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Considering $|C(t) - B(t)|$ on $25 \\le t \\le 100$, the maximum occurs at $t = 58.6283\\dots$, which corresponds to the year $2058$ (accept $2059$).",
+        "gdcTip": "Graph $Y_3 = |C(x) - B(x)|$ for $x \\in [25, 100]$ and use Maximum."
+      },
+      {
+        "part": "(f)",
+        "title": "Evaluate B'(75) and C'(75)",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "(i) $B'(75) = 0.242876\\dots \\approx 0.243$. (ii) $C'(75) = 0.184941\\dots \\approx 0.185$.",
+        "gdcTip": "Use `nDeriv` on $B(x)$ and $C(x)$ at $x = 75$."
+      },
+      {
+        "part": "(g)",
+        "title": "Compare and interpret the growth rates in 2075",
+        "marks": [
+          "A1",
+          "R1"
+        ],
+        "contentLatex": "Since $B'(75) > C'(75)$, the population in Benoit's model is increasing at a faster rate than in Cecilia's model in the year $2075$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $a = 0.358, \\, b = 30.5$ ($30.52$), (ii) $0.358\\text{ million/year}$ &nbsp; (b) Unreliable (extrapolation) &nbsp; (c)(i) $55.2\\text{ million}$, (ii) $0.5\\%$ annual growth &nbsp; (d) $54.6\\text{ million}$ &nbsp; (e) $2058$ (or $2059$) &nbsp; (f)(i) $0.243$, (ii) $0.185$ &nbsp; (g) $B'(75) > C'(75)$; Benoit's model grows faster in $2075$",
+    "msNotes": "In (e), accept both 2058 and 2059."
+  },
+  {
+    "id": "2024-Nov-P2-2-Q9",
+    "source": "2024 Nov P2 TZ2 · Q9",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 9,
+    "section": "B",
+    "marks": 16,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.7",
+    "subtopicName": "Circular Functions & Sinusoidal Modelling",
+    "archetype": "Wave Superposition & Sinusoidal Kinematics",
+    "difficulty": "Hard",
+    "pdfFile": "2024-Nov-P2-2.pdf",
+    "pdfPage": 17,
+    "msFile": "2024-Nov-P2-2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2024-Nov-P2-2_p17.png"
+    ],
+    "statementLatex": "In this question all values of $x$ and $t$ are in radians. Consider the function $f(x) = 6\\cos(\\pi x)$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "(i) Write down the amplitude of the graph of $f$. (ii) Find the period of $f$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Consider a second function $g(x) = -8\\sin(\\pi x)$. The sum of these functions can be expressed in the form $f(x) + g(x) = a\\cos(b(x - c))$, where $a, b, c > 0$. By considering the graph of $y = f(x) + g(x)$, determine (i) the value of $a$; (ii) the value of $b$; (iii) the smallest possible value of $c$."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "A car is travelling along a straight residential street with speed bumps placed at regular intervals on the road to encourage safer driving. The car travels at a minimum velocity when passing over speed bumps and reaches a maximum velocity in between speed bumps. Its velocity, in $\\text{m s}^{-1}$, can be modelled by the function $v(t) = -4.5\\cos\\left(\\frac{\\pi}{19}(t - 4)\\right) + 10.5$, where $t$ is measured in seconds. Find the time at which the car first reaches its maximum velocity."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Find the number of speed bumps the car passes over in the first two minutes of motion."
+      },
+      {
+        "label": "(e)",
+        "marks": 4,
+        "promptLatex": "(i) Find $v'(t)$. (ii) Hence, or otherwise, write down the maximum acceleration of the car."
+      },
+      {
+        "label": "(f)",
+        "marks": 3,
+        "promptLatex": "Find the distance, in metres, between consecutive speed bumps."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "State amplitude and period of f",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "(i) Amplitude is $6$. (ii) Period $= \\frac{2\\pi}{\\pi} = 2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Identify a, b, and c from the combined sinusoid",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Graphing $y = 6\\cos(\\pi x) - 8\\sin(\\pi x)$: (i) the amplitude is $a = 10$ ($\\sqrt{6^2 + 8^2}$); (ii) the angular frequency is unchanged so $b = \\pi$; (iii) the first positive maximum occurs at $c = 1.70483\\dots \\approx 1.70$.",
+        "gdcTip": "Graph $Y_1 = 6\\cos(\\pi x) - 8\\sin(\\pi x)$ in Radian mode and find the first maximum for $x > 0$."
+      },
+      {
+        "part": "(c)",
+        "title": "Find the first time of maximum velocity",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The maximum occurs when $\\cos\\left(\\frac{\\pi}{19}(t - 4)\\right) = -1$, so $\\frac{\\pi}{19}(t - 4) = \\pi \\implies t = 23\\text{ seconds}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Count minimum-velocity times in [0, 120]",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The period is $\\frac{2\\pi}{\\pi/19} = 38\\text{ s}$, with speed bumps (minima) at $t = 4, 42, 80, 118$. In the first $120\\text{ s}$ there are $4$ speed bumps.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Differentiate v(t) and state maximum acceleration",
+        "marks": [
+          "M1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "(i) Using the chain rule: $$v'(t) = 4.5\\left(\\frac{\\pi}{19}\\right)\\sin\\left(\\frac{\\pi}{19}(t - 4)\\right) = \\frac{9\\pi}{38}\\sin\\left(\\frac{\\pi}{19}(t - 4)\\right) \\approx 0.744\\sin\\left(\\frac{\\pi}{19}(t - 4)\\right).$$ (ii) Since $a(t) = v'(t)$, the maximum acceleration is $0.744061\\dots \\approx 0.744\\text{ m s}^{-2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Integrate velocity over one full period",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "The distance between consecutive speed bumps is the integral of $v(t)$ over one period ($38\\text{ s}$), e.g. from $t = 4$ to $t = 42$: $$\\int_4^{42} v(t)\\,dt = \\int_k^{k+38} v(t)\\,dt = 399\\text{ m}.$$",
+        "gdcTip": "Use `fnInt` on $v(t)$ from $4$ to $42$."
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $6$, (ii) $2$ &nbsp; (b) $a = 10, \\, b = \\pi, \\, c = 1.70$ &nbsp; (c) $23\\text{ s}$ &nbsp; (d) $4$ &nbsp; (e)(i) $\\frac{9\\pi}{38}\\sin\\left(\\frac{\\pi}{19}(t-4)\\right)$, (ii) $0.744\\text{ m s}^{-2}$ &nbsp; (f) $399\\text{ m}$",
+    "msNotes": ""
+  }
+]

@@ -1,0 +1,3062 @@
+[
+  {
+    "id": "2021-Nov-P1-TZ0-Q1",
+    "source": "2021 Nov P1 TZ0 · Q1",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 1,
+    "section": "A",
+    "marks": 7,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.6",
+    "subtopicName": "Quadratic Functions",
+    "archetype": "Quadratic Intercepts & Vertex Form",
+    "difficulty": "Easy",
+    "pdfFile": "2021-Nov-P1-TZ0.pdf",
+    "pdfPage": 3,
+    "msFile": "2021-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2021-Nov-P1-TZ0_p3.png"
+    ],
+    "statementLatex": "Consider the function $f(x) = -2(x - 1)(x + 3)$, for $x \\in \\mathbb{R}$. The diagram shows part of the graph of $f$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "For the graph of $f$, find the $x$-coordinates of the $x$-intercepts."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "For the graph of $f$, find the coordinates of the vertex."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The function $f$ can be written in the form $f(x) = -2(x - h)^2 + k$. Write down the value of $h$ and the value of $k$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Set f(x) = 0 to find x-intercepts",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Set $f(x) = 0$: $$-2(x - 1)(x + 3) = 0 \\implies x = 1 \\text{ or } x = -3.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Find the vertex using symmetry or completing the square",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "By symmetry, the $x$-coordinate of the vertex is the midpoint of the $x$-intercepts: $$x = \\frac{1 + (-3)}{2} = -1$$ Substitute $x = -1$ into $f$: $$f(-1) = -2(-1 - 1)(-1 + 3) = -2(-2)(2) = 8$$ Thus the vertex is $(-1, 8)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Read off h and k from vertex form",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Using the vertex $(h, k) = (-1, 8)$ in $f(x) = -2(x - h)^2 + k$: $$h = -1, \\quad k = 8.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $x = 1, \\; x = -3$ &nbsp; (a)(ii) $(-1, 8)$ &nbsp; (b) $h = -1, \\; k = 8$",
+    "msNotes": "In (a)(i), $(1, 0)$ and $(-3, 0)$ are accepted. Method 2 in (a)(ii) completes the square: $-2((x + 1)^2 - 4) = -2(x + 1)^2 + 8$."
+  },
+  {
+    "id": "2021-Nov-P1-TZ0-Q2",
+    "source": "2021 Nov P1 TZ0 · Q2",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 2,
+    "section": "A",
+    "marks": 4,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.10",
+    "subtopicName": "Indefinite Integration & Substitution",
+    "archetype": "Integrating Trigonometric Differential Equation",
+    "difficulty": "Easy",
+    "pdfFile": "2021-Nov-P1-TZ0.pdf",
+    "pdfPage": 4,
+    "msFile": "2021-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Given that $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = \\cos\\left(\\frac{\\pi}{4} - x\\right)$ and $y = 2$ when $x = \\frac{3\\pi}{4}$, find $y$ in terms of $x$.",
+    "parts": [
+      {
+        "label": "",
+        "marks": 4,
+        "promptLatex": "Find $y$ in terms of $x$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "",
+        "title": "Integrate the derivative with respect to x",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Integrate $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$: $$y = \\int \\cos\\left(\\frac{\\pi}{4} - x\\right)\\,\\mathrm{d}x = -\\sin\\left(\\frac{\\pi}{4} - x\\right) + c$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Substitute the initial condition to find c",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Substitute $x = \\frac{3\\pi}{4}$ and $y = 2$: $$2 = -\\sin\\left(\\frac{\\pi}{4} - \\frac{3\\pi}{4}\\right) + c = -\\sin\\left(-\\frac{\\pi}{2}\\right) + c = 1 + c \\implies c = 1$$ Therefore, $y = -\\sin\\left(\\frac{\\pi}{4} - x\\right) + 1$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$y = -\\sin\\left(\\frac{\\pi}{4} - x\\right) + 1$ (or $y = \\sin\\left(x - \\frac{\\pi}{4}\\right) + 1$)",
+    "msNotes": "Do not forget the $+c$ constant of integration before substituting $(3\\pi/4, 2)$."
+  },
+  {
+    "id": "2021-Nov-P1-TZ0-Q3",
+    "source": "2021 Nov P1 TZ0 · Q3",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 3,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.8",
+    "subtopicName": "Rational Functions & Asymptotes",
+    "archetype": "Rational Function Asymptotes & Graph Sketch",
+    "difficulty": "Easy",
+    "pdfFile": "2021-Nov-P1-TZ0.pdf",
+    "pdfPage": 5,
+    "msFile": "2021-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2021-Nov-P1-TZ0_p5.png",
+      "assets/pages/2021-Nov-P1-TZ0_p6.png"
+    ],
+    "statementLatex": "The function $f$ is defined by $f(x) = \\frac{2x + 4}{3 - x}$, where $x \\in \\mathbb{R}$, $x \\neq 3$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Write down the equation of the vertical asymptote of the graph of $f$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Write down the equation of the horizontal asymptote of the graph of $f$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Find the coordinates where the graph of $f$ crosses the $x$-axis."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Find the coordinates where the graph of $f$ crosses the $y$-axis."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Sketch the graph of $f$ on the given axes."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Identify vertical asymptote",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The denominator is zero when $3 - x = 0$, giving the vertical asymptote $x = 3$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Identify horizontal asymptote",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Comparing leading coefficients as $x \\to \\pm\\infty$: $$y = \\frac{2}{-1} = -2.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Find x-intercept",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Set $f(x) = 0$: $2x + 4 = 0 \\implies x = -2$, so the graph crosses the $x$-axis at $(-2, 0)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Find y-intercept",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Evaluate $f(0) = \\frac{2(0) + 4}{3 - 0} = \\frac{4}{3}$, so the graph crosses the $y$-axis at $\\left(0, \\frac{4}{3}\\right)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Sketch both branches with asymptotes and intercepts",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Draw the asymptotes $x = 3$ and $y = -2$, plot the intercepts $(-2, 0)$ and $\\left(0, \\frac{4}{3}\\right)$, and sketch two smooth hyperbolic branches: the upper-left branch passing through $(-2, 0)$ and $\\left(0, \\frac{4}{3}\\right)$ approaching $y = -2$ as $x \\to -\\infty$ and $+\\infty$ as $x \\to 3^-$, and the lower-right branch for $x > 3$ approaching $-\\infty$ as $x \\to 3^+$ and $y = -2$ as $x \\to +\\infty$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $x = 3$ &nbsp; (a)(ii) $y = -2$ &nbsp; (b)(i) $(-2, 0)$ &nbsp; (b)(ii) $\\left(0, \\frac{4}{3}\\right)$ &nbsp; (c) Two hyperbolic branches approaching $x = 3$ and $y = -2$",
+    "msNotes": "In (b)(i) accept $x = -2$; in (b)(ii) accept $y = \\frac{4}{3}$ or $f(0) = \\frac{4}{3}$. In (c), A1 requires both branches in the correct quadrants with clear asymptotic behaviour."
+  },
+  {
+    "id": "2021-Nov-P1-TZ0-Q4",
+    "source": "2021 Nov P1 TZ0 · Q4",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 4,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.11",
+    "subtopicName": "Conditional Probability & Independence",
+    "archetype": "Two-Box Probability & Independence Test",
+    "difficulty": "Easy",
+    "pdfFile": "2021-Nov-P1-TZ0.pdf",
+    "pdfPage": 7,
+    "msFile": "2021-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Box 1 contains $5$ red balls and $2$ white balls. Box 2 contains $4$ red balls and $3$ white balls.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "A box is chosen at random and a ball is drawn. Find the probability that the ball is red."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Let $A$ be the event that ``box 1 is chosen'' and let $R$ be the event that ``a red ball is drawn''. Determine whether events $A$ and $R$ are independent."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Apply law of total probability across both boxes",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Each box is chosen with probability $\\frac{1}{2}$. Let $B_1, B_2$ denote choosing Box 1 and Box 2: $$\\mathrm{P}(R) = \\mathrm{P}(R \\mid B_1)\\mathrm{P}(B_1) + \\mathrm{P}(R \\mid B_2)\\mathrm{P}(B_2) = \\frac{5}{7} \\cdot \\frac{1}{2} + \\frac{4}{7} \\cdot \\frac{1}{2} = \\frac{9}{14}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Compare P(A intersect R) with P(A)P(R)",
+        "marks": [
+          "A2"
+        ],
+        "contentLatex": "We have $\\mathrm{P}(A) = \\frac{1}{2}$, $\\mathrm{P}(R) = \\frac{9}{14}$, and $\\mathrm{P}(A \\cap R) = \\frac{1}{2} \\cdot \\frac{5}{7} = \\frac{5}{14}$. Since $$\\mathrm{P}(A)\\mathrm{P}(R) = \\frac{1}{2} \\cdot \\frac{9}{14} = \\frac{9}{28} \\neq \\frac{5}{14} = \\mathrm{P}(A \\cap R)$$ (equivalently $\\mathrm{P}(R \\mid A) = \\frac{5}{7} \\neq \\frac{9}{14} = \\mathrm{P}(R)$), events $A$ and $R$ are **not independent**.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\frac{9}{14}$ &nbsp; (b) Not independent",
+    "msNotes": "In (b), both the conclusion and valid mathematical reasoning are required; A2 is not split."
+  },
+  {
+    "id": "2021-Nov-P1-TZ0-Q5",
+    "source": "2021 Nov P1 TZ0 · Q5",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 5,
+    "section": "A",
+    "marks": 7,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.4",
+    "subtopicName": "Tangents & Normals",
+    "archetype": "Tangent Line & Composite Derivative",
+    "difficulty": "Medium",
+    "pdfFile": "2021-Nov-P1-TZ0.pdf",
+    "pdfPage": 8,
+    "msFile": "2021-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2021-Nov-P1-TZ0_p8.png"
+    ],
+    "statementLatex": "The function $f$ is defined for all $x \\in \\mathbb{R}$. The line with equation $y = 6x - 1$ is the tangent to the graph of $f$ at $x = 4$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Write down the value of $f'(4)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Find $f(4)$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The function $g$ is defined for all $x \\in \\mathbb{R}$ where $g(x) = x^2 - 3x$ and $h(x) = f(g(x))$. Find $h(4)$."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "Hence find the equation of the tangent to the graph of $h$ at $x = 4$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Read the gradient of the tangent line",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The gradient of the tangent $y = 6x - 1$ at $x = 4$ gives $f'(4) = 6$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Evaluate the tangent line at x = 4",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "At the point of tangency $x = 4$, $f(4)$ equals the $y$-coordinate on the tangent line: $$f(4) = 6(4) - 1 = 23.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Evaluate the composite function h(4)",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "First compute $g(4) = 4^2 - 3(4) = 16 - 12 = 4$. Then: $$h(4) = f(g(4)) = f(4) = 23.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Differentiate h via chain rule and form the tangent equation",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "By the chain rule, $h'(x) = f'(g(x)) \\cdot g'(x) = f'(x^2 - 3x)(2x - 3)$. At $x = 4$: $$h'(4) = f'(4) \\cdot (2(4) - 3) = 6 \\times 5 = 30$$ Using the point $(4, 23)$ and gradient $30$: $$y - 23 = 30(x - 4) \\implies y = 30x - 97.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $6$ &nbsp; (b) $23$ &nbsp; (c) $23$ &nbsp; (d) $y = 30x - 97$ (or $y - 23 = 30(x - 4)$)",
+    "msNotes": ""
+  },
+  {
+    "id": "2021-Nov-P1-TZ0-Q6",
+    "source": "2021 Nov P1 TZ0 · Q6",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 6,
+    "section": "A",
+    "marks": 7,
+    "calculator": false,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.8",
+    "subtopicName": "Solving Trigonometric Equations",
+    "archetype": "Rational Simplification & Trig Quadratic Equation",
+    "difficulty": "Medium",
+    "pdfFile": "2021-Nov-P1-TZ0.pdf",
+    "pdfPage": 9,
+    "msFile": "2021-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show that $2x - 3 - \\frac{6}{x - 1} = \\frac{2x^2 - 5x - 3}{x - 1}$, $x \\in \\mathbb{R}$, $x \\neq 1$."
+      },
+      {
+        "label": "(b)",
+        "marks": 5,
+        "promptLatex": "Hence or otherwise, solve the equation $2\\sin 2\\theta - 3 - \\frac{6}{\\sin 2\\theta - 1} = 0$ for $0 \\le \\theta \\le \\pi$, $\\theta \\neq \\frac{\\pi}{4}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Combine terms over a common denominator",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Write all terms on the LHS with common denominator $x - 1$: $$\\frac{(2x - 3)(x - 1) - 6}{x - 1} = \\frac{2x^2 - 2x - 3x + 3 - 6}{x - 1} = \\frac{2x^2 - 5x - 3}{x - 1}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Substitute x = sin(2theta) and factorize the quadratic",
+        "marks": [
+          "M1",
+          "M1"
+        ],
+        "contentLatex": "Replacing $x$ by $\\sin 2\\theta$ using part (a): $$\\frac{2\\sin^2 2\\theta - 5\\sin 2\\theta - 3}{\\sin 2\\theta - 1} = 0 \\implies 2\\sin^2 2\\theta - 5\\sin 2\\theta - 3 = 0$$ Factorizing: $$(2\\sin 2\\theta + 1)(\\sin 2\\theta - 3) = 0.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Solve for sin(2theta) and find angles in radians",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "This gives $\\sin 2\\theta = -\\frac{1}{2}$ or $\\sin 2\\theta = 3$ (no real solution since $-1 \\le \\sin 2\\theta \\le 1$). For $0 \\le \\theta \\le \\pi$, we have $0 \\le 2\\theta \\le 2\\pi$: $$2\\theta = \\frac{7\\pi}{6}, \\; \\frac{11\\pi}{6} \\implies \\theta = \\frac{7\\pi}{12}, \\; \\frac{11\\pi}{12}.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown &nbsp; (b) $\\theta = \\frac{7\\pi}{12}, \\; \\frac{11\\pi}{12}$",
+    "msNotes": "In (b), answers must be in radians; A0 if additional answers are given."
+  },
+  {
+    "id": "2021-Nov-P1-TZ0-Q7",
+    "source": "2021 Nov P1 TZ0 · Q7",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 7,
+    "section": "B",
+    "marks": 16,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.9",
+    "subtopicName": "Kinematics",
+    "archetype": "Velocity Quadratic, Displacement & Total Distance",
+    "difficulty": "Hard",
+    "pdfFile": "2021-Nov-P1-TZ0.pdf",
+    "pdfPage": 10,
+    "msFile": "2021-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2021-Nov-P1-TZ0_p10.png"
+    ],
+    "statementLatex": "A particle $P$ moves along the $x$-axis. The velocity of $P$ is $v\\text{ m s}^{-1}$ at time $t$ seconds, where $v(t) = 4 + 4t - 3t^2$ for $0 \\le t \\le 3$. When $t = 0$, $P$ is at the origin $O$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Find the value of $t$ when $P$ reaches its maximum velocity."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 5,
+        "promptLatex": "Show that the distance of $P$ from $O$ at this time is $\\frac{88}{27}$ metres."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Sketch a graph of $v$ against $t$, clearly showing any points of intersection with the axes."
+      },
+      {
+        "label": "(c)",
+        "marks": 5,
+        "promptLatex": "Find the total distance travelled by $P$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Differentiate velocity and set v'(t) = 0",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Set $v'(t) = 0$: $$v'(t) = 4 - 6t = 0 \\implies t = \\frac{2}{3}\\text{ s}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Integrate velocity to find displacement and evaluate at t = 2/3",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Since $s(0) = 0$, integrate $v(t)$: $$s(t) = \\int (4 + 4t - 3t^2)\\,\\mathrm{d}t = 4t + 2t^2 - t^3 \\quad (c = 0)$$ Substitute $t = \\frac{2}{3}$: $$s\\left(\\frac{2}{3}\\right) = 4\\left(\\frac{2}{3}\\right) + 2\\left(\\frac{2}{3}\\right)^2 - \\left(\\frac{2}{3}\\right)^3 = \\frac{8}{3} + \\frac{8}{9} - \\frac{8}{27} = \\frac{72 + 24 - 8}{27} = \\frac{88}{27}\\text{ m}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find intercepts and sketch the velocity parabola",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Solve $4 + 4t - 3t^2 = 0$: $-(3t + 2)(t - 2) = 0 \\implies t = 2$ (for $t \\ge 0$). The $v$-intercept is $(0, 4)$, the $t$-intercept is $(2, 0)$, the vertex is at $\\left(\\frac{2}{3}, \\frac{16}{3}\\right)$ (with $v > 4$), and the domain runs from $t = 0$ to $t = 3$ (ending at $(3, -11)$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Split integral at t = 2 and sum absolute areas",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Velocity changes sign at $t = 2$, so compute the two signed displacements: $$\\int_0^2 (4 + 4t - 3t^2)\\,\\mathrm{d}t = \\left[4t + 2t^2 - t^3\\right]_0^2 = 8 + 8 - 8 = 8$$ $$\\int_2^3 (4 + 4t - 3t^2)\\,\\mathrm{d}t = \\left[4t + 2t^2 - t^3\\right]_2^3 = (12 + 18 - 27) - 8 = 3 - 8 = -5$$ Total distance travelled $= 8 + |-5| = 13\\text{ m}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $t = \\frac{2}{3}\\text{ s}$ &nbsp; (a)(ii) Shown ($\\frac{88}{27}\\text{ m}$) &nbsp; (b) Concave-down parabola on $0 \\le t \\le 3$ through $(0, 4)$ and $(2, 0)$ with vertex at $t = \\frac{2}{3}$ &nbsp; (c) $13\\text{ m}$",
+    "msNotes": "In (b), $t = 3$ must be clearly indicated for the domain mark; vertex must be at $t = \\frac{2}{3}$ with $v > 4$."
+  },
+  {
+    "id": "2021-Nov-P1-TZ0-Q8",
+    "source": "2021 Nov P1 TZ0 · Q8",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 8,
+    "section": "B",
+    "marks": 15,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.7",
+    "subtopicName": "Laws of Exponents & Logarithms",
+    "archetype": "Exponential Inverse & Logarithmic Sequence",
+    "difficulty": "Hard",
+    "pdfFile": "2021-Nov-P1-TZ0.pdf",
+    "pdfPage": 10,
+    "msFile": "2021-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2021-Nov-P1-TZ0_p10.png"
+    ],
+    "statementLatex": "Consider the function $f(x) = a^x$ where $x, a \\in \\mathbb{R}$ and $x > 0$, $a > 1$. The graph of $f$ contains the point $\\left(\\frac{2}{3}, 4\\right)$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show that $a = 8$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Write down an expression for $f^{-1}(x)$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Find the value of $f^{-1}\\left(\\sqrt{32}\\right)$."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 4,
+        "promptLatex": "Consider the arithmetic sequence $\\log_8 27, \\; \\log_8 p, \\; \\log_8 q, \\; \\log_8 125$, where $p > 1$ and $q > 1$. Show that $27, p, q$ and $125$ are four consecutive terms in a geometric sequence."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 5,
+        "promptLatex": "Find the value of $p$ and the value of $q$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Substitute point (2/3, 4) to solve for a",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Substitute $x = \\frac{2}{3}$ and $f(x) = 4$: $$a^{2/3} = 4 \\implies a = 4^{3/2} = \\left(2^2\\right)^{3/2} = 2^3 = 8.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Invert the exponential function",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Since $f(x) = 8^x$, its inverse is $f^{-1}(x) = \\log_8 x$ (or $\\frac{\\ln x}{\\ln 8}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Evaluate log base 8 of sqrt(32) using index/log laws",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Substitute $\\sqrt{32} = 2^{5/2}$ into $f^{-1}(x) = \\log_8 x$: $$f^{-1}\\left(\\sqrt{32}\\right) = \\log_8\\left(2^{5/2}\\right) = \\frac{5}{2}\\log_8 2 = \\frac{5}{2} \\cdot \\frac{1}{3} = \\frac{5}{6}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Equate consecutive differences of the arithmetic sequence",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Since the sequence is arithmetic, consecutive differences are equal: $$\\log_8 p - \\log_8 27 = \\log_8 q - \\log_8 p = \\log_8 125 - \\log_8 q$$ Applying the log quotient law: $$\\log_8\\left(\\frac{p}{27}\\right) = \\log_8\\left(\\frac{q}{p}\\right) = \\log_8\\left(\\frac{125}{q}\\right) \\implies \\frac{p}{27} = \\frac{q}{p} = \\frac{125}{q}$$ Thus consecutive terms have a constant ratio, so $27, p, q, 125$ form a geometric sequence.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Find the common ratio r and compute p and q",
+        "marks": [
+          "M1",
+          "A1",
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "In the geometric sequence with $u_1 = 27$ and $u_4 = 125$: $$u_4 = u_1 r^3 \\implies 125 = 27 r^3 \\implies r^3 = \\frac{125}{27} \\implies r = \\frac{5}{3}$$ Therefore: $$p = 27 \\cdot \\frac{5}{3} = 45, \\qquad q = 45 \\cdot \\frac{5}{3} = 75.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown ($a = 8$) &nbsp; (b) $f^{-1}(x) = \\log_8 x$ &nbsp; (c) $\\frac{5}{6}$ &nbsp; (d)(i) Shown &nbsp; (d)(ii) $p = 45, \\; q = 75$",
+    "msNotes": "In (d)(i), no marks are awarded if the candidate assumes the sequence is geometric from the start."
+  },
+  {
+    "id": "2021-Nov-P1-TZ0-Q9",
+    "source": "2021 Nov P1 TZ0 · Q9",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 9,
+    "section": "B",
+    "marks": 14,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.7",
+    "subtopicName": "Second Derivative & Curve Behaviour",
+    "archetype": "Interpreting Derivative Graph f'(x) & Area",
+    "difficulty": "Hard",
+    "pdfFile": "2021-Nov-P1-TZ0.pdf",
+    "pdfPage": 11,
+    "msFile": "2021-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2021-Nov-P1-TZ0_p11.png",
+      "assets/pages/2021-Nov-P1-TZ0_p12.png"
+    ],
+    "statementLatex": "Consider a function $f$ with domain $a < x < b$. The diagram shows the graph of $f'$, the derivative of $f$. The graph of $f'$ has $x$-intercepts at $x = p$, $x = 0$, and $x = t$. There are local maximum points at $x = q$ and $x = t$, and a local minimum point at $x = r$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find all the values of $x$ where the graph of $f$ is increasing. Justify your answer."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Find the value of $x$ where the graph of $f$ has a local maximum."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Find the value of $x$ where the graph of $f$ has a local minimum. Justify your answer."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "Find the values of $x$ where the graph of $f$ has points of inflexion. Justify your answer."
+      },
+      {
+        "label": "(d)",
+        "marks": 6,
+        "promptLatex": "The total area of the region enclosed by the graph of $f'$, the derivative of $f$, and the $x$-axis is $20$. Given that $f(p) + f(t) = 4$, find the value of $f(0)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identify where f'(x) > 0",
+        "marks": [
+          "A1",
+          "R1"
+        ],
+        "contentLatex": "From the graph, $f'(x) > 0$ (the graph of $f'$ lies above the $x$-axis) on $p < x < 0$. Therefore $f$ is increasing when $p < x < 0$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Identify where f' changes from positive to negative",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "At $x = 0$, $f'(0) = 0$ and $f'$ changes from positive to negative, so $f$ has a local maximum at $x = 0$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Identify where f' changes from negative to positive",
+        "marks": [
+          "A1",
+          "R1"
+        ],
+        "contentLatex": "$f$ has a local minimum at $x = p$, because $f'(p) = 0$ and $f'(x) < 0$ for $x < p$ while $f'(x) > 0$ for $x > p$ ($f'$ changes from negative to positive at $x = p$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Identify turning points of f' as points of inflexion of f",
+        "marks": [
+          "A2",
+          "R1"
+        ],
+        "contentLatex": "$f$ has points of inflexion at $x = q$, $x = r$, and $x = t$, because $f'$ has turning points ($f''(x) = 0$) and $f'$ changes from increasing to decreasing or vice versa ($f''$ changes sign) at each of these $x$-values.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Relate enclosed area under f' to Fundamental Theorem of Calculus",
+        "marks": [
+          "M1",
+          "M1",
+          "M1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "The enclosed region extends from $x = p$ to $x = t$. Since $f'(x) \\ge 0$ on $[p, 0]$ and $f'(x) \\le 0$ on $[0, t]$, the total area is: $$\\text{Area} = \\int_p^0 f'(x)\\,\\mathrm{d}x - \\int_0^t f'(x)\\,\\mathrm{d}x = 20$$ By the Fundamental Theorem of Calculus: $$\\big(f(0) - f(p)\\big) - \\big(f(t) - f(0)\\big) = 20 \\implies 2f(0) - \\big(f(p) + f(t)\\big) = 20$$ Substituting $f(p) + f(t) = 4$: $$2f(0) - 4 = 20 \\implies 2f(0) = 24 \\implies f(0) = 12.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $p < x < 0$ &nbsp; (b) $x = 0$ &nbsp; (c)(i) $x = p$ &nbsp; (c)(ii) $x = q, \\; x = r, \\; x = t$ &nbsp; (d) $f(0) = 12$",
+    "msNotes": "Reasoning marks in (a), (c)(i), and (c)(ii) cannot be awarded if the stated $x$-values are wrong, and candidates referring to ``gradient'' must specify whether it is the gradient of $f$ or $f'$."
+  },
+  {
+    "id": "2021-Nov-P2-TZ0-Q1",
+    "source": "2021 Nov P2 TZ0 · Q1",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 1,
+    "section": "A",
+    "marks": 5,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.4",
+    "subtopicName": "Correlation & Regression (y on x)",
+    "archetype": "Pearson's r & Linear Regression Prediction",
+    "difficulty": "Easy",
+    "pdfFile": "2021-Nov-P2-TZ0.pdf",
+    "pdfPage": 3,
+    "msFile": "2021-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2021-Nov-P2-TZ0_p3.png"
+    ],
+    "statementLatex": "In Lucy's music academy, eight students took their piano diploma examination and achieved scores out of $150$. Lucy recorded the average number of hours per week ($h$) each student practised and their diploma score ($D$): $(h, D) = (28, 115), (13, 82), (45, 120), (33, 116), (17, 79), (29, 101), (39, 110), (36, 121)$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find Pearson's product-moment correlation coefficient, $r$, for these data."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The relationship between the variables can be modelled by the regression equation $D = ah + b$. Write down the value of $a$ and the value of $b$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "One of these eight students was disappointed with her result and wished she had practised more. Based on the given data, determine how her score could have been expected to alter had she practised an extra five hours per week."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compute Pearson's r on GDC",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Entering the two lists into the GDC linear regression tool gives $r = 0.883529\\dots \\approx 0.884$.",
+        "gdcTip": "STAT -> Edit (L1 = h, L2 = D) -> CALC -> 4:LinReg(ax+b) with Diagnostics ON."
+      },
+      {
+        "part": "(b)",
+        "title": "Record regression coefficients a and b",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "From the GDC output: $a = 1.36609\\dots \\approx 1.37$ and $b = 64.5171\\dots \\approx 64.5$.",
+        "gdcTip": "Read a and b directly from LinReg(ax+b)."
+      },
+      {
+        "part": "(c)",
+        "title": "Multiply slope a by 5 extra hours",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Each additional hour per week corresponds to an expected change of $a$ marks, so $5$ extra hours gives: $$5 \\times 1.36609\\dots = 6.83045\\dots \\approx 6.83$$ Her score could have been expected to increase by $7$ marks (or $6.83$ / $6.85$ marks).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $r = 0.884$ &nbsp; (b) $a = 1.37, \\; b = 64.5$ &nbsp; (c) Increase by $7$ marks (or $6.83$)",
+    "msNotes": "In (c), accept an increase of $6$, $6.83$, or $6.85$ (from $5 \\times 1.37$)."
+  },
+  {
+    "id": "2021-Nov-P2-TZ0-Q2",
+    "source": "2021 Nov P2 TZ0 · Q2",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 2,
+    "section": "A",
+    "marks": 5,
+    "calculator": true,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.10",
+    "subtopicName": "Solving Equations Graphically & Analytically",
+    "archetype": "GDC Roots & Exponential Graph Sketch",
+    "difficulty": "Easy",
+    "pdfFile": "2021-Nov-P2-TZ0.pdf",
+    "pdfPage": 4,
+    "msFile": "2021-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2021-Nov-P2-TZ0_p4.png"
+    ],
+    "statementLatex": "Consider the function $f(x) = e^{-x^2} - 0.5$, for $-2 \\le x \\le 2$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the values of $x$ for which $f(x) = 0$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Sketch the graph of $f$ on the given grid."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find the roots of f(x) = 0",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Solving $e^{-x^2} - 0.5 = 0$ (via GDC or $x^2 = \\ln 2$): $$x = -0.832554\\dots \\approx -0.833 \\quad \\text{and} \\quad x = 0.832554\\dots \\approx 0.833.$$",
+        "gdcTip": "Graph Y1 = e^(-X^2) - 0.5 on [-2, 2] and use CALC -> 2:zero."
+      },
+      {
+        "part": "(b)",
+        "title": "Plot key features and sketch the symmetric bell-shaped curve",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Sketch a smooth symmetric curve on $-2 \\le x \\le 2$ with: maximum at $(0, 0.5)$, $x$-intercepts at $(-0.833, 0)$ and $(0.833, 0)$, and endpoints at $(-2, -0.482)$ and $(2, -0.482)$.",
+        "gdcTip": "Use TRACE or TABLE at X = -2, 0, 2 to locate the maximum and endpoints."
+      }
+    ],
+    "finalAnswerLatex": "(a) $x = -0.833, \\; x = 0.833$ &nbsp; (b) Symmetric bell curve on $[-2, 2]$ with max $(0, 0.5)$, roots $\\pm 0.833$, endpoints $(\\pm 2, -0.482)$",
+    "msNotes": "In (b), 1 mark for shape, 1 mark for roots in $(-1, -0.8]$, $[0.8, 1)$ and max in $0.4 \\le y \\le 0.6$, and 1 mark for endpoints at $x = \\pm 2$ with $-0.6 \\le y \\le -0.4$."
+  },
+  {
+    "id": "2021-Nov-P2-TZ0-Q3",
+    "source": "2021 Nov P2 TZ0 · Q3",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 3,
+    "section": "A",
+    "marks": 5,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.2",
+    "subtopicName": "Sine Rule, Cosine Rule & Area",
+    "archetype": "Ambiguous Triangle & Minimum Perimeter",
+    "difficulty": "Medium",
+    "pdfFile": "2021-Nov-P2-TZ0.pdf",
+    "pdfPage": 5,
+    "msFile": "2021-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider a triangle $ABC$, where $AC = 12$, $CB = 7$, and $\\widehat{BAC} = 25^\\circ$.",
+    "parts": [
+      {
+        "label": "",
+        "marks": 5,
+        "promptLatex": "Find the smallest possible perimeter of triangle $ABC$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "",
+        "title": "Set up cosine or sine rule for the two possible triangles",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Using the cosine rule on angle $\\widehat{BAC} = 25^\\circ$: $$7^2 = 12^2 + AB^2 - 2(12)(AB)\\cos 25^\\circ \\implies AB^2 - 21.7513\\dots AB + 95 = 0$$ Solving this quadratic gives two valid lengths: $$AB = 6.05068\\dots \\quad \\text{or} \\quad AB = 15.7007\\dots$$",
+        "gdcTip": "Use PolySmlt2 / Equation Solver or graph Y = X^2 - 24cos(25)X + 95 (in Degree mode)."
+      },
+      {
+        "part": "",
+        "title": "Choose the smaller side AB to minimize the perimeter",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "To minimize the perimeter, use the smaller value $AB = 6.05068\\dots$: $$\\text{Minimum perimeter} = 12 + 7 + 6.05068\\dots = 25.0506\\dots \\approx 25.1.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$25.1$",
+    "msNotes": "Alternatively, using the sine rule gives $\\widehat{B} = 133.573\\dots^\\circ$ (obtuse, giving $\\widehat{C} = 21.4263\\dots^\\circ$) or $\\widehat{B} = 46.4263\\dots^\\circ$, and the acute angle $\\widehat{C}$ yields the smallest side $AB$."
+  },
+  {
+    "id": "2021-Nov-P2-TZ0-Q4",
+    "source": "2021 Nov P2 TZ0 · Q4",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 4,
+    "section": "A",
+    "marks": 7,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.8",
+    "subtopicName": "Binomial Distribution",
+    "archetype": "Binomial & Conditional Probability",
+    "difficulty": "Medium",
+    "pdfFile": "2021-Nov-P2-TZ0.pdf",
+    "pdfPage": 6,
+    "msFile": "2021-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A factory manufactures lamps. It is known that the probability that a lamp is found to be defective is $0.05$. A random sample of $30$ lamps is tested.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find the probability that there is at least one defective lamp in the sample."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Given that there is at least one defective lamp in the sample, find the probability that there are at most two defective lamps."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Model with Binomial distribution and use complement",
+        "marks": [
+          "M1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Let $X \\sim \\mathrm{B}(30, 0.05)$ be the number of defective lamps. Then: $$\\mathrm{P}(X \\ge 1) = 1 - \\mathrm{P}(X = 0) = 1 - 0.95^{30} = 1 - 0.214638\\dots = 0.785361\\dots \\approx 0.785.$$",
+        "gdcTip": "Use 1 - binompdf(30, 0.05, 0)."
+      },
+      {
+        "part": "(b)",
+        "title": "Apply conditional probability formula",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "We need $\\mathrm{P}(X \\le 2 \\mid X \\ge 1)$: $$\\mathrm{P}(X \\le 2 \\mid X \\ge 1) = \\frac{\\mathrm{P}(1 \\le X \\le 2)}{\\mathrm{P}(X \\ge 1)} = \\frac{\\mathrm{P}(X \\le 2) - \\mathrm{P}(X = 0)}{\\mathrm{P}(X \\ge 1)}$$ Using GDC: $\\mathrm{P}(1 \\le X \\le 2) = 0.812178\\dots - 0.214638\\dots = 0.597540\\dots$, so $$\\mathrm{P}(X \\le 2 \\mid X \\ge 1) = \\frac{0.597540\\dots}{0.785361\\dots} = 0.760847\\dots \\approx 0.761.$$",
+        "gdcTip": "Compute (binomcdf(30, 0.05, 2) - binompdf(30, 0.05, 0)) / (1 - binompdf(30, 0.05, 0))."
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.785$ &nbsp; (b) $0.761$",
+    "msNotes": "In (b), recognition of conditional probability must be shown in context (symbols or words), not merely $\\mathrm{P}(A \\mid B)$."
+  },
+  {
+    "id": "2021-Nov-P2-TZ0-Q5",
+    "source": "2021 Nov P2 TZ0 · Q5",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 5,
+    "section": "A",
+    "marks": 6,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.4",
+    "subtopicName": "Radians, Arcs & Sectors",
+    "archetype": "Equal Triangle & Segment Areas in Semicircle",
+    "difficulty": "Medium",
+    "pdfFile": "2021-Nov-P2-TZ0.pdf",
+    "pdfPage": 7,
+    "msFile": "2021-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2021-Nov-P2-TZ0_p7.png"
+    ],
+    "statementLatex": "The diagram shows a semicircle with centre $O$ and radius $r$. Points $P$, $Q$, and $R$ lie on the circumference of the circle, such that $PQ = 2r$ and $\\widehat{ROQ} = \\theta$, where $0 < \\theta < \\pi$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 5,
+        "promptLatex": "Given that the areas of the two shaded regions are equal, show that $\\theta = 2\\sin\\theta$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Hence determine the value of $\\theta$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Express areas of shaded segment RQ and shaded triangle POR",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "The shaded region on the right is a circular segment of angle $\\theta$: $$\\text{Area of segment} = \\frac{1}{2}r^2\\theta - \\frac{1}{2}r^2\\sin\\theta$$ In triangle $POR$, $OP = OR = r$ and $\\widehat{POR} = \\pi - \\theta$: $$\\text{Area of }\\triangle POR = \\frac{1}{2}r^2\\sin(\\pi - \\theta) = \\frac{1}{2}r^2\\sin\\theta$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Equate the two areas and simplify",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Equating the areas: $$\\frac{1}{2}r^2\\theta - \\frac{1}{2}r^2\\sin\\theta = \\frac{1}{2}r^2\\sin(\\pi - \\theta)$$ Dividing by $\\frac{1}{2}r^2$ and using $\\sin(\\pi - \\theta) = \\sin\\theta$: $$\\theta - \\sin\\theta = \\sin\\theta \\implies \\theta = 2\\sin\\theta.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Solve theta = 2 sin(theta) graphically on GDC",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Solving $\\theta = 2\\sin\\theta$ for $0 < \\theta < \\pi$ on the GDC (in radian mode) yields $\\theta = 1.89549\\dots \\approx 1.90$.",
+        "gdcTip": "In Radian mode, graph Y1 = X and Y2 = 2sin(X) on (0, pi) and find the intersection."
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown ($\\theta = 2\\sin\\theta$) &nbsp; (b) $\\theta = 1.90$",
+    "msNotes": "In (a), maximum M1A1A0A0A0 if degrees ($\\sin(180^\\circ - \\theta)$) are used. In (b), A0 if given in degrees or if extra solutions (such as $\\theta = 0$) are included."
+  },
+  {
+    "id": "2021-Nov-P2-TZ0-Q6",
+    "source": "2021 Nov P2 TZ0 · Q6",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 6,
+    "section": "A",
+    "marks": 9,
+    "calculator": true,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.8",
+    "subtopicName": "Infinite Geometric Series",
+    "archetype": "Sigma Notation, Infinite Sum & Convergence Threshold",
+    "difficulty": "Medium",
+    "pdfFile": "2021-Nov-P2-TZ0.pdf",
+    "pdfPage": 8,
+    "msFile": "2021-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The sum of the first $n$ terms of a geometric sequence is given by $S_n = \\sum_{r=1}^{n} \\frac{2}{3}\\left(\\frac{7}{8}\\right)^r$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the first term of the sequence, $u_1$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Find $S_\\infty$."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Find the least value of $n$ such that $S_\\infty - S_n < 0.001$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Evaluate u1 by setting r = 1",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Substitute $r = 1$: $$u_1 = S_1 = \\frac{2}{3} \\times \\frac{7}{8} = \\frac{14}{24} = \\frac{7}{12} \\; (0.58333\\dots).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Identify common ratio and apply S_infinity formula",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The common ratio is $r = \\frac{7}{8} = 0.875$ (with $|r| < 1$). Hence: $$S_\\infty = \\frac{u_1}{1 - r} = \\frac{\\frac{7}{12}}{1 - \\frac{7}{8}} = \\frac{7/12}{1/8} = \\frac{14}{3} \\; (4.6666\\dots).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Set up and solve the convergence inequality",
+        "marks": [
+          "M1",
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Using $S_n = \\frac{\\frac{7}{12}\\left(1 - \\left(\\frac{7}{8}\\right)^n\\right)}{1 - \\frac{7}{8}} = \\frac{14}{3}\\left(1 - \\left(\\frac{7}{8}\\right)^n\\right)$, we have: $$S_\\infty - S_n = \\frac{14}{3}\\left(\\frac{7}{8}\\right)^n < 0.001$$ Solving with logarithms or GDC table: $$\\left(\\frac{7}{8}\\right)^n < \\frac{0.003}{14} \\implies n > \\frac{\\ln(0.003/14)}{\\ln(7/8)} = 63.2675\\dots$$ Checking crossover values: at $n = 63$, $S_\\infty - S_{63} = 0.001036\\dots$; at $n = 64$, $S_\\infty - S_{64} = 0.000906\\dots < 0.001$. Thus the least value is $n = 64$.",
+        "gdcTip": "Graph Y1 = (14/3)(7/8)^X and Y2 = 0.001 or inspect TABLE around X = 63, 64."
+      }
+    ],
+    "finalAnswerLatex": "(a) $u_1 = \\frac{7}{12}$ &nbsp; (b) $S_\\infty = \\frac{14}{3}$ &nbsp; (c) $n = 64$",
+    "msNotes": "In (c), M0 for solving $S_\\infty - u_n < 0.001$."
+  },
+  {
+    "id": "2021-Nov-P2-TZ0-Q7",
+    "source": "2021 Nov P2 TZ0 · Q7",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 7,
+    "section": "B",
+    "marks": 14,
+    "calculator": true,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.8",
+    "subtopicName": "Extrema, Optimization & Inflection",
+    "archetype": "Travel Time & Cost Optimization",
+    "difficulty": "Hard",
+    "pdfFile": "2021-Nov-P2-TZ0.pdf",
+    "pdfPage": 9,
+    "msFile": "2021-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2021-Nov-P2-TZ0_p9.png"
+    ],
+    "statementLatex": "Points $A$ and $P$ lie on opposite banks of a river, such that $AP$ is the shortest distance across the river. Point $B$ represents the centre of a city located on the riverbank. $PB = 215\\text{ km}$, $AP = 65\\text{ km}$, and $\\widehat{APB} = 90^\\circ$. A boat travels at an average speed of $42\\text{ km h}^{-1}$. A bus travels along the straight road between $P$ and $B$ at an average speed of $84\\text{ km h}^{-1}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Find the travel time, in hours, from $A$ to $B$ given that the boat is taken from $A$ to $P$, and the bus from $P$ to $B$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Find the travel time, in hours, from $A$ to $B$ given that the boat travels directly to $B$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "There is a point $D$, which lies on the road from $P$ to $B$, such that $BD = x\\text{ km}$. The boat travels from $A$ to $D$, and the bus travels from $D$ to $B$. Find an expression, in terms of $x$, for the travel time $T$, from $A$ to $B$, passing through $D$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Find the value of $x$ so that $T$ is a minimum."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Write down the minimum value of $T$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 3,
+        "promptLatex": "An excursion involves renting the boat and the bus. The cost to rent the boat is USD 200 per hour, and the cost to rent the bus is USD 150 per hour. Find the new value of $x$ so that the total cost $C$ to travel from $A$ to $B$ via $D$ is a minimum."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Write down the minimum total cost for this journey."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Sum boat time AP and bus time PB",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$\\text{Time} = \\frac{65}{42} + \\frac{215}{84} = \\frac{130 + 215}{84} = 4.10714\\dots \\approx 4.11\\text{ hours}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Find direct distance AB via Pythagoras and divide by boat speed",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$AB = \\sqrt{215^2 + 65^2} = 224.610\\dots\\text{ km} \\implies \\text{Time} = \\frac{224.610\\dots}{42} = 5.34787\\dots \\approx 5.35\\text{ hours}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Express AD using Pythagoras and write total time T(x)",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Since $PD = 215 - x$, by Pythagoras $AD = \\sqrt{(215 - x)^2 + 65^2}$. Thus the boat time is $\\frac{\\sqrt{(215 - x)^2 + 65^2}}{42}$ and bus time is $\\frac{x}{84}$: $$T(x) = \\frac{\\sqrt{(215 - x)^2 + 65^2}}{42} + \\frac{x}{84} = \\frac{\\sqrt{x^2 - 430x + 50450}}{42} + \\frac{x}{84}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Minimize T(x) on GDC",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Finding the minimum of $T(x)$ (or solving $T'(x) = 0$) for $0 < x < 215$ on the GDC gives $x = 177.472\\dots \\approx 177\\text{ km}$.",
+        "gdcTip": "Graph T(x) on [0, 215] and use CALC -> 3:minimum."
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Read minimum value of T",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "At $x = 177.472\\dots$, the minimum travel time is $T = 3.89980\\dots \\approx 3.90\\text{ hours}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Form cost function C(x) and minimize on GDC",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Multiply boat time by $200$ and bus time by $150$: $$C(x) = 200 \\cdot \\frac{\\sqrt{(215 - x)^2 + 65^2}}{42} + 150 \\cdot \\frac{x}{84}$$ Minimizing $C(x)$ on $0 < x < 215$ via GDC gives $x = 188.706\\dots \\approx 189\\text{ km}$.",
+        "gdcTip": "Graph C(x) on [0, 215] and use CALC -> 3:minimum."
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Read minimum total cost",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The minimum total cost is $C = 670.864\\dots \\approx \\text{USD } 671$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $4.11\\text{ h}$ &nbsp; (a)(ii) $5.35\\text{ h}$ &nbsp; (b)(i) $T = \\frac{\\sqrt{(215 - x)^2 + 65^2}}{42} + \\frac{x}{84}$ &nbsp; (b)(ii) $177\\text{ km}$ &nbsp; (b)(iii) $3.90\\text{ h}$ &nbsp; (c)(i) $189\\text{ km}$ &nbsp; (c)(ii) $\\text{USD } 671$",
+    "msNotes": "FT in (b)(ii), (b)(iii), and (c) only applies if the function has a minimum in $0 < x < 215$."
+  },
+  {
+    "id": "2021-Nov-P2-TZ0-Q8",
+    "source": "2021 Nov P2 TZ0 · Q8",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 8,
+    "section": "B",
+    "marks": 13,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.7",
+    "subtopicName": "Sinusoidal Modelling",
+    "archetype": "Tidal Height Sinusoidal Model & Threshold Duration",
+    "difficulty": "Hard",
+    "pdfFile": "2021-Nov-P2-TZ0.pdf",
+    "pdfPage": 10,
+    "msFile": "2021-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2021-Nov-P2-TZ0_p10.png"
+    ],
+    "statementLatex": "The height of water, in metres, in Dungeness harbour is modelled by the function $H(t) = a\\sin(b(t - c)) + d$, where $t$ is the number of hours after midnight, and $a, b, c$, and $d$ are constants ($a > 0, b > 0, c > 0$). The first high tide occurs at 04:30 and the next high tide occurs $12$ hours later. Throughout the day, the height of the water fluctuates between $2.2\\text{ m}$ and $6.8\\text{ m}$ (correct to one decimal place).",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that $b = \\frac{\\pi}{6}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Find the value of $a$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Find the value of $d$."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "Find the smallest possible value of $c$."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "Find the height of the water at 12:00."
+      },
+      {
+        "label": "(f)",
+        "marks": 3,
+        "promptLatex": "Determine the number of hours, over a $24$-hour period, for which the tide is higher than $5$ metres."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use period = 12 hours to show b = pi/6",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Since consecutive high tides are $12$ hours apart, the period is $12$: $$b = \\frac{2\\pi}{12} = \\frac{\\pi}{6}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate amplitude a",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$a = \\frac{\\text{max} - \\text{min}}{2} = \\frac{6.8 - 2.2}{2} = 2.3\\text{ m}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Calculate principal axis d",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$d = \\frac{\\text{max} + \\text{min}}{2} = \\frac{6.8 + 2.2}{2} = 4.5\\text{ m}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Find smallest positive horizontal shift c",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "At $t = 4.5$ (04:30), $H(4.5) = 6.8$: $$6.8 = 2.3\\sin\\left(\\frac{\\pi}{6}(4.5 - c)\\right) + 4.5 \\implies \\sin\\left(\\frac{\\pi}{6}(4.5 - c)\\right) = 1$$ The first positive shift occurs when $\\frac{\\pi}{6}(4.5 - c) = \\frac{\\pi}{2} \\implies 4.5 - c = 3 \\implies c = 1.5$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Evaluate H(12)",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Substitute $t = 12$: $$H(12) = 2.3\\sin\\left(\\frac{\\pi}{6}(12 - 1.5)\\right) + 4.5 = 2.3\\sin\\left(\\frac{7\\pi}{4}\\right) + 4.5 = 2.87365\\dots \\approx 2.87\\text{ m}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Find duration where H(t) > 5 over 24 hours",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Solve $2.3\\sin\\left(\\frac{\\pi}{6}(t - 1.5)\\right) + 4.5 = 5$ on GDC: in the first $12$-hour cycle, $t_1 = 1.91852\\dots$ and $t_2 = 7.08147\\dots$ (and in the second cycle, $13.9185\\dots$ and $19.0814\\dots$). Over $24$ hours ($2$ full periods): $$\\text{Total time} = 2 \\times (7.08147\\dots - 1.91852\\dots) = 10.3258\\dots \\approx 10.3\\text{ hours}.$$",
+        "gdcTip": "Graph Y1 = 2.3sin((pi/6)(X - 1.5)) + 4.5 and Y2 = 5 on [0, 24] in Radian mode."
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown ($b = \\frac{\\pi}{6}$) &nbsp; (b) $a = 2.3$ &nbsp; (c) $d = 4.5$ &nbsp; (d) $c = 1.5$ &nbsp; (e) $2.87\\text{ m}$ &nbsp; (f) $10.3\\text{ hours}$",
+    "msNotes": "In (f), accept $10$ hours."
+  },
+  {
+    "id": "2021-Nov-P2-TZ0-Q9",
+    "source": "2021 Nov P2 TZ0 · Q9",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 9,
+    "section": "B",
+    "marks": 16,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.12",
+    "subtopicName": "Standardization & Unknown Parameters",
+    "archetype": "Normal Parameters, Conditional Proportions & Profit",
+    "difficulty": "Hard",
+    "pdfFile": "2021-Nov-P2-TZ0.pdf",
+    "pdfPage": 11,
+    "msFile": "2021-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2021-Nov-P2-TZ0_p11.png",
+      "assets/pages/2021-Nov-P2-TZ0_p12.png"
+    ],
+    "statementLatex": "The random variable $X$ follows a normal distribution with mean $\\mu$ and standard deviation $\\sigma$. Avocados grown on a farm have weights (in grams) modelled by $N(\\mu, \\sigma^2)$ and are categorized with probabilities: Small ($0.04$), Medium ($0.576$), Large ($0.288$), and Premium ($0.096$). The maximum weight of a small avocado is $106.2\\text{ g}$, and the minimum weight of a premium avocado is $182.6\\text{ g}$. A supermarket purchases all avocados weighing more than $106.2\\text{ g}$ for USD 200 and sells them in the same proportion at prices: Medium USD 1.10, Large USD 1.29, Premium USD 1.96 per avocado.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find $\\mathrm{P}(\\mu - 1.5\\sigma < X < \\mu + 1.5\\sigma)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 5,
+        "promptLatex": "Find the value of $\\mu$ and of $\\sigma$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Find the probability that an avocado chosen at random from the supermarket's purchase is categorized as medium."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Find the probability that an avocado chosen at random from the supermarket's purchase is categorized as large."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 1,
+        "promptLatex": "Find the probability that an avocado chosen at random from the supermarket's purchase is categorized as premium."
+      },
+      {
+        "label": "(d)",
+        "marks": 4,
+        "promptLatex": "According to this model, find the minimum number of avocados that must be sold so that the net profit for the supermarket is at least USD 438."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Standardize interval to z-scores",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Standardizing: $$\\mathrm{P}\\left(\\frac{(\\mu - 1.5\\sigma) - \\mu}{\\sigma} < Z < \\frac{(\\mu + 1.5\\sigma) - \\mu}{\\sigma}\\right) = \\mathrm{P}(-1.5 < Z < 1.5) = 0.866385\\dots \\approx 0.866.$$",
+        "gdcTip": "Use normalcdf(-1.5, 1.5, 0, 1)."
+      },
+      {
+        "part": "(b)",
+        "title": "Use inverse normal to set up simultaneous equations for mu and sigma",
+        "marks": [
+          "A1",
+          "A1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Using inverse normal on $Z \\sim \\mathrm{N}(0, 1)$: $$\\mathrm{P}(X < 106.2) = 0.04 \\implies z_1 = -1.75068\\dots$$ $$\\mathrm{P}(X < 182.6) = 1 - 0.096 = 0.904 \\implies z_2 = 1.30468\\dots$$ Forming two equations: $$\\frac{106.2 - \\mu}{\\sigma} = -1.75068\\dots, \\qquad \\frac{182.6 - \\mu}{\\sigma} = 1.30468\\dots$$ Subtracting: $(1.30468\\dots + 1.75068\\dots)\\sigma = 182.6 - 106.2 = 76.4 \\implies \\sigma = 25.0051\\dots \\approx 25.0$, and $\\mu = 149.976\\dots \\approx 150$.",
+        "gdcTip": "Use invNorm(0.04, 0, 1) and invNorm(0.904, 0, 1)."
+      },
+      {
+        "part": "(c)(i)-(iii)",
+        "title": "Rescale probabilities to the non-small sample space (96%)",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Since Small avocados ($0.04$) are excluded, the new sample space has probability $1 - 0.04 = 0.96$: $$(i)\\;\\mathrm{P}(\\text{Medium} \\mid \\text{not Small}) = \\frac{0.576}{0.96} = 0.6$$ $$(ii)\\;\\mathrm{P}(\\text{Large} \\mid \\text{not Small}) = \\frac{0.288}{0.96} = 0.3$$ $$(iii)\\;\\mathrm{P}(\\text{Premium} \\mid \\text{not Small}) = \\frac{0.096}{0.96} = 0.1.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Form profit inequality and solve for integer n",
+        "marks": [
+          "M1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Expected revenue per avocado sold is: $$1.10(0.6) + 1.29(0.3) + 1.96(0.1) = 0.66 + 0.387 + 0.196 = \\text{USD } 1.243$$ For $n$ avocados sold, net profit must be at least USD 438: $$1.243n - 200 \\ge 438 \\implies 1.243n \\ge 638 \\implies n \\ge \\frac{638}{1.243} = 513.274\\dots$$ Since $n$ must be an integer, $n = 514$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.866$ &nbsp; (b) $\\mu = 150, \\; \\sigma = 25.0$ &nbsp; (c)(i) $0.6$ &nbsp; (c)(ii) $0.3$ &nbsp; (c)(iii) $0.1$ &nbsp; (d) $n = 514$",
+    "msNotes": "In (a), no marks are awarded for using values from part (b). In (d), FT from (c) only applies if the three probabilities sum to 1."
+  },
+  {
+    "id": "2022-Nov-P1-TZ0-Q1",
+    "source": "2022 Nov P1 TZ0 · Q1",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 1,
+    "section": "A",
+    "marks": 7,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.1",
+    "subtopicName": "Straight Lines",
+    "archetype": "Parallel/Perpendicular Lines & Function Composition",
+    "difficulty": "Easy",
+    "pdfFile": "2022-Nov-P1-TZ0.pdf",
+    "pdfPage": 3,
+    "msFile": "2022-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2022-Nov-P1-TZ0_p3.png"
+    ],
+    "statementLatex": "Let $f(x) = -2x + 3$, for $x \\in \\mathbb{R}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "The graph of a linear function $g$ is parallel to the graph of $f$ and passes through the origin. Find an expression for $g(x)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "The graph of a linear function $h$ is perpendicular to the graph of $f$ and passes through the point $(-1, 2)$. Find an expression for $h(x)$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Find $(g \\circ h)(0)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use parallel gradient and origin y-intercept",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Since $g$ is parallel to $f$, its gradient is $-2$. Passing through $(0, 0)$ gives $g(x) = -2x$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Use perpendicular gradient and point (-1, 2)",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The perpendicular gradient is $m = -\\frac{1}{-2} = \\frac{1}{2}$. Substituting $(-1, 2)$: $$y - 2 = \\frac{1}{2}(x + 1) \\implies h(x) = \\frac{1}{2}x + \\frac{5}{2}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Evaluate g(h(0))",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "First evaluate $h(0) = \\frac{5}{2}$. Then: $$(g \\circ h)(0) = g\\left(\\frac{5}{2}\\right) = -2\\left(\\frac{5}{2}\\right) = -5.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $g(x) = -2x$ &nbsp; (b) $h(x) = \\frac{1}{2}x + \\frac{5}{2}$ &nbsp; (c) $-5$",
+    "msNotes": "In (a), do not accept $-2x + 3$."
+  },
+  {
+    "id": "2022-Nov-P1-TZ0-Q2",
+    "source": "2022 Nov P1 TZ0 · Q2",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 2,
+    "section": "A",
+    "marks": 4,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.6",
+    "subtopicName": "Chain, Product & Quotient Rules",
+    "archetype": "Chain Rule with Exponential Function",
+    "difficulty": "Easy",
+    "pdfFile": "2022-Nov-P1-TZ0.pdf",
+    "pdfPage": 4,
+    "msFile": "2022-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The function $g$ is defined by $g(x) = e^{x^2 + 1}$, where $x \\in \\mathbb{R}$.",
+    "parts": [
+      {
+        "label": "",
+        "marks": 4,
+        "promptLatex": "Find $g'(-1)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "",
+        "title": "Differentiate using the chain rule",
+        "marks": [
+          "A2"
+        ],
+        "contentLatex": "Applying the chain rule with $u = x^2 + 1$: $$g'(x) = 2x e^{x^2 + 1}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Substitute x = -1",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Substitute $x = -1$: $$g'(-1) = 2(-1)e^{(-1)^2 + 1} = -2e^2.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$-2e^2$",
+    "msNotes": "A0M0A0 if the derivative is incorrectly written as $g'(x) = e^{x^2 + 1}$."
+  },
+  {
+    "id": "2022-Nov-P1-TZ0-Q3",
+    "source": "2022 Nov P1 TZ0 · Q3",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 3,
+    "section": "A",
+    "marks": 7,
+    "calculator": false,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.1",
+    "subtopicName": "3D Geometry & Solids",
+    "archetype": "3D Midpoint, Distance & Volume of Cone",
+    "difficulty": "Easy",
+    "pdfFile": "2022-Nov-P1-TZ0.pdf",
+    "pdfPage": 5,
+    "msFile": "2022-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2022-Nov-P1-TZ0_p5.png"
+    ],
+    "statementLatex": "Consider a circle with a diameter $AB$, where $A$ has coordinates $(1, 4, 0)$ and $B$ has coordinates $(-3, 2, -4)$. The circle forms the base of a right cone whose vertex $V$ has coordinates $(-1, -1, 0)$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Find the coordinates of the centre of the circle."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Find the radius of the circle."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Find the exact volume of the cone."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Find midpoint of diameter AB",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The centre $M$ is the midpoint of $AB$: $$M = \\left(\\frac{1 + (-3)}{2}, \\frac{4 + 2}{2}, \\frac{0 + (-4)}{2}\\right) = (-1, 3, -2).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Calculate radius as distance from centre to A",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Using $M(-1, 3, -2)$ and $A(1, 4, 0)$: $$r = \\sqrt{(1 - (-1))^2 + (4 - 3)^2 + (0 - (-2))^2} = \\sqrt{2^2 + 1^2 + 2^2} = \\sqrt{9} = 3.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find perpendicular height MV and compute cone volume",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "The perpendicular height $h$ is the distance between the centre $(-1, 3, -2)$ and the vertex $V(-1, -1, 0)$: $$h = \\sqrt{(-1 - (-1))^2 + (-1 - 3)^2 + (0 - (-2))^2} = \\sqrt{0^2 + (-4)^2 + 2^2} = \\sqrt{20} = 2\\sqrt{5}$$ Using $V = \\frac{1}{3}\\pi r^2 h$: $$V = \\frac{1}{3}\\pi(3^2)(2\\sqrt{5}) = 6\\pi\\sqrt{5} \\; (\\text{or } 3\\pi\\sqrt{20}).$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $(-1, 3, -2)$ &nbsp; (a)(ii) $3$ &nbsp; (b) $6\\pi\\sqrt{5}$",
+    "msNotes": ""
+  },
+  {
+    "id": "2022-Nov-P1-TZ0-Q4",
+    "source": "2022 Nov P1 TZ0 · Q4",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 4,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.6",
+    "subtopicName": "Simple Deductive Proof",
+    "archetype": "Algebraic Identity Proof & Right Triangle Area",
+    "difficulty": "Medium",
+    "pdfFile": "2022-Nov-P1-TZ0.pdf",
+    "pdfPage": 6,
+    "msFile": "2022-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Let $a$ be a constant, where $a > 1$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that $a^2 + \\left(\\frac{a^2 - 1}{2}\\right)^2 = \\left(\\frac{a^2 + 1}{2}\\right)^2$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Consider a right-angled triangle with sides of length $a$, $\\left(\\frac{a^2 - 1}{2}\\right)$ and $\\left(\\frac{a^2 + 1}{2}\\right)$. Find an expression for the area of the triangle in terms of $a$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Expand the LHS and factor into the RHS square",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Working solely with the LHS: $$\\text{LHS} = a^2 + \\frac{a^4 - 2a^2 + 1}{4} = \\frac{4a^2 + a^4 - 2a^2 + 1}{4} = \\frac{a^4 + 2a^2 + 1}{4} = \\frac{(a^2 + 1)^2}{4} = \\left(\\frac{a^2 + 1}{2}\\right)^2 = \\text{RHS}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Identify perpendicular legs and compute triangle area",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "From part (a), $\\frac{a^2 + 1}{2}$ is the hypotenuse, so the perpendicular sides have lengths $a$ and $\\frac{a^2 - 1}{2}$: $$\\text{Area} = \\frac{1}{2} \\cdot a \\cdot \\left(\\frac{a^2 - 1}{2}\\right) = \\frac{a(a^2 - 1)}{4} = \\frac{a^3 - a}{4}.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown &nbsp; (b) $\\frac{a(a^2 - 1)}{4}$ (or $\\frac{a^3 - a}{4}$)",
+    "msNotes": "In (a), maximum M1A0A0 if both sides of the identity are manipulated simultaneously."
+  },
+  {
+    "id": "2022-Nov-P1-TZ0-Q5",
+    "source": "2022 Nov P1 TZ0 · Q5",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 5,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.10",
+    "subtopicName": "Indefinite Integration & Substitution",
+    "archetype": "Integration by Substitution to Logarithm",
+    "difficulty": "Easy",
+    "pdfFile": "2022-Nov-P1-TZ0.pdf",
+    "pdfPage": 7,
+    "msFile": "2022-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2022-Nov-P1-TZ0_p7.png"
+    ],
+    "statementLatex": "The derivative of the function $f$ is given by $f'(x) = \\frac{6x}{x^2 + 1}$. The graph of $y = f(x)$ passes through the point $(1, 5)$.",
+    "parts": [
+      {
+        "label": "",
+        "marks": 5,
+        "promptLatex": "Find an expression for $f(x)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "",
+        "title": "Integrate f'(x) using substitution u = x^2 + 1",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Let $u = x^2 + 1$, so $\\frac{\\mathrm{d}u}{\\mathrm{d}x} = 2x \\implies 6x\\,\\mathrm{d}x = 3\\,\\mathrm{d}u$: $$f(x) = \\int \\frac{6x}{x^2 + 1}\\,\\mathrm{d}x = \\int \\frac{3}{u}\\,\\mathrm{d}u = 3\\ln(x^2 + 1) + c.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Use point (1, 5) to find c",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Substitute $x = 1, f(1) = 5$: $$5 = 3\\ln(1^2 + 1) + c = 3\\ln 2 + c \\implies c = 5 - 3\\ln 2$$ Thus: $$f(x) = 3\\ln(x^2 + 1) + 5 - 3\\ln 2 = 3\\ln\\left(\\frac{x^2 + 1}{2}\\right) + 5.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$f(x) = 3\\ln(x^2 + 1) + 5 - 3\\ln 2$ (or $3\\ln\\left(\\frac{x^2 + 1}{2}\\right) + 5$)",
+    "msNotes": "Modulus signs in $\\ln|x^2 + 1|$ are also accepted."
+  },
+  {
+    "id": "2022-Nov-P1-TZ0-Q6",
+    "source": "2022 Nov P1 TZ0 · Q6",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 6,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.6",
+    "subtopicName": "Venn & Tree Diagrams",
+    "archetype": "Intersection Bounds & Independence",
+    "difficulty": "Medium",
+    "pdfFile": "2022-Nov-P1-TZ0.pdf",
+    "pdfPage": 8,
+    "msFile": "2022-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Events $A$ and $B$ are such that $\\mathrm{P}(A) = 0.3$ and $\\mathrm{P}(B) = 0.8$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Determine the value of $\\mathrm{P}(A \\cap B)$ in the case where the events $A$ and $B$ are independent."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Determine the minimum possible value of $\\mathrm{P}(A \\cap B)$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Determine the maximum possible value of $\\mathrm{P}(A \\cap B)$, justifying your answer."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Multiply probabilities for independent events",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "If $A$ and $B$ are independent: $$\\mathrm{P}(A \\cap B) = \\mathrm{P}(A)\\mathrm{P}(B) = 0.3 \\times 0.8 = 0.24.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Use union upper bound P(A U B) <= 1",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "By the addition rule, $\\mathrm{P}(A \\cup B) = \\mathrm{P}(A) + \\mathrm{P}(B) - \\mathrm{P}(A \\cap B) = 1.1 - \\mathrm{P}(A \\cap B)$. Since $\\mathrm{P}(A \\cup B) \\le 1$: $$1.1 - \\mathrm{P}(A \\cap B) \\le 1 \\implies \\mathrm{P}(A \\cap B) \\ge 0.1$$ Thus the minimum possible value is $0.1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Maximize intersection when A is a subset of B",
+        "marks": [
+          "R1",
+          "A1"
+        ],
+        "contentLatex": "Since $A \\cap B \\subseteq A$, $\\mathrm{P}(A \\cap B) \\le \\mathrm{P}(A) = 0.3$. The maximum occurs when $A$ is a subset of $B$ ($A \\subseteq B$), giving $\\mathrm{P}(A \\cap B) = \\mathrm{P}(A) = 0.3$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.24$ &nbsp; (b) $0.1$ &nbsp; (c) $0.3$",
+    "msNotes": "In (c), R0A1 cannot be awarded without justification."
+  },
+  {
+    "id": "2022-Nov-P1-TZ0-Q7",
+    "source": "2022 Nov P1 TZ0 · Q7",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 7,
+    "section": "B",
+    "marks": 16,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.7",
+    "subtopicName": "Quadratic Equations, Inequalities & Discriminant",
+    "archetype": "Vertex Form, Quadratic Range & Discriminant Proof",
+    "difficulty": "Hard",
+    "pdfFile": "2022-Nov-P1-TZ0.pdf",
+    "pdfPage": 9,
+    "msFile": "2022-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2022-Nov-P1-TZ0_p9.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "The graph of a quadratic function $f$ has its vertex at the point $(3, 2)$ and it intersects the $x$-axis at $x = 5$. Find $f$ in the form $f(x) = a(x - h)^2 + k$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 4,
+        "promptLatex": "The quadratic function $g$ is defined by $g(x) = px^2 + (t - 1)x - p$ where $x \\in \\mathbb{R}$ and $p, t \\in \\mathbb{R}$, $p \\neq 0$. In the case where $g(-3) = g(1) = 4$, find the value of $p$ and the value of $t$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "Find the range of $g$."
+      },
+      {
+        "label": "(c)",
+        "marks": 6,
+        "promptLatex": "The linear function $j$ is defined by $j(x) = -x + 3p$ where $x \\in \\mathbb{R}$ and $p \\in \\mathbb{R}$, $p \\neq 0$. Show that the graphs of $j(x) = -x + 3p$ and $g(x) = px^2 + (t - 1)x - p$ have two distinct points of intersection for every possible value of $p$ and $t$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Substitute vertex (3, 2) and point (5, 0)",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Using vertex $(h, k) = (3, 2)$: $f(x) = a(x - 3)^2 + 2$. Substituting $(5, 0)$: $$0 = a(5 - 3)^2 + 2 \\implies 4a = -2 \\implies a = -\\frac{1}{2}$$ Therefore, $f(x) = -\\frac{1}{2}(x - 3)^2 + 2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Set up simultaneous equations from g(-3) = 4 and g(1) = 4",
+        "marks": [
+          "A1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "From $g(1) = 4$: $$p(1)^2 + (t - 1)(1) - p = 4 \\implies t - 1 = 4 \\implies t = 5$$ From $g(-3) = 4$: $$9p - 3(t - 1) - p = 4 \\implies 8p - 3(4) = 4 \\implies 8p = 16 \\implies p = 2.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Find the vertex of g(x) = 2x^2 + 4x - 2 and state range",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "With $p = 2, t = 5$, we have $g(x) = 2x^2 + 4x - 2 = 2(x + 1)^2 - 4$. Since $g(-3) = g(1)$, the axis of symmetry is $x = \\frac{-3 + 1}{2} = -1$, and the minimum value is $g(-1) = 2(-1)^2 + 4(-1) - 2 = -4$. Because $p = 2 > 0$, the parabola opens upwards, so the range is $[-4, \\infty)$ (or $y \\ge -4$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Equate g(x) = j(x) and show discriminant > 0",
+        "marks": [
+          "M1",
+          "A1",
+          "M1",
+          "A1",
+          "R1",
+          "R1"
+        ],
+        "contentLatex": "Equate $g(x) = j(x)$: $$px^2 + (t - 1)x - p = -x + 3p \\implies px^2 + tx - 4p = 0$$ Compute the discriminant $\\Delta$: $$\\Delta = t^2 - 4(p)(-4p) = t^2 + 16p^2$$ Since $t^2 \\ge 0$ for all $t \\in \\mathbb{R}$ and $p^2 > 0$ (given $p \\neq 0$), we have $\\Delta = t^2 + 16p^2 > 0$. Therefore, there are always two distinct points of intersection.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $f(x) = -\\frac{1}{2}(x - 3)^2 + 2$ &nbsp; (b)(i) $p = 2, \\; t = 5$ &nbsp; (b)(ii) $[-4, \\infty)$ &nbsp; (c) Shown ($\\Delta = t^2 + 16p^2 > 0$)",
+    "msNotes": "In (c), both $\\Delta > 0$ and the explicit justification ($t^2 \\ge 0$ and $p \\neq 0 \\implies p^2 > 0$) are required for the two R marks."
+  },
+  {
+    "id": "2022-Nov-P1-TZ0-Q8",
+    "source": "2022 Nov P1 TZ0 · Q8",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 8,
+    "section": "B",
+    "marks": 15,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.7",
+    "subtopicName": "Laws of Exponents & Logarithms",
+    "archetype": "Evaluating Logarithms & Change-of-Base Laws",
+    "difficulty": "Hard",
+    "pdfFile": "2022-Nov-P1-TZ0.pdf",
+    "pdfPage": 9,
+    "msFile": "2022-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Calculate the value of $\\log_2 \\frac{1}{16}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the value of $\\log_9 3$."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 3,
+        "promptLatex": "Calculate the value of $\\log_{\\sqrt{3}} 81$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 4,
+        "promptLatex": "It is given that $\\log_{ab} a = 3$, where $a, b \\in \\mathbb{R}^+$, $ab \\neq 1$. Show that $\\log_{ab} b = -2$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 4,
+        "promptLatex": "Hence find the value of $\\log_{ab} \\frac{\\sqrt[3]{a}}{\\sqrt{b}}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Express 1/16 as a power of 2",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$\\log_2 \\frac{1}{16} = \\log_2\\left(2^{-4}\\right) = -4.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Express 3 as a power of 9",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Since $9^{1/2} = 3$: $$\\log_9 3 = \\frac{1}{2}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Equate (sqrt(3))^x = 81 in powers of 3",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Let $\\log_{\\sqrt{3}} 81 = x$, so $(\\sqrt{3})^x = 81$: $$3^{x/2} = 3^4 \\implies \\frac{x}{2} = 4 \\implies x = 8.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Use log_{ab}(ab) = 1",
+        "marks": [
+          "A2",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Using $\\log_{ab}(ab) = 1$ and the product law of logarithms: $$\\log_{ab} a + \\log_{ab} b = 1$$ Substituting $\\log_{ab} a = 3$: $$3 + \\log_{ab} b = 1 \\implies \\log_{ab} b = -2.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Apply quotient and power laws of logarithms",
+        "marks": [
+          "A1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$\\log_{ab}\\left(\\frac{\\sqrt[3]{a}}{\\sqrt{b}}\\right) = \\log_{ab}\\left(a^{1/3}\\right) - \\log_{ab}\\left(b^{1/2}\\right) = \\frac{1}{3}\\log_{ab} a - \\frac{1}{2}\\log_{ab} b$$ Substituting $\\log_{ab} a = 3$ and $\\log_{ab} b = -2$: $$= \\frac{1}{3}(3) - \\frac{1}{2}(-2) = 1 + 1 = 2.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $-4$ &nbsp; (a)(ii) $\\frac{1}{2}$ &nbsp; (a)(iii) $8$ &nbsp; (b)(i) Shown ($\\log_{ab} b = -2$) &nbsp; (b)(ii) $2$",
+    "msNotes": "In (b)(i), alternative methods such as $(ab)^3 = a \\implies a^2 b^3 = 1 \\implies b = (ab)^{-2}$ or base-$a$ conversion also earn full marks."
+  },
+  {
+    "id": "2022-Nov-P1-TZ0-Q9",
+    "source": "2022 Nov P1 TZ0 · Q9",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 9,
+    "section": "B",
+    "marks": 15,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.8",
+    "subtopicName": "Extrema, Optimization & Inflection",
+    "archetype": "Trig Extrema, Stationary Points & Curve Sketch",
+    "difficulty": "Hard",
+    "pdfFile": "2022-Nov-P1-TZ0.pdf",
+    "pdfPage": 10,
+    "msFile": "2022-Nov-P1-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2022-Nov-P1-TZ0_p10.png",
+      "assets/pages/2022-Nov-P1-TZ0_p11.png"
+    ],
+    "statementLatex": "The function $f$ is defined by $f(x) = \\cos^2 x - 3\\sin^2 x$, $0 \\le x \\le \\pi$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 5,
+        "promptLatex": "Find the roots of the equation $f(x) = 0$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Find $f'(x)$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 5,
+        "promptLatex": "Hence find the coordinates of the points on the graph of $y = f(x)$ where $f'(x) = 0$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Sketch the graph of $y = f(x)$, clearly showing the coordinates of any points where $f'(x) = 0$ and any points where the graph meets the coordinate axes."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Solve cos^2(x) - 3sin^2(x) = 0 on [0, pi]",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Set $\\cos^2 x - 3\\sin^2 x = 0$: $$\\tan^2 x = \\frac{1}{3} \\implies \\tan x = \\pm \\frac{1}{\\sqrt{3}}$$ For $0 \\le x \\le \\pi$: $$x = \\frac{\\pi}{6}, \\; \\frac{5\\pi}{6}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Differentiate using the chain rule",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$f'(x) = 2\\cos x(-\\sin x) - 6\\sin x(\\cos x) = -8\\sin x\\cos x = -4\\sin 2x.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Solve f'(x) = 0 and find corresponding y-coordinates",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Set $-4\\sin 2x = 0$ for $0 \\le x \\le \\pi$ ($0 \\le 2x \\le 2\\pi$): $$2x = 0, \\pi, 2\\pi \\implies x = 0, \\; \\frac{\\pi}{2}, \\; \\pi$$ Evaluate $f(x)$ at each point: $$f(0) = 1 - 0 = 1, \\quad f\\left(\\frac{\\pi}{2}\\right) = 0 - 3(1) = -3, \\quad f(\\pi) = 1 - 0 = 1$$ The coordinates are $(0, 1)$, $\\left(\\frac{\\pi}{2}, -3\\right)$, and $(\\pi, 1)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Sketch curve with stationary points, intercepts, and concavity",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Sketch a smooth cosine-like wave on $0 \\le x \\le \\pi$ starting with horizontal tangent (concave down) at $(0, 1)$, crossing the $x$-axis at $\\left(\\frac{\\pi}{6}, 0\\right)$, reaching a smooth minimum at $\\left(\\frac{\\pi}{2}, -3\\right)$, crossing the $x$-axis at $\\left(\\frac{5\\pi}{6}, 0\\right)$, and ending with horizontal tangent (concave down) at $(\\pi, 1)$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $x = \\frac{\\pi}{6}, \\; \\frac{5\\pi}{6}$ &nbsp; (b)(i) $f'(x) = -4\\sin 2x$ (or $-8\\sin x\\cos x$) &nbsp; (b)(ii) $(0, 1), \\; \\left(\\frac{\\pi}{2}, -3\\right), \\; (\\pi, 1)$ &nbsp; (c) Smooth wave from $(0, 1)$ down to $\\left(\\frac{\\pi}{2}, -3\\right)$ and back to $(\\pi, 1)$",
+    "msNotes": "In (a), omit $\\pm$ loses solutions; degree answers lose the final A1. In (c), no FT is awarded from incorrect values in earlier parts."
+  },
+  {
+    "id": "2022-Nov-P2-TZ0-Q1",
+    "source": "2022 Nov P2 TZ0 · Q1",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 1,
+    "section": "A",
+    "marks": 5,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.4",
+    "subtopicName": "Correlation & Regression (y on x)",
+    "archetype": "Linear Regression & Pearson's r",
+    "difficulty": "Easy",
+    "pdfFile": "2022-Nov-P2-TZ0.pdf",
+    "pdfPage": 3,
+    "msFile": "2022-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2022-Nov-P2-TZ0_p3.png"
+    ],
+    "statementLatex": "The table shows the Mathematics test scores ($x$) and the Science test scores ($y$) for eight students: $(x, y) = (64, 67), (68, 72), (72, 77), (75, 76), (80, 84), (82, 83), (85, 89), (86, 91)$. The regression line of $y$ on $x$ is $y = ax + b$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the value of $a$ and the value of $b$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Write down the value of the Pearson's product-moment correlation coefficient, $r$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Use the equation of your regression line to predict the Science test score for a student who has a score of $78$ on the Mathematics test. Express your answer to the nearest integer."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compute regression coefficients on GDC",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "From GDC linear regression: $$a = 1.01206\\dots \\approx 1.01, \\qquad b = 2.45230\\dots \\approx 2.45.$$",
+        "gdcTip": "STAT -> Edit (L1 = x, L2 = y) -> CALC -> 4:LinReg(ax+b)."
+      },
+      {
+        "part": "(b)",
+        "title": "Record Pearson's r",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "From GDC output: $r = 0.981464\\dots \\approx 0.981$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Predict Science score for x = 78 and round to nearest integer",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Substitute $x = 78$ into the regression equation: $$y = 1.01206\\dots(78) + 2.45230\\dots = 81.3930\\dots \\quad (81.23 \\text{ using 3 sf})$$ To the nearest integer, the predicted Science score is $81$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $a = 1.01, \\; b = 2.45$ &nbsp; (b) $r = 0.981$ &nbsp; (c) $81$",
+    "msNotes": "Check data entry carefully: entering a wrong score yields $a = 1.02, b = 2.10, r = 0.981$, which scores A0."
+  },
+  {
+    "id": "2022-Nov-P2-TZ0-Q2",
+    "source": "2022 Nov P2 TZ0 · Q2",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 2,
+    "section": "A",
+    "marks": 6,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.2",
+    "subtopicName": "Sine Rule, Cosine Rule & Area",
+    "archetype": "Sine Rule & Cosine Rule Triangle Solution",
+    "difficulty": "Easy",
+    "pdfFile": "2022-Nov-P2-TZ0.pdf",
+    "pdfPage": 4,
+    "msFile": "2022-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2022-Nov-P2-TZ0_p4.png"
+    ],
+    "statementLatex": "The diagram shows triangle $ABC$, with $AC = 24$, $BC = 17$, and $\\widehat{ABC} = 113^\\circ$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find $\\widehat{BAC}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Find $AB$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Apply the sine rule to find angle BAC",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Using the sine rule: $$\\frac{\\sin\\widehat{BAC}}{17} = \\frac{\\sin 113^\\circ}{24} \\implies \\sin\\widehat{BAC} = \\frac{17\\sin 113^\\circ}{24} = 0.652024\\dots$$ Since $\\widehat{ABC} = 113^\\circ$ is obtuse, $\\widehat{BAC}$ must be acute: $$\\widehat{BAC} = 40.6943\\dots^\\circ \\approx 40.7^\\circ.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find angle BCA and apply sine or cosine rule for AB",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Find $\\widehat{BCA} = 180^\\circ - 113^\\circ - 40.6943\\dots^\\circ = 26.3056\\dots^\\circ$. By the sine rule: $$\\frac{AB}{\\sin 26.3056\\dots^\\circ} = \\frac{24}{\\sin 113^\\circ} \\implies AB = \\frac{24\\sin 26.3056\\dots^\\circ}{\\sin 113^\\circ} = 11.5543\\dots \\approx 11.6.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\widehat{BAC} = 40.7^\\circ$ &nbsp; (b) $AB = 11.6$",
+    "msNotes": "In (b), using the cosine rule ($24^2 = AB^2 + 17^2 - 2(17)(AB)\\cos 113^\\circ$) also yields $AB = 11.6$."
+  },
+  {
+    "id": "2022-Nov-P2-TZ0-Q3",
+    "source": "2022 Nov P2 TZ0 · Q3",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 3,
+    "section": "A",
+    "marks": 6,
+    "calculator": true,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.11",
+    "subtopicName": "Areas Under & Between Curves",
+    "archetype": "GDC Extrema, Roots & Enclosed Area",
+    "difficulty": "Medium",
+    "pdfFile": "2022-Nov-P2-TZ0.pdf",
+    "pdfPage": 5,
+    "msFile": "2022-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2022-Nov-P2-TZ0_p5.png"
+    ],
+    "statementLatex": "The function $f$ is defined as $f(x) = \\ln(x e^x + 1) - x^4$, for $0 \\le x \\le 2$. The graph of $f$ has a local maximum at point $A$, and intersects the $x$-axis at the origin and at point $B$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the coordinates of $A$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Find the $x$-coordinate of $B$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Find the total area enclosed by the graph of $f$, the $x$-axis and the line $x = 2$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Locate local maximum A on GDC",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Graphing $f(x) = \\ln(x e^x + 1) - x^4$ on $[0, 2]$ and finding the local maximum gives: $$A = (0.708519\\dots, \\; 0.639580\\dots) \\approx (0.709, 0.640).$$",
+        "gdcTip": "Graph Y1 = ln(X*e^X + 1) - X^4 on [0, 2] and use CALC -> 4:maximum."
+      },
+      {
+        "part": "(b)",
+        "title": "Find positive root B on GDC",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Using the zero finder on the positive $x$-intercept gives $x = 1.09885\\dots \\approx 1.10$ (point $(1.10, 0)$).",
+        "gdcTip": "Use CALC -> 2:zero near X = 1.1."
+      },
+      {
+        "part": "(c)",
+        "title": "Integrate |f(x)| from 0 to 2",
+        "marks": [
+          "A1",
+          "A2"
+        ],
+        "contentLatex": "Since $f(x) \\ge 0$ on $[0, 1.09885\\dots]$ and $f(x) \\le 0$ on $[1.09885\\dots, 2]$: $$\\text{Area} = \\int_0^2 |f(x)|\\,\\mathrm{d}x = \\int_0^{1.09885\\dots} f(x)\\,\\mathrm{d}x - \\int_{1.09885\\dots}^2 f(x)\\,\\mathrm{d}x = 0.435901\\dots + 4.17527\\dots = 4.61117\\dots \\approx 4.61.$$",
+        "gdcTip": "Evaluate fnInt(abs(Y1), X, 0, 2)."
+      }
+    ],
+    "finalAnswerLatex": "(a) $(0.709, 0.640)$ &nbsp; (b) $x = 1.10$ &nbsp; (c) $4.61$",
+    "msNotes": "In (b), accept $(1.10, 0)$."
+  },
+  {
+    "id": "2022-Nov-P2-TZ0-Q4",
+    "source": "2022 Nov P2 TZ0 · Q4",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 4,
+    "section": "A",
+    "marks": 5,
+    "calculator": true,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.3",
+    "subtopicName": "Geometric Sequences & Series",
+    "archetype": "Geometric Sequence & Sum Threshold",
+    "difficulty": "Easy",
+    "pdfFile": "2022-Nov-P2-TZ0.pdf",
+    "pdfPage": 6,
+    "msFile": "2022-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A geometric sequence has a first term of $50$ and a fourth term of $86.4$. The sum of the first $n$ terms of the sequence is $S_n$.",
+    "parts": [
+      {
+        "label": "",
+        "marks": 5,
+        "promptLatex": "Find the smallest value of $n$ such that $S_n > 33\\,500$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "",
+        "title": "Find the common ratio r",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Using $u_4 = u_1 r^3$: $$86.4 = 50r^3 \\implies r^3 = \\frac{86.4}{50} = 1.728 \\implies r = 1.2.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Set up and solve S_n > 33500",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Substitute $u_1 = 50$ and $r = 1.2$ into $S_n$: $$\\frac{50(1.2^n - 1)}{1.2 - 1} > 33\\,500 \\implies 250(1.2^n - 1) > 33\\,500 \\implies 1.2^n > 135$$ Solving gives $n > \\frac{\\ln 135}{\\ln 1.2} = 26.9045\\dots$ (with $S_{26} = 28\\,368.8$ and $S_{27} = 34\\,092.6$). Thus the smallest integer value is $n = 27$.",
+        "gdcTip": "Solve via logs or inspect TABLE of Y1 = 250(1.2^X - 1)."
+      }
+    ],
+    "finalAnswerLatex": "$n = 27$",
+    "msNotes": "Accept $n \\ge 27$."
+  },
+  {
+    "id": "2022-Nov-P2-TZ0-Q5",
+    "source": "2022 Nov P2 TZ0 · Q5",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 5,
+    "section": "A",
+    "marks": 7,
+    "calculator": true,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.9",
+    "subtopicName": "Exponential & Logarithmic Functions",
+    "archetype": "Exponential Decay Population Model",
+    "difficulty": "Medium",
+    "pdfFile": "2022-Nov-P2-TZ0.pdf",
+    "pdfPage": 7,
+    "msFile": "2022-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The population of a town $t$ years after 1 January 2014 can be modelled by the function $P(t) = 15\\,000 e^{kt}$, where $k < 0$ and $t \\ge 0$. It is known that between 1 January 2014 and 1 January 2022 the population decreased by $11\\%$.",
+    "parts": [
+      {
+        "label": "",
+        "marks": 7,
+        "promptLatex": "Use this model to estimate the population of this town on 1 January 2041."
+      }
+    ],
+    "steps": [
+      {
+        "part": "",
+        "title": "Determine population and time at 1 January 2022",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "At $t = 0$ (1 Jan 2014), $P(0) = 15\\,000$. After an $11\\%$ decrease at $t = 2022 - 2014 = 8$: $$P(8) = 15\\,000 \\times 0.89 = 13\\,350.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Solve for decay constant k",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Substitute $t = 8$ and $P(8) = 13\\,350$: $$15\\,000 e^{8k} = 15\\,000 \\times 0.89 \\implies e^{8k} = 0.89 \\implies k = \\frac{\\ln 0.89}{8} = -0.014566\\dots$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Estimate population on 1 January 2041 (t = 27)",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "On 1 January 2041, $t = 2041 - 2014 = 27$: $$P(27) = 15\\,000 e^{27 \\times \\frac{\\ln 0.89}{8}} = 10\\,122.3\\dots \\approx 10\\,100 \\text{ (or } 10\\,122\\text{)}.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$10\\,100$ (or $10\\,122$)",
+    "msNotes": ""
+  },
+  {
+    "id": "2022-Nov-P2-TZ0-Q6",
+    "source": "2022 Nov P2 TZ0 · Q6",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 6,
+    "section": "A",
+    "marks": 6,
+    "calculator": true,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.9",
+    "subtopicName": "Binomial Theorem",
+    "archetype": "Binomial Expansion Coefficient Equation",
+    "difficulty": "Medium",
+    "pdfFile": "2022-Nov-P2-TZ0.pdf",
+    "pdfPage": 8,
+    "msFile": "2022-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the expansion of $\\frac{(ax + 1)^9}{21x^2}$, where $a \\neq 0$. The coefficient of the term in $x^4$ is $\\frac{8}{7}a^5$.",
+    "parts": [
+      {
+        "label": "",
+        "marks": 6,
+        "promptLatex": "Find the value of $a$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "",
+        "title": "Identify the x^6 term in (ax + 1)^9",
+        "marks": [
+          "M1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Dividing by $x^2$ reduces the degree by $2$, so the $x^4$ term in $\\frac{(ax + 1)^9}{21x^2}$ comes from the $x^6$ term in $(ax + 1)^9$: $$\\binom{9}{6}(ax)^6(1)^3 = 84 a^6 x^6.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Divide by 21x^2, equate coefficient to (8/7)a^5, and solve for a",
+        "marks": [
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Dividing by $21x^2$ gives the $x^4$ term: $$\\frac{84 a^6 x^6}{21 x^2} = 4 a^6 x^4$$ Equating the coefficient to $\\frac{8}{7}a^5$ (with $a \\neq 0$): $$4a^6 = \\frac{8}{7}a^5 \\implies a = \\frac{8}{28} = \\frac{2}{7} \\approx 0.286.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$a = \\frac{2}{7}$ (or $0.286$)",
+    "msNotes": "Award A0 for the final mark if $a = 0$ is also given alongside $a = \\frac{2}{7}$."
+  },
+  {
+    "id": "2022-Nov-P2-TZ0-Q7",
+    "source": "2022 Nov P2 TZ0 · Q7",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 7,
+    "section": "B",
+    "marks": 16,
+    "calculator": true,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.9",
+    "subtopicName": "Kinematics",
+    "archetype": "Kinematics from Displacement with GDC",
+    "difficulty": "Hard",
+    "pdfFile": "2022-Nov-P2-TZ0.pdf",
+    "pdfPage": 10,
+    "msFile": "2022-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2022-Nov-P2-TZ0_p10.png"
+    ],
+    "statementLatex": "A particle moves in a straight line. Its displacement, $s$ metres, from a fixed point $P$ at time $t$ seconds is given by $s(t) = 3(t + 2)^{\\cos t}$, for $0 \\le t \\le 6.8$, as shown in the graph.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the particle's initial displacement from the point $P$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Find the particle's velocity when $t = 2$."
+      },
+      {
+        "label": "(c)",
+        "marks": 5,
+        "promptLatex": "Determine the intervals of time when the particle is moving away from the point $P$."
+      },
+      {
+        "label": "(d)",
+        "marks": 4,
+        "promptLatex": "The acceleration of the particle is zero when $t = b$ and $t = c$, where $b < c$. Find the value of $b$ and the value of $c$."
+      },
+      {
+        "label": "(e)",
+        "marks": 3,
+        "promptLatex": "Find the total distance travelled by the particle for $b \\le t \\le c$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Evaluate initial displacement s(0)",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Substitute $t = 0$: $$s(0) = 3(0 + 2)^{\\cos 0} = 3(2)^1 = 6\\text{ m}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Evaluate numerical derivative s'(2) on GDC",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Velocity is $v(t) = s'(t)$. Using the GDC numerical derivative at $t = 2$: $$v(2) = s'(2) = -2.29920\\dots \\approx -2.30\\text{ m s}^{-1}.$$",
+        "gdcTip": "Use nDeriv(3(X+2)^cos(X), X, 2) in Radian mode."
+      },
+      {
+        "part": "(c)",
+        "title": "Find turning points of s(t) where s'(t) > 0",
+        "marks": [
+          "M1",
+          "A1",
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Since $s(t) > 0$ on $0 \\le t \\le 6.8$, the particle moves away from $P$ when $v(t) = s'(t) > 0$ (i.e. $s(t)$ is increasing). Finding the turning points of $s(t)$ on $[0, 6.8]$ via GDC gives $t = 0.433007\\dots$ (max), $t = 3.25575\\dots$ (min), and $t = 6.33965\\dots$ (max). Hence $s'(t) > 0$ on: $$0 \\le t < 0.433 \\quad \\text{and} \\quad 3.26 < t < 6.34.$$",
+        "gdcTip": "Find local maxima and minima of Y1 = s(X) on [0, 6.8]."
+      },
+      {
+        "part": "(d)",
+        "title": "Find zeros of acceleration a(t) = s''(t) on GDC",
+        "marks": [
+          "M1",
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Acceleration is $a(t) = v'(t) = s''(t)$. Graphing $v(t) = \\mathrm{nDeriv}(s, t)$ and finding its local extrema (or zeros of $a(t)$) gives: $$b = 1.23140\\dots \\approx 1.23, \\qquad c = 5.68959\\dots \\approx 5.69.$$",
+        "gdcTip": "Plot Y2 = nDeriv(Y1, X, X) and find its minimum (b) and maximum (c)."
+      },
+      {
+        "part": "(e)",
+        "title": "Compute total distance over [b, c] from turning point displacement or |v(t)|",
+        "marks": [
+          "A1",
+          "A2"
+        ],
+        "contentLatex": "Between $t = b$ ($s(b) = 4.43306\\dots$) and $t = c$ ($s(c) = 16.2734\\dots$), the particle changes direction at $t = 3.25575\\dots$ ($s(3.25575\\dots) = 0.577001\\dots$): $$\\text{Total distance} = \\int_b^c |v(t)|\\,\\mathrm{d}t = (4.43306\\dots - 0.577001\\dots) + (16.2734\\dots - 0.577001\\dots) = 3.85606\\dots + 15.6964\\dots = 19.5525\\dots \\approx 19.6\\text{ m}.$$",
+        "gdcTip": "Compute (s(b) - s(3.25575...)) + (s(c) - s(3.25575...)) or fnInt(abs(Y2), X, b, c)."
+      }
+    ],
+    "finalAnswerLatex": "(a) $6\\text{ m}$ &nbsp; (b) $-2.30\\text{ m s}^{-1}$ &nbsp; (c) $0 \\le t < 0.433$ and $3.26 < t < 6.34$ &nbsp; (d) $b = 1.23, \\; c = 5.69$ &nbsp; (e) $19.6\\text{ m}$",
+    "msNotes": ""
+  },
+  {
+    "id": "2022-Nov-P2-TZ0-Q8",
+    "source": "2022 Nov P2 TZ0 · Q8",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 8,
+    "section": "B",
+    "marks": 13,
+    "calculator": true,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.4",
+    "subtopicName": "Radians, Arcs & Sectors",
+    "archetype": "Inscribed Circle in Sector & Area Equation",
+    "difficulty": "Hard",
+    "pdfFile": "2022-Nov-P2-TZ0.pdf",
+    "pdfPage": 11,
+    "msFile": "2022-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2022-Nov-P2-TZ0_p11.png",
+      "assets/pages/2022-Nov-P2-TZ0_p12.png"
+    ],
+    "statementLatex": "The diagram shows a sector $ABC$ of a circle with centre $A$. The angle $\\widehat{BAC} = 2\\alpha$, where $0 < \\alpha < \\frac{\\pi}{2}$, and $\\widehat{OEA} = \\frac{\\pi}{2}$. A circle with centre $O$ and radius $r$ is inscribed in sector $ABC$. $AB$ and $AC$ are both tangent to the circle at points $D$ and $E$ respectively. $R$ represents the shaded region bounded by $AE$, $AD$, and the minor arc $ED$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 4,
+        "promptLatex": "Show that the area of the quadrilateral $ADOE$ is $\\frac{r^2}{\\tan\\alpha}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Find $\\widehat{DOE}$ in terms of $\\alpha$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "Hence or otherwise, find an expression for the area of $R$."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Find the value of $\\alpha$ for which the area of $R$ is equal to the area of the circle of centre $O$ and radius $r$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use right triangle AOE to find AE and area of ADOE",
+        "marks": [
+          "M1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "By symmetry, $\\widehat{OAE} = \\alpha$. In right-angled $\\triangle AOE$ ($\\widehat{OEA} = \\frac{\\pi}{2}$), $OE = r$, so: $$\\tan\\alpha = \\frac{r}{AE} \\implies AE = \\frac{r}{\\tan\\alpha}$$ The kite $ADOE$ consists of two congruent triangles $\\triangle AOE$ and $\\triangle AOD$: $$\\text{Area}(ADOE) = 2 \\times \\left(\\frac{1}{2} \\cdot OE \\cdot AE\\right) = r \\cdot \\frac{r}{\\tan\\alpha} = \\frac{r^2}{\\tan\\alpha}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Use angle sum of quadrilateral ADOE",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "The interior angles of quadrilateral $ADOE$ sum to $2\\pi$: $$\\widehat{DOE} + \\frac{\\pi}{2} + 2\\alpha + \\frac{\\pi}{2} = 2\\pi \\implies \\widehat{DOE} = \\pi - 2\\alpha.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Subtract sector DOE from quadrilateral ADOE",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "The area of sector $DOE$ of radius $r$ and central angle $\\pi - 2\\alpha$ is $\\frac{1}{2}r^2(\\pi - 2\\alpha)$. Thus: $$\\text{Area of } R = \\frac{r^2}{\\tan\\alpha} - \\frac{1}{2}r^2(\\pi - 2\\alpha) = r^2\\left(\\frac{1}{\\tan\\alpha} - \\frac{\\pi}{2} + \\alpha\\right).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Equate Area of R to pi r^2 and solve for alpha on GDC",
+        "marks": [
+          "M1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Set the area of $R$ equal to $\\pi r^2$: $$r^2\\left(\\frac{1}{\\tan\\alpha} - \\frac{1}{2}(\\pi - 2\\alpha)\\right) = \\pi r^2 \\implies \\frac{1}{\\tan\\alpha} - \\frac{\\pi}{2} + \\alpha = \\pi$$ Solving $\\frac{1}{\\tan\\alpha} + \\alpha = \\frac{3\\pi}{2}$ on $0 < \\alpha < \\frac{\\pi}{2}$ via GDC gives: $$\\alpha = 0.218979\\dots \\approx 0.219.$$",
+        "gdcTip": "In Radian mode, graph Y1 = 1/tan(X) - 0.5(pi - 2X) and Y2 = pi on (0, pi/2) and find the intersection."
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown ($\\frac{r^2}{\\tan\\alpha}$) &nbsp; (b)(i) $\\pi - 2\\alpha$ &nbsp; (b)(ii) $\\frac{r^2}{\\tan\\alpha} - \\frac{1}{2}r^2(\\pi - 2\\alpha)$ &nbsp; (c) $\\alpha = 0.219$",
+    "msNotes": "In (b)(i), M1A0 if degrees ($180^\\circ - 2\\alpha$) are used."
+  },
+  {
+    "id": "2022-Nov-P2-TZ0-Q9",
+    "source": "2022 Nov P2 TZ0 · Q9",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 9,
+    "section": "B",
+    "marks": 16,
+    "calculator": true,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.9",
+    "subtopicName": "Normal & Inverse Normal",
+    "archetype": "Normal, Conditional Binomial & Asymmetric Inverse Normal",
+    "difficulty": "Hard",
+    "pdfFile": "2022-Nov-P2-TZ0.pdf",
+    "pdfPage": 13,
+    "msFile": "2022-Nov-P2-TZ0-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The time worked, $T$, in hours per week by employees of a large company is normally distributed with a mean of $42$ and standard deviation $10.7$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the probability that an employee selected at random works more than $40$ hours per week."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "A group of four employees is selected at random. Each employee is asked in turn whether they work more than $40$ hours per week. Find the probability that the fourth employee is the only one in the group who works more than $40$ hours per week."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 4,
+        "promptLatex": "A large group of employees work more than $40$ hours per week. An employee is selected at random from this large group. Find the probability that this employee works less than $55$ hours per week."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "Ten employees are selected at random from this large group. Find the probability that exactly five of them work less than $55$ hours per week."
+      },
+      {
+        "label": "(d)",
+        "marks": 4,
+        "promptLatex": "It is known that $\\mathrm{P}(a \\le T \\le b) = 0.904$ and that $\\mathrm{P}(T > b) = 2\\mathrm{P}(T < a)$, where $a$ and $b$ are numbers of hours worked per week. An employee who works fewer than $a$ hours per week is considered to be a part-time employee. Find the maximum time, in hours per week, that an employee can work and still be considered part-time."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compute P(T > 40) via GDC normalcdf",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "With $T \\sim \\mathrm{N}(42, 10.7^2)$: $$\\mathrm{P}(T > 40) = 0.574136\\dots \\approx 0.574.$$",
+        "gdcTip": "normalcdf(40, 1E99, 42, 10.7)."
+      },
+      {
+        "part": "(b)",
+        "title": "Compute P(first three <= 40 and fourth > 40)",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Let $p = \\mathrm{P}(T > 40) = 0.574136\\dots$. The first three must work at most $40$ hours and the fourth more than $40$ hours: $$(1 - p)^3 p = (0.425863\\dots)^3 (0.574136\\dots) = 0.0443430\\dots \\approx 0.0443 \\text{ (or } 0.0444 \\text{ from 3 sf)}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Apply conditional probability P(T < 55 | T > 40)",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$\\mathrm{P}(T < 55 \\mid T > 40) = \\frac{\\mathrm{P}(40 < T < 55)}{\\mathrm{P}(T > 40)} = \\frac{0.461944\\dots}{0.574136\\dots} = 0.804590\\dots \\approx 0.805.$$",
+        "gdcTip": "normalcdf(40, 55, 42, 10.7) / normalcdf(40, 1E99, 42, 10.7)."
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Use Binomial distribution B(10, 0.80459...)",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Let $X \\sim \\mathrm{B}(10, 0.804590\\dots)$: $$\\mathrm{P}(X = 5) = \\binom{10}{5}(0.804590\\dots)^5(1 - 0.804590\\dots)^5 = 0.0242111\\dots \\approx 0.0242.$$",
+        "gdcTip": "binompdf(10, 0.804590..., 5) (0.0240 using 3 sf p = 0.805)."
+      },
+      {
+        "part": "(d)",
+        "title": "Find lower tail probability x = P(T < a) and apply invNorm",
+        "marks": [
+          "M1",
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Let $x = \\mathrm{P}(T < a)$, so $\\mathrm{P}(T > b) = 2x$. Since the total probability is $1$: $$x + 0.904 + 2x = 1 \\implies 3x = 0.096 \\implies x = 0.032$$ Applying inverse normal to $\\mathrm{P}(T < a) = 0.032$ for $T \\sim \\mathrm{N}(42, 10.7^2)$: $$a = 22.18167\\dots \\approx 22.2\\text{ hours}.$$",
+        "gdcTip": "invNorm(0.032, 42, 10.7)."
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.574$ &nbsp; (b) $0.0443$ &nbsp; (c)(i) $0.805$ &nbsp; (c)(ii) $0.0242$ &nbsp; (d) $22.2\\text{ hours}$",
+    "msNotes": "In (d), accept $22.1$. Note that endpoints ($\\le$ vs $<$) are not penalized for normal probabilities."
+  }
+]

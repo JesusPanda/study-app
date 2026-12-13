@@ -1,0 +1,4094 @@
+[
+  {
+    "id": "2025-May-P1-1-Q1",
+    "source": "2025 May P1 TZ1 · Q1",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 1,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.7",
+    "subtopicName": "Laws of Exponents & Logarithms",
+    "archetype": "Logarithm Laws",
+    "difficulty": "Easy",
+    "pdfFile": "2025-May-P1-1.pdf",
+    "pdfPage": 3,
+    "msFile": "2025-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Write each of the following expressions in the form $\\ln k$, where $k \\in \\mathbb{Z}^+$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "$\\ln 3 + \\ln 4$"
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "$3\\ln 2$"
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "$-\\ln \\frac{1}{2}$"
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Combine sum of logarithms",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Use $\\ln a + \\ln b = \\ln(ab)$: $\\ln 3 + \\ln 4 = \\ln(3 \\times 4) = \\ln 12$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Apply power rule",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "Rewrite the coefficient as an exponent: $3\\ln 2 = \\ln(2^3) = \\ln 8$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Apply negative exponent rule",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "Rewrite $-\\ln\\left(\\frac{1}{2}\\right) = \\ln\\left(\\left(\\frac{1}{2}\\right)^{-1}\\right) = \\ln 2$ (or $-(\\ln 1 - \\ln 2) = \\ln 2$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\ln 12$ &nbsp; (b) $\\ln 8$ &nbsp; (c) $\\ln 2$",
+    "msNotes": ""
+  },
+  {
+    "id": "2025-May-P1-1-Q2",
+    "source": "2025 May P1 TZ1 · Q2",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 2,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.8",
+    "subtopicName": "Local Extrema, Optimization & Points of Inflection",
+    "archetype": "Cubic Local Extrema",
+    "difficulty": "Easy",
+    "pdfFile": "2025-May-P1-1.pdf",
+    "pdfPage": 4,
+    "msFile": "2025-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-May-P1-1_p4.png"
+    ],
+    "statementLatex": "Consider the function $f(x) = \\frac{4x^3}{3} - 16x$, where $x \\in \\mathbb{R}$. The graph of $y = f(x)$ has a local minimum point at $(p, q)$ where $p > 0$. Find the value of $p$ and the value of $q$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Differentiate the cubic function",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$f'(x) = 4x^2 - 16$.",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Set derivative equal to zero and solve for $p > 0$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Setting $f'(x) = 0$ gives $4x^2 - 16 = 0 \\implies x^2 = 4 \\implies x = \\pm 2$. Since $p > 0$, $p = 2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Substitute $p$ into $f(x)$ to find $q$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$q = f(2) = \\frac{4(2)^3}{3} - 16(2) = \\frac{32}{3} - 32 = -\\frac{64}{3}.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$p = 2$, $q = -\\frac{64}{3}$",
+    "msNotes": "Accept $x = 2$ and $y = -\\frac{64}{3}$."
+  },
+  {
+    "id": "2025-May-P1-1-Q3",
+    "source": "2025 May P1 TZ1 · Q3",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 3,
+    "section": "A",
+    "marks": 7,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.9",
+    "subtopicName": "Binomial Theorem",
+    "archetype": "Binomial Expansion & Compound Interest",
+    "difficulty": "Medium",
+    "pdfFile": "2025-May-P1-1.pdf",
+    "pdfPage": 5,
+    "msFile": "2025-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Bob invests $1000$ dinar in an account which pays a nominal annual interest rate of $4\\%$ compounded quarterly. The amount of money in the account after one complete year can be written as $1000(1 + k)^4$ where $k \\in \\mathbb{Q}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Write down the value of $k$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Expand and simplify $(1 + x)^4$."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Hence or otherwise, find the amount of money in the account after one complete year, giving your answer correct to the nearest dinar."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find the quarterly interest rate",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Dividing the nominal annual rate of $4\\%$ by $4$ quarters gives $k = \\frac{4}{400} = \\frac{1}{100} = 0.01$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Expand $(1+x)^4$ using the Binomial Theorem",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Using Pascal's triangle row $1, 4, 6, 4, 1$: $$(1 + x)^4 = 1 + 4x + 6x^2 + 4x^3 + x^4.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Substitute $x = 0.01$ into the expansion",
+        "marks": [
+          "(M1)",
+          "(A1)"
+        ],
+        "contentLatex": "Replacing $x$ with $k = 0.01$: $$\\left(1 + \\frac{1}{100}\\right)^4 = 1 + 4(0.01) + 6(0.01)^2 + \\dots = 1 + 0.04 + 0.0006 + \\dots$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Multiply by $1000$ and round to the nearest dinar",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$1000(1.01)^4 = 1000(1 + 0.04 + 0.0006 + \\dots) = 1040.6\\dots \\approx 1041\\text{ dinar}.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.01$ $\\left(\\frac{1}{100}\\right)$ &nbsp; (b) $1 + 4x + 6x^2 + 4x^3 + x^4$ &nbsp; (c) $1041$ dinar",
+    "msNotes": "Method 2 in part (c) computes $(1.01)^4 = 1.0406\\dots$ directly by hand multiplication."
+  },
+  {
+    "id": "2025-May-P1-1-Q4",
+    "source": "2025 May P1 TZ1 · Q4",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 4,
+    "section": "A",
+    "marks": 4,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.11",
+    "subtopicName": "Definite Integrals & Area Under / Between Curves",
+    "archetype": "Area Between Exponential Curves",
+    "difficulty": "Easy",
+    "pdfFile": "2025-May-P1-1.pdf",
+    "pdfPage": 6,
+    "msFile": "2025-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Find the area completely enclosed by the curves $y = e^x$, $y = -e^x$, and the lines $x = -1$ and $x = 1$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Set up the definite integral for the enclosed area",
+        "marks": [
+          "(M1)"
+        ],
+        "contentLatex": "Since $e^x > -e^x$ on $[-1, 1]$, the area is $$\\int_{-1}^{1} \\left(e^x - (-e^x)\\right) dx = 2\\int_{-1}^{1} e^x\\,dx.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Integrate the expression",
+        "marks": [
+          "(A1)"
+        ],
+        "contentLatex": "$$2\\left[e^x\\right]_{-1}^{1}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Evaluate at the limits",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$2\\left(e^1 - e^{-1}\\right) = 2\\left(e - \\frac{1}{e}\\right) = 2e - \\frac{2}{e}.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$2\\left(e - \\frac{1}{e}\\right)$ (or $2e - 2e^{-1}$)",
+    "msNotes": "Method 2 integrates $e^x$ and $-e^x$ separately from $-1$ to $1$ and subtracts."
+  },
+  {
+    "id": "2025-May-P1-1-Q5",
+    "source": "2025 May P1 TZ1 · Q5",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 5,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.11",
+    "subtopicName": "Formal Conditional Probability & Independence",
+    "archetype": "Conditional Probability & Independence",
+    "difficulty": "Medium",
+    "pdfFile": "2025-May-P1-1.pdf",
+    "pdfPage": 7,
+    "msFile": "2025-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider events $A$ and $B$ such that $P(A') = P(A \\cup B) = \\frac{3}{4}$ and $P(B \\mid A) = \\frac{2}{3}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find $P(A \\cap B)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Show that events $A$ and $B$ are independent."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find $P(A)$ from $P(A')$",
+        "marks": [
+          "(A1)"
+        ],
+        "contentLatex": "$P(A) = 1 - P(A') = 1 - \\frac{3}{4} = \\frac{1}{4}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Use the conditional probability formula",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Using $P(B \\mid A) = \\frac{P(A \\cap B)}{P(A)}$: $$P(A \\cap B) = P(B \\mid A) P(A) = \\frac{2}{3} \\times \\frac{1}{4} = \\frac{2}{12} = \\frac{1}{6}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find $P(B)$ using the addition rule",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "From $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$: $$\\frac{3}{4} = \\frac{1}{4} + P(B) - \\frac{1}{6} \\implies P(B) = \\frac{1}{2} + \\frac{1}{6} = \\frac{4}{6} = \\frac{2}{3}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Verify the independence condition",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "Since $P(A)P(B) = \\frac{1}{4} \\times \\frac{2}{3} = \\frac{1}{6} = P(A \\cap B)$ (or equivalently $P(B \\mid A) = \\frac{2}{3} = P(B)$), events $A$ and $B$ are independent.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\frac{1}{6}$ &nbsp; (b) Shown: $P(A)P(B) = P(A \\cap B) = \\frac{1}{6}$",
+    "msNotes": "The R1 mark in (b) is dependent on all previous marks in (b)."
+  },
+  {
+    "id": "2025-May-P1-1-Q6",
+    "source": "2025 May P1 TZ1 · Q6",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 6,
+    "section": "A",
+    "marks": 8,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.3",
+    "subtopicName": "Geometric Sequences & Series",
+    "archetype": "Geometric Sequence Modelling & Statistics",
+    "difficulty": "Medium",
+    "pdfFile": "2025-May-P1-1.pdf",
+    "pdfPage": 8,
+    "msFile": "2025-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider a sequence of ten rectangular picture frames $F_1, F_2, \\dots, F_9, F_{10}$. Picture frame $F_1$ has width $4\\text{ cm}$ and height $5\\text{ cm}$. The width and height of picture frame $F_n$ are each increased by $50\\%$ to generate the width and height of the next picture frame $F_{n+1}$, for $n \\in \\mathbb{Z}^+$, $1 \\le n \\le 9$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Show that the area of picture frame $F_n$ is $20\\left(\\frac{9}{4}\\right)^{n-1}\\text{ cm}^2$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "Hence, find the mean area of the ten picture frames, giving your answer in the form $p\\left(\\left(\\frac{9}{4}\\right)^a - 1\\right)\\text{ cm}^2$, where $p \\in \\mathbb{Q}^+$, $a \\in \\mathbb{Z}^+$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Find the median area of the ten picture frames, giving your answer in the form $q\\left(\\frac{9}{4}\\right)^4\\text{ cm}^2$, where $q \\in \\mathbb{Q}^+$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Identify the geometric growth of width, height, and area",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Both width and height form geometric sequences with common ratio $\\frac{3}{2}$, so the area of $F_n$ is $\\left(4\\left(\\frac{3}{2}\\right)^{n-1}\\right)\\left(5\\left(\\frac{3}{2}\\right)^{n-1}\\right) = 20\\left(\\frac{9}{4}\\right)^{n-1}\\text{ cm}^2$ (first term $20$, common ratio $\\frac{45}{20} = \\frac{9}{4}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Sum the first 10 areas",
+        "marks": [
+          "(M1)",
+          "(A1)"
+        ],
+        "contentLatex": "Using $S_n = \\frac{u_1(r^n - 1)}{r - 1}$ with $u_1 = 20$, $r = \\frac{9}{4}$, $n = 10$: $$S_{10} = \\frac{20\\left(\\left(\\frac{9}{4}\\right)^{10} - 1\\right)}{\\frac{9}{4} - 1} = \\frac{20}{\\frac{5}{4}}\\left(\\left(\\frac{9}{4}\\right)^{10} - 1\\right) = 16\\left(\\left(\\frac{9}{4}\\right)^{10} - 1\\right).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Divide by 10 to find the mean area",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$\\text{Mean area} = \\frac{16}{10}\\left(\\left(\\frac{9}{4}\\right)^{10} - 1\\right) = \\frac{8}{5}\\left(\\left(\\frac{9}{4}\\right)^{10} - 1\\right)\\text{ cm}^2 \\quad \\left(p = \\frac{8}{5},\\; a = 10\\right).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Average the 5th and 6th frame areas for the median",
+        "marks": [
+          "(M1)",
+          "(A1)"
+        ],
+        "contentLatex": "With $10$ ordered areas, the median is the mean of the $5$th and $6$th terms: $$\\text{Median} = \\frac{20\\left(\\frac{9}{4}\\right)^4 + 20\\left(\\frac{9}{4}\\right)^5}{2} = 10\\left(\\frac{9}{4}\\right)^4\\left(1 + \\frac{9}{4}\\right).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Simplify to find $q$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$10\\left(\\frac{13}{4}\\right)\\left(\\frac{9}{4}\\right)^4 = \\frac{65}{2}\\left(\\frac{9}{4}\\right)^4\\text{ cm}^2 \\quad \\left(q = \\frac{65}{2}\\right).$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) Shown &nbsp; (a)(ii) $\\frac{8}{5}\\left(\\left(\\frac{9}{4}\\right)^{10} - 1\\right)\\text{ cm}^2$ ($p = \\frac{8}{5}, a = 10$) &nbsp; (b) $\\frac{65}{2}\\left(\\frac{9}{4}\\right)^4\\text{ cm}^2$ ($q = \\frac{65}{2}$)",
+    "msNotes": "In the exam, (a)(i) and (a)(ii) share a combined [5] mark bracket."
+  },
+  {
+    "id": "2025-May-P1-1-Q7",
+    "source": "2025 May P1 TZ1 · Q7",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 7,
+    "section": "B",
+    "marks": 13,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.9",
+    "subtopicName": "Kinematics ($s, v, a$, Displacement & Total Distance)",
+    "archetype": "Rectilinear Kinematics from Velocity",
+    "difficulty": "Medium",
+    "pdfFile": "2025-May-P1-1.pdf",
+    "pdfPage": 9,
+    "msFile": "2025-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-May-P1-1_p9.png"
+    ],
+    "statementLatex": "An object moves in a straight line. Its velocity $v\\text{ m s}^{-1}$, at time $t$ seconds, is given by $v(t) = 30 + 20t - 10t^2$ for $0 \\le t \\le 5$. The graph of $v$ is shown in the following diagram. The graph of $v$ has a local maximum point where $t = 1$ and intersects the $t$-axis at $t = 3$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Determine the object's maximum velocity."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine the object's maximum speed."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "At $t = T$, the object changes direction. Write down the value of $T$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 4,
+        "promptLatex": "Find the distance travelled by the object in the first $T$ seconds."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Determine whether the object returns to its initial position during the time period $0 \\le t \\le 5$, justifying your answer."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Evaluate velocity at the local maximum $t = 1$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$v(1) = 30 + 20(1) - 10(1)^2 = 40\\text{ m s}^{-1}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Check endpoint $t = 5$ for maximum speed",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "At $t = 5$, $v(5) = 30 + 20(5) - 10(5)^2 = -120\\text{ m s}^{-1}$. Hence the maximum speed is $|{-120}| = 120\\text{ m s}^{-1}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Identify time of direction change",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Velocity changes sign from positive to negative at $t = 3$, so $T = 3$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Integrate $v(t)$ from $0$ to $3$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Since $v(t) \\ge 0$ on $[0, 3]$, $$\\text{distance} = \\int_0^3 (30 + 20t - 10t^2)\\,dt = \\left[30t + 10t^2 - \\frac{10t^3}{3}\\right]_0^3.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Substitute limits to find distance",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$30(3) + 10(3)^2 - \\frac{10(3)^3}{3} = 90 + 90 - 90 = 90\\text{ m}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Compute total displacement over $0 \\le t \\le 5$",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\int_0^5 (30 + 20t - 10t^2)\\,dt = \\left[30t + 10t^2 - \\frac{10t^3}{3}\\right]_0^5 = 150 + 250 - \\frac{1250}{3} = -\\frac{50}{3}\\text{ m}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Justify return to initial position",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "Since the object begins with positive displacement ($+90\\text{ m}$ at $t = 3$) and finishes with negative total displacement ($-\\frac{50}{3}\\text{ m}$ at $t = 5$), it passes through $0$ displacement and therefore returns to its initial position during $0 \\le t \\le 5$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $40\\text{ m s}^{-1}$ &nbsp; (a)(ii) $120\\text{ m s}^{-1}$ &nbsp; (b)(i) $3$ &nbsp; (b)(ii) $90\\text{ m}$ &nbsp; (c) Yes, since total displacement is $-\\frac{50}{3} < 0$",
+    "msNotes": "In (c), Method 2 computes $\\int_3^5 v(t)\\,dt = -\\frac{320}{3}$ and compares $\\frac{320}{3} > 90$. Combined mark brackets in exam: (a) [4], (b) [5]."
+  },
+  {
+    "id": "2025-May-P1-1-Q8",
+    "source": "2025 May P1 TZ1 · Q8",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 8,
+    "section": "B",
+    "marks": 15,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.6",
+    "subtopicName": "Quadratic Functions",
+    "archetype": "Quadratic Vertex Form, Inequalities & Logarithmic Composition",
+    "difficulty": "Hard",
+    "pdfFile": "2025-May-P1-1.pdf",
+    "pdfPage": 10,
+    "msFile": "2025-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-May-P1-1_p10.png"
+    ],
+    "statementLatex": "The function $f$ is defined by $f(x) = 5(x + 1)(x + 3)$, where $x \\in \\mathbb{R}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 4,
+        "promptLatex": "Write $f(x)$ in the form $a(x - h)^2 + k$, where $a, h, k \\in \\mathbb{Z}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Sketch the graph of $y = f(x)$, showing the values of any intercepts with the axes and the coordinates of the vertex."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Solve the inequality $f(x) \\le 40$."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "The function $g$ is defined by $g(x) = \\ln x$, where $x \\in \\mathbb{R}$, $x > 0$. Write down an expression for $(f \\circ g)(x)$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "Solve the inequality $(f \\circ g)(x) \\le 40$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find $a$ and use symmetry of roots to find $h$",
+        "marks": [
+          "(A1)",
+          "(M1)",
+          "(A1)"
+        ],
+        "contentLatex": "The leading coefficient is $a = 5$. The roots are $x = -1$ and $x = -3$, so the $x$-coordinate of the vertex is $h = \\frac{-1 + (-3)}{2} = -2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Evaluate $k = f(-2)$ and write vertex form",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$k = f(-2) = 5(-1)(1) = -5$, giving $f(x) = 5(x + 2)^2 - 5$ ($a = 5, h = -2, k = -5$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Identify all key features for the sketch",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Sketch a symmetric concave-up parabola with $x$-intercepts at $(-3, 0)$ and $(-1, 0)$, $y$-intercept at $(0, f(0)) = (0, 15)$, and vertex at $(-2, -5)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Rearrange $f(x) \\le 40$ and find critical values",
+        "marks": [
+          "(A1)",
+          "(M1)",
+          "(A1)"
+        ],
+        "contentLatex": "$$5(x + 2)^2 - 5 \\le 40 \\implies (x + 2)^2 \\le 9 \\implies x + 2 = \\pm 3 \\implies x = -5 \\text{ or } x = 1.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "State the solution interval",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Since the parabola is concave up, $-5 \\le x \\le 1$ (or $x \\in [-5, 1]$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Form the composite function $(f \\circ g)(x)$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$(f \\circ g)(x) = f(\\ln x) = 5(\\ln x + 1)(\\ln x + 3)$ (or $5(\\ln x + 2)^2 - 5$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Apply part (c) to $\\ln x$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Replacing $x$ with $\\ln x$ in $-5 \\le x \\le 1$ gives $-5 \\le \\ln x \\le 1$, so $$e^{-5} \\le x \\le e.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $5(x + 2)^2 - 5$ &nbsp; (b) Concave-up parabola, $x$-int $-3,-1$, $y$-int $15$, vertex $(-2,-5)$ &nbsp; (c) $-5 \\le x \\le 1$ &nbsp; (d)(i) $5(\\ln x + 1)(\\ln x + 3)$ &nbsp; (d)(ii) $e^{-5} \\le x \\le e$",
+    "msNotes": "In (a), expanding and completing the square or differentiating are also accepted. In (d), (i) and (ii) share a combined [3] mark bracket."
+  },
+  {
+    "id": "2025-May-P1-1-Q9",
+    "source": "2025 May P1 TZ1 · Q9",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 9,
+    "section": "B",
+    "marks": 17,
+    "calculator": false,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.6",
+    "subtopicName": "Trigonometric Identities & Double-Angle Formulae",
+    "archetype": "Inscribed Cylinder Trigonometry & Exact Ratios",
+    "difficulty": "Hard",
+    "pdfFile": "2025-May-P1-1.pdf",
+    "pdfPage": 11,
+    "msFile": "2025-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-May-P1-1_p11.png",
+      "assets/pages/2025-May-P1-1_p12.png"
+    ],
+    "statementLatex": "A solid cylinder has height $h\\text{ cm}$ and base radius $R\\text{ cm}$. The cylinder fits exactly inside a hollow sphere of radius $r\\text{ cm}$. Points $A$, $B$ and $C$ are points where the surface of the cylinder touches the surface of the sphere. The line segment $[AB]$ is a diameter of the sphere. The line segment $[BC]$ is a diameter of the base of the cylinder and $\\widehat{ABC} = \\theta$. This information is shown on the following diagram.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "By considering triangle $ABC$, show that $R = r\\cos\\theta$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Find an expression for $h$ in terms of $r$ and $\\theta$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Hence or otherwise, show that the total surface area, $S\\text{ cm}^2$, of the cylinder is given by $S = 2\\pi r^2(1 + 2\\sin\\theta\\cos\\theta - \\sin^2\\theta)$."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "The external surface area of the sphere is $2S$. Show that $\\tan\\theta = 2$."
+      },
+      {
+        "label": "(d)",
+        "marks": 5,
+        "promptLatex": "The volume of the cylinder is $V\\text{ cm}^3$. Find $V$, giving your answer in the form $p\\pi r^3\\sqrt{5}$, where $p \\in \\mathbb{Q}^+$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Use right triangle $ABC$ (Thales' theorem)",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Since $[AB]$ is a diameter, $\\widehat{ACB} = 90^\\circ$, with $AB = 2r$ and $BC = 2R$. Thus $$\\cos\\theta = \\frac{BC}{AB} = \\frac{2R}{2r} \\implies R = r\\cos\\theta.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Find height $h = AC$ in triangle $ABC$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Using $\\sin\\theta = \\frac{h}{2r}$ (or Pythagoras $(2R)^2 + h^2 = (2r)^2$): $$h = 2r\\sin\\theta.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Express cylinder area in terms of $r$ and $\\theta$",
+        "marks": [
+          "A1",
+          "A1",
+          "M1"
+        ],
+        "contentLatex": "Area of one circular base is $\\pi R^2 = \\pi r^2\\cos^2\\theta$ and curved surface area is $2\\pi R h = 2\\pi(r\\cos\\theta)(2r\\sin\\theta) = 4\\pi r^2\\sin\\theta\\cos\\theta$. Total surface area is $$S = 2\\pi R^2 + 2\\pi R h = 2\\pi r^2\\cos^2\\theta + 4\\pi r^2\\sin\\theta\\cos\\theta.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Substitute $\\cos^2\\theta = 1 - \\sin^2\\theta$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$S = 2\\pi r^2(1 - \\sin^2\\theta) + 4\\pi r^2\\sin\\theta\\cos\\theta = 2\\pi r^2(1 + 2\\sin\\theta\\cos\\theta - \\sin^2\\theta).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Equate sphere surface area $4\\pi r^2$ to $2S$",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$4\\pi r^2 = 4\\pi r^2(1 + 2\\sin\\theta\\cos\\theta - \\sin^2\\theta) \\implies 2\\sin\\theta\\cos\\theta - \\sin^2\\theta = 0.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Divide by $\\sin\\theta \\ne 0$ to obtain $\\tan\\theta = 2$",
+        "marks": [
+          "R1",
+          "A1"
+        ],
+        "contentLatex": "Since $\\sin\\theta \\ne 0$, dividing gives $2\\cos\\theta - \\sin\\theta = 0 \\implies \\tan\\theta = 2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Express cylinder volume $V$ in terms of $r$ and $\\theta$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$V = \\pi R^2 h = \\pi(r\\cos\\theta)^2(2r\\sin\\theta) = 2\\pi r^3 \\cos^2\\theta\\sin\\theta.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Use a $1$-$2$-$\\sqrt{5}$ right triangle to evaluate $V$",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "From $\\tan\\theta = 2$ (acute $\\theta$), hypotenuse is $\\sqrt{1^2 + 2^2} = \\sqrt{5}$, so $\\cos\\theta = \\frac{1}{\\sqrt{5}}$ and $\\sin\\theta = \\frac{2}{\\sqrt{5}}$. Thus $$V = 2\\pi r^3\\left(\\frac{1}{\\sqrt{5}}\\right)^2\\left(\\frac{2}{\\sqrt{5}}\\right) = \\frac{4\\pi r^3}{5\\sqrt{5}} = \\frac{4}{25}\\pi r^3\\sqrt{5} \\quad \\left(p = \\frac{4}{25}\\right).$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) Shown &nbsp; (a)(ii) $h = 2r\\sin\\theta$ &nbsp; (b) Shown &nbsp; (c) Shown &nbsp; (d) $V = \\frac{4}{25}\\pi r^3\\sqrt{5}$ ($p = \\frac{4}{25}$)",
+    "msNotes": "In (a), (i) and (ii) share a combined [4] mark bracket."
+  },
+  {
+    "id": "2025-May-P1-3-Q1",
+    "source": "2025 May P1 TZ3 · Q1",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 1,
+    "section": "A",
+    "marks": 4,
+    "calculator": false,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.2",
+    "subtopicName": "Histograms, Cumulative Frequency & Box Plots",
+    "archetype": "Box & Whisker Diagrams",
+    "difficulty": "Easy",
+    "pdfFile": "2025-May-P1-3.pdf",
+    "pdfPage": 3,
+    "msFile": "2025-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-May-P1-3_p3.png"
+    ],
+    "statementLatex": "The scores achieved by $80$ golfers in a competition are summarized in the following box and whisker diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the interquartile range."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Find the number of golfers that scored between $70$ and $74$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Read quartiles and subtract",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "From the box plot, $Q_1 = 68$ and $Q_3 = 74$, so $\\text{IQR} = 74 - 68 = 6$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Use the upper-middle quartile percentage",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "The interval from the median ($70$) to $Q_3$ ($74$) contains $25\\%$ of the $80$ golfers: $0.25 \\times 80 = 20$ golfers.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $6$ &nbsp; (b) $20$",
+    "msNotes": ""
+  },
+  {
+    "id": "2025-May-P1-3-Q2",
+    "source": "2025 May P1 TZ3 · Q2",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 2,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.7",
+    "subtopicName": "Laws of Exponents & Logarithms",
+    "archetype": "Change of Base & Logarithm Expressions",
+    "difficulty": "Easy",
+    "pdfFile": "2025-May-P1-3.pdf",
+    "pdfPage": 4,
+    "msFile": "2025-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Let $\\log_{10} 2 = p$ and $\\log_{10} 3 = q$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find an expression for $\\log_{10} 24$ in terms of $p$ and $q$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Find an expression for $\\log_3 8$ in terms of $p$ and $q$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Factor $24$ into primes and apply log rules",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "Since $24 = 2^3 \\times 3$, $$\\log_{10} 24 = \\log_{10}(2^3) + \\log_{10} 3 = 3\\log_{10} 2 + \\log_{10} 3 = 3p + q.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Use the change of base formula",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\log_3 8 = \\frac{\\log_{10} 8}{\\log_{10} 3} = \\frac{3\\log_{10} 2}{\\log_{10} 3} = \\frac{3p}{q}.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $3p + q$ &nbsp; (b) $\\frac{3p}{q}$",
+    "msNotes": ""
+  },
+  {
+    "id": "2025-May-P1-3-Q3",
+    "source": "2025 May P1 TZ3 · Q3",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 3,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.5",
+    "subtopicName": "Composite & Inverse Functions",
+    "archetype": "Inverse Functions from Graphs",
+    "difficulty": "Easy",
+    "pdfFile": "2025-May-P1-3.pdf",
+    "pdfPage": 5,
+    "msFile": "2025-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-May-P1-3_p5.png"
+    ],
+    "statementLatex": "The following diagram shows the graph of $y = f(x)$, for $-6 \\le x \\le 5$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Write down the value of $f(-3)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "State the domain of $f^{-1}$, the inverse function of $f$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Find the value of $x$ that satisfies $f^{-1}(2x - 7) = -3$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Read $f(-3)$ from the graph",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$f(-3) = -1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Equate domain of $f^{-1}$ to range of $f$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "From the graph, $y$ ranges from $-3$ to $5$, so the domain of $f^{-1}$ is $-3 \\le x \\le 5$ (or $[-3, 5]$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Apply $f$ to both sides",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$f^{-1}(2x - 7) = -3 \\implies 2x - 7 = f(-3) = -1 \\implies 2x = 6 \\implies x = 3.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $-1$ &nbsp; (b) $-3 \\le x \\le 5$ &nbsp; (c) $x = 3$",
+    "msNotes": ""
+  },
+  {
+    "id": "2025-May-P1-3-Q4",
+    "source": "2025 May P1 TZ3 · Q4",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 4,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.6",
+    "subtopicName": "Trigonometric Identities & Double-Angle Formulae",
+    "archetype": "Trig Identities & Integration",
+    "difficulty": "Medium",
+    "pdfFile": "2025-May-P1-3.pdf",
+    "pdfPage": 6,
+    "msFile": "2025-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the trigonometric expression $\\cos^4 x - \\sin^4 x$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that $\\cos^4 x - \\sin^4 x = \\cos 2x$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Hence, find $\\int (\\cos^4 x - \\sin^4 x)\\,dx$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Factorize as a difference of squares and simplify",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$\\cos^4 x - \\sin^4 x = (\\cos^2 x + \\sin^2 x)(\\cos^2 x - \\sin^2 x) = 1 \\times \\cos 2x = \\cos 2x.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Integrate $\\cos 2x$",
+        "marks": [
+          "(M1)",
+          "A2"
+        ],
+        "contentLatex": "$$\\int (\\cos^4 x - \\sin^4 x)\\,dx = \\int \\cos 2x\\,dx = \\frac{1}{2}\\sin 2x + c.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown &nbsp; (b) $\\frac{1}{2}\\sin 2x + c$",
+    "msNotes": "In (a), max M1A1A0 if $\\cos^2 x + \\sin^2 x = 1$ is not explicitly shown. In (b), $+c$ is required for full A2."
+  },
+  {
+    "id": "2025-May-P1-3-Q5",
+    "source": "2025 May P1 TZ3 · Q5",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 5,
+    "section": "A",
+    "marks": 7,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.7",
+    "subtopicName": "Quadratic Equations, Inequalities & Discriminant",
+    "archetype": "Line-Parabola Tangency via Discriminant",
+    "difficulty": "Medium",
+    "pdfFile": "2025-May-P1-3.pdf",
+    "pdfPage": 7,
+    "msFile": "2025-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the curve $y = x^2 - x - 1$ and the line $y = mx - 3$, where $m \\in \\mathbb{R}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show that the curve and the line meet when $x^2 - (m + 1)x + 2 = 0$."
+      },
+      {
+        "label": "(b)",
+        "marks": 5,
+        "promptLatex": "Hence, find the values of $m$ when the line is tangent to the curve."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Equate the two equations",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Setting $x^2 - x - 1 = mx - 3$ gives $x^2 - x - mx - 1 + 3 = 0 \\implies x^2 - (m + 1)x + 2 = 0$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Set the discriminant equal to zero",
+        "marks": [
+          "(A1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "For tangency, there is one repeated root, so $\\Delta = 0$: $$(-(m + 1))^2 - 4(1)(2) = 0 \\implies (m + 1)^2 = 8 \\quad (\\text{or } m^2 + 2m - 7 = 0).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Solve for $m$",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$m + 1 = \\pm\\sqrt{8} = \\pm 2\\sqrt{2} \\implies m = -1 - 2\\sqrt{2},\\; -1 + 2\\sqrt{2}.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown &nbsp; (b) $m = -1 - 2\\sqrt{2},\\; -1 + 2\\sqrt{2}$",
+    "msNotes": "Method 2 in (b) equates the derivative $\\frac{dy}{dx} = 2x - 1 = m$ and substitutes into the equation from (a)."
+  },
+  {
+    "id": "2025-May-P1-3-Q6",
+    "source": "2025 May P1 TZ3 · Q6",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 6,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.12",
+    "subtopicName": "Standardization ($z$-scores) & Unknown $\\mu, \\sigma$",
+    "archetype": "Normal Distribution Symmetry & Empirical Rule",
+    "difficulty": "Medium",
+    "pdfFile": "2025-May-P1-3.pdf",
+    "pdfPage": 8,
+    "msFile": "2025-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The random variables $X$ and $Y$ are normally distributed with $X \\sim \\text{N}(7, a^2)$ and $Y \\sim \\text{N}(19, a^2)$, where $a > 0$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find $b$ such that $P(X > b) = P(Y > 22)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Write down the approximate value of $P(7 - a < X < 7 + a)$, correct to two significant figures."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Given that $a = 3$, calculate the approximate value of $P(Y < 22)$, correct to two significant figures."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compare $z$-scores or shifts between $X$ and $Y$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Since $X$ and $Y$ have equal standard deviation $a$, $\\frac{b - 7}{a} = \\frac{22 - 19}{a} \\implies b = 7 + 3 = 10$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Apply the empirical rule within $1$ standard deviation",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Approximately $68\\%$ of a normal distribution lies within $\\pm 1\\sigma$ of the mean, so $P(7 - a < X < 7 + a) \\approx 0.68$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Use symmetry and the $68\\%$ rule for $Y \\sim \\text{N}(19, 3^2)$",
+        "marks": [
+          "(M1)",
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "Note that $22 = 19 + 3 = \\mu_Y + a$ is one standard deviation above the mean. By symmetry, the upper tail $P(Y > 22) \\approx \\frac{1 - 0.68}{2} = 0.16$, so $$P(Y < 22) = 1 - 0.16 = 0.84 \\quad (\\text{or } 0.5 + 0.34 = 0.84).$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $b = 10$ &nbsp; (b) $0.68$ &nbsp; (c) $0.84$",
+    "msNotes": ""
+  },
+  {
+    "id": "2025-May-P1-3-Q7",
+    "source": "2025 May P1 TZ3 · Q7",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 7,
+    "section": "B",
+    "marks": 15,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.8",
+    "subtopicName": "Local Extrema, Optimization & Points of Inflection",
+    "archetype": "Geometric Optimization & Second Derivative Test",
+    "difficulty": "Medium",
+    "pdfFile": "2025-May-P1-3.pdf",
+    "pdfPage": 9,
+    "msFile": "2025-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-May-P1-3_p9.png",
+      "assets/pages/2025-May-P1-3_p10.png"
+    ],
+    "statementLatex": "A gardener plans to enclose part of their garden with rope. The total area being enclosed is $60\\text{ m}^2$. This will be further divided by rope to make eight identical rectangular areas, each measuring $x$ metres by $y$ metres, where $x, y > 0$. This is shown in the following diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find an expression for $y$ in terms of $x$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Show that the total length, $T$ metres, of rope required is given by $T = 12x + \\frac{75}{x}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Find an expression for $\\frac{dT}{dx}$."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 3,
+        "promptLatex": "When $x = k$, $\\frac{dT}{dx} = 0$. Find the value of $k$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "Hence, calculate the value of $T$ when $x = k$."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 2,
+        "promptLatex": "Find the value of $y$ when $x = k$."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 1,
+        "promptLatex": "Find an expression for $\\frac{d^2T}{dx^2}$."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 1,
+        "promptLatex": "Hence, justify whether $T$ has a local minimum or a local maximum when $x = k$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use the total enclosed area $60\\text{ m}^2$",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "There are $8$ rectangles (a $4 \\times 2$ grid of size $4x$ by $2y$), so $8xy = 60 \\implies y = \\frac{60}{8x} = \\frac{15}{2x}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Sum all horizontal and vertical rope segments",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "Counting from the diagram, there are $3$ horizontal segments of length $4x$ ($12x$) and $5$ vertical segments of length $2y$ ($10y$): $$T = 12x + 10y = 12x + 10\\left(\\frac{15}{2x}\\right) = 12x + \\frac{75}{x}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Differentiate $T = 12x + 75x^{-1}$",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{dT}{dx} = 12 - \\frac{75}{x^2} \\quad \\left(\\text{or } 12 - 75x^{-2}\\right).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Solve $\\frac{dT}{dx} = 0$ for $k > 0$",
+        "marks": [
+          "A1",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$12 - \\frac{75}{k^2} = 0 \\implies k^2 = \\frac{75}{12} = \\frac{25}{4} \\implies k = \\frac{5}{2} \\quad (\\text{since } k > 0).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Substitute $k = \\frac{5}{2}$ into $T$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$T = 12\\left(\\frac{5}{2}\\right) + \\frac{75}{\\frac{5}{2}} = 30 + 30 = 60\\text{ m}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Substitute $k = \\frac{5}{2}$ into $y$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$y = \\frac{15}{2\\left(\\frac{5}{2}\\right)} = 3\\text{ m}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Find the second derivative",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{d^2T}{dx^2} = \\frac{150}{x^3} \\quad \\left(\\text{or } 150x^{-3}\\right).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Evaluate $\\frac{d^2T}{dx^2}$ at $x = \\frac{5}{2}$ to classify",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "At $x = \\frac{5}{2}$, $\\frac{d^2T}{dx^2} = \\frac{150}{(5/2)^3} = 48 > 0$, so the curve is concave up and $T$ has a local minimum at $x = k$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $y = \\frac{15}{2x}$ &nbsp; (b) Shown &nbsp; (c) $12 - \\frac{75}{x^2}$ &nbsp; (d)(i) $\\frac{5}{2}$ &nbsp; (d)(ii) $60\\text{ m}$ &nbsp; (d)(iii) $3\\text{ m}$ &nbsp; (e)(i) $\\frac{150}{x^3}$ &nbsp; (e)(ii) Local minimum",
+    "msNotes": "In (e)(ii), substituting numerical values into $\\frac{d^2T}{dx^2}$ (or checking sign change of $\\frac{dT}{dx}$) is required for R1. Combined brackets in exam: (d) [7], (e) [2]."
+  },
+  {
+    "id": "2025-May-P1-3-Q8",
+    "source": "2025 May P1 TZ3 · Q8",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 8,
+    "section": "B",
+    "marks": 16,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.3",
+    "subtopicName": "Geometric Sequences & Series",
+    "archetype": "Arithmetic vs Geometric Sequence Parameter Finding",
+    "difficulty": "Hard",
+    "pdfFile": "2025-May-P1-3.pdf",
+    "pdfPage": 11,
+    "msFile": "2025-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the sequence $\\{u_n\\}$, with $n$th term given by $u_n$. The first three terms are $u_1 = k - 5$, $u_2 = 3 - 2k$ and $u_3 = 5k + 3$, where $k \\in \\mathbb{R}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 3,
+        "promptLatex": "Consider the case when $\\{u_n\\}$ is arithmetic. Find the value of $k$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Hence, or otherwise, find $u_3$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "Consider the case where $k = 12$. Show that the first three terms of $\\{u_n\\}$ form a geometric sequence."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Given that $\\{u_n\\}$ is geometric, state a reason why the sum of an infinite number of terms of this sequence does not exist."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The sequence $\\{u_n\\}$ is geometric for a second value of $k$. Show that $k^2 - 10k - 24 = 0$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 4,
+        "promptLatex": "Find the first three terms of $\\{u_n\\}$ for this second value of $k$."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 1,
+        "promptLatex": "Hence, write down the value of $S_{2m}$, the sum of the first $2m$ terms, for this second value of $k$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Equate consecutive common differences",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$(3 - 2k) - (k - 5) = (5k + 3) - (3 - 2k) \\implies 8 - 3k = 7k \\implies 10k = 8 \\implies k = \\frac{4}{5}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Substitute $k = \\frac{4}{5}$ into $u_3$",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$u_3 = 5\\left(\\frac{4}{5}\\right) + 3 = 4 + 3 = 7.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Compute $u_1, u_2, u_3$ for $k = 12$ and check ratios",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "R1"
+        ],
+        "contentLatex": "For $k = 12$: $u_1 = 7$, $u_2 = -21$, $u_3 = 63$. Since $\\frac{u_2}{u_1} = \\frac{-21}{7} = -3$ and $\\frac{u_3}{u_2} = \\frac{63}{-21} = -3$ (a constant common ratio $r = -3$), the three terms form a geometric sequence.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "State convergence condition failure",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "Since $|r| = 3 \\ge 1$, the geometric series is not convergent, so the sum to infinity does not exist.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Equate consecutive ratios in terms of $k$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{3 - 2k}{k - 5} = \\frac{5k + 3}{3 - 2k} \\implies (3 - 2k)^2 = (k - 5)(5k + 3).$$ Expanding gives $9 - 12k + 4k^2 = 5k^2 - 22k - 15 \\implies k^2 - 10k - 24 = 0$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Solve for the second $k$ and evaluate $u_1, u_2, u_3$",
+        "marks": [
+          "(M1)",
+          "A1",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Factorizing $(k + 2)(k - 12) = 0$ gives the second value $k = -2$. Substituting $k = -2$ yields $u_1 = -7$, $u_2 = 7$, $u_3 = -7$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Evaluate the sum of $2m$ alternating terms",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The sequence is $-7, 7, -7, 7, \\dots$ ($r = -1$), so pairs sum to $0$ and $S_{2m} = 0$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $\\frac{4}{5}$ &nbsp; (a)(ii) $7$ &nbsp; (b)(i) $7, -21, 63$ ($r = -3$) &nbsp; (b)(ii) $|r| \\ge 1$ &nbsp; (c)(i) Shown &nbsp; (c)(ii) $-7, 7, -7$ &nbsp; (c)(iii) $0$",
+    "msNotes": "In the exam, combined brackets are (a) [5], (b) [4], (c) [7]."
+  },
+  {
+    "id": "2025-May-P1-3-Q9",
+    "source": "2025 May P1 TZ3 · Q9",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 9,
+    "section": "B",
+    "marks": 16,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.9",
+    "subtopicName": "Exponential & Logarithmic Functions",
+    "archetype": "Logarithmic Function Domain, Asymptotes & Extrema",
+    "difficulty": "Hard",
+    "pdfFile": "2025-May-P1-3.pdf",
+    "pdfPage": 12,
+    "msFile": "2025-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-May-P1-3_p12.png",
+      "assets/pages/2025-May-P1-3_p13.png"
+    ],
+    "statementLatex": "Consider the quadratic expression $5 - 4x - x^2$ and the function $f(x) = \\log_k(5 - 4x - x^2)$, where $a < x < b$ and $k > 1$. Part of the graph of $f$ is shown in the following diagram. The graph of $f$ has vertical asymptotes at $x = a$ and $x = b$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Solve $5 - 4x - x^2 = 0$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Hence, find the values of $x$ such that $5 - 4x - x^2 > 0$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Write down the value of $a$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Write down the value of $b$."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Find the exact values of $x$ such that $f(x) = 0$."
+      },
+      {
+        "label": "(d)",
+        "marks": 6,
+        "promptLatex": "The graph of $f$ has a maximum value of $2$. Find the value of $k$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Factorize and solve the quadratic equation",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$5 - 4x - x^2 = (5 + x)(1 - x) = 0 \\implies x = -5,\\; 1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Determine where the concave-down quadratic is positive",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "From a sign diagram or sketch of $y = 5 - 4x - x^2$ with roots $-5$ and $1$, $5 - 4x - x^2 > 0$ when $-5 < x < 1$ (or $(-5, 1)$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Read the left asymptote $a$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The domain boundary gives $a = -5$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Read the right asymptote $b$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The domain boundary gives $b = 1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Set $\\log_k(5 - 4x - x^2) = 0$ and solve",
+        "marks": [
+          "(A1)",
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$\\log_k(5 - 4x - x^2) = 0 \\implies 5 - 4x - x^2 = k^0 = 1 \\implies x^2 + 4x - 4 = 0.$$ Completing the square $(x + 2)^2 - 8 = 0$ (or quadratic formula) gives $$x = -2 \\pm 2\\sqrt{2}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Locate the maximum of the inner quadratic",
+        "marks": [
+          "(M1)",
+          "A1",
+          "(A1)"
+        ],
+        "contentLatex": "By symmetry $x = \\frac{-5 + 1}{2} = -2$ (or $f'(x) = 0$ when $-4 - 2x = 0 \\implies x = -2$). At $x = -2$, the argument reaches its maximum value $5 - 4(-2) - (-2)^2 = 9$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Solve $\\log_k 9 = 2$ for $k > 1$",
+        "marks": [
+          "A1",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\log_k 9 = 2 \\implies k^2 = 9 \\implies k = 3 \\quad (\\text{since } k > 1).$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $-5, 1$ &nbsp; (a)(ii) $-5 < x < 1$ &nbsp; (b)(i) $-5$ &nbsp; (b)(ii) $1$ &nbsp; (c) $-2 \\pm 2\\sqrt{2}$ &nbsp; (d) $k = 3$",
+    "msNotes": "In the exam, (a) and (b) have combined brackets [4] and [2]."
+  },
+  {
+    "id": "2025-Nov-P1-1-Q1",
+    "source": "2025 Nov P1 TZ1 · Q1",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 1,
+    "section": "A",
+    "marks": 4,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.11",
+    "subtopicName": "Transformations of Graphs",
+    "archetype": "Graph Transformations Matching",
+    "difficulty": "Easy",
+    "pdfFile": "2025-Nov-P1-1.pdf",
+    "pdfPage": 3,
+    "msFile": "2025-Nov-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-Nov-P1-1_p3.png",
+      "assets/pages/2025-Nov-P1-1_p4.png"
+    ],
+    "statementLatex": "The graph of a function $f$ for $-3 \\le x \\le 3$ is shown in the following diagram, followed by six transformed graphs (A) to (F). Consider the table of transformations of $y = f(x)$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 4,
+        "promptLatex": "Next to each transformed function, write down the letter that corresponds to its graph: $y = f(x + 1)$, $y = f(x) - 1$, $y = f(-x)$, and $y = f(2x)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Match $y = f(x + 1)$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$y = f(x + 1)$ shifts the graph of $f$ $1$ unit to the left (domain $[-4, 2]$, vertex at $(-1, -1)$), which is graph **B**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Match $y = f(x) - 1$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$y = f(x) - 1$ shifts the graph of $f$ $1$ unit downward ($y$-intercept at $(0, -2)$), which is graph **A**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Match $y = f(-x)$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$y = f(-x)$ reflects the graph of $f$ in the $y$-axis (rising to $(1, 0)$ and falling to $(-2, 1)$), which is graph **F**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Match $y = f(2x)$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$y = f(2x)$ applies a horizontal stretch of scale factor $\\frac{1}{2}$ (domain $\\left[-\\frac{3}{2}, \\frac{3}{2}\\right]$), which is graph **D**.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$f(x+1)\\to\\text{B}$, $f(x)-1\\to\\text{A}$, $f(-x)\\to\\text{F}$, $f(2x)\\to\\text{D}$",
+    "msNotes": "1 mark for each correct letter in the table."
+  },
+  {
+    "id": "2025-Nov-P1-1-Q2",
+    "source": "2025 Nov P1 TZ1 · Q2",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 2,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.2",
+    "subtopicName": "Arithmetic Sequences & Series",
+    "archetype": "Arithmetic Sequence Terms & Zero Sum",
+    "difficulty": "Easy",
+    "pdfFile": "2025-Nov-P1-1.pdf",
+    "pdfPage": 5,
+    "msFile": "2025-Nov-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The $1$st and $5$th terms of an arithmetic sequence are $36$ and $12$ respectively.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 4,
+        "promptLatex": "Find the $13$th term of this arithmetic sequence."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The sum of the first $n$ terms of this arithmetic sequence is zero. Find the value of $n$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find the common difference $d$",
+        "marks": [
+          "(M1)",
+          "(A1)"
+        ],
+        "contentLatex": "$u_5 = u_1 + 4d \\implies 12 = 36 + 4d \\implies d = \\frac{12 - 36}{4} = -6$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Use the $n$th term formula to find $u_{13}$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$u_{13} = u_1 + 12d = 36 + 12(-6) = -36.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Set $S_n = 0$ and solve for $n$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Using $S_n = \\frac{n}{2}(2u_1 + (n - 1)d) = 0$: $$\\frac{n}{2}\\left(72 - 6(n - 1)\\right) = 0 \\implies 78 - 6n = 0 \\implies n = 13.$$ (Or by symmetry: $u_1 + u_{13} = 36 + (-36) = 0$, so $S_{13} = 0$.)",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $-36$ &nbsp; (b) $n = 13$",
+    "msNotes": ""
+  },
+  {
+    "id": "2025-Nov-P1-1-Q3",
+    "source": "2025 Nov P1 TZ1 · Q3",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 3,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.11",
+    "subtopicName": "Formal Conditional Probability & Independence",
+    "archetype": "Combined Events, Independence & Conditional Probability",
+    "difficulty": "Easy",
+    "pdfFile": "2025-Nov-P1-1.pdf",
+    "pdfPage": 6,
+    "msFile": "2025-Nov-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Two events $A$ and $B$ are such that $P(A) = 0.5$, $P(B) = 0.6$ and $P(A \\cap B) = 0.4$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find $P(A \\cup B)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Show that $A$ and $B$ are not independent."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Find $P(A \\mid B')$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Apply the union formula",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = 0.5 + 0.6 - 0.4 = 0.7$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Compare $P(A)P(B)$ with $P(A \\cap B)$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$P(A)P(B) = 0.5 \\times 0.6 = 0.3 \\ne 0.4 = P(A \\cap B)$, hence $A$ and $B$ are not independent.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Find $P(A \\cap B')$ and $P(B')$ and divide",
+        "marks": [
+          "(A1)",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "We have $P(A \\cap B') = P(A) - P(A \\cap B) = 0.5 - 0.4 = 0.1$ and $P(B') = 1 - 0.6 = 0.4$. Thus $$P(A \\mid B') = \\frac{P(A \\cap B')}{P(B')} = \\frac{0.1}{0.4} = \\frac{1}{4}.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.7$ &nbsp; (b) Shown ($0.3 \\ne 0.4$) &nbsp; (c) $\\frac{1}{4}$ ($0.25$)",
+    "msNotes": ""
+  },
+  {
+    "id": "2025-Nov-P1-1-Q4",
+    "source": "2025 Nov P1 TZ1 · Q4",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 4,
+    "section": "A",
+    "marks": 7,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.11",
+    "subtopicName": "Definite Integrals & Area Under / Between Curves",
+    "archetype": "Area Between Line and Parabola",
+    "difficulty": "Medium",
+    "pdfFile": "2025-Nov-P1-1.pdf",
+    "pdfPage": 7,
+    "msFile": "2025-Nov-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-Nov-P1-1_p7.png",
+      "assets/pages/2025-Nov-P1-1_p8.png"
+    ],
+    "statementLatex": "A line with equation $y = -3x + 9$ intersects the axes at the points $P(0, 9)$ and $Q(3, 0)$. A parabola of the form $y = ax^2 + c$, where $a, c \\in \\mathbb{Z}$, also passes through the points $P$ and $Q$. This is shown in the following diagram.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Write down the value of $c$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Find the value of $a$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "The region enclosed by the line and the parabola is shaded in the second diagram. Find the area of the shaded region."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Read the $y$-intercept $c$ from $P(0, 9)$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Substituting $(0, 9)$ gives $c = 9$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Substitute $Q(3, 0)$ to find $a$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$0 = a(3)^2 + 9 \\implies 9a = -9 \\implies a = -1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Set up the definite integral between parabola and line",
+        "marks": [
+          "(M1)",
+          "(A1)"
+        ],
+        "contentLatex": "On $[0, 3]$, the parabola $y = 9 - x^2$ lies above the line $y = 9 - 3x$: $$\\text{Area} = \\int_0^3 \\left((9 - x^2) - (9 - 3x)\\right) dx = \\int_0^3 (3x - x^2)\\,dx = \\left[\\frac{3}{2}x^2 - \\frac{1}{3}x^3\\right]_0^3.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Evaluate at the limits",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\left(\\frac{3}{2}(3)^2 - \\frac{1}{3}(3)^3\\right) - 0 = \\frac{27}{2} - 9 = \\frac{9}{2}\\text{ square units}.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $9$ &nbsp; (a)(ii) $-1$ &nbsp; (b) $\\frac{9}{2}$",
+    "msNotes": "In (a), (i) and (ii) share a combined [3] bracket. In (b), Method 2 evaluates the two integrals separately."
+  },
+  {
+    "id": "2025-Nov-P1-1-Q5",
+    "source": "2025 Nov P1 TZ1 · Q5",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 5,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.7",
+    "subtopicName": "Laws of Exponents & Logarithms",
+    "archetype": "Logarithmic Equations with Rational Expressions",
+    "difficulty": "Medium",
+    "pdfFile": "2025-Nov-P1-1.pdf",
+    "pdfPage": 9,
+    "msFile": "2025-Nov-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider algebraic simplification and logarithmic equations.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Given that $x > 7$, show that $\\frac{x(x^2 - 1)}{(x^2 - 8x + 7)(x + 1)} = \\frac{x}{x - 7}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Hence, or otherwise, solve $\\log_2\\left[x(x^2 - 1)\\right] - 1 = \\log_2\\left[(x^2 - 8x + 7)(x + 1)\\right]$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Factorize numerator and denominator and cancel common factors",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Factorizing $x^2 - 1 = (x - 1)(x + 1)$ and $x^2 - 8x + 7 = (x - 7)(x - 1)$: $$\\frac{x(x - 1)(x + 1)}{(x - 7)(x - 1)(x + 1)} = \\frac{x}{x - 7} \\quad (\\text{valid for } x > 7).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Combine the logarithms using the quotient rule",
+        "marks": [
+          "(M1)"
+        ],
+        "contentLatex": "Rearranging $\\log_2[x(x^2 - 1)] - \\log_2[(x^2 - 8x + 7)(x + 1)] = 1$: $$\\log_2\\left(\\frac{x(x^2 - 1)}{(x^2 - 8x + 7)(x + 1)}\\right) = 1.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Use part (a) and convert to exponential form",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "Note that the domain requires $x > 7$ (so $x^2 - 8x + 7 > 0$). Substituting the result of part (a): $$\\log_2\\left(\\frac{x}{x - 7}\\right) = 1 \\implies \\frac{x}{x - 7} = 2 \\implies x = 2x - 14 \\implies x = 14.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown &nbsp; (b) $x = 14$",
+    "msNotes": "Method 2 rewrites $1 = \\log_2 2$ and combines logs on the RHS."
+  },
+  {
+    "id": "2025-Nov-P1-1-Q6",
+    "source": "2025 Nov P1 TZ1 · Q6",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 6,
+    "section": "A",
+    "marks": 8,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.6",
+    "subtopicName": "Quadratic Functions",
+    "archetype": "Quadratic Vertices on a Line",
+    "difficulty": "Medium",
+    "pdfFile": "2025-Nov-P1-1.pdf",
+    "pdfPage": 10,
+    "msFile": "2025-Nov-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-Nov-P1-1_p10.png"
+    ],
+    "statementLatex": "For $x \\in \\mathbb{R}$, the functions $f$ and $g$ are defined by $f(x) = -x^2 + 4x + p$ and $g(x) = x^2 + qx - 1$, where $p$ and $q$ are non-zero constants. The graph of $y = f(x)$ has a vertex at $A$ and the graph of $y = g(x)$ has a vertex at $B$. Points $A$ and $B$ both lie on the line $y = 2x - 1$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that $p = -1$."
+      },
+      {
+        "label": "(b)",
+        "marks": 5,
+        "promptLatex": "Find the value of $q$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find the $x$-coordinate of vertex $A$ and substitute into the line",
+        "marks": [
+          "(A1)",
+          "(M1)"
+        ],
+        "contentLatex": "The $x$-coordinate of vertex $A$ is $x_A = -\\frac{4}{2(-1)} = 2$. Since $A$ lies on $y = 2x - 1$, $y_A = 2(2) - 1 = 3$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Substitute $A(2, 3)$ into $f(x)$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$3 = -(2)^2 + 4(2) + p = 4 + p \\implies p = -1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Express vertex $B$ in terms of $q$",
+        "marks": [
+          "(A1)",
+          "(M1)"
+        ],
+        "contentLatex": "The $x$-coordinate of vertex $B$ is $x_B = -\\frac{q}{2}$. Since $B$ lies on $y = 2x - 1$, $y_B = 2\\left(-\\frac{q}{2}\\right) - 1 = -q - 1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Substitute $B$ into $g(x)$ and solve for $q$",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$-q - 1 = \\left(-\\frac{q}{2}\\right)^2 + q\\left(-\\frac{q}{2}\\right) - 1 \\implies -q = \\frac{q^2}{4} - \\frac{q^2}{2} = -\\frac{q^2}{4} \\implies q^2 - 4q = 0.$$ Since $q \\ne 0$, $q = 4$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown ($p = -1$) &nbsp; (b) $q = 4$",
+    "msNotes": "In (a), award no marks if $x = 0$ is substituted into $-x^2 + 4x + p = 2x - 1$."
+  },
+  {
+    "id": "2025-Nov-P1-1-Q7",
+    "source": "2025 Nov P1 TZ1 · Q7",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 7,
+    "section": "B",
+    "marks": 14,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.5",
+    "subtopicName": "Composite & Inverse Functions",
+    "archetype": "Linear Composite & Inverse Functions",
+    "difficulty": "Medium",
+    "pdfFile": "2025-Nov-P1-1.pdf",
+    "pdfPage": 11,
+    "msFile": "2025-Nov-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-Nov-P1-1_p11.png",
+      "assets/pages/2025-Nov-P1-1_p12.png"
+    ],
+    "statementLatex": "Consider the function $f(x) = 2x + 3$ where $x \\in \\mathbb{R}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Find $f(2)$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Find $f^{-1}(x)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The following diagram shows part of the graph of a linear function $h$. The graph has $x$-intercept $2$ and $y$-intercept $-1$. Write down an expression for $h(x)$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Solve the equation $h^{-1}(x) = -2$."
+      },
+      {
+        "label": "(d)",
+        "marks": 4,
+        "promptLatex": "Consider the function $g(x) = mx + c$, where $x \\in \\mathbb{R}$ and $m, c \\in \\mathbb{Q}$. Given that $h(x) = (f^{-1} \\circ g)(x)$, find the value of $m$ and the value of $c$."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "A function $k$ exists such that $h(k(x)) = x$. Find an expression for $k(x)$."
+      },
+      {
+        "label": "(f)",
+        "marks": 1,
+        "promptLatex": "State the single transformation that maps the graph of $y = k(x)$ onto the graph of $y = h(x)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Evaluate $f(2)$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$f(2) = 2(2) + 3 = 7$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Interchange $x$ and $y$ to invert $f$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Setting $x = 2y + 3$ gives $f^{-1}(x) = \\frac{x - 3}{2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Write equation of line $h$ from its intercepts",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Gradient is $\\frac{0 - (-1)}{2 - 0} = \\frac{1}{2}$ and $y$-intercept is $-1$, so $h(x) = \\frac{1}{2}x - 1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Evaluate $x = h(-2)$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$h^{-1}(x) = -2 \\implies x = h(-2) = \\frac{1}{2}(-2) - 1 = -2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Apply $f$ to $h(x) = f^{-1}(g(x))$ (or compose directly)",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Since $h(x) = f^{-1}(g(x))$, we have $g(x) = f(h(x))$: $$g(x) = 2\\left(\\frac{1}{2}x - 1\\right) + 3 = x - 2 + 3 = x + 1.$$ Comparing with $mx + c$ gives $m = 1$ and $c = 1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Recognize $k(x) = h^{-1}(x)$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Since $h(k(x)) = x$, $k$ is the inverse of $h$. Solving $x = \\frac{1}{2}y - 1$ gives $k(x) = 2x + 2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "State the geometric transformation between a function and its inverse",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Reflection in the line $y = x$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $7$ &nbsp; (a)(ii) $\\frac{x - 3}{2}$ &nbsp; (b) $\\frac{1}{2}x - 1$ &nbsp; (c) $-2$ &nbsp; (d) $m = 1, c = 1$ &nbsp; (e) $2x + 2$ &nbsp; (f) Reflection in $y = x$",
+    "msNotes": "In the exam, (a)(i) and (a)(ii) share a combined [3] bracket."
+  },
+  {
+    "id": "2025-Nov-P1-1-Q8",
+    "source": "2025 Nov P1 TZ1 · Q8",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 8,
+    "section": "B",
+    "marks": 14,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.7",
+    "subtopicName": "Second Derivative & Graphical Behaviour ($f, f', f''$)",
+    "archetype": "Curve Sketching from First & Second Derivatives",
+    "difficulty": "Hard",
+    "pdfFile": "2025-Nov-P1-1.pdf",
+    "pdfPage": 13,
+    "msFile": "2025-Nov-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2025-Nov-P1-1_p13.png"
+    ],
+    "statementLatex": "The function $f$ has a derivative given by $f'(x) = 3x^2 + 12x - 15$. The graph of $y = f(x)$ has horizontal tangents at the points where $x = a$ and $x = b$, $a < b$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find the value of $a$ and the value of $b$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The first diagram shows three intervals along the $x$-axis defined by $a$ and $b$: $f'(x) > 0$ for $x < a$, $f'(x) < 0$ for $a < x < b$, and $f'(x) > 0$ for $x > b$. State, with a reason, whether there is a local maximum point or a local minimum point on the graph of $y = f(x)$ at $x = a$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The second derivative $f''(x)$ is zero at $x = c$. Find the value of $c$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "The second diagram shows two intervals along the $x$-axis defined by $c$: $f''(x) < 0$ for $x < c$ and $f''(x) > 0$ for $x > c$. State, with a reason, whether there is a point of inflexion on the graph of $y = f(x)$ at $x = c$."
+      },
+      {
+        "label": "(e)",
+        "marks": 4,
+        "promptLatex": "Given that $f(-2) = 36$, find $f(x)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Set $f'(x) = 0$ and solve",
+        "marks": [
+          "(M1)",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$3x^2 + 12x - 15 = 0 \\implies x^2 + 4x - 5 = 0 \\implies (x + 5)(x - 1) = 0$. Since $a < b$, $a = -5$ and $b = 1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Classify stationary point at $x = a$",
+        "marks": [
+          "A1",
+          "R1"
+        ],
+        "contentLatex": "There is a **local maximum** at $x = a$ because $f'(x)$ (the gradient) changes from positive to negative at $x = a$ (or $f''(-5) = -18 < 0$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Differentiate $f'(x)$ and set $f''(c) = 0$",
+        "marks": [
+          "(A1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$f''(x) = 6x + 12$. Setting $6c + 12 = 0$ gives $c = -2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Justify point of inflexion at $x = c$",
+        "marks": [
+          "A1",
+          "R1"
+        ],
+        "contentLatex": "**Yes**, there is a point of inflexion at $x = c$ because $f''(x)$ changes sign (concavity changes from concave down to concave up) at $x = c$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Integrate $f'(x)$ and find the constant using $f(-2) = 36$",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$f(x) = \\int (3x^2 + 12x - 15)\\,dx = x^3 + 6x^2 - 15x + C.$$ Substituting $x = -2, f(-2) = 36$: $$36 = (-2)^3 + 6(-2)^2 - 15(-2) + C = -8 + 24 + 30 + C = 46 + C \\implies C = -10.$$ Thus $f(x) = x^3 + 6x^2 - 15x - 10$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $a = -5, b = 1$ &nbsp; (b) Local maximum &nbsp; (c) $c = -2$ &nbsp; (d) Yes, $f''$ changes sign &nbsp; (e) $f(x) = x^3 + 6x^2 - 15x - 10$",
+    "msNotes": "In (d), award R0 if the only reason given is $f''(c) = 0$."
+  },
+  {
+    "id": "2025-Nov-P1-1-Q9",
+    "source": "2025 Nov P1 TZ1 · Q9",
+    "sourceType": "past-paper",
+    "year": 2025,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 9,
+    "section": "B",
+    "marks": 15,
+    "calculator": false,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.8",
+    "subtopicName": "Solving Trigonometric Equations",
+    "archetype": "Double-Angle Identity, Trig Equation & Exact Half-Angle",
+    "difficulty": "Hard",
+    "pdfFile": "2025-Nov-P1-1.pdf",
+    "pdfPage": 14,
+    "msFile": "2025-Nov-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the trigonometric expression $\\frac{2\\tan\\theta}{1 + \\tan^2\\theta}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that $\\frac{2\\tan\\theta}{1 + \\tan^2\\theta}$ can be expressed as $\\sin 2\\theta$."
+      },
+      {
+        "label": "(b)",
+        "marks": 5,
+        "promptLatex": "Hence, solve the equation $\\frac{2\\tan\\theta}{1 + \\tan^2\\theta} = \\frac{1}{2}$ for $0^\\circ \\le \\theta \\le 180^\\circ$."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Let $x = \\tan 22\\frac{1}{2}^\\circ$. Use the result from part (a) to show that $x^2 - 2\\sqrt{2}x + 1 = 0$."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "Hence, find the exact value of $\\tan 22\\frac{1}{2}^\\circ$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Rewrite $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$ and simplify",
+        "marks": [
+          "(M1)",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{2\\frac{\\sin\\theta}{\\cos\\theta}}{1 + \\frac{\\sin^2\\theta}{\\cos^2\\theta}} = \\frac{2\\frac{\\sin\\theta}{\\cos\\theta}}{\\frac{\\cos^2\\theta + \\sin^2\\theta}{\\cos^2\\theta}} = \\frac{2\\sin\\theta}{\\cos\\theta} \\cdot \\frac{\\cos^2\\theta}{1} = 2\\sin\\theta\\cos\\theta = \\sin 2\\theta.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Solve $\\sin 2\\theta = \\frac{1}{2}$ on $0^\\circ \\le 2\\theta \\le 360^\\circ$",
+        "marks": [
+          "(A1)",
+          "(A1)",
+          "(A1)",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "From part (a), $\\sin 2\\theta = \\frac{1}{2}$. For $0^\\circ \\le 2\\theta \\le 360^\\circ$, $2\\theta = 30^\\circ, 150^\\circ$, so halving gives $$\\theta = 15^\\circ,\\; 75^\\circ.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Substitute $\\theta = 22\\frac{1}{2}^\\circ$ into part (a)",
+        "marks": [
+          "(A1)",
+          "(A1)",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Setting $\\theta = 22\\frac{1}{2}^\\circ$ gives $\\frac{2x}{1 + x^2} = \\sin 45^\\circ = \\frac{1}{\\sqrt{2}}$. Cross-multiplying: $$2\\sqrt{2}x = 1 + x^2 \\implies x^2 - 2\\sqrt{2}x + 1 = 0.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Solve the quadratic and select the root less than $1$",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "Using the quadratic formula: $$x = \\frac{2\\sqrt{2} \\pm \\sqrt{8 - 4}}{2} = \\sqrt{2} \\pm 1.$$ Since $0 < \\tan 22\\frac{1}{2}^\\circ < \\tan 45^\\circ = 1$, we reject $\\sqrt{2} + 1$, giving $\\tan 22\\frac{1}{2}^\\circ = \\sqrt{2} - 1$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown &nbsp; (b) $15^\\circ, 75^\\circ$ &nbsp; (c) Shown &nbsp; (d) $\\sqrt{2} - 1$",
+    "msNotes": "In (b), radians $\\frac{\\pi}{12}, \\frac{5\\pi}{12}$ lose the final A1 since domain is in degrees."
+  },
+  {
+    "id": "2026-May-P1-1-Q1",
+    "source": "2026 May P1 TZ1 · Q1",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 1,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.4",
+    "subtopicName": "Tangents & Normals",
+    "archetype": "Tangent Line to Trigonometric Curve",
+    "difficulty": "Easy",
+    "pdfFile": "2026-May-P1-1.pdf",
+    "pdfPage": 3,
+    "msFile": "2026-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2026-May-P1-1_p3.png"
+    ],
+    "statementLatex": "Consider the function $f(x) = 2x + \\sin x$, $x \\in \\mathbb{R}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find $f'(x)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Hence, find the equation of the tangent to the graph of $f$ at the point where $x = \\pi$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Differentiate term by term",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$f'(x) = 2 + \\cos x$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find the point and gradient at $x = \\pi$",
+        "marks": [
+          "(A1)",
+          "(A1)"
+        ],
+        "contentLatex": "$f(\\pi) = 2\\pi + \\sin\\pi = 2\\pi$ and $f'(\\pi) = 2 + \\cos\\pi = 2 - 1 = 1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Write the tangent line equation",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$y - 2\\pi = 1(x - \\pi) \\implies y = x + \\pi.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $2 + \\cos x$ &nbsp; (b) $y = x + \\pi$",
+    "msNotes": ""
+  },
+  {
+    "id": "2026-May-P1-1-Q2",
+    "source": "2026 May P1 TZ1 · Q2",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 2,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.6",
+    "subtopicName": "Quadratic Functions",
+    "archetype": "Quadratic Symmetry, Vertex & Range",
+    "difficulty": "Easy",
+    "pdfFile": "2026-May-P1-1.pdf",
+    "pdfPage": 4,
+    "msFile": "2026-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2026-May-P1-1_p4.png"
+    ],
+    "statementLatex": "Consider the function $f(x) = 3(x - 2)(x - q)$, where $x \\in \\mathbb{R}$ and $q$ is a real constant. The axis of symmetry of the graph of $f$ has equation $x = 4$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show that $q = 6$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Find the coordinates of the vertex of the graph of $f$."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Hence, write down the range of $f$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use midpoint of roots to find $q$",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "The roots are $x = 2$ and $x = q$. Since the axis of symmetry is halfway between the roots, $\\frac{2 + q}{2} = 4 \\implies 2 + q = 8 \\implies q = 6$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Evaluate $f(4)$ for the vertex",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$f(4) = 3(4 - 2)(4 - 6) = 3(2)(-2) = -12,$$ so the vertex is $(4, -12)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "State the range of the upward-opening parabola",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$f(x) \\ge -12$ (or $y \\ge -12$, $[-12, \\infty)$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown ($q = 6$) &nbsp; (b) $(4, -12)$ &nbsp; (c) $f(x) \\ge -12$",
+    "msNotes": ""
+  },
+  {
+    "id": "2026-May-P1-1-Q3",
+    "source": "2026 May P1 TZ1 · Q3",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 3,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.9",
+    "subtopicName": "Kinematics ($s, v, a$, Displacement & Total Distance)",
+    "archetype": "Displacement from Velocity via Integration",
+    "difficulty": "Easy",
+    "pdfFile": "2026-May-P1-1.pdf",
+    "pdfPage": 5,
+    "msFile": "2026-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A particle $P$ is travelling along a straight line, with displacement measured relative to a point $O$ on the line. The velocity, $v\\text{ m s}^{-1}$, of the particle at time $t$ seconds is given by $v = \\frac{1}{t + 1} + e^{-t}$, where $t \\ge 0$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find $\\int \\left(\\frac{1}{t + 1} + e^{-t}\\right) dt$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Initially the particle is at $O$. Find an expression for the displacement, $s$ metres, in terms of $t$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Integrate term by term",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$\\int \\left(\\frac{1}{t + 1} + e^{-t}\\right) dt = \\ln(t + 1) - e^{-t} + c.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Use initial condition $s(0) = 0$ to find $c$",
+        "marks": [
+          "(M1)",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Since $s = \\int v\\,dt$, substituting $t = 0, s = 0$: $$0 = \\ln(0 + 1) - e^0 + c = 0 - 1 + c \\implies c = 1.$$ Hence $s = \\ln(t + 1) - e^{-t} + 1$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\ln(t + 1) - e^{-t} + c$ &nbsp; (b) $s = \\ln(t + 1) - e^{-t} + 1$",
+    "msNotes": "Condone inclusion or absence of modulus inside $\\ln$ since $t + 1 > 0$."
+  },
+  {
+    "id": "2026-May-P1-1-Q4",
+    "source": "2026 May P1 TZ1 · Q4",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 4,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.3",
+    "subtopicName": "Geometric Sequences & Series",
+    "archetype": "Geometric Sequence & Scientific Notation",
+    "difficulty": "Medium",
+    "pdfFile": "2026-May-P1-1.pdf",
+    "pdfPage": 6,
+    "msFile": "2026-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider a geometric sequence, $u_n$, with common ratio $r$, where each term in the sequence is positive. It is given that $u_6 = 1.6 \\times 10^5$ and $u_8 = 6.4 \\times 10^5$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find the value of $r$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Find the value of $u_1$, giving your answer in the form $a \\times 10^k$, where $1 \\le a < 10$ and $k \\in \\mathbb{Z}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Relate $u_8$ and $u_6$ via $r^2$",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$r^2 = \\frac{u_8}{u_6} = \\frac{6.4 \\times 10^5}{1.6 \\times 10^5} = 4.$$ Since all terms are positive, $r > 0$, so $r = 2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Solve for $u_1$ in scientific notation",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "Using $u_6 = u_1 r^5$: $$u_1 = \\frac{1.6 \\times 10^5}{2^5} = \\frac{160000}{32} = 5000 = 5 \\times 10^3.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $r = 2$ &nbsp; (b) $u_1 = 5 \\times 10^3$",
+    "msNotes": "In (a), do not award final A1 if $r = -2$ is also given and not discarded."
+  },
+  {
+    "id": "2026-May-P1-1-Q5",
+    "source": "2026 May P1 TZ1 · Q5",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 5,
+    "section": "A",
+    "marks": 7,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.7",
+    "subtopicName": "Laws of Exponents & Logarithms",
+    "archetype": "Change of Base & Logarithmic Equations",
+    "difficulty": "Medium",
+    "pdfFile": "2026-May-P1-1.pdf",
+    "pdfPage": 7,
+    "msFile": "2026-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider logarithms of base $25$ and base $5$ for $x > 0$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 4,
+        "promptLatex": "Show that $\\log_{25}(81x^2) = \\log_5 9 + \\log_5 x$ for $x > 0$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Hence, solve the equation $\\log_{25}(81x^2) - \\log_5 4 = \\log_5 \\sqrt[3]{x}$, where $x > 0$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Apply change of base to base $5$ and power rule",
+        "marks": [
+          "M1",
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Using $\\log_{25} u = \\frac{\\log_5 u}{\\log_5 25}$ and $\\log_5 25 = 2$: $$\\log_{25}(81x^2) = \\frac{\\log_5((9x)^2)}{2} = \\frac{2\\log_5(9x)}{2} = \\log_5 9 + \\log_5 x.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Combine logs into $\\log_5 A = \\log_5 B$",
+        "marks": [
+          "(M1)"
+        ],
+        "contentLatex": "Substituting part (a): $$\\log_5 9 + \\log_5 x - \\log_5 4 = \\log_5(x^{1/3}) \\implies \\log_5\\left(\\frac{9x}{4}\\right) = \\log_5\\left(x^{1/3}\\right).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Equate arguments and solve for $x$",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{9x}{4} = x^{1/3} \\implies x^{2/3} = \\frac{4}{9} \\implies x^2 = \\frac{64}{729} \\implies x = \\frac{8}{27} \\quad (\\text{since } x > 0).$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown &nbsp; (b) $x = \\frac{8}{27}$",
+    "msNotes": "Alternative Method 3 in (a) lets $\\log_{25}(81x^2) = a$ so $(9x)^2 = (5^a)^2 \\implies 9x = 5^a$."
+  },
+  {
+    "id": "2026-May-P1-1-Q6",
+    "source": "2026 May P1 TZ1 · Q6",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 6,
+    "section": "A",
+    "marks": 9,
+    "calculator": false,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.11",
+    "subtopicName": "Formal Conditional Probability & Independence",
+    "archetype": "Algebraic Probability & Independence",
+    "difficulty": "Medium",
+    "pdfFile": "2026-May-P1-1.pdf",
+    "pdfPage": 8,
+    "msFile": "2026-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider two events, $A$ and $B$. It is given that $P(A \\cap B') = \\frac{5 + x}{24}$, $P(A \\cap B) = \\frac{7 - x}{12}$ and $P(A' \\cap B) = \\frac{1}{6}$, where $0 \\le x \\le 7$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that $P(A) = \\frac{19 - x}{24}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 6,
+        "promptLatex": "It is given that $A$ and $B$ are independent. Find the possible values of $x$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Sum the disjoint parts of $A$",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$P(A) = P(A \\cap B') + P(A \\cap B) = \\frac{5 + x}{24} + \\frac{7 - x}{12} = \\frac{5 + x + 2(7 - x)}{24} = \\frac{19 - x}{24}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Express $P(B)$ in terms of $x$",
+        "marks": [
+          "(A1)"
+        ],
+        "contentLatex": "$$P(B) = P(A \\cap B) + P(A' \\cap B) = \\frac{7 - x}{12} + \\frac{1}{6} = \\frac{9 - x}{12}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Set $P(A \\cap B) = P(A)P(B)$ and form a quadratic",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{7 - x}{12} = \\left(\\frac{19 - x}{24}\\right)\\left(\\frac{9 - x}{12}\\right) \\implies 24(7 - x) = (19 - x)(9 - x).$$ Expanding gives $168 - 24x = x^2 - 28x + 171 \\implies x^2 - 4x + 3 = 0$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Solve for $x$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$(x - 1)(x - 3) = 0 \\implies x = 1,\\; 3.$$ (Both satisfy $0 \\le x \\le 7$.)",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown &nbsp; (b) $x = 1,\\; 3$",
+    "msNotes": ""
+  },
+  {
+    "id": "2026-May-P1-1-Q7",
+    "source": "2026 May P1 TZ1 · Q7",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 7,
+    "section": "B",
+    "marks": 12,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.8",
+    "subtopicName": "Reciprocal & Simple Rational Functions (Asymptotes)",
+    "archetype": "Rational Function Asymptotes, Intercepts & Translation",
+    "difficulty": "Medium",
+    "pdfFile": "2026-May-P1-1.pdf",
+    "pdfPage": 9,
+    "msFile": "2026-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2026-May-P1-1_p9.png"
+    ],
+    "statementLatex": "Consider the function $f(x) = \\frac{2x - 3}{3 - x}$, $x \\in \\mathbb{R}$, $x \\ne 3$. The graph of $f$ and its asymptotes are shown in the following diagram.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Find the equation of the vertical asymptote."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Find the equation of the horizontal asymptote."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Find the coordinates of the points where the graph of $f$ intersects the coordinate axes."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 3,
+        "promptLatex": "Consider the function $g(x) = x + 4$, $x \\in \\mathbb{R}$. Describe the transformation that transforms the graph of $y = f(x)$ to the graph of $y = (g \\circ f)(x)$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Hence, find the range of $g \\circ f$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Set denominator equal to zero",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Setting $3 - x = 0$ gives the vertical asymptote $x = 3$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Take limit as $x \\to \\pm\\infty$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Dividing numerator and denominator by $x$ (or taking ratio of leading coefficients $\\frac{2}{-1}$): $\\lim_{x \\to \\pm\\infty} f(x) = -2$, so the horizontal asymptote is $y = -2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find the $x$-intercept and $y$-intercept",
+        "marks": [
+          "(M1)",
+          "A1",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "For the $x$-intercept, $2x - 3 = 0 \\implies x = \\frac{3}{2}$, giving $\\left(\\frac{3}{2}, 0\\right)$. For the $y$-intercept, $f(0) = \\frac{-3}{3} = -1$, giving $(0, -1)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Identify $(g \\circ f)(x) = f(x) + 4$",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Since $(g \\circ f)(x) = g(f(x)) = f(x) + 4$, the transformation is a **translation $4$ units upwards** (or by vector $\\begin{pmatrix} 0 \\\\ 4 \\end{pmatrix}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Shift the horizontal asymptote up by $4$ units",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "The horizontal asymptote moves from $y = -2$ to $y = -2 + 4 = 2$, so the range of $g \\circ f$ is $(g \\circ f)(x) \\ne 2$ (or $y < 2 \\cup y > 2$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $x = 3$ &nbsp; (a)(ii) $y = -2$ &nbsp; (b) $\\left(\\frac{3}{2}, 0\\right)$ and $(0, -1)$ &nbsp; (c)(i) Translation $4$ units upwards &nbsp; (c)(ii) $y \\ne 2$",
+    "msNotes": "In (a) and (c), subparts share combined mark brackets [3] and [5]. In (c)(i), 'translation' or 'shift' is required (do not accept 'move')."
+  },
+  {
+    "id": "2026-May-P1-1-Q8",
+    "source": "2026 May P1 TZ1 · Q8",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 8,
+    "section": "B",
+    "marks": 15,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.8",
+    "subtopicName": "Local Extrema, Optimization & Points of Inflection",
+    "archetype": "Cubic Parameter Finding & Stationary Points",
+    "difficulty": "Hard",
+    "pdfFile": "2026-May-P1-1.pdf",
+    "pdfPage": 10,
+    "msFile": "2026-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2026-May-P1-1_p10.png"
+    ],
+    "statementLatex": "Consider the function $f(x) = ax^3 + bx^2 + cx + d$, where $x \\in \\mathbb{R}$ and where $a, b, c$ and $d$ are real constants. The graph of $f$ has a point of inflexion at $(-2, -2c + d + 24)$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 6,
+        "promptLatex": "Show that $a = \\frac{3}{2}$ and $b = 9$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "It is given that the tangents to the graph of $f$ at $x = -3$ and $x = k$ are horizontal. Show that $c = \\frac{27}{2}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "Find the value of $k$."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "State whether $f$ has a local maximum or a local minimum at $x = k$, justifying your answer."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The graph of $f$ intersects the $y$-axis at the point $P$. Show that the tangent to the graph of $f$ at $x = -3$ passes through $P$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use $f''(-2) = 0$ to relate $a$ and $b$",
+        "marks": [
+          "(A1)",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Differentiating twice: $f'(x) = 3ax^2 + 2bx + c$ and $f''(x) = 6ax + 2b$. Since there is a point of inflexion at $x = -2$, $f''(-2) = -12a + 2b = 0 \\implies b = 6a$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Equate $f(-2)$ to $-2c + d + 24$ and solve",
+        "marks": [
+          "A1",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$f(-2) = -8a + 4b - 2c + d = -2c + d + 24 \\implies -8a + 4b = 24 \\implies -2a + b = 6.$$ Substituting $b = 6a$ gives $4a = 6 \\implies a = \\frac{3}{2}$ and $b = 9$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Use $f'(-3) = 0$ to find $c$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "With $f'(x) = \\frac{9}{2}x^2 + 18x + c$, setting $f'(-3) = 0$ gives $$\\frac{9}{2}(9) + 18(-3) + c = 0 \\implies \\frac{81}{2} - 54 + c = 0 \\implies c = \\frac{27}{2}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Solve $f'(k) = 0$ for the second stationary point",
+        "marks": [
+          "(A1)",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{9}{2}k^2 + 18k + \\frac{27}{2} = 0 \\implies k^2 + 4k + 3 = 0 \\implies (k + 1)(k + 3) = 0.$$ Thus $k = -1$ (also by symmetry around $x = -2$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Classify $x = -1$ using $f''(-1)$",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$f''(-1) = 9(-1) + 18 = 9 > 0$ (or $f'(x)$ changes from negative to positive at $x = -1$), so $f$ has a **local minimum** at $x = -1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Show $f(-3) = d$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "At $x = -3$, the tangent is horizontal with equation $y = f(-3)$. Computing: $$f(-3) = \\frac{3}{2}(-3)^3 + 9(-3)^2 + \\frac{27}{2}(-3) + d = -\\frac{81}{2} + 81 - \\frac{81}{2} + d = d.$$ Since $P$ is $(0, f(0)) = (0, d)$, the horizontal tangent $y = d$ passes through $P$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown &nbsp; (b)(i) Shown &nbsp; (b)(ii) $k = -1$ &nbsp; (b)(iii) Local minimum &nbsp; (c) Shown ($f(-3) = d$)",
+    "msNotes": "In the exam, (b)(i)-(iii) share a combined [7] bracket."
+  },
+  {
+    "id": "2026-May-P1-1-Q9",
+    "source": "2026 May P1 TZ1 · Q9",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ1",
+    "qnum": 9,
+    "section": "B",
+    "marks": 15,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.6",
+    "subtopicName": "Differentiation Rules (Chain, Product, Quotient; $\\sin, \\cos, e^x, \\ln x$)",
+    "archetype": "Trigonometric Optimization via Quotient Rule",
+    "difficulty": "Hard",
+    "pdfFile": "2026-May-P1-1.pdf",
+    "pdfPage": 11,
+    "msFile": "2026-May-P1-1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2026-May-P1-1_p11.png",
+      "assets/pages/2026-May-P1-1_p12.png"
+    ],
+    "statementLatex": "Eleanor uses the handle on a heavy suitcase to pull it so that it moves horizontally along the floor. The handle makes an angle of $\\theta$ radians with the horizontal, as shown in the diagram. The magnitude, $F$ Newtons, of the minimum force that Eleanor needs to apply is given by $F(\\theta) = \\frac{A}{\\cos\\theta + \\mu\\sin\\theta}$, where $0 \\le \\theta < \\frac{\\pi}{2}$ and $\\mu \\in \\mathbb{R}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "When the handle is horizontal, $F = 300$. Show that $A = 300$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "In the case when $\\theta = \\frac{\\pi}{6}$, $F = 100\\sqrt{3}$. Show that $\\mu = \\sqrt{3}$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 3,
+        "promptLatex": "Eleanor wishes to minimize the magnitude of the force she needs to apply. To achieve this, she holds the handle at the angle $\\alpha$, where $0 < \\alpha < \\frac{\\pi}{2}$. Show that $\\frac{dF}{d\\theta} = \\frac{300(\\sin\\theta - \\sqrt{3}\\cos\\theta)}{(\\cos\\theta + \\sqrt{3}\\sin\\theta)^2}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 6,
+        "promptLatex": "Hence, show that $\\alpha = \\frac{\\pi}{3}$ and find the corresponding value of $F(\\alpha)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Substitute $\\theta = 0$ and $F = 300$",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$300 = \\frac{A}{\\cos 0 + \\mu\\sin 0} = \\frac{A}{1 + 0} \\implies A = 300.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Substitute $\\theta = \\frac{\\pi}{6}$ and $F = 100\\sqrt{3}$",
+        "marks": [
+          "A1",
+          "A1",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Using $\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}$ and $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$: $$100\\sqrt{3} = \\frac{300}{\\frac{\\sqrt{3}}{2} + \\frac{1}{2}\\mu} \\implies \\sqrt{3}(\\sqrt{3} + \\mu) = 6 \\implies 3 + \\sqrt{3}\\mu = 6 \\implies \\mu = \\frac{3}{\\sqrt{3}} = \\sqrt{3}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Differentiate $F(\\theta)$ using the quotient (or chain) rule",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Let $u = 300$ and $v = \\cos\\theta + \\sqrt{3}\\sin\\theta$, so $\\frac{dv}{d\\theta} = -\\sin\\theta + \\sqrt{3}\\cos\\theta$. By the quotient rule: $$\\frac{dF}{d\\theta} = \\frac{0 - 300(-\\sin\\theta + \\sqrt{3}\\cos\\theta)}{(\\cos\\theta + \\sqrt{3}\\sin\\theta)^2} = \\frac{300(\\sin\\theta - \\sqrt{3}\\cos\\theta)}{(\\cos\\theta + \\sqrt{3}\\sin\\theta)^2}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Set $\\frac{dF}{d\\theta} = 0$ at $\\theta = \\alpha$ and solve for $\\alpha$",
+        "marks": [
+          "M1",
+          "A1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Setting the numerator to zero gives $\\sin\\alpha - \\sqrt{3}\\cos\\alpha = 0 \\implies \\tan\\alpha = \\sqrt{3}$. Since $0 < \\alpha < \\frac{\\pi}{2}$, $\\alpha = \\frac{\\pi}{3}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Evaluate $F\\left(\\frac{\\pi}{3}\\right)$",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$F\\left(\\frac{\\pi}{3}\\right) = \\frac{300}{\\cos\\frac{\\pi}{3} + \\sqrt{3}\\sin\\frac{\\pi}{3}} = \\frac{300}{\\frac{1}{2} + \\sqrt{3}\\left(\\frac{\\sqrt{3}}{2}\\right)} = \\frac{300}{2} = 150.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown ($A=300$) &nbsp; (b) Shown ($\\mu=\\sqrt{3}$) &nbsp; (c)(i) Shown &nbsp; (c)(ii) $\\alpha = \\frac{\\pi}{3}$, $F(\\alpha) = 150$",
+    "msNotes": "In the exam, (c)(i) and (c)(ii) share a combined [9] bracket."
+  },
+  {
+    "id": "2026-May-P1-3-Q1",
+    "source": "2026 May P1 TZ3 · Q1",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 1,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 4,
+    "topicName": "Statistics & Probability",
+    "subtopic": "SL 4.1",
+    "subtopicName": "Sampling, Populations & Outliers",
+    "archetype": "Stratified Sampling, Box Plots & Outliers",
+    "difficulty": "Easy",
+    "pdfFile": "2026-May-P1-3.pdf",
+    "pdfPage": 3,
+    "msFile": "2026-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2026-May-P1-3_p3.png",
+      "assets/pages/2026-May-P1-3_p4.png"
+    ],
+    "statementLatex": "A school has $600$ students across four grade levels: Grade 9 ($114$), Grade 10 ($179$), Grade 11 ($137$), and Grade 12 ($170$). A group of $60$ students was surveyed using a stratified sampling technique, such that each grade in the sample was proportional to the population. Each student was asked how much allowance, in Singapore dollars (SGD), they received per week.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find the number of Grade $12$ students in the sample."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The results of the survey are summarized in the box and whisker diagram (with minimum $28$, $Q_1 = 66$, median $80$, $Q_3 = a$, maximum $110$). State the median."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "The interquartile range is SGD $24$. Write down the value of $a$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "An outlier is a value that is less than $Q_1 - 1.5 \\times \\text{IQR}$ or greater than $Q_3 + 1.5 \\times \\text{IQR}$. Determine the smallest possible allowance, from the sample, that is not an outlier."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate the proportional Grade 12 sample size",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{170}{600} \\times 60 = 17.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Read the median from the box plot",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The median is $80$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Add IQR to $Q_1$ to find $a = Q_3$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$a = Q_1 + \\text{IQR} = 66 + 24 = 90$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Compute the lower outlier boundary",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$Q_1 - 1.5 \\times \\text{IQR} = 66 - 1.5 \\times 24 = 66 - 36 = 30$. Thus the smallest possible non-outlier allowance is SGD $30$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $17$ &nbsp; (b) $80$ &nbsp; (c) $90$ &nbsp; (d) SGD $30$",
+    "msNotes": "In (d), $30$ itself is not an outlier (outliers are strictly less than $Q_1 - 1.5 \\times \\text{IQR}$). Answering $31$ loses A1."
+  },
+  {
+    "id": "2026-May-P1-3-Q2",
+    "source": "2026 May P1 TZ3 · Q2",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 2,
+    "section": "A",
+    "marks": 7,
+    "calculator": false,
+    "topic": 3,
+    "topicName": "Geometry & Trigonometry",
+    "subtopic": "SL 3.2",
+    "subtopicName": "Sine Rule, Cosine Rule & Area of a Triangle",
+    "archetype": "Cosine Rule & Exact Triangle Area",
+    "difficulty": "Easy",
+    "pdfFile": "2026-May-P1-3.pdf",
+    "pdfPage": 5,
+    "msFile": "2026-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2026-May-P1-3_p5.png"
+    ],
+    "statementLatex": "The following diagram shows triangle $ABC$. It is known that $AB = 5\\text{ cm}$, $BC = 6\\text{ cm}$, and $\\cos\\widehat{ABC} = \\frac{1}{5}$ where $\\widehat{ABC}$ is acute.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find $AC$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Show that $\\sin\\widehat{ABC} = \\frac{2\\sqrt{6}}{5}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Hence, find the area of triangle $ABC$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Apply the cosine rule",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$AC^2 = 5^2 + 6^2 - 2(5)(6)\\left(\\frac{1}{5}\\right) = 25 + 36 - 12 = 49 \\implies AC = 7\\text{ cm}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Use $\\sin^2\\theta + \\cos^2\\theta = 1$ (since $\\widehat{ABC}$ is acute)",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\sin^2\\widehat{ABC} = 1 - \\left(\\frac{1}{5}\\right)^2 = \\frac{24}{25} \\implies \\sin\\widehat{ABC} = \\frac{\\sqrt{24}}{5} = \\frac{2\\sqrt{6}}{5}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Apply the triangle area formula",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\text{Area} = \\frac{1}{2}(5)(6)\\left(\\frac{2\\sqrt{6}}{5}\\right) = 6\\sqrt{6}\\text{ cm}^2.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $7\\text{ cm}$ &nbsp; (b)(i) Shown &nbsp; (b)(ii) $6\\sqrt{6}\\text{ cm}^2$",
+    "msNotes": "In (b), (i) and (ii) share a combined [4] bracket."
+  },
+  {
+    "id": "2026-May-P1-3-Q3",
+    "source": "2026 May P1 TZ3 · Q3",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 3,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.9",
+    "subtopicName": "Binomial Theorem",
+    "archetype": "Binomial Expansion Coefficient Equations",
+    "difficulty": "Medium",
+    "pdfFile": "2026-May-P1-3.pdf",
+    "pdfPage": 6,
+    "msFile": "2026-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the expansion of $(1 + mx)^8$, where $m \\in \\mathbb{R}$ and $m > 0$. The coefficient of $x^3$ is eight times the coefficient of $x^2$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that $\\binom{8}{3} = 56$."
+      },
+      {
+        "label": "(b)",
+        "marks": 5,
+        "promptLatex": "Find the value of $m$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Evaluate the binomial coefficient directly",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$\\binom{8}{3} = \\frac{8!}{3!\\,5!} = \\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = 56.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Write the coefficients of $x^3$ and $x^2$",
+        "marks": [
+          "(M1)",
+          "(A1)"
+        ],
+        "contentLatex": "The $x^3$ term has coefficient $\\binom{8}{3}m^3 = 56m^3$ and the $x^2$ term has coefficient $\\binom{8}{2}m^2 = 28m^2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Equate and solve for $m > 0$",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$56m^3 = 8(28m^2) \\implies 56m^3 = 224m^2 \\implies m = \\frac{224}{56} = 4 \\quad (\\text{since } m > 0).$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown ($56$) &nbsp; (b) $m = 4$",
+    "msNotes": "In (a), Pascal's triangle up to Row 8 is also accepted."
+  },
+  {
+    "id": "2026-May-P1-3-Q4",
+    "source": "2026 May P1 TZ3 · Q4",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 4,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 1,
+    "topicName": "Number & Algebra",
+    "subtopic": "SL 1.7",
+    "subtopicName": "Laws of Exponents & Logarithms",
+    "archetype": "Simultaneous Logarithmic Equations",
+    "difficulty": "Medium",
+    "pdfFile": "2026-May-P1-3.pdf",
+    "pdfPage": 7,
+    "msFile": "2026-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "In this question, $p$ and $r$ are positive integers greater than $1$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Given that $\\log_3 p = 3 + \\log_3 r$, show that $p = 27r$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Hence, find the value of $r$ and the value of $p$ that satisfy the simultaneous equations $\\log_3 p = 3 + \\log_3 r$ and $\\log_r p = 4$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Rewrite $3$ as $\\log_3 27$ (or exponentiate)",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\log_3 p = \\log_3 27 + \\log_3 r = \\log_3(27r) \\implies p = 27r.$$ (Or $\\log_3\\left(\\frac{p}{r}\\right) = 3 \\implies \\frac{p}{r} = 3^3 = 27$.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Substitute $p = 27r$ into $\\log_r p = 4$",
+        "marks": [
+          "(M1)",
+          "(A1)"
+        ],
+        "contentLatex": "$$\\log_r(27r) = 4 \\implies r^4 = 27r \\implies r^3 = 27 \\quad (\\text{since } r > 1).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Solve for $r$ and $p$",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$r = \\sqrt[3]{27} = 3$, and $p = 27(3) = 81$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown ($p = 27r$) &nbsp; (b) $r = 3$, $p = 81$",
+    "msNotes": ""
+  },
+  {
+    "id": "2026-May-P1-3-Q5",
+    "source": "2026 May P1 TZ3 · Q5",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 5,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.10",
+    "subtopicName": "Indefinite Integration & Substitution / Inspection",
+    "archetype": "Integration by Substitution",
+    "difficulty": "Medium",
+    "pdfFile": "2026-May-P1-3.pdf",
+    "pdfPage": 8,
+    "msFile": "2026-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Let $y = x^4 - \\sin 4x$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Find $\\frac{dy}{dx}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Hence, or otherwise, find $\\int (x^4 - \\sin 4x)^7(x^3 - \\cos 4x)\\,dx$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Differentiate $x^4 - \\sin 4x$",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{dy}{dx} = 4x^3 - 4\\cos 4x.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Use substitution $u = x^4 - \\sin 4x$ (or inspection)",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "Let $u = x^4 - \\sin 4x$, so $\\frac{du}{dx} = 4(x^3 - \\cos 4x)$ and $(x^3 - \\cos 4x)\\,dx = \\frac{1}{4}\\,du$. Then $$\\int u^7 \\cdot \\frac{1}{4}\\,du = \\frac{1}{32}u^8 + c = \\frac{1}{32}(x^4 - \\sin 4x)^8 + c.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $4x^3 - 4\\cos 4x$ &nbsp; (b) $\\frac{1}{32}(x^4 - \\sin 4x)^8 + c$",
+    "msNotes": ""
+  },
+  {
+    "id": "2026-May-P1-3-Q6",
+    "source": "2026 May P1 TZ3 · Q6",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 6,
+    "section": "A",
+    "marks": 6,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.5",
+    "subtopicName": "Composite & Inverse Functions",
+    "archetype": "Rational Inverse & Composite Functions",
+    "difficulty": "Medium",
+    "pdfFile": "2026-May-P1-3.pdf",
+    "pdfPage": 9,
+    "msFile": "2026-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The function $f$ is defined by $f(x) = 4 - \\frac{7}{3x + 2}$, where $x \\in \\mathbb{R}$, $x \\ne -\\frac{2}{3}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find an expression for $f^{-1}(x)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "The function $g$ is defined such that $(f \\circ g)(x) = 3x$. Using your answer to part (a) or otherwise, find an expression for $g(x)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Interchange $x$ and $y$ and solve for $y$",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "Setting $x = 4 - \\frac{7}{3y + 2}$ gives $3y + 2 = -\\frac{7}{x - 4}$, so $$f^{-1}(x) = -\\frac{7}{3(x - 4)} - \\frac{2}{3} = \\frac{1 - 2x}{3x - 12} \\quad (x \\ne 4).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Apply $f^{-1}$ to both sides of $f(g(x)) = 3x$",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$g(x) = f^{-1}(3x) = -\\frac{7}{3(3x - 4)} - \\frac{2}{3} = \\frac{1 - 6x}{9x - 12} \\quad \\left(x \\ne \\frac{4}{3}\\right).$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $f^{-1}(x) = \\frac{1 - 2x}{3x - 12}$ ($x \\ne 4$) &nbsp; (b) $g(x) = \\frac{1 - 6x}{9x - 12}$ ($x \\ne \\frac{4}{3}$)",
+    "msNotes": "Equivalent forms such as $-\\frac{7}{3(x-4)} - \\frac{2}{3}$ and $-\\frac{7}{3(3x-4)} - \\frac{2}{3}$ are accepted."
+  },
+  {
+    "id": "2026-May-P1-3-Q7",
+    "source": "2026 May P1 TZ3 · Q7",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 7,
+    "section": "B",
+    "marks": 14,
+    "calculator": false,
+    "topic": 2,
+    "topicName": "Functions",
+    "subtopic": "SL 2.7",
+    "subtopicName": "Quadratic Equations, Inequalities & Discriminant",
+    "archetype": "Quadratic Graph, Intersections & Root Conditions",
+    "difficulty": "Medium",
+    "pdfFile": "2026-May-P1-3.pdf",
+    "pdfPage": 10,
+    "msFile": "2026-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2026-May-P1-3_p10.png"
+    ],
+    "statementLatex": "Consider the quadratic function $f(x) = -(x + 2)(x - 4)$, for $x \\in \\mathbb{R}$. The following diagram shows part of the graph of $f$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Find the $x$-coordinate of each of the $x$-intercepts."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "Find the coordinates of the vertex."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The function $f$ can also be written in the form $f(x) = -(x - h)^2 + k$, where $h, k \\in \\mathbb{R}$. Write down the value of $h$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Write down the value of $k$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The line $y = mx + 4$, where $m \\in \\mathbb{R}$, intersects the graph of $f$ at $x = -2$ and $x = 2$. Determine the value of $m$."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "Consider the equation $-x^2 + 2x + 8 - p = 0$, where $p \\in \\mathbb{R}$. By considering the graph of $f$, or otherwise, find the range of possible values of $p$ such that this equation has two distinct real roots."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "Find the range of possible values of $p$ such that this equation has two distinct positive real roots."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Set $f(x) = 0$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$-(x + 2)(x - 4) = 0 \\implies x = -2,\\; 4$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Find the midpoint of roots and evaluate $f$",
+        "marks": [
+          "A1",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "The $x$-coordinate of the vertex is $x = \\frac{-2 + 4}{2} = 1$, and $f(1) = -(1 + 2)(1 - 4) = 9$, so the vertex is $(1, 9)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Identify $h$ from vertex $(1, 9)$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$h = 1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Identify $k$ from vertex $(1, 9)$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$k = 9$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Use the intersection points to find gradient $m$",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "At $x = -2$, $y = f(-2) = 0$, and at $x = 2$, $y = f(2) = -(4)(-2) = 8$. Substituting into $y = mx + 4$ (or gradient between $(-2, 0)$ and $(2, 8)$): $$m = \\frac{8 - 0}{2 - (-2)} = 2.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Shift $f(x)$ vertically by $p$ (or check discriminant)",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Note that $f(x) = -x^2 + 2x + 8$, so the equation is $f(x) = p$. Since the maximum value of $f$ at the vertex is $9$, $f(x) = p$ has two distinct real roots when $p < 9$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Require both roots to be strictly positive",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "The $y$-intercept is $f(0) = 8$. For the downward parabola $f(x) - p$ to have two distinct positive $x$-intercepts, the horizontal line $y = p$ must lie strictly above $y = f(0) = 8$ and strictly below the vertex $y = 9$: $$8 < p < 9.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $-2, 4$ &nbsp; (a)(ii) $(1, 9)$ &nbsp; (b)(i) $1$ &nbsp; (b)(ii) $9$ &nbsp; (c) $m = 2$ &nbsp; (d)(i) $p < 9$ &nbsp; (d)(ii) $8 < p < 9$",
+    "msNotes": "In the exam, combined brackets are (a) [5], (b) [2], (d) [4]."
+  },
+  {
+    "id": "2026-May-P1-3-Q8",
+    "source": "2026 May P1 TZ3 · Q8",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 8,
+    "section": "B",
+    "marks": 16,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.11",
+    "subtopicName": "Definite Integrals & Area Under / Between Curves",
+    "archetype": "Trigonometric Intersections & Enclosed Area",
+    "difficulty": "Hard",
+    "pdfFile": "2026-May-P1-3.pdf",
+    "pdfPage": 11,
+    "msFile": "2026-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The functions $f$ and $g$ are defined for $0 \\le x \\le \\pi$ by $f(x) = \\sin 2x$ and $g(x) = 1 - \\cos 2x$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 6,
+        "promptLatex": "Solve the equation $f(x) = g(x)$ for $0 \\le x \\le \\pi$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Sketch the graphs of $y = f(x)$ and $y = g(x)$ on the same set of axes, clearly labelling the points of intersection with their coordinates."
+      },
+      {
+        "label": "(c)",
+        "marks": 6,
+        "promptLatex": "The graphs of $f$ and $g$ intersect at $x = a$ and $x = b$, where $0 < a < b$. Find the area of the region enclosed by the graphs of $f$ and $g$ for $a \\le x \\le b$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use double-angle identities and factorize",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "(M1)"
+        ],
+        "contentLatex": "Setting $\\sin 2x = 1 - \\cos 2x$ and substituting $\\sin 2x = 2\\sin x\\cos x$ and $\\cos 2x = 1 - 2\\sin^2 x$: $$2\\sin x\\cos x = 2\\sin^2 x \\implies 2\\sin x(\\cos x - \\sin x) = 0.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Solve both factors on $0 \\le x \\le \\pi$",
+        "marks": [
+          "(M1)",
+          "A2"
+        ],
+        "contentLatex": "Either $\\sin x = 0 \\implies x = 0, \\pi$, or $\\sin x = \\cos x \\implies \\tan x = 1 \\implies x = \\frac{\\pi}{4}$. Thus $x = 0,\\; \\frac{\\pi}{4},\\; \\pi$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Sketch both curves and label intersection coordinates",
+        "marks": [
+          "A1",
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Sketch $y = \\sin 2x$ (period $\\pi$, amplitude $1$, starting at $(0,0)$) and $y = 1 - \\cos 2x$ (period $\\pi$, range $[0, 2]$, minimum at $(0, 0)$ and $(\\pi, 0)$, maximum $2$ at $x = \\frac{\\pi}{2}$). Label intersection points $(0, 0)$, $\\left(\\frac{\\pi}{4}, 1\\right)$, and $(\\pi, 0)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Set up the definite integral from $a = \\frac{\\pi}{4}$ to $b = \\pi$",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "On $\\left[\\frac{\\pi}{4}, \\pi\\right]$, $1 - \\cos 2x \\ge \\sin 2x$, so $$\\text{Area} = \\int_{\\pi/4}^{\\pi} (1 - \\cos 2x - \\sin 2x)\\,dx = \\left[x - \\frac{\\sin 2x}{2} + \\frac{\\cos 2x}{2}\\right]_{\\pi/4}^{\\pi}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Evaluate at the limits",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$\\left(\\pi - \\frac{\\sin 2\\pi}{2} + \\frac{\\cos 2\\pi}{2}\\right) - \\left(\\frac{\\pi}{4} - \\frac{\\sin(\\pi/2)}{2} + \\frac{\\cos(\\pi/2)}{2}\\right) = \\left(\\pi + \\frac{1}{2}\\right) - \\left(\\frac{\\pi}{4} - \\frac{1}{2}\\right) = \\frac{3\\pi}{4} + 1.$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $0, \\frac{\\pi}{4}, \\pi$ &nbsp; (b) Intersections $(0,0)$, $\\left(\\frac{\\pi}{4}, 1\\right)$, $(\\pi,0)$ &nbsp; (c) $\\frac{3\\pi}{4} + 1$",
+    "msNotes": "In (a), Method 2 squares both sides of $\\sin 2x = 1 - \\cos 2x$ and checks extraneous solutions."
+  },
+  {
+    "id": "2026-May-P1-3-Q9",
+    "source": "2026 May P1 TZ3 · Q9",
+    "sourceType": "past-paper",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1",
+    "tz": "TZ3",
+    "qnum": 9,
+    "section": "B",
+    "marks": 14,
+    "calculator": false,
+    "topic": 5,
+    "topicName": "Calculus",
+    "subtopic": "SL 5.7",
+    "subtopicName": "Second Derivative & Graphical Behaviour ($f, f', f''$)",
+    "archetype": "Quotient Rule, Normals & Absence of Inflection",
+    "difficulty": "Hard",
+    "pdfFile": "2026-May-P1-3.pdf",
+    "pdfPage": 12,
+    "msFile": "2026-May-P1-3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/2026-May-P1-3_p12.png",
+      "assets/pages/2026-May-P1-3_p13.png"
+    ],
+    "statementLatex": "Consider the function $h(x) = \\frac{e^{2x} + x}{x}$, for $x > 0$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 4,
+        "promptLatex": "Show that $h'(x) = \\frac{e^{2x}(2x - 1)}{x^2}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Find the values of $x$ for which $h$ is an increasing function."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Find the equation of the normal to the curve $y = h(x)$ at the point $(1, e^2 + 1)$."
+      },
+      {
+        "label": "(d)",
+        "marks": 4,
+        "promptLatex": "The second derivative of $h$ is given by $h''(x) = \\frac{2e^{2x}(2x^2 - 2x + 1)}{x^3}$. Show that the graph of $h$ does **not** have a point of inflexion."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Differentiate using the quotient rule",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$h'(x) = \\frac{x(2e^{2x} + 1) - (e^{2x} + x)(1)}{x^2} = \\frac{2xe^{2x} + x - e^{2x} - x}{x^2} = \\frac{e^{2x}(2x - 1)}{x^2}.$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Solve $h'(x) > 0$ for $x > 0$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "For $x > 0$, $e^{2x} > 0$ and $x^2 > 0$, so $h'(x) > 0 \\iff 2x - 1 > 0 \\iff x > \\frac{1}{2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Find normal gradient at $x = 1$ and write line equation",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "At $x = 1$, $h'(1) = \\frac{e^2(2 - 1)}{1^2} = e^2$, so the normal gradient is $-\\frac{1}{e^2}$. Using $(1, e^2 + 1)$: $$y - (e^2 + 1) = -\\frac{1}{e^2}(x - 1) \\quad \\left(\\text{or } y = -\\frac{1}{e^2}x + \\frac{1}{e^2} + e^2 + 1\\right).$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Show $h''(x) = 0$ has no real solutions via discriminant",
+        "marks": [
+          "(M1)",
+          "R1",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "Setting $h''(x) = 0$: since $2e^{2x} > 0$ and $x^3 > 0$, any root must satisfy $2x^2 - 2x + 1 = 0$. Checking the discriminant: $$\\Delta = (-2)^2 - 4(2)(1) = 4 - 8 = -4 < 0.$$ Thus $h''(x) \\ne 0$ for all $x > 0$, so the graph of $h$ has no point of inflexion.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Shown &nbsp; (b) $x > \\frac{1}{2}$ &nbsp; (c) $y - (e^2 + 1) = -\\frac{1}{e^2}(x - 1)$ &nbsp; (d) Shown ($\\Delta = -4 < 0 \\implies h''(x) \\ne 0$)",
+    "msNotes": ""
+  }
+]

@@ -1,0 +1,290 @@
+// Guest mode works independently of this module, Google and Cloudflare.
+window.setupMathfolioSync = function(guest,display) {
+  'use strict';
+  if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
+  const $ = sel => document.querySelector(sel);
+  const accountButton = document.createElement('button');
+  accountButton.id = 'account-button';
+  accountButton.className = 'btn soft';
+  accountButton.innerHTML = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg><span>Sign in</span>';
+  $('#theme').after(accountButton);
+  const dialog = document.createElement('dialog');
+  dialog.id = 'account-dialog';
+  dialog.setAttribute('aria-labelledby','account-title');
+  dialog.innerHTML = `
+    <form method="dialog"><h2 id="account-title">Sync your progress</h2>
+      <button class="icon-btn" aria-label="Close account window">×</button></form>
+    <div id="guest-options">
+      <p>Use Google to sync bookmarks and completed questions across devices. Your theme stays in this browser.</p>
+      <label id="merge-label"><input type="checkbox" id="merge-guest">Include this browser’s guest progress</label>
+      <div id="google-button"></div>
+      <button class="btn" id="login-retry" hidden>Try again</button>
+      <button class="btn link" id="continue-guest">Continue as guest</button>
+      <small>Guest progress stays in this browser. Signing in stores your progress and a Google account identifier on Cloudflare. Your first name is used for the session. <a href="/privacy" target="_blank" rel="noopener">Privacy policy</a></small>
+    </div>
+    <div id="signed-options" hidden>
+      <p id="identity"></p>
+      <p id="sync-detail"></p>
+      <button class="btn primary" id="sync-now">Sync now</button>
+      <button class="btn" id="sign-out">Sign out</button>
+      <small>Signing out returns you to this browser’s separate guest progress.</small>
+    </div>
+    <div id="account-message" role="status"></div>`;
+  document.body.append(dialog);
+
+  const changedKey = 'mathfolio.session.changed';
+  const importedKey = 'mathfolio.guest.imported';
+  const read = key => { try { return localStorage.getItem(key); } catch { return null; } };
+  const write = (key,value) => { try { localStorage.setItem(key,value); return true; } catch { return false; } };
+  let active=null, generation=0, googleReady, offset=0, loginAttempt=0;
+  let checking=false, sessionUnknown=true;
+  async function post(route,body={}) {
+    const response = await fetch('/api/'+route,{
+      method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),
+      credentials:'same-origin',cache:'no-store',signal:AbortSignal.timeout(15000)
+    });
+    if (!response.ok) throw Object.assign(Error('Request failed'),{status:response.status});
+    const result = await response.json();
+    offset = result.now-Date.now();
+    return result;
+  }
+
+  function status(text) {
+    const label=active ? active.label : 'Sign in';
+    accountButton.querySelector('span').textContent=label;
+    accountButton.title=active ? label+' · '+text : 'Sign in with Google to sync progress';
+    accountButton.setAttribute('aria-label',accountButton.title);
+    accountButton.classList.toggle('waiting',!!active && text!=='Up to date');
+    $('#sync-detail').textContent=text;
+    $('#account-title').textContent=active ? 'Your account' : 'Sync your progress';
+    $('#identity').textContent=active ? 'Signed in as '+label : '';
+    $('#guest-options').hidden=!!active;
+    $('#signed-options').hidden=!active;
+  }
+  function message(text) { $('#account-message').textContent=text; }
+  function asGuest(note='') {
+    generation++;
+    active=null;
+    guest.read();
+    display(guest);
+    status('');
+    message(note);
+  }
+
+  function createAccount(data) {
+    const {account,label}=data;
+    const prefix='mathfolio.outbox.v1.'+account+'.';
+    let revision=data.revision, base=data.marks, visible={}, busy=false, timer, lastTime=0;
+    const queue=new Map();
+    const localOnly=new Set();
+    function loadQueue() {
+      try {
+        for (let i=localStorage.length-1;i>=0;i--) {
+          const key=localStorage.key(i);
+          if (!key?.startsWith(prefix)) continue;
+          try {
+            const item=JSON.parse(localStorage.getItem(key));
+            if (item && key===prefix+item.id && typeof item.key==='string' && Number.isSafeInteger(item.time)) {
+              // Older versions could leave unsent theme changes in the outbox.
+              if (item.key==='theme') localStorage.removeItem(key);
+              else queue.set(item.id,item);
+            }
+          } catch {}
+        }
+      } catch {}
+    }
+    function project() {
+      visible={...base};
+      for (const edit of queue.values()) {
+        const old=visible[edit.key];
+        if (!old || edit.time>old.time || (edit.time && edit.time===old.time && edit.id>old.id)) visible[edit.key]=edit;
+      }
+    }
+    function show() {
+      if (active!==store) return;
+      project();
+      display(store);
+    }
+    function schedule(ms=300) { clearTimeout(timer); timer=setTimeout(flush,ms); }
+    function enqueue(key,value,seed=false) {
+      const time=seed ? 0 : Math.max(Date.now()+offset,lastTime+1,(visible[key]?.time||0)+1);
+      lastTime=Math.max(lastTime,time);
+      const item={key,value,time,id:crypto.randomUUID()};
+      queue.set(item.id,item);
+      if (!write(prefix+item.id,JSON.stringify(item))) localOnly.add(item.id);
+      if (!seed || !visible[key]) visible[key]=item;
+      status('Waiting to sync');
+      schedule();
+    }
+    async function flush() {
+      if (active!==store || busy) return;
+      clearTimeout(timer);
+      busy=true;
+      loadQueue();
+      const edits=[...queue.values()].slice(0,250);
+      if (edits.length) status('Syncing…');
+      try {
+        const response=await post('progress',{account,revision,edits});
+        if (active!==store || response.account!==account) return;
+        for (const edit of edits) {
+          queue.delete(edit.id);
+          localOnly.delete(edit.id);
+          try { localStorage.removeItem(prefix+edit.id); } catch {}
+        }
+        if (response.marks) {
+          base=response.marks;
+          revision=response.revision;
+        }
+        show();
+        status(queue.size ? 'Waiting to sync' : 'Up to date');
+        if (queue.size) schedule(10);
+      } catch (error) {
+        if (active!==store) return;
+        if (error.status===401) {
+          asGuest('Session ended. Sign in again to sync pending changes.');
+          await checkSession();
+          return;
+        }
+        status(error.status===413 ? 'Account storage limit reached. Download a backup.' :
+          'Sync paused. Reconnect, return to this tab or choose Sync now to retry.');
+      } finally { busy=false; }
+    }
+    const ids=kind=>Object.keys(visible).filter(k=>k.startsWith(kind+'.') && visible[k].value).map(k=>k.slice(kind.length+1));
+    const store={
+      account,label,flush,show,pending:()=>queue.size,
+      read(){ loadQueue(); project(); },
+      relevant:key=>key===null || key.startsWith(prefix),
+      has:(kind,id)=>!!visible[kind+'.'+id]?.value,
+      size:kind=>ids(kind).length,
+      set:(kind,id,on)=>enqueue(kind+'.'+id,on),
+      notice:()=>localOnly.size ? 'Some changes are only in this tab until sync succeeds.' : '',
+      unavailable:()=>localOnly.size>0,
+      backup(){ store.read(); return {format:'mathfolio-progress',version:1,saved:ids('saved'),done:ids('done')}; },
+      restore(file,seed=false) {
+        const kinds=['saved','done'];
+        if (file?.format!=='mathfolio-progress' || file.version!==1 ||
+            !kinds.every(k=>Array.isArray(file[k]) && file[k].every(id=>typeof id==='string' && /^[A-Za-z0-9._-]{1,128}$/.test(id)))) throw Error();
+        let added=0;
+        for (const kind of kinds) for (const id of file[kind]) {
+          const key=kind+'.'+id;
+          if (visible[key]?.value || (seed && visible[key])) continue;
+          enqueue(key,true,seed);
+          added++;
+        }
+        return added;
+      }
+    };
+    store.read();
+    return store;
+  }
+
+  async function checkSession(importFor=null) {
+    const current=++generation;
+    checking=true;
+    try {
+      const data=await post('session');
+      if (current!==generation) return;
+      sessionUnknown=false;
+      if (!data.account) { asGuest(); return; }
+      active=createAccount(data);
+      if (data.account===importFor) {
+        active.restore(guest.backup(),true);
+        write(importedKey,'1');
+      }
+      active.show();
+      status(active.pending() ? 'Waiting to sync' : 'Up to date');
+      if (active.pending()) active.flush();
+    } catch {
+      if (current===generation) {
+        message('Could not reach Mathfolio. Guest mode is still available.');
+        sessionUnknown=true;
+      }
+    } finally { checking=false; }
+  }
+
+  function loadGoogle() {
+    if (window.google?.accounts?.id) return Promise.resolve();
+    if (!googleReady) googleReady=new Promise((resolve,reject)=>{
+      const script=document.createElement('script');
+      script.src='https://accounts.google.com/gsi/client';
+      script.onload=resolve;
+      script.onerror=()=>{googleReady=null;script.remove();reject(Error());};
+      document.head.append(script);
+    });
+    return googleReady;
+  }
+
+  async function startLogin() {
+    const attempt=++loginAttempt;
+    $('#google-button').replaceChildren();
+    $('#login-retry').hidden=true;
+    message('Loading Google sign-in…');
+    try {
+      const [config]=await Promise.all([post('google'),loadGoogle()]);
+      if (!dialog.open || attempt!==loginAttempt || active) return;
+      const googleId=window.google.accounts.id;
+      googleId.initialize({client_id:config.clientId,nonce:config.nonce,auto_select:false,
+        callback:async ({credential})=>{
+          if (!dialog.open || attempt!==loginAttempt || active) return;
+          const include=!$('#merge-label').hidden && $('#merge-guest').checked;
+          message('Signing in…');
+          try {
+            const login=await post('login',{credential});
+            await checkSession(include ? login.account : null);
+            if (active?.account!==login.account) throw Error();
+            write(changedKey,crypto.randomUUID());
+            message('');
+            dialog.close();
+          } catch { loginError(); }
+        }
+      });
+      googleId.renderButton($('#google-button'),{type:'standard',theme:'outline',size:'large',text:'signin_with',shape:'pill'});
+      message('');
+    } catch { if (attempt===loginAttempt) loginError(); }
+  }
+  function loginError() {
+    message('Google sign-in is unavailable. Try again or continue as a guest.');
+    $('#login-retry').hidden=false;
+  }
+  accountButton.onclick=()=>{
+    message('');
+    dialog.showModal();
+    if (!active) {
+      $('#merge-label').hidden=!(guest.size('saved')+guest.size('done'));
+      $('#merge-guest').checked=!read(importedKey);
+      startLogin();
+    }
+  };
+  dialog.addEventListener('close',()=>{loginAttempt++;});
+  $('#login-retry').onclick=startLogin;
+  $('#continue-guest').onclick=()=>dialog.close();
+  $('#sync-now').onclick=()=>{message('');active?.flush();};
+  $('#sign-out').onclick=async()=>{
+    const store=active;
+    if (!store) return;
+    if (store.pending()) await store.flush();
+    if (active!==store) return;
+    if (store.unavailable()) { message('Wait for your changes to sync before signing out.'); return; }
+    try {
+      await post('logout',{account:store.account});
+      window.google?.accounts?.id.disableAutoSelect();
+      asGuest();
+      write(changedKey,crypto.randomUUID());
+      dialog.close();
+    } catch { message('Could not sign out. Reconnect and try again.'); }
+  };
+  window.addEventListener('storage',e=>{
+    if (e.key===changedKey) { asGuest();dialog.close(); checkSession(); }
+    else if (active?.relevant(e.key) && e.newValue===null) active.flush();
+  });
+  function resume() {
+    if (checking) return;
+    if (active) active.flush();
+    else if (sessionUnknown) checkSession();
+  }
+  window.addEventListener('online',resume);
+  window.addEventListener('pageshow',e=>{if(e.persisted) resume();});
+  document.addEventListener('visibilitychange',()=>{ if (!document.hidden) resume(); });
+  status('');
+  checkSession();
+};

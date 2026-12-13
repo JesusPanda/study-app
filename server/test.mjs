@@ -1,0 +1,194 @@
+import {DatabaseSync} from 'node:sqlite';
+import {readFileSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright-core';
+import {generateKeyPair,SignJWT} from 'jose';
+import {makeHandler} from './worker.mjs';
+
+const root=fileURLToPath(new URL('../',import.meta.url));
+const sql=new DatabaseSync(':memory:');
+sql.exec(readFileSync(root+'server/schema.sql','utf8'));
+const env={GOOGLE_CLIENT_ID:'test-client',DB:{
+  prepare(query){ return {bind(...args) {
+    const statement=sql.prepare(query);
+    return {first:()=>statement.get(...args),run:()=>({meta:statement.run(...args)})};
+  }}; },
+  batch(statements){ return statements.map(s=>s.run()); }
+}};
+const {privateKey,publicKey}=await generateKeyPair('RS256');
+const handle=makeHandler(publicKey);
+const origin='https://mathfolio.test';
+const token=(sub,nonce,aud='test-client',expires='5m')=>new SignJWT({nonce,given_name:sub})
+  .setIssuedAt().setExpirationTime(expires).setProtectedHeader({alg:'RS256'})
+  .setSubject(sub).setIssuer('https://accounts.google.com').setAudience(aud).sign(privateKey);
+async function request(path,data,cookie='',site=origin) {
+  return handle(new Request(origin+'/api/'+path,{method:'POST',headers:{Origin:site,Cookie:cookie,
+    'Content-Type':'application/json'},body:JSON.stringify(data)}),env);
+}
+const cookie=r=>r.headers.getSetCookie()[0].split(';')[0];
+async function signIn(sub) {
+  const challenge=await request('google',{});
+  const {nonce}=await challenge.json();
+  return request('login',{credential:await token(sub,nonce)},cookie(challenge));
+}
+const challenge=await request('google',{});
+const {nonce}=await challenge.json();
+for (const credential of ['bad',await token('U','wrong'),await token('U',nonce,'wrong'),await token('U',nonce,'test-client','-1s')]) {
+  assert.equal((await request('login',{credential},cookie(challenge))).status,401);
+}
+assert.equal((await request('session',{},'','https://other.test')).status,403);
+const a=await signIn('UserA'),b=await signIn('UserB');
+assert.match(a.headers.get('Set-Cookie'),/Secure; HttpOnly; SameSite=Strict/);
+const {account}=await a.json();
+assert.ok(account);
+const edit=(key,value=true,time=Date.now())=>({key,value,time,id:crypto.randomUUID()});
+const write=edits=>request('progress',{account,edits},cookie(a));
+const legacy=await (await write([edit('theme')])).json();
+assert.equal(legacy.revision,0);
+assert.deepEqual(legacy.marks,{});
+assert.equal((await request('progress',{account,edits:[]},cookie(b))).status,401);
+assert.equal((await write([edit('__proto__')])).status,400);
+const responses=await Promise.all([write([edit('theme'),edit('saved.a')]),write([edit('done.a')])]);
+assert.deepEqual(responses.map(r=>r.status),[200,200]);
+const removed=edit('saved.a',false,Date.now()+100);
+await write([removed]);
+const state=await (await write([edit('saved.a',true,1),edit('saved.a',true,0)])).json();
+assert.equal(state.marks['saved.a'].value,false);
+assert.ok(state.marks['done.a'].value);
+assert.equal(state.marks.theme,undefined);
+assert.deepEqual((await (await request('session',{},cookie(b))).json()).marks,{});
+await request('logout',{account},cookie(a));
+assert.equal((await write([])).status,401);
+console.log('PASS token signature, expiry, audience, nonce, origin, session revocation, CAS, stale edits and account isolation');
+
+const browser=await chromium.launch({channel:'chrome',headless:true});
+const errors=[];
+async function device(useClock=false) {
+  const context=await browser.newContext();
+  context.setDefaultTimeout(6000);
+  const page=await context.newPage();
+  if (useClock) await page.clock.install();
+  const state={page,sub:'MathStudent',offline:false,cookies:new Map(),googleLoads:0,calls:[]};
+  page.on('pageerror',e=>errors.push(String(e)));
+  await context.route('**/*',async route=>{
+    const req=route.request(),u=new URL(req.url());
+    if (u.hostname==='accounts.google.com') {
+      state.googleLoads++;
+      return route.fulfill({contentType:'text/javascript',body:`window.google={accounts:{id:{
+        initialize(config){this.config=config},
+        renderButton(node){const b=document.createElement('button');b.id='test-login';b.textContent='Test login';
+          b.onclick=()=>this.config.callback({credential:this.config.nonce});node.append(b)},
+        disableAutoSelect(){}
+      }}}`});
+    }
+    if (u.origin!==origin || u.pathname.endsWith('.png')) return route.abort();
+    if (!u.pathname.startsWith('/api/')) return route.fulfill({path:root+(u.pathname==='/'?'index.html':u.pathname.slice(1))});
+    const data=req.postDataJSON();
+    state.calls.push({path:u.pathname,keys:data.edits?.map(e=>e.key)});
+    if (state.offline) return route.abort();
+    if (u.pathname==='/api/login') data.credential=await token(state.sub,data.credential);
+    const res=await request(u.pathname.slice(5),data,[...state.cookies.values()].join('; '),req.headers().origin);
+    for(const c of res.headers.getSetCookie()) state.cookies.set(c.split('=')[0],c.split(';')[0]);
+    if (u.pathname==='/api/login' && state.switchTo) {
+      const other=await signIn(state.switchTo);
+      const c=cookie(other);
+      state.cookies.set(c.split('=')[0],c);
+    }
+    return route.fulfill({status:res.status,json:await res.json()});
+  });
+  await page.goto(origin);
+  return state;
+}
+async function totals(p,s,d) {
+  await p.waitForFunction(([s,d])=>['saved','done'].every((k,i)=>document.querySelector('.scope[data-value='+k+'] .num')?.textContent===String([s,d][i])),[s,d]);
+}
+const mark=(p,k,n=0)=>p.locator('article .'+k).nth(n).click();
+const synced=p=>p.waitForFunction(()=>document.querySelector('#account-button').title.endsWith('Up to date'));
+async function login(p) {
+  await p.click('#account-button');
+  await p.click('#test-login');
+  await p.waitForSelector('#account-dialog',{state:'hidden'});
+  await synced(p);
+}
+async function refresh(p) {
+  await p.click('#account-button');
+  const done=p.waitForResponse('**/api/progress');
+  await p.click('#sync-now');
+  await done;
+  await p.keyboard.press('Escape');
+}
+try {
+  const x=await device(),y=await device();
+  const p=x.page,q=y.page;
+  await totals(p,0,0);
+  await mark(p,'saved');
+  assert.equal(x.googleLoads,0);
+  await login(p); await login(q);
+  await totals(q,1,0);
+  const original=await q.getAttribute('html','data-theme');
+  const beforeTheme=y.calls.length;
+  await q.click('#theme');
+  assert.notEqual(await q.getAttribute('html','data-theme'),original);
+  assert.equal(await q.evaluate(()=>localStorage.getItem('mathfolio.theme')),await q.getAttribute('html','data-theme'));
+  await mark(q,'done',2);
+  await synced(q);
+  assert.equal(y.calls.length,beforeTheme+1);
+  assert.equal(y.calls.at(-1).keys.length,1);
+  assert.match(y.calls.at(-1).keys[0],/^done\./);
+  await p.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')));
+  await totals(p,1,1);
+  assert.equal(await p.getAttribute('html','data-theme'),original);
+  x.offline=true;
+  await mark(p,'saved',1);
+  await p.waitForFunction(()=>document.querySelector('#account-button').title.includes('paused'));
+  await mark(q,'saved',0);
+  await synced(q);
+  x.offline=false;
+  await p.evaluate(()=>window.dispatchEvent(new Event('online')));
+  await synced(p); await refresh(q);
+  await totals(p,1,1); await totals(q,1,1);
+  assert.equal(await q.locator('article .saved').nth(1).getAttribute('aria-pressed'),'true');
+  await q.reload();await totals(q,1,1);
+  assert.notEqual(await q.getAttribute('html','data-theme'),original);
+  await p.click('#account-button');await p.click('#sign-out');await totals(p,1,0);
+  x.sub='DifferentUser';
+  await p.click('#account-button');
+  assert.equal(await p.isChecked('#merge-guest'),false);
+  await p.click('#test-login');await synced(p);await totals(p,0,0);
+  for(const width of [320,375,430,700,932,1024,1200,1440]){
+    await p.setViewportSize({width,height:800});
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'overflow '+width);
+  }
+  const shared=await device();
+  shared.switchTo='SwitchedUser';
+  await mark(shared.page,'saved');
+  await shared.page.click('#account-button');
+  await shared.page.click('#test-login');
+  await shared.page.waitForSelector('#signed-options');
+  await totals(shared.page,0,0);
+  assert.equal(await shared.page.evaluate(()=>localStorage.getItem('mathfolio.guest.imported')),null);
+  console.log('PASS no guest import when the session switches mid-login');
+  const idle=await device(true);
+  idle.sub='IdleStudent';
+  const t=idle.page;
+  await login(t);
+  const baseline=idle.calls.length;
+  await t.click('#theme');
+  for (let i=0;i<5;i++) await t.clock.fastForward(61000);
+  await refresh(t);
+  assert.deepEqual(idle.calls.slice(baseline),[{path:'/api/progress',keys:[]}]);
+  idle.offline=true;
+  await mark(t,'done');
+  await t.waitForFunction(()=>document.querySelector('#account-button').title.includes('paused'));
+  const afterFailure=idle.calls.length;
+  await t.clock.fastForward(120000);
+  idle.offline=false;
+  await t.evaluate(()=>window.dispatchEvent(new Event('online')));
+  await synced(t);
+  assert.equal(idle.calls.length,afterFailure+1);
+  assert.deepEqual(idle.calls.at(-1).keys,idle.calls[afterFailure-1].keys);
+  console.log('PASS no idle or theme requests in 305 simulated seconds, no timer retries, one reconnect upload');
+  assert.deepEqual(errors,[]);
+  console.log('PASS optional guest, merge, two devices, theme, offline retry, reload, logout, another account and mobile widths');
+} finally { await browser.close(); }
