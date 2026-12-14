@@ -1,0 +1,1084 @@
+[
+ {
+  "id": "math-aa-hl-2022-Nov-P1-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 Nov P1 · Q1",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 1,
+  "section": "A",
+  "marks": 4,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "SL 5.6",
+  "archetype": "Chain, Product & Quotient Rules",
+  "difficulty": "Easy",
+  "pdfFile": "2022-Nov-P1.pdf",
+  "pdfPage": 3,
+  "msFile": "2022-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The function $g$ is defined by $g(x)=e^{x^2+1}$, where $x\\in\\mathbb{R}$. Find $g'(-1)$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Chain rule",
+    "marks": [
+     "(A2)"
+    ],
+    "contentLatex": "$g'(x)=2xe^{x^2+1}$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Substitute $x=-1$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$g'(-1)=-2e^2$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$-2e^2$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2022-Nov-P1-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 Nov P1 · Q2",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 2,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 3,
+  "subtopic": "SL 3.1",
+  "archetype": "3D Geometry & Solids",
+  "difficulty": "Medium",
+  "pdfFile": "2022-Nov-P1.pdf",
+  "pdfPage": 4,
+  "msFile": "2022-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2022-Nov-P1_p4.png"
+  ],
+  "statementLatex": "Consider a circle with a diameter AB, where A has coordinates $(1,4,0)$ and B has coordinates $(-3,2,-4)$. The circle forms the base of a right cone whose vertex V has coordinates $(-1,-1,0)$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Find (i) the coordinates of the centre of the circle; (ii) the radius of the circle."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find the exact volume of the cone."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Midpoint of AB",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Centre $(-1,3,-2)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Half of AB",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\sqrt{4^2+2^2+4^2}}2=\\dfrac62=3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Height = distance from centre to V",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\sqrt{0^2+4^2+2^2}=\\sqrt{20}=2\\sqrt5$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Volume",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$V=\\frac13\\pi(3)^2(2\\sqrt5)=6\\sqrt5\\pi$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $(-1,3,-2)$, radius $3$ &nbsp; (b) $6\\sqrt5\\pi$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.10"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-Nov-P1-Q3",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 Nov P1 · Q3",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 3,
+  "section": "A",
+  "marks": 5,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "SL 1.6",
+  "archetype": "Simple Deductive Proof",
+  "difficulty": "Easy",
+  "pdfFile": "2022-Nov-P1.pdf",
+  "pdfPage": 5,
+  "msFile": "2022-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Let $a$ be a constant, where $a>1$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Show that $a^2+\\left(\\dfrac{a^2-1}2\\right)^2=\\left(\\dfrac{a^2+1}2\\right)^2$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Consider a right-angled triangle with sides of length $a$, $\\left(\\dfrac{a^2-1}2\\right)$ and $\\left(\\dfrac{a^2+1}2\\right)$. Find an expression for the area of the triangle in terms of $a$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Expand the LHS",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$a^2+\\dfrac{a^4-2a^2+1}4=\\dfrac{4a^2+a^4-2a^2+1}4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Simplify",
+    "marks": [
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$=\\dfrac{a^4+2a^2+1}4=\\left(\\dfrac{a^2+1}2\\right)^2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "The hypotenuse is $\\frac{a^2+1}2$, so the legs are base and height",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Area $=\\dfrac12\\cdot a\\cdot\\dfrac{a^2-1}2=\\dfrac{a^3-a}4$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $\\dfrac{a(a^2-1)}4$",
+  "msNotes": "In (a), the proof must work from one side to the other.",
+  "secondarySubtopics": [
+   "SL 3.1"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-Nov-P1-Q4",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 Nov P1 · Q4",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 4,
+  "section": "A",
+  "marks": 5,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "SL 5.5",
+  "archetype": "Intro to Integration & Definite Integrals",
+  "difficulty": "Medium",
+  "pdfFile": "2022-Nov-P1.pdf",
+  "pdfPage": 6,
+  "msFile": "2022-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The derivative of the function $f$ is given by $f'(x)=\\dfrac{6x}{x^2+1}$. The graph of $y=f(x)$ passes through the point $(1,5)$. Find an expression for $f(x)$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Integrate by inspection or $u=x^2+1$",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$f(x)=\\displaystyle\\int\\frac{6x}{x^2+1}dx=3\\ln(x^2+1)+c$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Use the point $(1,5)$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$5=3\\ln2+c\\Rightarrow c=5-3\\ln2$, so $$f(x)=3\\ln(x^2+1)+5-3\\ln2\\ \\left(=3\\ln\\frac{x^2+1}2+5\\right)$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$f(x)=3\\ln(x^2+1)+5-3\\ln2$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 5.16"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-Nov-P1-Q5",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 Nov P1 · Q5",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 5,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.14",
+  "archetype": "De Moivre's Theorem & Roots",
+  "difficulty": "Medium",
+  "pdfFile": "2022-Nov-P1.pdf",
+  "pdfPage": 7,
+  "msFile": "2022-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the equation $z^4+pz^3+54z^2-108z+80=0$ where $z\\in\\mathbb{C}$ and $p\\in\\mathbb{R}$. Three of the roots of the equation are $3+i$, $\\alpha$ and $\\alpha^2$, where $\\alpha\\in\\mathbb{R}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "By considering the product of all the roots of the equation, find the value of $\\alpha$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find the value of $p$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Conjugate root and product",
+    "marks": [
+     "(A1)",
+     "(A1)",
+     "(M1)"
+    ],
+    "contentLatex": "$3-i$ is also a root, and the product of the roots is $80$: $(3+i)(3-i)\\alpha\\cdot\\alpha^2=80$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$10\\alpha^3=80\\Rightarrow\\alpha=2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Sum of roots $=-p$",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$-p=(3+i)+(3-i)+2+4=12\\Rightarrow p=-12$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\alpha=2$ &nbsp; (b) $p=-12$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 2.12"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-Nov-P1-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 Nov P1 · Q6",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 6,
+  "section": "A",
+  "marks": 6,
+  "calculator": false,
+  "topic": 4,
+  "subtopic": "SL 4.6",
+  "archetype": "Venn & Tree Diagrams",
+  "difficulty": "Medium",
+  "pdfFile": "2022-Nov-P1.pdf",
+  "pdfPage": 8,
+  "msFile": "2022-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Events $A$ and $B$ are such that $\\mathrm P(A)=0.3$ and $\\mathrm P(B)=0.8$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Determine the value of $\\mathrm P(A\\cap B)$ in the case where the events $A$ and $B$ are independent."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Determine the minimum possible value of $\\mathrm P(A\\cap B)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Determine the maximum possible value of $\\mathrm P(A\\cap B)$, justifying your answer."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Multiply",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$0.3\\times0.8=0.24$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Use $\\mathrm P(A\\cup B)\\le1$",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(A\\cup B)=1.1-\\mathrm P(A\\cap B)\\le1\\Rightarrow\\mathrm P(A\\cap B)\\ge0.1$, so the minimum is $0.1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Largest overlap",
+    "marks": [
+     "R1",
+     "A1"
+    ],
+    "contentLatex": "The maximum occurs when $A\\subseteq B$, so $\\mathrm P(A\\cap B)=\\mathrm P(A)=0.3$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.24$ &nbsp; (b) $0.1$ &nbsp; (c) $0.3$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2022-Nov-P1-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 Nov P1 · Q7",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 7,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "AHL 5.12",
+  "archetype": "Continuity, Differentiability & First Principles",
+  "difficulty": "Hard",
+  "pdfFile": "2022-Nov-P1.pdf",
+  "pdfPage": 9,
+  "msFile": "2022-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the curve with equation $(x^2+y^2)y^2=4x^2$ where $x\\ge0$ and $-2<y<2$. Show that the curve has no local maximum or local minimum points for $x>0$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Implicit differentiation",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Expanding, $x^2y^2+y^4=4x^2$: $$2xy^2+2x^2y\\frac{dy}{dx}+4y^3\\frac{dy}{dx}=8x$$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Stationary points need $\\frac{dy}{dx}=0$",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$2xy^2=8x$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$x=0$ or $y^2=4\\Rightarrow y=\\pm2$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Conclude",
+    "marks": [
+     "R1",
+     "AG"
+    ],
+    "contentLatex": "Since $x>0$ and $-2<y<2$, there are no solutions, so the curve has no local maximum or minimum points for $x>0$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "Shown.",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 5.7"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-Nov-P1-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 Nov P1 · Q8",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 8,
+  "section": "A",
+  "marks": 5,
+  "calculator": false,
+  "topic": 2,
+  "subtopic": "SL 2.5",
+  "archetype": "Composite & Inverse Functions",
+  "difficulty": "Hard",
+  "pdfFile": "2022-Nov-P1.pdf",
+  "pdfPage": 10,
+  "msFile": "2022-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Let $f(x)=\\cos(x-k)$, where $0\\le x\\le a$ and $a,k\\in\\mathbb{R}^+$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Consider the case where $k=\\frac\\pi2$. By sketching a suitable graph, or otherwise, find the largest value of $a$ for which the inverse function $f^{-1}$ exists."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Find the largest value of $a$ for which the inverse function $f^{-1}$ exists in the case where $k=\\pi$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Find the largest value of $a$ for which the inverse function $f^{-1}$ exists in the case where $\\pi<k<2\\pi$. Give your answer in terms of $k$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "$\\cos\\left(x-\\frac\\pi2\\right)=\\sin x$",
+    "marks": [
+     "A2"
+    ],
+    "contentLatex": "$\\sin x$ is one-to-one on $\\left[0,\\frac\\pi2\\right]$, so $a=\\dfrac\\pi2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "$\\cos(x-\\pi)=-\\cos x$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$-\\cos x$ is increasing on $[0,\\pi]$, so $a=\\pi$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "First turning point",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "The graph is a cosine curve with maxima at $x=k+2n\\pi$ and minima at $x=k-\\pi+2n\\pi$. For $\\pi<k<2\\pi$, the curve is decreasing as it crosses the $y$-axis and its first turning point for $x>0$ is the minimum at $x=k-\\pi$, so $a=k-\\pi$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\frac\\pi2$ &nbsp; (b) $\\pi$ &nbsp; (c) $k-\\pi$",
+  "msNotes": "Award A1A0 in (a) for a horizontal line test with an incorrect $a$.",
+  "secondarySubtopics": [
+   "SL 3.7"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-Nov-P1-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 Nov P1 · Q9",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 9,
+  "section": "A",
+  "marks": 10,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "AHL 5.18",
+  "archetype": "Homogeneous & Integrating Factor DEs",
+  "difficulty": "Hard",
+  "pdfFile": "2022-Nov-P1.pdf",
+  "pdfPage": 11,
+  "msFile": "2022-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the homogeneous differential equation $\\dfrac{dy}{dx}=\\dfrac{y^2-2x^2}{xy}$, where $x,y\\ne0$. It is given that $y=2$ when $x=1$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 8,
+    "promptLatex": "By using the substitution $y=vx$, solve the differential equation. Give your answer in the form $y^2=f(x)$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "The points of zero gradient on the curve $y^2=f(x)$ lie on two straight lines of the form $y=mx$ where $m\\in\\mathbb{R}$. Find the values of $m$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Substitute $y=vx$",
+    "marks": [
+     "(A1)",
+     "(M1)"
+    ],
+    "contentLatex": "$\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}$, so $v+x\\dfrac{dv}{dx}=\\dfrac{v^2x^2-2x^2}{vx^2}=v-\\dfrac2v$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Separate",
+    "marks": [
+     "(A1)",
+     "M1"
+    ],
+    "contentLatex": "$x\\dfrac{dv}{dx}=-\\dfrac2v\\Rightarrow\\displaystyle\\int v\\,dv=-\\int\\frac2x\\,dx$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Integrate",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{v^2}2=-2\\ln x+c\\Rightarrow\\dfrac{y^2}{2x^2}=-2\\ln x+c$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Initial condition",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$x=1$, $y=2$: $2=0+c\\Rightarrow c=2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Rearrange",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$$y^2=4x^2(1-\\ln x)$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Set $\\frac{dy}{dx}=0$ in the DE",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$y^2=2x^2\\Rightarrow y=\\pm\\sqrt2x$, so $m=\\pm\\sqrt2$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $y^2=4x^2(1-\\ln x)$ &nbsp; (b) $m=\\pm\\sqrt2$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2022-Nov-P1-Q10",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 Nov P1 · Q10",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 10,
+  "section": "B",
+  "marks": 20,
+  "calculator": false,
+  "topic": 3,
+  "subtopic": "SL 3.8",
+  "archetype": "Solving Trigonometric Equations",
+  "difficulty": "Medium",
+  "pdfFile": "2022-Nov-P1.pdf",
+  "pdfPage": 12,
+  "msFile": "2022-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The function $f$ is defined by $f(x)=\\cos^2x-3\\sin^2x$, $0\\le x\\le\\pi$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 5,
+    "promptLatex": "Find the roots of the equation $f(x)=0$."
+   },
+   {
+    "label": "(b)",
+    "marks": 7,
+    "promptLatex": "(i) Find $f'(x)$. (ii) Hence find the coordinates of the points on the graph of $y=f(x)$ where $f'(x)=0$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Sketch the graph of $y=|f(x)|$, clearly showing the coordinates of any points where $f'(x)=0$ and any points where the graph meets the coordinate axes."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "Hence or otherwise, solve the inequality $|f(x)|>1$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Reduce to one trig function",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\cos^2x=3\\sin^2x\\Rightarrow\\tan^2x=\\frac13$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Solve",
+    "marks": [
+     "(A1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\tan x=\\pm\\frac1{\\sqrt3}\\Rightarrow x=\\dfrac\\pi6,\\ \\dfrac{5\\pi}6$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Chain rule",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$f'(x)=-2\\cos x\\sin x-6\\sin x\\cos x=-8\\sin x\\cos x\\ (=-4\\sin2x)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Solve $f'(x)=0$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\sin x=0$ or $\\cos x=0\\Rightarrow x=0,\\ \\frac\\pi2,\\ \\pi$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Coordinates",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$(0,1)$, $\\left(\\frac\\pi2,-3\\right)$, $(\\pi,1)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Reflect the negative part in the $x$-axis",
+    "marks": [
+     "M1",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Endpoints $(0,1)$ and $(\\pi,1)$; smooth maximum at $\\left(\\frac\\pi2,3\\right)$; sharp points (cusps) on the $x$-axis at $x=\\frac\\pi6$ and $x=\\frac{5\\pi}6$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Intersections with $y=1$",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$f(x)=2\\cos2x-1$. $|f(x)|=1$ in the interior when $f(x)=-1$: $\\cos2x=0\\Rightarrow x=\\frac\\pi4,\\frac{3\\pi}4$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Read off from the graph",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$$\\frac\\pi4<x<\\frac{3\\pi}4$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\frac\\pi6,\\frac{5\\pi}6$ &nbsp; (b) $(0,1)$, $\\left(\\frac\\pi2,-3\\right)$, $(\\pi,1)$ &nbsp; (d) $\\frac\\pi4<x<\\frac{3\\pi}4$",
+  "msNotes": "In (a), A0 for the final mark for answers in degrees or extra solutions outside the domain.",
+  "secondarySubtopics": [
+   "SL 5.6",
+   "AHL 2.16",
+   "SL 3.6"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-Nov-P1-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 Nov P1 · Q11",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 11,
+  "section": "B",
+  "marks": 16,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "SL 1.9",
+  "archetype": "Binomial Theorem",
+  "difficulty": "Hard",
+  "pdfFile": "2022-Nov-P1.pdf",
+  "pdfPage": 12,
+  "msFile": "2022-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider a three-digit code $abc$, where each of $a$, $b$ and $c$ is assigned one of the values $1,2,3,4$ or $5$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Find the total number of possible codes (i) assuming that each value can be repeated (for example, $121$ or $444$); (ii) assuming that no value is repeated."
+   },
+   {
+    "label": "(b)",
+    "marks": 12,
+    "promptLatex": "Let $P(x)=x^3+ax^2+bx+c$, where each of $a$, $b$ and $c$ is assigned one of the values $1,2,3,4$ or $5$, with no value repeated. Consider the case where $P(x)$ has a factor of $(x^2+3x+2)$. (i) Find an expression for $b$ in terms of $a$. (ii) Hence show that the only way to assign the values is $a=4$, $b=5$ and $c=2$. (iii) Express $P(x)$ as a product of linear factors. (iv) Hence or otherwise, sketch the graph of $y=P(x)$, clearly showing the coordinates of any intercepts with the axes."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "With repetition",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$5^3=125$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Without repetition",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "${}^5P_3=5\\times4\\times3=60$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Factor theorem with $x^2+3x+2=(x+1)(x+2)$",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$P(-1)=0$: $-1+a-b+c=0$. $P(-2)=0$: $-8+4a-2b+c=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Eliminate $c$",
+    "marks": [
+     "A1",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Subtracting: $-7+3a-b=0\\Rightarrow b=3a-7$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Check the allowed values",
+    "marks": [
+     "R1",
+     "R1",
+     "AG"
+    ],
+    "contentLatex": "$c=1-a+b=2a-6$. For $b\\in\\{1,\\dots,5\\}$ we need $a=3$ or $4$ (other $a$ give $b\\le0$ or $b>5$). $a=3$ gives $b=2$, $c=0$, not allowed. So $a=4$, $b=5$, $c=2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iii)",
+    "title": "Factorise",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$x^3+4x^2+5x+2=(x^2+3x+2)(x+1)=(x+2)(x+1)^2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iv)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Positive cubic with $y$-intercept $(0,2)$, $x$-intercept $(-2,0)$, a local maximum between $x=-2$ and $x=-1$, and a local minimum touching the axis at $(-1,0)$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $125$, $60$ &nbsp; (b)(i) $b=3a-7$ &nbsp; (iii) $(x+2)(x+1)^2$",
+  "msNotes": "In (b)(i), comparing coefficients in $(x^2+3x+2)(x+d)$ or polynomial division is equivalent.",
+  "secondarySubtopics": [
+   "AHL 1.10",
+   "AHL 2.12"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-Nov-P1-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 Nov P1 · Q12",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 12,
+  "section": "B",
+  "marks": 18,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.15",
+  "archetype": "Proof by Induction & Contradiction",
+  "difficulty": "Hard",
+  "pdfFile": "2022-Nov-P1.pdf",
+  "pdfPage": 13,
+  "msFile": "2022-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Let $z_n$ be the complex number defined as $z_n=(n^2+n+1)+i$ for $n\\in\\mathbb{N}$. Let $w_n=z_0z_1z_2z_3\\dots z_{n-1}z_n$ for $n\\in\\mathbb{N}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "(i) Find $\\arg(z_0)$. (ii) Write down an expression for $\\arg(z_n)$ in terms of $n$."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "(i) Show that $\\arctan(a)+\\arctan(b)=\\arctan\\left(\\dfrac{a+b}{1-ab}\\right)$ for $a,b\\in\\mathbb{R}^+$, $ab<1$. (ii) Hence or otherwise, show that $\\arg(w_1)=\\arctan(2)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 10,
+    "promptLatex": "Prove by mathematical induction that $\\arg(w_n)=\\arctan(n+1)$ for $n\\in\\mathbb{N}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "$z_0=1+i$",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\arg(z_0)=\\arctan1=\\dfrac\\pi4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "General argument",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\arg(z_n)=\\arctan\\left(\\dfrac1{n^2+n+1}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Compound angle formula",
+    "marks": [
+     "M1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$\\tan(\\arctan a+\\arctan b)=\\dfrac{a+b}{1-ab}$, so $\\arctan a+\\arctan b=\\arctan\\left(\\dfrac{a+b}{1-ab}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Add arguments",
+    "marks": [
+     "M1",
+     "(A1)",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$\\arg(w_1)=\\arg(z_0)+\\arg(z_1)=\\arctan1+\\arctan\\frac13=\\arctan\\left(\\dfrac{1+\\frac13}{1-\\frac13}\\right)=\\arctan2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Base case $n=0$",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$\\arg(w_0)=\\arg(z_0)=\\arctan1$, which equals $\\arctan(0+1)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Assume true for $n=k$",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$\\arg(w_k)=\\arctan(k+1)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Consider $n=k+1$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\arg(w_{k+1})=\\arg(w_k)+\\arg(z_{k+1})=\\arctan(k+1)+\\arctan\\left(\\dfrac1{k^2+3k+3}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Apply (b)(i)",
+    "marks": [
+     "M1",
+     "(A1)"
+    ],
+    "contentLatex": "$=\\arctan\\left(\\dfrac{(k+1)+\\frac1{k^2+3k+3}}{1-\\frac{k+1}{k^2+3k+3}}\\right)=\\arctan\\left(\\dfrac{(k+1)(k^2+3k+3)+1}{k^2+3k+3-(k+1)}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Simplify",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$=\\arctan\\left(\\dfrac{k^3+4k^2+6k+4}{k^2+2k+2}\\right)=\\arctan\\left(\\dfrac{(k+2)(k^2+2k+2)}{k^2+2k+2}\\right)=\\arctan(k+2)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Conclude",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "True for $n=0$, and true for $n=k+1$ whenever true for $n=k$, so true for all $n\\in\\mathbb{N}$ by induction.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\frac\\pi4$; $\\arctan\\frac1{n^2+n+1}$",
+  "msNotes": "Starting the induction at $n=1$ using (b)(ii) is also accepted. The final R1 requires at least four previous marks.",
+  "secondarySubtopics": [
+   "AHL 1.13",
+   "SL 3.9"
+  ]
+ }
+]
