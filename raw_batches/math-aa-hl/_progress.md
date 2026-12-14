@@ -58,3 +58,5 @@ Text layer drops roots, exponents and inequality signs, so exam pages must be re
 - P2 2023 May TZ1: done (12 q, 110 marks)
 - P2 2023 May TZ2: done (12 q, 110 marks)
 - P2 2023 Nov TZ1: done (12 q, 110 marks)
+- P2 2023 Nov TZ2: skipped (code 8823-7112 but question content identical to TZ1)
+- P2 2024 May TZ1: done (12 q, 110 marks)

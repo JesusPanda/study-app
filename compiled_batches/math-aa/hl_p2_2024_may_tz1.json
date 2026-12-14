@@ -1,0 +1,1139 @@
+[
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q1",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 1,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "SL 1.4",
+  "archetype": "Financial Applications",
+  "difficulty": "Easy",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 3,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Darren buys a car for $\\$35\\,000$. The value of the car decreases by $15\\%$ in the first year. After the first year, the value of the car decreases by $11\\%$ in each subsequent year.\n\nWhen Darren has owned the car for $n$ complete years, the value of the car is less than $10\\%$ of its original value.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the value of the car at the end of the first year."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the value of Darren's car $10$ years after he buys it, giving your answer to the nearest dollar."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Find the least value of $n$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "$85\\%$ remains",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$0.85\\times35\\,000=\\$29\\,750$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Nine more years at $89\\%$",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$29\\,750\\times0.89^9=\\$10\\,423$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Inequality",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$29\\,750\\times0.89^{n-1}<3500$ gives $n>19.36$, so $n=20$ (check: $n=19$ gives $3651.80$, $n=20$ gives $3250.10$).",
+    "gdcTip": "Use a table of values of $29750\\times0.89^{x-1}$."
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\$29\\,750$; (b) $\\$10\\,423$; (c) $20$",
+  "msNotes": "After the first year, the exponent is $n-1$, not $n$.",
+  "secondarySubtopics": [
+   "SL 1.3"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q2",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 2,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "SL 3.1",
+  "archetype": "3D Geometry & Solids",
+  "difficulty": "Easy",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 4,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2024-May-P2-TZ1_p4.png"
+  ],
+  "statementLatex": "A monument is in the shape of a right cone with a vertical height of $20$ metres. Oliver stands $5$ metres from the base of the monument. His eye level is $1.8$ metres above the ground and the angle of elevation from Oliver's eye level to the vertex of the cone is $58^\\circ$, as shown in the diagram.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find the radius of the base of the cone."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the volume of the monument."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Right-angled triangle from the eye",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "The vertical rise is $20-1.8=18.2$ m, and the horizontal distance is $r+5$. So $\\tan58^\\circ=\\dfrac{18.2}{r+5}$, giving $r+5=11.3726\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Radius",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$r=6.37$ m",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Cone volume",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$V=\\tfrac13\\pi(6.3726\\ldots)^2(20)=851\\text{ m}^3$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $6.37$ m; (b) $851\\text{ m}^3$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 3.3"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q3",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q3",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 3,
+  "section": "A",
+  "marks": 4,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.12",
+  "archetype": "Standardization & Unknown Parameters",
+  "difficulty": "Easy",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 5,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The random variable $X$ is normally distributed with mean $10$ and standard deviation $2$.\n\nThe probability that $X$ is more than $k$ standard deviations above the mean is $0.1$, where $k\\in\\mathbb R$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the probability that $X$ is more than $1.5$ standard deviations above the mean."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the value of $k$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "$X>13$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(X>13)=\\mathrm P(Z>1.5)=0.0668$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Inverse normal",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(Z>k)=0.1$, so $k=\\Phi^{-1}(0.9)=1.28$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.0668$; (b) $1.28$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 4.9"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q4",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q4",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 4,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "SL 5.9",
+  "archetype": "Kinematics",
+  "difficulty": "Easy",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 6,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2024-May-P2-TZ1_p6.png"
+  ],
+  "statementLatex": "A particle moves in a straight line such that it passes through a fixed point $\\mathrm O$ at time $t=0$, where $t$ is the time in seconds after passing $\\mathrm O$. For $0\\le t\\le10$ its velocity, $v$ metres per second, is given by $v=2\\sin(0.5t)+0.3t-2$. The graph of $v$ is shown in the diagram. The displacement of the particle is measured in metres from $\\mathrm O$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the smallest value of $t$ when the particle changes direction."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the range of values of $t$ for which the displacement of the particle is increasing."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Find the displacement of the particle relative to $\\mathrm O$ when $t=10$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "First zero of $v$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$t=1.69$ s",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "$v>0$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$1.69<t<6.12$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Integrate $v$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$s(10)=\\displaystyle\\int_0^{10}v\\,\\mathrm dt=-2.13$ m",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $1.69$; (b) $1.69<t<6.12$; (c) $-2.13$ m",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q5",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q5",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 5,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.10",
+  "archetype": "Regression Line (x on y)",
+  "difficulty": "Medium",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 7,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A class is given two tests, Test A and Test B. Each test is scored out of a total of $100$ marks. The scores of the students are shown in the following table.\n\n| Student | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|\n| Test A | 52 | 71 | 100 | 93 | 81 | 80 | 88 | 100 | 70 | 61 |\n| Test B | 58 | 80 | 92 | 98 | 90 | 82 | 100 | 100 | 65 | 74 |\n\nLet $x$ be the score on Test A and $y$ be the score on Test B. The teacher finds that the equation of the regression line of $y$ on $x$ for these scores is $y=0.822x+18.4$.\n\nGiovanni was absent for Test A and Paulo was absent for Test B. The teacher uses the regression line of $y$ on $x$ to estimate the missing scores.\n\nPaulo scored $10$ on Test A. The teacher estimated his score on Test B to be $27$ using $y=0.822(10)+18.4\\approx27$.\n\nGiovanni scored $90$ on Test B. The teacher estimated his score on Test A to be $87$ using $90=0.822x+18.4$, so $x=\\dfrac{90-18.4}{0.822}\\approx87$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the value of Pearson's product-moment correlation coefficient, $r$."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Give a reason why this method is not appropriate for Paulo."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "(i) Give a reason why this method is not appropriate for Giovanni. (ii) Use an appropriate method to show that the estimated Test A score for Giovanni is $86$ to the nearest integer."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Correlation",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$r=0.901$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Extrapolation",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$x=10$ lies far outside the data range ($52$ to $100$), so this is unreliable extrapolation.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(i) Wrong regression line",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "To predict $x$ from $y$, you must use the regression line of $x$ on $y$, not rearrange the $y$-on-$x$ line.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(ii) $x$ on $y$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$x=0.987124\\ldots y-3.21970\\ldots$. Substituting $y=90$ gives $x=85.62\\ldots\\approx86$.",
+    "gdcTip": "Run linear regression with Test B as the independent list and Test A as the dependent list."
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.901$; (c)(ii) $86$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 4.4"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q6",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 6,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.8",
+  "archetype": "Binomial Distribution",
+  "difficulty": "Easy",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 9,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "In Happyland, the weather on any given day is independent of the weather on any other day. On any day in May, the probability of rain is $0.2$. May has $31$ days.\n\nFind the probability that",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "it rains on exactly $10$ days in May;"
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "it rains on at least $10$ days in May;"
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "the first day that it rains in May is the $10$th day."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Binomial",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$X\\sim\\mathrm B(31,0.2)$, so $\\mathrm P(X=10)=0.0419$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Upper tail",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(X\\ge10)=1-\\mathrm P(X\\le9)=0.0746$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Nine dry days then rain",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$0.8^9\\times0.2=0.0268$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.0419$; (b) $0.0746$; (c) $0.0268$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q7",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 7,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.18",
+  "archetype": "Homogeneous & Integrating Factor DEs",
+  "difficulty": "Medium",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 10,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Solve the differential equation $\\dfrac{\\mathrm dy}{\\mathrm dx}=x+y$, given that $y=2$ when $x=0$. Give your answer in the form $y=f(x)$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 7,
+    "promptLatex": "Solve the differential equation."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Integrating factor",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}-y=x$, so the integrating factor is $\\mathrm e^{\\int-1\\,\\mathrm dx}=\\mathrm e^{-x}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Multiply through",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm d}{\\mathrm dx}\\left(\\mathrm e^{-x}y\\right)=x\\mathrm e^{-x}$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Integration by parts",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm e^{-x}y=\\displaystyle\\int x\\mathrm e^{-x}\\,\\mathrm dx=-x\\mathrm e^{-x}-\\mathrm e^{-x}+c$, so $y=-x-1+c\\mathrm e^x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Initial condition",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$2=-1+c$, so $c=3$ and $y=3\\mathrm e^x-x-1$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$y=3\\mathrm e^x-x-1$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 5.15"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q8",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 8,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "AHL 4.14",
+  "archetype": "Continuous Random Variables (PDF, Mean & Variance)",
+  "difficulty": "Medium",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 11,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A continuous random variable $X$ has a probability density function $f$ given by\n\n$$f(x)=\\begin{cases}kx, & 0\\le x\\le k\\\\ 2kx-x^2, & k<x\\le2k\\\\ 0, & \\text{otherwise}\\end{cases}$$\n\nwhere $k>0$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $k$ satisfies the equation $7k^3=6$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Find the median of $X$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Total probability",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_0^k kx\\,\\mathrm dx+\\int_k^{2k}(2kx-x^2)\\,\\mathrm dx=\\frac{k^3}{2}+\\left(3k^3-\\frac{7k^3}{3}\\right)=\\frac{7k^3}{6}=1$, so $7k^3=6$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Probability up to $k$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$k=\\sqrt[3]{6/7}=0.949914\\ldots$, and $\\displaystyle\\int_0^k kx\\,\\mathrm dx=\\frac{k^3}{2}=\\frac37<0.5$. So the median $m$ is greater than $k$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve for $m$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_k^m(2kx-x^2)\\,\\mathrm dx=\\frac1{14}$ gives $m=1.03$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $m=1.03$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q9",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 9,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.10",
+  "archetype": "Counting Principles & Extended Binomial",
+  "difficulty": "Hard",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 12,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2024-May-P2-TZ1_p12.png"
+  ],
+  "statementLatex": "A group of $10$ children includes one pair of brothers, Alvin and Bobby, and one pair of sisters, Catalina and Daniela. The children are to be seated at $10$ desks which are arranged in two rows of five, as shown in the diagram.\n\nAlvin and Bobby must be seated next to each other in the same row.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find the total number of ways the children can be seated."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "After an argument, Catalina and Daniela must not be seated next to each other. Alvin and Bobby must still be seated next to each other. Find the total number of ways the children can be seated."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Place Alvin and Bobby",
+    "marks": [
+     "(A1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "Each row has $4$ adjacent pairs, so there are $8$ pairs in total, and $2$ orders within a pair: $16$ ways. The remaining $8$ children: $8!$. Total $16\\times8!=645\\,120$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Complement: C and D also adjacent",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "Subtract the arrangements where Catalina and Daniela are also adjacent.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "A and B at the end of a row",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$8$ such placements. This leaves $6$ adjacent pairs for C and D ($\\times2$ orders), so $8\\times12\\times6!=69\\,120$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "A and B not at an end",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$8$ such placements, leaving $5$ adjacent pairs: $8\\times10\\times6!=57\\,600$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Answer",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$645\\,120-(69\\,120+57\\,600)=518\\,400$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $645\\,120$; (b) $518\\,400$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q10",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q10",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 10,
+  "section": "B",
+  "marks": 16,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "SL 3.7",
+  "archetype": "Sinusoidal Modelling",
+  "difficulty": "Medium",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 13,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2024-May-P2-TZ1_p13.png"
+  ],
+  "statementLatex": "Sule Skerry and Rockall are small islands in the Atlantic Ocean, in the same time zone. On a given day, the height of water in metres at Sule Skerry is modelled by the function $H(t)=1.63\\sin\\big(0.513(t-8.20)\\big)+2.13$, where $t$ is the number of hours after midnight. The graph shows the height of the water for $15$ hours, starting at midnight.\n\nAt low tide the height of the water is $0.50$ m. At high tide the height of the water is $3.76$ m. All heights are given correct to two decimal places.\n\nOn the same day, the height of water at the second island, Rockall, is modelled by $h(t)=a\\sin\\big(b(t-c)\\big)+d$, where $t$ is the number of hours after midnight and $a,b,c,d>0$. The first low tide occurs at 02:41 when the height of the water is $0.40$ m. The first high tide occurs at 09:02 when the height of the water is $2.74$ m.\n\nWhen $t=T$, the height of the water at Sule Skerry is the same as the height of the water at Rockall for the first time.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "The length of time between the first low tide and the first high tide is $6$ hours and $m$ minutes. Find the value of $m$ to the nearest integer."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Between two consecutive high tides, determine the length of time, in hours, for which the height of the water is less than $1$ metre."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Find the rate of change of the height of the water when $t=13$, giving your answer in metres per hour."
+   },
+   {
+    "label": "(d)",
+    "marks": 7,
+    "promptLatex": "Find the values of $a$, $b$, $c$ and $d$."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "Find the value of $T$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Times of low and high tide",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "The first low tide is at $t=5.13801\\ldots$ and the first high tide at $t=11.2619\\ldots$. The difference is $6.12396\\ldots$ h, and $0.12396\\times60=7.44$, so $m=7$.",
+    "gdcTip": "Use the minimum and maximum functions on the graph of $H$."
+   },
+   {
+    "part": "(b)",
+    "title": "Solve $H=1$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$t=3.56919\\ldots$ and $t=6.70684\\ldots$, so the time is $3.14$ hours.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Derivative",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$H'(13)=-0.651$ m per hour",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Amplitude and axis",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$a=\\dfrac{2.74-0.40}{2}=1.17$ and $d=\\dfrac{2.74+0.40}{2}=1.57$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Period",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "Low to high is $6$ h $21$ min $=6.35$ h, so the period is $12.7$ h and $b=\\dfrac{2\\pi}{12.7}=0.495$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Phase",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The curve crosses its principal axis going up halfway between low and high tide: $c=\\tfrac12\\left(2\\tfrac{41}{60}+9\\tfrac{2}{60}\\right)=5.86$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Intersection",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$H(t)=h(t)$ first at $T=4.16$.",
+    "gdcTip": "Graph both models and find the first intersection."
+   }
+  ],
+  "finalAnswerLatex": "(a) $7$; (b) $3.14$ h; (c) $-0.651$ m/h; (d) $a=1.17,\\ b=0.495,\\ c=5.86,\\ d=1.57$; (e) $4.16$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 3.8",
+   "SL 5.3"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q11",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 11,
+  "section": "B",
+  "marks": 19,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.14",
+  "archetype": "Implicit Differentiation & Related Rates",
+  "difficulty": "Hard",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 15,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2024-May-P2-TZ1_p15.png"
+  ],
+  "statementLatex": "Consider the curve $C$ defined by the equation $\\mathrm e^{x+y}=x^2+y^2$, shown in the diagram. The curve has a line of symmetry $y=x$.\n\nThere are two points on the curve $C$ where the tangent is horizontal. These points are labelled $\\mathrm P$ and $\\mathrm Q$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 5,
+    "promptLatex": "Show that $\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{2x-\\mathrm e^{x+y}}{\\mathrm e^{x+y}-2y}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 9,
+    "promptLatex": "(i) Show that the $x$-coordinates of points $\\mathrm P$ and $\\mathrm Q$ satisfy the equation $2x^2+\\big(\\ln(2x)\\big)^2-2x\\ln(2x)-2x=0$. (ii) Hence, find the coordinates of $\\mathrm P$ and the coordinates of $\\mathrm Q$."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Using the line of symmetry, write down the coordinates of the points on the curve $C$ where the tangent is vertical."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "Find the coordinates of the point on the curve $C$ where the tangent has a gradient of $-1$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Implicit differentiation",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\left(1+\\dfrac{\\mathrm dy}{\\mathrm dx}\\right)\\mathrm e^{x+y}=2x+2y\\dfrac{\\mathrm dy}{\\mathrm dx}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Rearrange",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}\\left(\\mathrm e^{x+y}-2y\\right)=2x-\\mathrm e^{x+y}$, so $\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{2x-\\mathrm e^{x+y}}{\\mathrm e^{x+y}-2y}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(i) Horizontal tangent",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "The numerator is zero: $\\mathrm e^{x+y}=2x$, so $x+y=\\ln(2x)$ and $y=\\ln(2x)-x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(i) Substitute into the curve",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$2x=x^2+\\big(\\ln(2x)-x\\big)^2$, which expands to $2x^2+(\\ln2x)^2-2x\\ln(2x)-2x=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(ii) Solve",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$x=0.331$ or $x=1.84$",
+    "gdcTip": "Graph the equation in (b)(i) for $x>0$ and find the zeros."
+   },
+   {
+    "part": "(b)",
+    "title": "(ii) Coordinates",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$y=\\ln(2x)-x$ gives $\\mathrm P(0.331,\\,-0.743)$ and $\\mathrm Q(1.84,\\,-0.538)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Reflect in $y=x$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$(-0.743,\\,0.331)$ and $(-0.538,\\,1.84)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Gradient $-1$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{2x-\\mathrm e^{x+y}}{\\mathrm e^{x+y}-2y}=-1$ gives $2x=2y$, so $y=x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Substitute",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm e^{2x}=2x^2$, so $x=-0.451$. The point is $(-0.451,\\,-0.451)$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $\\mathrm P(0.331,-0.743)$, $\\mathrm Q(1.84,-0.538)$; (c) $(-0.743,0.331),(-0.538,1.84)$; (d) $(-0.451,-0.451)$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 5.4",
+   "SL 2.10"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q12",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 12,
+  "section": "B",
+  "marks": 20,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.16",
+  "archetype": "Vector (Cross) Product & Areas",
+  "difficulty": "Hard",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 16,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the non-zero vectors $\\boldsymbol u$ and $\\boldsymbol v$. Let $\\theta$ be the angle between $\\boldsymbol u$ and $\\boldsymbol v$.\n\nA triangle $\\mathrm{ABC}$ has vertices $\\mathrm A(0,1,2)$, $\\mathrm B(p,q,3)$ and $\\mathrm C(3,2,1)$, where $p,q\\in\\mathbb Q$. The vectors $\\boldsymbol u$ and $\\boldsymbol v$ are defined as $\\boldsymbol u=\\overrightarrow{\\mathrm{AB}}$ and $\\boldsymbol v=\\overrightarrow{\\mathrm{AC}}$. It is given that $\\boldsymbol u\\cdot\\boldsymbol v=3$ and the area of triangle $\\mathrm{ABC}$ is $\\sqrt6$.\n\nConsider a new point $\\mathrm D$, and let $\\boldsymbol w=\\overrightarrow{\\mathrm{CD}}$. It is given that $\\boldsymbol u\\cdot\\boldsymbol w=\\boldsymbol v\\cdot\\boldsymbol w=0$ and the area of triangle $\\mathrm{ACD}$ is $5$ square units.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Using the definitions of $\\boldsymbol u\\cdot\\boldsymbol v$ and $\\boldsymbol u\\times\\boldsymbol v$ in terms of $|\\boldsymbol u|$, $|\\boldsymbol v|$ and $\\theta$, show that $(\\boldsymbol u\\cdot\\boldsymbol v)^2+|\\boldsymbol u\\times\\boldsymbol v|^2=|\\boldsymbol u|^2|\\boldsymbol v|^2$."
+   },
+   {
+    "label": "(b)",
+    "marks": 13,
+    "promptLatex": "(i) Find the value of $|\\boldsymbol u\\times\\boldsymbol v|$. (ii) Hence, or otherwise, find the value of $|\\boldsymbol u|$. (iii) Hence, or otherwise, find the possible values of $p$ and the corresponding values of $q$."
+   },
+   {
+    "label": "(c)",
+    "marks": 5,
+    "promptLatex": "Assuming that $p=1$, find the possible vectors for $\\boldsymbol w$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Pythagorean identity",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$(|\\boldsymbol u||\\boldsymbol v|\\cos\\theta)^2+(|\\boldsymbol u||\\boldsymbol v|\\sin\\theta)^2=|\\boldsymbol u|^2|\\boldsymbol v|^2(\\cos^2\\theta+\\sin^2\\theta)=|\\boldsymbol u|^2|\\boldsymbol v|^2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(i) Area formula",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\tfrac12|\\boldsymbol u\\times\\boldsymbol v|=\\sqrt6$, so $|\\boldsymbol u\\times\\boldsymbol v|=2\\sqrt6\\approx4.90$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(ii) Use (a)",
+    "marks": [
+     "A1",
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol v=\\begin{pmatrix}3\\\\1\\\\-1\\end{pmatrix}$, so $|\\boldsymbol v|=\\sqrt{11}$. Then $9+24=11|\\boldsymbol u|^2$, so $|\\boldsymbol u|=\\sqrt3$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(iii) Scalar product",
+    "marks": [
+     "A1",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol u=\\begin{pmatrix}p\\\\q-1\\\\1\\end{pmatrix}$, and $\\boldsymbol u\\cdot\\boldsymbol v=3p+q-1-1=3$, so $q=5-3p$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(iii) Magnitude",
+    "marks": [
+     "(M1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$p^2+(q-1)^2+1=3$, so $p^2+(4-3p)^2=2$. This gives $10p^2-24p+14=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(iii) Solve",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$p=1,\\ q=2$ or $p=\\dfrac75,\\ q=\\dfrac45$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Perpendicular conditions",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "With $p=1$, $\\boldsymbol u=(1,1,1)$. Let $\\boldsymbol w=(x,y,z)$: $x+y+z=0$ and $3x+y-z=0$, so $y=-2x$ and $z=x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Area condition",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol w\\perp\\boldsymbol v$, so $\\tfrac12|\\boldsymbol w||\\boldsymbol v|=5$ and $|\\boldsymbol w|=\\dfrac{10}{\\sqrt{11}}$. Then $6x^2=\\dfrac{100}{11}$, giving $x=\\pm1.2309\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Vectors",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol w=\\pm\\dfrac{10}{\\sqrt{66}}\\begin{pmatrix}1\\\\-2\\\\1\\end{pmatrix}\\approx\\pm\\begin{pmatrix}1.23\\\\-2.46\\\\1.23\\end{pmatrix}$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $2\\sqrt6$; $\\sqrt3$; $(p,q)=(1,2)$ or $\\left(\\frac75,\\frac45\\right)$; (c) $\\pm\\frac{10}{\\sqrt{66}}(1,-2,1)$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.13",
+   "AHL 3.12"
+  ]
+ }
+]
