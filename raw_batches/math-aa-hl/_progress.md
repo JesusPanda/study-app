@@ -46,3 +46,4 @@ Text layer drops roots, exponents and inequality signs, so exam pages must be re
 - P1 2026 May TZ1: done (12 q, 110 marks)
 - P1 2026 May TZ2: done (12 q, 110 marks)
 - P1 2026 May TZ3: done (12 q, 110 marks)
+- P1 2022 Nov TZ0: SKIPPED, scanned copy of Nov 2022 P1 (code 8822-7101, already done)
