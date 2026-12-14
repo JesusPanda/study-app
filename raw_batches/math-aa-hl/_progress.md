@@ -50,3 +50,4 @@ Text layer drops roots, exponents and inequality signs, so exam pages must be re
 - P2 2020 Nov: done (11 q, 100 marks)
 - P2 2021 May TZ1: done (12 q, 110 marks)
 - P2 2021 May TZ2: done (12 q, 110 marks)
+- P2 2021 Nov: done (11 q, 110 marks)

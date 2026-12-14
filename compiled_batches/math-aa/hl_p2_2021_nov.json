@@ -1,0 +1,1121 @@
+[
+ {
+  "id": "math-aa-hl-2021-Nov-P2-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P2 · Q1",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 1,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.4",
+  "archetype": "Correlation & Regression (y on x)",
+  "difficulty": "Easy",
+  "pdfFile": "2021-Nov-P2.pdf",
+  "pdfPage": 3,
+  "msFile": "2021-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "In Lucy's music academy, eight students took their piano diploma examination and achieved scores out of $150$. For her records, Lucy decided to record the average number of hours per week each student reported practising in the weeks before their examination. The results are summarized in the table.\n\n| Average weekly practice time ($h$) | $28$ | $13$ | $45$ | $33$ | $17$ | $29$ | $39$ | $36$ |\n|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|\n| Diploma score ($D$) | $115$ | $82$ | $120$ | $116$ | $79$ | $101$ | $110$ | $121$ |\n\nLucy suspected that each student had not been practising as much as they reported. To compensate for this, Lucy deducted a fixed number of hours per week from each student's recorded hours.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find Pearson's product-moment correlation coefficient, $r$, for these data."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "The relationship between the variables can be modelled by the regression equation $D=ah+b$. Write down the value of $a$ and the value of $b$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "One of these eight students was disappointed with her result and wished she had practised more. Based on the given data, determine how her score could have been expected to change had she practised an extra five hours per week."
+   },
+   {
+    "label": "(d)",
+    "marks": 1,
+    "promptLatex": "Lucy asserts that the number of hours a student practises has a direct effect on their final diploma result. Comment on the validity of Lucy's assertion."
+   },
+   {
+    "label": "(e)",
+    "marks": 1,
+    "promptLatex": "State how, if at all, the value of $r$ would be affected by Lucy's deduction."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Correlation coefficient",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$r=0.883529\\ldots\\approx0.884$",
+    "gdcTip": "Run linear regression on the two lists with diagnostics on."
+   },
+   {
+    "part": "(b)",
+    "title": "Regression coefficients",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$a=1.36609\\ldots\\approx1.37$ and $b=64.5171\\ldots\\approx64.5$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Change in predicted score",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$5a=5\\times1.36609\\ldots=6.83$. Her score could have been expected to increase by about $7$ marks.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Correlation is not causation",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "Lucy is not justified. The data show a strong positive correlation, but correlation alone does not prove that practice causes the higher score.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Effect of a shift",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "There is no effect. Subtracting a constant from every $h$ value does not change $r$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.884$; (b) $a=1.37,\\ b=64.5$; (c) increase of about $6.83$ (about $7$ marks); (e) no effect",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P2-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P2 · Q2",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 2,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "SL 3.2",
+  "archetype": "Sine Rule, Cosine Rule & Area",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P2.pdf",
+  "pdfPage": 6,
+  "msFile": "2021-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider a triangle $\\mathrm{ABC}$, where $\\mathrm{AC}=12$, $\\mathrm{CB}=7$ and $\\mathrm B\\hat{\\mathrm A}\\mathrm C=25^\\circ$.\n\nFind the smallest possible perimeter of triangle $\\mathrm{ABC}$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "promptLatex": "Find the smallest possible perimeter of triangle $\\mathrm{ABC}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Cosine rule with unknown $\\mathrm{AB}$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$7^2=12^2+\\mathrm{AB}^2-2(12)(\\mathrm{AB})\\cos25^\\circ$, so $\\mathrm{AB}^2-21.7513\\ldots\\mathrm{AB}+95=0$.",
+    "gdcTip": "Solve the quadratic with the polynomial solver."
+   },
+   {
+    "part": "",
+    "title": "Two possible triangles",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$\\mathrm{AB}=6.05068\\ldots$ or $\\mathrm{AB}=15.7007\\ldots$ (this is the ambiguous case).",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Minimum perimeter",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Use the smaller value: $12+7+6.05068\\ldots=25.0506\\ldots\\approx25.1$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$25.1$",
+  "msNotes": "The sine rule finds the angle at $\\mathrm B$ (two possible values) and then $\\mathrm{AB}$. The cosine-rule quadratic gives both triangles directly."
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P2-Q3",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P2 · Q3",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 3,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.8",
+  "archetype": "Binomial Distribution",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P2.pdf",
+  "pdfPage": 7,
+  "msFile": "2021-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A factory manufactures lamps. The probability that a lamp is found to be defective is $0.05$. A random sample of $30$ lamps is tested.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find the probability that there is at least one defective lamp in the sample."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Given that there is at least one defective lamp in the sample, find the probability that there are at most two defective lamps."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Binomial model",
+    "marks": [
+     "(M1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$X\\sim\\mathrm B(30,\\,0.05)$, so $\\mathrm P(X\\ge1)=1-0.95^{30}=0.785$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Conditional probability",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\mathrm P(X\\le2\\mid X\\ge1)=\\dfrac{\\mathrm P(1\\le X\\le2)}{\\mathrm P(X\\ge1)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Evaluate",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$=\\dfrac{0.812178\\ldots-0.214638\\ldots}{0.785361\\ldots}=\\dfrac{0.597540\\ldots}{0.785361\\ldots}=0.761$",
+    "gdcTip": "$\\mathrm P(1\\le X\\le2)=\\text{binomcdf}(30,0.05,2)-\\text{binompdf}(30,0.05,0)$."
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.785$; (b) $0.761$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 4.11"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P2-Q4",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P2 · Q4",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 4,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "SL 3.4",
+  "archetype": "Radians, Arcs & Sectors",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P2.pdf",
+  "pdfPage": 8,
+  "msFile": "2021-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2021-Nov-P2_p8.png"
+  ],
+  "statementLatex": "The diagram shows a semicircle with centre $\\mathrm O$ and radius $r$. Points $\\mathrm P$, $\\mathrm Q$ and $\\mathrm R$ lie on the circumference of the circle, such that $\\mathrm{PQ}=2r$ and $\\mathrm R\\hat{\\mathrm O}\\mathrm Q=\\theta$, where $0<\\theta<\\pi$. The shaded regions are triangle $\\mathrm{POR}$ and the segment cut off by the chord $[\\mathrm{RQ}]$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 5,
+    "promptLatex": "Given that the areas of the two shaded regions are equal, show that $\\theta=2\\sin\\theta$."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Hence determine the value of $\\theta$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Area of the segment",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\text{segment}=\\tfrac12r^2\\theta-\\tfrac12r^2\\sin\\theta$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Area of triangle $\\mathrm{POR}$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P\\hat{\\mathrm O}\\mathrm R=\\pi-\\theta$, so $\\text{triangle}=\\tfrac12r^2\\sin(\\pi-\\theta)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Equate and simplify",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\theta-\\sin\\theta=\\sin(\\pi-\\theta)=\\sin\\theta$, so $\\theta=2\\sin\\theta$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\theta=1.89549\\ldots\\approx1.90$ (radians)",
+    "gdcTip": "Graph $y=x-2\\sin x$ on $0<x<\\pi$ and find the non-zero root."
+   }
+  ],
+  "finalAnswerLatex": "(b) $\\theta=1.90$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 3.2",
+   "SL 2.10"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P2-Q5",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P2 · Q5",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 5,
+  "section": "A",
+  "marks": 9,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "SL 1.8",
+  "archetype": "Infinite Geometric Series",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P2.pdf",
+  "pdfPage": 9,
+  "msFile": "2021-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The sum of the first $n$ terms of a geometric sequence is given by $S_n=\\displaystyle\\sum_{r=1}^{n}\\frac23\\left(\\frac78\\right)^r$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the first term of the sequence, $u_1$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find $S_\\infty$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Find the least value of $n$ such that $S_\\infty-S_n<0.001$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "First term",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$u_1=S_1=\\dfrac23\\cdot\\dfrac78=\\dfrac{7}{12}\\ (0.583)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Sum to infinity",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$r=\\dfrac78$, so $S_\\infty=\\dfrac{7/12}{1-7/8}=\\dfrac{14}{3}\\ (4.67)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Set up the inequality",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$S_\\infty-S_n=\\dfrac{14}{3}\\left(\\dfrac78\\right)^n<0.001$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Solve",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$n>\\dfrac{\\ln(0.003/14)}{\\ln(7/8)}=63.27\\ldots$, so the least value is $n=64$.",
+    "gdcTip": "Check with a table: $S_\\infty-S_{63}=0.001036\\ldots$ and $S_\\infty-S_{64}=0.000906\\ldots$"
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\frac{7}{12}$; (b) $\\frac{14}{3}$; (c) $n=64$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 1.3"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P2-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P2 · Q6",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 6,
+  "section": "A",
+  "marks": 8,
+  "calculator": true,
+  "topic": 2,
+  "subtopic": "SL 2.7",
+  "archetype": "Quadratic Equations, Inequalities & Discriminant",
+  "difficulty": "Hard",
+  "pdfFile": "2021-Nov-P2.pdf",
+  "pdfPage": 10,
+  "msFile": "2021-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The equation $2x^2-5x+1=0$ has two real roots, $\\alpha$ and $\\beta$. Consider the equation $x^2+mx+n=0$, where $m,n\\in\\mathbb R$, which has roots $\\dfrac{1}{\\alpha^3}$ and $\\dfrac{1}{\\beta^3}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Prove the identity $(p+q)^3-3pq(p+q)\\equiv p^3+q^3$."
+   },
+   {
+    "label": "(b)",
+    "marks": 6,
+    "promptLatex": "Without solving $2x^2-5x+1=0$, determine the values of $m$ and $n$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Expand",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$(p+q)^3-3pq(p+q)=p^3+3p^2q+3pq^2+q^3-3p^2q-3pq^2=p^3+q^3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Sum and product of the original roots",
+    "marks": [
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\alpha+\\beta=\\dfrac52$ and $\\alpha\\beta=\\dfrac12$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Product of the new roots",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$n=\\dfrac{1}{\\alpha^3}\\cdot\\dfrac{1}{\\beta^3}=\\dfrac{1}{(\\alpha\\beta)^3}=8$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Sum of the new roots, using (a)",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{1}{\\alpha^3}+\\dfrac{1}{\\beta^3}=\\dfrac{\\alpha^3+\\beta^3}{(\\alpha\\beta)^3}=\\dfrac{(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)}{(\\alpha\\beta)^3}=\\dfrac{\\frac{125}{8}-\\frac{15}{4}}{\\frac18}=95$. So $-m=95$ and $m=-95$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $m=-95,\\ n=8$",
+  "msNotes": "For $x^2+mx+n=0$, the sum of the roots is $-m$ and the product is $n$.",
+  "secondarySubtopics": [
+   "SL 1.6"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P2-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P2 · Q7",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 7,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "AHL 4.14",
+  "archetype": "Continuous Random Variables (PDF, Mean & Variance)",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P2.pdf",
+  "pdfPage": 11,
+  "msFile": "2021-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A continuous random variable $X$ has a probability density function given by\n\n$$f(x)=\\begin{cases}\\arccos x, & 0\\le x\\le1\\\\ 0, & \\text{otherwise}\\end{cases}$$\n\nThe median of this distribution is $m$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Determine the value of $m$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Given that $\\mathrm P(|X-m|\\le a)=0.3$, determine the value of $a$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Median equation",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_0^m\\arccos x\\,\\mathrm dx=0.5$, which gives $m=0.360034\\ldots\\approx0.360$.",
+    "gdcTip": "Graph $y=\\int_0^x\\arccos t\\,\\mathrm dt-0.5$ and find the zero, or use the solver."
+   },
+   {
+    "part": "(b)",
+    "title": "Rewrite the absolute value",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\mathrm P(m-a\\le X\\le m+a)=\\displaystyle\\int_{m-a}^{m+a}\\arccos x\\,\\mathrm dx=0.3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$a=0.124861\\ldots\\approx0.125$",
+    "gdcTip": "Store $m$ to full accuracy, then solve for $a$ numerically."
+   }
+  ],
+  "finalAnswerLatex": "(a) $m=0.360$; (b) $a=0.125$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P2-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P2 · Q8",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 8,
+  "section": "A",
+  "marks": 8,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.14",
+  "archetype": "Implicit Differentiation & Related Rates",
+  "difficulty": "Hard",
+  "pdfFile": "2021-Nov-P2.pdf",
+  "pdfPage": 12,
+  "msFile": "2021-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the curve $C$ given by $y=x-xy\\ln(xy)$, where $x>0$, $y>0$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Show that $\\dfrac{\\mathrm dy}{\\mathrm dx}+\\left(x\\dfrac{\\mathrm dy}{\\mathrm dx}+y\\right)\\big(1+\\ln(xy)\\big)=1$."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "Hence find the equation of the tangent to $C$ at the point where $x=1$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Implicit differentiation",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "Let $u=xy$, so $\\dfrac{\\mathrm du}{\\mathrm dx}=x\\dfrac{\\mathrm dy}{\\mathrm dx}+y$. Then $\\dfrac{\\mathrm dy}{\\mathrm dx}=1-\\left(\\dfrac{\\mathrm du}{\\mathrm dx}\\ln u+u\\cdot\\dfrac1u\\dfrac{\\mathrm du}{\\mathrm dx}\\right)=1-\\left(x\\dfrac{\\mathrm dy}{\\mathrm dx}+y\\right)\\big(\\ln(xy)+1\\big)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Rearrange",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}+\\left(x\\dfrac{\\mathrm dy}{\\mathrm dx}+y\\right)\\big(1+\\ln(xy)\\big)=1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Find $y$ when $x=1$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$y=1-y\\ln y$. Then $y=1$ works: $1=1-1\\cdot0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Gradient",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Substitute $x=1$, $y=1$: $\\dfrac{\\mathrm dy}{\\mathrm dx}+\\left(\\dfrac{\\mathrm dy}{\\mathrm dx}+1\\right)(1)=1$, so $2\\dfrac{\\mathrm dy}{\\mathrm dx}=0$ and $\\dfrac{\\mathrm dy}{\\mathrm dx}=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Tangent",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The tangent is horizontal: $y=1$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $y=1$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 5.4",
+   "SL 5.6"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P2-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P2 · Q9",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 9,
+  "section": "B",
+  "marks": 15,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "SL 3.7",
+  "archetype": "Sinusoidal Modelling",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P2.pdf",
+  "pdfPage": 13,
+  "msFile": "2021-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2021-Nov-P2_p13.png"
+  ],
+  "statementLatex": "The height of water, in metres, in Dungeness harbour is modelled by the function $H(t)=a\\sin\\big(b(t-c)\\big)+d$, where $t$ is the number of hours after midnight, and $a$, $b$, $c$ and $d$ are constants, with $a>0$, $b>0$ and $c>0$. The graph shows the height of the water for $13$ hours, starting at midnight.\n\nThe first high tide occurs at 04:30 and the next high tide occurs $12$ hours later. Throughout the day, the height of the water varies between $2.2$ m and $6.8$ m. All heights are given correct to one decimal place.\n\nA fisherman notes that the water height at nearby Folkestone harbour follows the same sinusoidal pattern as at Dungeness harbour, except that high tides (and low tides) occur $50$ minutes earlier than at Dungeness.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Show that $b=\\dfrac{\\pi}{6}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the value of $a$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Find the value of $d$."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Find the smallest possible value of $c$."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "Find the height of the water at 12:00."
+   },
+   {
+    "label": "(f)",
+    "marks": 3,
+    "promptLatex": "Determine the number of hours, over a $24$-hour period, for which the tide is higher than $5$ metres."
+   },
+   {
+    "label": "(g)",
+    "marks": 2,
+    "promptLatex": "Find a suitable equation that may be used to model the tidal height of water at Folkestone harbour."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Period",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The period is $12$ hours, so $\\dfrac{2\\pi}{b}=12$ and $b=\\dfrac{\\pi}{6}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Amplitude",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$a=\\dfrac{6.8-2.2}{2}=2.3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Principal axis",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$d=\\dfrac{6.8+2.2}{2}=4.5$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Use the high tide at $t=4.5$",
+    "marks": [
+     "(M1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$6.8=2.3\\sin\\left(\\frac{\\pi}{6}(4.5-c)\\right)+4.5$, so $\\sin\\left(\\frac{\\pi}{6}(4.5-c)\\right)=1$. Then $\\frac{\\pi}{6}(4.5-c)=\\frac{\\pi}{2}$, which gives $c=1.5$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Evaluate at $t=12$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$H(12)=2.3\\sin\\left(\\frac{\\pi}{6}(10.5)\\right)+4.5=2.87$ m",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Solve $H(t)=5$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$t=1.91852\\ldots$ and $t=7.08147\\ldots$ in the first cycle (and $13.918\\ldots$, $19.081\\ldots$ in the second).",
+    "gdcTip": "Graph $H$ and $y=5$ on $0\\le t\\le24$ and use the intersect function."
+   },
+   {
+    "part": "(f)",
+    "title": "Total time",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$2\\times(7.08147\\ldots-1.91852\\ldots)=10.3$ hours",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)",
+    "title": "Shift by $50$ minutes",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The high tide is now at $4.5-\\frac56=\\frac{11}{3}$ h, so $c=\\frac23$ and $H_F(t)=2.3\\sin\\left(\\dfrac{\\pi}{6}\\left(t-\\dfrac23\\right)\\right)+4.5$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $2.3$; (c) $4.5$; (d) $1.5$; (e) $2.87$ m; (f) $10.3$ h; (g) $2.3\\sin\\left(\\frac{\\pi}{6}(t-\\frac23)\\right)+4.5$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 3.8",
+   "SL 2.11"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P2-Q10",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P2 · Q10",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 10,
+  "section": "B",
+  "marks": 18,
+  "calculator": true,
+  "topic": 2,
+  "subtopic": "SL 2.8",
+  "archetype": "Rational Functions & Asymptotes",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P2.pdf",
+  "pdfPage": 14,
+  "msFile": "2021-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the function $f(x)=\\dfrac{x^2-x-12}{2x-15}$, $x\\in\\mathbb R$, $x\\neq\\dfrac{15}{2}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find the coordinates where the graph of $f$ crosses the (i) $x$-axis; (ii) $y$-axis."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Write down the equation of the vertical asymptote of the graph of $f$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "The oblique asymptote of the graph of $f$ can be written as $y=ax+b$, where $a,b\\in\\mathbb R$. Find the value of $a$ and the value of $b$."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Sketch the graph of $f$ for $-30\\le x\\le30$, clearly indicating the points of intersection with each axis and any asymptotes."
+   },
+   {
+    "label": "(e)",
+    "marks": 7,
+    "promptLatex": "(i) Express $\\dfrac{1}{f(x)}$ in partial fractions. (ii) Hence find the exact value of $\\displaystyle\\int_0^3\\frac{1}{f(x)}\\,\\mathrm dx$, expressing your answer as a single logarithm."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Intercepts",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$x^2-x-12=(x+3)(x-4)=0$ gives $(-3,0)$ and $(4,0)$. Also $f(0)=\\dfrac{-12}{-15}$, giving $\\left(0,\\dfrac45\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Vertical asymptote",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$x=\\dfrac{15}{2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Compare coefficients",
+    "marks": [
+     "(M1)",
+     "A1",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$(ax+b)(2x-15)+R\\equiv x^2-x-12$. The $x^2$ terms give $2a=1$, so $a=\\dfrac12$. The $x$ terms give $-\\dfrac{15}{2}+2b=-1$, so $b=\\dfrac{13}{4}$. The asymptote is $y=\\dfrac x2+\\dfrac{13}{4}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "The graph has two branches. The left branch passes through $(-3,0)$, $(0,0.8)$ and $(4,0)$, then falls to $-\\infty$ as $x\\to7.5^-$. The right branch comes down from $+\\infty$ as $x\\to7.5^+$ and then approaches the oblique asymptote $y=\\frac x2+\\frac{13}{4}$ from above. For large negative $x$, the left branch approaches the oblique asymptote from below.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "(i) Partial fractions",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{1}{f(x)}=\\dfrac{2x-15}{(x+3)(x-4)}=\\dfrac{A}{x+3}+\\dfrac{B}{x-4}$, so $2x-15=A(x-4)+B(x+3)$. Putting $x=-3$ gives $A=3$; putting $x=4$ gives $B=-1$. So $\\dfrac{1}{f(x)}=\\dfrac{3}{x+3}-\\dfrac{1}{x-4}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "(ii) Integrate",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_0^3\\left(\\frac{3}{x+3}-\\frac{1}{x-4}\\right)\\mathrm dx=\\Big[3\\ln|x+3|-\\ln|x-4|\\Big]_0^3=(3\\ln6-\\ln1)-(3\\ln3-\\ln4)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "(ii) Single logarithm",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$=3\\ln2+\\ln4=\\ln8+\\ln4=\\ln32$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $(-3,0),(4,0)$; $(0,\\frac45)$; (b) $x=\\frac{15}{2}$; (c) $a=\\frac12,\\ b=\\frac{13}{4}$; (e) $\\frac{3}{x+3}-\\frac{1}{x-4}$; $\\ln32$",
+  "msNotes": "Keep the modulus signs: on $[0,3]$, $x-4<0$, so you need $\\ln|x-4|$.",
+  "secondarySubtopics": [
+   "AHL 1.11",
+   "SL 5.10"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P2-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P2 · Q11",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 11,
+  "section": "B",
+  "marks": 21,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.17",
+  "archetype": "Vector, Parametric & Cartesian Equations of Planes",
+  "difficulty": "Hard",
+  "pdfFile": "2021-Nov-P2.pdf",
+  "pdfPage": 15,
+  "msFile": "2021-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Three points $\\mathrm A(3,0,0)$, $\\mathrm B(0,-2,0)$ and $\\mathrm C(1,1,-7)$ lie on the plane $\\Pi_1$.\n\nThe plane $\\Pi_2$ has equation $3x-y+2z=2$. The line $L$ is the intersection of $\\Pi_1$ and $\\Pi_2$.\n\nThe plane $\\Pi_3$ is given by $2x-2z=3$. The line $L$ and the plane $\\Pi_3$ intersect at the point $\\mathrm P$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 7,
+    "promptLatex": "(i) Find the vector $\\overrightarrow{\\mathrm{AB}}$ and the vector $\\overrightarrow{\\mathrm{AC}}$. (ii) Hence find the equation of $\\Pi_1$, expressing your answer in the form $ax+by+cz=d$, where $a,b,c,d\\in\\mathbb Z$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Verify that the vector equation of $L$ can be written as $\\boldsymbol r=\\begin{pmatrix}0\\\\-2\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\1\\\\-1\\end{pmatrix}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "(i) Show that at the point $\\mathrm P$, $\\lambda=\\dfrac34$. (ii) Hence find the coordinates of $\\mathrm P$."
+   },
+   {
+    "label": "(d)",
+    "marks": 9,
+    "promptLatex": "The point $\\mathrm B(0,-2,0)$ lies on $L$. (i) Find the reflection of the point $\\mathrm B$ in the plane $\\Pi_3$. (ii) Hence find the vector equation of the line formed when $L$ is reflected in the plane $\\Pi_3$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "(i) Vectors",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\overrightarrow{\\mathrm{AB}}=\\begin{pmatrix}-3\\\\-2\\\\0\\end{pmatrix}$ and $\\overrightarrow{\\mathrm{AC}}=\\begin{pmatrix}-2\\\\1\\\\-7\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "(ii) Normal vector",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\overrightarrow{\\mathrm{AB}}\\times\\overrightarrow{\\mathrm{AC}}=\\begin{pmatrix}14\\\\-21\\\\-7\\end{pmatrix}$, which is parallel to $\\begin{pmatrix}2\\\\-3\\\\-1\\end{pmatrix}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "(ii) Equation",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Substitute $\\mathrm A(3,0,0)$: $2(3)=6$, so $\\Pi_1:\\ 2x-3y-z=6$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Substitute the line into both planes",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\Pi_1$: $2\\lambda-3(-2+\\lambda)-(-\\lambda)=6$ ✓. $\\Pi_2$: $3\\lambda-(-2+\\lambda)+2(-\\lambda)=2$ ✓. Both equations hold for every $\\lambda$, so $L$ lies in both planes.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(i) Meet $\\Pi_3$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$2\\lambda-2(-\\lambda)=3$, so $4\\lambda=3$ and $\\lambda=\\dfrac34$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(ii) Coordinates",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P\\left(\\dfrac34,\\,-\\dfrac54,\\,-\\dfrac34\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(i) Normal line through $\\mathrm B$",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The normal to $\\Pi_3$ is $\\begin{pmatrix}2\\\\0\\\\-2\\end{pmatrix}$, so the normal line through $\\mathrm B$ is $\\boldsymbol r=\\begin{pmatrix}0\\\\-2\\\\0\\end{pmatrix}+t\\begin{pmatrix}2\\\\0\\\\-2\\end{pmatrix}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(i) Foot of the perpendicular",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$2(2t)-2(-2t)=3$, so $t=\\dfrac38$. The foot is $\\left(\\dfrac34,\\,-2,\\,-\\dfrac34\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(i) Reflected point",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Double the parameter, $t=\\dfrac34$: $\\mathrm B'=\\left(\\dfrac32,\\,-2,\\,-\\dfrac32\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(ii) Reflected line through $\\mathrm P$ and $\\mathrm B'$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\overrightarrow{\\mathrm{PB'}}=\\begin{pmatrix}\\frac34\\\\-\\frac34\\\\-\\frac34\\end{pmatrix}$, which is parallel to $\\begin{pmatrix}1\\\\-1\\\\-1\\end{pmatrix}$. The reflected line is $\\boldsymbol r=\\begin{pmatrix}\\frac32\\\\-2\\\\-\\frac32\\end{pmatrix}+\\mu\\begin{pmatrix}1\\\\-1\\\\-1\\end{pmatrix}$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $2x-3y-z=6$; (c) $\\mathrm P\\left(\\frac34,-\\frac54,-\\frac34\\right)$; (d) $\\mathrm B'\\left(\\frac32,-2,-\\frac32\\right)$; $\\boldsymbol r=\\left(\\frac32,-2,-\\frac32\\right)+\\mu(1,-1,-1)$",
+  "msNotes": "$\\mathrm P$ lies on $\\Pi_3$, so it is its own reflection. The reflected line passes through $\\mathrm P$ and $\\mathrm B'$.",
+  "secondarySubtopics": [
+   "AHL 3.16",
+   "AHL 3.18",
+   "AHL 3.14"
+  ]
+ }
+]
