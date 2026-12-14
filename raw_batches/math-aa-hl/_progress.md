@@ -43,3 +43,4 @@ Text layer drops roots, exponents and inequality signs, so exam pages must be re
 - P1 2025 Nov TZA: SKIPPED, scanned copy of Nov 2025 TZ1
 - P1 2025 Nov TZ1: done (11 q, 110 marks)
 - P1 2025 Nov TZ3: done (11 q, 110 marks)
+- P1 2026 May TZ1: done (12 q, 110 marks)
