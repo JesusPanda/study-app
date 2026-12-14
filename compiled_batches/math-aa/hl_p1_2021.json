@@ -1,0 +1,1091 @@
+[
+ {
+  "id": "math-aa-hl-2021-Nov-P1-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P1 · Q1",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 1,
+  "section": "A",
+  "marks": 4,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "SL 5.10",
+  "archetype": "Indefinite Integration & Substitution",
+  "difficulty": "Easy",
+  "pdfFile": "2021-Nov-P1.pdf",
+  "pdfPage": 4,
+  "msFile": "2021-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Given that $\\dfrac{dy}{dx}=\\cos\\!\\left(x-\\dfrac\\pi4\\right)$ and $y=2$ when $x=\\dfrac{3\\pi}4$, find $y$ in terms of $x$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Integrate",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$$y=\\sin\\!\\left(x-\\frac\\pi4\\right)+c$$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Use the initial condition",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$2=\\sin\\frac\\pi2+c\\Rightarrow c=1$, so $$y=\\sin\\!\\left(x-\\frac\\pi4\\right)+1$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$y=\\sin\\!\\left(x-\\dfrac\\pi4\\right)+1$",
+  "msNotes": "Method 2 (definite integral from $x=\\frac{3\\pi}{4}$) is also accepted."
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P1-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P1 · Q2",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 2,
+  "section": "A",
+  "marks": 9,
+  "calculator": false,
+  "topic": 2,
+  "subtopic": "SL 2.8",
+  "archetype": "Rational Functions & Asymptotes",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P1.pdf",
+  "pdfPage": 5,
+  "msFile": "2021-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The function $f$ is defined by $f(x)=\\dfrac{2x+4}{3-x}$, where $x\\in\\mathbb{R}$, $x\\ne3$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Write down the equation of (i) the vertical asymptote of the graph of $f$; (ii) the horizontal asymptote of the graph of $f$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the coordinates where the graph of $f$ crosses (i) the $x$-axis; (ii) the $y$-axis."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Sketch the graph of $f$ on the axes (for $-15\\le x\\le15$, $-15\\le y\\le15$)."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "The function $g$ is defined by $g(x)=\\dfrac{ax+4}{3-x}$, where $x\\in\\mathbb{R}$, $x\\ne3$ and $a\\in\\mathbb{R}$. Given that $g(x)=g^{-1}(x)$, determine the value of $a$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Asymptotes",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "(i) $x=3$ &nbsp; (ii) $y=-2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Intercepts",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "(i) $2x+4=0$: $(-2,0)$ &nbsp; (ii) $f(0)=\\frac43$: $\\left(0,\\frac43\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Sketch",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "Two branches of a rectangular hyperbola with vertical asymptote $x=3$ and horizontal asymptote $y=-2$: the left branch passes through $(-2,0)$ and $\\left(0,\\frac43\\right)$, rising towards $+\\infty$ as $x\\to3^-$; the right branch lies below $y=-2$ for $x>3$, approaching $y=-2$ from below as $x\\to\\infty$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Find $g^{-1}$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$x=\\dfrac{ay+4}{3-y}\\Rightarrow3x-xy=ay+4\\Rightarrow y(a+x)=3x-4$, so $$g^{-1}(x)=\\frac{3x-4}{x+a}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Equate $g=g^{-1}$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{ax+4}{3-x}=\\dfrac{3x-4}{x+a}$ for all $x$ requires $$a=-3$$ *(Method 2: set $g(g(x))=x$ and equate coefficients.)*",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $x=3$, $y=-2$ &nbsp; (b) $(-2,0)$, $\\left(0,\\frac43\\right)$ &nbsp; (d) $a=-3$",
+  "msNotes": "In (c), A1 for the correct shape: two branches in the correct quadrants with asymptotic behaviour.",
+  "secondarySubtopics": [
+   "SL 2.5"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P1-Q3",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P1 · Q3",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 3,
+  "section": "A",
+  "marks": 5,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "SL 1.7",
+  "archetype": "Laws of Exponents & Logarithms",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P1.pdf",
+  "pdfPage": 7,
+  "msFile": "2021-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Solve the equation $\\log_3\\sqrt x=\\dfrac1{2\\log_23}+\\log_3\\left(4x^3\\right)$, where $x>0$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Change of base and power rule",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$\\dfrac1{\\log_23}=\\log_32$, so $\\log_3x^{\\frac12}=\\tfrac12\\log_32+\\log_3(4x^3)$. Multiplying by $2$: $$\\log_3x=\\log_32+2\\log_3(4x^3)$$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Combine logarithms",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$$\\log_3x=\\log_3\\big(2\\cdot16x^6\\big)=\\log_3(32x^6)$$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Solve",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$x=32x^6\\Rightarrow x^5=\\dfrac1{32}\\Rightarrow x=\\dfrac12$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$x=\\dfrac12$",
+  "msNotes": "The method marks can be earned in any order."
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P1-Q4",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P1 · Q4",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 4,
+  "section": "A",
+  "marks": 5,
+  "calculator": false,
+  "topic": 4,
+  "subtopic": "SL 4.11",
+  "archetype": "Conditional Probability & Independence",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P1.pdf",
+  "pdfPage": 8,
+  "msFile": "2021-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Box 1 contains $5$ red balls and $2$ white balls. Box 2 contains $4$ red balls and $3$ white balls.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "A box is chosen at random and a ball is drawn. Find the probability that the ball is red."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Let $A$ be the event that \\\"box 1 is chosen\\\" and let $R$ be the event that \\\"a red ball is drawn\\\". Determine whether events $A$ and $R$ are independent."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Total probability",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$$\\mathrm P(R)=\\tfrac12\\cdot\\tfrac57+\\tfrac12\\cdot\\tfrac47=\\tfrac9{14}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Compare $\\mathrm P(A\\cap R)$ with $\\mathrm P(A)\\mathrm P(R)$",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(A\\cap R)=\\frac12\\cdot\\frac57=\\frac5{14}$, whereas $\\mathrm P(A)\\mathrm P(R)=\\frac12\\cdot\\frac9{14}=\\frac9{28}$. These differ, so $A$ and $R$ are **not independent** (equivalently $\\mathrm P(R\\mid A)=\\frac57\\ne\\frac9{14}=\\mathrm P(R)$).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\dfrac9{14}$ &nbsp; (b) not independent",
+  "msNotes": "Both the conclusion and the reasoning are required for the A2 in (b); do not split the marks.",
+  "secondarySubtopics": [
+   "SL 4.6"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P1-Q5",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P1 · Q5",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 5,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "SL 5.4",
+  "archetype": "Tangents & Normals",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P1.pdf",
+  "pdfPage": 9,
+  "msFile": "2021-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The function $f$ is defined for all $x\\in\\mathbb{R}$. The line with equation $y=6x-1$ is the tangent to the graph of $f$ at $x=4$. The function $g$ is defined for all $x\\in\\mathbb{R}$ where $g(x)=x^2-3x$ and $h(x)=f(g(x))$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Write down the value of $f'(4)$."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Find $f(4)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Find $h(4)$."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Hence find the equation of the tangent to the graph of $h$ at $x=4$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Gradient of the tangent",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$f'(4)=6$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "The tangent passes through the point on $f$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$f(4)=6(4)-1=23$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Composite",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$g(4)=16-12=4$, so $h(4)=f(g(4))=f(4)=23$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Chain rule",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$h'(x)=g'(x)\\,f'(g(x))$, so $h'(4)=(2\\cdot4-3)f'(4)=5\\times6=30$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Tangent",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$$y-23=30(x-4)\\ \\Rightarrow\\ y=30x-97$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $6$ &nbsp; (b) $23$ &nbsp; (c) $23$ &nbsp; (d) $y=30x-97$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 5.6",
+   "SL 2.5"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P1-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P1 · Q6",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 6,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 3,
+  "subtopic": "SL 3.8",
+  "archetype": "Solving Trigonometric Equations",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P1.pdf",
+  "pdfPage": 10,
+  "msFile": "2021-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $2x-3-\\dfrac6{x-1}=\\dfrac{2x^2-5x-3}{x-1}$, $x\\in\\mathbb{R}$, $x\\ne1$."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "Hence or otherwise, solve the equation $2\\sin2\\theta-3-\\dfrac6{\\sin2\\theta-1}=0$ for $0\\le\\theta\\le\\pi$, $\\theta\\ne\\dfrac\\pi4$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Common denominator",
+    "marks": [
+     "(M1)",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$$2x-3-\\frac6{x-1}=\\frac{(2x-3)(x-1)-6}{x-1}=\\frac{2x^2-5x+3-6}{x-1}=\\frac{2x^2-5x-3}{x-1}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Apply part (a) with $x=\\sin2\\theta$",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$$\\frac{2\\sin^22\\theta-5\\sin2\\theta-3}{\\sin2\\theta-1}=0\\ \\Rightarrow\\ 2\\sin^22\\theta-5\\sin2\\theta-3=0$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Factorise",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$(2\\sin2\\theta+1)(\\sin2\\theta-3)=0\\Rightarrow\\sin2\\theta=-\\frac12$ (since $\\sin2\\theta=3$ is impossible).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve for $\\theta$",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "With $0\\le2\\theta\\le2\\pi$: $2\\theta=\\frac{7\\pi}6$ or $\\frac{11\\pi}6$, so $$\\theta=\\frac{7\\pi}{12},\\ \\frac{11\\pi}{12}$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $\\theta=\\dfrac{7\\pi}{12},\\ \\dfrac{11\\pi}{12}$",
+  "msNotes": "Award A0 for the final mark if additional answers are given; answers must be in radians.",
+  "secondarySubtopics": [
+   "SL 2.7"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P1-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P1 · Q7",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 7,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 2,
+  "subtopic": "SL 2.7",
+  "archetype": "Quadratic Equations, Inequalities & Discriminant",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P1.pdf",
+  "pdfPage": 11,
+  "msFile": "2021-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The equation $3px^2+2px+1=p$ has two real, distinct roots.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 5,
+    "promptLatex": "Find the possible values for $p$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Consider the case when $p=4$. The roots of the equation can be expressed in the form $x=\\dfrac{a\\pm\\sqrt{13}}{6}$, where $a\\in\\mathbb{Z}$. Find the value of $a$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Rearrange and use the discriminant",
+    "marks": [
+     "M1",
+     "(A1)"
+    ],
+    "contentLatex": "$3px^2+2px+(1-p)=0$ with $\\Delta=(2p)^2-4(3p)(1-p)>0$: $$16p^2-12p>0\\ \\Rightarrow\\ 4p(4p-3)>0$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Solve the inequality",
+    "marks": [
+     "M1",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Critical values $p=0$ and $p=\\frac34$; the quadratic in $p$ is positive outside them: $$p<0\\ \\text{ or }\\ p>\\frac34$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Quadratic formula with $p=4$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$12x^2+8x-3=0\\Rightarrow x=\\dfrac{-8\\pm\\sqrt{208}}{24}=\\dfrac{-2\\pm\\sqrt{13}}6$, so $$a=-2$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $p<0$ or $p>\\frac34$ &nbsp; (b) $a=-2$",
+  "msNotes": "Condone 'or' replaced with 'and', a comma, or no separator in (a)."
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P1-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P1 · Q8",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 8,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "AHL 5.18",
+  "archetype": "Homogeneous & Integrating Factor DEs",
+  "difficulty": "Hard",
+  "pdfFile": "2021-Nov-P1.pdf",
+  "pdfPage": 12,
+  "msFile": "2021-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Solve the differential equation $\\dfrac{dy}{dx}=\\dfrac{\\ln2x}{x^2}-\\dfrac{2y}{x}$, $x>0$, given that $y=4$ at $x=\\dfrac12$. Give your answer in the form $y=f(x)$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Write in standard form",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$$\\frac{dy}{dx}+\\frac2xy=\\frac{\\ln2x}{x^2}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Integrating factor",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$$I=e^{\\int\\frac2x\\,dx}=e^{2\\ln x}=x^2$$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Integrate by parts",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac d{dx}(x^2y)=\\ln2x\\Rightarrow x^2y=\\displaystyle\\int\\ln2x\\,dx=x\\ln2x-x+c$, so $$y=\\frac{\\ln2x}x-\\frac1x+\\frac c{x^2}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Use $y=4$ at $x=\\frac12$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$4=0-2+4c\\Rightarrow c=\\frac32$, so $$y=\\frac{\\ln2x}x-\\frac1x+\\frac3{2x^2}$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$y=\\dfrac{\\ln2x}{x}-\\dfrac1x+\\dfrac3{2x^2}$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 5.15"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P1-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P1 · Q9",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 9,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.10",
+  "archetype": "Counting Principles & Extended Binomial",
+  "difficulty": "Hard",
+  "pdfFile": "2021-Nov-P1.pdf",
+  "pdfPage": 13,
+  "msFile": "2021-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the expression $\\dfrac1{\\sqrt{1+ax}}-\\sqrt{1-x}$ where $a\\in\\mathbb{Q}$, $a\\ne0$. The binomial expansion of this expression, in ascending powers of $x$, as far as the term in $x^2$ is $4bx+bx^2$, where $b\\in\\mathbb{Q}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 6,
+    "promptLatex": "Find the value of $a$ and the value of $b$."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "State the restriction which must be placed on $x$ for this expansion to be valid."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Expand each term",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$(1+ax)^{-\\frac12}=1-\\dfrac{ax}2+\\dfrac{3a^2x^2}8+\\dots$ and $(1-x)^{\\frac12}=1-\\dfrac x2-\\dfrac{x^2}8-\\dots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Subtract and equate coefficients",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$$\\frac{1-a}2x+\\frac{3a^2+1}8x^2+\\dots\\ \\Rightarrow\\ \\frac{1-a}2=4b,\\qquad\\frac{3a^2+1}8=b$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Solve",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\frac{1-a}2=\\frac{3a^2+1}2\\Rightarrow a(3a+1)=0$, and $a\\ne0$, so $$a=-\\frac13,\\qquad b=\\frac16$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Validity",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The expansion of $(1-x)^{1/2}$ needs $|x|<1$ (and $\\left|\\frac x3\\right|<1$ for the other term), so $$|x|<1$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $a=-\\frac13$, $b=\\frac16$ &nbsp; (b) $|x|<1$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P1-Q10",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P1 · Q10",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 10,
+  "section": "B",
+  "marks": 16,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "SL 5.9",
+  "archetype": "Kinematics",
+  "difficulty": "Medium",
+  "pdfFile": "2021-Nov-P1.pdf",
+  "pdfPage": 14,
+  "msFile": "2021-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A particle $\\mathrm P$ moves along the $x$-axis. The velocity of $\\mathrm P$ is $v\\ \\text{m s}^{-1}$ at time $t$ seconds, where $v(t)=4+4t-3t^2$ for $0\\le t\\le3$. When $t=0$, $\\mathrm P$ is at the origin $\\mathrm O$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 7,
+    "promptLatex": "(i) Find the value of $t$ when $\\mathrm P$ reaches its maximum velocity. (ii) Show that the distance of $\\mathrm P$ from $\\mathrm O$ at this time is $\\dfrac{88}{27}$ metres."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Sketch a graph of $v$ against $t$, clearly showing any points of intersection with the axes."
+   },
+   {
+    "label": "(c)",
+    "marks": 5,
+    "promptLatex": "Find the total distance travelled by $\\mathrm P$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Vertex of the velocity parabola",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{dv}{dt}=4-6t=0\\Rightarrow t=\\dfrac23\\ \\text{s}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Integrate velocity",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$$s=\\int v\\,dt=4t+2t^2-t^3\\ (+c),\\quad s(0)=0\\Rightarrow c=0$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Evaluate at $t=\\frac23$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$$s\\!\\left(\\tfrac23\\right)=\\tfrac83+\\tfrac89-\\tfrac8{27}=\\tfrac{72+24-8}{27}=\\tfrac{88}{27}\\ \\text{m}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Sketch $v=4+4t-3t^2=(2-t)(2+3t)$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "A concave-down parabola on $0\\le t\\le3$ starting at $(0,4)$, crossing the $t$-axis at $t=2$, with vertex at $t=\\frac23$ (where $v=\\frac{16}3$) and ending at $t=3$ (below the axis).",
+    "gdcTip": "Plot $y=4+4x-3x^2$ with window $0\\le x\\le3$ to check the shape."
+   },
+   {
+    "part": "(c)",
+    "title": "Split at the sign change $t=2$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$$\\int_0^2v\\,dt=\\Big[4t+2t^2-t^3\\Big]_0^2=8,\\qquad\\int_2^3v\\,dt=\\Big[4t+2t^2-t^3\\Big]_2^3=3-8=-5$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Add the magnitudes",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$$\\text{total distance}=8+|-5|=13\\ \\text{m}$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $t=\\frac23$ s; $s=\\frac{88}{27}$ m &nbsp; (c) $13$ m",
+  "msNotes": "In (b), the last two A marks require a concave-down parabola; the 3 must be clearly indicated on the $t$-axis.",
+  "secondarySubtopics": [
+   "SL 5.5",
+   "SL 2.6"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P1-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P1 · Q11",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 11,
+  "section": "B",
+  "marks": 14,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "AHL 5.19",
+  "archetype": "Maclaurin Series",
+  "difficulty": "Hard",
+  "pdfFile": "2021-Nov-P1.pdf",
+  "pdfPage": 14,
+  "msFile": "2021-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the function $f(x)=x^2e^x$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 7,
+    "promptLatex": "Prove by mathematical induction that $\\dfrac{d^n}{dx^n}\\left(x^2e^x\\right)=\\left[x^2+2nx+n(n-1)\\right]e^x$ for $n\\in\\mathbb{Z}^+$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Hence or otherwise, determine the Maclaurin series of $f(x)=x^2e^x$ in ascending powers of $x$, up to and including the term in $x^4$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Hence or otherwise, determine the value of $\\displaystyle\\lim_{x\\to0}\\left[\\frac{\\left(x^2e^x-x^2\\right)^3}{x^9}\\right]$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Base case $n=1$",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac d{dx}(x^2e^x)=x^2e^x+2xe^x=e^x(x^2+2x)$, and the formula gives $\\left[x^2+2(1)x+1(0)\\right]e^x=e^x(x^2+2x)$. True for $n=1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Assume true for $n=k$",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$\\dfrac{d^k}{dx^k}(x^2e^x)=\\left[x^2+2kx+k(k-1)\\right]e^x$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Differentiate once more",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$$\\frac{d^{k+1}}{dx^{k+1}}(x^2e^x)=(2x+2k)e^x+\\left[x^2+2kx+k(k-1)\\right]e^x=\\left[x^2+2(k+1)x+k(k+1)\\right]e^x$$ which is the formula with $n=k+1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Conclude",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "True for $n=1$, and true for $n=k\\Rightarrow$ true for $n=k+1$; so true for all $n\\in\\mathbb{Z}^+$ by induction.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Evaluate derivatives at $0$",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "By part (a) at $x=0$: $f^{(n)}(0)=n(n-1)$, so $f(0)=0$, $f'(0)=0$, $f''(0)=2$, $f'''(0)=6$, $f^{(4)}(0)=12$. Use $f(x)=\\sum\\frac{f^{(n)}(0)}{n!}x^n$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Maclaurin series",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$$f(x)=x^2+x^3+\\tfrac12x^4+\\dots$$ *(Alternatively $x^2\\times$ the series for $e^x$.)*",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Substitute the series",
+    "marks": [
+     "M1",
+     "(A1)"
+    ],
+    "contentLatex": "$x^2e^x-x^2=x^3+\\tfrac12x^4+\\dots$, so $\\left(x^2e^x-x^2\\right)^3=\\left(x^3+\\tfrac12x^4+\\dots\\right)^3=x^9\\left(1+\\tfrac12x+\\dots\\right)^3$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Take the limit",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$$\\lim_{x\\to0}\\frac{x^9\\left(1+\\frac12x+\\dots\\right)^3}{x^9}=1$$ *(Method 2: write the limit as $\\left(\\frac{e^x-1}{x}\\right)^3$ and use l'Hôpital to get $\\lim e^x=1$.)*",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $f(x)=x^2+x^3+\\frac12x^4+\\dots$ &nbsp; (c) $1$",
+  "msNotes": "The final R1 in (a) is only awarded if three of the previous four marks were earned.",
+  "secondarySubtopics": [
+   "AHL 1.15",
+   "AHL 5.13"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-Nov-P1-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 Nov P1 · Q12",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 12,
+  "section": "B",
+  "marks": 22,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.14",
+  "archetype": "De Moivre's Theorem & Roots",
+  "difficulty": "Hard",
+  "pdfFile": "2021-Nov-P1.pdf",
+  "pdfPage": 15,
+  "msFile": "2021-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the equation $(z-1)^3=i$, $z\\in\\mathbb{C}$. The roots of this equation are $\\omega_1,\\omega_2$ and $\\omega_3$, where $\\mathrm{Im}(\\omega_2)>0$ and $\\mathrm{Im}(\\omega_3)<0$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 6,
+    "promptLatex": "(i) Verify that $\\omega_1=1+e^{\\frac{i\\pi}6}$ is a root of this equation. (ii) Find $\\omega_2$ and $\\omega_3$, expressing these in the form $a+e^{i\\theta}$, where $a\\in\\mathbb{R}$ and $\\theta>0$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "The roots $\\omega_1,\\omega_2$ and $\\omega_3$ are represented by the points A, B and C respectively on an Argand diagram. Plot the points A, B and C on an Argand diagram."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Find AC."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Consider the equation $(z-1)^3=iz^3$, $z\\in\\mathbb{C}$. By using de Moivre's theorem, show that $\\alpha=\\dfrac1{1-e^{\\frac{i\\pi}6}}$ is a root of this equation."
+   },
+   {
+    "label": "(e)",
+    "marks": 6,
+    "promptLatex": "Determine the value of $\\mathrm{Re}(\\alpha)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Cube $\\omega_1-1$",
+    "marks": [
+     "A1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$(\\omega_1-1)^3=\\left(e^{\\frac{i\\pi}6}\\right)^3=e^{\\frac{i\\pi}2}=\\cos\\frac\\pi2+i\\sin\\frac\\pi2=i$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Other cube roots of $i$",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$z-1=e^{i\\left(\\frac\\pi2+2\\pi k\\right)/3}=e^{i\\left(\\frac\\pi6+\\frac{4\\pi k}6\\right)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "State $\\omega_2,\\omega_3$",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$k=1$: $\\omega_2=1+e^{\\frac{5\\pi i}6}$ &nbsp; $k=2$: $\\omega_3=1+e^{\\frac{9\\pi i}6}$ ($=1+e^{\\frac{3\\pi i}2}=1-i$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Plot the roots",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\omega_1=\\left(1+\\frac{\\sqrt3}2,\\ \\frac12\\right)$, $\\omega_2=\\left(1-\\frac{\\sqrt3}2,\\ \\frac12\\right)$, $\\omega_3=(1,-1)$: three points equally spaced on the circle of radius $1$ centred at $1+0i$, forming an equilateral triangle.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Distance between A and C",
+    "marks": [
+     "M1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\omega_1-\\omega_3=\\left(\\frac{\\sqrt3}2+\\frac12i\\right)-(-i)=\\frac{\\sqrt3}2+\\frac32i$, so $$AC=\\sqrt{\\tfrac34+\\tfrac94}=\\sqrt3$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Show $\\alpha$ satisfies the equation",
+    "marks": [
+     "M1",
+     "A1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$\\alpha-1=\\dfrac{e^{\\frac{i\\pi}6}}{1-e^{\\frac{i\\pi}6}}=e^{\\frac{i\\pi}6}\\alpha$, so $(\\alpha-1)^3=e^{\\frac{i\\pi}2}\\alpha^3=i\\alpha^3$ by de Moivre's theorem.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Rationalise using half-angle form",
+    "marks": [
+     "M1",
+     "A1",
+     "M1"
+    ],
+    "contentLatex": "$1-e^{\\frac{i\\pi}6}=-2i\\sin\\frac\\pi{12}\\,e^{\\frac{i\\pi}{12}}$, so $$\\alpha=\\frac{i\\,e^{-\\frac{i\\pi}{12}}}{2\\sin\\frac\\pi{12}}=\\frac{\\sin\\frac\\pi{12}+i\\cos\\frac\\pi{12}}{2\\sin\\frac\\pi{12}}=\\frac12+\\frac i2\\cot\\frac\\pi{12}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Real part",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$$\\mathrm{Re}(\\alpha)=\\frac12$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\omega_2=1+e^{\\frac{5\\pi i}6}$, $\\omega_3=1+e^{\\frac{3\\pi i}2}$ &nbsp; (c) $\\sqrt3$ &nbsp; (e) $\\mathrm{Re}(\\alpha)=\\frac12$",
+  "msNotes": "Other methods for (e) multiply numerator and denominator by the conjugate and rewrite in Cartesian form; the final A mark does not depend on a correct imaginary part.",
+  "secondarySubtopics": [
+   "AHL 1.13"
+  ]
+ }
+]
