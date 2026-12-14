@@ -7,8 +7,18 @@ window.IBFOLIO_CATALOG = {
       "hlOnlyCount": 0,
       "pastPaperCount": 395,
       "questionbankCount": 65,
-      "paperCounts": { "P1": 208, "P2": 252, "P3": 0 },
-      "topicCounts": { "1": 94, "2": 101, "3": 78, "4": 91, "5": 96 },
+      "paperCounts": {
+        "P1": 208,
+        "P2": 252,
+        "P3": 0
+      },
+      "topicCounts": {
+        "1": 94,
+        "2": 101,
+        "3": 78,
+        "4": 91,
+        "5": 96
+      },
       "status": "populated"
     },
     "math-ai": {
@@ -17,7 +27,11 @@ window.IBFOLIO_CATALOG = {
       "hlOnlyCount": 0,
       "pastPaperCount": 0,
       "questionbankCount": 0,
-      "paperCounts": { "P1": 0, "P2": 0, "P3": 0 },
+      "paperCounts": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      },
       "topicCounts": {},
       "status": "skeleton"
     },
@@ -27,7 +41,11 @@ window.IBFOLIO_CATALOG = {
       "hlOnlyCount": 0,
       "pastPaperCount": 0,
       "questionbankCount": 0,
-      "paperCounts": { "P1": 0, "P2": 0, "P3": 0 },
+      "paperCounts": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      },
       "topicCounts": {},
       "status": "skeleton"
     },
@@ -37,7 +55,11 @@ window.IBFOLIO_CATALOG = {
       "hlOnlyCount": 0,
       "pastPaperCount": 0,
       "questionbankCount": 0,
-      "paperCounts": { "P1": 0, "P2": 0, "P3": 0 },
+      "paperCounts": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      },
       "topicCounts": {},
       "status": "skeleton"
     },
@@ -47,7 +69,11 @@ window.IBFOLIO_CATALOG = {
       "hlOnlyCount": 0,
       "pastPaperCount": 0,
       "questionbankCount": 0,
-      "paperCounts": { "P1": 0, "P2": 0, "P3": 0 },
+      "paperCounts": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      },
       "topicCounts": {},
       "status": "skeleton"
     },
@@ -57,7 +83,11 @@ window.IBFOLIO_CATALOG = {
       "hlOnlyCount": 0,
       "pastPaperCount": 0,
       "questionbankCount": 0,
-      "paperCounts": { "P1": 0, "P2": 0, "P3": 0 },
+      "paperCounts": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      },
       "topicCounts": {},
       "status": "skeleton"
     },
@@ -67,7 +97,11 @@ window.IBFOLIO_CATALOG = {
       "hlOnlyCount": 0,
       "pastPaperCount": 0,
       "questionbankCount": 0,
-      "paperCounts": { "P1": 0, "P2": 0, "P3": 0 },
+      "paperCounts": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      },
       "topicCounts": {},
       "status": "skeleton"
     }
