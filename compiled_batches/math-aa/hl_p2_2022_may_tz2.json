@@ -1,0 +1,1107 @@
+[
+ {
+  "id": "math-aa-hl-2022-May-P2-TZ2-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P2 TZ2 · Q1",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 1,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "SL 3.4",
+  "archetype": "Radians, Arcs & Sectors",
+  "difficulty": "Easy",
+  "pdfFile": "2022-May-P2-TZ2.pdf",
+  "pdfPage": 4,
+  "msFile": "2022-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2022-May-P2-TZ2_p4.png"
+  ],
+  "statementLatex": "The diagram shows a circle with centre $\\mathrm O$ and radius $5$ metres. Points $\\mathrm A$ and $\\mathrm B$ lie on the circle and $\\mathrm A\\hat{\\mathrm O}\\mathrm B=1.9$ radians. The shaded sector is the major sector $\\mathrm{AOB}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find the length of the chord $[\\mathrm{AB}]$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find the area of the shaded sector."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Cosine rule",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm{AB}^2=5^2+5^2-2(5)(5)\\cos1.9$, so $\\mathrm{AB}=8.13$ m.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Reflex angle",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "The reflex angle is $2\\pi-1.9=4.3831\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Sector area",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\tfrac12(5^2)(4.3831\\ldots)=54.8\\text{ m}^2$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $8.13$ m; (b) $54.8\\text{ m}^2$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 3.2"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P2-TZ2-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P2 TZ2 · Q2",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 2,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "SL 5.10",
+  "archetype": "Indefinite Integration & Substitution",
+  "difficulty": "Easy",
+  "pdfFile": "2022-May-P2-TZ2.pdf",
+  "pdfPage": 5,
+  "msFile": "2022-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The derivative of a function $g$ is given by $g'(x)=3x^2+5\\mathrm e^x$, where $x\\in\\mathbb R$. The graph of $g$ passes through the point $(0,4)$.\n\nFind $g(x)$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "promptLatex": "Find $g(x)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Integrate",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$g(x)=\\displaystyle\\int(3x^2+5\\mathrm e^x)\\,\\mathrm dx=x^3+5\\mathrm e^x+C$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Use the point $(0,4)$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$4=0+5+C$, so $C=-1$ and $g(x)=x^3+5\\mathrm e^x-1$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$g(x)=x^3+5\\mathrm e^x-1$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2022-May-P2-TZ2-Q3",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P2 TZ2 · Q3",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 3,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.11",
+  "archetype": "Conditional Probability & Independence",
+  "difficulty": "Medium",
+  "pdfFile": "2022-May-P2-TZ2.pdf",
+  "pdfPage": 6,
+  "msFile": "2022-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Events $A$ and $B$ are independent and $\\mathrm P(A)=3\\,\\mathrm P(B)$. Given that $\\mathrm P(A\\cup B)=0.68$, find $\\mathrm P(B)$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 6,
+    "promptLatex": "Find $\\mathrm P(B)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Addition rule with independence",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$\\mathrm P(A\\cup B)=\\mathrm P(A)+\\mathrm P(B)-\\mathrm P(A)\\mathrm P(B)=0.68$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Substitute $\\mathrm P(A)=3\\,\\mathrm P(B)$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "Let $p=\\mathrm P(B)$: $3p+p-3p^2=0.68$, so $3p^2-4p+0.68=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Solve and reject",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$p=0.2$ or $p=\\dfrac{17}{15}$. A probability cannot exceed $1$, so $\\mathrm P(B)=0.2$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$\\mathrm P(B)=0.2$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 4.6"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P2-TZ2-Q4",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P2 TZ2 · Q4",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 4,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.2",
+  "archetype": "Cumulative Frequency & Box Plots",
+  "difficulty": "Easy",
+  "pdfFile": "2022-May-P2-TZ2.pdf",
+  "pdfPage": 7,
+  "msFile": "2022-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2022-May-P2-TZ2_p7.png"
+  ],
+  "statementLatex": "A random sample of nine adults was selected to see whether sleeping well affected their reaction times to a visual stimulus. Each adult's reaction time was measured twice.\n\nThe first measurement was taken on a morning after the adult had slept well. The second measurement was taken on a morning after the same adult had not slept well. The box and whisker diagrams for the reaction times, in seconds, are shown. The white box is the first reaction time (slept well); the grey box is the second reaction time (not slept well).",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Considering the box and whisker diagram for the reaction times after sleeping well, state the median reaction time after sleeping well."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Verify that the measurement of $0.46$ seconds is not an outlier."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "State why it appears that the mean reaction time is greater than the median reaction time."
+   },
+   {
+    "label": "(d)",
+    "marks": 1,
+    "promptLatex": "Now consider the two box and whisker diagrams. Comment on whether these diagrams provide any evidence that might suggest that not sleeping well causes an increase in reaction time."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Read the median",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$0.28$ s",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Upper fence",
+    "marks": [
+     "A1",
+     "M1",
+     "R1"
+    ],
+    "contentLatex": "$\\mathrm{IQR}=0.35-0.27=0.08$. Upper fence $=0.35+1.5(0.08)=0.47$. Since $0.46<0.47$, the value $0.46$ is not an outlier.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Skew",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "The median is much closer to the lower quartile and the upper whisker is long, so the data are positively skewed. This pulls the mean above the median.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Compare the distributions",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "The \\\"not slept well\\\" distribution is centred at higher reaction times (its median is about $0.35$ compared with $0.28$). This suggests reaction times may increase, although such a small sample cannot prove causation.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.28$ s; (b) upper fence $0.47>0.46$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 4.1"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P2-TZ2-Q5",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P2 TZ2 · Q5",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 5,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "SL 5.9",
+  "archetype": "Kinematics",
+  "difficulty": "Medium",
+  "pdfFile": "2022-May-P2-TZ2.pdf",
+  "pdfPage": 9,
+  "msFile": "2022-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A particle moves in a straight line such that its velocity, $v\\text{ m s}^{-1}$, at time $t$ seconds is given by $v=\\dfrac{(t^2+1)\\cos t}{4}$, $0\\le t\\le3$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Determine when the particle changes its direction of motion."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find the times when the particle's acceleration is $-1.9\\text{ m s}^{-2}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Find the particle's acceleration when its speed is at its greatest."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "$v=0$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\cos t=0$, so $t=\\dfrac{\\pi}{2}\\ (1.57)$ s.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve $v'(t)=-1.9$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$a=v'(t)=\\dfrac{2t\\cos t-(t^2+1)\\sin t}{4}=-1.9$, which gives $t=2.26$ s and $t=2.96$ s.",
+    "gdcTip": "Graph the numerical derivative of $v$ and the line $y=-1.9$, and find the intersections."
+   },
+   {
+    "part": "(c)",
+    "title": "Greatest speed at the endpoint",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$|v|$ is greatest at $t=3$ ($|v|=2.47$). There, $a=v'(3)=-1.84\\text{ m s}^{-2}$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $t=\\frac{\\pi}{2}$; (b) $2.26$ s, $2.96$ s; (c) $-1.84\\text{ m s}^{-2}$",
+  "msNotes": "Speed is $|v|$. Check both endpoints as well as any turning points of $|v|$."
+ },
+ {
+  "id": "math-aa-hl-2022-May-P2-TZ2-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P2 TZ2 · Q6",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 6,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.16",
+  "archetype": "Volumes of Revolution",
+  "difficulty": "Hard",
+  "pdfFile": "2022-May-P2-TZ2.pdf",
+  "pdfPage": 10,
+  "msFile": "2022-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2022-May-P2-TZ2_p10.png"
+  ],
+  "statementLatex": "The diagram shows the curve $\\dfrac{x^2}{36}+\\dfrac{(y-4)^2}{16}=1$, where $h\\le y\\le4$.\n\nThe curve from point $\\mathrm Q$ to point $\\mathrm B$ is rotated $360^\\circ$ about the $y$-axis to form the interior surface of a bowl. The rectangle $\\mathrm{OPQR}$, of height $h$ cm, is rotated $360^\\circ$ about the $y$-axis to form a solid base. The bowl is assumed to have negligible thickness.\n\nGiven that the interior volume of the bowl is to be $285\\text{ cm}^3$, determine the height of the base.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "promptLatex": "Determine the height of the base, $h$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Express $x^2$ in terms of $y$",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$x^2=36\\left(1-\\dfrac{(y-4)^2}{16}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Volume about the $y$-axis",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$V=\\pi\\displaystyle\\int_h^4 36\\left(1-\\frac{(y-4)^2}{16}\\right)\\mathrm dy$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Solve $V=285$",
+    "marks": [
+     "(M1)",
+     "A2"
+    ],
+    "contentLatex": "$\\pi\\displaystyle\\int_h^4 36\\left(1-\\frac{(y-4)^2}{16}\\right)\\mathrm dy=285$ gives $h=0.793$ cm.",
+    "gdcTip": "Define the integral as a function of $h$ and use the solver, or graph it against $y=285$."
+   }
+  ],
+  "finalAnswerLatex": "$h=0.793$ cm",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2022-May-P2-TZ2-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P2 TZ2 · Q7",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 7,
+  "section": "A",
+  "marks": 8,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.13",
+  "archetype": "L'Hôpital's Rule",
+  "difficulty": "Hard",
+  "pdfFile": "2022-May-P2-TZ2.pdf",
+  "pdfPage": 11,
+  "msFile": "2022-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider $\\displaystyle\\lim_{x\\to0}\\frac{\\arctan(\\cos x)-k}{x^2}$, where $k\\in\\mathbb R$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that a finite limit only exists for $k=\\dfrac{\\pi}{4}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 6,
+    "promptLatex": "Using l'Hôpital's rule, show algebraically that the value of the limit is $-\\dfrac14$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Indeterminate form needed",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "The denominator tends to $0$, so for a finite limit the numerator must also tend to $0$: $\\arctan(\\cos0)-k=\\arctan1-k=0$. So $k=\\dfrac{\\pi}{4}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "First application",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\lim_{x\\to0}\\frac{\\arctan(\\cos x)-\\frac{\\pi}{4}}{x^2}=\\lim_{x\\to0}\\frac{\\frac{-\\sin x}{1+\\cos^2x}}{2x}$, which is still of the form $\\frac00$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Second application",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$=\\displaystyle\\lim_{x\\to0}\\frac{\\frac{-\\cos x(1+\\cos^2x)-2\\sin^2x\\cos x}{(1+\\cos^2x)^2}}{2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Evaluate",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "At $x=0$: $\\dfrac{\\frac{-1(2)-0}{4}}{2}=\\dfrac{-1/2}{2}=-\\dfrac14$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $k=\\frac{\\pi}{4}$; (b) $-\\frac14$",
+  "msNotes": "Alternatively, after the first application write $\\dfrac{-\\sin x}{2x(1+\\cos^2x)}$ and use $\\lim\\frac{\\sin x}{x}=1$: the result is $-\\frac12\\cdot\\frac12=-\\frac14$.",
+  "secondarySubtopics": [
+   "AHL 3.9",
+   "SL 5.6"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P2-TZ2-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P2 TZ2 · Q8",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 8,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.9",
+  "archetype": "Normal & Inverse Normal",
+  "difficulty": "Hard",
+  "pdfFile": "2022-May-P2-TZ2.pdf",
+  "pdfPage": 12,
+  "msFile": "2022-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Rachel and Sophia are competing in a javelin-throwing competition. The distances, $R$ metres, thrown by Rachel can be modelled by a normal distribution with mean $56.5$ and standard deviation $3$. The distances, $S$ metres, thrown by Sophia can be modelled by a normal distribution with mean $57.5$ and standard deviation $1.8$.\n\nIn the first round of competition, each competitor must have five throws. To qualify for the next round, a competitor must record at least one throw of $60$ metres or greater in the first round.\n\nFind the probability that only one of Rachel or Sophia qualifies for the next round of competition.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 7,
+    "promptLatex": "Find the probability that only one of Rachel or Sophia qualifies."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Single-throw probabilities",
+    "marks": [
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\mathrm P(R\\ge60)=0.1216\\ldots$ and $\\mathrm P(S\\ge60)=0.0824\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Binomial over five throws",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\mathrm P(\\text{Rachel qualifies})=1-(1-0.1216\\ldots)^5=0.4772\\ldots$ and $\\mathrm P(\\text{Sophia qualifies})=1-(1-0.0824\\ldots)^5=0.3495\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Exactly one qualifies",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$0.4772\\ldots\\times0.6504\\ldots+0.3495\\ldots\\times0.5227\\ldots=0.493$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$0.493$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 4.8",
+   "SL 4.6"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P2-TZ2-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P2 TZ2 · Q9",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 9,
+  "section": "A",
+  "marks": 4,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.10",
+  "archetype": "Counting Principles & Extended Binomial",
+  "difficulty": "Medium",
+  "pdfFile": "2022-May-P2-TZ2.pdf",
+  "pdfPage": 13,
+  "msFile": "2022-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the set of six-digit positive integers that can be formed from the digits $0,1,2,3,4,5,6,7,8$ and $9$.\n\nFind the total number of six-digit positive integers that can be formed such that",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "the digits are distinct;"
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "the digits are distinct and are in increasing order."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "First digit non-zero",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$9\\times9\\times8\\times7\\times6\\times5=136\\,080$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Choose a subset",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$0$ cannot appear: in increasing order it would be the leading digit. Each choice of $6$ digits from $\\{1,\\ldots,9\\}$ gives exactly one number, so the count is $\\binom96=84$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $136\\,080$; (b) $84$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2022-May-P2-TZ2-Q10",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P2 TZ2 · Q10",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 10,
+  "section": "B",
+  "marks": 15,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "SL 3.8",
+  "archetype": "Solving Trigonometric Equations",
+  "difficulty": "Medium",
+  "pdfFile": "2022-May-P2-TZ2.pdf",
+  "pdfPage": 14,
+  "msFile": "2022-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A scientist conducted a nine-week experiment on two plants, $A$ and $B$, of the same species. He wanted to determine the effect of using a new plant fertilizer. Plant $A$ was given fertilizer regularly, while Plant $B$ was not.\n\nThe height of Plant $A$, $h_A$ cm, at time $t$ weeks can be modelled by $h_A(t)=\\sin(2t+6)+9t+27$, where $0\\le t\\le9$.\n\nThe height of Plant $B$, $h_B$ cm, at time $t$ weeks can be modelled by $h_B(t)=8t+32$, where $0\\le t\\le9$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Use the scientist's models to find the initial height of (i) Plant $B$; (ii) Plant $A$, correct to three significant figures."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find the values of $t$ when $h_A(t)=h_B(t)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "For $t>6$, prove that Plant $A$ was always taller than Plant $B$."
+   },
+   {
+    "label": "(d)",
+    "marks": 6,
+    "promptLatex": "For $0\\le t\\le9$, find the total amount of time when the rate of growth of Plant $B$ was greater than the rate of growth of Plant $A$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Substitute $t=0$",
+    "marks": [
+     "A1",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$h_B(0)=32$ cm and $h_A(0)=\\sin6+27=26.7$ cm",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$t=4.01,\\ 4.70,\\ 5.88$ weeks",
+    "gdcTip": "Graph $h_A-h_B$ and find the zeros. Use radian mode."
+   },
+   {
+    "part": "(c)",
+    "title": "Difference",
+    "marks": [
+     "A1",
+     "R1",
+     "R1"
+    ],
+    "contentLatex": "$h_A-h_B=\\sin(2t+6)+t-5$. For $t>6$, $t-5>1$, and $\\sin(2t+6)\\ge-1$. So $h_A-h_B>0$, and Plant $A$ is taller.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Compare growth rates",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$h_A'(t)=2\\cos(2t+6)+9$ and $h_B'(t)=8$. We need $2\\cos(2t+6)+9<8$, that is $\\cos(2t+6)<-\\dfrac12$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Intervals",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$1.18879<t<2.23598$, $4.33038<t<5.37758$, $7.47197<t<8.51917$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Total time",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Each interval has length $\\dfrac{\\pi}{3}$, so the total is $3\\times\\dfrac{\\pi}{3}=\\pi\\approx3.14$ weeks.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $32$ cm, $26.7$ cm; (b) $4.01,4.70,5.88$; (d) $\\pi\\approx3.14$ weeks",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 5.3",
+   "SL 2.10"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P2-TZ2-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P2 TZ2 · Q11",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 11,
+  "section": "B",
+  "marks": 20,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.14",
+  "archetype": "Vector Equation of a Line",
+  "difficulty": "Medium",
+  "pdfFile": "2022-May-P2-TZ2.pdf",
+  "pdfPage": 15,
+  "msFile": "2022-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Two airplanes, $A$ and $B$, have position vectors with respect to an origin $O$ given by $\\boldsymbol r_A=\\begin{pmatrix}19\\\\-1\\\\1\\end{pmatrix}+t\\begin{pmatrix}-6\\\\2\\\\4\\end{pmatrix}$ and $\\boldsymbol r_B=\\begin{pmatrix}1\\\\0\\\\12\\end{pmatrix}+t\\begin{pmatrix}4\\\\2\\\\-2\\end{pmatrix}$, where $t$ represents the time in minutes and $0\\le t\\le2.5$.\n\nEntries in each column vector give the displacement east of $O$, the displacement north of $O$ and the distance above sea level, all measured in kilometres.\n\nThe two airplanes' lines of flight cross at point $P$. Let $D(t)$ represent the distance between airplane $A$ and airplane $B$ for $0\\le t\\le2.5$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the three-figure bearing on which airplane $B$ is travelling."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Show that airplane $A$ travels at a greater speed than airplane $B$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Find the acute angle between the two airplanes' lines of flight. Give your answer in degrees."
+   },
+   {
+    "label": "(d)",
+    "marks": 7,
+    "promptLatex": "(i) Find the coordinates of $P$. (ii) Determine the length of time between the first airplane arriving at $P$ and the second airplane arriving at $P$."
+   },
+   {
+    "label": "(e)",
+    "marks": 5,
+    "promptLatex": "Find the minimum value of $D(t)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Horizontal direction",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$B$ moves $4$ east and $2$ north per minute, so the bearing is $\\arctan\\dfrac42=63.4^\\circ$, which is $063^\\circ$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Speeds",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$|\\boldsymbol v_A|=\\sqrt{36+4+16}=\\sqrt{56}=7.48$ and $|\\boldsymbol v_B|=\\sqrt{16+4+4}=\\sqrt{24}=4.90$ (km min$^{-1}$). So $A$ is faster.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Angle between the direction vectors",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\cos\\theta=\\dfrac{-24+4-8}{\\sqrt{56}\\sqrt{24}}=-\\dfrac{28}{\\sqrt{1344}}=-0.7637\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Acute angle",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\theta=139.8^\\circ$, so the acute angle is $180^\\circ-139.8^\\circ=40.2^\\circ$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(i) Equate the lines with different parameters",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$19-6t_1=1+4t_2$, $-1+2t_1=2t_2$, $1+4t_1=12-2t_2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(i) Solve",
+    "marks": [
+     "(M1)",
+     "A1",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$t_1=2$ and $t_2=\\dfrac32$, which gives $P(7,\\,3,\\,9)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(ii) Time difference",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$t_1-t_2=2-1.5=0.5$ minutes ($30$ s)",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Relative position",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol r_B-\\boldsymbol r_A=\\begin{pmatrix}-18\\\\1\\\\11\\end{pmatrix}+t\\begin{pmatrix}10\\\\0\\\\-6\\end{pmatrix}$, so $D(t)=\\sqrt{(10t-18)^2+1+(11-6t)^2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Minimise",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$D'(t)=0$ at $t=\\dfrac{123}{68}=1.8088\\ldots$, which gives $D_{\\min}=\\sqrt{\\dfrac{35}{34}}\\approx1.01$ km.",
+    "gdcTip": "Graph $D(t)$ on $0\\le t\\le2.5$ and use the minimum function."
+   }
+  ],
+  "finalAnswerLatex": "(a) $063^\\circ$; (c) $40.2^\\circ$; (d) $P(7,3,9)$, $0.5$ min; (e) $1.01$ km",
+  "msNotes": "In (d), the two lines meet at $P$, but the airplanes reach $P$ at different times. Use separate parameters $t_1$ and $t_2$.",
+  "secondarySubtopics": [
+   "AHL 3.13",
+   "AHL 3.15"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P2-TZ2-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P2 TZ2 · Q12",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 12,
+  "section": "B",
+  "marks": 21,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.17",
+  "archetype": "First-Order Differential Equations & Euler's Method",
+  "difficulty": "Hard",
+  "pdfFile": "2022-May-P2-TZ2.pdf",
+  "pdfPage": 16,
+  "msFile": "2022-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The population, $P$, of a particular species of marsupial on a small remote island can be modelled by the logistic differential equation $\\dfrac{\\mathrm dP}{\\mathrm dt}=kP\\left(1-\\dfrac PN\\right)$, where $t$ is the time measured in years and $k$, $N$ are positive constants.\n\nThe constant $N$ represents the maximum population of this species of marsupial that the island can sustain indefinitely. Let $P_0$ be the initial population of marsupials.\n\nAfter $10$ years, the population of marsupials is $3P_0$. It is known that $N=4P_0$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "In the context of the population model, interpret the meaning of $\\dfrac{\\mathrm dP}{\\mathrm dt}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Show that $\\dfrac{\\mathrm d^2P}{\\mathrm dt^2}=k^2P\\left(1-\\dfrac PN\\right)\\left(1-\\dfrac{2P}{N}\\right)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 5,
+    "promptLatex": "Hence show that the population of marsupials will increase at its maximum rate when $P=\\dfrac N2$. Justify your answer."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "Hence determine the maximum value of $\\dfrac{\\mathrm dP}{\\mathrm dt}$ in terms of $k$ and $N$."
+   },
+   {
+    "label": "(e)",
+    "marks": 7,
+    "promptLatex": "By solving the logistic differential equation, show that its solution can be expressed in the form $kt=\\ln\\left(\\dfrac{P}{P_0}\\left(\\dfrac{N-P_0}{N-P}\\right)\\right)$."
+   },
+   {
+    "label": "(f)",
+    "marks": 2,
+    "promptLatex": "Find the value of $k$ for this population model."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Interpretation",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "The rate of change (growth rate) of the marsupial population with respect to time.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Differentiate with respect to $t$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dP}{\\mathrm dt}=kP-\\dfrac{kP^2}{N}$, so $\\dfrac{\\mathrm d^2P}{\\mathrm dt^2}=k\\dfrac{\\mathrm dP}{\\mathrm dt}-\\dfrac{2kP}{N}\\dfrac{\\mathrm dP}{\\mathrm dt}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Factorise",
+    "marks": [
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$=k\\dfrac{\\mathrm dP}{\\mathrm dt}\\left(1-\\dfrac{2P}{N}\\right)=k^2P\\left(1-\\dfrac PN\\right)\\left(1-\\dfrac{2P}{N}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Solve $\\dfrac{\\mathrm d^2P}{\\mathrm dt^2}=0$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$P=0,\\ \\dfrac N2,\\ N$. Only $P=\\dfrac N2$ gives a non-zero growth rate.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Justify the maximum",
+    "marks": [
+     "R1",
+     "R1",
+     "A1"
+    ],
+    "contentLatex": "For $0<P<\\frac N2$, $\\frac{\\mathrm d^2P}{\\mathrm dt^2}>0$; for $\\frac N2<P<N$, $\\frac{\\mathrm d^2P}{\\mathrm dt^2}<0$. So $\\frac{\\mathrm dP}{\\mathrm dt}$ has a local maximum at $P=\\frac N2$. (Equivalently, $\\frac{\\mathrm dP}{\\mathrm dt}$ is a downward quadratic in $P$ with vertex at $\\frac N2$.)",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Substitute $P=\\frac N2$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dP}{\\mathrm dt}=k\\cdot\\dfrac N2\\left(1-\\dfrac12\\right)=\\dfrac{kN}{4}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Separate and use partial fractions",
+    "marks": [
+     "M1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int\\frac{N}{P(N-P)}\\mathrm dP=\\int k\\,\\mathrm dt$, where $\\dfrac{N}{P(N-P)}=\\dfrac1P+\\dfrac{1}{N-P}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Integrate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\ln P-\\ln(N-P)=kt+C$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Initial condition",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "At $t=0$, $C=\\ln P_0-\\ln(N-P_0)$. So $kt=\\ln\\dfrac{P}{N-P}-\\ln\\dfrac{P_0}{N-P_0}=\\ln\\left(\\dfrac{P}{P_0}\\cdot\\dfrac{N-P_0}{N-P}\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Substitute",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$10k=\\ln\\left(3\\cdot\\dfrac{3P_0}{P_0}\\right)=\\ln9$, so $k=\\dfrac{\\ln9}{10}=\\dfrac{\\ln3}{5}\\approx0.220$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(d) $\\frac{kN}{4}$; (f) $k=\\frac{\\ln 3}{5}\\approx0.220$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 1.11",
+   "SL 5.7",
+   "SL 5.8"
+  ]
+ }
+]
