@@ -5,7 +5,7 @@ An interactive **IB Mathematics: Analysis & Approaches SL** study platform deplo
 ## Links
 
 - **Live Website (Mathfolio):** https://mathfolio-k7x4m9.pages.dev/
-- **Source Files & PDFs (Google Drive — `study-app`):** https://drive.google.com/drive/folders/1mumAS6odjeGVxRTsAGyfSkufXbTac98J
+- **Source Files & PDFs (Google Drive — `study-app`):** https://drive.google.com/drive/folders/1gAtiXRnqy_wGXg-dBhtZ12BHP7S_x_4k?usp=drive_link
 
 ## Features
 
@@ -71,4 +71,4 @@ npm test
 ## Source Archive
 
 All source PDFs and reference materials used to compile this platform (`past-papers/`, `questionbank-topics/`, and `resources/`) are stored in the linked Google Drive folder:
-https://drive.google.com/drive/folders/1mumAS6odjeGVxRTsAGyfSkufXbTac98J
+https://drive.google.com/drive/folders/1gAtiXRnqy_wGXg-dBhtZ12BHP7S_x_4k?usp=drive_link
