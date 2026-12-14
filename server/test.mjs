@@ -67,6 +67,14 @@ assert.equal(scopeState.marks['scope.sc_1'].value,scopeToken);
 assert.equal(scopeState.marks['scope.sc_2'].value,scopeToken);
 const scopeDeleted=await (await write([edit('scope.sc_1',false,Date.now()+200)])).json();
 assert.equal(scopeDeleted.marks['scope.sc_1'].value,false);
+for (const value of ['unknown/sl','physics/x','math-aa/sl?scope=test',true,['biology/sl']]) {
+  assert.equal((await write([edit('lastCourse',value)])).status,400);
+}
+const courseEdit=edit('lastCourse','chemistry/hl');
+await write([courseEdit]);
+const latest=await (await write([edit('lastCourse','biology/sl',courseEdit.time-1)])).json();
+assert.equal(latest.marks.lastCourse.value,'chemistry/hl');
+assert.equal(latest.marks['scope.sc_2'].value,scopeToken);
 assert.deepEqual((await (await request('session',{},cookie(b))).json()).marks,{});
 await request('logout',{account},cookie(a));
 assert.equal((await write([])).status,401);
@@ -180,6 +188,31 @@ try {
   await totals(shared.page,0,0);
   assert.equal(await shared.page.evaluate(()=>localStorage.getItem('mathfolio.guest.imported')),null);
   console.log('PASS no guest import when the session switches mid-login');
+  const first=await device(), second=await device();
+  first.sub=second.sub='CourseStudent';
+  const home=async page=>{
+    await page.goto(origin+'#/');
+    await page.waitForSelector('.home-hero a');
+  };
+  await home(first.page);
+  await home(second.page);
+  await login(first.page);
+  const before=first.calls.length;
+  await first.page.click('.subject-card a[href="#/physics/hl"]');
+  await first.page.waitForSelector('#heading .course-art');
+  await synced(first.page);
+  assert.deepEqual(first.calls.slice(before),[{path:'/api/progress',keys:['lastCourse']}]);
+  await home(first.page);
+  await first.page.click('.home-hero a');
+  await first.page.waitForSelector('#heading .course-art');
+  await refresh(first.page);
+  assert.deepEqual(first.calls.slice(before+1),[{path:'/api/progress',keys:[]}]);
+  await login(second.page);
+  await second.page.waitForSelector('.home-hero[data-accent="sky"] a[href="#/physics/hl"]');
+  await second.page.click('#account-button');
+  await second.page.click('#sign-out');
+  await second.page.waitForSelector('.home-hero[data-accent="emerald"] a[href="#/math-aa/sl"]');
+  console.log('PASS last course sync, duplicate visit suppression and guest isolation');
   const idle=await device(true);
   idle.sub='IdleStudent';
   const t=idle.page;

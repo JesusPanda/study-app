@@ -170,11 +170,12 @@
     const kinds = ['saved','done'];
     const validId = id => typeof id === 'string' && /^[A-Za-z0-9._-]{1,128}$/.test(id);
     const pending = new Map();
-    const blank = () => ({saved:new Set(), done:new Set(), scope:new Map()});
+    const blank = () => ({saved:new Set(), done:new Set(), scope:new Map(), lastCourse:''});
     let marks = blank();
     let warning = '';
 
     function apply(target, key, value) {
+      if (key===prefix+'lastCourse') {target.lastCourse=value;return;}
       const match = /^(saved|done|scope)\.(.+)$/.exec(key.slice(prefix.length));
       if (!match || !validId(match[2])) return;
       const [,kind,id] = match;
@@ -226,14 +227,15 @@
       } catch { warning = 'Browser storage is unavailable.'; }
     }
 
-    function set(kind,id,active) {
-      const key = prefix + kind + '.' + id;
-      const value = kind === 'scope' ? (active || '0') : active ? '1' : '0';
+    function persist(key,value) {
       apply(marks,key,value);
       try {
         localStorage.setItem(key,value);
         pending.delete(key);
       } catch { pending.set(key,value); }
+    }
+    function set(kind,id,active) {
+      persist(prefix + kind + '.' + id,kind === 'scope' ? (active || '0') : active ? '1' : '0');
     }
 
     function backup() {
@@ -263,6 +265,10 @@
 
     return {
       read, set, backup, restore,
+      lastCourse: () => marks.lastCourse,
+      setLastCourse(value) {
+        if (marks.lastCourse!==value) persist(prefix+'lastCourse',value);
+      },
       getScopes: () => Object.fromEntries(marks.scope),
       setScope: (id,token) => set('scope',id,token),
       deleteScope: id => set('scope',id,false),
@@ -274,6 +280,13 @@
     };
   })();
   let progress = guestProgress;
+  // Hold a direct-link visit until we know which account owns it.
+  let checkingSession = true, pendingCourse = '';
+  function rememberCourse() {
+    const value = subject.id+'/'+level;
+    if (checkingSession) pendingCourse=value;
+    else progress.setLastCourse(value);
+  }
   const flags = {saved:new Set(), done:new Set()};
   const progressId = p => p.progressId || p.id;
   let data, subject, level, problems = [], byId = new Map(), syllabus = [];
@@ -378,6 +391,112 @@
     $('#theme').title = label;
   }
 
+  // A common drafting grid and line weights keep the subject illustrations related.
+  const series = (n,draw) => Array.from({length:n},(_,i)=>draw(i)).join('');
+  const point = (x,y,r=4) => `<circle cx="${x}" cy="${y}" r="${r}" fill="var(--hero)" stroke-width="2"/>`;
+  const graphAxes = `<path opacity=".6" d="M92 18v156h362M87 24l5-6 5 6m351 145 6 5-6 5"/>
+    <path opacity=".4" d="${series(12,i=>`M${118+i*27} 174v5`)}${series(5,i=>`M87 ${39+i*27}h5`)}"/>`;
+
+  function regressionArt() {
+    // Observations, fitted curve and its uncertainty band.
+    const estimate = t => 151-29*t-103*t*t;
+    const curve = width => series(33,i=>{
+      const t=i/32;
+      return `${i?'L':'M'}${103+329*t} ${estimate(t)+width*(.42+2.6*(t-.5)**2)}`;
+    });
+    const samples = [-5,9,-14,2,-23,14,-6,9,-18,14,0,-13,17,-20,8,-9,16,-7,7,-15,21,-4,8,-12];
+    return graphAxes +
+      series(19,i=>`<path d="${curve((i-9)*2)}" opacity="${i===9?1:.13}" stroke-width="${i===9?2.8:1}"/>`) +
+      join(samples,(dy,i)=>{
+        const t=(i+.5)/samples.length,x=103+329*t,y=estimate(t);
+        return `<path d="M${x} ${y}v${dy}" opacity=".6" stroke-dasharray="2 3"/>${point(x,y+dy,i%4===0?5:3)}`;
+      });
+  }
+  function atomicArt() {
+    return `<g transform="translate(267 100) scale(.93)">
+      ${join([-34,0,34],(angle,i)=>`<g transform="rotate(${angle})">
+        ${series(5,j=>`<ellipse rx="${146+4*j}" ry="${29+2.5*j}" stroke-width="${j===2?1.9:.8}" opacity="${j===2?.95:.3}"/>`)}
+        <g transform="translate(${i===1?-154:154} 0)" stroke="var(--wave-end,var(--highlight))">${point(0,0,9)}<circle r="4" fill="var(--wave-end,var(--highlight))" stroke="none"/></g>
+      </g>`)}
+      <circle r="25" fill="var(--hero)" stroke-dasharray="2 5"/>
+      ${series(6,i=>`<g transform="rotate(${60*i})">${point(0,12,6)}</g>`)}
+      <circle r="6" fill="currentColor" stroke="none"/>
+    </g>`;
+  }
+  function moleculeArt() {
+    // Dopamine's catechol ring and two-carbon side chain.
+    return `<g stroke-width="2.6">
+      <path d="M145 100l32-55h64l32 55-32 55h-64zM183 55h52m26 45-26 45m-52 0-26-45"/>
+      <path d="M177 45l-37-22M145 100h-41M273 100l51 30 51-30 32 19"/>
+      <g fill="currentColor" stroke="none" font-family="Arial,sans-serif" font-weight="600" font-size="23">
+        <text x="99" y="29">HO</text><text x="64" y="108">HO</text>
+        <text x="412" y="135">NH<tspan dy="6" font-size="15">2</tspan></text>
+      </g>
+      ${point(324,130,4)}${point(375,100,4)}
+      <g stroke-width="1" opacity=".48" stroke-dasharray="3 5">
+        <circle cx="209" cy="100" r="79"/><path d="M273 100h102M324 130v-30"/>
+      </g>
+    </g>`;
+  }
+  function helixArt() {
+    const wave = x => Math.sin(x*Math.PI/96);
+    const strand = (sign,offset) => series(97,i=>{
+      const x=i*4;
+      return `${i?'L':'M'}${x} ${(sign*wave(x)*50+offset).toFixed(2)}`;
+    });
+    return `<g transform="translate(72 125) rotate(-8)">
+      ${series(36,i=>{
+        const x=6+i*10.6,y=wave(x)*50;
+        return `<path d="M${x} ${-y}V${y}" stroke-width="2.3" opacity=".58"/>
+          ${point(x,y,2.4)}${point(x,-y,2.4)}`;
+      })}
+      ${join([1,-1],sign=>series(7,i=>`<path d="${strand(sign,(i-3)*2.1)}" opacity="${i===3?1:.55}" stroke-width="${i===3?2.6:1}"/>`))}
+    </g>`;
+  }
+  function marketArt() {
+    return graphAxes + `<g stroke-width="2.5">
+      <path d="M113 37L413 161M113 161L413 37"/>
+      <path d="M179 37L448 148.2" stroke-dasharray="5 6" opacity=".7"/>
+      <path d="M92 99H263V174M92 85.36H296V174" stroke-width="1.2" opacity=".72" stroke-dasharray="3 5"/>
+      ${point(263,99,6)}${point(296,85.36,5)}
+      <path d="M207 28h38m-7-6 7 6-7 6" stroke-width="1.7"/>
+      <g fill="currentColor" stroke="none" font-size="18" font-family="Georgia,serif" font-style="italic">
+        <text x="67" y="31">P</text><text x="457" y="193">Q</text>
+        <text x="422" y="40">S</text><text x="418" y="167">D</text>
+      </g>
+    </g>`;
+  }
+  function growthArt() {
+    const heights=[24,43,35,72,97,128];
+    return `<g transform="translate(106 172)">
+      <path d="${series(9,i=>`M${-35+i*47} 24l79-40`)}${series(5,i=>`M${-35+i*20} ${24-i*10}h376`)}" opacity=".28"/>
+      ${join(heights,(h,i)=>`<g transform="translate(${i*55} 0)" stroke="${i>=3?'var(--wave-end,var(--highlight))':'currentColor'}">
+        <path d="M0 0v-${h}h34v${h}z" fill="var(--hero)"/>
+        <path d="M34 0l18-9v-${h}l-18 9z" fill="currentColor" fill-opacity=".09"/>
+        <path d="M0 -${h}l18-9h34l-18 9z" fill="var(--wave-end,var(--highlight))" fill-opacity=".34"/>
+        <path d="${series(Math.floor(h/7),j=>`M0 -${(j+1)*7}h34`)}" opacity=".3"/>
+      </g>`)}
+      <path d="${heights.map((h,i)=>`${i?'L':'M'}${i*55+26} ${-h-28}`).join(' ')}" stroke-width="2.4"/>
+      ${join(heights,(h,i)=>point(i*55+26,-h-28,4.5))}
+    </g>`;
+  }
+  const courseDrawings = {'math-ai':regressionArt,physics:atomicArt,chemistry:moleculeArt,
+    biology:helixArt,economics:marketArt,'business-management':growthArt};
+  function courseArt(s,home=false) {
+    const draw=courseDrawings[s.id];
+    if (!draw) return home ? folioArt() : landscape();
+    return `<svg class="${home?'folio-art':'landscape'} course-art" viewBox="0 0 500 200" aria-hidden="true">
+      <defs>
+        <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="white" opacity=".23"/></pattern>
+        <linearGradient id="diagram-ink" gradientUnits="userSpaceOnUse" x1="${s.id==='physics'?-130:100}" x2="${s.id==='physics'?130:360}">
+          <stop stop-color="var(--highlight)"/><stop offset="1" stop-color="var(--wave-end,var(--highlight))"/>
+        </linearGradient>
+      </defs>
+      <rect width="500" height="200" fill="url(#dots)"/>
+      <g fill="none" color="var(--highlight)" stroke="url(#diagram-ink)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4">${draw()}</g>
+    </svg>`;
+  }
+
   // A wave graphic drawn from a family of curves, unique to each study view.
   function landscape() {
     const shift = {bank:0,guide:42,mock:-36}[mode];
@@ -406,7 +525,7 @@
     const title = {bank:'Questionbank',guide:'Archetype Guide',mock:'Mock Exams'}[mode];
     document.title = title + ' · ' + course() + ' | IBfolio';
     $$('nav button').forEach(el => el.setAttribute('aria-pressed',el.dataset.value === mode));
-    $('#heading').innerHTML = `${landscape()}<div class="intro"><small>IB ${escape(subject.code)} <i></i> <span>${level.toUpperCase()}</span></small><h1>${title}</h1><p>${{
+    $('#heading').innerHTML = `${courseArt(subject)}<div class="intro"><small>IB ${escape(subject.code)} <i></i> <span>${level.toUpperCase()}</span></small><h1>${title}</h1><p>${{
       bank:level==='hl' ? 'SL core and HL extensions. Filter by level to practise either set.' : 'Practise by topic and question type.',
       guide:'Explore recurring question patterns and work through examples.',
       mock:'Choose a preset or build a timed paper from the questionbank.'
@@ -777,6 +896,7 @@
     $('#progress-warning').textContent = progress.notice();
     if (!subject) {
       $('#backup-hidden').textContent = '';
+      updateFeatured();
       renderCatalog();
       return;
     }
@@ -860,12 +980,21 @@
     window.addEventListener('pageshow',event => { if (event.persisted) sync(); });
     document.addEventListener('visibilitychange',() => { if (!document.hidden) sync(); });
     sync();
-    window.setupMathfolioSync?.(guestProgress, store => {
+    const initialSession = window.setupMathfolioSync?.(guestProgress, store => {
+      const signedIn = store!==progress && store!==guestProgress;
       progress = store;
+      if (signedIn && ready && subject && !checkingSession) rememberCourse();
       $('#backups p').textContent = store === guestProgress ?
         'Guest bookmarks, completed questions and study scopes are saved in this browser on this device.' :
         'This file includes your signed-in bookmarks, completed questions and study scopes, including changes waiting to sync.';
       updateProgress();
+    });
+    Promise.resolve(initialSession).then(()=>{
+      checkingSession=false;
+      if (!pendingCourse) return;
+      progress.setLastCourse(pendingCourse);
+      pendingCourse='';
+      updateFeatured();
     });
   }
 
@@ -1188,22 +1317,41 @@
     return `<svg viewBox="0 0 620 310" class="folio-art" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
       <defs><pattern id="points" width="31" height="31" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="white" opacity=".34"/></pattern></defs>
       <rect width="620" height="310" fill="url(#points)"/>
-      <g fill="none" stroke="var(--lime)" stroke-width="1.15">${lines.join('')}</g>
+      <defs><linearGradient id="folio-wave" gradientUnits="userSpaceOnUse" x1="180" x2="585">
+        <stop stop-color="var(--highlight)"/><stop offset="1" stop-color="var(--wave-end,var(--highlight))"/>
+      </linearGradient></defs>
+      <g fill="none" stroke="url(#folio-wave)" stroke-width="1.15">${lines.join('')}</g>
       <path d="M363 0v310M54 126h566" stroke="white" stroke-dasharray="3 6" opacity=".55"/>
       <circle cx="363" cy="126" r="9" stroke="var(--lime)" fill="var(--hero)"/><circle cx="363" cy="126" r="4" fill="var(--lime)"/>
     </svg>`;
   }
-  function landing() {
-    document.title = 'IBfolio · IB Diploma practice';
-    $('#landing').innerHTML = `<section class="home-hero">${folioArt()}
+  function updateFeatured() {
+    const hero = $('.home-hero');
+    if (!hero) return;
+    const [id,l] = (pendingCourse || progress.lastCourse() || '').split('/');
+    const s = subjects.get(id) || subjects.get('math-aa');
+    const courseLevel = s.id===id && l==='hl' ? 'hl' : 'sl';
+    const key = s.id+'/'+courseLevel;
+    if (hero.dataset.course===key) return;
+    const stats = catalog[s.id];
+    const live = courseLevel==='hl' ? stats.totalProblems : stats.slCount;
+    hero.dataset.course=key;
+    hero.dataset.accent=s.accent;
+    hero.dataset.level=courseLevel;
+    hero.innerHTML = `${courseArt(s,true)}
       <div><h1>IB Diploma practice</h1>
       <p>Practise with real IB past papers and questionbank exercises. Plan your revision across seven subjects at SL and HL.</p>
-      <a class="btn" href="#/math-aa/sl">Open Math AA SL ${icon('right')}</a>
-      <span>${count(catalog['math-aa'].slCount)} live</span></div></section>
+      <a class="btn" href="#/${key}">Open ${escape(s.shortName)} ${courseLevel.toUpperCase()} ${icon('right')}</a>
+      <span>${live ? count(live)+' live' : 'Syllabus ready'}</span></div>`;
+  }
+  function landing() {
+    document.title = 'IBfolio · IB Diploma practice';
+    $('#landing').innerHTML = `<section class="home-hero"></section>
       <section id="my-scopes"></section>
       <div class="catalog-title"><h2>Subjects</h2><label class="search">${icon('search')}<input type="search" id="subject-search" placeholder="Find a subject…" aria-label="Find a subject"></label></div>
       <div id="catalog"></div>`;
     $('#subject-search').oninput = renderCatalog;
+    updateFeatured();
     renderCatalog();
   }
   function renderCatalog() {
@@ -1302,6 +1450,7 @@
     custom={topics:new Set(syllabus.map(t=>t.topic)),paper:entry?.spec.paper||'',marks:firstPaper[level+'Marks']};
     switcher();
     ready=true;
+    rememberCourse();
     updateProgress();
     $('#status').textContent = '';
     if (bank.meta?.sample) $('#status').textContent='Sample edition · Original questions with illustrative paper labels.';

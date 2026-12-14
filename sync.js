@@ -1,5 +1,5 @@
 // Guest mode works independently of this module, Google and Cloudflare.
-// Syncs bookmarks, completed questions, and compact custom study scope link tokens.
+// Syncs bookmarks, completed questions, compact scope links and the last course.
 window.setupMathfolioSync = function(guest,display) {
   'use strict';
   if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
@@ -16,7 +16,7 @@ window.setupMathfolioSync = function(guest,display) {
     <form method="dialog"><h2 id="account-title">Sync your progress</h2>
       <button class="icon-btn" aria-label="Close account window">×</button></form>
     <div id="guest-options">
-      <p>Use Google to sync bookmarks, completed questions, and custom study scope links across devices. Your theme stays in this browser.</p>
+      <p>Use Google to sync bookmarks, completed questions, custom study scopes and your last subject and level across devices. Your theme stays in this browser.</p>
       <label id="merge-label"><input type="checkbox" id="merge-guest">Include this browser’s guest progress &amp; custom scopes</label>
       <div id="google-button"></div>
       <button class="btn" id="login-retry" hidden>Try again</button>
@@ -76,7 +76,9 @@ window.setupMathfolioSync = function(guest,display) {
     const {account,label}=data;
     const prefix='mathfolio.outbox.v1.'+account+'.';
     let revision=data.revision, base=data.marks, visible={}, busy=false, timer, lastTime=0;
-    let scopesSupported=true;
+    let scopesSupported=true, courseSupported=true;
+    const canSend = edit => (courseSupported || edit.key!=='lastCourse') &&
+      (scopesSupported || !edit.key.startsWith('scope.'));
     const queue=new Map();
     const localOnly=new Set();
     function loadQueue() {
@@ -123,8 +125,7 @@ window.setupMathfolioSync = function(guest,display) {
       clearTimeout(timer);
       busy=true;
       loadQueue();
-      const allPending=[...queue.values()];
-      const edits=(scopesSupported ? allPending : allPending.filter(e=>!e.key.startsWith('scope.'))).slice(0,250);
+      const edits=[...queue.values()].filter(canSend).slice(0,250);
       if (edits.length) status('Syncing…');
       try {
         const response=await post('progress',{account,revision,edits});
@@ -139,12 +140,17 @@ window.setupMathfolioSync = function(guest,display) {
           revision=response.revision;
         }
         show();
-        const remaining=scopesSupported ? queue.size : [...queue.values()].filter(e=>!e.key.startsWith('scope.')).length;
-        status(remaining ? 'Waiting to sync' : (queue.size ? 'Progress synced (scopes local until worker update)' : 'Up to date'));
+        const remaining=[...queue.values()].some(canSend);
+        status(remaining ? 'Waiting to sync' : (queue.size ? 'Some changes are local until the server updates' : 'Up to date'));
         if (remaining) schedule(10);
       } catch (error) {
         if (active!==store) return;
-        // Graceful fallback if static files deploy before _worker.js is rebuilt with scope.* support
+        // A rolling deployment must not block other progress on an older Worker.
+        if (error.status===400 && courseSupported && edits.some(e=>e.key==='lastCourse')) {
+          courseSupported=false;
+          busy=false;
+          return flush();
+        }
         if (error.status===400 && scopesSupported && edits.some(e=>e.key.startsWith('scope.'))) {
           scopesSupported=false;
           busy=false;
@@ -176,6 +182,10 @@ window.setupMathfolioSync = function(guest,display) {
       has:(kind,id)=>visible[kind+'.'+id]?.value===true,
       size:kind=>ids(kind).length,
       set:(kind,id,on)=>enqueue(kind+'.'+id,Boolean(on)),
+      lastCourse:()=>visible.lastCourse?.value,
+      setLastCourse(value) {
+        if (value!==(visible.lastCourse?.value || 'math-aa/sl')) enqueue('lastCourse',value);
+      },
       getScopes:scopeEntries,
       setScope:(id,token)=>enqueue('scope.'+id,typeof token==='string' && token ? token : false),
       deleteScope:id=>enqueue('scope.'+id,false),
@@ -324,5 +334,5 @@ window.setupMathfolioSync = function(guest,display) {
   window.addEventListener('pageshow',e=>{if(e.persisted) resume();});
   document.addEventListener('visibilitychange',()=>{ if (!document.hidden) resume(); });
   status('');
-  checkSession();
+  return checkSession();
 };

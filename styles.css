@@ -122,7 +122,7 @@
     --tint:color-mix(in srgb,var(--swatch) 14%,var(--surface));
     --focus:var(--highlight);
   }
-  :root[data-level=hl] {
+  :root[data-level=hl], .home-hero[data-level=hl] {
     --wave-end:var(--hl-highlight);
   }
   :root[data-level=hl] .levels a[aria-current] {
@@ -585,8 +585,8 @@ body:not(.home) .contribute,.focusing #scope-banner {display:none}
 .home-hero>div {width:57%}
 .home-hero h1 {font-size:clamp(34px,4.4vw,59px);letter-spacing:-.05em;line-height:1.07;font-weight:700}
 .home-hero p {color:#e2e2e2;max-width:440px;font-size:clamp(14px,1.3vw,17px);margin:16px 0 26px;line-height:1.55}
-.home-hero .btn {padding:13px 18px;font-size:14px;color:#111;background:white;border:0;gap:16px}
-.home-hero .btn:hover {color:#111;background:#e7e7e7}
+.home-hero .btn {padding:13px 18px;font-size:14px;color:#111;background:var(--highlight);border:0;gap:16px}
+.home-hero .btn:hover {color:#111;background:color-mix(in srgb,var(--highlight) 82%,white)}
 .home-hero span {display:inline-block;font-size:13px;color:#e5e5e5;margin:8px 0 0 14px}
 .folio-art {position:absolute;inset:0 0 0 auto;width:51%;height:100%;z-index:-1;mask-image:linear-gradient(to right,transparent,#000 22%)}
 #landing h2 {font-size:25px;line-height:1.2;letter-spacing:-.85px}
@@ -710,6 +710,8 @@ body:not(.home) .contribute,.focusing #scope-banner {display:none}
   .wordmark svg {width:32px;height:32px}
   .subject-grid,.subject-grid:has(>:nth-child(3)) {grid-template-columns:1fr;gap:14px}
   .home-hero {padding:24px 20px 88px}
+  .home-hero:has(.course-art) {padding-bottom:122px}
+  .folio-art.course-art {mask-image:none}
   .home-hero>div {width:100%}
   .home-hero h1 {font-size:clamp(29px,7vw,39px)}
   .home-hero p {margin:12px 0 18px}
