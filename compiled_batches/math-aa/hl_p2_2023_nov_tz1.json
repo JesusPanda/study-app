@@ -1,0 +1,1060 @@
+[
+ {
+  "id": "math-aa-hl-2023-Nov-P2-TZ1-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 Nov P2 TZ1 · Q1",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 1,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "SL 3.1",
+  "archetype": "3D Geometry & Solids",
+  "difficulty": "Easy",
+  "pdfFile": "2023-Nov-P2-TZ1.pdf",
+  "pdfPage": 4,
+  "msFile": "2023-Nov-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2023-Nov-P2-TZ1_p4.png"
+  ],
+  "statementLatex": "The diagram shows a pyramid with vertex $\\mathrm V$ and rectangular base $\\mathrm{OABC}$. Point $\\mathrm B$ has coordinates $(6,8,0)$, point $\\mathrm C$ has coordinates $(6,0,0)$ and point $\\mathrm V$ has coordinates $(3,4,9)$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find $\\mathrm{BV}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Find the size of $\\mathrm B\\hat{\\mathrm V}\\mathrm C$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Distance formula",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm{BV}=\\sqrt{(6-3)^2+(8-4)^2+(0-9)^2}=\\sqrt{106}=10.3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Side lengths",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "By symmetry $\\mathrm{VC}=\\sqrt{106}$, and $\\mathrm{BC}=8$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Cosine rule",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\cos\\mathrm B\\hat{\\mathrm V}\\mathrm C=\\dfrac{106+106-64}{2(106)}=\\dfrac{148}{212}$, so $\\mathrm B\\hat{\\mathrm V}\\mathrm C=0.798$ rad $(45.7^\\circ)$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $10.3$; (b) $0.798$ rad ($45.7^\\circ$)",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 3.2"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2023-Nov-P2-TZ1-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 Nov P2 TZ1 · Q2",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 2,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 2,
+  "subtopic": "SL 2.11",
+  "archetype": "Transformations of Graphs",
+  "difficulty": "Easy",
+  "pdfFile": "2023-Nov-P2-TZ1.pdf",
+  "pdfPage": 5,
+  "msFile": "2023-Nov-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2023-Nov-P2-TZ1_p5.png"
+  ],
+  "statementLatex": "Consider the function $f(x)=\\mathrm e^x-3x-4$.\n\nThe function $g$ is defined by $g(x)=\\mathrm e^{2x}-6x-7$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "On the axes provided, sketch the graph of $f$ for $-4\\le x\\le3$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "The graph of $g$ is obtained from the graph of $f$ by a horizontal stretch with scale factor $k$, followed by a vertical translation of $c$ units. Find the value of $k$ and the value of $c$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "The roots are at $x\\approx-1.24$ and $x\\approx2.42$, and the $y$-intercept is $-3$. The local minimum is at $(\\ln3,\\,-1-3\\ln3)\\approx(1.10,\\,-4.30)$. The endpoints are $(-4,\\,8.02)$ and $(3,\\,7.09)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Horizontal stretch then translation",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$f(2x)=\\mathrm e^{2x}-6x-4$, so $k=\\dfrac12$. Then $g(x)=f(2x)-3$, so $c=-3$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $k=\\frac12,\\ c=-3$",
+  "msNotes": "A horizontal stretch with scale factor $\\frac12$ replaces $x$ with $2x$.",
+  "secondarySubtopics": [
+   "SL 2.9"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2023-Nov-P2-TZ1-Q3",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 Nov P2 TZ1 · Q3",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 3,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "SL 3.4",
+  "archetype": "Radians, Arcs & Sectors",
+  "difficulty": "Medium",
+  "pdfFile": "2023-Nov-P2-TZ1.pdf",
+  "pdfPage": 7,
+  "msFile": "2023-Nov-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2023-Nov-P2-TZ1_p7.png"
+  ],
+  "statementLatex": "A company is designing a new logo in the shape of a letter \\\"C\\\". The letter \\\"C\\\" is formed between two circles with centre $\\mathrm O$. The point $\\mathrm A$ lies on the circumference of the inner circle with radius $r$ cm, where $r<10$. The point $\\mathrm B$ lies on the circumference of the outer circle with radius $10$ cm. The reflex angle $\\mathrm A\\hat{\\mathrm O}\\mathrm B$ is $5.2$ radians. The letter \\\"C\\\" is the shaded area in the diagram.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that the area of the \\\"C\\\" is given by $260-2.6r^2$."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "The area of the \\\"C\\\" is $64\\text{ cm}^2$. (i) Find the value of $r$. (ii) Find the perimeter of the \\\"C\\\"."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Difference of sectors",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\text{area}=\\tfrac12(5.2)(10^2)-\\tfrac12(5.2)r^2=260-2.6r^2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(i) Solve",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$260-2.6r^2=64$, so $r^2=\\dfrac{196}{2.6}$ and $r=8.68$ cm.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(ii) Perimeter",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Two arcs plus two straight ends: $10(5.2)+8.68\\ldots(5.2)+2(10-8.68\\ldots)=99.8$ cm",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b)(i) $8.68$ cm; (ii) $99.8$ cm",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2023-Nov-P2-TZ1-Q4",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 Nov P2 TZ1 · Q4",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 4,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "SL 5.9",
+  "archetype": "Kinematics",
+  "difficulty": "Medium",
+  "pdfFile": "2023-Nov-P2-TZ1.pdf",
+  "pdfPage": 9,
+  "msFile": "2023-Nov-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A particle moves along a straight line. Its displacement, $s$ metres, from a fixed point $\\mathrm O$ after time $t$ seconds is given by $s(t)=4.3\\sin\\left(\\sqrt{3t+5}\\right)$, where $0\\le t\\le10$. The particle first comes to rest after $q$ seconds.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the value of $q$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find the total distance that the particle travels in the first $q$ seconds."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Velocity zero",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The particle is at rest when $s'(t)=0$, which is the first turning point of $s$: $q=5.74$ s.",
+    "gdcTip": "Graph $s$ and use the minimum function."
+   },
+   {
+    "part": "(b)",
+    "title": "Distance",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "The particle does not change direction on $0<t<q$, so the distance is $|s(q)-s(0)|=\\displaystyle\\int_0^{q}|s'(t)|\\,\\mathrm dt=7.68$ m.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $5.74$ s; (b) $7.68$ m",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2023-Nov-P2-TZ1-Q5",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 Nov P2 TZ1 · Q5",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 5,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.7",
+  "archetype": "Discrete Random Variables",
+  "difficulty": "Medium",
+  "pdfFile": "2023-Nov-P2-TZ1.pdf",
+  "pdfPage": 10,
+  "msFile": "2023-Nov-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The following table shows the probability distribution of a discrete random variable $X$, where $a,k\\in\\mathbb R^+$.\n\n| $x$ | $1$ | $2$ | $3$ | $4$ |\n|:-:|:-:|:-:|:-:|:-:|\n| $\\mathrm P(X=x)$ | $k$ | $k^2$ | $a$ | $k^3$ |\n\nGiven that $\\mathrm E(X)=2.3$, find the value of $a$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "promptLatex": "Find the value of $a$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Two equations",
+    "marks": [
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$k+2k^2+3a+4k^3=2.3$ and $k+k^2+a+k^3=1$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Eliminate $a$",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$a=1-k-k^2-k^3$, which leads to $k^3-k^2-2k+0.7=0$.",
+    "gdcTip": "Solve the cubic with the polynomial solver and choose the root with $0<k<1$."
+   },
+   {
+    "part": "",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$k=0.315870\\ldots$, so $a=0.553$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$a=0.553$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2023-Nov-P2-TZ1-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 Nov P2 TZ1 · Q6",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 6,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.8",
+  "archetype": "Binomial Distribution",
+  "difficulty": "Easy",
+  "pdfFile": "2023-Nov-P2-TZ1.pdf",
+  "pdfPage": 11,
+  "msFile": "2023-Nov-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The random variable $X$ is such that $X\\sim\\mathrm B(25,p)$ and $\\mathrm{Var}(X)=5.75$.\n\nThe random variable $Y$ is such that $Y=1-2X$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find the possible values of $p$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find $\\mathrm{Var}(Y)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Binomial variance",
+    "marks": [
+     "(A1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$25p(1-p)=5.75$, so $p=0.641$ or $p=0.359$ $\\left(=\\frac{5\\pm\\sqrt2}{10}\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Linear transformation",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm{Var}(Y)=(-2)^2\\,\\mathrm{Var}(X)=4(5.75)=23$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.641$ or $0.359$; (b) $23$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 4.7"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2023-Nov-P2-TZ1-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 Nov P2 TZ1 · Q7",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 7,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.10",
+  "archetype": "Counting Principles & Extended Binomial",
+  "difficulty": "Easy",
+  "pdfFile": "2023-Nov-P2-TZ1.pdf",
+  "pdfPage": 12,
+  "msFile": "2023-Nov-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A junior baseball team consists of six boys and three girls. The team members are to be placed in a line to have their photograph taken.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "In how many ways can the team members be placed if (i) there are no restrictions; (ii) the girls must be placed next to each other?"
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Five members of the team are selected to attend a baseball summer camp. Find the number of possible selections that contain at least two girls."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "(i) All arrangements",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$9!=362\\,880$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "(ii) Girls as a block",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$7!\\times3!=30\\,240$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Two cases",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "Exactly $2$ girls: $\\binom32\\binom63=60$. Exactly $3$ girls: $\\binom33\\binom62=15$. Total $75$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $362\\,880$; $30\\,240$; (b) $75$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2023-Nov-P2-TZ1-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 Nov P2 TZ1 · Q8",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 8,
+  "section": "A",
+  "marks": 9,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.16",
+  "archetype": "Vector (Cross) Product & Areas",
+  "difficulty": "Medium",
+  "pdfFile": "2023-Nov-P2-TZ1.pdf",
+  "pdfPage": 13,
+  "msFile": "2023-Nov-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Three points are given by $\\mathrm A(0,p,2)$, $\\mathrm B(1,1,1)$ and $\\mathrm C(p,0,4)$, where $p$ is a positive constant.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Show that $\\overrightarrow{\\mathrm{AB}}\\times\\overrightarrow{\\mathrm{AC}}=\\begin{pmatrix}2-3p\\\\-2-p\\\\p^2-2p\\end{pmatrix}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Hence, find the smallest possible value of $\\left|\\overrightarrow{\\mathrm{AB}}\\times\\overrightarrow{\\mathrm{AC}}\\right|^2$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Hence, find the smallest possible area of triangle $\\mathrm{ABC}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Vectors",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\overrightarrow{\\mathrm{AB}}=\\begin{pmatrix}1\\\\1-p\\\\-1\\end{pmatrix}$ and $\\overrightarrow{\\mathrm{AC}}=\\begin{pmatrix}p\\\\-p\\\\2\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Cross product",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\begin{pmatrix}2(1-p)-p\\\\-(2+p)\\\\-p-p(1-p)\\end{pmatrix}=\\begin{pmatrix}2-3p\\\\-2-p\\\\p^2-2p\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Square of the magnitude",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$(2-3p)^2+(2+p)^2+(p^2-2p)^2=p^4-4p^3+14p^2-8p+8$. Its minimum is $6.75$ (at $p=0.326$).",
+    "gdcTip": "Graph the quartic for $p>0$ and use the minimum function."
+   },
+   {
+    "part": "(c)",
+    "title": "Area",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\text{area}=\\tfrac12\\sqrt{6.75257\\ldots}=1.30$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $6.75$; (c) $1.30$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 5.8"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2023-Nov-P2-TZ1-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 Nov P2 TZ1 · Q9",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 9,
+  "section": "A",
+  "marks": 9,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.17",
+  "archetype": "First-Order Differential Equations & Euler's Method",
+  "difficulty": "Medium",
+  "pdfFile": "2023-Nov-P2-TZ1.pdf",
+  "pdfPage": 14,
+  "msFile": "2023-Nov-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the differential equation $\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{4-y}{10}$, where $y=2$ when $x=0$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Use Euler's method with a step size of $0.1$ to find an approximation for $y$ when $x=0.5$. Give your answer correct to four significant figures."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "By solving the differential equation, show that $y=4-2\\mathrm e^{-x/10}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Find the absolute value of the error in your approximation in part (a)."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Euler iteration",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$y_{n+1}=y_n+0.1\\cdot\\dfrac{4-y_n}{10}$: $2.02,\\ 2.0398,\\ 2.05940,\\ 2.07880,\\ 2.09801$. So $y(0.5)\\approx2.098$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Separate variables",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int\\frac{\\mathrm dy}{4-y}=\\int\\frac{\\mathrm dx}{10}$, so $-\\ln|4-y|=\\dfrac{x}{10}+c$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Initial condition",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "At $x=0$, $y=2$, so $c=-\\ln2$. Then $\\ln\\dfrac{4-y}{2}=-\\dfrac{x}{10}$, so $4-y=2\\mathrm e^{-x/10}$ and $y=4-2\\mathrm e^{-x/10}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Error",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\left|2.09801\\ldots-\\left(4-2\\mathrm e^{-0.05}\\right)\\right|=0.000479$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $2.098$; (c) $4.79\\times10^{-4}$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2023-Nov-P2-TZ1-Q10",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 Nov P2 TZ1 · Q10",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 10,
+  "section": "B",
+  "marks": 16,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.12",
+  "archetype": "Standardization & Unknown Parameters",
+  "difficulty": "Medium",
+  "pdfFile": "2023-Nov-P2-TZ1.pdf",
+  "pdfPage": 15,
+  "msFile": "2023-Nov-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A farmer is growing a field of wheat plants. The height, $H$ cm, of each plant can be modelled by a normal distribution with mean $\\mu$ and standard deviation $\\sigma$. It is known that $\\mathrm P(H<94.6)=0.288$ and $\\mathrm P(H>98.1)=0.434$.\n\nThe farmer measures $100$ randomly selected plants. Any plant with a height greater than $98.1$ cm is considered ready to harvest. Heights of plants are independent of each other.\n\nIn another field, the farmer is growing the same variety of wheat, but is using a different fertilizer. The heights of these plants, $F$ cm, are normally distributed with mean $98.6$ and standard deviation $d$. The farmer finds the interquartile range to be $4.82$ cm.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the probability that the height of a randomly selected plant is between $94.6$ cm and $98.1$ cm."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "Find the value of $\\mu$ and the value of $\\sigma$."
+   },
+   {
+    "label": "(c)",
+    "marks": 6,
+    "promptLatex": "(i) Find the probability that exactly $34$ plants are ready to harvest. (ii) Given that fewer than $49$ plants are ready to harvest, find the probability that exactly $34$ plants are ready to harvest."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Find the value of $d$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Complement",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$1-0.288-0.434=0.278$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Two $z$-equations",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(M1)"
+    ],
+    "contentLatex": "$\\mu+\\sigma\\,\\Phi^{-1}(0.288)=94.6$ and $\\mu+\\sigma\\,\\Phi^{-1}(0.566)=98.1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\mu=97.3$ and $\\sigma=4.82$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(i) Binomial",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$X\\sim\\mathrm B(100,\\,0.434)$, so $\\mathrm P(X=34)=0.0133$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(ii) Conditional probability",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(X=34\\mid X<49)=\\dfrac{\\mathrm P(X=34)}{\\mathrm P(X\\le48)}=\\dfrac{0.0133198\\ldots}{0.848218\\ldots}=0.0157$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Quartiles",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$Q_3=98.6+2.41=101.01$, with $\\mathrm P(F<101.01)=0.75$. So $d=\\dfrac{2.41}{\\Phi^{-1}(0.75)}=3.57$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.278$; (b) $\\mu=97.3,\\ \\sigma=4.82$; (c) $0.0133$, $0.0157$; (d) $3.57$",
+  "msNotes": "\\\"Fewer than $49$\\\" means $X\\le48$.",
+  "secondarySubtopics": [
+   "SL 4.9",
+   "SL 4.8",
+   "SL 4.11"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2023-Nov-P2-TZ1-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 Nov P2 TZ1 · Q11",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 11,
+  "section": "B",
+  "marks": 19,
+  "calculator": true,
+  "topic": 2,
+  "subtopic": "SL 2.8",
+  "archetype": "Rational Functions & Asymptotes",
+  "difficulty": "Medium",
+  "pdfFile": "2023-Nov-P2-TZ1.pdf",
+  "pdfPage": 16,
+  "msFile": "2023-Nov-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the function defined by $f(x)=\\dfrac{x^2-14x+24}{2x+6}$, where $x\\in\\mathbb R$, $x\\neq-3$.\n\nThe graph of $f$ also has an oblique asymptote of the form $y=ax+b$, where $a,b\\in\\mathbb Q$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "State the equation of the vertical asymptote on the graph of $f$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the coordinates of the points where the graph of $f$ crosses the $x$-axis."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Find the value of $a$ and the value of $b$."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "Sketch the graph of $f$ for $-50\\le x\\le50$, showing clearly the asymptotes and any intersections with the axes."
+   },
+   {
+    "label": "(e)",
+    "marks": 4,
+    "promptLatex": "Find the range of $f$."
+   },
+   {
+    "label": "(f)",
+    "marks": 4,
+    "promptLatex": "Solve the inequality $f(x)>x$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Vertical asymptote",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$x=-3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Roots",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$x^2-14x+24=(x-2)(x-12)$, giving $(2,0)$ and $(12,0)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Polynomial division",
+    "marks": [
+     "A1",
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{x^2-14x+24}{2x+6}=\\dfrac12x-\\dfrac{17}{2}+\\dfrac{75}{2x+6}$, so $a=\\dfrac12$ and $b=-\\dfrac{17}{2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Two branches with asymptotes $x=-3$ and $y=\\frac12x-\\frac{17}{2}$. The right branch passes through $(0,4)$, $(2,0)$ and $(12,0)$, with a local minimum near $(5.66,-1.34)$. The left branch has a local maximum near $(-11.66,-18.66)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Turning values",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "The stationary values are $-10\\pm5\\sqrt3$, that is $-18.66$ and $-1.34$. So the range is $y\\le-18.7$ or $y\\ge-1.34$.",
+    "gdcTip": "Use the maximum and minimum functions on the two branches."
+   },
+   {
+    "part": "(f)",
+    "title": "Critical values",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$f(x)=x$ at $x=-10\\pm2\\sqrt{31}$, that is $-21.1$ and $1.14$. With the asymptote at $x=-3$, the solution is $x<-21.1$ or $-3<x<1.14$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $x=-3$; (b) $(2,0),(12,0)$; (c) $a=\\frac12,\\ b=-\\frac{17}{2}$; (e) $y\\le-18.7$ or $y\\ge-1.34$; (f) $x<-21.1$ or $-3<x<1.14$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 2.10",
+   "SL 5.8"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2023-Nov-P2-TZ1-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 Nov P2 TZ1 · Q12",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 12,
+  "section": "B",
+  "marks": 18,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.18",
+  "archetype": "Intersections of Lines & Planes",
+  "difficulty": "Medium",
+  "pdfFile": "2023-Nov-P2-TZ1.pdf",
+  "pdfPage": 17,
+  "msFile": "2023-Nov-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Line $L$ is given by the vector equation $\\boldsymbol r_1=\\begin{pmatrix}1\\\\2\\\\-3\\end{pmatrix}+s\\begin{pmatrix}2\\\\3\\\\6\\end{pmatrix}$, where $s\\in\\mathbb R$.\n\nLine $M$ is given by the vector equation $\\boldsymbol r_2=\\begin{pmatrix}9\\\\9\\\\11\\end{pmatrix}+t\\begin{pmatrix}4\\\\1\\\\2\\end{pmatrix}$, where $t\\in\\mathbb R$.\n\nPoint $\\mathrm B$ has position vector $\\begin{pmatrix}-3\\\\12\\\\2\\end{pmatrix}$. A line through $\\mathrm B$ perpendicular to the plane $\\Pi$ (given in part (b)) intersects $\\Pi$ at point $\\mathrm C$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 5,
+    "promptLatex": "Show that lines $L$ and $M$ intersect at a point $\\mathrm A$ and find the position vector of $\\mathrm A$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Verify that the lines $L$ and $M$ both lie in the plane $\\Pi$ given by $\\boldsymbol r\\cdot\\begin{pmatrix}0\\\\2\\\\-1\\end{pmatrix}=7$."
+   },
+   {
+    "label": "(c)",
+    "marks": 7,
+    "promptLatex": "(i) Find the position vector of $\\mathrm C$. (ii) Hence, find $\\left|\\overrightarrow{\\mathrm{BC}}\\right|$."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Find the reflection of the point $\\mathrm B$ in the plane $\\Pi$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Equate components",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$1+2s=9+4t$, $2+3s=9+t$, $-3+6s=11+2t$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Solve and check",
+    "marks": [
+     "(M1)",
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "The first two give $s=2$ and $t=-1$. Check the third: $-3+12=9=11-2$ ✓, so the lines intersect.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Point",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\overrightarrow{\\mathrm{OA}}=\\begin{pmatrix}5\\\\8\\\\9\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Substitute both lines",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$L$: $2(2+3s)-(-3+6s)=7$ ✓ for all $s$. $M$: $2(9+t)-(11+2t)=7$ ✓ for all $t$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(i) Normal line through $\\mathrm B$",
+    "marks": [
+     "(A1)",
+     "(M1)"
+    ],
+    "contentLatex": "$\\boldsymbol r=\\begin{pmatrix}-3\\\\12\\\\2\\end{pmatrix}+\\lambda\\begin{pmatrix}0\\\\2\\\\-1\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(i) Intersect $\\Pi$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$2(12+2\\lambda)-(2-\\lambda)=7$, so $22+5\\lambda=7$ and $\\lambda=-3$. Then $\\overrightarrow{\\mathrm{OC}}=\\begin{pmatrix}-3\\\\6\\\\5\\end{pmatrix}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(ii) Length",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\overrightarrow{\\mathrm{BC}}=\\begin{pmatrix}0\\\\-6\\\\3\\end{pmatrix}$, so $\\left|\\overrightarrow{\\mathrm{BC}}\\right|=\\sqrt{45}=3\\sqrt5\\approx6.71$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Double the parameter",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "Use $\\lambda=-6$: $\\mathrm B'=\\begin{pmatrix}-3\\\\12\\\\2\\end{pmatrix}-6\\begin{pmatrix}0\\\\2\\\\-1\\end{pmatrix}=\\begin{pmatrix}-3\\\\0\\\\8\\end{pmatrix}$, so $\\mathrm B'(-3,0,8)$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $(5,8,9)$; (c) $(-3,6,5)$, $3\\sqrt5$; (d) $(-3,0,8)$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.15",
+   "AHL 3.17"
+  ]
+ }
+]
