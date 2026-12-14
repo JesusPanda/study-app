@@ -627,5 +627,422 @@
   "secondarySubtopics": [
    "SL 3.6"
   ]
+ },
+ {
+  "id": "math-aa-hl-2020-Nov-P1-Q10",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2020 Nov P1 · Q10",
+  "sourceType": "past-paper",
+  "year": 2020,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 10,
+  "section": "B",
+  "marks": 20,
+  "calculator": false,
+  "topic": 2,
+  "subtopic": "SL 2.5",
+  "archetype": "Composite & Inverse Functions",
+  "difficulty": "Hard",
+  "pdfFile": "2020-Nov-P1.pdf",
+  "pdfPage": 14,
+  "msFile": "2020-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the function $f(x)=ax^3+bx^2+cx+d$, where $x\\in\\mathbb{R}$ and $a,b,c,d\\in\\mathbb{R}$.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "Write down an expression for $f'(x)$."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 3,
+    "promptLatex": "Hence, given that $f^{-1}$ does not exist, show that $b^2-3ac>0$."
+   },
+   {
+    "label": "(b)",
+    "marks": 8,
+    "promptLatex": "Consider the function $g(x)=\\dfrac12x^3-3x^2+6x-8$, where $x\\in\\mathbb{R}$. (i) Show that $g^{-1}$ exists. (ii) $g(x)$ can be written in the form $p(x-2)^3+q$, where $p,q\\in\\mathbb{Q}$. Find the value of $p$ and the value of $q$. (iii) Hence find $g^{-1}(x)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "The graph of $y=g(x)$ may be obtained by transforming the graph of $y=x^3$ using a sequence of three transformations. State each of the transformations in the order in which they are applied."
+   },
+   {
+    "label": "(d)",
+    "marks": 5,
+    "promptLatex": "Sketch the graphs of $y=g(x)$ and $y=g^{-1}(x)$ on the same set of axes, indicating the points where each graph crosses the coordinate axes."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Differentiate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$$f'(x)=3ax^2+2bx+c$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Two turning points are needed",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "If $f^{-1}$ does not exist, $f$ is not one-to-one, so there must be two turning points: $f'(x)=0$ has more than one solution.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Use the discriminant",
+    "marks": [
+     "M1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$$\\Delta=(2b)^2-4(3a)(c)>0\\ \\Rightarrow\\ 4b^2-12ac>0\\ \\Rightarrow\\ b^2-3ac>0$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Test the discriminant",
+    "marks": [
+     "M1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "Here $a=\\frac12$, $b=-3$, $c=6$: $$b^2-3ac=9-3\\left(\\tfrac12\\right)(6)=9-9=0$$ so $g'(x)=\\frac32x^2-6x+6=\\frac32(x-2)^2\\ge0$ has a single stationary point, which is a point of inflexion, so $g$ is one-to-one and $g^{-1}$ exists.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Match to $p(x-2)^3+q$",
+    "marks": [
+     "A1",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$p=\\frac12$ (leading coefficient). Expanding $\\frac12(x-2)^3=\\frac12x^3-3x^2+6x-4$, so $q=-8+4=-4$: $$g(x)=\\tfrac12(x-2)^3-4$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iii)",
+    "title": "Swap $x$ and $y$ and rearrange",
+    "marks": [
+     "(M1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$$x=\\tfrac12(y-2)^3-4\\ \\Rightarrow\\ 2(x+4)=(y-2)^3\\ \\Rightarrow\\ y=\\sqrt[3]{2(x+4)}+2$$ so $$g^{-1}(x)=\\sqrt[3]{2(x+4)}+2$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Describe the sequence",
+    "marks": [
+     "A1",
+     "A2"
+    ],
+    "contentLatex": "A translation through $\\begin{pmatrix}2\\\\0\\end{pmatrix}$; **either** a vertical stretch with scale factor $\\frac12$ (parallel to the $y$-axis) then a translation through $\\begin{pmatrix}0\\\\-4\\end{pmatrix}$, **or** a translation through $\\begin{pmatrix}0\\\\-8\\end{pmatrix}$ then the stretch with scale factor $\\frac12$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Sketch $g$",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "A cubic through $(0,-8)$ and $(4,0)$ with a non-stationary point of inflexion at $(2,-4)$, increasing throughout.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Reflect in $y=x$ for $g^{-1}$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "The reflection in the line $y=x$, passing through $(-8,0)$ and $(0,4)$, with inflexion at $(-4,2)$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b)(ii) $p=\\frac12$, $q=-4$ &nbsp; (b)(iii) $g^{-1}(x)=\\sqrt[3]{2(x+4)}+2$ &nbsp; (d) $g$ meets the axes at $(0,-8)$, $(4,0)$; $g^{-1}$ at $(-8,0)$, $(0,4)$",
+  "msNotes": "Accept 'shift' for translation but not 'move'; accept 'scaling' for 'stretch'. In (d) one A1 for the correct shape of $g$ (a non-stationary inflexion is allowed) and one for each correct intercept; M1 for an attempt to reflect in $y=x$ and A1 for a fully correct $g^{-1}$.",
+  "secondarySubtopics": [
+   "SL 2.11",
+   "AHL 2.12"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2020-Nov-P1-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2020 Nov P1 · Q11",
+  "sourceType": "past-paper",
+  "year": 2020,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 11,
+  "section": "B",
+  "marks": 15,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "AHL 5.14",
+  "archetype": "Implicit Differentiation & Related Rates",
+  "difficulty": "Hard",
+  "pdfFile": "2020-Nov-P1.pdf",
+  "pdfPage": 14,
+  "msFile": "2020-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the curve $C$ defined by $y^2=\\sin(xy)$, $y\\ne0$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 5,
+    "promptLatex": "Show that $\\dfrac{dy}{dx}=\\dfrac{y\\cos(xy)}{2y-x\\cos(xy)}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "Prove that, when $\\dfrac{dy}{dx}=0$, $y=\\pm1$."
+   },
+   {
+    "label": "(c)",
+    "marks": 5,
+    "promptLatex": "Hence find the coordinates of all points on $C$, for $0<x<4\\pi$, where $\\dfrac{dy}{dx}=0$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Differentiate implicitly",
+    "marks": [
+     "M1",
+     "A1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$$2y\\frac{dy}{dx}=\\cos(xy)\\left(x\\frac{dy}{dx}+y\\right)$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Collect and factorise",
+    "marks": [
+     "M1",
+     "AG"
+    ],
+    "contentLatex": "$$\\frac{dy}{dx}\\big(2y-x\\cos(xy)\\big)=y\\cos(xy)\\ \\Rightarrow\\ \\frac{dy}{dx}=\\frac{y\\cos(xy)}{2y-x\\cos(xy)}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Set the gradient to zero",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$y\\cos(xy)=0$ and $y\\ne0$, so $\\cos(xy)=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Find $\\sin(xy)$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$$\\sin(xy)=\\pm\\sqrt{1-\\cos^2(xy)}=\\pm1$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Use $y^2>0$",
+    "marks": [
+     "R1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "Since $y^2=\\sin(xy)>0$, we need $\\sin(xy)=1$, so $y^2=1$ and $y=\\pm1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Case $y=1$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$1=\\sin x$, so $x=\\frac\\pi2,\\ \\frac{5\\pi}2$ in $0<x<4\\pi$: points $\\left(\\frac\\pi2,1\\right)$ and $\\left(\\frac{5\\pi}2,1\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Case $y=-1$",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$1=\\sin(-x)$, so $\\sin x=-1$ and $x=\\frac{3\\pi}2,\\ \\frac{7\\pi}2$: points $\\left(\\frac{3\\pi}2,-1\\right)$ and $\\left(\\frac{7\\pi}2,-1\\right)$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(c) $\\left(\\frac\\pi2,1\\right),\\ \\left(\\frac{5\\pi}2,1\\right),\\ \\left(\\frac{3\\pi}2,-1\\right),\\ \\left(\\frac{7\\pi}2,-1\\right)$",
+  "msNotes": "In (a), A1 for the left side, M1 for the chain rule on the right side and A1 for the right side. In (c), mark only the first two attempts for each case.",
+  "secondarySubtopics": [
+   "SL 3.6"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2020-Nov-P1-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2020 Nov P1 · Q12",
+  "sourceType": "past-paper",
+  "year": 2020,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ0",
+  "qnum": 12,
+  "section": "B",
+  "marks": 15,
+  "calculator": false,
+  "topic": 2,
+  "subtopic": "SL 2.8",
+  "archetype": "Rational Functions & Asymptotes",
+  "difficulty": "Hard",
+  "pdfFile": "2020-Nov-P1.pdf",
+  "pdfPage": 15,
+  "msFile": "2020-Nov-P1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the function defined by $f(x)=\\dfrac{kx-5}{x-k}$, where $x\\in\\mathbb{R}\\setminus\\{k\\}$ and $k^2\\ne5$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "State the equation of the vertical asymptote on the graph of $y=f(x)$."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "State the equation of the horizontal asymptote on the graph of $y=f(x)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Use an algebraic method to determine whether $f$ is a self-inverse function."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Consider the case where $k=3$. Sketch the graph of $y=f(x)$, stating clearly the equations of any asymptotes and the coordinates of any points of intersection with the coordinate axes."
+   },
+   {
+    "label": "(e)",
+    "marks": 6,
+    "promptLatex": "The region bounded by the $x$-axis, the curve $y=f(x)$, and the lines $x=5$ and $x=7$ is rotated through $2\\pi$ about the $x$-axis. Find the volume of the solid generated, giving your answer in the form $\\pi(a+b\\ln2)$, where $a,b\\in\\mathbb{Z}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Vertical asymptote",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$$x=k$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Horizontal asymptote",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "As $x\\to\\pm\\infty$, $f(x)\\to k$: $$y=k$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Compute $f(f(x))$",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$$f(f(x))=\\frac{k\\left(\\frac{kx-5}{x-k}\\right)-5}{\\frac{kx-5}{x-k}-k}=\\frac{k(kx-5)-5(x-k)}{kx-5-k(x-k)}=\\frac{k^2x-5x}{k^2-5}=\\frac{x(k^2-5)}{k^2-5}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Conclude",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$f(f(x))=x$, so $f$ is **self-inverse**. *(Method 2: swap $x,y$ in $y=\\frac{kx-5}{x-k}$ and rearrange to get $y=\\frac{kx-5}{x-k}$ again.)*",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Sketch for $k=3$",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "A rectangular hyperbola with two branches, vertical asymptote $x=3$ and horizontal asymptote $y=3$, crossing the $y$-axis at $\\left(0,\\frac53\\right)$ and the $x$-axis at $\\left(\\frac53,0\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Set up the volume",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$$V=\\pi\\int_5^7\\left(\\frac{3x-5}{x-3}\\right)^2dx$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Rewrite the integrand",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{3x-5}{x-3}=3+\\dfrac4{x-3}$, so $$\\left(\\frac{3x-5}{x-3}\\right)^2=9+\\frac{24}{x-3}+\\frac{16}{(x-3)^2}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Integrate and evaluate",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$$V=\\pi\\left[9x+24\\ln(x-3)-\\frac{16}{x-3}\\right]_5^7=\\pi\\big((63+24\\ln4-4)-(45+24\\ln2-8)\\big)=\\pi(22+24\\ln2)$$ *(Alternative: substitute $u=x-3$.)*",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $x=k$ &nbsp; (b) $y=k$ &nbsp; (c) $f(f(x))=x$ so $f$ is self-inverse &nbsp; (e) $V=\\pi(22+24\\ln2)$, so $a=22$, $b=24$",
+  "msNotes": "In (c), the statement $f(f(x))=x$ can appear anywhere to earn the R1. In (e), ignore absence of or incorrect limits before the final line of integration.",
+  "secondarySubtopics": [
+   "SL 2.5",
+   "AHL 5.16"
+  ]
  }
 ]

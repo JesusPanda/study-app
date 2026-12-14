@@ -11,7 +11,7 @@ AHL archetype = subtopic name (closed list); step titles must be raw strings (`r
 ## Done (gates 1-6 passed)
 - compiled_batches/math-aa/hl_p3_2021_2022.json - P3 2021 May TZ1/TZ2, 2021 Nov, 2022 May TZ1/TZ2, 2022 Nov (12 questions, 330 marks)
 
-- compiled_batches/math-aa/hl_p1_2020.json - P1 2020 Nov Section A only (Q1-Q9, 50 marks). **Q10-Q12 (Section B, 50 marks) still to do.**
+- compiled_batches/math-aa/hl_p1_2020.json - P1 2020 Nov complete (12 questions, 100 marks)
 
 ## To do (paired papers)
 - P3: Nov 2020 (4 option papers: Calculus, Discrete, Sets/relations/groups, Stats - old syllabus), 2023 May TZ1/TZ2, 2023 Nov, 2024 May TZ1/TZ2, 2024 Nov, 2025 May TZ1-3, 2025 Nov TZ1/TZ3, 2026 May TZ1-3
