@@ -1,0 +1,1167 @@
+[
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ1-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ1 · Q1",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 1,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.4",
+  "archetype": "Correlation & Regression (y on x)",
+  "difficulty": "Easy",
+  "pdfFile": "2021-May-P2-TZ1.pdf",
+  "pdfPage": 3,
+  "msFile": "2021-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2021-May-P2-TZ1_p3.png"
+  ],
+  "statementLatex": "The following table shows the data collected from an experiment.\n\n| $x$ | $3.3$ | $6.9$ | $11.9$ | $13.4$ | $17.8$ | $19.6$ | $21.8$ | $25.3$ |\n|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|\n| $y$ | $6.3$ | $8.1$ | $8.4$ | $11.6$ | $10.3$ | $12.9$ | $13.1$ | $17.3$ |\n\nThe data is also represented on the scatter diagram. The relationship between $x$ and $y$ can be modelled by the regression line of $y$ on $x$ with equation $y=ax+b$, where $a,b\\in\\mathbb R$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Write down the value of $a$ and the value of $b$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Use this model to predict the value of $y$ when $x=18$."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Write down the value of $\\bar x$ and the value of $\\bar y$."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "Draw the line of best fit on the scatter diagram."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Linear regression",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$a=0.433156\\ldots\\approx0.433$ and $b=4.50265\\ldots\\approx4.50$",
+    "gdcTip": "Enter $x$ and $y$ in two lists and run linear regression $(ax+b)$."
+   },
+   {
+    "part": "(b)",
+    "title": "Substitute $x=18$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$y=0.433156\\ldots\\times18+4.50265\\ldots=12.2994\\ldots\\approx12.3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Means",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\bar x=15$ and $\\bar y=11$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Draw the line",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Draw a straight line through the mean point $(15,\\,11)$ that meets the $y$-axis at about $4.50$ (the line also passes through about $(25,\\,15.3)$). Draw it across the whole data range $3.3\\le x\\le25.3$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $a=0.433,\\ b=4.50$; (b) $12.3$; (c) $\\bar x=15,\\ \\bar y=11$",
+  "msNotes": "The regression line of $y$ on $x$ always passes through $(\\bar x,\\bar y)$, which is the easiest point to plot."
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ1-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ1 · Q2",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 2,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.9",
+  "archetype": "Normal & Inverse Normal",
+  "difficulty": "Easy",
+  "pdfFile": "2021-May-P2-TZ1.pdf",
+  "pdfPage": 5,
+  "msFile": "2021-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A company produces bags of sugar whose masses, in grams, can be modelled by a normal distribution with mean $1000$ and standard deviation $3.5$. A bag of sugar is rejected for sale if its mass is less than $995$ grams.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the probability that a bag selected at random is rejected."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Estimate the number of bags which will be rejected from a random sample of $100$ bags."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Given that a bag is not rejected, find the probability that it has a mass greater than $1005$ grams."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Normal probability",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$X\\sim\\mathrm N(1000,\\,3.5^2)$, so $\\mathrm P(X<995)=0.0765637\\ldots\\approx0.0766$",
+    "gdcTip": "Use normalcdf with lower bound $-10^{99}$, upper bound $995$, $\\mu=1000$, $\\sigma=3.5$."
+   },
+   {
+    "part": "(b)",
+    "title": "Expected number",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$0.0766\\times100\\approx8$ bags",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Conditional probability",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(X>1005\\mid X\\ge995)=\\dfrac{\\mathrm P(X>1005)}{\\mathrm P(X\\ge995)}=\\dfrac{0.07656\\ldots}{0.92343\\ldots}=0.0829$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.0766$; (b) $8$; (c) $0.0829$",
+  "msNotes": "In (c), the event $X>1005$ is contained in $X\\ge995$, so the intersection is just $\\mathrm P(X>1005)$. By symmetry this equals the answer to (a).",
+  "secondarySubtopics": [
+   "SL 4.11"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ1-Q3",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ1 · Q3",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 3,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "SL 3.7",
+  "archetype": "Sinusoidal Modelling",
+  "difficulty": "Easy",
+  "pdfFile": "2021-May-P2-TZ1.pdf",
+  "pdfPage": 6,
+  "msFile": "2021-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2021-May-P2-TZ1_p6.png"
+  ],
+  "statementLatex": "A Ferris wheel with diameter $110$ metres rotates at a constant speed. The lowest point on the wheel is $10$ metres above the ground. $\\mathrm P$ is a point on the wheel. The wheel starts moving with $\\mathrm P$ at the lowest point and completes one revolution in $20$ minutes.\n\nThe height, $h$ metres, of $\\mathrm P$ above the ground after $t$ minutes is given by $h(t)=a\\cos(bt)+c$, where $a,b,c\\in\\mathbb R$.\n\nFind the values of $a$, $b$ and $c$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "promptLatex": "Find the values of $a$, $b$ and $c$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Amplitude and sign",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The amplitude is $\\dfrac{110}{2}=55$. $\\mathrm P$ starts at the lowest point, so $h$ starts at a minimum and $a=-55$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Principal axis",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The centre of the wheel is $10+55=65$ m above the ground, so $c=65$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Period",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{2\\pi}{b}=20$, so $b=\\dfrac{\\pi}{10}\\ (0.314)$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$a=-55,\\ b=\\dfrac{\\pi}{10},\\ c=65$",
+  "msNotes": "$a=55$ is wrong, because $h(0)$ must be the minimum height $10$."
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ1-Q4",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ1 · Q4",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 4,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "SL 5.9",
+  "archetype": "Kinematics",
+  "difficulty": "Easy",
+  "pdfFile": "2021-May-P2-TZ1.pdf",
+  "pdfPage": 7,
+  "msFile": "2021-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2021-May-P2-TZ1_p7.png"
+  ],
+  "statementLatex": "A particle moves in a straight line. The velocity, $v\\text{ m s}^{-1}$, of the particle at time $t$ seconds is given by $v(t)=t\\sin t-3$, for $0\\le t\\le10$. The diagram shows the graph of $v$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the smallest value of $t$ for which the particle is at rest."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the total distance travelled by the particle."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Find the acceleration of the particle when $t=7$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Solve $v=0$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The first zero of $t\\sin t-3$ is $t=6.74416\\ldots\\approx6.74$ s",
+    "gdcTip": "Graph $v$ and use the zero function near $t=7$."
+   },
+   {
+    "part": "(b)",
+    "title": "Integrate the speed",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_0^{10}|t\\sin t-3|\\,\\mathrm dt=37.0968\\ldots\\approx37.1$ m",
+    "gdcTip": "Integrate $|v|$ directly, or split at the zeros $6.744$ and $9.088$."
+   },
+   {
+    "part": "(c)",
+    "title": "Differentiate",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$a=v'(7)=\\sin7+7\\cos7=5.93430\\ldots\\approx5.93\\text{ m s}^{-2}$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $6.74$ s; (b) $37.1$ m; (c) $5.93\\text{ m s}^{-2}$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ1-Q5",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ1 · Q5",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 5,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "SL 1.9",
+  "archetype": "Binomial Theorem",
+  "difficulty": "Medium",
+  "pdfFile": "2021-May-P2-TZ1.pdf",
+  "pdfPage": 8,
+  "msFile": "2021-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the expansion of $(3+x^2)^{n+1}$, where $n\\in\\mathbb Z^+$.\n\nGiven that the coefficient of $x^4$ is $20\\,412$, find the value of $n$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "promptLatex": "Find the value of $n$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Identify the term",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "The term in $x^4=(x^2)^2$ is $\\binom{n+1}{2}3^{\\,n-1}(x^2)^2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Set up the equation",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\binom{n+1}{2}3^{\\,n-1}=20\\,412$, that is $\\dfrac{n(n+1)}{2}\\cdot3^{\\,n-1}=20\\,412$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$n=7$ (check: $28\\times3^6=28\\times729=20\\,412$)",
+    "gdcTip": "Graph $y=\\frac{x(x+1)}{2}3^{x-1}-20412$ and find its zero, or use a table of values."
+   }
+  ],
+  "finalAnswerLatex": "$n=7$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ1-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ1 · Q6",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 6,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.18",
+  "archetype": "Intersections of Lines & Planes",
+  "difficulty": "Medium",
+  "pdfFile": "2021-May-P2-TZ1.pdf",
+  "pdfPage": 9,
+  "msFile": "2021-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the planes $\\Pi_1$ and $\\Pi_2$ with the following equations.\n\n$\\Pi_1:\\ 3x+2y+z=6$\n\n$\\Pi_2:\\ x-2y+z=4$",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find a Cartesian equation of the plane $\\Pi_3$ which is perpendicular to $\\Pi_1$ and $\\Pi_2$ and passes through the origin $(0,0,0)$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the coordinates of the point where $\\Pi_1$, $\\Pi_2$ and $\\Pi_3$ intersect."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Normal to $\\Pi_3$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\Pi_3$ is perpendicular to both planes, so its normal is perpendicular to both of their normals: $\\begin{pmatrix}3\\\\2\\\\1\\end{pmatrix}\\times\\begin{pmatrix}1\\\\-2\\\\1\\end{pmatrix}=\\begin{pmatrix}4\\\\-2\\\\-8\\end{pmatrix}$, or equivalently $\\begin{pmatrix}2\\\\-1\\\\-4\\end{pmatrix}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Equation",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\Pi_3$ passes through the origin, so $2x-y-4z=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve the system",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Solving $3x+2y+z=6$, $x-2y+z=4$ and $2x-y-4z=0$ gives $\\left(\\dfrac{41}{21},\\,-\\dfrac{10}{21},\\,\\dfrac{23}{21}\\right)\\approx(1.95,\\,-0.476,\\,1.10)$",
+    "gdcTip": "Use the simultaneous equation solver for $3$ unknowns."
+   }
+  ],
+  "finalAnswerLatex": "(a) $2x-y-4z=0$; (b) $\\left(\\frac{41}{21},-\\frac{10}{21},\\frac{23}{21}\\right)$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.16",
+   "AHL 3.17",
+   "AHL 1.16"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ1-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ1 · Q7",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 7,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "AHL 4.14",
+  "archetype": "Continuous Random Variables (PDF, Mean & Variance)",
+  "difficulty": "Hard",
+  "pdfFile": "2021-May-P2-TZ1.pdf",
+  "pdfPage": 10,
+  "msFile": "2021-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A continuous random variable $X$ has the probability density function $f$ given by\n\n$$f(x)=\\begin{cases}\\dfrac{x}{\\sqrt{(x^2+k)^3}}, & 0\\le x\\le4\\\\[2mm] 0, & \\text{otherwise}\\end{cases}$$\n\nwhere $k\\in\\mathbb R^+$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 5,
+    "promptLatex": "Show that $\\sqrt{16+k}-\\sqrt k=\\sqrt k\\sqrt{16+k}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the value of $k$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Total probability is $1$",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$\\displaystyle\\int_0^4\\frac{x}{(x^2+k)^{3/2}}\\,\\mathrm dx=1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Substitute $u=x^2+k$",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm du=2x\\,\\mathrm dx$, so $\\displaystyle\\int\\frac{x}{(x^2+k)^{3/2}}\\mathrm dx=\\frac12\\int u^{-3/2}\\mathrm du=-u^{-1/2}=-\\frac{1}{\\sqrt{x^2+k}}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Apply the limits",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\left[-\\dfrac{1}{\\sqrt{x^2+k}}\\right]_0^4=\\dfrac{1}{\\sqrt k}-\\dfrac{1}{\\sqrt{16+k}}=1$. Multiplying through by $\\sqrt k\\sqrt{16+k}$ gives $\\sqrt{16+k}-\\sqrt k=\\sqrt k\\sqrt{16+k}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$k=0.645038\\ldots\\approx0.645$",
+    "gdcTip": "Graph $y=\\sqrt{16+x}-\\sqrt x-\\sqrt x\\sqrt{16+x}$ and find its zero."
+   }
+  ],
+  "finalAnswerLatex": "(b) $k=0.645$",
+  "msNotes": "When you change the variable to $u$, the limits change to $k$ and $16+k$. Alternatively, back-substitute and use the limits $0$ and $4$.",
+  "secondarySubtopics": [
+   "SL 5.10"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ1-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ1 · Q8",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 8,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.13",
+  "archetype": "Polar & Euler Forms of Complex Numbers",
+  "difficulty": "Medium",
+  "pdfFile": "2021-May-P2-TZ1.pdf",
+  "pdfPage": 11,
+  "msFile": "2021-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the complex numbers $z=2\\left(\\cos\\dfrac{\\pi}{5}+\\mathrm i\\sin\\dfrac{\\pi}{5}\\right)$ and $w=8\\left(\\cos\\dfrac{2k\\pi}{5}-\\mathrm i\\sin\\dfrac{2k\\pi}{5}\\right)$, where $k\\in\\mathbb Z^+$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Find the modulus of $zw$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the argument of $zw$ in terms of $k$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Suppose that $zw\\in\\mathbb Z$. (i) Find the minimum value of $k$. (ii) For the value of $k$ found in part (i), find the value of $zw$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Multiply the moduli",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$|zw|=2\\times8=16$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Add the arguments",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$w=8\\,\\mathrm{cis}\\left(-\\frac{2k\\pi}{5}\\right)$, so $\\arg(zw)=\\dfrac{\\pi}{5}-\\dfrac{2k\\pi}{5}=\\dfrac{(1-2k)\\pi}{5}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(i) Real condition",
+    "marks": [
+     "(M1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$zw\\in\\mathbb Z$ means $\\arg(zw)$ is a multiple of $\\pi$, so $1-2k$ is a multiple of $5$. The smallest positive $k$ is $k=3$, which gives $1-2k=-5$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(ii) Value",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$zw=16\\left(\\cos(-\\pi)+\\mathrm i\\sin(-\\pi)\\right)=-16$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $16$; (b) $\\frac{(1-2k)\\pi}{5}$; (c) $k=3$, $zw=-16$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ1-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ1 · Q9",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 9,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.14",
+  "archetype": "Implicit Differentiation & Related Rates",
+  "difficulty": "Hard",
+  "pdfFile": "2021-May-P2-TZ1.pdf",
+  "pdfPage": 12,
+  "msFile": "2021-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2021-May-P2-TZ1_p12.png"
+  ],
+  "statementLatex": "Two boats $\\mathrm A$ and $\\mathrm B$ travel due north. Initially, boat $\\mathrm B$ is positioned $50$ metres due east of boat $\\mathrm A$.\n\nThe distances travelled by boat $\\mathrm A$ and boat $\\mathrm B$, after $t$ seconds, are $x$ metres and $y$ metres respectively. The angle $\\theta$ is the radian measure of the bearing of boat $\\mathrm B$ from boat $\\mathrm A$, as shown in the diagram.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Show that $y=x+50\\cot\\theta$."
+   },
+   {
+    "label": "(b)",
+    "marks": 6,
+    "promptLatex": "At time $T$, the following conditions are true. Boat $\\mathrm B$ has travelled $10$ metres further than boat $\\mathrm A$. Boat $\\mathrm B$ is travelling at double the speed of boat $\\mathrm A$. The rate of change of the angle $\\theta$ is $-0.1$ radians per second. Find the speed of boat $\\mathrm A$ at time $T$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Right-angled triangle",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The triangle has horizontal side $50$ and vertical side $y-x$, with $\\theta$ measured from north. So $\\cot\\theta=\\dfrac{y-x}{50}$, which gives $y=x+50\\cot\\theta$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Differentiate with respect to $t$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dt}=\\dfrac{\\mathrm dx}{\\mathrm dt}-50\\,\\mathrm{cosec}^2\\theta\\,\\dfrac{\\mathrm d\\theta}{\\mathrm dt}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Use $\\dfrac{\\mathrm dy}{\\mathrm dt}=2\\dfrac{\\mathrm dx}{\\mathrm dt}$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$2\\dfrac{\\mathrm dx}{\\mathrm dt}=\\dfrac{\\mathrm dx}{\\mathrm dt}-50\\,\\mathrm{cosec}^2\\theta\\,\\dfrac{\\mathrm d\\theta}{\\mathrm dt}$, so $\\dfrac{\\mathrm dx}{\\mathrm dt}=-50\\,\\mathrm{cosec}^2\\theta\\,\\dfrac{\\mathrm d\\theta}{\\mathrm dt}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Find $\\theta$ at time $T$",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$y-x=10$, so $\\cot\\theta=\\dfrac{10}{50}=\\dfrac15$ and $\\mathrm{cosec}^2\\theta=1+\\cot^2\\theta=\\dfrac{26}{25}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Evaluate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dx}{\\mathrm dt}=-50\\times\\dfrac{26}{25}\\times(-0.1)=5.2$, so the speed of boat $\\mathrm A$ is $5.2\\text{ m s}^{-1}$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $5.2\\text{ m s}^{-1}$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.9"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ1-Q10",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ1 · Q10",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 10,
+  "section": "B",
+  "marks": 15,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "SL 5.11",
+  "archetype": "Areas Under & Between Curves",
+  "difficulty": "Medium",
+  "pdfFile": "2021-May-P2-TZ1.pdf",
+  "pdfPage": 13,
+  "msFile": "2021-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2021-May-P2-TZ1_p13.png",
+   "assets/pages/math-aa/2021-May-P2-TZ1_p14.png"
+  ],
+  "statementLatex": "Consider the function $f$ defined by $f(x)=90\\mathrm e^{-0.5x}$ for $x\\in\\mathbb R^+$. The graph of $f$ and the line $y=x$ intersect at the point $\\mathrm P$.\n\nThe line $L$ has a gradient of $-1$ and is a tangent to the graph of $f$ at the point $\\mathrm Q$. The shaded region $A$ is enclosed by the graph of $f$ and the lines $y=x$ and $L$ (first diagram). The line $L$ is tangent to the graphs of both $f$ and the inverse function $f^{-1}$ (second diagram).",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the $x$-coordinate of $\\mathrm P$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Find the exact coordinates of $\\mathrm Q$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Show that the equation of $L$ is $y=-x+2\\ln45+2$."
+   },
+   {
+    "label": "(d)",
+    "marks": 5,
+    "promptLatex": "(i) Find the $x$-coordinate of the point where $L$ intersects the line $y=x$. (ii) Hence, find the area of $A$."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "Find the shaded area enclosed by the graphs of $f$ and $f^{-1}$ and the line $L$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Intersection with $y=x$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Solving $90\\mathrm e^{-0.5x}=x$ gives $x=5.56619\\ldots\\approx5.57$.",
+    "gdcTip": "Graph both functions and use the intersect function."
+   },
+   {
+    "part": "(b)",
+    "title": "Gradient equals $-1$",
+    "marks": [
+     "A1",
+     "(M1)"
+    ],
+    "contentLatex": "$f'(x)=-45\\mathrm e^{-0.5x}$. Setting $-45\\mathrm e^{-0.5x}=-1$ gives $\\mathrm e^{-0.5x}=\\dfrac{1}{45}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Coordinates",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$x=2\\ln45$ and $y=90\\cdot\\dfrac{1}{45}=2$, so $\\mathrm Q(2\\ln45,\\,2)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Equation of the tangent",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$y-2=-(x-2\\ln45)$, so $y=-x+2\\ln45+2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(i) $L$ meets $y=x$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$x=-x+2\\ln45+2$, so $x=\\ln45+1\\ (=4.81)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(ii) Split the area at $\\mathrm P$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$A=\\displaystyle\\int_{4.806\\ldots}^{5.566\\ldots}\\big(x-(-x+2\\ln45+2)\\big)\\mathrm dx+\\int_{5.566\\ldots}^{7.613\\ldots}\\big(90\\mathrm e^{-0.5x}-(-x+2\\ln45+2)\\big)\\mathrm dx$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Evaluate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$A=1.51965\\ldots\\approx1.52$",
+    "gdcTip": "Store $\\mathrm P$, $\\ln45+1$ and $2\\ln45$ in memory and evaluate both integrals without rounding."
+   },
+   {
+    "part": "(e)",
+    "title": "Symmetry in $y=x$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The graphs of $f$ and $f^{-1}$ are reflections of each other in $y=x$, and $L$ (gradient $-1$) is symmetric about $y=x$. So the total area is $2\\times1.51965\\ldots=3.04$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $5.57$; (b) $(2\\ln45,\\,2)$; (d)(i) $\\ln45+1$, (ii) $1.52$; (e) $3.04$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 5.4",
+   "SL 2.5"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ1-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ1 · Q11",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 11,
+  "section": "B",
+  "marks": 20,
+  "calculator": true,
+  "topic": 2,
+  "subtopic": "SL 2.8",
+  "archetype": "Rational Functions & Asymptotes",
+  "difficulty": "Hard",
+  "pdfFile": "2021-May-P2-TZ1.pdf",
+  "pdfPage": 14,
+  "msFile": "2021-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The function $f$ is defined by $f(x)=\\dfrac{3x+2}{4x^2-1}$, for $x\\in\\mathbb R$, $x\\ne p$, $x\\ne q$.\n\nThe graph of $y=f(x)$ has exactly one point of inflexion.\n\nThe function $g$ is defined by $g(x)=\\dfrac{4x^2-1}{3x+2}$, for $x\\in\\mathbb R$, $x\\ne-\\dfrac23$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the value of $p$ and the value of $q$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find an expression for $f'(x)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Find the $x$-coordinate of the point of inflexion."
+   },
+   {
+    "label": "(d)",
+    "marks": 5,
+    "promptLatex": "Sketch the graph of $y=f(x)$ for $-3\\le x\\le3$, showing the values of any axes intercepts, the coordinates of any local maxima and local minima, and giving the equations of any asymptotes."
+   },
+   {
+    "label": "(e)",
+    "marks": 4,
+    "promptLatex": "Find the equations of all the asymptotes on the graph of $y=g(x)$."
+   },
+   {
+    "label": "(f)",
+    "marks": 4,
+    "promptLatex": "By considering the graph of $y=g(x)-f(x)$, or otherwise, solve $f(x)<g(x)$ for $x\\in\\mathbb R$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Zeros of the denominator",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$4x^2-1=(2x-1)(2x+1)=0$, so $p=\\dfrac12$ and $q=-\\dfrac12$ (or the other way round).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Quotient rule",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$f'(x)=\\dfrac{3(4x^2-1)-8x(3x+2)}{(4x^2-1)^2}=\\dfrac{-12x^2-16x-3}{(4x^2-1)^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Inflexion",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Find the local minimum of the graph of $y=f'(x)$, or solve $f''(x)=0$: $x=-1.60$.",
+    "gdcTip": "Graph $f'$ and find its local minimum on the branch $x<-\\frac12$."
+   },
+   {
+    "part": "(d)",
+    "title": "Key features",
+    "marks": [
+     "A1",
+     "A1",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Vertical asymptotes $x=\\pm\\frac12$ and horizontal asymptote $y=0$. Intercepts at $\\left(-\\frac23,0\\right)$ and $(0,-2)$. Local minimum at $(-1.11,\\,-0.339)$ on the left branch; local maximum at $(-0.226,\\,-1.66)$ on the middle branch. The left branch rises to $+\\infty$ as $x\\to-\\frac12^-$. The middle branch tends to $-\\infty$ at both ends. The right branch comes down from $+\\infty$ as $x\\to\\frac12^+$ and approaches $0$ from above.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Vertical asymptote",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$x=-\\dfrac23$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Oblique asymptote by division",
+    "marks": [
+     "(A1)",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{4x^2-1}{3x+2}=\\dfrac43x-\\dfrac89-\\dfrac{7/9}{3x+2}$, so the oblique asymptote is $y=\\dfrac43x-\\dfrac89$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Critical values",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$g(x)-f(x)=0$ at $x=-0.568729\\ldots$ and $x=1.31872\\ldots$. The function is undefined at $x=-\\frac23$ and $x=\\pm\\frac12$.",
+    "gdcTip": "Graph $y=g(x)-f(x)$ and read off where it is positive."
+   },
+   {
+    "part": "(f)",
+    "title": "Solution set",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$-\\dfrac23<x<-0.569$ or $-0.5<x<0.5$ or $x>1.32$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $p=\\frac12,\\ q=-\\frac12$; (b) $\\frac{-12x^2-16x-3}{(4x^2-1)^2}$; (c) $-1.60$; (e) $x=-\\frac23,\\ y=\\frac43x-\\frac89$; (f) $-\\frac23<x<-0.569,\\ -0.5<x<0.5,\\ x>1.32$",
+  "msNotes": "In (f), an inequality can change sign at an asymptote as well as at a root. Check each interval.",
+  "secondarySubtopics": [
+   "SL 5.6",
+   "SL 5.7",
+   "SL 2.10"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ1-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ1 · Q12",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 12,
+  "section": "B",
+  "marks": 20,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.17",
+  "archetype": "First-Order Differential Equations & Euler's Method",
+  "difficulty": "Hard",
+  "pdfFile": "2021-May-P2-TZ1.pdf",
+  "pdfPage": 15,
+  "msFile": "2021-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The function $f$ has a derivative given by $f'(x)=\\dfrac{1}{x(k-x)}$, $x\\in\\mathbb R$, $x\\ne0$, $x\\ne k$, where $k$ is a positive constant.\n\nConsider $P$, the population of a colony of ants, which has an initial value of $1200$. The rate of change of the population can be modelled by the differential equation $\\dfrac{\\mathrm dP}{\\mathrm dt}=\\dfrac{P(k-P)}{5k}$, where $t$ is the time measured in days, $t\\ge0$, and $k$ is the upper bound for the population.\n\nAt $t=10$ the population of the colony has doubled in size from its initial value.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "The expression for $f'(x)$ can be written in the form $\\dfrac ax+\\dfrac{b}{k-x}$, where $a,b\\in\\mathbb R$. Find $a$ and $b$ in terms of $k$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Hence, find an expression for $f(x)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 8,
+    "promptLatex": "By solving the differential equation, show that $P=\\dfrac{1200k}{(k-1200)\\mathrm e^{-t/5}+1200}$."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Find the value of $k$, giving your answer correct to four significant figures."
+   },
+   {
+    "label": "(e)",
+    "marks": 3,
+    "promptLatex": "Find the value of $t$ when the rate of change of the population is at its maximum."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Partial fractions",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$1\\equiv a(k-x)+bx$. Putting $x=0$ gives $a=\\dfrac1k$, and putting $x=k$ gives $b=\\dfrac1k$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Integrate",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$f(x)=\\dfrac1k\\displaystyle\\int\\left(\\frac1x+\\frac{1}{k-x}\\right)\\mathrm dx=\\dfrac1k\\left(\\ln|x|-\\ln|k-x|\\right)+c=\\dfrac1k\\ln\\left|\\dfrac{x}{k-x}\\right|+c$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Separate variables",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle5k\\int\\frac{1}{P(k-P)}\\mathrm dP=\\int1\\,\\mathrm dt$. Using (b), $5\\big(\\ln P-\\ln(k-P)\\big)=t+c$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Use $P(0)=1200$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$c=5\\ln\\dfrac{1200}{k-1200}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Combine the logarithms",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$5\\ln\\dfrac{P(k-1200)}{1200(k-P)}=t$, so $\\dfrac{P(k-1200)}{1200(k-P)}=\\mathrm e^{t/5}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Isolate $P$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$P(k-1200)=1200k\\mathrm e^{t/5}-1200P\\mathrm e^{t/5}$, so $P\\left(k-1200+1200\\mathrm e^{t/5}\\right)=1200k\\mathrm e^{t/5}$. Dividing through by $\\mathrm e^{t/5}$ gives $P=\\dfrac{1200k}{(k-1200)\\mathrm e^{-t/5}+1200}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Use $P(10)=2400$",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$2400=\\dfrac{1200k}{(k-1200)\\mathrm e^{-2}+1200}$, which gives $k=2845.34\\ldots\\approx2845$.",
+    "gdcTip": "Use the solver, or rearrange to the linear equation $2(k-1200)\\mathrm e^{-2}+2400=k$."
+   },
+   {
+    "part": "(e)",
+    "title": "Maximum rate",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dP}{\\mathrm dt}=\\dfrac{P(k-P)}{5k}$ is a quadratic in $P$ with its maximum at $P=\\dfrac k2=1422.67\\ldots$. Solving $\\dfrac{1200k}{(k-1200)\\mathrm e^{-t/5}+1200}=\\dfrac k2$ gives $\\mathrm e^{t/5}=\\dfrac{k-1200}{1200}$, so $t=5\\ln\\dfrac{k-1200}{1200}=1.58$ days.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $a=b=\\frac1k$; (b) $\\frac1k\\ln\\left|\\frac{x}{k-x}\\right|+c$; (d) $k=2845$; (e) $t=1.58$ days",
+  "msNotes": "This is the logistic model. The growth rate is greatest when the population is half its upper bound.",
+  "secondarySubtopics": [
+   "AHL 1.11",
+   "SL 5.8"
+  ]
+ }
+]
