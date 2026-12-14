@@ -15,9 +15,9 @@ Q1 = problem(**A, qnum=1, marks=7, subtopic="SL 2.8", difficulty="Easy", pdf_pag
  final=r"(a) $x=-1$ &nbsp; (b) $x=2$, $y=\frac72$ &nbsp; (c) $\dfrac{4x+7}{2x-7}$", ms_notes=r"")
 
 Q2 = problem(**A, qnum=2, marks=6, subtopic="SL 4.7", difficulty="Easy", pdf_page=5, secondary=["SL 4.5"],
- statement=r"On a Monday at an amusement park, a sample of $40$ visitors was randomly selected as they were leaving the park. They were asked how many times that day they had been on a ride called "The Dragon". Number of times $0,1,2,3,4$ had frequencies $6,16,13,2,3$ respectively. This sample can be assumed to be representative of all visitors to the park for the following day.",
- parts=[P("(a)", 4, r"For the following day, Tuesday, estimate (i) the probability that a randomly selected visitor will ride "The Dragon"; (ii) the expected number of times a visitor will ride "The Dragon"."),
-        P("(b)", 2, r"It is known that $1000$ visitors will attend the park on Tuesday. "The Dragon" can carry a maximum of $10$ people each time it runs. Estimate the minimum number of times "The Dragon" must run to satisfy demand.")],
+ statement=r"On a Monday at an amusement park, a sample of $40$ visitors was randomly selected as they were leaving the park. They were asked how many times that day they had been on a ride called 'The Dragon'. Number of times $0,1,2,3,4$ had frequencies $6,16,13,2,3$ respectively. This sample can be assumed to be representative of all visitors to the park for the following day.",
+ parts=[P("(a)", 4, r"For the following day, Tuesday, estimate (i) the probability that a randomly selected visitor will ride 'The Dragon'; (ii) the expected number of times a visitor will ride 'The Dragon'."),
+        P("(b)", 2, r"It is known that $1000$ visitors will attend the park on Tuesday. 'The Dragon' can carry a maximum of $10$ people each time it runs. Estimate the minimum number of times 'The Dragon' must run to satisfy demand.")],
  steps=[step("(a)(i)", r"Complement of zero rides", ["(M1)","A1"], r"$\dfrac{40-6}{40}=\dfrac{34}{40}$"),
         step("(a)(ii)", r"Expected value", ["(M1)","A1"], r"$\dfrac{1(16)+2(13)+3(2)+4(3)}{40}=\dfrac{60}{40}=1.5$"),
         step("(b)", r"Scale up", ["(M1)","A1"], r"$1000\times1.5=1500$ rides, so $1500\div10=150$ runs.")],
