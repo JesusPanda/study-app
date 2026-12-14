@@ -1,6 +1,6 @@
 # IBfolio Sub-Agent & Contributor Ingestion Guide (`AGENT_GUIDE.md`)
 
-Use this guide when delegating past-paper or IB Questionbank extraction to sub-agents or friends working from the shared Google Drive archive.
+Use this guide alongside **[`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md)** (the full 4-stage PDF → JSON conversion playbook, quality gates, and lessons learned) and **[`SCHEMA.md`](SCHEMA.md)** when delegating past-paper or IB Questionbank extraction to sub-agents or friends working from the shared Google Drive archive.
 
 ## 1. Where Files Go
 

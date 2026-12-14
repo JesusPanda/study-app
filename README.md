@@ -18,39 +18,102 @@ An interactive multi-subject **IB Diploma Programme** study platform deployed on
 6. **Economics** (`economics`) — Units 1–4 SL & HL skeleton ready
 7. **Business Management** (`business-management`) — Units 1–5 SL & HL skeleton ready
 
+---
+
+## Adding Past Papers or New Subjects (Start Here for Contributors & AI Agents)
+
+> **Instructions for AI Coding Agents (Claude, Codex, Gemini, Cursor, etc.):**
+> If a user asks you to populate **Physics, Chemistry, Biology, Math AI, Math AA HL, Economics, or Business Management** (or any additional IB past papers) into IBfolio, **do NOT throw raw PDFs directly at an LLM and ask for JSON**, and **do NOT invent your own schema or syllabus codes**.
+>
+> Follow the exact 4-stage pipeline established for Math AA SL:
+> 1. Read **[`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md)** — the complete end-to-end conversion playbook, batching guidelines, verification gates, and hard-won lessons.
+> 2. Read **[`AGENT_GUIDE.md`](AGENT_GUIDE.md)** and **[`SCHEMA.md`](SCHEMA.md)** — exact folder layout, ID prefix rules, and JSON/MCQ schemas.
+> 3. Read **[`data/subjects.json`](data/subjects.json)** — the locked official syllabus subtopic codes, papers, and SL/HL splits for all 7 subjects (note: Physics, Chemistry, and Biology intentionally use **Pre-2025 numbered Topics 1–12 / 1–21 / 1–11 + Options** to match the IB Questionbank archive).
+
+### The 4-Stage Conversion Pipeline (How Math AA SL's 460 Problems Were Built)
+
+```text
+Raw Exam & Markscheme PDFs
+   │
+   ▼  STAGE 1: Audit & Lock Taxonomy ("Buckets")
+Pair clean English exam + MS PDFs (drop TZ0 language duplicates, isolate translation-only papers).
+Lock exact subtopic codes from data/subjects.json + a closed list of ~40–65 canonical archetypes.
+   │
+   ▼  STAGE 2: Deterministic Extraction & Batching (Python Scripts, NOT AI)
+Extract text page-by-page (pymupdf / pdfplumber), split via `\[Maximum marks?:\s*\d+\]`,
+assert exact question counts per paper, render/crop diagram PNGs into assets/pages/<subject-id>/,
+and slice into raw_batches/<subject-id>/ (35–55 structured Qs or 80–120 MCQs per batch).
+   │
+   ▼  STAGE 3: Batched AI Compilation (Parallel or Sequential Workers)
+Compile each raw batch into compiled_batches/<subject-id>/<batch>.json matching SCHEMA.md:
+clean KaTeX LaTeX, progressive markscheme steps[], exact subtopic + canonical archetype,
+cross-checked against both the official markscheme and rendered page PNGs.
+   │
+   ▼  STAGE 4: Merge, Normalize & 6 Mandatory Quality Gates
+Run `python build_bundle.py --subject <subject-id>` + real katex.min.js parse check +
+diagram/placeholder/live spot-checks → generates data/<subject-id>/bundle.js & data/catalog.js.
+```
+
+### Per-Subject Quick Reference
+
+| Subject (`id`) | Batch Folder | Required ID Prefix | Syllabus Numbering (`data/subjects.json`) | Subject-Specific Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| `math-aa` (HL) | `compiled_batches/math-aa/` | `math-aa-hl-...` | `SL 1.1`–`5.11` + `AHL 1.10`–`5.19` | Keep existing 460 SL IDs untouched; add Paper 3 (`"level": "HL"`). |
+| `math-ai` | `compiled_batches/math-ai/` | `math-ai-<sl\|hl>-...` | `SL 1.1`–`5.8` + `AHL 1.9`–`5.18` | GDC allowed on all papers; include `gdcTip` steps & Markdown tables. |
+| `physics` | `compiled_batches/physics/` | `phys-<sl\|hl>-...` | Pre-2025 `1.1`–`8.2` (SL), `9.1`–`12.2` (HL), `Opt A`–`D` | P1 MCQs use `questionType: "mcq"`, `options: [{label, textLatex}]`, `correctOption`. |
+| `chemistry` | `compiled_batches/chemistry/` | `chem-<sl\|hl>-...` | Pre-2025 `1.1`–`11.3` (SL), `12.1`–`21.1` (HL), `Opt A`–`D` | Same P1 MCQ format; use standard KaTeX (`\text{H}_2\text{O}`, `\rightleftharpoons`). |
+| `biology` | `compiled_batches/biology/` | `bio-<sl\|hl>-...` | Pre-2025 `1.1`–`6.6` (SL), `7.1`–`11.4` (HL), `Opt A`–`D` | Same P1 MCQ format; capture *"any N of the following"* & `OWTTE`/`Accept` in `steps[]`/`msNotes`. |
+| `economics` | `compiled_batches/economics/` | `econ-<sl\|hl>-...` | Units `1–4` (`1.1`–`4.10`, HL subtopics marked) | P1 `essay` (AO1–AO4 rubric steps), P2 `data` (stimulus in `statementLatex`), P3 `policy` (HL). |
+| `business-management` | `compiled_batches/business-management/` | `bm-<sl\|hl>-...` | Units `1–5` (`1.1`–`5.9`, HL subtopics marked) | `case-study` / `quantitative` / `extended`; financial tables in GFM Markdown; BM Toolkit archetypes. |
+
+### Non-Negotiable Quality Standards (Lessons Learned)
+1. **IDs must be globally unique and ASCII-safe** matching `^[A-Za-z0-9._-]{1,128}$` (hyphens only, **never colons `:`**, never recycle published IDs).
+2. **Never trust raw PDF text blindly** — PDF extractors silently drop `√`, exponents, minus signs, and Greek symbols; always cross-check against the official markscheme and rendered PNGs, and never leave internal notes (`TODO`, `raw PDF`, `flattened`) in student text.
+3. **Never fabricate missing markschemes** — if an official MS is unavailable, set `"msAvailable": false` and `"steps": []`.
+4. **Real KaTeX Parse Gate required** — regex `$`-balance checks miss real KaTeX errors like `T\,^\circ\text{C}` (must be `T\,{}^\circ\text{C}`). Validate every `$...$` / `$$...$$` expression with real `katex.min.js` (`throwOnError: true`) and require **0 errors**.
+5. **No bare `$` currency symbols in prose** (use `USD 5000`, `EUR 5000`, or `\$` inside math mode) and **no LaTeX `` ``...'' `` quotes** (use standard `"..."`).
+6. **Watch for IB PDF typos** (e.g., `[Maximum marks: 7]` plural) and verify exact question counts per paper before compiling.
+7. **Classify by actual content, not folder name** — Questionbank folders often mis-file questions; lock a closed canonical archetype list before running parallel batch compilers.
+8. **Crop diagrams tightly** into `assets/pages/<subject-id>/` whenever possible and verify 100% of referenced PNGs exist on disk.
+
+See [`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md) for the complete detailed guide.
+
+---
+
 ## Key Features
 
-- **Unified Landing Page & Subject Workspaces:** Browse all 7 IB subjects from `/` with live problem counts, paper breakdowns, SL/HL quick launch, and saved custom study scopes.
-- **SL Base + HL Toggle:** Enable HL mode in any subject to layer HL-only topics, HL-only papers (e.g., Paper 3), and HL problems on top of the SL base—with a distinct HL accent theme.
+- **Unified Landing Page & Subject Workspaces:** Browse all 7 IB subjects from `/` with live problem counts, paper breakdowns, bespoke subject artwork, last-course memory across devices, SL/HL quick launch, and saved custom study scopes.
+- **SL Base + HL Toggle:** Enable HL mode in any subject to layer HL-only topics, HL-only papers (e.g., Paper 3), and HL problems on top of the SL base—with each subject's complementary HL accent theme.
 - **Custom Study Scopes (`+ Create`) & Shareable Links:** Build custom test/exam focus scopes by selecting specific topics, subtopics, papers, and filters directly in the UI. Each scope encodes into a tiny shareable URL token (`#/<subject>/<level>?scope=...`) stored locally and synced via Cloudflare D1 without duplicating question data.
-- **Subject-Specific Paper & Question Characteristics:** Adapts filters, badges (GDC/No GDC, MCQ, Data Booklet, Essay, Case Study, Policy Paper), MCQ choice cards, and mock exam presets per subject.
-- **Parallel Sub-Agent Ingestion Pipeline:** Isolated `compiled_batches/<subject-id>/` and `assets/pages/<subject-id>/` folders plus `build_bundle.py` and `AGENT_GUIDE.md` so contributors and sub-agents can populate all 1,500+ past papers in parallel.
+- **Subject-Specific Paper & Question Characteristics:** Adapts filters, badges (GDC/No GDC, MCQ, Data Booklet, Essay, Case Study, Policy Paper), interactive Paper 1 MCQ choices, and mock exam presets per subject.
 
 ## Repository Structure
 
 ```text
-├── index.html              # IBfolio SPA entry point (Landing Page + Subject Workspaces)
-├── privacy.html            # Privacy policy (/privacy)
-├── subjects.js             # Canonical 7-subject registry (synced from data/subjects.json)
-├── scopes.js               # Compact custom study scope link codec & matcher
-├── app.js                  # Routing, Landing Page, Subject Workspace, Custom Scopes, Mock Builder
-├── sync.js                 # Optional Google Sign-In & Cloudflare D1 progress + scope link sync
-├── styles.css              # Light/dark + SL/HL theme tokens, responsive & print styles
-├── _worker.js              # Bundled Cloudflare Pages Worker (built from server/)
-├── _routes.json            # Routes /api/* to _worker.js; serves static assets directly
-├── _headers                # X-Robots-Tag: noindex, nofollow
+├── index.html                      # IBfolio SPA entry point (Landing Page + Subject Workspaces)
+├── privacy.html                    # Privacy policy (/privacy)
+├── subjects.js                     # Canonical 7-subject registry (synced from data/subjects.json)
+├── scopes.js                       # Compact custom study scope link codec & matcher
+├── app.js                          # Routing, Landing Page, Subject Workspace, Custom Scopes, Mock Builder
+├── sync.js                         # Optional Google Sign-In & Cloudflare D1 progress + scope link sync
+├── styles.css                      # Light/dark + per-subject SL/HL theme tokens, responsive & print styles
+├── _worker.js                      # Bundled Cloudflare Pages Worker (built from server/)
+├── _routes.json                    # Routes /api/* to _worker.js; serves static assets directly
+├── _headers                        # X-Robots-Tag: noindex, nofollow
 ├── data/
-│   ├── subjects.json       # Single source of truth for all 7 IB subjects
-│   ├── catalog.js/.json    # Lightweight landing-page problem counts
-│   ├── <subject-id>/       # Per-subject lazy-loaded bundle.js & all_problems.json
-│   └── bundle.js/.json     # Backwards-compatible Math AA bundle
-├── compiled_batches/       # Per-subject validated JSON batches (plus legacy Math AA SL batches)
-├── assets/pages/           # Rendered official IB diagram PNGs (per-subject subfolders + legacy)
-├── build_bundle.py         # Multi-subject compiler & validator
-├── SCHEMA.md               # Multi-subject Problem JSON schema & deployment contract
-├── AGENT_GUIDE.md          # Step-by-step guide for sub-agents & friends ingesting past papers
-├── server/                 # Cloudflare Worker source (worker.mjs), D1 schema & tests
-└── tests/                  # Client-side progress storage & upgrade tests
+│   ├── subjects.json               # Single source of truth for all 7 IB subjects
+│   ├── catalog.js/.json            # Lightweight landing-page problem counts
+│   ├── <subject-id>/               # Per-subject lazy-loaded bundle.js & all_problems.json
+│   └── bundle.js/.json             # Backwards-compatible Math AA bundle
+├── compiled_batches/               # Per-subject validated JSON batches (plus legacy Math AA SL batches)
+├── raw_batches/                    # Intermediate PDF extraction batches & diagram job manifests
+├── assets/pages/                   # Rendered official IB diagram PNGs (per-subject subfolders + legacy)
+├── build_bundle.py                 # Multi-subject compiler & validator
+├── IB_STUDY_PLATFORM_PLAYBOOK.md   # Full 4-stage PDF → IBfolio conversion playbook & lessons learned
+├── AGENT_GUIDE.md                  # Quick-start contributor & sub-agent ingestion guide
+├── SCHEMA.md                       # Multi-subject Problem JSON schema & deployment contract
+├── server/                         # Cloudflare Worker source (worker.mjs), D1 schema & tests
+└── tests/                          # Client-side progress storage & upgrade tests
 ```
 
 ## Local Commands (Run Manually)
