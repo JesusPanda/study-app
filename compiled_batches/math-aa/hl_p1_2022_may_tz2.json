@@ -1,0 +1,1173 @@
+[
+ {
+  "id": "math-aa-hl-2022-May-P1-TZ2-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P1 TZ2 · Q1",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 1,
+  "section": "A",
+  "marks": 5,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "SL 1.2",
+  "archetype": "Arithmetic Sequences & Series",
+  "difficulty": "Easy",
+  "pdfFile": "2022-May-P1-TZ2.pdf",
+  "pdfPage": 3,
+  "msFile": "2022-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The $n^{\\text{th}}$ term of an arithmetic sequence is given by $u_n=15-3n$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "State the value of the first term, $u_1$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Given that the $n^{\\text{th}}$ term of this sequence is $-33$, find the value of $n$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Find the common difference, $d$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Substitute $n=1$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$u_1=12$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$15-3n=-33\\Rightarrow n=16$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Difference of consecutive terms",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$u_2-u_1=9-12\\Rightarrow d=-3$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $12$ &nbsp; (b) $16$ &nbsp; (c) $-3$",
+  "msNotes": ""
+ },
+ {
+  "id": "math-aa-hl-2022-May-P1-TZ2-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P1 TZ2 · Q2",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 2,
+  "section": "A",
+  "marks": 6,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "SL 1.6",
+  "archetype": "Simple Deductive Proof",
+  "difficulty": "Easy",
+  "pdfFile": "2022-May-P1-TZ2.pdf",
+  "pdfPage": 4,
+  "msFile": "2022-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider any three consecutive integers, $n-1$, $n$ and $n+1$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Prove that the sum of these three integers is always divisible by $3$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Prove that the sum of the squares of these three integers is never divisible by $3$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Add",
+    "marks": [
+     "(A1)",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$(n-1)+n+(n+1)=3n$, which is always divisible by $3$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Expand the squares",
+    "marks": [
+     "A1",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$(n-1)^2+n^2+(n+1)^2=n^2-2n+1+n^2+n^2+2n+1=3n^2+2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Conclude",
+    "marks": [
+     "R1",
+     "AG"
+    ],
+    "contentLatex": "$3n^2$ is divisible by $3$ but $2$ is not, so $3n^2+2$ is never divisible by $3$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $3n$ &nbsp; (b) $3n^2+2$",
+  "msNotes": "Do not accept $n^2-1$ or $n^2+1$ as expansions."
+ },
+ {
+  "id": "math-aa-hl-2022-May-P1-TZ2-Q3",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P1 TZ2 · Q3",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 3,
+  "section": "A",
+  "marks": 8,
+  "calculator": false,
+  "topic": 2,
+  "subtopic": "SL 2.8",
+  "archetype": "Rational Functions & Asymptotes",
+  "difficulty": "Medium",
+  "pdfFile": "2022-May-P1-TZ2.pdf",
+  "pdfPage": 5,
+  "msFile": "2022-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A function $f$ is defined by $f(x)=\\dfrac{2x-1}{x+1}$, where $x\\in\\mathbb{R}$, $x\\ne-1$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "The graph of $y=f(x)$ has a vertical asymptote and a horizontal asymptote. Write down the equation of (i) the vertical asymptote; (ii) the horizontal asymptote."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Sketch the graph of $y=f(x)$, clearly indicating the asymptotes and the position of any points of intersection with the axes."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Hence, solve the inequality $0<\\dfrac{2x-1}{x+1}<2$."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "Solve the inequality $0<\\dfrac{2|x|-1}{|x|+1}<2$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Asymptotes",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "(i) $x=-1$ &nbsp; (ii) $y=2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Two branches in opposite quadrants formed by the asymptotes $x=-1$ and $y=2$; intercepts at $x=\\frac12$ and $y=-1$. The right branch rises from $-\\infty$ near $x=-1$ through $(0,-1)$ and $\\left(\\frac12,0\\right)$ towards $y=2$; the left branch lies above $y=2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Read from the graph",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The curve lies between $0$ and $2$ exactly when $x>\\frac12$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Replace $x$ by $|x|$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "From (c), $|x|>\\frac12$, so $x<-\\frac12$ or $x>\\frac12$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $x=-1$, $y=2$ &nbsp; (c) $x>\\frac12$ &nbsp; (d) $x<-\\frac12$ or $x>\\frac12$",
+  "msNotes": "In (b), A1 for shape with asymptotic behaviour and A1A1 for the intercepts $x=\\frac12$ and $y=-1$.",
+  "secondarySubtopics": [
+   "AHL 2.16"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P1-TZ2-Q4",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P1 TZ2 · Q4",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 4,
+  "section": "A",
+  "marks": 5,
+  "calculator": false,
+  "topic": 3,
+  "subtopic": "SL 3.8",
+  "archetype": "Solving Trigonometric Equations",
+  "difficulty": "Medium",
+  "pdfFile": "2022-May-P1-TZ2.pdf",
+  "pdfPage": 7,
+  "msFile": "2022-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Find the least positive value of $x$ for which $\\cos\\left(\\dfrac x2+\\dfrac\\pi3\\right)=\\dfrac1{\\sqrt2}$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Reference angle",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$\\cos\\frac\\pi4=\\frac1{\\sqrt2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Consider the possible angles",
+    "marks": [
+     "(M1)",
+     "(R1)"
+    ],
+    "contentLatex": "$\\frac x2+\\frac\\pi3=\\frac\\pi4$ gives $x<0$, so it is rejected; the next solution is $\\frac x2+\\frac\\pi3=2\\pi-\\frac\\pi4=\\frac{7\\pi}4$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Solve",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac x2=\\dfrac{7\\pi}4-\\dfrac\\pi3=\\dfrac{17\\pi}{12}\\Rightarrow x=\\dfrac{17\\pi}6$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$x=\\dfrac{17\\pi}6$",
+  "msNotes": "The answer must be in radians."
+ },
+ {
+  "id": "math-aa-hl-2022-May-P1-TZ2-Q5",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P1 TZ2 · Q5",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 5,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "SL 1.9",
+  "archetype": "Binomial Theorem",
+  "difficulty": "Medium",
+  "pdfFile": "2022-May-P1-TZ2.pdf",
+  "pdfPage": 8,
+  "msFile": "2022-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the binomial expansion $(x+1)^7=x^7+ax^6+bx^5+35x^4+\\dots+1$ where $x\\ne0$ and $a,b\\in\\mathbb{Z}^+$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $b=21$."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "The third term in the expansion is the mean of the second term and the fourth term in the expansion. Find the possible values of $x$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Binomial coefficient",
+    "marks": [
+     "(M1)",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$b=\\binom72=\\dfrac{7\\cdot6}{2}=21$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Set up the mean",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$a=\\binom71=7$, so $21x^5=\\dfrac{7x^6+35x^4}2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Form a quadratic ($x\\ne0$)",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$7x^2-42x+35=0\\Rightarrow x^2-6x+5=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$(x-1)(x-5)=0\\Rightarrow x=1,\\ x=5$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $x=1$ or $x=5$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 2.7"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P1-TZ2-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P1 TZ2 · Q6",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 6,
+  "section": "A",
+  "marks": 8,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "SL 5.7",
+  "archetype": "Second Derivative & Curve Behaviour",
+  "difficulty": "Medium",
+  "pdfFile": "2022-May-P1-TZ2.pdf",
+  "pdfPage": 9,
+  "msFile": "2022-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2022-May-P1-TZ2_p9.png"
+  ],
+  "statementLatex": "A function $f$ is defined by $f(x)=x\\sqrt{1-x^2}$ where $-1\\le x\\le1$. The graph of $y=f(x)$ is shown.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $f$ is an odd function."
+   },
+   {
+    "label": "(b)",
+    "marks": 6,
+    "promptLatex": "The range of $f$ is $a\\le y\\le b$, where $a,b\\in\\mathbb{R}$. Find the value of $a$ and the value of $b$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Replace $x$ with $-x$",
+    "marks": [
+     "M1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$f(-x)=-x\\sqrt{1-(-x)^2}=-x\\sqrt{1-x^2}=-f(x)$, so $f$ is odd.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Product and chain rule",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f'(x)=\\sqrt{1-x^2}-\\dfrac{x^2}{\\sqrt{1-x^2}}=\\dfrac{1-2x^2}{\\sqrt{1-x^2}}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Stationary points",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f'(x)=0\\Rightarrow x=\\pm\\dfrac1{\\sqrt2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Evaluate",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$f\\left(\\frac1{\\sqrt2}\\right)=\\frac1{\\sqrt2}\\cdot\\frac1{\\sqrt2}=\\frac12$, and by symmetry $f\\left(-\\frac1{\\sqrt2}\\right)=-\\frac12$, so $a=-\\frac12$, $b=\\frac12$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $a=-\\frac12$, $b=\\frac12$",
+  "msNotes": "In (a), a graphical argument (invariance under rotation by $180^\\circ$ about O) is also accepted.",
+  "secondarySubtopics": [
+   "AHL 2.14",
+   "SL 5.6"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P1-TZ2-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P1 TZ2 · Q7",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 7,
+  "section": "A",
+  "marks": 6,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "AHL 5.16",
+  "archetype": "Volumes of Revolution",
+  "difficulty": "Medium",
+  "pdfFile": "2022-May-P1-TZ2.pdf",
+  "pdfPage": 10,
+  "msFile": "2022-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "By using the substitution $u=\\sec x$ or otherwise, find an expression for $\\displaystyle\\int_0^{\\frac\\pi3}\\sec^nx\\tan x\\,dx$ in terms of $n$, where $n$ is a non-zero real number.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Substitute",
+    "marks": [
+     "(A1)",
+     "M1"
+    ],
+    "contentLatex": "$u=\\sec x\\Rightarrow du=\\sec x\\tan x\\,dx$; limits $u=1$ to $u=2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Rewrite",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_1^2u^{n-1}\\,du$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Integrate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\left[\\dfrac{u^n}n\\right]_1^2$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Evaluate",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$$\\frac{2^n-1}n$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$\\dfrac{2^n-1}n$",
+  "msNotes": "Integration by inspection using $\\sec^{n-1}x\\cdot\\sec x\\tan x$ is also valid.",
+  "secondarySubtopics": [
+   "SL 5.5"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P1-TZ2-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P1 TZ2 · Q8",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 8,
+  "section": "A",
+  "marks": 6,
+  "calculator": false,
+  "topic": 4,
+  "subtopic": "AHL 4.14",
+  "archetype": "Continuous Random Variables (PDF, Mean & Variance)",
+  "difficulty": "Hard",
+  "pdfFile": "2022-May-P1-TZ2.pdf",
+  "pdfPage": 11,
+  "msFile": "2022-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2022-May-P1-TZ2_p11.png"
+  ],
+  "statementLatex": "A continuous random variable $X$ has the probability density function $$f(x)=\\begin{cases}\\dfrac2{(b-a)(c-a)}(x-a), & a\\le x\\le c\\\\[2mm]\\dfrac2{(b-a)(b-c)}(b-x), & c<x\\le b\\\\[2mm]0, & \\text{otherwise}\\end{cases}$$ The diagram shows the graph of $y=f(x)$ for $a\\le x\\le b$. Given that $c\\ge\\dfrac{a+b}2$, find an expression for the median of $X$ in terms of $a$, $b$ and $c$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "The median $m$ lies on the left part",
+    "marks": [
+     "M1",
+     "(A1)"
+    ],
+    "contentLatex": "Since $c\\ge\\frac{a+b}2$, the area to the left of $c$ is at least $\\frac12$. The triangle from $a$ to $m$ has base $m-a$ and height $\\dfrac{2(m-a)}{(b-a)(c-a)}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Area",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac12(m-a)\\cdot\\dfrac{2(m-a)}{(b-a)(c-a)}=\\dfrac{(m-a)^2}{(b-a)(c-a)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Set equal to $\\frac12$",
+    "marks": [
+     "M1",
+     "(A1)"
+    ],
+    "contentLatex": "$(m-a)^2=\\dfrac{(b-a)(c-a)}2\\Rightarrow m=a\\pm\\sqrt{\\dfrac{(b-a)(c-a)}2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Reject the negative root since $m>a$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$$m=a+\\sqrt{\\frac{(b-a)(c-a)}2}$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$m=a+\\sqrt{\\dfrac{(b-a)(c-a)}2}$",
+  "msNotes": "Integrating $\\int_a^m\\frac{2}{(b-a)(c-a)}(x-a)\\,dx=\\frac12$ is equivalent."
+ },
+ {
+  "id": "math-aa-hl-2022-May-P1-TZ2-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P1 TZ2 · Q9",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 9,
+  "section": "A",
+  "marks": 5,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "SL 1.6",
+  "archetype": "Simple Deductive Proof",
+  "difficulty": "Hard",
+  "pdfFile": "2022-May-P1-TZ2.pdf",
+  "pdfPage": 12,
+  "msFile": "2022-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Prove by contradiction that the equation $2x^3+6x+1=0$ has no integer roots.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Assume the opposite",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Assume there exists some $\\beta\\in\\mathbb{Z}$ such that $2\\beta^3+6\\beta+1=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Rearrange",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$2\\beta^3+6\\beta=-1$, i.e. $2(\\beta^3+3\\beta)=-1$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Parity argument",
+    "marks": [
+     "R1",
+     "R1",
+     "AG"
+    ],
+    "contentLatex": "If $\\beta\\in\\mathbb{Z}$, the left side $2(\\beta^3+3\\beta)$ is even, but $-1$ is odd: a contradiction. So the equation has no integer roots.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "Proof by contradiction.",
+  "msNotes": "Method 2: $f'(x)=6x^2+6>0$ so $f$ is strictly increasing, with $f(-1)=-7<0<1=f(0)$; the only real root lies strictly between $-1$ and $0$, so it is not an integer.",
+  "secondarySubtopics": [
+   "AHL 1.15"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P1-TZ2-Q10",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P1 TZ2 · Q10",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 10,
+  "section": "B",
+  "marks": 16,
+  "calculator": false,
+  "topic": 4,
+  "subtopic": "SL 4.7",
+  "archetype": "Discrete Random Variables",
+  "difficulty": "Medium",
+  "pdfFile": "2022-May-P1-TZ2.pdf",
+  "pdfPage": 13,
+  "msFile": "2022-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A biased four-sided die with faces labelled $1,2,3$ and $4$ is rolled. Let $X$ be the result, with $\\mathrm P(X=1)=p$, $\\mathrm P(X=2)=0.3$, $\\mathrm P(X=3)=q$, $\\mathrm P(X=4)=0.1$, where $p$ and $q$ are constants. It is known that $\\mathrm E(X)=2$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 5,
+    "promptLatex": "Show that $p=0.4$ and $q=0.2$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find $\\mathrm P(X>2)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 5,
+    "promptLatex": "Nicky plays a game with this die. She is allowed a maximum of five rolls; her score is the sum of the results, and she wins if her score is at least ten. After three rolls, Nicky has a score of four. Assuming that rolls are independent, find the probability that Nicky wins the game."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "David has two pairs of unbiased four-sided dice. Both yellow dice have faces labelled $1,2,3,4$; let $S$ be their sum, with $\\mathrm P(S=s)=\\frac1{16},\\frac2{16},\\frac3{16},\\frac4{16},\\frac3{16},\\frac2{16},\\frac1{16}$ for $s=2,3,\\dots,8$. The first red die has faces $1,2,2,3$. The second red die has faces $1,a,a,b$, where $a<b$ and $a,b\\in\\mathbb{Z}^+$. The sum of the red pair has the same distribution as $S$. Determine the value of $b$."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "Find the value of $a$, providing evidence for your answer."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Probabilities sum to $1$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$p+0.3+q+0.1=1\\Rightarrow p+q=0.6$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Use $\\mathrm E(X)=2$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$p+0.6+3q+0.4=2\\Rightarrow p+3q=1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Solve",
+    "marks": [
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "Subtracting: $2q=0.4\\Rightarrow q=0.2$, $p=0.4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Add the probabilities",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(X>2)=0.2+0.1=0.3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Nicky needs at least $6$ from two rolls",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "Let $T$ be the total of the last two rolls; she needs $T=6,7$ or $8$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Each case",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(T=6)=2(0.3)(0.1)+(0.2)^2=0.1$; $\\mathrm P(T=7)=2(0.2)(0.1)=0.04$; $\\mathrm P(T=8)=(0.1)^2=0.01$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Total",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(\\text{win})=0.15$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Maximum sum is $8$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$3+b=8\\Rightarrow b=5$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Match a probability",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(S=6)=\\frac3{16}$. Sums of $6$ come from $(1,5)$ (probability $\\frac1{16}$) and from $(3,a)$ twice (probability $\\frac2{16}$), so $a+3=6\\Rightarrow a=3$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $0.3$ &nbsp; (c) $0.15$ &nbsp; (d) $b=5$ &nbsp; (e) $a=3$",
+  "msNotes": "In (e), other valid evidence includes $\\mathrm P(S=5)=\\frac4{16}$ requiring $a+2=5$, or exhausting $a=2$ and $a=4$.",
+  "secondarySubtopics": [
+   "SL 4.6",
+   "SL 4.5"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P1-TZ2-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P1 TZ2 · Q11",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 11,
+  "section": "B",
+  "marks": 20,
+  "calculator": false,
+  "topic": 2,
+  "subtopic": "SL 2.10",
+  "archetype": "Solving Equations Graphically & Analytically",
+  "difficulty": "Hard",
+  "pdfFile": "2022-May-P1-TZ2.pdf",
+  "pdfPage": 14,
+  "msFile": "2022-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A function $f$ is defined by $f(x)=\\dfrac1{x^2-2x-3}$, where $x\\in\\mathbb{R}$, $x\\ne-1$, $x\\ne3$. A function $g$ is defined by $g(x)=\\dfrac1{x^2-2x-3}$, where $x\\in\\mathbb{R}$, $x>3$. A function $h$ is defined by $h(x)=\\arctan\\dfrac x2$, where $x\\in\\mathbb{R}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 6,
+    "promptLatex": "Sketch the curve $y=f(x)$, clearly indicating any asymptotes with their equations. State the coordinates of any local maximum or minimum points and any points of intersection with the coordinate axes."
+   },
+   {
+    "label": "(b)",
+    "marks": 7,
+    "promptLatex": "The inverse of $g$ is $g^{-1}$. (i) Show that $g^{-1}(x)=1+\\dfrac{\\sqrt{4x^2+x}}x$. (ii) State the domain of $g^{-1}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 7,
+    "promptLatex": "Given that $(h\\circ g)(a)=\\dfrac\\pi4$, find the value of $a$. Give your answer in the form $p+\\dfrac q2\\sqrt r$, where $p,q,r\\in\\mathbb{Z}^+$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Intercept and asymptotes",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$y$-intercept $\\left(0,-\\frac13\\right)$; vertical asymptotes $x=-1$ and $x=3$; horizontal asymptote $y=0$. There are no $x$-intercepts.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Turning point",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$f'(x)=-\\dfrac{2x-2}{(x^2-2x-3)^2}=0\\Rightarrow x=1$: local maximum $\\left(1,-\\frac14\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Sketch",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "Three branches: for $x<-1$ and $x>3$ the curve is positive and tends to $0$ at $\\pm\\infty$; between the asymptotes it is negative, with a local maximum at $\\left(1,-\\frac14\\right)$ and tending to $-\\infty$ at $x=-1$ and $x=3$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Swap variables",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$x=\\dfrac1{y^2-2y-3}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Complete the square",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$y^2-2y-3=(y-1)^2-4$, so $(y-1)^2=4+\\dfrac1x=\\dfrac{4x+1}x$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Choose the root",
+    "marks": [
+     "A1",
+     "R1",
+     "AG"
+    ],
+    "contentLatex": "$y-1=\\pm\\sqrt{\\dfrac{4x+1}x}=\\pm\\dfrac{\\sqrt{4x^2+x}}x$; since $y>3$, take the positive root: $g^{-1}(x)=1+\\dfrac{\\sqrt{4x^2+x}}x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Domain",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The range of $g$ is $y>0$, so the domain of $g^{-1}$ is $x>0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Compose",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$(h\\circ g)(a)=\\arctan\\left(\\dfrac{g(a)}2\\right)=\\dfrac\\pi4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Solve for $g(a)$",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$\\dfrac{g(a)}2=1\\Rightarrow g(a)=2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Use the inverse",
+    "marks": [
+     "A1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$a=g^{-1}(2)=1+\\dfrac{\\sqrt{16+2}}2=1+\\dfrac{\\sqrt{18}}2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Simplify",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$$a=1+\\frac32\\sqrt2$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) max $\\left(1,-\\frac14\\right)$, intercept $\\left(0,-\\frac13\\right)$ &nbsp; (b)(ii) $x>0$ &nbsp; (c) $a=1+\\frac32\\sqrt2$",
+  "msNotes": "In (c), solving $2a^2-4a-7=0$ and rejecting the root below $3$ is equivalent. Accept $p=1$, $q=1$, $r=18$.",
+  "secondarySubtopics": [
+   "SL 2.5",
+   "SL 2.8",
+   "AHL 3.9"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2022-May-P1-TZ2-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2022 May P1 TZ2 · Q12",
+  "sourceType": "past-paper",
+  "year": 2022,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 12,
+  "section": "B",
+  "marks": 18,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.13",
+  "archetype": "Polar & Euler Forms of Complex Numbers",
+  "difficulty": "Hard",
+  "pdfFile": "2022-May-P1-TZ2.pdf",
+  "pdfPage": 15,
+  "msFile": "2022-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2022-May-P1-TZ2_p15.png"
+  ],
+  "statementLatex": "In the Argand diagram, the points $\\mathrm Z_1$, O and $\\mathrm Z_2$ are the vertices of triangle $\\mathrm Z_1\\mathrm O\\mathrm Z_2$ described anticlockwise. $\\mathrm Z_1$ represents $z_1=r_1e^{i\\alpha}$, $r_1>0$, and $\\mathrm Z_2$ represents $z_2=r_2e^{i\\theta}$, $r_2>0$. Angles $\\alpha,\\theta$ are measured anticlockwise from the positive real axis such that $0\\le\\alpha,\\theta<2\\pi$ and $0<\\alpha-\\theta<\\pi$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $z_1z_2^*=r_1r_2e^{i(\\alpha-\\theta)}$ where $z_2^*$ is the complex conjugate of $z_2$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Given that $\\mathrm{Re}(z_1z_2^*)=0$, show that $\\mathrm Z_1\\mathrm O\\mathrm Z_2$ is a right-angled triangle."
+   },
+   {
+    "label": "(c)",
+    "marks": 6,
+    "promptLatex": "In parts (c), (d) and (e), consider the case where $\\mathrm Z_1\\mathrm O\\mathrm Z_2$ is an equilateral triangle. (i) Express $z_1$ in terms of $z_2$. (ii) Hence show that $z_1^2+z_2^2=z_1z_2$."
+   },
+   {
+    "label": "(d)",
+    "marks": 5,
+    "promptLatex": "Let $z_1$ and $z_2$ be the distinct roots of the equation $z^2+az+b=0$ where $z\\in\\mathbb{C}$ and $a,b\\in\\mathbb{R}$. Use the result from part (c)(ii) to show that $a^2-3b=0$."
+   },
+   {
+    "label": "(e)",
+    "marks": 3,
+    "promptLatex": "Consider the equation $z^2+az+12=0$, where $z\\in\\mathbb{C}$ and $a\\in\\mathbb{R}$. Given that $0<\\alpha-\\theta<\\pi$, deduce that only one equilateral triangle $\\mathrm Z_1\\mathrm O\\mathrm Z_2$ can be formed from the point O and the roots of this equation."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Conjugate",
+    "marks": [
+     "(A1)",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$z_2^*=r_2e^{-i\\theta}$, so $z_1z_2^*=r_1e^{i\\alpha}r_2e^{-i\\theta}=r_1r_2e^{i(\\alpha-\\theta)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Real part zero",
+    "marks": [
+     "A1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$r_1r_2\\cos(\\alpha-\\theta)=0\\Rightarrow\\alpha-\\theta=\\frac\\pi2$ (as $0<\\alpha-\\theta<\\pi$), so the angle at O is a right angle.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Equal moduli, angle $\\frac\\pi3$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$r_1=r_2$ and $\\alpha-\\theta=\\frac\\pi3$, so $\\dfrac{z_1}{z_2}=e^{i\\frac\\pi3}$, i.e. $z_1=z_2e^{i\\frac\\pi3}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Substitute",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$z_1^2+z_2^2=z_2^2e^{i\\frac{2\\pi}3}+z_2^2=z_2^2\\left(e^{i\\frac{2\\pi}3}+1\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Simplify",
+    "marks": [
+     "A1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$e^{i\\frac{2\\pi}3}+1=-\\frac12+\\frac{\\sqrt3}2i+1=\\frac12+\\frac{\\sqrt3}2i=e^{i\\frac\\pi3}$, so $z_1^2+z_2^2=z_2\\cdot z_2e^{i\\frac\\pi3}=z_1z_2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Sum and product of roots",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$z_1+z_2=-a$ and $z_1z_2=b$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Square the sum",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$a^2=(z_1+z_2)^2=z_1^2+z_2^2+2z_1z_2=z_1z_2+2z_1z_2=3z_1z_2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Substitute $b$",
+    "marks": [
+     "M1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$a^2=3b\\Rightarrow a^2-3b=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Find $a$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$a^2=36\\Rightarrow a=\\pm6$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Reject $a=-6$",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$z^2-6z+12=0$ gives $z=3\\pm\\sqrt3i$; labelling either way gives $\\alpha-\\theta=\\pm\\frac{5\\pi}3$, which does not satisfy $0<\\alpha-\\theta<\\pi$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Accept $a=6$",
+    "marks": [
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$z^2+6z+12=0$ gives $z_1=-3-\\sqrt3i$, $z_2=-3+\\sqrt3i$ with $\\alpha-\\theta=\\frac{7\\pi}6-\\frac{5\\pi}6=\\frac\\pi3$. So only one equilateral triangle can be formed.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(c)(i) $z_1=z_2e^{i\\frac\\pi3}$ &nbsp; (e) only $a=6$ works",
+  "msNotes": "Working may be in modulus-argument or Cartesian form.",
+  "secondarySubtopics": [
+   "AHL 1.12",
+   "SL 2.7"
+  ]
+ }
+]
