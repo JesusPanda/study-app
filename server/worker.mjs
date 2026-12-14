@@ -17,15 +17,20 @@ function reply(data,status=200,cookies=[]) {
   return Response.json({...data,now:Date.now()},{status,headers});
 }
 const fail = status => reply({ok:false},status);
-const validKey = key => typeof key === 'string' && /^(theme|(saved|done)\.[A-Za-z0-9._-]{1,128})$/.test(key);
+const validFlagKey = key => typeof key === 'string' && /^(theme|(saved|done)\.[A-Za-z0-9._-]{1,128})$/.test(key);
+const validScopeKey = key => typeof key === 'string' && /^scope\.[A-Za-z0-9._-]{1,64}$/.test(key);
 function validEdit(edit) {
-  return edit && validKey(edit.key) && typeof edit.value==='boolean' &&
+  if (!edit || typeof edit.key !== 'string') return false;
+  const validVal = validScopeKey(edit.key)
+    ? (edit.value === false || (typeof edit.value === 'string' && edit.value.length > 0 && edit.value.length <= 512))
+    : (validFlagKey(edit.key) && typeof edit.value === 'boolean');
+  return validVal &&
     Number.isSafeInteger(edit.time) && edit.time>=0 && edit.time<=Date.now()+60000 &&
     typeof edit.id==='string' && /^[a-f0-9-]{36}$/.test(edit.id);
 }
 
 // Compare individual edits and retry concurrent updates without replacing other devices' changes.
-// A zero timestamp seeds guest marks only when the account has never touched that key.
+// A zero timestamp seeds guest marks/scopes only when the account has never touched that key.
 async function sync(db,session,edits,knownRevision) {
   for (let attempt=0;attempt<5;attempt++) {
     const row = await db.prepare('SELECT revision, marks FROM progress WHERE account=?').bind(session.account).first();
@@ -44,7 +49,7 @@ async function sync(db,session,edits,knownRevision) {
       dirty = true;
     }
     if (!dirty) return reply({...info,marks});
-    if (Object.keys(marks).length>6000) return fail(413);
+    if (Object.keys(marks).length>25000) return fail(413);
     const updated = await db.prepare('UPDATE progress SET revision=revision+1,marks=? WHERE account=? AND revision=?')
       .bind(JSON.stringify(marks),session.account,row.revision).run();
     if (updated.meta.changes) return reply({...info,revision:row.revision+1,marks});
@@ -58,11 +63,11 @@ async function api(request,env,keys) {
   if (request.method!=='POST' || request.headers.get('Origin')!==url.origin ||
       request.headers.get('Content-Type')?.split(';')[0]!=='application/json') return fail(403);
   if (!env.DB || !env.GOOGLE_CLIENT_ID) return fail(503);
-  if (Number(request.headers.get('Content-Length'))>128000) return fail(413);
+  if (Number(request.headers.get('Content-Length'))>256000) return fail(413);
   let body;
   try {
     const raw = await request.text();
-    if (raw.length>128000) return fail(413);
+    if (raw.length>256000) return fail(413);
     body = JSON.parse(raw);
     if (!body || typeof body!=='object') return fail(400);
   } catch { return fail(400); }

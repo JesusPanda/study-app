@@ -21,7 +21,7 @@ async function totals(p,saved,done) {
 async function tab(context) {
   const page = await context.newPage();
   page.on('pageerror',e=>errors.push(String(e)));
-  await page.goto(url);
+  await page.goto(url + '#/math-aa/sl');
   await page.waitForSelector('article');
   return page;
 }
@@ -32,8 +32,8 @@ async function profile(browser) {
     const req = new URL(route.request().url());
     if(req.origin !== new URL(url).origin || req.pathname.endsWith('.png')) return route.abort();
     if(req.pathname.startsWith('/api/')) return route.fulfill({json:{account:null,now:Date.now()}});
-    if(req.pathname === '/data/bundle.js') return route.fulfill({contentType:'text/javascript',
-      body:'window.IB_MATH_PLATFORM_DATA='+JSON.stringify({...bank,problems})+';'});
+    if(req.pathname === '/data/bundle.js' || req.pathname === '/data/math-aa/bundle.js') return route.fulfill({contentType:'text/javascript',
+      body:'window.IBFOLIO_BUNDLES=window.IBFOLIO_BUNDLES||{};window.IBFOLIO_BUNDLES["math-aa"]=window.IB_MATH_PLATFORM_DATA='+JSON.stringify({...bank,problems})+';'});
     const name = req.pathname === '/' ? 'index.html' : req.pathname.slice(1);
     return route.fulfill({path:name==='app.js' && previous ? previous : file(name)});
   });

@@ -57,6 +57,16 @@ const state=await (await write([edit('saved.a',true,1),edit('saved.a',true,0)]))
 assert.equal(state.marks['saved.a'].value,false);
 assert.ok(state.marks['done.a'].value);
 assert.equal(state.marks.theme,undefined);
+// Verify compact custom study scope token sync, deletion tombstone, and size validation
+const scopeToken='s1.eyJ2IjoxLCJzIjoibWF0aC1hYSIsImwiOiJzbCIsIm4iOiJUZXN0In0';
+assert.equal((await write([edit('scope.sc_1',scopeToken)])).status,200);
+assert.equal((await write([edit('scope.sc_bad','x'.repeat(513))])).status,400);
+assert.equal((await write([edit('scope.sc_bool',true)])).status,400);
+const scopeState=await (await write([edit('scope.sc_2',scopeToken)])).json();
+assert.equal(scopeState.marks['scope.sc_1'].value,scopeToken);
+assert.equal(scopeState.marks['scope.sc_2'].value,scopeToken);
+const scopeDeleted=await (await write([edit('scope.sc_1',false,Date.now()+200)])).json();
+assert.equal(scopeDeleted.marks['scope.sc_1'].value,false);
 assert.deepEqual((await (await request('session',{},cookie(b))).json()).marks,{});
 await request('logout',{account},cookie(a));
 assert.equal((await write([])).status,401);
@@ -97,7 +107,8 @@ async function device(useClock=false) {
     }
     return route.fulfill({status:res.status,json:await res.json()});
   });
-  await page.goto(origin);
+  await page.goto(origin + '#/math-aa/sl');
+  await page.waitForSelector('article');
   return state;
 }
 async function totals(p,s,d) {

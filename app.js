@@ -81,6 +81,14 @@
   const sum = list => list.reduce((s,p) => s + p.marks, 0);
   const count = (n, noun = 'question') => `${n} ${noun}${n === 1 ? '' : 's'}`;
   const paths = {
+    plus:'M12 5v14M5 12h14', copy:'M8 8h13v13H8zM4 16H3V3h13v1',
+    edit:'M4 16 17 3l4 4L8 20l-5 1zM14 6l4 4', trash:'M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7',
+    sigma:'M19 7V4H5l8 8-8 8h14v-3', chart:'M3 3v18h18M6 16l5-7 4 3 6-8M17 4h4v4',
+    atom:'M13 12a1 1 0 1 1-2 0 1 1 0 1 1 2 0M3 3C10-3 27 16 21 21S-3 9 3 3M3 21C-3 15 15-3 21 3S9 27 3 21',
+    flask:'M8 3h8M10 3v6L3 19q-1 2 2 2h14q3 0 2-2L14 9V3M7 14q2-2 5 0t5 0',
+    dna:'M2 14c9 0 8 8 8 8M14 2c0 8 8 8 8 8M2 21C5 6 19 19 22 3M5 15l4 4M15 5l4 4M9 12l3 3M12 9l3 3',
+    globe:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-9 10 0 20 9-10 0-20',
+    briefcase:'M2 7h20v13H2zM8 7V4h8v3M2 11q10 5 20 0M12 12v4',
     focus:'M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
     moon:'M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10z',
     sun:'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1',
@@ -136,48 +144,53 @@
     });
   }
 
-  const topics = ['Number & Algebra','Functions','Geometry & Trigonometry','Statistics & Probability','Calculus'];
-  const sizes = [9,11,8,13,11];
-  const scopes = [
-    ['monday','target','Monday P2 Test','SL 1.1–1.9 & 2.1–2.7b'],
-    ['full','layers','Full AA SL','Topics 1–5'],
-    ['saved','save','Bookmarked / Review'], ['done','done','Completed']
-  ];
-  const mondaySubtopics = new Set([
-    'SL 1.1','SL 1.2','SL 1.3','SL 1.4','SL 1.5','SL 1.6','SL 1.7','SL 1.8','SL 1.9',
-    'SL 2.1','SL 2.2','SL 2.3','SL 2.4','SL 2.5','SL 2.6','SL 2.7'
-  ]);
-  const isMonday = p => p.mondayScope !== undefined ? Boolean(p.mondayScope) : mondaySubtopics.has(p.subtopic);
-  const filterOptions = {
-    paper:[['','All papers'],['P2','Paper 2 (GDC)'],['P1','Paper 1 (No GDC)']],
-    section:[['','All sections'],['A','Section A'],['B','Section B']],
-    year:[['','All years'], ...[2026,2025,2024,2023,2022,2021,'QB'].map(y=>[y,y])],
-    difficulty:[['','All difficulties'], ...['Easy','Medium','Hard'].map(x=>[x,x])],
-    sourceType:[['','All sources'],['past-paper','Past Papers'],['questionbank','Questionbank']],
-    sort:[['new','Newest first'],['topic','Topic order'],['asc','Marks ↑'],['desc','Marks ↓']]
-  };
-  const defaults = scope => ({paper:scope === 'monday' ? 'P2' : '', section:'', year:'', difficulty:'',
+  const subjects = window.IBfolioSubjects, codec = window.IBfolioScopes;
+  const catalog = window.IBFOLIO_CATALOG.subjects;
+  const defaults = () => ({paper:'', section:'', year:'', difficulty:'', questionType:'', levelFilter:'',
     sourceType:'', sort:'new', query:'', topic:0, sub:'', archetype:''});
+  function filterOptions(forLevel, includeYear = false) {
+    const options = {paper:[['','All papers'], ...subjects.papersFor(subject,forLevel).map(p=>[p.code,p.label])]};
+    if (subject.sections.length) options.section = [['','All sections'], ...subject.sections];
+    if (subject.questionTypes?.length) options.questionType = [['','All question types'], ...subject.questionTypes];
+    if (includeYear) {
+      const years = [...new Set(problems.map(p=>p.sourceType==='questionbank'?'QB':String(p.year||'')).filter(Boolean))];
+      options.year = [['','All years'], ...years.sort((a,b)=>(+b||0)-(+a||0)).map(y=>[y,y])];
+    }
+    options.difficulty = [['','All difficulties'], ...['Easy','Medium','Hard'].map(x=>[x,x])];
+    options.sourceType = [['','All sources'],['past-paper','Past Papers'],['questionbank','Questionbank']];
+    if (forLevel==='hl') options.levelFilter = [['','All (SL + HL)'],['sl','SL only'],['hl','HL only']];
+    return options;
+  }
+  const filterLabels = {paper:'Paper',section:'Section',difficulty:'Difficulty',year:'Year',
+    sourceType:'Source',questionType:'Question type',levelFilter:'Level'};
+  const sortOptions = [['new','Newest first'],['topic','Topic order'],['asc','Marks ↑'],['desc','Marks ↓']];
   // Progress belongs to the browser profile and stays independent of the current bank.
   const guestProgress = (() => {
     const prefix = 'mathfolio.progress.v1.';
     const kinds = ['saved','done'];
     const validId = id => typeof id === 'string' && /^[A-Za-z0-9._-]{1,128}$/.test(id);
     const pending = new Map();
-    let marks = {saved:new Set(), done:new Set()};
+    const blank = () => ({saved:new Set(), done:new Set(), scope:new Map()});
+    let marks = blank();
     let warning = '';
 
     function apply(target, key, value) {
-      const match = /^(saved|done)\.(.+)$/.exec(key.slice(prefix.length));
+      const match = /^(saved|done|scope)\.(.+)$/.exec(key.slice(prefix.length));
       if (!match || !validId(match[2])) return;
       const [,kind,id] = match;
+      if (kind === 'scope') {
+        if (value === '0') target.scope.delete(id);
+        else if (codec.isValidId(id) && codec.decode(value)) target.scope.set(id,value);
+        else warning = 'Some saved scopes could not be read.';
+        return;
+      }
       if (value === '1') target[kind].add(id);
       else if (value === '0') target[kind].delete(id);
       else warning = 'Some saved progress could not be read.';
     }
 
     function read() {
-      const next = {saved:new Set(), done:new Set()};
+      const next = blank();
       warning = '';
       try {
         const store = window.localStorage;
@@ -215,7 +228,7 @@
 
     function set(kind,id,active) {
       const key = prefix + kind + '.' + id;
-      const value = active ? '1' : '0';
+      const value = kind === 'scope' ? (active || '0') : active ? '1' : '0';
       apply(marks,key,value);
       try {
         localStorage.setItem(key,value);
@@ -225,7 +238,9 @@
 
     function backup() {
       read();
-      return {format:'mathfolio-progress',version:1,saved:[...marks.saved],done:[...marks.done]};
+      const file = {format:'mathfolio-progress',version:1,saved:[...marks.saved],done:[...marks.done]};
+      if (marks.scope.size) file.scopes = Object.fromEntries(marks.scope);
+      return file;
     }
 
     function restore(file) {
@@ -238,11 +253,19 @@
         set(kind,id,true);
         added++;
       }
+      for (const [id,token] of Object.entries(file.scopes || {})) {
+        if (!codec.isValidId(id) || !codec.decode(token) || marks.scope.get(id) === token) continue;
+        set('scope',id,token);
+        added++;
+      }
       return added;
     }
 
     return {
       read, set, backup, restore,
+      getScopes: () => Object.fromEntries(marks.scope),
+      setScope: (id,token) => set('scope',id,token),
+      deleteScope: id => set('scope',id,false),
       has: (kind,id) => marks[kind].has(id),
       size: kind => marks[kind].size,
       relevant: key => key === null || key.startsWith(prefix) || kinds.some(k => key === 'mathfolio.' + k),
@@ -253,7 +276,14 @@
   let progress = guestProgress;
   const flags = {saved:new Set(), done:new Set()};
   const progressId = p => p.progressId || p.id;
-  let data, problems, byId, syllabus, mode = 'bank', scope = 'monday', filters = defaults(scope);
+  let data, subject, level, problems = [], byId = new Map(), syllabus = [];
+  let mode = 'bank', scope = 'full', filters = defaults(), activeScope = null, savedScopes = [];
+  let routeVersion = 0, ready = false;
+  const course = () => `${subject.shortName} ${level.toUpperCase()}`;
+  const subjectScopes = () => savedScopes.filter(x=>x.spec.subject === subject.id);
+  const scopeLink = ({spec,token}) => '#/'+spec.subject+'/'+spec.level+'?scope='+encodeURIComponent(token);
+  const hlBadge = item => item.level==='HL' ? '<span class="hl-badge">HL</span>' : '';
+  const eligible = (p,l) => l === 'hl' || p.level !== 'HL';
   let page = 1, expanded = 0, practice = null, mock = null, building = true;
   const pageSize = 12;
   const drawers = new Map();
@@ -261,42 +291,63 @@
   const top = () => window.scrollTo(0,0);
   const topicOrder = (a,b) => a.subtopic.localeCompare(b.subtopic, 'en', {numeric:true});
   const newest = (a,b) => (Number(b.year)||0) - (Number(a.year)||0) ||
-    Number(/^nov/i.test(b.session)) - Number(/^nov/i.test(a.session)) || a.qnum - b.qnum;
+    Number(/^nov/i.test(b.session)) - Number(/^nov/i.test(a.session)) || a.qnum - b.qnum ||
+    progressId(a).localeCompare(progressId(b),'en',{numeric:true});
   function matches(p) {
     const f = filters;
-    if (flags[scope] && !flags[scope].has(p.id)) return false;
+    if (!matchesScope(p)) return false;
+    if (f.levelFilter && p.level !== f.levelFilter.toUpperCase()) return false;
     if (f.year && f.year !== (p.sourceType === 'questionbank' ? 'QB' : String(p.year))) return false;
-    if (['paper','section','difficulty','sourceType'].some(k => f[k] && f[k] !== p[k])) return false;
+    if (['paper','section','questionType','difficulty','sourceType'].some(k => f[k] && f[k] !== p[k])) return false;
     return !f.query.trim() || p.search.includes(f.query.toLowerCase().trim());
   }
+  function matchesScope(p) {
+    return (!flags[scope] || flags[scope].has(p.id)) && (!activeScope || codec.matchesProblem(activeScope.spec,p));
+  }
   function inScope(p) {
-    return (scope !== 'monday' || isMonday(p)) && (!filters.topic || p.topic === filters.topic)
-      && (!filters.sub || p.subtopic === filters.sub);
+    return (!filters.topic || p.topic === filters.topic) && (!filters.sub || p.subtopic === filters.sub);
   }
   function filtered() {
     return problems.filter(p => matches(p) && inScope(p) && (!filters.archetype || p.archetype === filters.archetype))
       .sort(({new:newest,topic:topicOrder,asc:(a,b)=>a.marks-b.marks,desc:(a,b)=>b.marks-a.marks})[filters.sort]);
   }
 
+  function switcher() {
+    $('#switcher').innerHTML = `<label class="select">${icon(subject.icon)}<select id="subject-switcher" aria-label="Switch subject">
+      ${join(subjects.all(),s=>`<option value="${s.id}" ${subject===s?'selected':''}>${escape(s.shortName)}</option>`)}
+      </select>${icon('down')}</label>
+      <div class="levels" role="group" aria-label="Study level">${join(['sl','hl'],l=>
+        `<a href="#/${subject.id}/${l}" ${l===level?'aria-current="page"':''}>${l.toUpperCase()}</a>`)}</div>`;
+  }
+  function scopeRow(id,symbol,name,detail='') {
+    return `<button class="scope" data-action="scope" data-value="${escape(id)}" aria-pressed="${id === scope}">
+      ${icon(symbol)}<span>${escape(name)}${detail ? `<small>${escape(detail)}</small>` : ''}</span>
+      ${flags[id] ? `<span class="num">${flags[id].size}</span>` : ''}</button>`;
+  }
+  function savedRow({id,spec}) {
+    return `<div class="custom-scope">${scopeRow('custom:'+id,'target',spec.name,
+      spec.level.toUpperCase()+' · '+codec.summarize(spec))}
+      <div>${join([['copy','Copy share link'],['edit','Edit'],['trash','Delete']],([action,label])=>
+        `<button class="icon-btn" data-action="${action}-scope" data-value="${escape(id)}" aria-label="${label} · ${escape(spec.name)}" title="${label}">${icon(action)}</button>`)}</div></div>`;
+  }
   function sidebar() {
     const el = $('#syllabus');
     const scroll = el.scrollTop;
-    const pool = problems.filter(p => matches(p) && (!filters.archetype || p.archetype === filters.archetype)
-      && (scope !== 'monday' || p.topic > 2 || isMonday(p)));
+    const pool = problems.filter(p => matches(p) && (!filters.archetype || p.archetype === filters.archetype));
     const numbers = new Map();
     for (const p of pool) for (const k of [p.topic,p.subtopic]) numbers.set(k,(numbers.get(k)||0)+1);
-    const options = [...new Set(problems.filter(inScope).map(p=>p.archetype))].sort((a,b)=>a.localeCompare(b));
-    el.innerHTML = `<section><h2>Study scope</h2>${join(scopes, ([id,symbol,name,detail]) =>
-      `<button class="scope" data-action="scope" data-value="${id}" aria-pressed="${id === scope}">
-        ${icon(symbol)}<span>${name}${detail ? ` <small>(${detail})</small>` : ''}</span>
-        ${flags[id] ? `<span class="num">${flags[id].size}</span>` : ''}</button>`)}
-      </section><section><h2>Syllabus</h2>${join(syllabus, ({topic:t,name,subtopics}) =>
-        `<button class="topic ${filters.topic === t ? 'active' : ''} ${scope === 'monday' && t > 2 ? 'off-scope' : ''}" data-action="topic" data-value="${t}" aria-expanded="${expanded === t}">
-          <span class="number t${t}">${t}</span><span>${escape(name)}</span><span class="num">${numbers.get(t)||0}</span>${icon(expanded === t ? 'down' : 'right')}</button>
-        ${expanded === t ? `<div class="subs">${join(subtopics, ({code,name:title}) => {
-          const off = scope === 'monday' && !mondaySubtopics.has(code);
-          return `<button class="${off ? 'off-scope' : ''}" data-action="sub" data-value="${code}" aria-pressed="${filters.sub === code}"><span>${code} ${escape(title)}</span><span class="num">${off ? '—' : (numbers.get(code)||0)}</span></button>`;
-        })}</div>` : ''}`)}
+    const options = [...new Set(problems.filter(p=>matchesScope(p)&&inScope(p)).map(p=>p.archetype))].sort((a,b)=>a.localeCompare(b));
+    el.innerHTML = `<section><h2>Study scope</h2>${scopeRow('full','layers','Full '+course())}
+      ${join(subjectScopes(),savedRow)}
+      ${button('create-scope','Create study scope','plus','scope create')}
+      ${scopeRow('saved','save','Bookmarked / Review')}${scopeRow('done','done','Completed')}
+      </section><section><h2>Syllabus</h2>${join(syllabus, topic => {
+        const {topic:t,name,subtopics} = topic;
+        return `<button class="topic ${filters.topic === t ? 'active' : ''}" data-action="topic" data-value="${t}" aria-expanded="${expanded === t}">
+          <span class="number t${t}">${t}</span><span>${escape(name)} ${hlBadge(topic)}</span><span class="num">${numbers.get(t)||0}</span>${icon(expanded === t ? 'down' : 'right')}</button>
+        ${expanded === t ? `<div class="subs">${join(subtopics, sub =>
+          `<button data-action="sub" data-value="${escape(sub.code)}" aria-pressed="${filters.sub === sub.code}"><span>${escape(sub.code)} ${escape(sub.name)} ${hlBadge(sub)}</span><span class="num">${numbers.get(sub.code)||0}</span></button>`)}</div>` : ''}`;
+      })}
       </section><section><h2>Exercise archetype</h2>
       ${select('archetype','Exercise archetype',[['','All archetypes'], ...options.map(v=>[v,v])],filters.archetype)}</section>`;
     el.scrollTop = scroll;
@@ -311,9 +362,9 @@
   function filterBar() {
     $('#filters').innerHTML = `<div class="filter-bar panel">
       <div class="search-row"><label class="search">${icon('search')}<input type="search" id="query" aria-label="Search questions" placeholder="Search questions, topics or keywords…" value="${escape(filters.query)}"></label>
-      ${select('sort','Sort',filterOptions.sort,filters.sort,'sort')}</div>
-      <div class="select-row">${join(['paper','section','year','difficulty','sourceType'],
-        k=>select(k,k === 'sourceType' ? 'Source' : k,filterOptions[k],filters[k]))}</div></div>`;
+      ${select('sort','Sort',sortOptions,filters.sort,'sort')}</div>
+      <div class="select-row">${join(Object.entries(filterOptions(level,true)),
+        ([k,options])=>select(k,filterLabels[k],options,filters[k]))}</div></div>`;
   }
   function printMenu() {
     return `<details class="print-menu"><summary class="btn primary">${icon('print')}<span>Export / Print Full PDF</span><span class="compact">PDF</span> ${icon('down')}</summary>
@@ -339,23 +390,19 @@
     return `<svg class="landscape" viewBox="0 0 525 144" preserveAspectRatio="none" aria-hidden="true">
       <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M16 14v4m-2-2h4" stroke="#90c7aa" opacity=".48"/></pattern></defs>
       <rect x="30" width="495" height="144" fill="url(#grid)"/>
-      <g fill="none" stroke="#cefa87" stroke-width=".92">${curves}</g>
+      <g fill="none" stroke="var(--lime)" stroke-width=".92">${curves}</g>
       <path d="M237 0v144M94 ${68+shift}H525" stroke="#c4f8d3" opacity=".44" stroke-dasharray="3 5"/>
-      <circle cx="237" cy="${68+shift}" r="8" fill="#0b503f" stroke="#e0ffa1"/>
-      <circle cx="237" cy="${68+shift}" r="3.5" fill="#e0ffa1"/>
+      <circle cx="237" cy="${68+shift}" r="8" fill="var(--hero)" stroke="var(--lime)"/>
+      <circle cx="237" cy="${68+shift}" r="3.5" fill="var(--lime)"/>
     </svg>`;
   }
   function render() {
     const title = {bank:'Questionbank',guide:'Archetype Guide',mock:'Mock Exams'}[mode];
-    document.title = title + ' · Mathfolio | IB Math AA SL';
+    document.title = title + ' · ' + course() + ' | IBfolio';
     $$('nav button').forEach(el => el.setAttribute('aria-pressed',el.dataset.value === mode));
-    $('#heading').innerHTML = `${landscape()}<div class="intro"><small>IB MATHEMATICS <i></i> AA SL</small><h1>${title}</h1><p>${{
-      bank: scope === 'monday'
-        ? 'Monday P2 SL scope: Topic 1 (1.1–1.9 all) & Topic 2 (2.1, 2.2a–b, 2.3a–b, 2.4–2.6, 2.7b). Excludes 2.7a/c & 2.8–2.11.'
-        : 'Practice by topic and exercise type.',
-      guide: scope === 'monday'
-        ? 'Recurring patterns in Monday’s SL scope (SL 1.1–1.9 & 2.1–2.7b).'
-        : 'Explore recurring question patterns and work through examples.',
+    $('#heading').innerHTML = `${landscape()}<div class="intro"><small>IB ${escape(subject.code)} <i></i> ${level.toUpperCase()}</small><h1>${title}</h1><p>${{
+      bank:level==='hl' ? 'SL core and HL extensions. Filter by level to practise either set.' : 'Practise by topic and question type.',
+      guide:'Explore recurring question patterns and work through examples.',
       mock:'Choose a preset or build a timed paper from the questionbank.'
     }[mode]}</p></div>`;
     $('#filters').innerHTML = '';
@@ -379,8 +426,27 @@
     return printing ? `<div class="printed-images">${images}</div>` :
       `<details open class="figures"><summary>${icon('diagram')}Official diagram${p.diagramImages.length > 1 ? 's' : ''} ${icon('down')}</summary><div>${images}</div></details>`;
   }
+  function refreshChoices(article,p) {
+    const area = article.querySelector('.options');
+    if (!area) return;
+    area.outerHTML = choices(p,false);
+    renderMath(article.querySelector('.options'));
+  }
+  function choices(p, printing) {
+    if (!p.options?.length) return '';
+    const drawer = drawers.get(p.id);
+    return `<div class="options">${join(p.options,(option,i)=>{
+      const label = option.label || String.fromCharCode(65+i);
+      const content = `<b>${escape(label)}</b><span>${inline(option.textLatex ?? option)}</span>`;
+      if (printing) return `<div>${content}</div>`;
+      const chosen = drawer?.choice===label;
+      const correct = p.correctOption && (drawer?.answer || drawer?.choice) && label===p.correctOption;
+      const wrong = chosen && p.correctOption && !correct;
+      return `<button data-action="option" data-value="${escape(label)}" aria-pressed="${chosen}" class="${correct?'correct':wrong?'wrong':''}">${content}${correct?icon('done'):wrong?icon('x'):''}</button>`;
+    })}</div>`;
+  }
   function prompt(p, printing = false) {
-    return `<div class="statement"><div class="prose">${prose(p.statementLatex)}</div>${figures(p,printing)}
+    return `<div class="statement"><div class="prose">${prose(p.statementLatex)}</div>${figures(p,printing)}${choices(p,printing)}
       ${join(p.parts, part=> `<div class="part"><b>${escape(part.label)}</b><div class="prose">${prose(part.promptLatex)}</div>
       <span>${part.marks != null ? '['+escape(part.marks)+']' : ''}</span></div>`)}</div>`;
   }
@@ -400,7 +466,7 @@
     const steps = p.steps || [];
     const n = steps.length;
     const {shown,answer} = printing ? {shown:n,answer:true} : drawers.get(p.id) || {shown:0,answer:false};
-    const final = p.finalAnswerLatex;
+    const final = p.finalAnswerLatex || p.correctOption;
     if (!n && !final && !p.msNotes) return '<div class="notice">No worked solution available.</div>';
     return `${!printing ? `<div class="actions">
       ${shown < n ? button('next', shown ? 'Reveal Next Step' : `Show Step 1 of ${n}`, shown ? 'right' : 'book','btn soft') : ''}
@@ -419,11 +485,11 @@
       <div class="card-top">
         <span class="index">${String(index+1).padStart(2,'0')}</span>
         <h3>${escape(p.source)}</h3>
-        <div class="metadata"><span class="calculator">${icon('calc')}${p.calculator ? 'GDC':'No GDC'}</span>
+        <div class="metadata"><span class="calculator">${icon(subject.hasCalculatorToggle?'calc':'file')}${escape(subjects.badgeFor(subject,p))}</span>
           <b>[${count(p.marks,'mark')}]</b></div>
         <div class="tools">${toggle(p,'saved','save','Bookmark')}${toggle(p,'done','done','Mark done')}</div>
       </div>
-      <div class="tags">${tag(p)}<span class="pill pattern">${math(p.archetype)}</span></div>
+      <div class="tags">${hlBadge(p)}${tag(p)}<span class="pill pattern">${math(p.archetype)}</span></div>
       ${prompt(p)}<div class="solution">${solution(p)}</div></article>`;
   }
   function guide(list) {
@@ -438,14 +504,14 @@
   function pattern(group) {
     const first = group[0];
     const years = group.filter(p=>p.sourceType === 'past-paper').map(p=>Number(p.year)).filter(Boolean);
-    const p2 = group.filter(p=>p.paper === 'P2').length;
+    const paperCounts = subjects.papersFor(subject,level).map(p=>[p.code,group.filter(q=>q.paper===p.code).length]);
     const min = Math.min(...years), max = Math.max(...years);
     const span = years.length ? `${count(years.length,'appearance')} ${min === max ? 'in '+min : 'across '+min+'–'+max}` : '';
     const qb = group.length - years.length;
     return `<details class="panel group"><summary><div>${tag(first)}<h3>${math(first.archetype)}</h3>
       <p>${[span,qb ? qb + ' from questionbank' : ''].filter(Boolean).join(' · ')}</p></div>
-      <div class="metrics"><span><b>${group.length-p2}</b>Paper 1</span><span><b>${p2}</b>Paper 2</span><span><b>${(sum(group)/group.length).toFixed(1)}</b>Avg marks</span></div>${icon('down')}</summary>
-      ${join(group,p=>button('practice',`<b>${escape(p.source)}</b><span>${p.paper} · ${escape(p.difficulty)} · ${count(p.marks,'mark')}</span>${icon('right')}`,'','example',p.id))}</details>`;
+      <div class="metrics">${join(paperCounts,([code,n])=>`<span><b>${n}</b>Paper ${escape(code.slice(1))}</span>`)}<span><b>${(sum(group)/group.length).toFixed(1)}</b>Avg marks</span></div>${icon('down')}</summary>
+      ${join(group,p=>button('practice',`<b>${escape(p.source)}</b><span>${escape(p.paper)} · ${escape(p.difficulty)} · ${count(p.marks,'mark')}</span>${icon('right')}`,'','example',p.id))}</details>`;
   }
   let guidePosition = 0;
   let focusRun = null;
@@ -485,11 +551,32 @@
     if (start===index || position<0) window.scrollTo(0,scroll);
     else $$('article')[position%pageSize]?.scrollIntoView();
   }
+  function scopeBanner() {
+    const shared = scope==='shared';
+    $('#scope-banner').innerHTML = activeScope ? `<div class="scope-summary">
+      <div>${shared?'Viewing shared scope: ':''}<strong>${escape(activeScope.spec.name)}</strong> · ${escape(codec.summarize(activeScope.spec))}</div>
+      ${shared ? button('keep-scope','Save to my scopes','plus','btn primary') : ''}
+      ${button('copy-scope','Copy link','copy','btn')}
+      ${button('browse','Exit scope','','btn link')}</div>` : '';
+  }
+  function skeleton() {
+    const options = syllabus.some(t=>t.short==='Options');
+    const onlyHL = level==='hl' && problems.length;
+    return `<section class="panel empty syllabus-empty">${icon(subject.icon)}
+      <h3>${escape(course())} · ${onlyHL?'HL questions are pending':'Syllabus ready'}</h3>
+      <p>${onlyHL?'The SL core is available now. ':'Explore the syllabus and save a study scope while the first questions are being prepared. '}
+        ${count(syllabus.length-Number(options),'topic')}${options?' + options':''} · ${escape(subject.dataBooklet || 'No data booklet')}</p>
+      <div>${join(subjects.papersFor(subject,level),p=>`<div><b>${escape(p.shortLabel)}</b>
+        <span>${p[level+'Marks']} marks · ${p[level+'Minutes']} min</span></div>`)}</div>
+      ${onlyHL?button('browse','Browse SL core','library','btn soft'):button('create-scope','Create study scope','plus','btn soft')}
+      <p>Contributors can add question batches in <code>compiled_batches/${subject.id}/</code>.</p></section>`;
+  }
   function results() {
+    scopeBanner();
     sidebar();
     const el = $('#results');
     el.setAttribute('aria-busy','false');
-    if (mode === "mock") { el.innerHTML = building ? builder() : runner(); syncRunner(); }
+    if (mode === 'mock') { el.innerHTML = building ? builder() : runner(); syncRunner(); }
     else if (practice) el.innerHTML = button('return','Back to archetypes','back','btn link return') + card(practice,0);
     else {
       const list = filtered();
@@ -499,9 +586,10 @@
       const start = (page-1)*pageSize;
       const active = [filters.sub || (filters.topic ? 'Topic '+filters.topic : ''),filters.archetype].filter(Boolean).join(' · ');
       el.innerHTML = `<div class="results-bar"><span role="status"><strong>${count(list.length)}</strong> <span>·</span> ${mode === 'guide' ? count(items.length,'archetype') : count(sum(list),'mark')}${active ? ' · '+math(active) : ''}</span>
-        ${button('reset','<span>Reset filters</span><span class="compact">Reset</span>','reset','btn link')}${mode === 'bank' && list.length ? `<button class="btn focus-trigger" data-action="focus" title="Focus mode" aria-label="Focus mode">${icon('focus')}<span>Focus</span></button>${printMenu()}` : ''}</div>
+        <button data-action="reset" class="btn link" aria-label="Reset filters">${icon('reset')}<span>Reset filters</span><span class="compact">Reset</span></button>${mode === 'bank' && list.length ? `<button class="btn focus-trigger" data-action="focus" title="Focus mode" aria-label="Focus mode">${icon('focus')}<span>Focus</span></button>${printMenu()}` : ''}</div>
         ${items.length ? join(items.slice(start,start+pageSize),(item,i) => mode === 'guide' ? pattern(item) : card(item,i+start)) :
-          `<div class="panel empty">${icon('search')}<h3>No matching questions</h3><p>${flags[scope]?.size === 0 ? 'Use the bookmark or check icon on a question to add it here.' : 'Try a different scope or clear the current filters.'}</p>${button('browse','Browse full syllabus','','btn soft')}</div>`}
+          !problems.length || ((filters.levelFilter==='hl'||activeScope?.spec.levelFilter==='hl') && !problems.some(p=>p.level==='HL')) ?
+          skeleton() : `<div class="panel empty">${icon('search')}<h3>No matching questions</h3><p>${flags[scope]?.size === 0 ? 'Use the bookmark or check icon on a question to add it here.' : 'Try a different scope or clear the current filters.'}</p>${button('browse','Browse full syllabus','','btn soft')}</div>`}
         ${pages>1 ? `<div class="pagination">${page>1 ? button('page','Previous','back','btn',page-1) : ''} Page ${page} of ${pages} ${page<pages ? button('page','Next','right','btn',page+1) : ''}</div>` : ''}`;
     }
     renderMath(el);
@@ -514,44 +602,47 @@
     top();
   }
 
-  const presetSpecs = [
-    ['Monday P2 SL Exact Test Mock','SL 1.1–1.9 & 2.1–2.7b · Paper 2',80,90,/monday/i,p=>isMonday(p) && p.paper==='P2'],
-    ['Full AA SL Paper 2 Mock','Topics 1–5 · Paper 2',80,90,/^full/i,p=>p.paper==='P2'],
-    ['1A · Sequences, Series & Finance','SL 1.2–1.4, 1.8',32,35,/\b1a\b/i,p=>isMonday(p) && /^SL 1\.[2348]$/.test(p.subtopic)],
-    ['1B · Logs, Proof & Binomial','SL 1.1, 1.5–1.7, 1.9',32,35,/\b1b\b/i,p=>isMonday(p) && /^SL 1\.[15679]$/.test(p.subtopic)],
-    ['2A · Lines, Functions, Composite & Inverse','SL 2.1–2.5',32,35,/\b2a\b/i,p=>isMonday(p) && /^SL 2\.[1-5]$/.test(p.subtopic)],
-    ['2B · Quadratics & Graph Features (Monday)','SL 2.4, 2.6, 2.7b',32,35,/\b2b\b/i,p=>isMonday(p) && /^SL 2\.[467]$/.test(p.subtopic)],
-    ['Later Topic 2 · Discriminant, Rationals & Transforms','SL 2.7a/c, 2.8–2.11 (Not on Mon)',36,40,/later topic 2/i,p=>/^SL 2\.(?:[7-9]|10|11)$/.test(p.subtopic) && !isMonday(p)],
-    ...[3,4,5].map(t=>[topics[t-1],'Topic '+t,t===5?40:36,t===5?45:40,new RegExp('topic '+t,'i'),p=>p.topic===t])
-  ];
-  const custom = {topics:new Set([1,2]), paper:'P2', marks:80, mondayOnly:true};
-  let presets;
-  function loadPresets() {
-    return presetSpecs.map(([title,desc,target,minutes,match,test])=>{
-      const preset = data.mockPresets?.find(x=>match.test(x.title || x.id));
-      const ids = [...new Set(preset?.problemIds || [])];
-      const questions = ids.map(id=>byId.get(id)).filter(p=>p && test(p));
-      const pool = problems.filter(test);
-      return {title,desc,target:preset?.targetMarks || target,minutes:preset?.durationMin || minutes,
-        questions:questions.length === ids.length ? questions : [],pool};
-    });
+  let custom, presets;
+  function paperSpec(p,l=level) {
+    return {target:p[l+'Marks'],minutes:p[l+'Minutes']};
+  }
+  function builder() {
+    const papers = subjects.papersFor(subject,level);
+    const pool = problems.filter(matchesScope);
+    presets = papers.map(p=>({
+      title:'Full Paper '+p.code.slice(1),desc:course()+' · '+p.badge,...paperSpec(p),
+      pool:pool.filter(q=>q.paper===p.code)
+    }));
+    const saved = subjectScopes();
+    if (scope==='shared') saved.unshift(activeScope);
+    for (const entry of saved) {
+      const {spec} = entry;
+      const paper = subjects.papersFor(subject,spec.level).find(p=>p.code===spec.paper);
+      const subset = data.problems.filter(p=>eligible(p,spec.level) && codec.matchesProblem(spec,p));
+      const target = Math.min(sum(subset),paper?.[spec.level+'Marks']||60);
+      presets.push({title:spec.name,desc:spec.level.toUpperCase()+' · '+codec.summarize(spec),target,
+        minutes:minutesFor(target,paper,spec.level),pool:subset,entry});
+    }
+    const marks = [...new Set([30,45,60,80,...papers.map(p=>p[level+'Marks'])])].sort((a,b)=>a-b);
+    return `${mock ? button('resume','Return to current exam','back','btn soft return') : ''}
+      <div class="preset-grid featured">${join(presets.slice(0,papers.length),presetTile)}</div>
+      ${saved.length ? `<h2 class="section-title">Study scope mocks</h2><div class="preset-grid">${join(presets.slice(papers.length),(p,i)=>presetTile(p,papers.length+i))}</div>` : ''}
+      <section class="builder panel"><h3>Custom Mock Builder</h3>
+        <fieldset><legend>Select topics</legend>${join(syllabus,t=>`<label class="choice"><input type="checkbox" value="${t.topic}" ${custom.topics.has(t.topic)?'checked':''}>${t.topic}. ${escape(t.name)} ${hlBadge(t)}</label>`)}</fieldset>
+        <div class="custom-row"><div>Paper${select('customPaper','Mock paper',filterOptions(level).paper,custom.paper)}</div>
+        <div>Target marks${select('customMarks','Target marks',marks.map(m=>[m,m]),custom.marks)}</div>
+        ${button('generate','Generate Fresh Mock','shuffle','btn primary')}</div><div id="builder-error" role="alert"></div></section>
+        ${!problems.length?skeleton():''}`;
+  }
+  function minutesFor(target,paper,l=level) {
+    const refs = paper ? [paper] : subjects.papersFor(subject,l);
+    const total = field => refs.reduce((n,p)=>n+p[l+field],0);
+    return Math.max(1,Math.round(target*total('Minutes')/total('Marks')));
   }
   function presetTile(p,i) {
     return `<button class="panel preset" data-action="preset" data-value="${i}" ${p.pool.length ? '' : 'disabled'}>
-      <div><small>${p.desc}</small><h3>${p.title}</h3>
-      <span>${p.pool.length ? `${icon('clock')}${p.minutes} min · ~${p.target} marks` : 'No questions available'}</span></div>${icon('right')}</button>`;
-  }
-  function builder() {
-    return `${mock ? button('resume','Return to current exam','back','btn soft return') : ''}
-      <div class="preset-grid featured">${join(presets.slice(0,2),presetTile)}</div>
-      <section class="builder panel"><h3>Custom Mock Builder</h3>
-        <fieldset><legend>Select topics</legend>${join(topics,(name,i)=>`<label class="choice"><input type="checkbox" value="${i+1}" ${custom.topics.has(i+1)?'checked':''}>${i+1}. ${name}</label>`)}</fieldset>
-        <label class="choice monday-toggle"><input type="checkbox" data-monday-only ${custom.mondayOnly?'checked':''}>Restrict Topic 2 to Monday SL scope (SL 2.1–2.7b only; excludes 2.7a/c &amp; 2.8–2.11)</label>
-        <div class="custom-row"><div>Paper${select('customPaper','Mock paper',[['P2','Paper 2 (GDC)'],['P1','Paper 1 (No GDC)'],['','Both']],custom.paper)}</div>
-        <div>Target marks${select('customMarks','Target marks',[30,45,60,80].map(m=>[m,m]),custom.marks)}</div>
-        ${button('generate','Generate Fresh Mock','shuffle','btn primary')}</div><div id="builder-error" role="alert"></div></section>
-      <h2 class="section-title">Monday Test Mini-Mocks (SL 1.1–1.9 &amp; 2.1–2.7b)</h2><div class="preset-grid">${join(presets.slice(2,6),(p,i)=>presetTile(p,i+2))}</div>
-      <h2 class="section-title">Later Topic 2 &amp; Year 2 Topic Mocks</h2><div class="preset-grid year2">${join(presets.slice(6),(p,i)=>presetTile(p,i+6))}</div>`;
+      <div><small>${escape(p.desc)}</small><h3>${escape(p.title)}</h3>
+      <span>${p.target ? `${icon('clock')}${p.minutes} min · ${p.target} marks` : ''}</span>${!p.pool.length?'<span>No questions available</span>':''}</div>${icon('right')}</button>`;
   }
   // Randomized subset sum. Keep the most diverse paper at each reachable mark total.
   function assemble(pool,target) {
@@ -576,12 +667,12 @@
     for (let i=1;i<=limit;i++) if (dp[i] && (!best || Math.abs(target-i)<Math.abs(target-best))) best=i;
     return dp[best].list.sort((a,b)=>a.section.localeCompare(b.section));
   }
-  function startMock({title,target,minutes,pool,questions}) {
+  function startMock({title,target,minutes,pool}) {
     if (!pool.length) {
       $('#builder-error').textContent = 'No questions match. Choose another topic or paper.';
       return;
     }
-    const list = questions?.length ? questions : assemble(pool,target);
+    const list = assemble(pool,target);
     mock = {title,target,list,total:sum(list),minutes,remaining:minutes*60000,deadline:0,score:0};
     building = false;
     list.forEach(p=>drawers.delete(p.id));
@@ -598,7 +689,7 @@
       <strong id="grade"></strong></div></div>
       <div class="runner-print">${button('print','Print / Save Clean Exam PDF','print','btn','exam')}
       ${button('print','Print / Save PDF + Solutions','book','btn','solutions')}</div></div>
-      ${join(m.list,(p,i)=>(p.section!==m.list[i-1]?.section ? `<h2 class="section-title">Section ${escape(p.section)}</h2>` : '')+card(p,i))}`;
+      ${join(m.list,(p,i)=>(p.section && p.section!==m.list[i-1]?.section ? `<h2 class="section-title">Section ${escape(p.section)}</h2>` : '')+card(p,i))}`;
   }
   function tick() {
     if (!mock) return;
@@ -618,8 +709,8 @@
   }
   function grade() {
     const pct = mock.score*100/mock.total;
-    const level = 1 + [17,29,44,58,68,79].filter(t=>pct>=t).length;
-    $('#grade').textContent = `${Number(pct.toFixed(1))}% · Est. grade ${level}/7`;
+    const gradeLevel = 1 + subjects.gradeBoundariesFor(subject,level).filter(t=>pct>=t).length;
+    $('#grade').textContent = `${Number(pct.toFixed(1))}% · Est. grade ${gradeLevel}/7`;
   }
   function syncRunner() {
     tick();
@@ -628,15 +719,16 @@
   const printRoot = $('#printout');
   let printing = false;
   function preparePrint(withSolutions) {
+    if (!ready) return false;
     const exam = mode === 'mock' && !building;
     const list = exam ? mock.list : focusRun ? [focusRun.list[focusRun.index]] : practice ? [practice] : filtered();
     if (!list.length) return false;
-    const title = exam ? mock.title : 'IB Mathematics · Analysis and Approaches SL';
-    const heading = `<div class="print-head"><b>${data.meta?.sample ? 'Sample questions · ' : ''}IB Math AA SL</b>
+    const title = exam ? mock.title : activeScope?.spec.name || subject.name;
+    const heading = `<div class="print-head"><b>${data.meta?.sample ? 'Sample questions · ' : ''}IB ${escape(course())}</b>
       <h1>${escape(title)}</h1>${count(list.length)} · ${count(sum(list),'mark')}${exam?' · '+mock.minutes+' minutes':''}<p>Name ___________________________________ &nbsp; Date ______________</p></div>`;
     printRoot.innerHTML = heading + join(list,(p,i)=>`<section class="printed">
       <h3>${i+1}. &nbsp; ${escape(p.source)} <span>[${count(p.marks,'mark')}]</span></h3>
-      <small>Section ${escape(p.section)} · ${p.calculator ? 'GDC':'No GDC'}</small>
+      <small>${p.section?'Section '+escape(p.section)+' · ':''}${escape(subjects.badgeFor(subject,p))}${p.level==='HL'?' · HL':''}</small>
       ${prompt(p,true)}</section>`) + (withSolutions ?
       `<div class="print-solutions"><h1>Step-by-Step Solutions</h1>${join(list,(p,i)=>`<section class="printed">
         <h3>${i+1}. &nbsp; ${escape(p.source)}</h3>${solution(p,true)}</section>`)}</div>` : '');
@@ -671,6 +763,22 @@
   },true);
   function closeSidebar() { document.body.classList.remove('open'); }
   function updateProgress() {
+    const entries = Object.entries(progress.getScopes());
+    const scopesChanged = entries.length!==savedScopes.length ||
+      entries.some(([id,token],i)=>savedScopes[i]?.id!==id || savedScopes[i]?.token!==token);
+    if (scopesChanged) savedScopes = entries.map(([id,token])=>({id,token,spec:codec.decode(token)}))
+      .filter(x=>codec.isValidId(x.id)&&x.spec);
+    $('#progress-warning').textContent = progress.notice();
+    if (!subject) {
+      $('#backup-hidden').textContent = '';
+      renderCatalog();
+      return;
+    }
+    if (!ready) return;
+    if (activeScope) {
+      const match = savedScopes.find(x=>x.token===activeScope.token);
+      scope = match ? 'custom:'+match.id : 'shared';
+    }
     // Counts and filtered lists only include questions in this edition.
     const changed = new Set();
     for (const [kind,set] of Object.entries(flags)) {
@@ -682,10 +790,13 @@
         else set.delete(p.id);
       }
     }
-    $('#progress-warning').textContent = progress.notice();
     const hidden = progress.size('saved') + progress.size('done') - flags.saved.size - flags.done.size;
     $('#backup-hidden').textContent = hidden ? `Backups also include ${count(hidden,'mark')} for questions outside this edition.` : '';
-    if (!changed.size) return;
+    if (!changed.size && !scopesChanged) return;
+    if (scopesChanged) {
+      scopeBanner();
+      if (mode==='mock' && building) {results();return;}
+    }
     if (changed.has(scope) && mode !== 'mock' && !practice && !focusRun) results();
     else {
       sidebar();
@@ -702,11 +813,11 @@
       <dialog id="backups" aria-labelledby="backup-title">
         <form method="dialog"><h2 id="backup-title">Back up &amp; restore</h2>
           <button class="icon-btn" aria-label="Close backup window">${icon('x')}</button></form>
-        <p>Bookmarks and completed questions are saved in this browser on this device. Download a copy before clearing site data or switching browsers.</p>
+        <p>Bookmarks, completed questions and study scopes are saved in this browser on this device. Download a copy before clearing site data or switching browsers.</p>
         <p id="backup-hidden"></p>
         <button class="btn primary" data-action="download">Download backup</button>
         <hr>
-        <p>Restore a Mathfolio backup to add its progress to yours. Your existing marks will stay in place.</p>
+        <p>Restore an IBfolio or Mathfolio backup to merge your progress and scopes. Your existing marks will stay in place.</p>
         <button class="btn" data-action="restore">Choose backup file</button>
         <input hidden type="file" accept=".json,application/json">
         <div role="status"></div>
@@ -722,8 +833,8 @@
         const added = progress.restore(JSON.parse(await file.text()));
         updateProgress();
         status.textContent = progress.unavailable() ? progress.notice() :
-          (added ? `Added ${count(added,'mark')} from the backup.` : 'All marks are already here.');
-      } catch { status.textContent = 'Could not load this file. Choose a valid Mathfolio JSON backup.'; }
+          (added ? `Added ${count(added,'item')} from the backup.` : 'All items are already here.');
+      } catch { status.textContent = 'Could not load this file. Choose a valid IBfolio or Mathfolio JSON backup.'; }
     });
     let timer;
     function sync() {
@@ -746,8 +857,8 @@
     window.setupMathfolioSync?.(guestProgress, store => {
       progress = store;
       $('#backups p').textContent = store === guestProgress ?
-        'Guest bookmarks and completed questions are saved in this browser on this device.' :
-        'This file includes your signed-in bookmarks and completed questions, including changes waiting to sync.';
+        'Guest bookmarks, completed questions and study scopes are saved in this browser on this device.' :
+        'This file includes your signed-in bookmarks, completed questions and study scopes, including changes waiting to sync.';
       updateProgress();
     });
   }
@@ -760,6 +871,120 @@
     link.click();
     setTimeout(() => URL.revokeObjectURL(link.href),30000);
   }
+  let toastTimer;
+  function notify(message) {
+    clearTimeout(toastTimer);
+    $('#toast').textContent = message;
+    toastTimer = setTimeout(()=>$('#toast').textContent='',3000);
+  }
+  async function copyScope(entry) {
+    if (!entry) return;
+    const url = codec.shareUrl(entry.token,entry.spec);
+    try {
+      await navigator.clipboard.writeText(url);
+      notify('Study scope link copied');
+    } catch {
+      const text = document.createElement('textarea');
+      text.value = url;
+      text.style.position = 'fixed';
+      document.body.append(text);
+      text.select();
+      let copied = false;
+      try {copied = document.execCommand('copy');} catch {}
+      text.remove();
+      if (copied) notify('Study scope link copied');
+      else window.prompt('Copy this study scope link',url);
+    }
+  }
+  function deleteScope(entry) {
+    if (!entry || !confirm('Delete “'+entry.spec.name+'” from your scopes?')) return;
+    progress.deleteScope(entry.id);
+    $('#scope-dialog').close();
+    if (scope==='custom:'+entry.id) changeScope('full');
+    updateProgress();
+    notify('Study scope deleted');
+  }
+
+  const editor = $('#scope-dialog');
+  let editing;
+  function openEditor(entry) {
+    editing = entry;
+    const spec = entry?.spec || {level,name:''};
+    editor.innerHTML = `<form id="scope-form">
+      <div class="scope-head"><h2 id="scope-title">${entry?'Edit':'Create'} study scope</h2>
+      <button type="button" class="icon-btn" data-action="cancel-scope" aria-label="Close dialog">${icon('x')}</button></div>
+      <div class="scope-fields">
+        <div class="scope-basics"><label>Scope name<input id="scope-name" required autofocus maxlength="60" placeholder="Mock Exam — Topics 1 &amp; 2" value="${escape(spec.name)}"></label>
+          <div>Level${select('scopeLevel','Scope level',[['sl','SL'],['hl','HL']],spec.level)}</div></div>
+        <div class="picker-heading"><strong>${escape(subject.shortName)} syllabus</strong>
+          ${button('select-all','Select all','','btn link')}${button('clear-all','Clear all','','btn link')}</div>
+        <div id="scope-tree"></div>
+        <h3>Optional filters</h3><div id="scope-filters"></div>
+        <div id="scope-error" role="alert"></div>
+      </div>
+      <div class="scope-foot"><output id="scope-count" aria-live="polite"></output>
+        ${entry?button('trash-scope','Delete','','btn link danger',entry.id):''}
+        ${button('cancel-scope','Cancel','','btn link')}
+        <div class="scope-submit">
+          <button class="btn" type="submit" value="copy">Save &amp; Copy Link</button>
+          <button class="btn primary" type="submit" value="study">Save &amp; Study</button>
+        </div>
+      </div></form>`;
+    drawPicker(spec);
+    editor.showModal();
+  }
+  function drawPicker(spec) {
+    const selected = spec.subtopics && new Set(spec.subtopics);
+    $('#scope-tree').innerHTML = join(subjects.topicsFor(subject,spec.level),topic=>
+      `<div class="picker-topic"><div><input type="checkbox" class="parent-check" aria-label="All of ${escape(topic.name)}">
+        <button type="button" data-action="expand-scope" aria-expanded="false">${topic.topic}. ${escape(topic.name)} ${hlBadge(topic)}${icon('down')}</button></div>
+        <div class="picker-subs" hidden>${join(topic.subtopics,sub=>`<label><input type="checkbox" value="${escape(sub.code)}"
+          ${!selected || selected.has(sub.code)?'checked':''}><span>${escape(sub.code)} ${escape(sub.name)} ${hlBadge(sub)}</span></label>`)}</div></div>`);
+    $('#scope-filters').innerHTML = join(Object.entries(filterOptions(spec.level)),([key,options])=>
+      select(key,filterLabels[key],options,spec[key]));
+    updatePicker();
+    renderMath($('#scope-tree'));
+  }
+  function pickerSpec() {
+    const spec = {name:$('#scope-name').value.trim(),subject:subject.id,
+      level:$('#scope-dialog [data-filter=scopeLevel]').value};
+    for (const el of $$('#scope-filters select')) spec[el.dataset.filter]=el.value;
+    const boxes = $$('.picker-subs input');
+    const chosen = boxes.filter(el=>el.checked);
+    if (chosen.length!==boxes.length) spec.subtopics = chosen.map(el=>el.value);
+    return spec;
+  }
+  function updatePicker() {
+    for (const el of $$('.picker-topic')) {
+      const parent = el.querySelector('.parent-check');
+      const n = el.querySelectorAll('.picker-subs input:checked').length;
+      parent.checked = n===el.querySelectorAll('.picker-subs input').length;
+      parent.indeterminate = n>0 && !parent.checked;
+    }
+    const spec = pickerSpec();
+    const empty = spec.subtopics?.length===0;
+    const normalized = codec.normalizeSpec(spec);
+    const total = empty?0:data.problems.filter(p=>eligible(p,spec.level)&&codec.matchesProblem(normalized,p)).length;
+    $('#scope-count').textContent = count(total);
+    $('#scope-error').textContent = empty?'Select at least one subtopic.':'';
+    $$('#scope-form [type=submit]').forEach(btn=>btn.disabled=empty);
+  }
+  editor.addEventListener('submit',event=>{
+    event.preventDefault();
+    const spec = pickerSpec();
+    if (!spec.name) {$('#scope-name').focus();$('#scope-error').textContent='Enter a scope name.';return;}
+    if (spec.subtopics?.length===0) return;
+    let token;
+    try { token = codec.encode(spec); }
+    catch {$('#scope-error').textContent='Shorten the name to fit in a share link.';return;}
+    const id = editing?.id || codec.createId();
+    progress.setScope(id,token);
+    editor.close();
+    updateProgress();
+    if (event.submitter?.value==='copy') copyScope({spec,token});
+    else notify('Study scope saved');
+    navigateScope({spec,token});
+  });
   let openedGroups = [];
   document.addEventListener('click', event=>{
     if (!event.target.closest('.print-menu')) $('.print-menu')?.removeAttribute('open');
@@ -769,7 +994,34 @@
     const {action,value:v} = btn.dataset;
     const article = btn.closest('article');
     const p = article && byId.get(article.dataset.id);
+    const entry = v && savedScopes.find(x=>x.id===v);
     switch(action) {
+      case 'create-scope': openEditor(); break;
+      case 'edit-scope': if (entry) openEditor(entry); break;
+      case 'cancel-scope': editor.close(); break;
+      case 'trash-scope': deleteScope(entry); break;
+      case 'copy-scope': copyScope(v ? entry : activeScope); break;
+      case 'keep-scope':
+        progress.setScope(codec.createId(),activeScope.token);
+        updateProgress();notify('Saved to my scopes');break;
+      case 'expand-scope': {
+        const panel = btn.parentElement.nextElementSibling;
+        panel.hidden=!panel.hidden;
+        btn.setAttribute('aria-expanded',!panel.hidden);
+        break;
+      }
+      case 'select-all': case 'clear-all':
+        $$('.picker-subs input').forEach(el=>el.checked=action==='select-all');
+        updatePicker();break;
+      case 'option': {
+        const drawer = drawers.get(p.id) || {shown:0,answer:false};
+        drawer.choice = v;
+        drawers.set(p.id,drawer);
+        refreshChoices(article,p);
+        [...article.querySelectorAll('.options button')].find(el=>el.dataset.value===v)?.focus({preventScroll:true});
+        break;
+      }
+      case 'retry': route(); break;
       case 'focus': {
         const list = filtered();
         const start = (page-1)*pageSize;
@@ -791,23 +1043,15 @@
         document.body.classList.toggle(isMobile()?'open':'collapsed');
         break;
       case 'mode':
+        if (!ready) break;
         mode = v; practice = null; page = 1; render(); top(); break;
-      case 'scope': case 'browse': case 'reset':
-        if (action !== 'reset') scope = v || 'full';
-        filters = defaults(scope); expanded = 0; refresh(); closeSidebar(); break;
+      case 'scope': case 'browse': changeScope(v || 'full'); break;
+      case 'reset': filters = defaults(); expanded = 0; refresh(); closeSidebar(); break;
       case 'topic':
-        if (+v>2 && scope==='monday') {
-          scope = 'full';
-          filters.paper = '';
-        }
         expanded = expanded===+v ? 0 : +v;
         Object.assign(filters,{topic:expanded,sub:'',archetype:''});
         refresh(); break;
       case 'sub':
-        if (scope === 'monday' && !mondaySubtopics.has(v)) {
-          scope = 'full';
-          filters.paper = '';
-        }
         filters.sub = filters.sub === v ? '' : v;
         filters.archetype = '';
         refresh(); closeSidebar(); break;
@@ -825,6 +1069,7 @@
         if (action==='answer') drawer.answer = !drawer.answer;
         else drawer.shown = action==='hide' ? 0 : action==='all' ? p.steps.length : drawer.shown+1;
         drawers.set(p.id,drawer);
+        if (action==='answer') refreshChoices(article,p);
         const area = article.querySelector('.solution');
         area.innerHTML = solution(p);
         renderMath(area);
@@ -850,11 +1095,21 @@
       case 'zoom': $('#viewer').classList.toggle('large'); break;
       case 'close': $('#viewer').close(); break;
       case 'print': exportPDF(v==='solutions'); break;
-      case 'preset': startMock(presets[+v]); break;
-      case 'generate':
-        startMock({title: custom.mondayOnly ? 'Custom Monday SL Mock' : 'Custom AA SL Mock',target:custom.marks,minutes:Math.round(custom.marks*90/80),
-          pool:problems.filter(p=>custom.topics.has(p.topic) && (!custom.paper || p.paper===custom.paper) && (!custom.mondayOnly || p.topic > 2 || isMonday(p)))});
+      case 'preset': {
+        const preset = presets[+v];
+        if (preset.entry && preset.entry.token!==activeScope?.token) {
+          history.pushState(null,'',scopeLink(preset.entry));
+          configure(data,preset.entry.spec.level,preset.entry,'mock');
+        }
+        startMock(preset);
         break;
+      }
+      case 'generate': {
+        const paper = subject.papers.find(p=>p.code===custom.paper);
+        startMock({title:'Custom '+course()+' Mock',target:custom.marks,minutes:minutesFor(custom.marks,paper),
+          pool:problems.filter(p=>matchesScope(p) && custom.topics.has(p.topic) && (!paper || p.paper===custom.paper))});
+        break;
+      }
       case 'builder': case 'resume':
         building = action==='builder';
         if (building && mock) { tick(); mock.deadline=0; }
@@ -868,7 +1123,7 @@
     }
   });
   document.addEventListener('keydown',e=>{
-    if ($('#account-dialog')?.open) return;
+    if ($('dialog[open]')) return;
     if (focusRun && !$('#viewer').open && !e.metaKey && !e.altKey && !e.ctrlKey) {
       if (e.key==='Escape') exitFocus();
       if (e.key==='ArrowRight') moveFocus(1);
@@ -882,8 +1137,13 @@
     }
   });
   document.addEventListener('change',({target:el})=>{
-    if (el.matches('.builder input[data-monday-only]')) {
-      custom.mondayOnly = el.checked;
+    if (el.id==='subject-switcher') {location.hash='#/'+el.value+'/'+level;return;}
+    if (editor.contains(el)) {
+      if (el.dataset.filter==='scopeLevel') drawPicker(pickerSpec());
+      else {
+        if (el.matches('.parent-check')) el.closest('.picker-topic').querySelectorAll('.picker-subs input').forEach(box=>box.checked=el.checked);
+        updatePicker();
+      }
       return;
     }
     if (el.matches('.builder input')) {
@@ -911,37 +1171,202 @@
       grade();
     }
   });
-  async function init() {
-    themeButton();
-    $$('[data-icon]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.icon)));
-    data = window.IB_MATH_PLATFORM_DATA;
-    if (!data) {
-      const response = await fetch('data/all_problems.json');
-      if (!response.ok) throw Error('Missing dataset');
-      data = await response.json();
-    }
-    if (Array.isArray(data)) data = {problems:data};
-    problems = data.problems.map(p=>({...p,archetype:p.archetype||p.subtopicName,
-      search:[p.id,p.source,p.topicName,p.subtopic,p.subtopicName,p.archetype,p.statementLatex,...p.parts.map(part=>part.promptLatex)].join(' ').toLowerCase()}));
-    byId = new Map(problems.map(p=>[p.id,p]));
-    syllabus = topics.map((name,i)=>{
-      const topic = i+1;
-      const catalog = data.topics?.find(t=>t.topic===topic)?.subtopics || [];
-      return {topic,name,subtopics:Array.from({length:sizes[i]},(_,j)=>{
-        const code = `SL ${topic}.${j+1}`;
-        return {code,name:catalog.find(s=>s.code===code)?.name || problems.find(p=>p.subtopic===code)?.subtopicName || ''};
-      })};
+  // A ruled surface between two turning pages, drawn without an image request.
+  function folioArt() {
+    const lines = Array.from({length:51},(_,i)=>{
+      const u=i/50;
+      return `<path d="M${24+167*u} ${324-149*u}
+        C${200+56*u} ${292-340*u} ${208+137*u} ${-197+641*u} ${363+87*u} ${126+47*u}
+        S${481+97*u} ${330-434*u} 678 ${5+221*u}" opacity="${.36+u*.62}"/>`;
     });
-    presets = loadPresets();
-    setupProgress();
-    if (data.meta?.sample) $('#status').textContent = 'Sample edition · Original questions with illustrative paper labels.';
-    if (!window.renderMathInElement) $('#status').textContent += ' Connect to the internet and reload to typeset formulas.';
-    render();
-    setInterval(tick,250);
+    return `<svg viewBox="0 0 620 310" class="folio-art" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+      <defs><pattern id="points" width="31" height="31" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#edffdd" opacity=".34"/></pattern></defs>
+      <rect width="620" height="310" fill="url(#points)"/>
+      <g fill="none" stroke="var(--lime)" stroke-width="1.15">${lines.join('')}</g>
+      <path d="M363 0v310M54 126h566" stroke="#dcffe4" stroke-dasharray="3 6" opacity=".55"/>
+      <circle cx="363" cy="126" r="9" stroke="var(--lime)" fill="var(--hero)"/><circle cx="363" cy="126" r="4" fill="var(--lime)"/>
+    </svg>`;
   }
-  init().catch(error=>{
-    $('#results').setAttribute('aria-busy','false');
-    $('#results').innerHTML = '<div class="notice">Unable to open the questionbank. Check data/bundle.js or serve data/all_problems.json over HTTP and reload.</div>';
-    console.error(error);
-  });
+  function landing() {
+    document.title = 'IBfolio · IB Diploma practice';
+    $('#landing').innerHTML = `<section class="home-hero">${folioArt()}
+      <div><h1>IB Diploma practice</h1>
+      <p>Practise with real IB past papers and questionbank exercises. Plan your revision across seven subjects at SL and HL.</p>
+      <a class="btn" href="#/math-aa/sl">Open Math AA SL ${icon('right')}</a>
+      <span>${count(catalog['math-aa'].slCount)} live</span></div></section>
+      <section id="my-scopes"></section>
+      <div class="catalog-title"><h2>Subjects</h2><label class="search">${icon('search')}<input type="search" id="subject-search" placeholder="Find a subject…" aria-label="Find a subject"></label></div>
+      <div id="catalog"></div>`;
+    $('#subject-search').oninput = renderCatalog;
+    renderCatalog();
+  }
+  function renderCatalog() {
+    if (!$('#catalog')) return;
+    const query = $('#subject-search').value.toLowerCase().trim();
+    const groups = new Map();
+    for (const s of subjects.all()) {
+      if (![s.name,s.shortName,s.code,s.group,s.id].join(' ').toLowerCase().includes(query)) continue;
+      if (!groups.has(s.group)) groups.set(s.group,[]);
+      groups.get(s.group).push(s);
+    }
+    $('#my-scopes').innerHTML = savedScopes.length ? `<h2>My study scopes</h2>
+      <div class="saved-grid">${join(savedScopes,entry=>{
+        const {id,spec} = entry;
+        const s = subjects.get(spec.subject);
+        return `<div class="panel saved-tile"><div><span class="pill t1">${escape(s.shortName)}</span> <span class="pill ${spec.level==='hl'?'hl-badge':'pattern'}">${spec.level.toUpperCase()}</span></div>
+          <h3>${escape(spec.name)}</h3><p>${escape(codec.summarize(spec))}</p>
+          <div><a class="btn soft" href="${scopeLink(entry)}">Open</a>${button('copy-scope','Copy share link','copy','btn link',id)}</div></div>`;
+      })}</div>` : '';
+    $('#catalog').innerHTML = join([...groups],([label,items])=>`<section class="subject-group">
+      <h3>${escape(label)}</h3><div class="subject-grid">${join(items,subjectCard)}</div></section>`) ||
+      '<p role="status">No subjects found. Try a subject name or group number.</p>';
+  }
+  function subjectCard(s) {
+    const {slCount,hlOnlyCount,totalProblems} = catalog[s.id];
+    const status = totalProblems ? [slCount && slCount+' SL',hlOnlyCount && hlOnlyCount+' HL'].filter(Boolean).join(' + ')+' questions' : 'Skeleton ready · Awaiting batches';
+    const tagline = s.tagline.replace('(Topics','(Pre-2025 Topics');
+    // Before the first visit only the catalog is loaded. Legacy Math AA IDs are unprefixed.
+    const loaded = banks.get(s.id);
+    let done = 0;
+    if (totalProblems && progress.size('done')) {
+      done = loaded ? loaded.problems.filter(p=>progress.has('done',progressId(p))).length :
+        progress.backup().done.filter(id=>s.id==='math-aa' ? /^(?:\d{4}-|QB-|math-aa-)/i.test(id) :
+          id.startsWith(({physics:'phys',chemistry:'chem',biology:'bio',economics:'econ','business-management':'bm'}[s.id]||s.id)+'-')).length;
+    }
+    return `<section class="panel subject-card" data-subject="${s.id}" data-accent="${s.accent}">
+      <div class="subject-top"><span class="subject-icon">${icon(s.icon)}</span><span class="availability ${totalProblems?'live':''}">${status}</span></div>
+      <h4>${escape(s.name)}</h4><p>${escape(tagline)}</p>
+      <div class="papers">${join(s.papers,p=>`<span class="pill pattern" title="${escape(p.label)}">${escape(p.shortLabel)}${p.hlOnly?' · HL':''}</span>`)}</div>
+      ${done?`<small>${Math.min(done,totalProblems)} of ${totalProblems} completed</small><progress value="${done}" max="${totalProblems}"></progress>`:''}
+      <div class="launch"><a class="btn ${slCount?'primary':'soft'}" href="#/${s.id}/sl">Open SL</a><a class="btn" href="#/${s.id}/hl">Open HL</a></div></section>`;
+  }
+
+  const banks = new Map(), pendingBanks = new Map();
+  function loadScript(path) {
+    return new Promise((resolve,reject)=>{
+      const script = document.createElement('script');
+      script.src = path;
+      script.onload = resolve;
+      script.onerror = ()=>{script.remove();reject(Error('Missing '+path));};
+      document.head.append(script);
+    });
+  }
+  async function loadBank(s) {
+    const bundles = window.IBFOLIO_BUNDLES;
+    const current = ()=>bundles[s.id] || (s.id==='math-aa' && window.IB_MATH_PLATFORM_DATA);
+    let raw = current();
+    if (!raw) {
+      for (const path of [s.bundlePath,s.legacyBundlePath].filter(Boolean)) {
+        try {await loadScript(path);} catch {continue;}
+        raw=current();
+        if (raw) break;
+      }
+    }
+    if (!raw) {
+      const response = await fetch(s.legacyJsonPath || s.jsonPath);
+      if (!response.ok) throw Error('Missing dataset');
+      raw = await response.json();
+    }
+    if (Array.isArray(raw)) raw={problems:raw};
+    const bank = {meta:raw.meta, problems:raw.problems.map(p=>{
+      const parts = p.parts || [];
+      return {...p,parts,steps:p.steps||[],section:p.section||'',level:p.level==='HL'?'HL':'SL',
+        archetype:p.archetype || p.subtopicName || p.subtopic || 'Other',
+        search:[p.id,p.source,p.topicName,p.subtopic,p.subtopicName,p.archetype,p.statementLatex,p.questionType,
+          ...parts.map(part=>part.promptLatex),...(p.options||[]).map(o=>o.textLatex??o)].join(' ').toLowerCase()};
+    })};
+    banks.set(s.id,bank);
+    return bank;
+  }
+  function configure(bank,l,entry,initialMode='bank') {
+    data=bank;
+    level=l;
+    document.documentElement.dataset.level=level;
+    problems=data.problems.filter(p=>eligible(p,level));
+    byId=new Map(problems.map(p=>[p.id,p]));
+    syllabus=subjects.topicsFor(subject,level);
+    activeScope=entry;
+    scope=entry?'shared':'full';
+    filters=defaults();
+    expanded=0;page=1;mode=initialMode;
+    practice=mock=focusRun=null;building=true;
+    drawers.clear();
+    flags.saved.clear(); flags.done.clear();
+    const firstPaper=subjects.papersFor(subject,level)[0];
+    custom={topics:new Set(syllabus.map(t=>t.topic)),paper:entry?.spec.paper||'',marks:firstPaper[level+'Marks']};
+    switcher();
+    ready=true;
+    updateProgress();
+    $('#status').textContent = '';
+    if (bank.meta?.sample) $('#status').textContent='Sample edition · Original questions with illustrative paper labels.';
+    if (problems.length && !window.renderMathInElement) $('#status').textContent+=' Connect to the internet and reload to typeset formulas.';
+    render();
+  }
+  function changeScope(next) {
+    if (next.startsWith('custom:')) {
+      const entry = savedScopes.find(x=>'custom:'+x.id===next);
+      if (entry) navigateScope(entry);
+      return;
+    }
+    if (activeScope) history.pushState(null,'','#/'+subject.id+'/'+level);
+    activeScope=null;
+    scope=next;filters=defaults();expanded=0;
+    mock=null;building=true;
+    refresh();closeSidebar();
+  }
+  function navigateScope(entry) {
+    const link=scopeLink(entry);
+    if (link===location.hash) route();
+    else location.hash=link;
+  }
+  async function route() {
+    const version=++routeVersion;
+    const [path,query] = location.hash.slice(1).split('?');
+    const [,id,l] = path.split('/');
+    const token = new URLSearchParams(query).get('scope');
+    const spec = codec.decode(token);
+    const entry = spec ? {spec,token} : null;
+    subject = subjects.get(spec?.subject || id);
+    level = spec?.level || (l==='hl'?'hl':'sl');
+    ready=false;
+    document.body.classList.remove('open','focusing','collapsed');
+    document.body.classList.toggle('home',!subject);
+    document.documentElement.dataset.level=subject?level:'sl';
+    for (const dialog of $$('#viewer[open],#scope-dialog[open]')) dialog.close();
+    practice=mock=focusRun=activeScope=null;
+    problems=[];data=null;
+    for (const id of ['landing','heading','switcher','syllabus','progress','scope-banner','filters','results']) $('#'+id).replaceChildren();
+    $('#status').textContent = '';
+    $('#syllabus').scrollTop = 0;
+    top();
+    if (!subject) {landing();return;}
+    const link=entry?scopeLink(entry):'#/'+subject.id+'/'+level;
+    if (location.hash!==link) history.replaceState(null,'',link);
+    switcher();
+    $('#results').setAttribute('aria-busy','true');
+    $('#results').textContent='Loading '+course()+'…';
+    try {
+      if (!banks.has(subject.id) && !pendingBanks.has(subject.id)) {
+        const s=subject;
+        pendingBanks.set(s.id,loadBank(s).finally(()=>pendingBanks.delete(s.id)));
+      }
+      const bank=banks.get(subject.id) || await pendingBanks.get(subject.id);
+      if (version!==routeVersion) return;
+      configure(bank,level,entry);
+      if (token && !spec) $('#status').textContent='This scope link is invalid. Showing the full syllabus. '+$('#status').textContent;
+    } catch (error) {
+      if (version!==routeVersion) return;
+      ready=false;
+      $('#results').setAttribute('aria-busy','false');
+      $('#results').innerHTML=`<div class="notice">Could not load ${escape(course())}. ${button('retry','Try again','reset')} <a href="#/">All subjects</a></div>`;
+      console.error(error);
+    }
+  }
+  themeButton();
+  $$('[data-icon]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.icon)));
+  if (location.protocol==='file:') $('footer a[href="/privacy"]').href='privacy.html';
+  setupProgress();
+  window.addEventListener('hashchange',route);
+  route();
+  setInterval(tick,250);
 })();

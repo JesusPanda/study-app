@@ -1,4 +1,5 @@
 // Guest mode works independently of this module, Google and Cloudflare.
+// Syncs bookmarks, completed questions, and compact custom study scope link tokens.
 window.setupMathfolioSync = function(guest,display) {
   'use strict';
   if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
@@ -15,12 +16,12 @@ window.setupMathfolioSync = function(guest,display) {
     <form method="dialog"><h2 id="account-title">Sync your progress</h2>
       <button class="icon-btn" aria-label="Close account window">×</button></form>
     <div id="guest-options">
-      <p>Use Google to sync bookmarks and completed questions across devices. Your theme stays in this browser.</p>
-      <label id="merge-label"><input type="checkbox" id="merge-guest">Include this browser’s guest progress</label>
+      <p>Use Google to sync bookmarks, completed questions, and custom study scope links across devices. Your theme stays in this browser.</p>
+      <label id="merge-label"><input type="checkbox" id="merge-guest">Include this browser’s guest progress &amp; custom scopes</label>
       <div id="google-button"></div>
       <button class="btn" id="login-retry" hidden>Try again</button>
       <button class="btn link" id="continue-guest">Continue as guest</button>
-      <small>Guest progress stays in this browser. Signing in stores your progress and a Google account identifier on Cloudflare. Your first name is used for the session. <a href="/privacy" target="_blank" rel="noopener">Privacy policy</a></small>
+      <small>Guest progress stays in this browser. Signing in stores your progress, custom scope links, and a Google account identifier on Cloudflare. Your first name is used for the session. <a href="/privacy" target="_blank" rel="noopener">Privacy policy</a></small>
     </div>
     <div id="signed-options" hidden>
       <p id="identity"></p>
@@ -75,6 +76,7 @@ window.setupMathfolioSync = function(guest,display) {
     const {account,label}=data;
     const prefix='mathfolio.outbox.v1.'+account+'.';
     let revision=data.revision, base=data.marks, visible={}, busy=false, timer, lastTime=0;
+    let scopesSupported=true;
     const queue=new Map();
     const localOnly=new Set();
     function loadQueue() {
@@ -121,7 +123,8 @@ window.setupMathfolioSync = function(guest,display) {
       clearTimeout(timer);
       busy=true;
       loadQueue();
-      const edits=[...queue.values()].slice(0,250);
+      const allPending=[...queue.values()];
+      const edits=(scopesSupported ? allPending : allPending.filter(e=>!e.key.startsWith('scope.'))).slice(0,250);
       if (edits.length) status('Syncing…');
       try {
         const response=await post('progress',{account,revision,edits});
@@ -136,10 +139,17 @@ window.setupMathfolioSync = function(guest,display) {
           revision=response.revision;
         }
         show();
-        status(queue.size ? 'Waiting to sync' : 'Up to date');
-        if (queue.size) schedule(10);
+        const remaining=scopesSupported ? queue.size : [...queue.values()].filter(e=>!e.key.startsWith('scope.')).length;
+        status(remaining ? 'Waiting to sync' : (queue.size ? 'Progress synced (scopes local until worker update)' : 'Up to date'));
+        if (remaining) schedule(10);
       } catch (error) {
         if (active!==store) return;
+        // Graceful fallback if static files deploy before _worker.js is rebuilt with scope.* support
+        if (error.status===400 && scopesSupported && edits.some(e=>e.key.startsWith('scope.'))) {
+          scopesSupported=false;
+          busy=false;
+          return flush();
+        }
         if (error.status===401) {
           asGuest('Session ended. Sign in again to sync pending changes.');
           await checkSession();
@@ -149,17 +159,35 @@ window.setupMathfolioSync = function(guest,display) {
           'Sync paused. Reconnect, return to this tab or choose Sync now to retry.');
       } finally { busy=false; }
     }
-    const ids=kind=>Object.keys(visible).filter(k=>k.startsWith(kind+'.') && visible[k].value).map(k=>k.slice(kind.length+1));
+    const ids=kind=>Object.keys(visible).filter(k=>k.startsWith(kind+'.') && visible[k].value===true).map(k=>k.slice(kind.length+1));
+    const scopeEntries=()=>{
+      const out={};
+      for (const [k,entry] of Object.entries(visible)) {
+        if (k.startsWith('scope.') && typeof entry?.value==='string' && entry.value) {
+          out[k.slice(6)]=entry.value;
+        }
+      }
+      return out;
+    };
     const store={
       account,label,flush,show,pending:()=>queue.size,
       read(){ loadQueue(); project(); },
       relevant:key=>key===null || key.startsWith(prefix),
-      has:(kind,id)=>!!visible[kind+'.'+id]?.value,
+      has:(kind,id)=>visible[kind+'.'+id]?.value===true,
       size:kind=>ids(kind).length,
-      set:(kind,id,on)=>enqueue(kind+'.'+id,on),
+      set:(kind,id,on)=>enqueue(kind+'.'+id,Boolean(on)),
+      getScopes:scopeEntries,
+      setScope:(id,token)=>enqueue('scope.'+id,typeof token==='string' && token ? token : false),
+      deleteScope:id=>enqueue('scope.'+id,false),
       notice:()=>localOnly.size ? 'Some changes are only in this tab until sync succeeds.' : '',
       unavailable:()=>localOnly.size>0,
-      backup(){ store.read(); return {format:'mathfolio-progress',version:1,saved:ids('saved'),done:ids('done')}; },
+      backup(){
+        store.read();
+        const scopes=scopeEntries();
+        const out={format:'mathfolio-progress',version:1,saved:ids('saved'),done:ids('done')};
+        if (Object.keys(scopes).length) out.scopes=scopes;
+        return out;
+      },
       restore(file,seed=false) {
         const kinds=['saved','done'];
         if (file?.format!=='mathfolio-progress' || file.version!==1 ||
@@ -167,9 +195,18 @@ window.setupMathfolioSync = function(guest,display) {
         let added=0;
         for (const kind of kinds) for (const id of file[kind]) {
           const key=kind+'.'+id;
-          if (visible[key]?.value || (seed && visible[key])) continue;
+          if (visible[key]?.value===true || (seed && visible[key])) continue;
           enqueue(key,true,seed);
           added++;
+        }
+        if (file.scopes && typeof file.scopes==='object' && !Array.isArray(file.scopes)) {
+          for (const [sid,token] of Object.entries(file.scopes)) {
+            if (!/^[A-Za-z0-9._-]{1,64}$/.test(sid) || typeof token!=='string' || !token || token.length>512) continue;
+            const key='scope.'+sid;
+            if (visible[key]?.value===token || (seed && visible[key])) continue;
+            enqueue(key,token,seed);
+            added++;
+          }
         }
         return added;
       }
@@ -196,7 +233,7 @@ window.setupMathfolioSync = function(guest,display) {
       if (active.pending()) active.flush();
     } catch {
       if (current===generation) {
-        message('Could not reach Mathfolio. Guest mode is still available.');
+        message('Could not reach IBfolio. Guest mode is still available.');
         sessionUnknown=true;
       }
     } finally { checking=false; }
@@ -250,7 +287,8 @@ window.setupMathfolioSync = function(guest,display) {
     message('');
     dialog.showModal();
     if (!active) {
-      $('#merge-label').hidden=!(guest.size('saved')+guest.size('done'));
+      const guestScopes = Object.keys(guest.getScopes?.() || {}).length;
+      $('#merge-label').hidden=!(guest.size('saved')+guest.size('done')+guestScopes);
       $('#merge-guest').checked=!read(importedKey);
       startLogin();
     }

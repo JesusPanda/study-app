@@ -8,34 +8,41 @@
     try { preferredTheme = localStorage.getItem('mathfolio.theme'); } catch {}
     document.documentElement.dataset.theme = preferredTheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
-  <title>Questionbank · Mathfolio | IB Math AA SL</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23075442'/%3E%3Cpath d='M6 22V10l10 6 10-6v12' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <title>IBfolio · IB Diploma practice</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23075442'/%3E%3Cpath d='M7 8v16m5-16h7a5 4 0 0 1 0 8h-7l6 8h-6V8m7 8a5 4 0 0 1 0 8h-1' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-  <script defer src="data/bundle.js"></script>
+  <script defer src="subjects.js"></script>
+  <script defer src="scopes.js"></script>
+  <script defer src="data/catalog.js"></script>
   <script defer src="sync.js"></script>
   <script defer src="app.js"></script>
 </head>
-<body>
+<body class="home">
+  <svg width="0" height="0" class="brand-symbol" aria-hidden="true">
+    <symbol id="folio" viewBox="0 0 40 40">
+      <rect width="40" height="40" rx="11" fill="var(--hero)"/>
+      <path d="M8 9h5v22H8zM17 9h9a5.5 5.5 0 0 1 0 11h-9z" fill="var(--lime)"/>
+      <path d="M17 20h10a5.5 5.5 0 0 1 0 11H17z" fill="white"/>
+      <path d="M17 20 29 9H17z" fill="white" opacity=".6"/>
+    </symbol>
+  </svg>
   <div id="workspace">
     <button id="shade" data-action="sidebar" aria-label="Close syllabus"></button>
     <aside id="sidebar" aria-label="Syllabus and study filters">
       <div class="brand">
-        <svg width="37" height="37" viewBox="0 0 40 40" aria-hidden="true">
-          <rect width="40" height="40" rx="12" fill="#075442"/>
-          <path d="M5 28 13 10h5l2 11 6-11h5l4 18h-6l-2-10-6 10h-5l-2-10-4 10z" fill="#e1ff93"/>
-          <circle cx="33" cy="7" r="2.4" fill="white"/>
-        </svg>
-        Mathfolio
+        <a class="wordmark" href="#/" aria-label="IBfolio home"><svg width="37" height="37" aria-hidden="true"><use href="#folio"/></svg>IBfolio</a>
         <button class="icon-btn" data-action="sidebar" data-icon="panel" aria-label="Collapse syllabus" title="Collapse syllabus"></button>
       </div>
+      <div id="switcher"></div>
       <div id="syllabus"></div>
       <div id="progress"></div>
     </aside>
     <div id="page">
       <header>
+        <a class="wordmark" href="#/" aria-label="IBfolio home"><svg width="37" height="37" aria-hidden="true"><use href="#folio"/></svg>IBfolio</a>
         <button class="icon-btn reopen" data-action="sidebar" data-icon="panel" aria-label="Open syllabus" title="Open syllabus"></button>
         <nav aria-label="Study modes">
           <button data-action="mode" data-value="bank"><span data-icon="library"></span>Questionbank</button>
@@ -46,15 +53,19 @@
       </header>
       <main>
         <div id="status" role="status"></div>
+        <div id="landing"></div>
         <div class="masthead">
           <div id="heading"></div>
           <div id="filters"></div>
         </div>
+        <div id="scope-banner"></div>
         <div id="results" aria-busy="true">Loading questionbank…</div>
       </main>
-      <footer><a href="/privacy" target="_blank" rel="noopener">Privacy policy</a></footer>
+      <footer><span class="contribute">Contributing a question batch? See <a href="AGENT_GUIDE.md">AGENT_GUIDE.md</a></span><a href="/privacy" target="_blank" rel="noopener">Privacy policy</a></footer>
     </div>
   </div>
+  <dialog id="scope-dialog" aria-labelledby="scope-title"></dialog>
+  <div id="toast" role="status"></div>
   <dialog id="viewer" aria-label="Enlarged diagram">
     <div class="zoom-tools">
       <button class="btn" data-action="zoom" data-icon="zoom">Zoom</button>

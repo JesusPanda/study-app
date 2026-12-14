@@ -1,0 +1,1385 @@
+[
+  {
+    "id": "math-aa",
+    "code": "MATH AA",
+    "name": "Mathematics: Analysis & Approaches",
+    "shortName": "Math AA",
+    "group": "Group 5 · Mathematics",
+    "groupNum": 5,
+    "icon": "sigma",
+    "tagline": "Pure mathematics, algebraic reasoning, calculus, and formal proof.",
+    "accent": "emerald",
+    "bundlePath": "data/math-aa/bundle.js",
+    "legacyBundlePath": "data/bundle.js",
+    "jsonPath": "data/math-aa/all_problems.json",
+    "legacyJsonPath": "data/all_problems.json",
+    "hasCalculatorToggle": true,
+    "hasSections": true,
+    "hasQuestionType": false,
+    "dataBooklet": "IB Math AA Formula Booklet",
+    "gradeBoundaries": {
+      "sl": [17, 29, 44, 58, 68, 79],
+      "hl": [16, 28, 42, 55, 67, 78]
+    },
+    "papers": [
+      {
+        "code": "P1",
+        "label": "Paper 1 (No GDC)",
+        "shortLabel": "P1 · No GDC",
+        "badge": "No GDC",
+        "calculator": false,
+        "hlOnly": false,
+        "slMarks": 80,
+        "slMinutes": 90,
+        "hlMarks": 110,
+        "hlMinutes": 120
+      },
+      {
+        "code": "P2",
+        "label": "Paper 2 (GDC)",
+        "shortLabel": "P2 · GDC",
+        "badge": "GDC",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 80,
+        "slMinutes": 90,
+        "hlMarks": 110,
+        "hlMinutes": 120
+      },
+      {
+        "code": "P3",
+        "label": "Paper 3 (HL Investigation · GDC)",
+        "shortLabel": "P3 · Investigation",
+        "badge": "GDC · Investigation",
+        "calculator": true,
+        "hlOnly": true,
+        "slMarks": 0,
+        "slMinutes": 0,
+        "hlMarks": 55,
+        "hlMinutes": 60
+      }
+    ],
+    "sections": [
+      ["A", "Section A (Short Response)"],
+      ["B", "Section B (Extended Response)"]
+    ],
+    "topics": [
+      {
+        "topic": 1,
+        "name": "Number & Algebra",
+        "short": "Topic 1",
+        "level": "SL",
+        "subtopics": [
+          { "code": "SL 1.1", "name": "Scientific Notation & Standard Form", "level": "SL" },
+          { "code": "SL 1.2", "name": "Arithmetic Sequences & Series", "level": "SL" },
+          { "code": "SL 1.3", "name": "Geometric Sequences & Series", "level": "SL" },
+          { "code": "SL 1.4", "name": "Financial Applications", "level": "SL" },
+          { "code": "SL 1.5", "name": "Intro to Exponents & Logarithms", "level": "SL" },
+          { "code": "SL 1.6", "name": "Simple Deductive Proof", "level": "SL" },
+          { "code": "SL 1.7", "name": "Laws of Exponents & Logarithms", "level": "SL" },
+          { "code": "SL 1.8", "name": "Infinite Geometric Series", "level": "SL" },
+          { "code": "SL 1.9", "name": "Binomial Theorem", "level": "SL" },
+          { "code": "AHL 1.10", "name": "Counting Principles & Extended Binomial", "level": "HL" },
+          { "code": "AHL 1.11", "name": "Partial Fractions", "level": "HL" },
+          { "code": "AHL 1.12", "name": "Complex Numbers (Cartesian Form)", "level": "HL" },
+          { "code": "AHL 1.13", "name": "Polar & Euler Forms of Complex Numbers", "level": "HL" },
+          { "code": "AHL 1.14", "name": "De Moivre's Theorem & Roots", "level": "HL" },
+          { "code": "AHL 1.15", "name": "Proof by Induction & Contradiction", "level": "HL" },
+          { "code": "AHL 1.16", "name": "Systems of Linear Equations", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 2,
+        "name": "Functions",
+        "short": "Topic 2",
+        "level": "SL",
+        "subtopics": [
+          { "code": "SL 2.1", "name": "Straight Lines", "level": "SL" },
+          { "code": "SL 2.2", "name": "Functions, Domain & Range", "level": "SL" },
+          { "code": "SL 2.3", "name": "Graphs of Functions", "level": "SL" },
+          { "code": "SL 2.4", "name": "Key Features & Intersections", "level": "SL" },
+          { "code": "SL 2.5", "name": "Composite & Inverse Functions", "level": "SL" },
+          { "code": "SL 2.6", "name": "Quadratic Functions", "level": "SL" },
+          { "code": "SL 2.7", "name": "Quadratic Equations, Inequalities & Discriminant", "level": "SL" },
+          { "code": "SL 2.8", "name": "Rational Functions & Asymptotes", "level": "SL" },
+          { "code": "SL 2.9", "name": "Exponential & Logarithmic Functions", "level": "SL" },
+          { "code": "SL 2.10", "name": "Solving Equations Graphically & Analytically", "level": "SL" },
+          { "code": "SL 2.11", "name": "Transformations of Graphs", "level": "SL" },
+          { "code": "AHL 2.12", "name": "Polynomial Functions, Factor & Remainder Theorems", "level": "HL" },
+          { "code": "AHL 2.13", "name": "Rational Functions (Higher Degree & Oblique Asymptotes)", "level": "HL" },
+          { "code": "AHL 2.14", "name": "Odd & Even Functions and Restricted Inverses", "level": "HL" },
+          { "code": "AHL 2.15", "name": "Graphical & Analytical Inequalities", "level": "HL" },
+          { "code": "AHL 2.16", "name": "Modulus Functions & Reciprocal/Squared Graphs", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 3,
+        "name": "Geometry & Trigonometry",
+        "short": "Topic 3",
+        "level": "SL",
+        "subtopics": [
+          { "code": "SL 3.1", "name": "3D Geometry & Solids", "level": "SL" },
+          { "code": "SL 3.2", "name": "Sine Rule, Cosine Rule & Area", "level": "SL" },
+          { "code": "SL 3.3", "name": "Applications of Trigonometry", "level": "SL" },
+          { "code": "SL 3.4", "name": "Radians, Arcs & Sectors", "level": "SL" },
+          { "code": "SL 3.5", "name": "Unit Circle & Exact Trig Values", "level": "SL" },
+          { "code": "SL 3.6", "name": "Trig Identities & Double Angles", "level": "SL" },
+          { "code": "SL 3.7", "name": "Sinusoidal Modelling", "level": "SL" },
+          { "code": "SL 3.8", "name": "Solving Trigonometric Equations", "level": "SL" },
+          { "code": "AHL 3.9", "name": "Reciprocal & Inverse Trigonometric Functions", "level": "HL" },
+          { "code": "AHL 3.10", "name": "Compound Angle Identities", "level": "HL" },
+          { "code": "AHL 3.11", "name": "Symmetry Properties of Trig Functions", "level": "HL" },
+          { "code": "AHL 3.12", "name": "Vectors in 2D & 3D Space", "level": "HL" },
+          { "code": "AHL 3.13", "name": "Scalar (Dot) Product & Angles", "level": "HL" },
+          { "code": "AHL 3.14", "name": "Vector Equation of a Line", "level": "HL" },
+          { "code": "AHL 3.15", "name": "Coincident, Parallel, Intersecting & Skew Lines", "level": "HL" },
+          { "code": "AHL 3.16", "name": "Vector (Cross) Product & Areas", "level": "HL" },
+          { "code": "AHL 3.17", "name": "Vector, Parametric & Cartesian Equations of Planes", "level": "HL" },
+          { "code": "AHL 3.18", "name": "Intersections of Lines & Planes", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 4,
+        "name": "Statistics & Probability",
+        "short": "Topic 4",
+        "level": "SL",
+        "subtopics": [
+          { "code": "SL 4.1", "name": "Sampling & Outliers", "level": "SL" },
+          { "code": "SL 4.2", "name": "Cumulative Frequency & Box Plots", "level": "SL" },
+          { "code": "SL 4.3", "name": "Mean, Variance & Standard Deviation", "level": "SL" },
+          { "code": "SL 4.4", "name": "Correlation & Regression (y on x)", "level": "SL" },
+          { "code": "SL 4.5", "name": "Basic Probability", "level": "SL" },
+          { "code": "SL 4.6", "name": "Venn & Tree Diagrams", "level": "SL" },
+          { "code": "SL 4.7", "name": "Discrete Random Variables", "level": "SL" },
+          { "code": "SL 4.8", "name": "Binomial Distribution", "level": "SL" },
+          { "code": "SL 4.9", "name": "Normal & Inverse Normal", "level": "SL" },
+          { "code": "SL 4.10", "name": "Regression Line (x on y)", "level": "SL" },
+          { "code": "SL 4.11", "name": "Conditional Probability & Independence", "level": "SL" },
+          { "code": "SL 4.12", "name": "Standardization & Unknown Parameters", "level": "SL" },
+          { "code": "SL 4.13", "name": "Bayes' Theorem", "level": "SL" },
+          { "code": "AHL 4.14", "name": "Continuous Random Variables (PDF, Mean & Variance)", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 5,
+        "name": "Calculus",
+        "short": "Topic 5",
+        "level": "SL",
+        "subtopics": [
+          { "code": "SL 5.1", "name": "Limits & Derivative as Gradient", "level": "SL" },
+          { "code": "SL 5.2", "name": "Increasing & Decreasing Functions", "level": "SL" },
+          { "code": "SL 5.3", "name": "Differentiation of Polynomials", "level": "SL" },
+          { "code": "SL 5.4", "name": "Tangents & Normals", "level": "SL" },
+          { "code": "SL 5.5", "name": "Intro to Integration & Definite Integrals", "level": "SL" },
+          { "code": "SL 5.6", "name": "Chain, Product & Quotient Rules", "level": "SL" },
+          { "code": "SL 5.7", "name": "Second Derivative & Curve Behaviour", "level": "SL" },
+          { "code": "SL 5.8", "name": "Extrema, Optimization & Inflection", "level": "SL" },
+          { "code": "SL 5.9", "name": "Kinematics", "level": "SL" },
+          { "code": "SL 5.10", "name": "Indefinite Integration & Substitution", "level": "SL" },
+          { "code": "SL 5.11", "name": "Areas Under & Between Curves", "level": "SL" },
+          { "code": "AHL 5.12", "name": "Continuity, Differentiability & First Principles", "level": "HL" },
+          { "code": "AHL 5.13", "name": "L'Hôpital's Rule", "level": "HL" },
+          { "code": "AHL 5.14", "name": "Implicit Differentiation & Related Rates", "level": "HL" },
+          { "code": "AHL 5.15", "name": "Integration by Parts & Partial Fractions", "level": "HL" },
+          { "code": "AHL 5.16", "name": "Volumes of Revolution", "level": "HL" },
+          { "code": "AHL 5.17", "name": "First-Order Differential Equations & Euler's Method", "level": "HL" },
+          { "code": "AHL 5.18", "name": "Homogeneous & Integrating Factor DEs", "level": "HL" },
+          { "code": "AHL 5.19", "name": "Maclaurin Series", "level": "HL" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "math-ai",
+    "code": "MATH AI",
+    "name": "Mathematics: Applications & Interpretation",
+    "shortName": "Math AI",
+    "group": "Group 5 · Mathematics",
+    "groupNum": 5,
+    "icon": "chart",
+    "tagline": "Applied modelling, statistics, financial maths, matrices, and GDC workflows.",
+    "accent": "teal",
+    "bundlePath": "data/math-ai/bundle.js",
+    "jsonPath": "data/math-ai/all_problems.json",
+    "hasCalculatorToggle": false,
+    "hasSections": false,
+    "hasQuestionType": false,
+    "dataBooklet": "IB Math AI Formula Booklet",
+    "gradeBoundaries": {
+      "sl": [17, 29, 43, 56, 68, 79],
+      "hl": [16, 28, 41, 54, 66, 77]
+    },
+    "papers": [
+      {
+        "code": "P1",
+        "label": "Paper 1 (Short Response · GDC)",
+        "shortLabel": "P1 · Short GDC",
+        "badge": "GDC · Short",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 80,
+        "slMinutes": 90,
+        "hlMarks": 110,
+        "hlMinutes": 120
+      },
+      {
+        "code": "P2",
+        "label": "Paper 2 (Extended Response · GDC)",
+        "shortLabel": "P2 · Extended GDC",
+        "badge": "GDC · Extended",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 80,
+        "slMinutes": 90,
+        "hlMarks": 110,
+        "hlMinutes": 120
+      },
+      {
+        "code": "P3",
+        "label": "Paper 3 (HL Investigation · GDC)",
+        "shortLabel": "P3 · Investigation",
+        "badge": "GDC · Investigation",
+        "calculator": true,
+        "hlOnly": true,
+        "slMarks": 0,
+        "slMinutes": 0,
+        "hlMarks": 55,
+        "hlMinutes": 60
+      }
+    ],
+    "sections": [],
+    "topics": [
+      {
+        "topic": 1,
+        "name": "Number & Algebra",
+        "short": "Topic 1",
+        "level": "SL",
+        "subtopics": [
+          { "code": "SL 1.1", "name": "Scientific Notation & Standard Form", "level": "SL" },
+          { "code": "SL 1.2", "name": "Arithmetic Sequences & Series", "level": "SL" },
+          { "code": "SL 1.3", "name": "Geometric Sequences & Series", "level": "SL" },
+          { "code": "SL 1.4", "name": "Compound Interest & Depreciation", "level": "SL" },
+          { "code": "SL 1.5", "name": "Exponents & Logarithms (Base 10 & e)", "level": "SL" },
+          { "code": "SL 1.6", "name": "Approximation, Bounds & Percentage Error", "level": "SL" },
+          { "code": "SL 1.7", "name": "Amortization & Annuities (TVM)", "level": "SL" },
+          { "code": "SL 1.8", "name": "Systems of Linear & Polynomial Equations (GDC)", "level": "SL" },
+          { "code": "AHL 1.9", "name": "Laws of Logarithms", "level": "HL" },
+          { "code": "AHL 1.10", "name": "Simplifying Expressions with Rational Exponents", "level": "HL" },
+          { "code": "AHL 1.11", "name": "Infinite Geometric Series", "level": "HL" },
+          { "code": "AHL 1.12", "name": "Complex Numbers (Cartesian Form)", "level": "HL" },
+          { "code": "AHL 1.13", "name": "Polar & Exponential Forms of Complex Numbers", "level": "HL" },
+          { "code": "AHL 1.14", "name": "Matrix Algebra, Determinants & Inverses", "level": "HL" },
+          { "code": "AHL 1.15", "name": "Eigenvalues, Eigenvectors & Diagonalization", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 2,
+        "name": "Functions",
+        "short": "Topic 2",
+        "level": "SL",
+        "subtopics": [
+          { "code": "SL 2.1", "name": "Equations of Straight Lines", "level": "SL" },
+          { "code": "SL 2.2", "name": "Functions, Domain, Range & Inverses", "level": "SL" },
+          { "code": "SL 2.3", "name": "Graphing & Key Features (GDC)", "level": "SL" },
+          { "code": "SL 2.4", "name": "Key Features & Intersections of Graphs", "level": "SL" },
+          { "code": "SL 2.5", "name": "Linear, Quadratic, Cubic, Exponential & Sinusoidal Models", "level": "SL" },
+          { "code": "SL 2.6", "name": "Modelling Skills & Goodness of Fit", "level": "SL" },
+          { "code": "AHL 2.7", "name": "Composite & Inverse Functions", "level": "HL" },
+          { "code": "AHL 2.8", "name": "Transformations of Graphs", "level": "HL" },
+          { "code": "AHL 2.9", "name": "Logarithmic, Logistic & Piecewise Models", "level": "HL" },
+          { "code": "AHL 2.10", "name": "Log-Log & Semi-Log Scaling", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 3,
+        "name": "Geometry & Trigonometry",
+        "short": "Topic 3",
+        "level": "SL",
+        "subtopics": [
+          { "code": "SL 3.1", "name": "3D Geometry, Distance, Midpoint & Solids", "level": "SL" },
+          { "code": "SL 3.2", "name": "Sine Rule, Cosine Rule & Triangle Area", "level": "SL" },
+          { "code": "SL 3.3", "name": "Angles of Elevation, Depression & Bearings", "level": "SL" },
+          { "code": "SL 3.4", "name": "Arc Length & Sector Area", "level": "SL" },
+          { "code": "SL 3.5", "name": "Perpendicular Bisectors", "level": "SL" },
+          { "code": "SL 3.6", "name": "Voronoi Diagrams & Nearest-Neighbour Interpolation", "level": "SL" },
+          { "code": "AHL 3.7", "name": "Radian Measure, Arcs & Sectors", "level": "HL" },
+          { "code": "AHL 3.8", "name": "Unit Circle, Trig Ratios & Ambiguous Case", "level": "HL" },
+          { "code": "AHL 3.9", "name": "Geometric Transformations with Matrices", "level": "HL" },
+          { "code": "AHL 3.10", "name": "Vectors in 2D & 3D Space", "level": "HL" },
+          { "code": "AHL 3.11", "name": "Vector Equations of Lines & Kinematics", "level": "HL" },
+          { "code": "AHL 3.12", "name": "Rescaling & Vector Motion Applications", "level": "HL" },
+          { "code": "AHL 3.13", "name": "Scalar & Vector Products", "level": "HL" },
+          { "code": "AHL 3.14", "name": "Graph Theory Foundations & Trees", "level": "HL" },
+          { "code": "AHL 3.15", "name": "Adjacency Matrices, Walks & Trails", "level": "HL" },
+          { "code": "AHL 3.16", "name": "Minimum Spanning Trees, Chinese Postman & TSP", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 4,
+        "name": "Statistics & Probability",
+        "short": "Topic 4",
+        "level": "SL",
+        "subtopics": [
+          { "code": "SL 4.1", "name": "Populations, Sampling & Outliers", "level": "SL" },
+          { "code": "SL 4.2", "name": "Histograms, Cumulative Frequency & Box Plots", "level": "SL" },
+          { "code": "SL 4.3", "name": "Mean, Median, Variance & Standard Deviation", "level": "SL" },
+          { "code": "SL 4.4", "name": "Pearson's r, Spearman's Rank & Linear Regression", "level": "SL" },
+          { "code": "SL 4.5", "name": "Basic Probability & Expected Frequencies", "level": "SL" },
+          { "code": "SL 4.6", "name": "Venn Diagrams, Tree Diagrams & Conditional Probability", "level": "SL" },
+          { "code": "SL 4.7", "name": "Discrete Random Variables & Expected Value", "level": "SL" },
+          { "code": "SL 4.8", "name": "Binomial Distribution", "level": "SL" },
+          { "code": "SL 4.9", "name": "Normal & Inverse Normal Distributions", "level": "SL" },
+          { "code": "SL 4.10", "name": "Spearman's Rank Correlation", "level": "SL" },
+          { "code": "SL 4.11", "name": "Chi-Squared Tests & Two-Sample t-Tests", "level": "SL" },
+          { "code": "AHL 4.12", "name": "Design of Data Collection & Reliability", "level": "HL" },
+          { "code": "AHL 4.13", "name": "Non-Linear Regression & Coefficient of Determination", "level": "HL" },
+          { "code": "AHL 4.14", "name": "Linear Transformations & Combinations of Random Variables", "level": "HL" },
+          { "code": "AHL 4.15", "name": "Unbiased Estimators & Central Limit Theorem", "level": "HL" },
+          { "code": "AHL 4.16", "name": "Confidence Intervals for the Mean", "level": "HL" },
+          { "code": "AHL 4.17", "name": "Poisson Distribution", "level": "HL" },
+          { "code": "AHL 4.18", "name": "Hypothesis Testing (Binomial, Poisson, Normal, Type I/II)", "level": "HL" },
+          { "code": "AHL 4.19", "name": "Transition Matrices & Markov Chains", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 5,
+        "name": "Calculus",
+        "short": "Topic 5",
+        "level": "SL",
+        "subtopics": [
+          { "code": "SL 5.1", "name": "Limits & Derivative as Rate of Change", "level": "SL" },
+          { "code": "SL 5.2", "name": "Increasing & Decreasing Functions", "level": "SL" },
+          { "code": "SL 5.3", "name": "Differentiation of Polynomials", "level": "SL" },
+          { "code": "SL 5.4", "name": "Tangents & Normals", "level": "SL" },
+          { "code": "SL 5.5", "name": "Intro to Integration & Definite Integrals", "level": "SL" },
+          { "code": "SL 5.6", "name": "Stationary Points & Local Extrema", "level": "SL" },
+          { "code": "SL 5.7", "name": "Optimization Problems", "level": "SL" },
+          { "code": "SL 5.8", "name": "Trapezoidal Rule (Numerical Integration)", "level": "SL" },
+          { "code": "AHL 5.9", "name": "Chain, Product & Quotient Rules", "level": "HL" },
+          { "code": "AHL 5.10", "name": "Second Derivative, Concavity & Inflection", "level": "HL" },
+          { "code": "AHL 5.11", "name": "Indefinite Integration & Substitution", "level": "HL" },
+          { "code": "AHL 5.12", "name": "Areas & Volumes of Revolution", "level": "HL" },
+          { "code": "AHL 5.13", "name": "Kinematics in 1D & 2D (Vectors)", "level": "HL" },
+          { "code": "AHL 5.14", "name": "Separable Differential Equations", "level": "HL" },
+          { "code": "AHL 5.15", "name": "Slope Fields & Graphical DE Solutions", "level": "HL" },
+          { "code": "AHL 5.16", "name": "Euler's Method for First-Order DEs", "level": "HL" },
+          { "code": "AHL 5.17", "name": "Coupled Linear Differential Equations & Phase Portraits", "level": "HL" },
+          { "code": "AHL 5.18", "name": "Second-Order DEs & Coupled Euler's Method", "level": "HL" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "physics",
+    "code": "PHYSICS",
+    "name": "Physics",
+    "shortName": "Physics",
+    "group": "Group 4 · Sciences",
+    "groupNum": 4,
+    "icon": "atom",
+    "tagline": "Mechanics, waves, fields, nuclear physics, and experimental data analysis (Topics 1–12).",
+    "accent": "sky",
+    "bundlePath": "data/physics/bundle.js",
+    "jsonPath": "data/physics/all_problems.json",
+    "hasCalculatorToggle": true,
+    "hasSections": true,
+    "hasQuestionType": true,
+    "dataBooklet": "IB Physics Data Booklet",
+    "gradeBoundaries": {
+      "sl": [15, 27, 40, 52, 63, 74],
+      "hl": [14, 26, 39, 51, 62, 73]
+    },
+    "papers": [
+      {
+        "code": "P1",
+        "label": "Paper 1 (MCQ · No Calc)",
+        "shortLabel": "P1 · MCQ",
+        "badge": "No Calc · MCQ",
+        "calculator": false,
+        "hlOnly": false,
+        "slMarks": 30,
+        "slMinutes": 45,
+        "hlMarks": 40,
+        "hlMinutes": 60
+      },
+      {
+        "code": "P2",
+        "label": "Paper 2 (Structured & Extended · Calc)",
+        "shortLabel": "P2 · Structured",
+        "badge": "Calc · Data Booklet",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 50,
+        "slMinutes": 75,
+        "hlMarks": 90,
+        "hlMinutes": 135
+      },
+      {
+        "code": "P3",
+        "label": "Paper 3 (Experimental & Option · Calc)",
+        "shortLabel": "P3 · Data & Option",
+        "badge": "Calc · Practical/Option",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 35,
+        "slMinutes": 60,
+        "hlMarks": 45,
+        "hlMinutes": 75
+      }
+    ],
+    "sections": [
+      ["A", "Section A (Data / Short)"],
+      ["B", "Section B (Extended / Option)"]
+    ],
+    "questionTypes": [
+      ["mcq", "Multiple Choice"],
+      ["short", "Short Answer"],
+      ["data", "Data-Based / Practical"],
+      ["extended", "Extended Response"]
+    ],
+    "topics": [
+      {
+        "topic": 1,
+        "name": "Measurements & Uncertainties",
+        "short": "Topic 1",
+        "level": "SL",
+        "subtopics": [
+          { "code": "1.1", "name": "Measurements in Physics", "level": "SL" },
+          { "code": "1.2", "name": "Uncertainties & Errors", "level": "SL" },
+          { "code": "1.3", "name": "Vectors & Scalars", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 2,
+        "name": "Mechanics",
+        "short": "Topic 2",
+        "level": "SL",
+        "subtopics": [
+          { "code": "2.1", "name": "Motion", "level": "SL" },
+          { "code": "2.2", "name": "Forces", "level": "SL" },
+          { "code": "2.3", "name": "Work, Energy & Power", "level": "SL" },
+          { "code": "2.4", "name": "Momentum & Impulse", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 3,
+        "name": "Thermal Physics",
+        "short": "Topic 3",
+        "level": "SL",
+        "subtopics": [
+          { "code": "3.1", "name": "Thermal Concepts", "level": "SL" },
+          { "code": "3.2", "name": "Modelling a Gas", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 4,
+        "name": "Waves",
+        "short": "Topic 4",
+        "level": "SL",
+        "subtopics": [
+          { "code": "4.1", "name": "Oscillations", "level": "SL" },
+          { "code": "4.2", "name": "Travelling Waves", "level": "SL" },
+          { "code": "4.3", "name": "Wave Characteristics", "level": "SL" },
+          { "code": "4.4", "name": "Wave Behaviour", "level": "SL" },
+          { "code": "4.5", "name": "Standing Waves", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 5,
+        "name": "Electricity & Magnetism",
+        "short": "Topic 5",
+        "level": "SL",
+        "subtopics": [
+          { "code": "5.1", "name": "Electric Fields", "level": "SL" },
+          { "code": "5.2", "name": "Heating Effect of Electric Currents", "level": "SL" },
+          { "code": "5.3", "name": "Electric Cells", "level": "SL" },
+          { "code": "5.4", "name": "Magnetic Effects of Electric Currents", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 6,
+        "name": "Circular Motion & Gravitation",
+        "short": "Topic 6",
+        "level": "SL",
+        "subtopics": [
+          { "code": "6.1", "name": "Circular Motion", "level": "SL" },
+          { "code": "6.2", "name": "Newton's Law of Gravitation", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 7,
+        "name": "Atomic, Nuclear & Particle Physics",
+        "short": "Topic 7",
+        "level": "SL",
+        "subtopics": [
+          { "code": "7.1", "name": "Discrete Energy & Radioactivity", "level": "SL" },
+          { "code": "7.2", "name": "Nuclear Reactions", "level": "SL" },
+          { "code": "7.3", "name": "The Structure of Matter", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 8,
+        "name": "Energy Production",
+        "short": "Topic 8",
+        "level": "SL",
+        "subtopics": [
+          { "code": "8.1", "name": "Energy Sources", "level": "SL" },
+          { "code": "8.2", "name": "Thermal Energy Transfer", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 9,
+        "name": "Wave Phenomena (AHL)",
+        "short": "Topic 9",
+        "level": "HL",
+        "subtopics": [
+          { "code": "9.1", "name": "Simple Harmonic Motion", "level": "HL" },
+          { "code": "9.2", "name": "Single-Slit Diffraction", "level": "HL" },
+          { "code": "9.3", "name": "Interference", "level": "HL" },
+          { "code": "9.4", "name": "Resolution", "level": "HL" },
+          { "code": "9.5", "name": "Doppler Effect", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 10,
+        "name": "Fields (AHL)",
+        "short": "Topic 10",
+        "level": "HL",
+        "subtopics": [
+          { "code": "10.1", "name": "Describing Fields", "level": "HL" },
+          { "code": "10.2", "name": "Fields at Work", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 11,
+        "name": "Electromagnetic Induction (AHL)",
+        "short": "Topic 11",
+        "level": "HL",
+        "subtopics": [
+          { "code": "11.1", "name": "Electromagnetic Induction", "level": "HL" },
+          { "code": "11.2", "name": "Power Generation & Transmission", "level": "HL" },
+          { "code": "11.3", "name": "Capacitance", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 12,
+        "name": "Quantum & Nuclear Physics (AHL)",
+        "short": "Topic 12",
+        "level": "HL",
+        "subtopics": [
+          { "code": "12.1", "name": "The Interaction of Matter with Radiation", "level": "HL" },
+          { "code": "12.2", "name": "Nuclear Physics", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 13,
+        "name": "Options (Paper 3)",
+        "short": "Options",
+        "level": "SL",
+        "subtopics": [
+          { "code": "Opt A", "name": "Option A · Relativity", "level": "SL" },
+          { "code": "Opt B", "name": "Option B · Engineering Physics", "level": "SL" },
+          { "code": "Opt C", "name": "Option C · Imaging", "level": "SL" },
+          { "code": "Opt D", "name": "Option D · Astrophysics", "level": "SL" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chemistry",
+    "code": "CHEMISTRY",
+    "name": "Chemistry",
+    "shortName": "Chemistry",
+    "group": "Group 4 · Sciences",
+    "groupNum": 4,
+    "icon": "flask",
+    "tagline": "Stoichiometry, bonding, energetics, kinetics, organic chemistry, and spectroscopy (Topics 1–21).",
+    "accent": "amber",
+    "bundlePath": "data/chemistry/bundle.js",
+    "jsonPath": "data/chemistry/all_problems.json",
+    "hasCalculatorToggle": true,
+    "hasSections": true,
+    "hasQuestionType": true,
+    "dataBooklet": "IB Chemistry Data Booklet",
+    "gradeBoundaries": {
+      "sl": [16, 28, 41, 54, 66, 77],
+      "hl": [16, 28, 41, 54, 66, 77]
+    },
+    "papers": [
+      {
+        "code": "P1",
+        "label": "Paper 1 (MCQ · No Calc)",
+        "shortLabel": "P1 · MCQ",
+        "badge": "No Calc · MCQ",
+        "calculator": false,
+        "hlOnly": false,
+        "slMarks": 30,
+        "slMinutes": 45,
+        "hlMarks": 40,
+        "hlMinutes": 60
+      },
+      {
+        "code": "P2",
+        "label": "Paper 2 (Structured & Extended · Calc)",
+        "shortLabel": "P2 · Structured",
+        "badge": "Calc · Data Booklet",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 50,
+        "slMinutes": 75,
+        "hlMarks": 90,
+        "hlMinutes": 135
+      },
+      {
+        "code": "P3",
+        "label": "Paper 3 (Experimental & Option · Calc)",
+        "shortLabel": "P3 · Data & Option",
+        "badge": "Calc · Practical/Option",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 35,
+        "slMinutes": 60,
+        "hlMarks": 45,
+        "hlMinutes": 75
+      }
+    ],
+    "sections": [
+      ["A", "Section A (Data / Short)"],
+      ["B", "Section B (Extended / Option)"]
+    ],
+    "questionTypes": [
+      ["mcq", "Multiple Choice"],
+      ["short", "Short Answer"],
+      ["data", "Data-Based / Practical"],
+      ["extended", "Extended Response"]
+    ],
+    "topics": [
+      {
+        "topic": 1,
+        "name": "Stoichiometric Relationships",
+        "short": "Topic 1",
+        "level": "SL",
+        "subtopics": [
+          { "code": "1.1", "name": "Particulate Nature of Matter & Chemical Change", "level": "SL" },
+          { "code": "1.2", "name": "The Mole Concept", "level": "SL" },
+          { "code": "1.3", "name": "Reacting Masses & Volumes", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 2,
+        "name": "Atomic Structure",
+        "short": "Topic 2",
+        "level": "SL",
+        "subtopics": [
+          { "code": "2.1", "name": "The Nuclear Atom", "level": "SL" },
+          { "code": "2.2", "name": "Electron Configuration", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 3,
+        "name": "Periodicity",
+        "short": "Topic 3",
+        "level": "SL",
+        "subtopics": [
+          { "code": "3.1", "name": "Periodic Table", "level": "SL" },
+          { "code": "3.2", "name": "Periodic Trends", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 4,
+        "name": "Chemical Bonding & Structure",
+        "short": "Topic 4",
+        "level": "SL",
+        "subtopics": [
+          { "code": "4.1", "name": "Ionic Bonding & Structure", "level": "SL" },
+          { "code": "4.2", "name": "Covalent Bonding", "level": "SL" },
+          { "code": "4.3", "name": "Covalent Structures", "level": "SL" },
+          { "code": "4.4", "name": "Intermolecular Forces", "level": "SL" },
+          { "code": "4.5", "name": "Metallic Bonding", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 5,
+        "name": "Energetics / Thermochemistry",
+        "short": "Topic 5",
+        "level": "SL",
+        "subtopics": [
+          { "code": "5.1", "name": "Measuring Energy Changes", "level": "SL" },
+          { "code": "5.2", "name": "Hess's Law", "level": "SL" },
+          { "code": "5.3", "name": "Bond Enthalpies", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 6,
+        "name": "Chemical Kinetics",
+        "short": "Topic 6",
+        "level": "SL",
+        "subtopics": [
+          { "code": "6.1", "name": "Collision Theory & Rates of Reaction", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 7,
+        "name": "Equilibrium",
+        "short": "Topic 7",
+        "level": "SL",
+        "subtopics": [
+          { "code": "7.1", "name": "Equilibrium", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 8,
+        "name": "Acids & Bases",
+        "short": "Topic 8",
+        "level": "SL",
+        "subtopics": [
+          { "code": "8.1", "name": "Theories of Acids & Bases", "level": "SL" },
+          { "code": "8.2", "name": "Properties of Acids & Bases", "level": "SL" },
+          { "code": "8.3", "name": "The pH Scale", "level": "SL" },
+          { "code": "8.4", "name": "Strong & Weak Acids & Bases", "level": "SL" },
+          { "code": "8.5", "name": "Acid Deposition", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 9,
+        "name": "Redox Processes",
+        "short": "Topic 9",
+        "level": "SL",
+        "subtopics": [
+          { "code": "9.1", "name": "Oxidation & Reduction", "level": "SL" },
+          { "code": "9.2", "name": "Electrochemical Cells", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 10,
+        "name": "Organic Chemistry",
+        "short": "Topic 10",
+        "level": "SL",
+        "subtopics": [
+          { "code": "10.1", "name": "Fundamentals of Organic Chemistry", "level": "SL" },
+          { "code": "10.2", "name": "Functional Group Chemistry", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 11,
+        "name": "Measurement & Data Processing",
+        "short": "Topic 11",
+        "level": "SL",
+        "subtopics": [
+          { "code": "11.1", "name": "Uncertainties & Errors", "level": "SL" },
+          { "code": "11.2", "name": "Graphical Techniques", "level": "SL" },
+          { "code": "11.3", "name": "Spectroscopic Identification (IR, MS, NMR)", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 12,
+        "name": "Atomic Structure (AHL)",
+        "short": "Topic 12",
+        "level": "HL",
+        "subtopics": [
+          { "code": "12.1", "name": "Electrons in Atoms & Ionization Energy", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 13,
+        "name": "Transition Metals (AHL)",
+        "short": "Topic 13",
+        "level": "HL",
+        "subtopics": [
+          { "code": "13.1", "name": "First-Row d-Block Elements", "level": "HL" },
+          { "code": "13.2", "name": "Coloured Complexes", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 14,
+        "name": "Bonding & Hybridization (AHL)",
+        "short": "Topic 14",
+        "level": "HL",
+        "subtopics": [
+          { "code": "14.1", "name": "Further Aspects of Covalent Bonding & Structure", "level": "HL" },
+          { "code": "14.2", "name": "Hybridization", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 15,
+        "name": "Energetics Cycles & Entropy (AHL)",
+        "short": "Topic 15",
+        "level": "HL",
+        "subtopics": [
+          { "code": "15.1", "name": "Energy Cycles (Born-Haber & Lattice Enthalpy)", "level": "HL" },
+          { "code": "15.2", "name": "Entropy & Spontaneity (ΔG)", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 16,
+        "name": "Chemical Kinetics (AHL)",
+        "short": "Topic 16",
+        "level": "HL",
+        "subtopics": [
+          { "code": "16.1", "name": "Rate Expression & Reaction Mechanism", "level": "HL" },
+          { "code": "16.2", "name": "Activation Energy & Arrhenius Equation", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 17,
+        "name": "Equilibrium (AHL)",
+        "short": "Topic 17",
+        "level": "HL",
+        "subtopics": [
+          { "code": "17.1", "name": "The Equilibrium Law (Kc & ΔG°)", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 18,
+        "name": "Acids & Bases (AHL)",
+        "short": "Topic 18",
+        "level": "HL",
+        "subtopics": [
+          { "code": "18.1", "name": "Lewis Acids & Bases", "level": "HL" },
+          { "code": "18.2", "name": "Calculations Involving Acids & Bases", "level": "HL" },
+          { "code": "18.3", "name": "pH Curves & Buffers", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 19,
+        "name": "Redox Processes (AHL)",
+        "short": "Topic 19",
+        "level": "HL",
+        "subtopics": [
+          { "code": "19.1", "name": "Electrochemical Cells, Standard Potentials & Electrolysis", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 20,
+        "name": "Organic Chemistry (AHL)",
+        "short": "Topic 20",
+        "level": "HL",
+        "subtopics": [
+          { "code": "20.1", "name": "Types of Organic Reactions & Mechanisms", "level": "HL" },
+          { "code": "20.2", "name": "Synthetic Routes", "level": "HL" },
+          { "code": "20.3", "name": "Stereoisomerism", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 21,
+        "name": "Measurement & Analysis (AHL)",
+        "short": "Topic 21",
+        "level": "HL",
+        "subtopics": [
+          { "code": "21.1", "name": "Spectroscopic Identification (High-Res NMR & X-ray)", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 22,
+        "name": "Options (Paper 3)",
+        "short": "Options",
+        "level": "SL",
+        "subtopics": [
+          { "code": "Opt A", "name": "Option A · Materials", "level": "SL" },
+          { "code": "Opt B", "name": "Option B · Biochemistry", "level": "SL" },
+          { "code": "Opt C", "name": "Option C · Energy", "level": "SL" },
+          { "code": "Opt D", "name": "Option D · Medicinal Chemistry", "level": "SL" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "biology",
+    "code": "BIOLOGY",
+    "name": "Biology",
+    "shortName": "Biology",
+    "group": "Group 4 · Sciences",
+    "groupNum": 4,
+    "icon": "dna",
+    "tagline": "Cell biology, molecular genetics, ecology, evolution, and physiology (Topics 1–11).",
+    "accent": "leaf",
+    "bundlePath": "data/biology/bundle.js",
+    "jsonPath": "data/biology/all_problems.json",
+    "hasCalculatorToggle": false,
+    "hasSections": true,
+    "hasQuestionType": true,
+    "dataBooklet": null,
+    "gradeBoundaries": {
+      "sl": [17, 29, 43, 55, 67, 79],
+      "hl": [17, 29, 43, 55, 67, 79]
+    },
+    "papers": [
+      {
+        "code": "P1",
+        "label": "Paper 1 (MCQ)",
+        "shortLabel": "P1 · MCQ",
+        "badge": "MCQ",
+        "calculator": false,
+        "hlOnly": false,
+        "slMarks": 30,
+        "slMinutes": 45,
+        "hlMarks": 40,
+        "hlMinutes": 60
+      },
+      {
+        "code": "P2",
+        "label": "Paper 2 (Data, Short & Extended)",
+        "shortLabel": "P2 · Data & Essay",
+        "badge": "Data & Extended",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 50,
+        "slMinutes": 75,
+        "hlMarks": 72,
+        "hlMinutes": 135
+      },
+      {
+        "code": "P3",
+        "label": "Paper 3 (Experimental & Option)",
+        "shortLabel": "P3 · Practical & Option",
+        "badge": "Practical / Option",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 35,
+        "slMinutes": 60,
+        "hlMarks": 45,
+        "hlMinutes": 75
+      }
+    ],
+    "sections": [
+      ["A", "Section A (Data-Based & Short)"],
+      ["B", "Section B (Extended Essay / Option)"]
+    ],
+    "questionTypes": [
+      ["mcq", "Multiple Choice"],
+      ["data", "Data-Based"],
+      ["short", "Short Answer"],
+      ["extended", "Extended Essay"]
+    ],
+    "topics": [
+      {
+        "topic": 1,
+        "name": "Cell Biology",
+        "short": "Topic 1",
+        "level": "SL",
+        "subtopics": [
+          { "code": "1.1", "name": "Introduction to Cells", "level": "SL" },
+          { "code": "1.2", "name": "Ultrastructure of Cells", "level": "SL" },
+          { "code": "1.3", "name": "Membrane Structure", "level": "SL" },
+          { "code": "1.4", "name": "Membrane Transport", "level": "SL" },
+          { "code": "1.5", "name": "The Origin of Cells", "level": "SL" },
+          { "code": "1.6", "name": "Cell Division", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 2,
+        "name": "Molecular Biology",
+        "short": "Topic 2",
+        "level": "SL",
+        "subtopics": [
+          { "code": "2.1", "name": "Molecules to Metabolism", "level": "SL" },
+          { "code": "2.2", "name": "Water", "level": "SL" },
+          { "code": "2.3", "name": "Carbohydrates & Lipids", "level": "SL" },
+          { "code": "2.4", "name": "Proteins", "level": "SL" },
+          { "code": "2.5", "name": "Enzymes", "level": "SL" },
+          { "code": "2.6", "name": "Structure of DNA & RNA", "level": "SL" },
+          { "code": "2.7", "name": "DNA Replication, Transcription & Translation", "level": "SL" },
+          { "code": "2.8", "name": "Cell Respiration", "level": "SL" },
+          { "code": "2.9", "name": "Photosynthesis", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 3,
+        "name": "Genetics",
+        "short": "Topic 3",
+        "level": "SL",
+        "subtopics": [
+          { "code": "3.1", "name": "Genes", "level": "SL" },
+          { "code": "3.2", "name": "Chromosomes", "level": "SL" },
+          { "code": "3.3", "name": "Meiosis", "level": "SL" },
+          { "code": "3.4", "name": "Inheritance", "level": "SL" },
+          { "code": "3.5", "name": "Genetic Modification & Biotechnology", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 4,
+        "name": "Ecology",
+        "short": "Topic 4",
+        "level": "SL",
+        "subtopics": [
+          { "code": "4.1", "name": "Species, Communities & Ecosystems", "level": "SL" },
+          { "code": "4.2", "name": "Energy Flow", "level": "SL" },
+          { "code": "4.3", "name": "Carbon Cycling", "level": "SL" },
+          { "code": "4.4", "name": "Climate Change", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 5,
+        "name": "Evolution & Biodiversity",
+        "short": "Topic 5",
+        "level": "SL",
+        "subtopics": [
+          { "code": "5.1", "name": "Evidence for Evolution", "level": "SL" },
+          { "code": "5.2", "name": "Natural Selection", "level": "SL" },
+          { "code": "5.3", "name": "Classification of Biodiversity", "level": "SL" },
+          { "code": "5.4", "name": "Cladistics", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 6,
+        "name": "Human Physiology",
+        "short": "Topic 6",
+        "level": "SL",
+        "subtopics": [
+          { "code": "6.1", "name": "Digestion & Absorption", "level": "SL" },
+          { "code": "6.2", "name": "The Blood System", "level": "SL" },
+          { "code": "6.3", "name": "Defence Against Infectious Disease", "level": "SL" },
+          { "code": "6.4", "name": "Gas Exchange", "level": "SL" },
+          { "code": "6.5", "name": "Neurons & Synapses", "level": "SL" },
+          { "code": "6.6", "name": "Hormones, Homeostasis & Reproduction", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 7,
+        "name": "Nucleic Acids (AHL)",
+        "short": "Topic 7",
+        "level": "HL",
+        "subtopics": [
+          { "code": "7.1", "name": "DNA Structure & Replication", "level": "HL" },
+          { "code": "7.2", "name": "Transcription & Gene Expression", "level": "HL" },
+          { "code": "7.3", "name": "Translation", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 8,
+        "name": "Metabolism, Respiration & Photosynthesis (AHL)",
+        "short": "Topic 8",
+        "level": "HL",
+        "subtopics": [
+          { "code": "8.1", "name": "Metabolism", "level": "HL" },
+          { "code": "8.2", "name": "Cell Respiration", "level": "HL" },
+          { "code": "8.3", "name": "Photosynthesis", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 9,
+        "name": "Plant Biology (AHL)",
+        "short": "Topic 9",
+        "level": "HL",
+        "subtopics": [
+          { "code": "9.1", "name": "Transport in the Xylem", "level": "HL" },
+          { "code": "9.2", "name": "Transport in the Phloem", "level": "HL" },
+          { "code": "9.3", "name": "Growth in Plants", "level": "HL" },
+          { "code": "9.4", "name": "Reproduction in Plants", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 10,
+        "name": "Genetics & Evolution (AHL)",
+        "short": "Topic 10",
+        "level": "HL",
+        "subtopics": [
+          { "code": "10.1", "name": "Meiosis", "level": "HL" },
+          { "code": "10.2", "name": "Inheritance", "level": "HL" },
+          { "code": "10.3", "name": "Gene Pools & Speciation", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 11,
+        "name": "Animal Physiology (AHL)",
+        "short": "Topic 11",
+        "level": "HL",
+        "subtopics": [
+          { "code": "11.1", "name": "Antibody Production & Vaccination", "level": "HL" },
+          { "code": "11.2", "name": "Movement", "level": "HL" },
+          { "code": "11.3", "name": "The Kidney & Osmoregulation", "level": "HL" },
+          { "code": "11.4", "name": "Sexual Reproduction", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 12,
+        "name": "Options (Paper 3)",
+        "short": "Options",
+        "level": "SL",
+        "subtopics": [
+          { "code": "Opt A", "name": "Option A · Neurobiology & Behaviour", "level": "SL" },
+          { "code": "Opt B", "name": "Option B · Biotechnology & Bioinformatics", "level": "SL" },
+          { "code": "Opt C", "name": "Option C · Ecology & Conservation", "level": "SL" },
+          { "code": "Opt D", "name": "Option D · Human Physiology", "level": "SL" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "economics",
+    "code": "ECONOMICS",
+    "name": "Economics",
+    "shortName": "Economics",
+    "group": "Group 3 · Individuals & Societies",
+    "groupNum": 3,
+    "icon": "globe",
+    "tagline": "Microeconomics, macroeconomics, global trade, data response, and quantitative policy.",
+    "accent": "coral",
+    "bundlePath": "data/economics/bundle.js",
+    "jsonPath": "data/economics/all_problems.json",
+    "hasCalculatorToggle": false,
+    "hasSections": false,
+    "hasQuestionType": true,
+    "dataBooklet": null,
+    "gradeBoundaries": {
+      "sl": [14, 27, 41, 53, 65, 76],
+      "hl": [14, 27, 41, 53, 65, 76]
+    },
+    "papers": [
+      {
+        "code": "P1",
+        "label": "Paper 1 (Extended Essay)",
+        "shortLabel": "P1 · Essay",
+        "badge": "Extended Essay",
+        "calculator": false,
+        "hlOnly": false,
+        "slMarks": 25,
+        "slMinutes": 75,
+        "hlMarks": 25,
+        "hlMinutes": 75
+      },
+      {
+        "code": "P2",
+        "label": "Paper 2 (Data Response)",
+        "shortLabel": "P2 · Data Response",
+        "badge": "Data Response",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 40,
+        "slMinutes": 105,
+        "hlMarks": 40,
+        "hlMinutes": 105
+      },
+      {
+        "code": "P3",
+        "label": "Paper 3 (HL Policy & Quantitative)",
+        "shortLabel": "P3 · Policy Paper",
+        "badge": "Policy & Quant",
+        "calculator": true,
+        "hlOnly": true,
+        "slMarks": 0,
+        "slMinutes": 0,
+        "hlMarks": 60,
+        "hlMinutes": 105
+      }
+    ],
+    "sections": [],
+    "questionTypes": [
+      ["essay", "Extended Essay"],
+      ["data", "Data Response"],
+      ["policy", "Quantitative / Policy"]
+    ],
+    "topics": [
+      {
+        "topic": 1,
+        "name": "Introduction to Economics",
+        "short": "Unit 1",
+        "level": "SL",
+        "subtopics": [
+          { "code": "1.1", "name": "What is Economics?", "level": "SL" },
+          { "code": "1.2", "name": "How Do Economists Approach the World?", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 2,
+        "name": "Microeconomics",
+        "short": "Unit 2",
+        "level": "SL",
+        "subtopics": [
+          { "code": "2.1", "name": "Demand", "level": "SL" },
+          { "code": "2.2", "name": "Supply", "level": "SL" },
+          { "code": "2.3", "name": "Competitive Market Equilibrium", "level": "SL" },
+          { "code": "2.4", "name": "Critique of Maximizing Behaviour (Behavioural)", "level": "HL" },
+          { "code": "2.5", "name": "Elasticity of Demand (PED, YED)", "level": "SL" },
+          { "code": "2.6", "name": "Elasticity of Supply (PES)", "level": "SL" },
+          { "code": "2.7", "name": "Role of Government in Microeconomics", "level": "SL" },
+          { "code": "2.8", "name": "Market Failure — Externalities", "level": "SL" },
+          { "code": "2.9", "name": "Market Failure — Public Goods & Common Pool Resources", "level": "SL" },
+          { "code": "2.10", "name": "Market Failure — Asymmetric Information", "level": "HL" },
+          { "code": "2.11", "name": "Market Failure — Market Power & Structures", "level": "HL" },
+          { "code": "2.12", "name": "Market's Inability to Achieve Equity", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 3,
+        "name": "Macroeconomics",
+        "short": "Unit 3",
+        "level": "SL",
+        "subtopics": [
+          { "code": "3.1", "name": "Measuring Economic Activity & Variations", "level": "SL" },
+          { "code": "3.2", "name": "Aggregate Demand & Aggregate Supply (AD/AS)", "level": "SL" },
+          { "code": "3.3", "name": "Macroeconomic Objectives", "level": "SL" },
+          { "code": "3.4", "name": "Economics of Inequality & Poverty", "level": "SL" },
+          { "code": "3.5", "name": "Demand Management — Monetary Policy", "level": "SL" },
+          { "code": "3.6", "name": "Demand Management — Fiscal Policy", "level": "SL" },
+          { "code": "3.7", "name": "Supply-Side Policies", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 4,
+        "name": "The Global Economy",
+        "short": "Unit 4",
+        "level": "SL",
+        "subtopics": [
+          { "code": "4.1", "name": "Benefits of International Trade", "level": "SL" },
+          { "code": "4.2", "name": "Types of Trade Protection", "level": "SL" },
+          { "code": "4.3", "name": "Arguments For & Against Trade Control", "level": "SL" },
+          { "code": "4.4", "name": "Economic Integration", "level": "SL" },
+          { "code": "4.5", "name": "Exchange Rates", "level": "SL" },
+          { "code": "4.6", "name": "Balance of Payments", "level": "SL" },
+          { "code": "4.7", "name": "Sustainable Development", "level": "SL" },
+          { "code": "4.8", "name": "Measuring Development", "level": "SL" },
+          { "code": "4.9", "name": "Barriers to Growth & Development", "level": "SL" },
+          { "code": "4.10", "name": "Growth & Development Strategies", "level": "SL" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "business-management",
+    "code": "BUSINESS",
+    "name": "Business Management",
+    "shortName": "Business Mgmt",
+    "group": "Group 3 · Individuals & Societies",
+    "groupNum": 3,
+    "icon": "briefcase",
+    "tagline": "Strategy, HR, finance & accounts, marketing, operations, and the BM Toolkit.",
+    "accent": "plum",
+    "bundlePath": "data/business-management/bundle.js",
+    "jsonPath": "data/business-management/all_problems.json",
+    "hasCalculatorToggle": false,
+    "hasSections": true,
+    "hasQuestionType": true,
+    "dataBooklet": "IB Business Management Formula Sheet",
+    "gradeBoundaries": {
+      "sl": [15, 28, 42, 54, 65, 76],
+      "hl": [15, 28, 42, 54, 65, 76]
+    },
+    "papers": [
+      {
+        "code": "P1",
+        "label": "Paper 1 (Case Study)",
+        "shortLabel": "P1 · Case Study",
+        "badge": "Case Study",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 30,
+        "slMinutes": 90,
+        "hlMarks": 30,
+        "hlMinutes": 90
+      },
+      {
+        "code": "P2",
+        "label": "Paper 2 (Structured & Quantitative)",
+        "shortLabel": "P2 · Structured",
+        "badge": "Structured & Quant",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 40,
+        "slMinutes": 90,
+        "hlMarks": 50,
+        "hlMinutes": 105
+      },
+      {
+        "code": "P3",
+        "label": "Paper 3 (HL Social Enterprise)",
+        "shortLabel": "P3 · Social Enterprise",
+        "badge": "Social Enterprise",
+        "calculator": true,
+        "hlOnly": true,
+        "slMarks": 0,
+        "slMinutes": 0,
+        "hlMarks": 25,
+        "hlMinutes": 75
+      }
+    ],
+    "sections": [
+      ["A", "Section A (Short / Quantitative)"],
+      ["B", "Section B (Extended Case Response)"]
+    ],
+    "questionTypes": [
+      ["case-study", "Case Study"],
+      ["quantitative", "Quantitative / Finance"],
+      ["extended", "Extended Strategy"]
+    ],
+    "topics": [
+      {
+        "topic": 1,
+        "name": "Introduction to Business Management",
+        "short": "Unit 1",
+        "level": "SL",
+        "subtopics": [
+          { "code": "1.1", "name": "What is a Business?", "level": "SL" },
+          { "code": "1.2", "name": "Types of Business Entities", "level": "SL" },
+          { "code": "1.3", "name": "Business Objectives", "level": "SL" },
+          { "code": "1.4", "name": "Stakeholders", "level": "SL" },
+          { "code": "1.5", "name": "Growth & Evolution", "level": "SL" },
+          { "code": "1.6", "name": "Multinational Companies (MNCs)", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 2,
+        "name": "Human Resource Management",
+        "short": "Unit 2",
+        "level": "SL",
+        "subtopics": [
+          { "code": "2.1", "name": "Intro to Human Resource Management", "level": "SL" },
+          { "code": "2.2", "name": "Organizational Structure", "level": "SL" },
+          { "code": "2.3", "name": "Leadership & Management", "level": "SL" },
+          { "code": "2.4", "name": "Motivation & Demotivation", "level": "SL" },
+          { "code": "2.5", "name": "Organizational (Corporate) Culture", "level": "HL" },
+          { "code": "2.6", "name": "Communication", "level": "SL" },
+          { "code": "2.7", "name": "Industrial / Employee Relations", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 3,
+        "name": "Finance & Accounts",
+        "short": "Unit 3",
+        "level": "SL",
+        "subtopics": [
+          { "code": "3.1", "name": "Introduction to Finance", "level": "SL" },
+          { "code": "3.2", "name": "Sources of Finance", "level": "SL" },
+          { "code": "3.3", "name": "Costs & Revenues", "level": "SL" },
+          { "code": "3.4", "name": "Final Accounts", "level": "SL" },
+          { "code": "3.5", "name": "Profitability & Liquidity Ratio Analysis", "level": "SL" },
+          { "code": "3.6", "name": "Debt / Equity & Efficiency Ratio Analysis", "level": "HL" },
+          { "code": "3.7", "name": "Cash Flow", "level": "SL" },
+          { "code": "3.8", "name": "Investment Appraisal", "level": "SL" },
+          { "code": "3.9", "name": "Budgets & Variance Analysis", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 4,
+        "name": "Marketing",
+        "short": "Unit 4",
+        "level": "SL",
+        "subtopics": [
+          { "code": "4.1", "name": "Introduction to Marketing", "level": "SL" },
+          { "code": "4.2", "name": "Marketing Planning", "level": "SL" },
+          { "code": "4.3", "name": "Sales Forecasting", "level": "HL" },
+          { "code": "4.4", "name": "Market Research", "level": "SL" },
+          { "code": "4.5", "name": "The Seven Ps of the Marketing Mix", "level": "SL" },
+          { "code": "4.6", "name": "International Marketing", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 5,
+        "name": "Operations Management",
+        "short": "Unit 5",
+        "level": "SL",
+        "subtopics": [
+          { "code": "5.1", "name": "Introduction to Operations Management", "level": "SL" },
+          { "code": "5.2", "name": "Operations Methods", "level": "SL" },
+          { "code": "5.3", "name": "Lean Production & Quality Management", "level": "HL" },
+          { "code": "5.4", "name": "Location", "level": "SL" },
+          { "code": "5.5", "name": "Break-Even Analysis", "level": "SL" },
+          { "code": "5.6", "name": "Production Planning", "level": "HL" },
+          { "code": "5.7", "name": "Crisis Management & Contingency Planning", "level": "HL" },
+          { "code": "5.8", "name": "Research & Development", "level": "HL" },
+          { "code": "5.9", "name": "Management Information Systems", "level": "HL" }
+        ]
+      }
+    ]
+  }
+]
