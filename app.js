@@ -388,10 +388,16 @@
         S${415+t*22} ${140-t*300} 560 ${-80+t*256}"/>`;
     }).join('');
     return `<svg class="landscape" viewBox="0 0 525 144" preserveAspectRatio="none" aria-hidden="true">
-      <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M16 14v4m-2-2h4" stroke="#90c7aa" opacity=".48"/></pattern></defs>
+      <defs>
+        <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M16 14v4m-2-2h4" stroke="white" opacity=".25"/></pattern>
+        <linearGradient id="course-wave" gradientUnits="userSpaceOnUse" x2="525">
+          <stop offset=".26" stop-color="var(--highlight)"/>
+          <stop offset=".84" stop-color="var(--wave-end,var(--highlight))"/>
+        </linearGradient>
+      </defs>
       <rect x="30" width="495" height="144" fill="url(#grid)"/>
-      <g fill="none" stroke="var(--lime)" stroke-width=".92">${curves}</g>
-      <path d="M237 0v144M94 ${68+shift}H525" stroke="#c4f8d3" opacity=".44" stroke-dasharray="3 5"/>
+      <g fill="none" stroke="url(#course-wave)" stroke-width=".92">${curves}</g>
+      <path d="M237 0v144M94 ${68+shift}H525" stroke="var(--lime)" opacity=".44" stroke-dasharray="3 5"/>
       <circle cx="237" cy="${68+shift}" r="8" fill="var(--hero)" stroke="var(--lime)"/>
       <circle cx="237" cy="${68+shift}" r="3.5" fill="var(--lime)"/>
     </svg>`;
@@ -400,7 +406,7 @@
     const title = {bank:'Questionbank',guide:'Archetype Guide',mock:'Mock Exams'}[mode];
     document.title = title + ' · ' + course() + ' | IBfolio';
     $$('nav button').forEach(el => el.setAttribute('aria-pressed',el.dataset.value === mode));
-    $('#heading').innerHTML = `${landscape()}<div class="intro"><small>IB ${escape(subject.code)} <i></i> ${level.toUpperCase()}</small><h1>${title}</h1><p>${{
+    $('#heading').innerHTML = `${landscape()}<div class="intro"><small>IB ${escape(subject.code)} <i></i> <span>${level.toUpperCase()}</span></small><h1>${title}</h1><p>${{
       bank:level==='hl' ? 'SL core and HL extensions. Filter by level to practise either set.' : 'Practise by topic and question type.',
       guide:'Explore recurring question patterns and work through examples.',
       mock:'Choose a preset or build a timed paper from the questionbank.'
@@ -1180,10 +1186,10 @@
         S${481+97*u} ${330-434*u} 678 ${5+221*u}" opacity="${.36+u*.62}"/>`;
     });
     return `<svg viewBox="0 0 620 310" class="folio-art" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
-      <defs><pattern id="points" width="31" height="31" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#edffdd" opacity=".34"/></pattern></defs>
+      <defs><pattern id="points" width="31" height="31" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="white" opacity=".34"/></pattern></defs>
       <rect width="620" height="310" fill="url(#points)"/>
       <g fill="none" stroke="var(--lime)" stroke-width="1.15">${lines.join('')}</g>
-      <path d="M363 0v310M54 126h566" stroke="#dcffe4" stroke-dasharray="3 6" opacity=".55"/>
+      <path d="M363 0v310M54 126h566" stroke="white" stroke-dasharray="3 6" opacity=".55"/>
       <circle cx="363" cy="126" r="9" stroke="var(--lime)" fill="var(--hero)"/><circle cx="363" cy="126" r="4" fill="var(--lime)"/>
     </svg>`;
   }
@@ -1213,7 +1219,7 @@
       <div class="saved-grid">${join(savedScopes,entry=>{
         const {id,spec} = entry;
         const s = subjects.get(spec.subject);
-        return `<div class="panel saved-tile"><div><span class="pill t1">${escape(s.shortName)}</span> <span class="pill ${spec.level==='hl'?'hl-badge':'pattern'}">${spec.level.toUpperCase()}</span></div>
+        return `<div class="panel saved-tile" data-accent="${s.accent}"><div><span class="pill t1">${escape(s.shortName)}</span> <span class="pill ${spec.level==='hl'?'hl-badge':'pattern'}">${spec.level.toUpperCase()}</span></div>
           <h3>${escape(spec.name)}</h3><p>${escape(codec.summarize(spec))}</p>
           <div><a class="btn soft" href="${scopeLink(entry)}">Open</a>${button('copy-scope','Copy share link','copy','btn link',id)}</div></div>`;
       })}</div>` : '';
@@ -1331,6 +1337,8 @@
     ready=false;
     document.body.classList.remove('open','focusing','collapsed');
     document.body.classList.toggle('home',!subject);
+    if (subject) document.documentElement.dataset.accent=subject.accent;
+    else delete document.documentElement.dataset.accent;
     document.documentElement.dataset.level=subject?level:'sl';
     for (const dialog of $$('#viewer[open],#scope-dialog[open]')) dialog.close();
     practice=mock=focusRun=activeScope=null;
