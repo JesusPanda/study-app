@@ -24,3 +24,4 @@ AHL archetype = subtopic name (closed list); step titles must be raw strings (`r
 P1/P2 papers are 12 questions each (P1 Nov 2020 = 100 marks, later P1 = 110) with 13-25 page markscheme.
 Text layer drops roots, exponents and inequality signs, so exam pages must be read as images (stack question regions with PIL to save tokens) and each answer re-derived. Estimate: ~50-60k tokens per paper; ~55 P1/P2 papers remain. Best done as parallel sessions, one paper (or year) each, using tools/math_aa_hl/common.py and a per-paper module.
 - P1 2021 Nov: done (12 q, 110 marks)
+- P1 2021 May TZ1: done (12 q, 110 marks)
