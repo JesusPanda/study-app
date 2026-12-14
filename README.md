@@ -11,12 +11,12 @@ An interactive multi-subject **IB Diploma Programme** study platform deployed on
 
 ## Subjects Supported (SL Core + HL Layer)
 
-1. **Mathematics: Analysis & Approaches** (`math-aa`) — **460 SL problems live**, HL skeleton ready
+1. **Mathematics: Analysis & Approaches** (`math-aa`) — **460 SL + 21 HL problems live**
 2. **Mathematics: Applications & Interpretation** (`math-ai`) — SL & HL skeleton ready
 3. **Physics** (`physics`) — Pre-2025 Topics 1–8 Core + 9–12 AHL + Options A–D skeleton ready
 4. **Chemistry** (`chemistry`) — Pre-2025 Topics 1–11 Core + 12–21 AHL + Options A–D skeleton ready
 5. **Biology** (`biology`) — Pre-2025 Topics 1–6 Core + 7–11 AHL + Options A–D skeleton ready
-6. **Economics** (`economics`) — Units 1–4 SL & HL skeleton ready
+6. **Economics** (`economics`) — **228 SL & HL problems live** (Units 1–4, 2020–2026 P1/P2/P3)
 7. **Business Management** (`business-management`) — Units 1–5 SL & HL skeleton ready
 
 ---

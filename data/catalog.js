@@ -1,5 +1,5 @@
 window.IBFOLIO_CATALOG = {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "subjects": {
     "math-aa": {
       "totalProblems": 481,
@@ -78,18 +78,22 @@ window.IBFOLIO_CATALOG = {
       "status": "skeleton"
     },
     "economics": {
-      "totalProblems": 0,
-      "slCount": 0,
-      "hlOnlyCount": 0,
-      "pastPaperCount": 0,
+      "totalProblems": 228,
+      "slCount": 112,
+      "hlOnlyCount": 116,
+      "pastPaperCount": 228,
       "questionbankCount": 0,
       "paperCounts": {
-        "P1": 0,
-        "P2": 0,
-        "P3": 0
+        "P1": 139,
+        "P2": 62,
+        "P3": 27
       },
-      "topicCounts": {},
-      "status": "skeleton"
+      "topicCounts": {
+        "2": 65,
+        "3": 66,
+        "4": 97
+      },
+      "status": "populated"
     },
     "business-management": {
       "totalProblems": 0,
