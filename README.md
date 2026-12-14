@@ -6,7 +6,7 @@ An interactive multi-subject **IB Diploma Programme** study platform deployed on
 
 - **Live Website (IBfolio):** https://mathfolio-k7x4m9.pages.dev/
 - **Backup Branch (Original Mathfolio v1):** `backup/mathfolio-v1` (tag `v1-mathfolio-backup`)
-- **IB Resource Archive (Google Drive):** https://drive.google.com/drive/folders/1gAtiXRnqy_wGXg-dBhtZ12BHP7S_x_4k?usp=drive_link
+- **IB Resource Archive (Google Drive):** https://drive.google.com/drive/folders/1gAtiXRnqy_wGXg-dBhtZ12BHP7S_x_4k?usp=sharing
 
 ## Subjects Supported (SL Core + HL Layer)
 
