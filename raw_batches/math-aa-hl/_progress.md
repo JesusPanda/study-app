@@ -63,3 +63,4 @@ Text layer drops roots, exponents and inequality signs, so exam pages must be re
 - P2 2024 May TZ2: done (12 q, 110 marks)
 - P2 2024 May (none): skipped (unofficial retyped copy of TZ2 with answers)
 - P2 2024 Nov: done (12 q, 110 marks)
+- P2 2025 May TZ1: done (12 q, 110 marks)
