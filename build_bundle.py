@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile IBfolio problem batches across all 7 IB subjects into data/<subject>/bundle.js,
+"""Compile IBfolio problem batches across all IB subjects into data/<subject>/bundle.js,
 data/<subject>/all_problems.json, data/catalog.js, data/catalog.json, subjects.js,
 and backwards-compatible data/bundle.js + data/all_problems.json (Math AA)."""
 import argparse
@@ -80,7 +80,7 @@ def load_subjects():
 def sync_subjects_js(subjects):
     """Keep subjects.js in sync with data/subjects.json."""
     js = "\n".join([
-        "// Auto-synced from data/subjects.json (single source of truth for all 7 IBfolio subjects).",
+        "// Auto-synced from data/subjects.json (single source of truth for all IBfolio subjects).",
         "// Works identically over HTTP(S) and file://.",
         "window.IBFOLIO_BUNDLES = window.IBFOLIO_BUNDLES || {};",
         "window.IBFOLIO_SUBJECTS = " + json.dumps(subjects, ensure_ascii=False) + ";",
@@ -354,7 +354,9 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
             p["marks"] = int(p.get("marks") or (1 if p.get("questionType") == "mcq" else 6))
             p["paper"] = paper_code
             p["calculator"] = bool(p.get("calculator", paper_def.get("calculator", True)))
-            if subject.get("hasSections"):
+            if paper_def.get("hasSections") is False:
+                p["section"] = ""
+            elif subject.get("hasSections"):
                 raw_sec = str(p.get("section", "")).upper()
                 if raw_sec in ("A", "B", "C"):
                     p["section"] = raw_sec

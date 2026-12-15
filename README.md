@@ -1,6 +1,6 @@
 # IBfolio
 
-An interactive multi-subject **IB Diploma Programme** study platform deployed on Cloudflare Pages, evolving Mathfolio into a unified hub for **7 IB subjects** (SL + HL), custom shareable study scopes, archetype drills, Focus Mode, timed mock exams with PDF export, and optional cross-device sync via Google Sign-In + Cloudflare D1.
+An interactive multi-subject **IB Diploma Programme** study platform deployed on Cloudflare Pages, evolving Mathfolio into a unified hub for **8 IB subjects** (SL + HL), custom shareable study scopes, archetype drills, Focus Mode, timed mock exams with PDF export, and optional cross-device sync via Google Sign-In + Cloudflare D1.
 
 ## Links
 
@@ -18,18 +18,19 @@ An interactive multi-subject **IB Diploma Programme** study platform deployed on
 5. **Biology** (`biology`) — Pre-2025 Topics 1–6 Core + 7–11 AHL + Options A–D skeleton ready
 6. **Economics** (`economics`) — **228 SL & HL problems live** (Units 1–4, 2020–2026 P1/P2/P3)
 7. **Business Management** (`business-management`) — Units 1–5 SL & HL skeleton ready
+8. **Environmental Systems and Societies** (`ess`) — [2026 syllabus](https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf) ready for SL and HL, with eight shared topics and three HL lenses.
 
 ---
 
 ## Adding Past Papers or New Subjects (Start Here for Contributors & AI Agents)
 
 > **Instructions for AI Coding Agents (Claude, Codex, Gemini, Cursor, etc.):**
-> If a user asks you to populate **Physics, Chemistry, Biology, Math AI, Math AA HL, Economics, or Business Management** (or any additional IB past papers) into IBfolio, **do NOT throw raw PDFs directly at an LLM and ask for JSON**, and **do NOT invent your own schema or syllabus codes**.
+> If a user asks you to populate **Physics, Chemistry, Biology, Math AI, Math AA HL, Economics, Business Management, or ESS** (or any additional IB past papers) into IBfolio, **do NOT throw raw PDFs directly at an LLM and ask for JSON**, and **do NOT invent your own schema or syllabus codes**.
 >
 > Follow the exact 4-stage pipeline established for Math AA SL:
 > 1. Read **[`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md)** — the complete end-to-end conversion playbook, batching guidelines, verification gates, and hard-won lessons.
 > 2. Read **[`AGENT_GUIDE.md`](AGENT_GUIDE.md)** and **[`SCHEMA.md`](SCHEMA.md)** — exact folder layout, ID prefix rules, and JSON/MCQ schemas.
-> 3. Read **[`data/subjects.json`](data/subjects.json)** — the locked official syllabus subtopic codes, papers, and SL/HL splits for all 7 subjects (note: Physics, Chemistry, and Biology intentionally use **Pre-2025 numbered Topics 1–12 / 1–21 / 1–11 + Options** to match the IB Questionbank archive).
+> 3. Read **[`data/subjects.json`](data/subjects.json)** — the locked official syllabus subtopic codes, papers, and SL/HL splits for all 8 subjects (note: Physics, Chemistry, and Biology intentionally use **Pre-2025 numbered Topics 1–12 / 1–21 / 1–11 + Options** to match the IB Questionbank archive).
 
 ### The 4-Stage Conversion Pipeline (How Math AA SL's 460 Problems Were Built)
 
@@ -64,6 +65,7 @@ diagram/placeholder/live spot-checks → generates data/<subject-id>/bundle.js &
 | `physics` | `compiled_batches/physics/` | `phys-<sl\|hl>-...` | Pre-2025 `1.1`–`8.2` (SL), `9.1`–`12.2` (HL), `Opt A`–`D` | P1 MCQs use `questionType: "mcq"`, `options: [{label, textLatex}]`, `correctOption`. |
 | `chemistry` | `compiled_batches/chemistry/` | `chem-<sl\|hl>-...` | Pre-2025 `1.1`–`11.3` (SL), `12.1`–`21.1` (HL), `Opt A`–`D` | Same P1 MCQ format; use standard KaTeX (`\text{H}_2\text{O}`, `\rightleftharpoons`). |
 | `biology` | `compiled_batches/biology/` | `bio-<sl\|hl>-...` | Pre-2025 `1.1`–`6.6` (SL), `7.1`–`11.4` (HL), `Opt A`–`D` | Same P1 MCQ format; capture *"any N of the following"* & `OWTTE`/`Accept` in `steps[]`/`msNotes`. |
+| `ess` | `compiled_batches/ess/` | `ess-<sl\|hl>-...` | Topics 1–8 and HL lenses `HL.a`–`HL.c` | P1 case study with resource booklet, P2 short answers, data and structured essays. |
 | `economics` | `compiled_batches/economics/` | `econ-<sl\|hl>-...` | Units `1–4` (`1.1`–`4.10`, HL subtopics marked) | P1 `essay` (AO1–AO4 rubric steps), P2 `data` (stimulus in `statementLatex`), P3 `policy` (HL). |
 | `business-management` | `compiled_batches/business-management/` | `bm-<sl\|hl>-...` | Units `1–5` (`1.1`–`5.9`, HL subtopics marked) | `case-study` / `quantitative` / `extended`; financial tables in GFM Markdown; BM Toolkit archetypes. |
 
@@ -83,7 +85,7 @@ See [`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md) for the com
 
 ## Key Features
 
-- **Unified Landing Page & Subject Workspaces:** Browse all 7 IB subjects from `/` with live problem counts, paper breakdowns, bespoke subject artwork, last-course memory across devices, SL/HL quick launch, and saved custom study scopes.
+- **Unified Landing Page & Subject Workspaces:** Browse all 8 IB subjects from `/` with live problem counts, paper breakdowns, bespoke subject artwork, last-course memory across devices, SL/HL quick launch, and saved custom study scopes.
 - **SL Base + HL Toggle:** Enable HL mode in any subject to layer HL-only topics, HL-only papers (e.g., Paper 3), and HL problems on top of the SL base—with each subject's complementary HL accent theme.
 - **Custom Study Scopes (`+ Create`) & Shareable Links:** Build custom test/exam focus scopes by selecting specific topics, subtopics, papers, and filters directly in the UI. Each scope encodes into a tiny shareable URL token (`#/<subject>/<level>?scope=...`) stored locally and synced via Cloudflare D1 without duplicating question data.
 - **Subject-Specific Paper & Question Characteristics:** Adapts filters, badges (GDC/No GDC, MCQ, Data Booklet, Essay, Case Study, Policy Paper), interactive Paper 1 MCQ choices, and mock exam presets per subject.
@@ -93,7 +95,7 @@ See [`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md) for the com
 ```text
 ├── index.html                      # IBfolio SPA entry point (Landing Page + Subject Workspaces)
 ├── privacy.html                    # Privacy policy (/privacy)
-├── subjects.js                     # Canonical 7-subject registry (synced from data/subjects.json)
+├── subjects.js                     # Canonical 8-subject registry (synced from data/subjects.json)
 ├── scopes.js                       # Compact custom study scope link codec & matcher
 ├── app.js                          # Routing, Landing Page, Subject Workspace, Custom Scopes, Mock Builder
 ├── sync.js                         # Optional Google Sign-In & Cloudflare D1 progress + scope link sync
@@ -102,7 +104,7 @@ See [`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md) for the com
 ├── _routes.json                    # Routes /api/* to _worker.js; serves static assets directly
 ├── _headers                        # X-Robots-Tag: noindex, nofollow
 ├── data/
-│   ├── subjects.json               # Single source of truth for all 7 IB subjects
+│   ├── subjects.json               # Single source of truth for all 8 IB subjects
 │   ├── catalog.js/.json            # Lightweight landing-page problem counts
 │   ├── <subject-id>/               # Per-subject lazy-loaded bundle.js & all_problems.json
 │   └── bundle.js/.json             # Backwards-compatible Math AA bundle

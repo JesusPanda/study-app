@@ -108,6 +108,19 @@ window.IBFOLIO_CATALOG = {
       },
       "topicCounts": {},
       "status": "skeleton"
+    },
+    "ess": {
+      "totalProblems": 0,
+      "slCount": 0,
+      "hlOnlyCount": 0,
+      "pastPaperCount": 0,
+      "questionbankCount": 0,
+      "paperCounts": {
+        "P1": 0,
+        "P2": 0
+      },
+      "topicCounts": {},
+      "status": "skeleton"
     }
   }
 };
