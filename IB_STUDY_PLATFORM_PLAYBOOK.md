@@ -1,6 +1,6 @@
 # Past Papers → IBfolio Data: Conversion Playbook
 
-> **What this guide is for:** IBfolio's 7-subject frontend, routing, SL/HL layering, custom study scopes, and compiler (`build_bundle.py`) are already built. This playbook explains the exact **4-stage pipeline, techniques, and hard-won lessons** used to convert raw IB past papers + official markschemes (hundreds of questions) into **clean, verified, schema-compliant JSON batches + diagram PNGs** ready to compile into IBfolio—for **any IB subject**, using **any AI coding agent** (Claude, Codex, Gemini, Cursor, etc.).
+> **What this guide is for:** IBfolio's 8-subject frontend, routing, SL/HL layering, custom study scopes, and compiler (`build_bundle.py`) are already built. This playbook explains the exact **4-stage pipeline, techniques, and hard-won lessons** used to convert raw IB past papers + official markschemes (hundreds of questions) into **clean, verified, schema-compliant JSON batches + diagram PNGs** ready to compile into IBfolio—for **any IB subject**, using **any AI coding agent** (Claude, Codex, Gemini, Cursor, etc.).
 >
 > **Important IBfolio Contract Alignment:** Before writing a single question, ALWAYS read [`data/subjects.json`](data/subjects.json) and [`SCHEMA.md`](SCHEMA.md). In this repository:
 > - **IDs must match `^[A-Za-z0-9._-]{1,128}$`** (use hyphens like `phys-hl-2023-May-P2-TZ1-Q4`, **never colons `:`**).
@@ -102,7 +102,7 @@ Each raw batch gets converted into a matching `compiled_batches/<subject-id>/<ba
    - **Use standard GFM pipe tables** (`| Col 1 | Col 2 |`) for data/probability/frequency tables, `**bold**` for emphasis, and single backticks (`` `1-Var Stats` ``) for calculator/code commands.
    - **Avoid LaTeX double-backtick smart quotes** (`` ``text'' ``)—use standard quotes (`"text"` or `“text”`) so Markdown inline code parsers never mis-pair them.
 6. **Preserve stable, globally unique IDs and diagram paths:**
-   - Every `id` MUST match `^[A-Za-z0-9._-]{1,128}$` (NO colons!) and be **globally unique across all 7 subjects**.
+   - Every `id` MUST match `^[A-Za-z0-9._-]{1,128}$` (NO colons!) and be **globally unique across all 8 subjects**.
    - Prefix all new subjects/HL IDs with the subject slug:
      - `math-aa-hl-<year>-<session>-<paper>-<tz>-Q<n>` (never modify existing unprefixed Math AA SL IDs!)
      - `math-ai-<level>-<year>-<session>-<paper>-<tz>-Q<n>`
@@ -122,7 +122,7 @@ After all batches for a subject are compiled into `compiled_batches/<subject-id>
 
 ```bash
 python build_bundle.py --subject <subject-id>
-# or compile all 7 subjects at once:
+# or compile all 8 subjects at once:
 python build_bundle.py
 ```
 
@@ -149,7 +149,7 @@ Then verify **all 6 mandatory quality gates** before committing / opening a PR:
 
 ## Stage 5 — Subject-by-Subject IBfolio Adaptation Matrix
 
-All 7 subjects are pre-configured in [`data/subjects.json`](data/subjects.json). Follow each subject's exact buckets and fields:
+All 8 subjects are pre-configured in [`data/subjects.json`](data/subjects.json). Follow each subject's exact buckets and fields:
 
 | Subject (`id`) | Batch Folder & ID Prefix | Locked Syllabus Buckets (`data/subjects.json`) | Paper & Solution Conventions |
 | :--- | :--- | :--- | :--- |
@@ -158,6 +158,7 @@ All 7 subjects are pre-configured in [`data/subjects.json`](data/subjects.json).
 | **Physics SL/HL** (`physics`) | `compiled_batches/physics/`<br>`phys-<sl\|hl>-...` | **Pre-2025 numbered:** Topics `1–8` Core (`SL`), `9–12` AHL (`HL`), `Opt A`–`Opt D` | - **P1 (MCQ, No Calc):** `questionType: "mcq"`, `marks: 1`, `parts: []`, `options: [{label:"A", textLatex:"..."}...]`, `correctOption: "B"`, concise distractor rationale in `steps[]`.<br>- **P2 & P3:** `questionType: "short" \| "data" \| "extended"`, `section: "A" \| "B"`. Crop circuit/ray/graph diagrams tightly. |
 | **Chemistry SL/HL** (`chemistry`) | `compiled_batches/chemistry/`<br>`chem-<sl\|hl>-...` | **Pre-2025 numbered:** Topics `1–11` Core (`SL`), `12–21` AHL (`HL`), `Opt A`–`Opt D` | Same P1 MCQ (`options` + `correctOption`) and P2/P3 setup as Physics. Write chemical formulas cleanly in standard KaTeX (`\text{H}_2\text{SO}_4`, `\rightleftharpoons`, `\Delta H^\circ`) so they parse cleanly without extra KaTeX plugins—verify in the KaTeX CLI gate! |
 | **Biology SL/HL** (`biology`) | `compiled_batches/biology/`<br>`bio-<sl\|hl>-...` | **Pre-2025 numbered:** Topics `1–6` Core (`SL`), `7–11` AHL (`HL`), `Opt A`–`Opt D` | Same P1 MCQ (`options` + `correctOption`) and P2/P3 setup. Biology markschemes rely heavily on mark-point lists (*"any 3 of the following"*) and `Accept / Do not accept / OWTTE` rules—capture those cleanly as bulleted lists in `steps[]` and `msNotes`. |
+| **ESS SL/HL** (`ess`) | `compiled_batches/ess/`<br>`ess-<sl\|hl>-...` | First assessment 2026, topics 1–8 plus `HL.a`–`HL.c` | Pair P1 with its resource booklet and omit the section. P2 uses section A for short answers and data, section B for structured essays. |
 | **Economics SL/HL** (`economics`) | `compiled_batches/economics/`<br>`econ-<sl\|hl>-...` | Units `1–4` (`1.1`–`4.10`; HL subtopics `2.4`, `2.10`–`2.12`) | - **P1 (`questionType: "essay"`):** Structure `steps[]` by rubric: `1. Definitions [AO1]`, `2. Required Diagram(s) [AO2/AO4]`, `3. Analysis Chain [AO2]`, `4. Real-World Example & Evaluation [AO3]`, plus markband summary in `msNotes`.<br>- **P2 (`questionType: "data"`):** Put the news extract/tables cleanly in `statementLatex` (Markdown tables + paragraphs) shared across `parts[]`.<br>- **P3 (`questionType: "policy"`, HL only):** Calculation & policy `steps[]`. |
 | **Business Management SL/HL** (`business-management`) | `compiled_batches/business-management/`<br>`bm-<sl\|hl>-...` | Units `1–5` (`1.1`–`5.9`; HL subtopics marked in `data/subjects.json`) | `questionType: "case-study" \| "quantitative" \| "extended"`, `section: "A" \| "B"`. Put case stimulus/financial tables in `statementLatex` using GFM Markdown tables; tag archetypes by BM Toolkit tool/concept (`Break-Even`, `NPV`, `Cash Flow`, `Ansoff`, `Ratio Analysis`). |
 

@@ -87,6 +87,7 @@
     atom:'M13 12a1 1 0 1 1-2 0 1 1 0 1 1 2 0M3 3C10-3 27 16 21 21S-3 9 3 3M3 21C-3 15 15-3 21 3S9 27 3 21',
     flask:'M8 3h8M10 3v6L3 19q-1 2 2 2h14q3 0 2-2L14 9V3M7 14q2-2 5 0t5 0',
     dna:'M2 14c9 0 8 8 8 8M14 2c0 8 8 8 8 8M2 21C5 6 19 19 22 3M5 15l4 4M15 5l4 4M9 12l3 3M12 9l3 3',
+    sprout:'M12 17v-6c0-5 4-8 10-8 0 6-4 9-10 9M12 15C6 15 2 12 2 6c6 0 10 3 10 9M2 20q2.5-2 5 0t5 0 5 0 5 0',
     globe:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-9 10 0 20 9-10 0-20',
     briefcase:'M2 7h20v13H2zM8 7V4h8v3M2 11q10 5 20 0M12 12v4',
     focus:'M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
@@ -296,6 +297,7 @@
   const subjectScopes = () => savedScopes.filter(x=>x.spec.subject === subject.id);
   const scopeLink = ({spec,token}) => '#/'+spec.subject+'/'+spec.level+'?scope='+encodeURIComponent(token);
   const hlBadge = item => item.level==='HL' ? '<span class="hl-badge">HL</span>' : '';
+  const topicLabel = t => t.numbered===false ? escape(t.name) : `${t.topic}. ${escape(t.name)} ${hlBadge(t)}`;
   const eligible = (p,l) => l === 'hl' || p.level !== 'HL';
   let page = 1, expanded = 0, practice = null, mock = null, building = true;
   const pageSize = 12;
@@ -357,7 +359,9 @@
       </section><section><h2>Syllabus</h2>${join(syllabus, topic => {
         const {topic:t,name,subtopics} = topic;
         return `<button class="topic ${filters.topic === t ? 'active' : ''}" data-action="topic" data-value="${t}" aria-expanded="${expanded === t}">
-          <span class="number t${t}">${t}</span><span>${escape(name)} ${hlBadge(topic)}</span><span class="num">${numbers.get(t)||0}</span>${icon(expanded === t ? 'down' : 'right')}</button>
+          ${topic.numbered===false ? `<span class="number t1">${icon('layers')}</span>${escape(name)}` :
+            `<span class="number t${t}">${t}</span><span>${escape(name)} ${hlBadge(topic)}</span>`}
+          <span class="num">${numbers.get(t)||0}</span>${icon(expanded === t ? 'down' : 'right')}</button>
         ${expanded === t ? `<div class="subs">${join(subtopics, sub =>
           `<button data-action="sub" data-value="${escape(sub.code)}" aria-pressed="${filters.sub === sub.code}"><span>${escape(sub.code)} ${escape(sub.name)} ${hlBadge(sub)}</span><span class="num">${numbers.get(sub.code)||0}</span></button>`)}</div>` : ''}`;
       })}
@@ -372,12 +376,20 @@
     renderMath(el);
   }
 
+  function syncSectionFilter(container) {
+    const section = container.querySelector('[data-filter=section]');
+    if (!section) return;
+    const paper = container.querySelector('[data-filter=paper]').value;
+    section.disabled = subject.papers.find(p=>p.code===paper)?.hasSections===false;
+    if (section.disabled) section.value = '';
+  }
   function filterBar() {
     $('#filters').innerHTML = `<div class="filter-bar panel">
       <div class="search-row"><label class="search">${icon('search')}<input type="search" id="query" aria-label="Search questions" placeholder="Search questions, topics or keywords…" value="${escape(filters.query)}"></label>
       ${select('sort','Sort',sortOptions,filters.sort,'sort')}</div>
       <div class="select-row">${join(Object.entries(filterOptions(level,true)),
         ([k,options])=>select(k,filterLabels[k],options,filters[k]))}</div></div>`;
+    syncSectionFilter($('#filters'));
   }
   function printMenu() {
     return `<details class="print-menu"><summary class="btn primary">${icon('print')}<span>Export / Print Full PDF</span><span class="compact">PDF</span> ${icon('down')}</summary>
@@ -480,8 +492,25 @@
       ${join(heights,(h,i)=>point(i*55+26,-h-28,4.5))}
     </g>`;
   }
+  function watershedArt() {
+    return `<g stroke-width="2">
+      <g transform="translate(343 62)" stroke="var(--wave-end,var(--highlight))">
+        <circle r="26" fill="currentColor" fill-opacity=".09"/>
+        ${series(24,i=>`<path transform="rotate(${i*15})" d="M0 -33v-7"/>`)}
+      </g>
+      <path d="M296 86l23-17 40 28 32-19 64 43H296Z" fill="var(--hero)"/>
+      <path d="M52 121 148 54l44 32 64-61 106 96Z" fill="var(--hero)"/>
+      <path d="m120 74 25-2 8 9 10-7 19 5m33-15 24-5 12 10 15-17 24 4"/>
+      <path d="M226 121q75-51 191 0ZM80 121q58-53 164-12l36 12Z" fill="var(--hero)"/>
+      <path d="M44 121h424"/>
+      <g stroke-width="1.25" opacity=".8">
+        ${series(7,i=>`<path d="M${65+i*17} ${130+i*8}H${i<2?207:192}M${i<3?311:343} ${130+i*8}H${449-i*15}"/>`)}
+      </g>
+      <path d="M253 121c84 12-91 19 7 36s-29 28-29 28h53s92-18 1-31 79-19-22-33Z" fill="currentColor" fill-opacity=".12"/>
+    </g>`;
+  }
   const courseDrawings = {'math-ai':regressionArt,physics:atomicArt,chemistry:moleculeArt,
-    biology:helixArt,economics:marketArt,'business-management':growthArt};
+    biology:helixArt,ess:watershedArt,economics:marketArt,'business-management':growthArt};
   function courseArt(s,home=false) {
     const draw=courseDrawings[s.id];
     if (!draw) return home ? folioArt() : landscape();
@@ -685,12 +714,12 @@
       ${button('browse','Exit scope','','btn link')}</div>` : '';
   }
   function skeleton() {
-    const options = syllabus.some(t=>t.short==='Options');
+    const extras = syllabus.filter(t=>t.short==='Options' || t.numbered===false);
     const onlyHL = level==='hl' && problems.length;
     return `<section class="panel empty syllabus-empty">${icon(subject.icon)}
       <h3>${escape(course())} · ${onlyHL?'HL questions are pending':'Syllabus ready'}</h3>
       <p>${onlyHL?'The SL core is available now. ':'Explore the syllabus and save a study scope while the first questions are being prepared. '}
-        ${count(syllabus.length-Number(options),'topic')}${options?' + options':''} · ${escape(subject.dataBooklet || 'No data booklet')}</p>
+        ${count(syllabus.length-extras.length,'topic')}${join(extras,t=>' + '+escape(t.short))} · ${escape(subject.dataBooklet || 'No data booklet')}</p>
       <div>${join(subjects.papersFor(subject,level),p=>`<div><b>${escape(p.shortLabel)}</b>
         <span>${p[level+'Marks']} marks · ${p[level+'Minutes']} min</span></div>`)}</div>
       ${onlyHL?button('browse','Browse SL core','library','btn soft'):button('create-scope','Create study scope','plus','btn soft')}
@@ -709,7 +738,7 @@
       const pages = Math.ceil(items.length/pageSize);
       page = Math.max(1, Math.min(page,pages));
       const start = (page-1)*pageSize;
-      const active = [filters.sub || (filters.topic ? 'Topic '+filters.topic : ''),filters.archetype].filter(Boolean).join(' · ');
+      const active = [filters.sub || syllabus.find(t=>t.topic===filters.topic)?.short,filters.archetype].filter(Boolean).join(' · ');
       el.innerHTML = `<div class="results-bar"><span role="status"><strong>${count(list.length)}</strong> <span>·</span> ${mode === 'guide' ? count(items.length,'archetype') : count(sum(list),'mark')}${active ? ' · '+math(active) : ''}</span>
         <button data-action="reset" class="btn link" aria-label="Reset filters">${icon('reset')}<span>Reset filters</span><span class="compact">Reset</span></button>${mode === 'bank' && list.length ? `<button class="btn focus-trigger" data-action="focus" title="Focus mode" aria-label="Focus mode">${icon('focus')}<span>Focus</span></button>${printMenu()}` : ''}</div>
         ${items.length ? join(items.slice(start,start+pageSize),(item,i) => mode === 'guide' ? pattern(item) : card(item,i+start)) :
@@ -753,7 +782,7 @@
       <div class="preset-grid featured">${join(presets.slice(0,papers.length),presetTile)}</div>
       ${saved.length ? `<h2 class="section-title">Study scope mocks</h2><div class="preset-grid">${join(presets.slice(papers.length),(p,i)=>presetTile(p,papers.length+i))}</div>` : ''}
       <section class="builder panel"><h3>Custom Mock Builder</h3>
-        <fieldset><legend>Select topics</legend>${join(syllabus,t=>`<label class="choice"><input type="checkbox" value="${t.topic}" ${custom.topics.has(t.topic)?'checked':''}>${t.topic}. ${escape(t.name)} ${hlBadge(t)}</label>`)}</fieldset>
+        <fieldset><legend>Select topics</legend>${join(syllabus,t=>`<label class="choice"><input type="checkbox" value="${t.topic}" ${custom.topics.has(t.topic)?'checked':''}>${topicLabel(t)}</label>`)}</fieldset>
         <div class="custom-row"><div>Paper${select('customPaper','Mock paper',filterOptions(level).paper,custom.paper)}</div>
         <div>Target marks${select('customMarks','Target marks',marks.map(m=>[m,m]),custom.marks)}</div>
         ${button('generate','Generate Fresh Mock','shuffle','btn primary')}</div><div id="builder-error" role="alert"></div></section>
@@ -1072,7 +1101,7 @@
     const selected = spec.subtopics && new Set(spec.subtopics);
     $('#scope-tree').innerHTML = join(subjects.topicsFor(subject,spec.level),topic=>
       `<div class="picker-topic"><div><input type="checkbox" class="parent-check" aria-label="All of ${escape(topic.name)}">
-        <button type="button" data-action="expand-scope" aria-expanded="false">${topic.topic}. ${escape(topic.name)} ${hlBadge(topic)}${icon('down')}</button></div>
+        <button type="button" data-action="expand-scope" aria-expanded="false">${topicLabel(topic)}${icon('down')}</button></div>
         <div class="picker-subs" hidden>${join(topic.subtopics,sub=>`<label><input type="checkbox" value="${escape(sub.code)}"
           ${!selected || selected.has(sub.code)?'checked':''}><span>${escape(sub.code)} ${escape(sub.name)} ${hlBadge(sub)}</span></label>`)}</div></div>`);
     $('#scope-filters').innerHTML = join(Object.entries(filterOptions(spec.level)),([key,options])=>
@@ -1090,6 +1119,7 @@
     return spec;
   }
   function updatePicker() {
+    syncSectionFilter($('#scope-filters'));
     for (const el of $$('.picker-topic')) {
       const parent = el.querySelector('.parent-check');
       const n = el.querySelectorAll('.picker-subs input:checked').length;
@@ -1291,6 +1321,10 @@
     else if (key==='customPaper') custom.paper=el.value;
     else {
       filters[key] = el.value;
+      if (key==='paper') {
+        syncSectionFilter($('#filters'));
+        filters.section = $('#filters [data-filter=section]')?.value || '';
+      }
       if (key==='archetype') {refresh();closeSidebar();}
       else {page=1;results();}
     }
@@ -1340,7 +1374,7 @@
     hero.dataset.level=courseLevel;
     hero.innerHTML = `${courseArt(s,true)}
       <div><h1>IB Diploma practice</h1>
-      <p>Practise with real IB past papers and questionbank exercises. Plan your revision across seven subjects at SL and HL.</p>
+      <p>Practise with real IB past papers and questionbank exercises. Plan your revision across ${subjects.all().length} subjects at SL and HL.</p>
       <a class="btn" href="#/${key}">Open ${escape(s.shortName)} ${courseLevel.toUpperCase()} ${icon('right')}</a>
       <span>${live ? count(live)+' live' : 'Syllabus ready'}</span></div>`;
   }
@@ -1358,10 +1392,14 @@
     if (!$('#catalog')) return;
     const query = $('#subject-search').value.toLowerCase().trim();
     const groups = new Map();
-    for (const s of subjects.all()) {
-      if (![s.name,s.shortName,s.code,s.group,s.id].join(' ').toLowerCase().includes(query)) continue;
-      if (!groups.has(s.group)) groups.set(s.group,[]);
-      groups.get(s.group).push(s);
+    // An exact course code takes priority over substrings such as the "ess" in Business.
+    const exact = subjects.all().find(s=>s.code.toLowerCase()===query);
+    for (const s of exact ? [exact] : subjects.all()) {
+      const primary = [s.name,s.shortName,s.code,s.group,s.id].join(' ').toLowerCase().includes(query);
+      const group = primary ? s.group : s.alsoIn;
+      if (!primary && !group?.toLowerCase().includes(query)) continue;
+      if (!groups.has(group)) groups.set(group,[]);
+      groups.get(group).push(s);
     }
     $('#my-scopes').innerHTML = savedScopes.length ? `<h2>My study scopes</h2>
       <div class="saved-grid">${join(savedScopes,entry=>{
