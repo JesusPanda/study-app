@@ -25,6 +25,7 @@ async function checkFilters(browser) {
   assert.equal(await p.locator('#filters .source-label').innerText(),'Past papers');
   assert.equal(await p.locator('[data-filter=sourceType], #choices-year input[value=QB]').count(),0);
   await act(p,'create-scope');
+  assert.equal(await p.locator('#include-earlier').count(),0);
   assert.equal(await p.locator('#scope-count').innerText(),past.length+' questions');
   assert.equal(await p.locator('#scope-filters .source-label').innerText(),'Past papers');
   await p.keyboard.press('Escape');
@@ -76,6 +77,68 @@ async function checkFilters(browser) {
   assert.equal(await resultCount(),physics.filter(q=>q.sourceType==='past-paper').length+' questions');
   await context.close();
   console.log('PASS past papers, combined filters, reset, keyboard dismissal and mobile selection');
+}
+async function checkPhysicsScopes(browser) {
+  const context = await profile(browser);
+  const p = await context.newPage();
+  p.on('pageerror',e=>errors.push(String(e)));
+  await p.goto(url+'#/physics/hl');
+  await act(p,'create-scope');
+  const questions = JSON.parse(fs.readFileSync(file('data/physics/all_problems.json'))).problems;
+  const old = questions.filter(q=>q.syllabus==='2016');
+  const rules = await p.evaluate(()=>window.IBfolioPhysicsMatches);
+  const codes = await p.evaluate(()=>IBfolioScopes.getAllSubtopics(IBfolioSubjects.get('physics'),'hl'));
+  assert.deepEqual(Object.keys(rules),codes.filter(c=>/^[A-E]\./.test(c)));
+  for (const rule of Object.values(rules)) {
+    for (const [field,key] of [['subtopics','subtopic'],['archetypes','archetype'],['questions','id']]) {
+      for (const value of rule[field]||[]) assert.ok(old.some(q=>q[key]===value),value);
+    }
+  }
+  const scopeCount = () => p.locator('#scope-count').innerText();
+  const earlier = p.locator('#include-earlier');
+  const sub = code=>p.locator('.picker-subs input[value="'+code+'"]');
+  const topic = name=>p.locator('.picker-topic').filter({hasText:name}).locator('button');
+  assert.ok(await earlier.isChecked());
+  assert.match(await p.locator('.picker-topic button').first().innerText(),/Theme A/);
+  await act(p,'clear-all');
+  await topic('Theme A').click();
+  await sub('A.1').check();
+  const motion = questions.filter(q=>['A.1','2.1'].includes(q.subtopic) || q.secondarySubtopics?.includes('2.1'));
+  const exact = questions.filter(q=>q.subtopic==='A.1').length;
+  assert.equal(await scopeCount(),motion.length+' questions');
+  assert.match(await p.locator('#earlier-count').innerText(),new RegExp('^'+(motion.length-exact)+' questions'));
+  await earlier.uncheck();
+  assert.equal(await scopeCount(),exact+' questions');
+  await earlier.check();
+  await topic('2. Mechanics').click();
+  await sub('2.1').check();
+  assert.equal(await scopeCount(),motion.length+' questions');
+  await sub('2.1').uncheck();
+  await sub('A.4').check();
+  const rigid = questions.filter(q=>q.subtopic==='A.4'||q.archetype==='Rigid Body Mechanics & Rotational Dynamics');
+  assert.equal(await scopeCount(),motion.length+rigid.length+' questions');
+  await sub('A.4').uncheck();
+  await p.selectOption('#scope-filters [data-filter=paper]','P1');
+  assert.equal(await scopeCount(),motion.filter(q=>q.paper==='P1').length+' questions');
+  await p.selectOption('#scope-filters [data-filter=paper]','');
+  await p.fill('#scope-name','Kinematics');
+  await p.click('#scope-form [value=study]');
+  await p.waitForURL('**/#/physics/hl?scope=*');
+  await p.reload();
+  await p.locator('#scope-banner strong').waitFor();
+  assert.equal(await p.locator('.results-bar strong').innerText(),motion.length+' questions');
+  await act(p,'edit-scope');
+  assert.ok(await earlier.isChecked());
+  assert.deepEqual(await p.locator('.picker-subs input:checked').evaluateAll(nodes=>nodes.map(n=>n.value)),['A.1']);
+  await p.selectOption('[data-filter=scopeLevel]','sl');
+  assert.equal(await scopeCount(),motion.filter(q=>q.level==='SL').length+' questions');
+  await p.keyboard.press('Escape');
+  const legacy = await p.evaluate(()=>IBfolioScopes.encode({subject:'physics',level:'hl',subtopics:['A.1'],name:'Exact'}));
+  await p.goto(url+'#/physics/hl?scope='+legacy);
+  await p.locator('#scope-banner strong').filter({hasText:'Exact'}).waitFor();
+  assert.equal(await p.locator('.results-bar strong').innerText(),exact+' questions');
+  await context.close();
+  console.log('PASS Physics syllabus matching, mixed options, deduplication, filters, saved and legacy scopes');
 }
 async function totals(p,saved,done) {
   await p.waitForFunction(([s,d])=>['saved','done'].every((k,i)=>
@@ -194,6 +257,7 @@ async function restore(p,buffer,expected) {
     assert.equal(await c.evaluate(()=>localStorage.getItem('mathfolio.done')),'broken');
     console.log('PASS disabled storage, memory backup, corrupt legacy data');
     await checkFilters(browser);
+    await checkPhysicsScopes(browser);
     const ess = await (await profile(browser)).newPage();
     ess.on('pageerror',e=>errors.push(String(e)));
     await ess.goto(url);

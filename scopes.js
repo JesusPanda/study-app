@@ -94,6 +94,7 @@ window.IBfolioScopes = (() => {
       level,
       name,
       subtopics,
+      includeEarlier: subjectId === 'physics' && input?.includeEarlier === true,
       paper,
       section,
       difficulty,
@@ -115,6 +116,7 @@ window.IBfolioScopes = (() => {
     };
     const bits = packSubtopics(subject, spec.subtopics);
     if (bits) payload.b = bits;
+    if (spec.includeEarlier) payload.earlier = true;
     if (spec.paper) payload.p = spec.paper;
     if (spec.section) payload.sec = spec.section;
     if (spec.difficulty) payload.d = spec.difficulty;
@@ -146,6 +148,7 @@ window.IBfolioScopes = (() => {
         level: payload.l,
         name: payload.n,
         subtopics,
+        includeEarlier: payload.earlier,
         paper: payload.p,
         section: payload.sec,
         difficulty: payload.d,
@@ -176,9 +179,19 @@ window.IBfolioScopes = (() => {
     return `${base}#/${encodeURIComponent(resolved.subject)}/${resolved.level}?scope=${encodeURIComponent(token)}`;
   }
 
+  function matchesEarlier(spec, problem) {
+    if (!spec.includeEarlier || spec.subject !== 'physics' || problem.syllabus !== '2016') return false;
+    return spec.subtopics.some(code => {
+      const rule = window.IBfolioPhysicsMatches?.[code];
+      // Multi-part questions can also cover a directly equivalent secondary topic.
+      return rule?.subtopics?.some(old=>old===problem.subtopic || problem.secondarySubtopics?.includes(old)) ||
+        rule?.archetypes?.includes(problem.archetype) || rule?.questions?.includes(problem.id);
+    });
+  }
+
   function matchesProblem(spec, problem) {
     if (!spec || !problem) return false;
-    if (spec.subtopics.length && !spec.subtopics.includes(problem.subtopic)) return false;
+    if (spec.subtopics.length && !spec.subtopics.includes(problem.subtopic) && !matchesEarlier(spec, problem)) return false;
     if (spec.paper && problem.paper !== spec.paper) return false;
     if (spec.section && problem.section !== spec.section) return false;
     if (spec.difficulty && problem.difficulty !== spec.difficulty) return false;
@@ -194,6 +207,7 @@ window.IBfolioScopes = (() => {
     const bits = [];
     if (spec.subtopics.length) {
       bits.push(`${spec.subtopics.length} subtopic${spec.subtopics.length === 1 ? '' : 's'}`);
+      if (spec.includeEarlier && spec.subtopics.some(code=>window.IBfolioPhysicsMatches?.[code])) bits.push('Includes earlier matches');
     } else {
       bits.push('All topics');
     }
