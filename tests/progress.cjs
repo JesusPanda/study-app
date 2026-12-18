@@ -14,6 +14,69 @@ let problems = bank.problems;
 const btn = (p,kind,i=0) => p.locator('article').nth(i).locator('[data-action='+kind+']');
 const act = (p,action) => p.locator('[data-action='+action+']').first().click();
 const scope = (p,kind) => p.locator('.scope[data-value='+kind+']');
+const filterButton = (p,key) => p.locator('#filters button[data-filter="'+key+'"]');
+const choice = (p,key,value) => p.locator('#choices-'+key+' input[value="'+value+'"]');
+async function checkFilters(browser) {
+  const context = await profile(browser);
+  const p = await tab(context);
+  const resultCount = () => p.locator('.results-bar strong').innerText();
+  const past = bank.problems.filter(q=>q.sourceType==='past-paper' && q.level!=='HL');
+  assert.equal(await resultCount(),past.length+' questions');
+  assert.equal(await p.locator('#filters .source-label').innerText(),'Past papers');
+  assert.equal(await p.locator('[data-filter=sourceType], #choices-year input[value=QB]').count(),0);
+  await act(p,'create-scope');
+  assert.equal(await p.locator('#scope-count').innerText(),past.length+' questions');
+  assert.equal(await p.locator('#scope-filters .source-label').innerText(),'Past papers');
+  await p.keyboard.press('Escape');
+  const legacy = await p.evaluate(()=>IBfolioScopes.encode({subject:'math-aa',level:'sl',sourceType:'questionbank'}));
+  await p.goto(url+'#/math-aa/sl?scope='+legacy);
+  await p.locator('#scope-banner strong').waitFor();
+  assert.equal(await resultCount(),'0 questions');
+  assert.match(await p.locator('#results .empty').innerText(),/only includes Questionbank items/);
+  await p.goto(url+'#/physics/sl');
+  await filterButton(p,'questionType').waitFor();
+  const physics = JSON.parse(fs.readFileSync(file('data/physics/all_problems.json'))).problems;
+  const sl = physics.filter(q=>q.level==='SL' && q.sourceType==='past-paper');
+  let matches = sl;
+  for (const [key,values] of Object.entries({
+    year:['2026','2025','2024'],paper:['P1A','P2'],section:['A','B'],
+    questionType:['mcq','short'],difficulty:['Medium','Hard']
+  })) {
+    await filterButton(p,key).click();
+    assert.equal(await p.locator('.filter-options:visible').count(),1);
+    for (const value of values) await choice(p,key,value).check();
+    matches = matches.filter(q=>values.includes(String(q[key])));
+    assert.equal(await resultCount(),matches.length+' questions');
+    assert.equal(await choice(p,key,'').isChecked(),false);
+  }
+  await p.keyboard.press('Escape');
+  assert.ok(await filterButton(p,'difficulty').evaluate(b=>document.activeElement===b));
+  assert.equal(await p.locator('.filter-options:visible').count(),0);
+  await filterButton(p,'year').click();
+  await choice(p,'year','2026').uncheck();
+  assert.equal(await resultCount(),matches.filter(q=>q.year!==2026).length+' questions');
+  await choice(p,'year','').check();
+  assert.equal(await p.locator('#choices-year input:checked').count(),1);
+  await p.locator('#query').click();
+  assert.equal(await p.locator('.filter-options:visible').count(),0);
+  await act(p,'reset');
+  assert.equal(await resultCount(),sl.length+' questions');
+  await p.setViewportSize({width:360,height:720});
+  await filterButton(p,'paper').click();
+  const box = await p.locator('#choices-paper').boundingBox();
+  assert.ok(box.x>=0 && box.x+box.width<=360);
+  await choice(p,'paper','P1A').check();
+  await choice(p,'paper','P2').check();
+  assert.equal(await resultCount(),sl.filter(q=>['P1A','P2'].includes(q.paper)).length+' questions');
+  await p.goto(url+'#/physics/hl');
+  await filterButton(p,'levelFilter').click();
+  await choice(p,'levelFilter','hl').check();
+  assert.equal(await resultCount(),physics.filter(q=>q.level==='HL' && q.sourceType==='past-paper').length+' questions');
+  await choice(p,'levelFilter','sl').check();
+  assert.equal(await resultCount(),physics.filter(q=>q.sourceType==='past-paper').length+' questions');
+  await context.close();
+  console.log('PASS past papers, combined filters, reset, keyboard dismissal and mobile selection');
+}
 async function totals(p,saved,done) {
   await p.waitForFunction(([s,d])=>['saved','done'].every((k,i)=>
     document.querySelector('.scope[data-value='+k+'] .num')?.textContent === String([s,d][i])),[saved,done]);
@@ -130,6 +193,7 @@ async function restore(p,buffer,expected) {
     assert.match(await c.locator('#progress-warning').textContent(),/could not be read/);
     assert.equal(await c.evaluate(()=>localStorage.getItem('mathfolio.done')),'broken');
     console.log('PASS disabled storage, memory backup, corrupt legacy data');
+    await checkFilters(browser);
     const ess = await (await profile(browser)).newPage();
     ess.on('pageerror',e=>errors.push(String(e)));
     await ess.goto(url);
@@ -140,9 +204,10 @@ async function restore(p,buffer,expected) {
     await ess.locator('#heading .course-art').waitFor();
     assert.equal(await ess.locator('#syllabus .topic').count(),8);
     assert.match(await ess.locator('.syllabus-empty').innerText(),/35 marks · 60 min[\s\S]*60 marks · 120 min/);
-    await ess.selectOption('#filters [data-filter=paper]','P1');
+    await filterButton(ess,'paper').click();
+    await choice(ess,'paper','P1').check();
     assert.ok(await ess.isDisabled('#filters [data-filter=section]'));
-    await ess.selectOption('#filters [data-filter=paper]','P2');
+    await choice(ess,'paper','P2').check();
     assert.ok(await ess.isEnabled('#filters [data-filter=section]'));
     await ess.locator('aside .wordmark').click();
     await card.locator('[href="#/ess/hl"]').click();
@@ -159,6 +224,7 @@ async function restore(p,buffer,expected) {
     await ess.reload();
     await ess.locator('#scope-banner strong').waitFor();
     assert.deepEqual(await ess.evaluate(()=>IBfolioScopes.decode(location.hash.split('scope=')[1]).subtopics),['HL.b']);
+    assert.equal(await ess.evaluate(()=>IBfolioScopes.decode(location.hash.split('scope=')[1]).sourceType),'past-paper');
     await ess.locator('aside .wordmark').click();
     await ess.locator('.home-hero [href="#/ess/hl"]').waitFor();
     await ess.locator('#my-scopes [href^="#/ess/hl?scope="]').waitFor();

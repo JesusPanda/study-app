@@ -517,6 +517,7 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
         "slCount": sl_count,
         "hlOnlyCount": hl_only_count,
         "pastPaperCount": bundle["meta"]["pastPaperCount"],
+        "pastPaperSlCount": sum(1 for p in problems if p["sourceType"] == "past-paper" and p["level"] != "HL"),
         "questionbankCount": bundle["meta"]["questionbankCount"],
         "paperCounts": paper_counts,
         "topicCounts": bundle["meta"]["topicCounts"],
