@@ -1116,7 +1116,7 @@
   let editing;
   function openEditor(entry) {
     editing = entry;
-    const spec = entry?.spec || {level,name:''};
+    const spec = entry?.spec || {level,name:'',includeEarlier:subject.id==='physics'};
     editor.innerHTML = `<form id="scope-form">
       <div class="scope-head"><h2 id="scope-title">${entry?'Edit':'Create'} study scope</h2>
       <button type="button" class="icon-btn" data-action="cancel-scope" aria-label="Close dialog">${icon('x')}</button></div>
@@ -1125,6 +1125,10 @@
           <div>Level${select('scopeLevel','Scope level',[['sl','SL'],['hl','HL']],spec.level)}</div></div>
         <div class="picker-heading"><strong>${escape(subject.shortName)} syllabus</strong>
           ${button('select-all','Select all','','btn link')}${button('clear-all','Clear all','','btn link')}</div>
+        ${subject.id==='physics' ? `<label class="earlier-matches">
+          <input type="checkbox" id="include-earlier" ${spec.includeEarlier?'checked':''}>
+          <span>Include matching pre-2025 questions for Themes A–E
+            <small id="earlier-count"></small></span></label>` : ''}
         <div id="scope-tree"></div>
         <h3>Optional filters</h3><div id="scope-filters"></div>
         <div id="scope-error" role="alert"></div>
@@ -1137,16 +1141,24 @@
           <button class="btn primary" type="submit" value="study">Save &amp; Study</button>
         </div>
       </div></form>`;
-    drawPicker(spec);
+    // A saved empty list means all topics. Clear all in the live picker means none.
+    drawPicker({...spec,subtopics:spec.subtopics?.length ? spec.subtopics : undefined});
     editor.showModal();
   }
   function drawPicker(spec) {
     const selected = spec.subtopics && new Set(spec.subtopics);
-    $('#scope-tree').innerHTML = join(subjects.topicsFor(subject,spec.level),topic=>
+    const topics = subjects.topicsFor(subject,spec.level);
+    const rows = list => join(list,topic=>
       `<div class="picker-topic"><div><input type="checkbox" class="parent-check" aria-label="All of ${escape(topic.name)}">
         <button type="button" data-action="expand-scope" aria-expanded="false">${topicLabel(topic)}${icon('down')}</button></div>
         <div class="picker-subs" hidden>${join(topic.subtopics,sub=>`<label><input type="checkbox" value="${escape(sub.code)}"
           ${!selected || selected.has(sub.code)?'checked':''}><span>${escape(sub.code)} ${escape(sub.name)} ${hlBadge(sub)}</span></label>`)}</div></div>`);
+    if (subject.id==='physics') {
+      // Reorder only the picker. Saved links depend on the registry's original order.
+      const current = topics.filter(t=>t.subtopics.some(sub=>/^[A-E]\./.test(sub.code)));
+      $('#scope-tree').innerHTML = rows(current) + '<h4>Pre-2025 topics and options</h4>' +
+        rows(topics.filter(t=>!current.includes(t)));
+    } else $('#scope-tree').innerHTML = rows(topics);
     $('#scope-filters').innerHTML = join(Object.entries(filterOptions(spec.level)),([key,options])=>
       select(key,filterLabels[key],options,spec[key])) + sourceLabel;
     updatePicker();
@@ -1154,6 +1166,7 @@
   }
   function pickerSpec() {
     const spec = {name:$('#scope-name').value.trim(),subject:subject.id,sourceType:'past-paper',
+      includeEarlier:!!$('#include-earlier')?.checked,
       level:$('#scope-dialog [data-filter=scopeLevel]').value};
     for (const el of $$('#scope-filters select')) spec[el.dataset.filter]=el.value;
     const boxes = $$('.picker-subs input');
@@ -1176,8 +1189,14 @@
     const spec = pickerSpec();
     const empty = spec.subtopics?.length===0;
     const normalized = codec.normalizeSpec(spec);
-    const total = empty?0:data.problems.filter(p=>eligible(p,spec.level)&&codec.matchesProblem(normalized,p)).length;
-    $('#scope-count').textContent = count(total);
+    const matches = empty ? [] : data.problems.filter(p=>eligible(p,spec.level)&&codec.matchesProblem(normalized,p));
+    $('#scope-count').textContent = count(matches.length);
+    const earlier = $('#earlier-count');
+    if (earlier) {
+      const added = normalized.subtopics.length ? matches.filter(p=>!normalized.subtopics.includes(p.subtopic)).length : 0;
+      earlier.textContent = added ? count(added)+' added from older papers.' :
+        'Older topics selected below are always included.';
+    }
     $('#scope-error').textContent = empty?'Select at least one subtopic.':'';
     $$('#scope-form [type=submit]').forEach(btn=>btn.disabled=empty);
   }

@@ -678,13 +678,16 @@ body:not(.home) .contribute,.focusing #scope-banner {display:none}
 .picker-heading {margin:18px 0 6px;flex-wrap:wrap;font-size:14px}
 .picker-heading strong {margin-right:auto}
 .picker-heading .btn {padding-inline:6px}
+.earlier-matches {display:flex;align-items:flex-start;gap:10px;font-size:13px;font-weight:600;cursor:pointer;margin:0 0 12px;padding:10px 12px;border-radius:10px;background:var(--tint)}
+.earlier-matches small {display:block;font-size:12px;font-weight:400;color:var(--muted);margin-top:2px}
 #scope-tree {border:1px solid var(--line);border-radius:10px}
+#scope-tree h4 {margin:0;padding:9px 12px;background:var(--inset);color:var(--muted);font-size:12px;border-block:1px solid var(--line)}
 .picker-topic+.picker-topic {border-top:1px solid var(--line)}
 .picker-topic>div:first-child {padding:0 12px;gap:10px}
 .picker-topic button {flex:1;text-align:left;justify-content:flex-start;font-size:13px;font-weight:600;padding:12px 0}
 .picker-topic .icon {margin-left:auto;width:15px}
 .picker-topic [aria-expanded=true] .icon {transform:rotate(180deg)}
-#scope-tree input {width:17px;height:17px;margin:0;accent-color:var(--accent);flex:none;cursor:pointer}
+#scope-tree input,.earlier-matches input {width:17px;height:17px;margin:0;accent-color:var(--accent);flex:none;cursor:pointer}
 .picker-subs {padding:5px 15px 9px 36px;background:var(--canvas)}
 .picker-subs label {font-size:13px;padding:7px 0;cursor:pointer}
 .scope-fields h3 {margin:22px 0 10px;font-size:14px}
