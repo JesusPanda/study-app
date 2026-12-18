@@ -1,0 +1,566 @@
+[
+ {
+  "id": "phys-sl-2022-May-P2-TZ2-Q1",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 1,
+  "pdfFile": "IB Physics SL Paper 2 TZ2 May 2022.pdf",
+  "pdfPage": 4,
+  "msFile": "IB Physics SL Paper 2 TZ2 May 2022 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2022 May P2 TZ2 (SL) · Q1",
+  "section": "B",
+  "calculator": true,
+  "questionType": "extended",
+  "marks": 13,
+  "topic": 2,
+  "subtopic": "2.4",
+  "archetype": "Conservation of Momentum & Collisions",
+  "difficulty": "Medium",
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2022-May-P2-TZ2_Q1_p4_fig1.png",
+   "assets/pages/physics/phys-sl-2022-May-P2-TZ2_Q1_p5_fig1.png"
+  ],
+  "statementLatex": "Airboats are used for transport across a river. To move the boat forward, air is propelled from the back of the boat by a fan blade, as shown in the diagram.\n\nAn airboat has a fan blade of radius $1.8\\ \\text{m}$. This fan can propel air with a maximum speed relative to the boat of $20\\ \\text{m s}^{-1}$. The density of air is $1.2\\ \\text{kg m}^{-3}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Outline why a force acts on the airboat due to the fan blade."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 2,
+    "promptLatex": "In a test the airboat is tied to the river bank with a rope normal to the bank. The fan propels the air at its maximum speed. There is no wind.\n\nShow that a mass of about $240\\ \\text{kg}$ of air moves through the fan every second."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Show that the tension in the rope is about $5\\ \\text{kN}$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 2,
+    "promptLatex": "The rope is untied and the airboat moves away from the bank. The variation with time $t$ of the speed $v$ of the airboat is shown in the graph for the motion.\n\nEstimate the distance the airboat travels to reach its maximum speed."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 3,
+    "promptLatex": "Deduce the mass of the airboat."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "The fan is rotating at $120$ revolutions every minute. Calculate the centripetal acceleration of the tip of a fan blade."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "title": "Part (a)",
+    "contentLatex": "**Alternative 1 (Newton's third law):**\n- The fan exerts a backward force on the air, accelerating the air to the rear.\n- By Newton's third law, the air exerts an equal and opposite forward force on the fan/boat.\n\n**Alternative 2 (Momentum conservation):**\n- The air gains backward momentum as it is propelled by the fan.\n- By conservation of momentum (and force equals rate of change of momentum), the boat gains equal momentum in the forward direction.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "title": "Part (b)(i)",
+    "contentLatex": "- Area swept by the fan: $A = \\pi R^2 = \\pi (1.8)^2$.\n- Mass of air per second: $\\dfrac{\\Delta m}{\\Delta t} = \\rho A v = 1.2 \\times \\pi \\times 1.8^2 \\times 20 = 244\\ \\text{kg s}^{-1} \\approx 240\\ \\text{kg s}^{-1}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "marks": [
+     "MP1"
+    ],
+    "title": "Part (b)(ii)",
+    "contentLatex": "Since the airboat is stationary, the tension balances the thrust force, which equals the rate of change of momentum of the air:\n$$F = \\frac{\\Delta m}{\\Delta t} v = 244 \\times 20 = 4880\\ \\text{N} \\approx 4.9\\ \\text{kN} \\approx 5\\ \\text{kN}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "title": "Part (c)(i)",
+    "contentLatex": "- The distance travelled is the area under the $v$–$t$ graph from $t = 0$ to $t = 40\\ \\text{s}$.\n- Estimating using geometric shapes or counting grid squares gives a distance in the range $480$ to $560\\ \\text{m}$ (e.g. $\\approx 520\\ \\text{m}$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "title": "Part (c)(ii)",
+    "contentLatex": "- At $t = 0$, resistive drag is zero, so the initial acceleration equals the gradient of the tangent at $t = 0$: $a_0 \\approx \\dfrac{10}{10} = 1.0\\ \\text{m s}^{-2}$.\n- Using $F = m a_0$ with $F = 4900\\ \\text{N}$:\n$$m = \\frac{F}{a_0} = \\frac{4900}{1.0} = 4900\\ \\text{kg}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "title": "Part (d)",
+    "contentLatex": "**Alternative 1:**\n- Frequency $f = \\dfrac{120}{60} = 2.0\\ \\text{Hz}$, so angular speed $\\omega = 2\\pi f = 4\\pi\\ \\text{rad s}^{-1}$.\n- Centripetal acceleration $a = r\\omega^2 = 1.8 \\times (4\\pi)^2 = 284\\ \\text{m s}^{-2} \\approx 280\\ \\text{m s}^{-2}$.\n\n**Alternative 2:**\n- Period $T = \\dfrac{60}{120} = 0.50\\ \\text{s}$, so tip speed $v = \\dfrac{2\\pi r}{T} = \\dfrac{2\\pi \\times 1.8}{0.50} = 22.6\\ \\text{m s}^{-1}$.\n- $a = \\dfrac{v^2}{r} = \\dfrac{22.6^2}{1.8} \\approx 280\\ \\text{m s}^{-2}$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) fan accelerates air backward so Newton's third law gives an equal forward force on the boat; (b)(i) $244\\ \\text{kg s}^{-1}$; (b)(ii) $4.9\\ \\text{kN}$; (c)(i) $480$–$560\\ \\text{m}$; (c)(ii) $4900\\ \\text{kg}$; (d) $280\\ \\text{m s}^{-2}$",
+  "msNotes": "(b)(i) Also accept energy rate $\\tfrac{1}{2}\\rho A v^3 = \\tfrac{1}{2}\\dot{m}v^2$ for MP1. (b)(ii) Allow using $240\\ \\text{kg s}^{-1}$ (gives $4.8\\ \\text{kN}$). (c)(ii) Allow initial gradient in range $1.0$–$1.1\\ \\text{m s}^{-2}$ and $F = 4800\\ \\text{N}$ or $5000\\ \\text{N}$ with ECF. Using average acceleration $18/40$ scores max [2]. (d) ECF allowed from wrong $\\omega$ or $T$.",
+  "secondarySubtopics": [
+   "2.1",
+   "2.2",
+   "6.1"
+  ]
+ },
+ {
+  "id": "phys-sl-2022-May-P2-TZ2-Q2",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 2,
+  "pdfFile": "IB Physics SL Paper 2 TZ2 May 2022.pdf",
+  "pdfPage": 8,
+  "msFile": "IB Physics SL Paper 2 TZ2 May 2022 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2022 May P2 TZ2 (SL) · Q2",
+  "section": "B",
+  "calculator": true,
+  "questionType": "short",
+  "marks": 6,
+  "topic": 3,
+  "subtopic": "3.2",
+  "archetype": "Ideal Gas Law & Kinetic Theory",
+  "difficulty": "Easy",
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A fixed mass of an ideal gas is contained in a cylinder closed with a frictionless piston. The volume of the gas is $2.5 \\times 10^{-3}\\ \\text{m}^3$ when the temperature of the gas is $37\\ {}^{\\circ}\\text{C}$ and the pressure of the gas is $4.0 \\times 10^5\\ \\text{Pa}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Calculate the number of gas particles in the cylinder."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 2,
+    "promptLatex": "Energy is now supplied to the gas and the piston moves to allow the gas to expand. The temperature is held constant.\n\nDiscuss, for this process, the changes that occur in the density of the gas."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 2,
+    "promptLatex": "Discuss, for this process, the changes that occur in the internal energy of the gas."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "title": "Part (a)",
+    "contentLatex": "- Convert temperature to kelvin: $T = 37 + 273 = 310\\ \\text{K}$.\n- Using $pV = N k_B T$ (or $pV = nRT$ with $N = n N_A$):\n$$N = \\frac{pV}{k_B T} = \\frac{4.0 \\times 10^5 \\times 2.5 \\times 10^{-3}}{1.38 \\times 10^{-23} \\times 310} = 2.3 \\times 10^{23}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "title": "Part (b)(i)",
+    "contentLatex": "- The density decreases.\n- The volume increases while the mass (and number of particles) remains constant ($\\rho = m/V$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "title": "Part (b)(ii)",
+    "contentLatex": "- The internal energy remains constant.\n- For an ideal gas, internal energy is purely the total random kinetic energy of the particles (potential energy is zero), which depends only on temperature; since temperature is constant, kinetic energy and internal energy stay constant.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $2.3 \\times 10^{23}$; (b)(i) decreases because volume increases at constant mass; (b)(ii) constant because temperature (average kinetic energy) is constant",
+  "msNotes": "(a) Allow ECF if temperature is not converted to kelvin (gives $2.7 \\times 10^{24}$). Allow using $n$, $R$, and $N_A$. (b)(ii) Do not award MP2 for merely repeating that temperature is constant without linking it to internal energy depending on kinetic energy/temperature.",
+  "secondarySubtopics": [
+   "3.1"
+  ]
+ },
+ {
+  "id": "phys-sl-2022-May-P2-TZ2-Q3",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 3,
+  "pdfFile": "IB Physics SL Paper 2 TZ2 May 2022.pdf",
+  "pdfPage": 9,
+  "msFile": "IB Physics SL Paper 2 TZ2 May 2022 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2022 May P2 TZ2 (SL) · Q3",
+  "section": "B",
+  "calculator": true,
+  "questionType": "short",
+  "marks": 8,
+  "topic": 4,
+  "subtopic": "4.5",
+  "archetype": "Standing Waves in Strings & Pipes",
+  "difficulty": "Medium",
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2022-May-P2-TZ2_Q3_p9_fig1.png"
+  ],
+  "statementLatex": "A loudspeaker emits sound waves of frequency $f$ towards a metal plate that reflects the waves. A small microphone is moved along the line from the metal plate to the loudspeaker. The intensity of sound detected at the microphone as it moves varies regularly between maximum and minimum values.\n\nThe speed of sound in air is $340\\ \\text{m s}^{-1}$.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 3,
+    "promptLatex": "Explain the variation in intensity."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "Adjacent minima are separated by a distance of $0.12\\ \\text{m}$. Calculate $f$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "The metal plate is replaced by a wooden plate that reflects a lower intensity sound wave than the metal plate.\n\nState and explain the differences between the sound intensities detected by the same microphone with the metal plate and the wooden plate."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "title": "Part (a)(i)",
+    "contentLatex": "- The incident and reflected waves superpose (interfere) along the line.\n- This forms a standing wave with fixed nodes and antinodes.\n- At antinodes (maxima), constructive interference occurs (displacements add), giving maximum intensity/louder sound.\n- At nodes (minima), destructive interference occurs (displacements cancel), giving minimum intensity/quieter sound.\n\n*(Any 3 of the 4 points, max 3 marks.)*",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "title": "Part (a)(ii)",
+    "contentLatex": "- Distance between adjacent minima (nodes) is $\\dfrac{\\lambda}{2} = 0.12\\ \\text{m}$, so $\\lambda = 0.24\\ \\text{m}$.\n- Frequency: $f = \\dfrac{v}{\\lambda} = \\dfrac{340}{0.24} = 1417\\ \\text{Hz} \\approx 1.4\\ \\text{kHz}$ (or $1400\\ \\text{Hz}$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "title": "Part (b)",
+    "contentLatex": "- Intensity is proportional to amplitude squared ($I \\propto A^2$), so the reflected wave now has a smaller amplitude.\n- At antinodes (maxima), the resultant amplitude is smaller, so the maximum intensity decreases (quieter).\n- At nodes (minima), cancellation is incomplete, so the minimum intensity increases (louder).\n- Thus the difference between maximum and minimum intensities is smaller, while the positions of maxima and minima remain unchanged.\n\n*(Any 3 marking points, max 3 marks.)*",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a)(i) superposition forms a standing wave with constructive interference at antinodes and destructive at nodes; (a)(ii) $1.4\\ \\text{kHz}$ ($1400\\ \\text{Hz}$); (b) maxima quieter, minima louder, smaller intensity range, positions unchanged",
+  "msNotes": "(a)(i) Allow a sketch of a standing wave for MP2, and allow path or phase differences to identify constructive/destructive interference. (a)(ii) ECF allowed from MP1.",
+  "secondarySubtopics": [
+   "4.2",
+   "4.3"
+  ]
+ },
+ {
+  "id": "phys-sl-2022-May-P2-TZ2-Q4",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 4,
+  "pdfFile": "IB Physics SL Paper 2 TZ2 May 2022.pdf",
+  "pdfPage": 11,
+  "msFile": "IB Physics SL Paper 2 TZ2 May 2022 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2022 May P2 TZ2 (SL) · Q4",
+  "section": "B",
+  "calculator": true,
+  "questionType": "extended",
+  "marks": 14,
+  "topic": 5,
+  "subtopic": "5.3",
+  "archetype": "EMF, Internal Resistance & Cells",
+  "difficulty": "Medium",
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2022-May-P2-TZ2_Q4_p11_fig1.png",
+   "assets/pages/physics/phys-sl-2022-May-P2-TZ2_Q4_p12_fig1.png"
+  ],
+  "statementLatex": "This question is about electrical circuits, cells and renewable energy.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Identify the laws of conservation that are represented by Kirchhoff's circuit laws."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 1,
+    "promptLatex": "A cell is connected to an ideal voltmeter, a switch S and a resistor R. The resistance of R is $4.0\\ \\Omega$, as shown in the first diagram.\n\nWhen S is open the reading on the voltmeter is $12\\ \\text{V}$. When S is closed the voltmeter reads $8.0\\ \\text{V}$.\n\nState the emf of the cell."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 2,
+    "promptLatex": "Deduce the internal resistance of the cell."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "The voltmeter is used in another circuit that contains two secondary cells, as shown in the second diagram.\n\nCell A has an emf of $10\\ \\text{V}$ and an internal resistance of $1.0\\ \\Omega$. Cell B has an emf of $4.0\\ \\text{V}$ and an internal resistance of $2.0\\ \\Omega$.\n\nCalculate the reading on the voltmeter."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 1,
+    "promptLatex": "Electricity can be generated using renewable resources.\n\nOutline why electricity is a secondary energy source."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 1,
+    "promptLatex": "Some fuel sources are renewable. Outline what is meant by renewable."
+   },
+   {
+    "label": "(e)(i)",
+    "marks": 3,
+    "promptLatex": "A fully charged cell of emf $6.0\\ \\text{V}$ delivers a constant current of $5.0\\ \\text{A}$ for a time of $0.25\\ \\text{hour}$ until it is completely discharged.\n\nThe cell is then re-charged by a rectangular solar panel of dimensions $0.40\\ \\text{m} \\times 0.15\\ \\text{m}$ at a place where the maximum intensity of sunlight is $380\\ \\text{W m}^{-2}$.\n\nThe overall efficiency of the re-charging process is $18\\%$.\n\nCalculate the minimum time required to re-charge the cell fully."
+   },
+   {
+    "label": "(e)(ii)",
+    "marks": 1,
+    "promptLatex": "Outline why research into solar cell technology is important to society."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "title": "Part (a)",
+    "contentLatex": "- Kirchhoff's first (current) law represents conservation of charge.\n- Kirchhoff's second (voltage) law represents conservation of energy.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "marks": [
+     "MP1"
+    ],
+    "title": "Part (b)(i)",
+    "contentLatex": "With S open, no current flows through the cell (ideal voltmeter), so the terminal potential difference equals the emf: $\\varepsilon = 12\\ \\text{V}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "title": "Part (b)(ii)",
+    "contentLatex": "- Current when S is closed: $I = \\dfrac{V}{R} = \\dfrac{8.0}{4.0} = 2.0\\ \\text{A}$.\n- Using $\\varepsilon = V + Ir$:\n$$r = \\frac{\\varepsilon - V}{I} = \\frac{12 - 8.0}{2.0} = 2.0\\ \\Omega$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "title": "Part (c)",
+    "contentLatex": "- Both cells have their positive terminals on the same side, so they oppose each other around the loop.\n- Kirchhoff's loop rule: $10 - 4.0 = I(1.0 + 2.0) \\implies I = \\dfrac{6.0}{3.0} = 2.0\\ \\text{A}$.\n- Reading on the voltmeter across the terminals of cell A (or cell B):\n$$V = \\varepsilon_A - I r_A = 10 - 2.0 \\times 1.0 = 8.0\\ \\text{V}$$\n(Equivalently for cell B: $V = \\varepsilon_B + I r_B = 4.0 + 2.0 \\times 2.0 = 8.0\\ \\text{V}$.)",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "marks": [
+     "MP1"
+    ],
+    "title": "Part (d)(i)",
+    "contentLatex": "Electricity is generated from primary (or other) energy sources rather than occurring directly as an extractable natural fuel.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "marks": [
+     "MP1"
+    ],
+    "title": "Part (d)(ii)",
+    "contentLatex": "A renewable fuel/energy source can be replenished or replaced within a reasonable timescale (faster than the rate at which it is consumed) and so will not run out.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(i)",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "title": "Part (e)(i)",
+    "contentLatex": "**Alternative 1:**\n- Energy stored/delivered by the cell: $E = VIt = 6.0 \\times 5.0 \\times (0.25 \\times 3600) = 27\\,000\\ \\text{J}$.\n- Useful charging power from the solar panel: $P_{\\text{out}} = \\eta I_{\\text{sun}} A = 0.18 \\times 380 \\times (0.40 \\times 0.15) = 4.104\\ \\text{W}$.\n- Minimum time: $t = \\dfrac{27\\,000}{4.104} \\approx 6600\\ \\text{s}$ ($110\\ \\text{min}$ or $1.8\\ \\text{h}$).\n\n**Alternative 2:**\n- Total solar energy needed: $E_{\\text{in}} = \\dfrac{27\\,000}{0.18} = 150\\,000\\ \\text{J}$.\n- Incident solar power: $P_{\\text{in}} = 380 \\times 0.40 \\times 0.15 = 22.8\\ \\text{W}$, giving $t = \\dfrac{150\\,000}{22.8} \\approx 6600\\ \\text{s}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(ii)",
+    "marks": [
+     "MP1"
+    ],
+    "title": "Part (e)(ii)",
+    "contentLatex": "To improve solar cell efficiency and expand clean, renewable electricity generation that does not produce greenhouse gases and reduces reliance on fossil fuels.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) conservation of charge and conservation of energy; (b)(i) $12\\ \\text{V}$; (b)(ii) $2.0\\ \\Omega$; (c) $8.0\\ \\text{V}$; (d)(i) generated from primary sources; (d)(ii) replenished faster than consumed; (e)(i) $6600\\ \\text{s}$ ($1.8\\ \\text{h}$); (e)(ii) reduce fossil fuel use / non-polluting / improve efficiency",
+  "msNotes": "(a) Max [1] if they explicitly link Kirchhoff's laws to the conservation laws incorrectly. (b)(ii) ECF from (b)(i). (e)(i) ECF for MP3; accept $110\\ \\text{minutes}$ or $1.8\\ \\text{hours}$. (e)(ii) Do not allow purely economic reasons.",
+  "secondarySubtopics": [
+   "5.2",
+   "8.1",
+   "2.3"
+  ]
+ },
+ {
+  "id": "phys-sl-2022-May-P2-TZ2-Q5",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 5,
+  "pdfFile": "IB Physics SL Paper 2 TZ2 May 2022.pdf",
+  "pdfPage": 15,
+  "msFile": "IB Physics SL Paper 2 TZ2 May 2022 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2022 May P2 TZ2 (SL) · Q5",
+  "section": "B",
+  "calculator": true,
+  "questionType": "short",
+  "marks": 9,
+  "topic": 7,
+  "subtopic": "7.1",
+  "archetype": "Radioactive Decay & Half-Life",
+  "difficulty": "Medium",
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2022-May-P2-TZ2_Q5_p15_fig1.png"
+  ],
+  "statementLatex": "An experiment is carried out to determine the count rate, corrected for background radiation, when different thicknesses of copper are placed between a radioactive source and a detector. The graph shows the variation of corrected count rate with copper thickness.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Outline how the count rate was corrected for background radiation."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "When a single piece of thin copper foil is placed between the source and detector, the count rate is $810\\ \\text{count minute}^{-1}$. The foil is replaced with one that has three times the thickness. Estimate the new count rate."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Further results were obtained in this experiment with copper and lead absorbers.\n\n| Absorber | Thickness / $\\text{mm}$ | Corrected count rate / $\\text{count minute}^{-1}$ |\n| :--- | :---: | :---: |\n| copper | $3.5$ | $32$ |\n| lead | $3.5$ | $10$ |\n\nComment on the radiation detected from this radioactive source."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "Another radioactive source consists of a nuclide of caesium ($^{137}_{55}\\text{Cs}$) that decays to barium ($^{137}_{56}\\text{Ba}$).\n\nWrite down the reaction for this decay."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)",
+    "marks": [
+     "MP1"
+    ],
+    "title": "Part (a)",
+    "contentLatex": "The background count rate (measured with no source present) is subtracted from each measured count rate reading.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "title": "Part (b)",
+    "contentLatex": "- From the graph, a corrected count rate of $810\\ \\text{count minute}^{-1}$ corresponds to a copper thickness of $0.25\\ \\text{mm}$.\n- Three times this thickness is $3 \\times 0.25 = 0.75\\ \\text{mm}$, where the graph gives a count rate of about $380\\ \\text{count minute}^{-1}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3",
+     "MP4"
+    ],
+    "title": "Part (c)",
+    "contentLatex": "- Lead is a better absorber of this radiation than copper (lower count rate for the same $3.5\\ \\text{mm}$ thickness).\n- There is no alpha radiation because alpha particles are easily stopped (even by paper or very thin foil) and cannot penetrate the copper.\n- There is gamma radiation present because it penetrates $3.5\\ \\text{mm}$ of copper and lead.\n- **Alternative 1:** Beta radiation may be present as it is attenuated by thin metal ($0.1$–$1.5\\ \\text{mm}$ copper curve) and stopped by thicker metal.\n- **Alternative 2:** Beta radiation is not present at $3.5\\ \\text{mm}$ as it is stopped by thin metal.\n\n*(Max 4 marks.)*",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "title": "Part (d)",
+    "contentLatex": "Beta-minus decay increases the atomic number by $1$ at constant nucleon number:\n$$^{137}_{55}\\text{Cs} \\rightarrow {}^{137}_{56}\\text{Ba} + {}^{0}_{-1}\\beta + \\bar{\\nu}_e$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) background count rate subtracted; (b) $380\\ \\text{count minute}^{-1}$; (c) no alpha, gamma is present (penetrates lead), lead absorbs better than copper, beta attenuated/stopped by metal; (d) $^{137}_{55}\\text{Cs} \\rightarrow {}^{137}_{56}\\text{Ba} + {}^{0}_{-1}\\beta + \\bar{\\nu}_e$",
+  "msNotes": "(b) Allow $0.23$ to $0.27\\ \\text{mm}$ for MP1 and $350$ to $420\\ \\text{count minute}^{-1}$ for MP2; ECF allowed. (d) Accept $\\beta$ or $e$ for MP1; do not penalize missing proton/nucleon numbers or electron subscript on the antineutrino."
+ }
+]

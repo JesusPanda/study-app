@@ -1,0 +1,853 @@
+[
+  {
+    "id": "phys-sl-2025-May-P1B-TZ2-Q1",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1B",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 1B TZ2 May 2025.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 1B TZ2 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P1B TZ2 (SL) · Q1",
+    "section": "A",
+    "calculator": true,
+    "options": [],
+    "questionType": "data",
+    "marks": 11,
+    "topic": 15,
+    "subtopic": "B.5",
+    "archetype": "Resistance, Resistivity & Circuits",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A student determines the resistivity $\\rho$ of a metal that is in the form of a cylindrical wire.\n\nThe student makes the following measurements:\n\n- Length $L$ of the wire $= (462 \\pm 2)\\ \\text{mm}$\n- Readings for the diameter $d$ of the wire:\n\n| Reading | 1 | 2 | 3 | 4 | 5 | 6 |\n| --- | --- | --- | --- | --- | --- | --- |\n| $d / \\text{mm}$ | $0.18$ | $0.20$ | $0.21$ | $0.22$ | $0.26$ | $0.18$ |\n\n- Resistance $R$ of the wire $= 13.7\\ \\Omega \\pm 1.5\\%$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Outline why the measurements of $d$ were made at different places along the wire."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Suggest a suitable instrument for the measurement of $L$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Suggest a suitable instrument for the measurement of $d$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Show that the mean diameter of the wire is about $0.2\\ \\text{mm}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the fractional uncertainty in the diameter of the wire."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 1,
+        "promptLatex": "Calculate the fractional uncertainty in the length of the wire."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "The resistivity of the wire is given by $\\rho = \\dfrac{RA}{L}$ where $A$ is the cross-sectional area of the wire.\n\nCalculate the value of $\\rho$ and its absolute uncertainty. State your answers to an appropriate number of significant figures."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Why diameter is measured at multiple positions",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "To reduce the effect of random errors/uncertainties (by calculating an average), **or** to check on the uniformity of the wire's diameter/thickness/cross-section.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Instrument to measure $L = 462\\ \\text{mm}$",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "A **(half-)metre ruler** (meter stick / long ruler at least $50\\ \\text{cm}$) or a **measuring tape with millimetre graduations**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Instrument to measure $d \\approx 0.2\\ \\text{mm}$",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "A **micrometer (screw gauge)** or **(Vernier) caliper**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Mean diameter excluding anomalous reading",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Discard the anomalous reading $0.26\\ \\text{mm}$ (Reading 5) and take the mean of the remaining five readings:\n\n$$\\bar{d} = \\frac{0.18 + 0.20 + 0.21 + 0.22 + 0.18}{5} = \\frac{0.99}{5} = 0.198\\ \\text{mm} \\approx 0.20\\ \\text{mm}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Fractional uncertainty in diameter",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the five consistent readings ($0.18$ to $0.22\\ \\text{mm}$), the range is $0.22 - 0.18 = 0.04\\ \\text{mm}$, so the absolute uncertainty is half the range:\n\n$$\\Delta d = \\frac{0.04}{2} = 0.02\\ \\text{mm}$$\n\n$$\\text{Fractional uncertainty} = \\frac{\\Delta d}{\\bar{d}} = \\frac{0.02}{0.20} = 0.1\\ (\\text{or } 10\\%)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Fractional uncertainty in length",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\frac{\\Delta L}{L} = \\frac{2}{462} = 0.0043 \\approx 0.004\\ (\\text{or } 0.4\\%)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Resistivity and absolute uncertainty",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Using $A = \\dfrac{\\pi d^2}{4}$ with $d = 0.20 \\times 10^{-3}\\ \\text{m}$ and $L = 0.462\\ \\text{m}$:\n\n$$\\rho = \\frac{R\\pi d^2}{4L} = \\frac{13.7 \\times \\pi \\times (0.20 \\times 10^{-3})^2}{4 \\times 0.462} = 9.3 \\times 10^{-7}\\ \\Omega\\text{ m} \\approx 9 \\times 10^{-7}\\ \\Omega\\text{ m}$$\n\nPropagating fractional uncertainties (note the factor of $2$ on $d^2$):\n\n$$\\frac{\\Delta\\rho}{\\rho} = \\frac{\\Delta R}{R} + 2\\left(\\frac{\\Delta d}{d}\\right) + \\frac{\\Delta L}{L} = 0.015 + 2(0.1) + 0.004 = 0.22$$\n\n$$\\Delta\\rho = 0.22 \\times 9 \\times 10^{-7} = 2.0 \\times 10^{-7}\\ \\Omega\\text{ m}$$\n\nRounding $\\Delta\\rho$ to $1$ sf and matching precision:\n\n$$\\rho = (9 \\pm 2) \\times 10^{-7}\\ \\Omega\\text{ m}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Reduce random error / check uniformity; (b)(i) (half-)metre ruler; (b)(ii) micrometer screw gauge; (c)(i) $0.198\\ \\text{mm} \\approx 0.2\\ \\text{mm}$; (c)(ii) $0.1$ ($10\\%$); (c)(iii) $0.004$ ($0.4\\%$); (d) $(9 \\pm 2) \\times 10^{-7}\\ \\Omega\\text{ m}$",
+    "msNotes": "In (b)(i), 'ruler' alone is insufficient (length >= 50 cm must be indicated). In (c)(i), full marks allowed if answers both with and without 0.26 are given. In (c)(ii), ignore instrument precision of micrometer/caliper. In (d), factor of 2 in 2(Delta d / d) must not be omitted; answers in Omega mm are accepted."
+  },
+  {
+    "id": "phys-sl-2025-May-P1B-TZ2-Q2",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1B",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 1B TZ2 May 2025.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Physics SL Paper 1B TZ2 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P1B TZ2 (SL) · Q2",
+    "section": "A",
+    "calculator": true,
+    "options": [],
+    "questionType": "data",
+    "marks": 9,
+    "topic": 15,
+    "subtopic": "B.3",
+    "archetype": "Ideal Gas Law & Kinetic Theory",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-May-P1B-TZ2_Q2_p6_fig1.png"
+    ],
+    "statementLatex": "The equation $PV = N k_{\\text{B}} T$ describes the behaviour of an ideal gas.\n\nA student tests a fixed mass of gas to confirm that, for a constant temperature,\n\n$$PV = K$$\n\nwhere $K$ is a constant. The student does this by making measurements of $P$ and $V$.\n\nFive sets of data for this experiment are shown in the table. Four processed values of $\\dfrac{1}{V}$ are also shown.\n\n| $P / \\text{kPa}$ | $V / 10^{-5}\\ \\text{m}^{3}$ | $\\dfrac{1}{V} / 10^{4}\\ \\text{m}^{-3}$ |\n| --- | --- | --- |\n| $117$ | $1.37$ | $7.30$ |\n| $110$ | $1.42$ | $7.04$ |\n| $103$ | $1.54$ | |\n| $94$ | $1.70$ | $5.88$ |\n| $90$ | $1.77$ | $5.65$ |\n\nThe variation of $P$ with $\\dfrac{1}{V}$ is shown for four data points in the diagram.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Plot the missing data point on the graph."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Draw the best-fit line on the graph."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 3,
+        "promptLatex": "Explain how the student can use the graph to decide whether the data support the relationship $PV = K$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Determine $K$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "State an appropriate SI unit for $K$."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "The laboratory is at a constant temperature of $291\\ \\text{K}$.\n\nDetermine the number of molecules in the fixed mass of gas."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate and plot the missing point",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "For $V = 1.54 \\times 10^{-5}\\ \\text{m}^{3}$, $\\dfrac{1}{V} = \\dfrac{1}{1.54 \\times 10^{-5}} = 6.49 \\times 10^{4}\\ \\text{m}^{-3} \\approx 6.5 \\times 10^{4}\\ \\text{m}^{-3}$ and $P = 103\\ \\text{kPa} = 10.3 \\times 10^{4}\\ \\text{Pa}$. Plot the point at **$(6.5,\\ 10.3)$** on the axes (within half a grid square).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Draw the line of best fit",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw a clear, single straight line with a ruler passing evenly through/between the five plotted points.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "How the graph tests $PV = K$",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "**Method 1 (Proportionality via intercept):**\n- Check that the graph is a **straight line** (constant slope / linear relationship).\n- Extrapolate (using the equation of the line from data, or replot on larger axes starting from $(0,\\ 0)$) to find the $y$-intercept.\n- The intercept should be at / close to the **origin $(0,\\ 0)$** for $P \\propto \\dfrac{1}{V}$ ($PV = K$) to be supported.\n\n**Alternative (Evaluating $PV$):**\n- Evaluate $PV$ for points on the line/data.\n- These values should be equal (roughly constant within experimental error).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Determine constant $K$ from gradient",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since $P = K\\left(\\dfrac{1}{V}\\right)$, $K$ is the gradient of the best-fit line (using two widely separated points on the line, e.g. $(5.65 \\times 10^{4},\\ 9.00 \\times 10^{4})$ and $(7.30 \\times 10^{4},\\ 11.57 \\times 10^{4})$):\n\n$$K = \\frac{\\Delta P}{\\Delta(1/V)} = \\frac{(11.57 - 9.00) \\times 10^{4}}{(7.30 - 5.65) \\times 10^{4}} = 1.56\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "SI unit for $K$",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$\\text{J}$ (joule), $\\text{N m}$, $\\text{Pa m}^{3}$, or $\\text{kg m}^{2}\\text{ s}^{-2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Number of gas molecules $N$",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From $PV = N k_{\\text{B}} T = K$:\n\n$$N = \\frac{K}{k_{\\text{B}} T} = \\frac{1.59}{1.38 \\times 10^{-23} \\times 291} = 3.96 \\times 10^{20}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $(6.5 \\times 10^{4}\\ \\text{m}^{-3},\\ 10.3 \\times 10^{4}\\ \\text{Pa})$; (a)(ii) straight best-fit line; (a)(iii) straight line passing through/close to origin $(0,0)$; (b)(i) $1.56\\ \\text{J}$; (b)(ii) $\\text{J}$ ($\\text{Pa m}^{3}$); (c) $3.96 \\times 10^{20}$",
+    "msNotes": "In (b)(i), also allow averaging PV from at least two points on the line or all data points. In (c), allow use of N = PV / (k_B T) with P and V taken from the graph (1.59 J corresponds to PV values from data/line giving 3.96 x 10^20; using K = 1.56 J gives 3.88 x 10^20)."
+  },
+  {
+    "id": "phys-sl-2025-May-P2-TZ2-Q1",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2025.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ2 (SL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 8,
+    "topic": 14,
+    "subtopic": "A.2",
+    "secondarySubtopics": [
+      "A.3"
+    ],
+    "archetype": "Conservation of Momentum & Collisions",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ2_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ2_Q1_p3_fig2.png"
+    ],
+    "statementLatex": "A cart X of mass $3.0\\ \\text{kg}$ moving at $6.0\\ \\text{m s}^{-1}$ collides with a stationary cart Y of mass $6.0\\ \\text{kg}$. A spring is attached to X as shown in the first diagram.\n\nThe second diagram shows the velocities of X and Y before, during and after the collision. The collision lasted for $40\\ \\text{ms}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show that the collision is elastic."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Determine the magnitude of the average force exerted on Y."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine the average power delivered to Y."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Determine the elastic energy stored in the spring at $t = 30\\ \\text{ms}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Verify kinetic energy is conserved",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Method 1 (Kinetic energy):**\n\nInitial kinetic energy:\n$$E_{\\text{k,initial}} = \\frac{1}{2} \\times 3.0 \\times 6.0^2 = 54\\ \\text{J}$$\n\nFrom the graph after the collision, $v_{\\text{X}} = -2.0\\ \\text{m s}^{-1}$ and $v_{\\text{Y}} = 4.0\\ \\text{m s}^{-1}$:\n$$E_{\\text{k,final}} = \\frac{1}{2} \\times 3.0 \\times (-2.0)^2 + \\frac{1}{2} \\times 6.0 \\times 4.0^2 = 6 + 48 = 54\\ \\text{J}$$\n\nSince $E_{\\text{k,initial}} = E_{\\text{k,final}}$, the collision is elastic.\n\n**Alternative (Relative velocity):** Relative speed of approach $|6.0 - 0| = 6.0\\ \\text{m s}^{-1}$ equals relative speed of separation $|-2.0 - 4.0| = 6.0\\ \\text{m s}^{-1}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Average force exerted on Y",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using impulse–momentum $F = \\dfrac{\\Delta p}{\\Delta t}$ on Y (or X):\n\n$$F = \\frac{6.0 \\times 4.0 - 0}{40 \\times 10^{-3}} = 6.0 \\times 10^{2}\\ \\text{N}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Average power delivered to Y",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Method 1:**\n$$\\Delta E_{\\text{k,Y}} = \\frac{1}{2}(6.0)(4.0^2) = 48\\ \\text{J}$$\n$$P = \\frac{\\Delta E_{\\text{k,Y}}}{\\Delta t} = \\frac{48}{40 \\times 10^{-3}} = 1200\\ \\text{W}$$\n\n**Alternative:**\n$$\\bar{P} = \\bar{F}\\left(\\frac{u + v}{2}\\right) = 600 \\times \\frac{0 + 4.0}{2} = 1200\\ \\text{W}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Elastic energy stored in the spring at $t = 30\\ \\text{ms}$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "At $t = 30\\ \\text{ms}$, both carts move with the same speed $v = 2.0\\ \\text{m s}^{-1}$ (maximum compression of the spring).\n\nTotal kinetic energy at $t = 30\\ \\text{ms}$:\n\n$$E_{\\text{k}}(30\\ \\text{ms}) = \\frac{1}{2}(3.0 + 6.0)(2.0)^2 = 18\\ \\text{J}$$\n\nBy conservation of mechanical energy:\n\n$$E_{\\text{elastic}} = 54 - 18 = 36\\ \\text{J}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\text{KE}_{\\text{before}} = \\text{KE}_{\\text{after}} = 54\\ \\text{J}$; (b)(i) $6.0 \\times 10^{2}\\ \\text{N}$; (b)(ii) $1200\\ \\text{W}$; (b)(iii) $36\\ \\text{J}$",
+    "msNotes": "In (a), ignore references to conservation of momentum. In (b)(i), allow ECF from a wrong time interval. In (b)(ii), award [1] for 2400 W and allow ECF from (b)(i) in Alternative 2."
+  },
+  {
+    "id": "phys-sl-2025-May-P2-TZ2-Q2",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2025.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ2 (SL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 8,
+    "topic": 15,
+    "subtopic": "B.1",
+    "secondarySubtopics": [
+      "B.3"
+    ],
+    "archetype": "Conduction & Black-Body Radiation",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ2_Q2_p5_fig1.png",
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ2_Q2_p8_fig1.png"
+    ],
+    "statementLatex": "This question is about thermal conduction and the ideal gas model.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Describe the mechanism of heat transfer by conduction."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The first diagram shows a wall separating the inside of a room from the outside. The temperature of the room is kept constant by a heater.\n\nThe following data are available:\n- Thickness of wall $= 0.25\\ \\text{m}$\n- Area of wall $= 18\\ \\text{m}^{2}$\n- Thermal conductivity of wall $= 1.3\\ \\text{W m}^{-1}\\text{ K}^{-1}$\n- Constant room temperature $= 22\\ {}^{\\circ}\\text{C}$\n- Constant outside temperature $= 13\\ {}^{\\circ}\\text{C}$\n\nEstimate the rate at which thermal energy leaves the room through the wall giving the answer with an appropriate unit."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "At night the outside temperature falls below $13\\ {}^{\\circ}\\text{C}$. The heater is turned off at time $t = 0$.\n\nThe graph in the second diagram shows the variation with time $t$ of the temperature $T$ of the room.\n\nOutline why the magnitude of the gradient of the graph decreases."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "The pressure and volume of the air in the room remain constant but the number of molecules has increased. Determine the percentage increase in the number of molecules of air in the room between $t = 0$ and $t = 120\\ \\text{min}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Mechanism of thermal conduction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**In solids:**\n- Particles/atoms vibrate with greater kinetic energy at the hotter end,\n- and transfer kinetic energy via collisions/interactions between adjacent particles/atoms.\n\n**Alternative (in metallic conductors):**\n- Free electrons move from the hotter region,\n- colliding with lattice atoms/ions and transferring kinetic energy.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Rate of thermal conduction through the wall",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$\\frac{\\Delta Q}{\\Delta t} = kA\\frac{\\Delta T}{\\Delta x} = \\frac{1.3 \\times 18 \\times (22 - 13)}{0.25} = 8.4 \\times 10^{2}\\ \\text{W}\\ (\\text{or } \\text{J s}^{-1}\\text{ or } \\text{kg m}^{2}\\text{ s}^{-3})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Why cooling rate decreases with time",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The gradient represents the rate of temperature drop / rate of thermal energy transfer, which decreases because the **temperature difference** between the room and outside is decreasing.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Percentage increase in number of air molecules",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "From the graph, at $t = 0$, $T_1 = 22\\ {}^{\\circ}\\text{C} = 295\\ \\text{K}$, and at $t = 120\\ \\text{min}$, $T_2 = 6.0\\ {}^{\\circ}\\text{C} = 279\\ \\text{K}$.\n\nSince $PV = N k_{\\text{B}} T$ with $P$ and $V$ constant, $N_1 T_1 = N_2 T_2$:\n\n$$\\frac{N_2}{N_1} = \\frac{T_1}{T_2} = \\frac{295}{279} = 1.0573$$\n\n$$\\text{Percentage increase} = \\left(\\frac{N_2 - N_1}{N_1}\\right) \\times 100\\% = (1.0573 - 1) \\times 100\\% = 5.7\\%$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Lattice vibrations / free electrons transfer KE via collisions; (b) $8.4 \\times 10^{2}\\ \\text{W}$; (c)(i) temperature difference decreases; (c)(ii) $5.7\\%$",
+    "msNotes": "In (b), ignore the sign in MP1; unit may be W, J s^-1, or kg m^2 s^-3. In (c)(ii), award only MP1 ([1 max]) if work is shown in Celsius."
+  },
+  {
+    "id": "phys-sl-2025-May-P2-TZ2-Q3",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 3,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2025.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ2 (SL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 9,
+    "topic": 17,
+    "subtopic": "D.3",
+    "secondarySubtopics": [
+      "A.1"
+    ],
+    "archetype": "Charged Particles in Electric & Magnetic Fields",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ2_Q3_p9_fig1.png",
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ2_Q3_p10_fig1.png",
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ2_Q3_p10_fig2.png"
+    ],
+    "statementLatex": "Two oppositely charged parallel plates are a distance $8.0\\ \\text{cm}$ apart. The potential difference between the plates is $120\\ \\text{V}$. An alpha particle is placed on the positively charged plate and released from rest (see the first diagram). Gravity is ignored.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Calculate the electric field between the plates."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Show that the acceleration of the alpha particle is about $7 \\times 10^{10}\\ \\text{m s}^{-2}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the time taken for the alpha particle to reach the negative plate."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "State, in $\\text{eV}$, the kinetic energy of the alpha particle when it arrives at the negative plate."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "A magnetic field directed into the plane of the page is now established between the plates (see the second diagram). An alpha particle enters the region between the plates with a horizontal speed of $5.0 \\times 10^{5}\\ \\text{m s}^{-1}$. The particle is not deflected.\n\nCalculate the magnitude of the magnetic field."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "The alpha particle in (c) is replaced by an electron. The electron enters the region between the plates with the same velocity as the alpha particle.\n\nDraw, on the third diagram, the path of the electron."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Uniform electric field strength",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$E = \\frac{V}{d} = \\frac{120}{8.0 \\times 10^{-2}} = 1.5 \\times 10^{3}\\ \\text{N C}^{-1}\\ (\\text{or } \\text{V m}^{-1})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Acceleration of the alpha particle",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "An alpha particle has charge $q = 2e = 3.2 \\times 10^{-19}\\ \\text{C}$ and mass $m \\approx 4 \\times 1.67 \\times 10^{-27}\\ \\text{kg}$:\n\n$$F = qE = 3.2 \\times 10^{-19} \\times 1.5 \\times 10^{3} = 4.8 \\times 10^{-16}\\ \\text{N}$$\n\n$$a = \\frac{F}{m} = \\frac{4.8 \\times 10^{-16}}{4 \\times 1.67 \\times 10^{-27}} = 7.2 \\times 10^{10}\\ \\text{m s}^{-2}\\ (\\approx 7 \\times 10^{10}\\ \\text{m s}^{-2})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Time to reach the negative plate",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Method 1:**\n$$t = \\sqrt{\\frac{2s}{a}} = \\sqrt{\\frac{2 \\times 8.0 \\times 10^{-2}}{7.2 \\times 10^{10}}} = 1.5 \\times 10^{-6}\\ \\text{s}$$\n\n**Alternative:** $v = \\sqrt{2as} = 1.07 \\times 10^{5}\\ \\text{m s}^{-1}$, so $t = \\dfrac{v}{a} = 1.5 \\times 10^{-6}\\ \\text{s}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Kinetic energy in $\\text{eV}$ at the negative plate",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since $q = 2e$ and $V = 120\\ \\text{V}$, the kinetic energy gained is $qV = 2e \\times 120\\ \\text{V} = 240\\ \\text{eV}$ (or $3.8 \\times 10^{-17}\\ \\text{J}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Magnetic field strength for zero deflection",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "For no deflection, $F_{\\text{m}} = F_{\\text{e}}$, so $qvB = qE$:\n\n$$B = \\frac{E}{v} = \\frac{1.5 \\times 10^{3}}{5.0 \\times 10^{5}} = 3.0 \\times 10^{-3}\\ \\text{T}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Path of the electron in the crossed fields",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since the balance condition $v = \\dfrac{E}{B}$ is independent of both charge and mass (reversing the sign of $q$ reverses both the electric and magnetic forces equally), the electron **continues straight through undeflected** (a horizontal straight line).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $1.5 \\times 10^{3}\\ \\text{V m}^{-1}$; (b)(i) $7.2 \\times 10^{10}\\ \\text{m s}^{-2}$; (b)(ii) $1.5 \\times 10^{-6}\\ \\text{s}$; (b)(iii) $240\\ \\text{eV}$; (c) $3.0 \\times 10^{-3}\\ \\text{T}$; (d) horizontal straight line (undeflected)",
+    "msNotes": "In (b)(i), allow ECF from (a); award [1] if charge e and mass 2u are used. In (b)(iii), accept 3.8 x 10^-17 J. In (c), allow ECF from (a) and (b)(i)."
+  },
+  {
+    "id": "phys-sl-2025-May-P2-TZ2-Q4",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 4,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2025.pdf",
+    "pdfPage": 12,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ2 (SL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 5,
+    "topic": 16,
+    "subtopic": "C.3",
+    "archetype": "Diffraction & Two-Source Interference",
+    "difficulty": "Easy",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ2_Q4_p12_fig1.png"
+    ],
+    "statementLatex": "Two sources of light produce an interference pattern on a screen.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Explain why the two sources need to be coherent for the interference pattern to be observed."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Light of wavelength $720\\ \\text{nm}$ is incident on two narrow slits that are separated by $0.12\\ \\text{mm}$. An interference pattern is observed on a screen. $\\text{P}_1$ and $\\text{P}_2$ are the points of destructive interference closest to the central maximum M (see the diagram).\n\nCalculate, in radians, the angular separation $\\phi$ of $\\text{P}_1$ and $\\text{P}_2$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Suggest how energy conservation is consistent with the fact that the energy at $\\text{P}_1$ and $\\text{P}_2$ is zero."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Why coherence is required for interference",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following points:\n- The waves need to have a **constant phase difference** (e.g. from a single source).\n- Only coherent light produces a **fixed / stable / clear pattern** over time (otherwise the maxima and minima shift rapidly and average out).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Angular separation between first minima $\\text{P}_1$ and $\\text{P}_2$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The distance between adjacent minima equals the fringe spacing $s = \\dfrac{\\lambda D}{d}$, so the angular separation $\\phi = \\dfrac{s}{D} = \\dfrac{\\lambda}{d}$ (equivalently $d\\sin(\\phi/2) = \\lambda/2$):\n\n$$\\phi = \\frac{720 \\times 10^{-9}}{0.12 \\times 10^{-3}} = 6.0 \\times 10^{-3}\\ \\text{rad}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Energy conservation in interference",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The energy is redistributed rather than destroyed: the energy missing at the minima $\\text{P}_1$ and $\\text{P}_2$ appears at the bright maxima.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Constant phase difference needed for a stable pattern over time; (b)(i) $6.0 \\times 10^{-3}\\ \\text{rad}$; (b)(ii) energy missing at minima is found at maxima",
+    "msNotes": "In (a), maximum 2 marks. In (b)(i), do not penalize answers in degrees (0.34 degrees); award [1] for 0.012 or 0.003 rad."
+  },
+  {
+    "id": "phys-sl-2025-May-P2-TZ2-Q5",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2025.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ2 (SL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "extended",
+    "marks": 20,
+    "topic": 18,
+    "subtopic": "E.5",
+    "secondarySubtopics": [
+      "B.1",
+      "C.5"
+    ],
+    "archetype": "Fusion, Stellar Evolution & HR Diagram",
+    "difficulty": "Hard",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ2_Q5_p16_fig1.png"
+    ],
+    "statementLatex": "The following data are available for the Sun when it entered the main sequence:\n- Mass $= 2.0 \\times 10^{30}\\ \\text{kg}$\n- Radius $= 7.0 \\times 10^{8}\\ \\text{m}$\n- Surface temperature $= 5800\\ \\text{K}$\n- Core temperature $= 1.5 \\times 10^{7}\\ \\text{K}$\n- Core density $= 1.6 \\times 10^{5}\\ \\text{kg m}^{-3}$",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 3,
+        "promptLatex": "State and explain which of the above features make nuclear fusion in the Sun possible."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Outline how the Sun maintains its equilibrium state."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The following sequence of nuclear fusion reactions takes place in the Sun.\n\n- Stage 1: ${}^{1}_{1}\\text{H} + {}^{1}_{1}\\text{H} \\rightarrow {}^{2}_{1}\\text{H} + {}^{0}_{1}\\text{e}^{+} + {}^{0}_{0}\\nu$\n- Stage 2: ${}^{1}_{1}\\text{H} + {}^{2}_{1}\\text{H} \\rightarrow {}^{3}_{2}\\text{He} + {}^{0}_{0}\\gamma$\n- Stage 3: ${}^{3}_{2}\\text{He} + {}^{3}_{2}\\text{He} \\rightarrow {}^{4}_{2}\\text{He} + 2\\,{}^{1}_{1}\\text{H}$\n\nThe nuclear mass of ${}^{1}_{1}\\text{H}$ is $1.007276\\ u$ and that of ${}^{2}_{1}\\text{H}$ is $2.013550\\ u$. Estimate the energy released in stage 1 of these reactions."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 3,
+        "promptLatex": "The Sun will leave the main sequence when it has converted $10\\%$ of its hydrogen mass into helium. The **total** energy released in the reactions in (b) is $4.3 \\times 10^{-12}\\ \\text{J}$. The current luminosity of the Sun is $3.8 \\times 10^{26}\\ \\text{W}$. When the Sun entered the main sequence its hydrogen mass was $1.5 \\times 10^{30}\\ \\text{kg}$.\n\nShow that the Sun will stay on the main sequence for about $8 \\times 10^{9}\\ \\text{years}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "State **one** assumption that was made in getting the answer to (c)(i)."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Estimate the total mass lost by the Sun in this time."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "The surface temperature of the Sun is $5800\\ \\text{K}$. Determine the peak wavelength in the Sun's spectrum."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 2,
+        "promptLatex": "The Sun rotates about its axis. P is a point on the Sun's equator (see the diagram).\n\nA particular spectral line of hydrogen from a laboratory source has wavelength $656.2797\\ \\text{nm}$. The same spectral line emitted from P has wavelength $656.2753\\ \\text{nm}$ when measured on Earth.\n\nExplain this observation."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 3,
+        "promptLatex": "Calculate the period of revolution of the Sun."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Core conditions enabling solar fusion",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- **Core temperature and core density** make fusion possible.\n- High core temperature means protons have high kinetic energy / high speed needed to overcome electrostatic (Coulomb) repulsion.\n- High core density is needed to increase the frequency / probability of collisions.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Hydrostatic equilibrium in the Sun",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The (inward) **gravitational force / pressure**\n- is balanced by the (outward) **thermal / gas / radiation pressure / force**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Energy released in Stage 1",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Mass defect (including positron mass $m_{\\text{e}} = 0.000549\\ u$):\n\n$$\\Delta m = 2M_{{}^1\\text{H}} - (M_{{}^2\\text{H}} + m_{\\text{e}}) = 2(1.007276) - 2.013550 - 0.000549 = 4.53 \\times 10^{-4}\\ u$$\n\n$$Q = 4.53 \\times 10^{-4} \\times 931.5 = 0.422\\ \\text{MeV} \\approx 0.42\\ \\text{MeV}\\ (\\text{or } 6.8 \\times 10^{-14}\\ \\text{J})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Main-sequence lifetime of the Sun",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Mass of hydrogen converted: $m_{\\text{H}} = 0.10 \\times 1.5 \\times 10^{30} = 1.5 \\times 10^{29}\\ \\text{kg}$.\n\nNumber of full p–p reactions per second: $\\dfrac{L}{\\Delta E} = \\dfrac{3.8 \\times 10^{26}}{4.3 \\times 10^{-12}} = 8.8 \\times 10^{37}\\ \\text{s}^{-1}$.\n\nEach net reaction consumes $4$ protons ($m = 4 \\times 1.67 \\times 10^{-27}\\ \\text{kg}$), so:\n\n$$T = \\frac{1.5 \\times 10^{29}}{8.8 \\times 10^{37} \\times 4 \\times 1.67 \\times 10^{-27}} = 2.5 \\times 10^{17}\\ \\text{s} \\approx 8.1 \\times 10^{9}\\ \\text{years}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Assumption in main-sequence lifetime calculation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The **luminosity** (power output) of the Sun remains constant throughout its main-sequence lifetime (or no hydrogen is lost via solar wind).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Total mass lost by the Sun via mass–energy conversion",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Total energy radiated over $T = 2.5 \\times 10^{17}\\ \\text{s}$:\n\n$$E = LT = (3.8 \\times 10^{26})(2.55 \\times 10^{17}) = 9.7 \\times 10^{43}\\ \\text{J}$$\n\nFrom $\\Delta E = \\Delta m\\, c^2$:\n\n$$\\Delta m = \\frac{E}{c^2} = \\frac{9.7 \\times 10^{43}}{(3.00 \\times 10^{8})^2} = 1.1 \\times 10^{27}\\ \\text{kg}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Peak wavelength using Wien's displacement law",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$\\lambda_{\\max} = \\frac{2.90 \\times 10^{-3}}{T} = \\frac{2.90 \\times 10^{-3}}{5800} = 5.0 \\times 10^{-7}\\ \\text{m}\\ (500\\ \\text{nm})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Blueshift of light from point P",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The observed wavelength ($656.2753\\ \\text{nm}$) is **shorter (blueshifted)** than the laboratory wavelength ($656.2797\\ \\text{nm}$).\n- By the **Doppler effect**, this shows that point P on the Sun's equator is **moving towards the Earth** as the Sun rotates.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Period of revolution of the Sun",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Wavelength shift $\\Delta\\lambda = 656.2797 - 656.2753 = 0.0044\\ \\text{nm}$. Using $\\dfrac{\\Delta\\lambda}{\\lambda} = \\dfrac{v}{c}$:\n\n$$v = 3.00 \\times 10^{8} \\times \\frac{0.0044}{656.2797} = 2.01 \\times 10^{3}\\ \\text{m s}^{-1}$$\n\nUsing the solar radius $R = 7.0 \\times 10^{8}\\ \\text{m}$:\n\n$$T = \\frac{2\\pi R}{v} = \\frac{2\\pi \\times 7.0 \\times 10^{8}}{2.01 \\times 10^{3}} = 2.2 \\times 10^{6}\\ \\text{s}\\ (\\approx 25\\ \\text{days})$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) Core temperature and density; (a)(ii) inward gravity balanced by outward thermal/radiation pressure; (b) $0.42\\ \\text{MeV}$; (c)(i) $8.1 \\times 10^{9}\\ \\text{years}$; (c)(ii) constant luminosity; (c)(iii) $1.1 \\times 10^{27}\\ \\text{kg}$; (d) $5.0 \\times 10^{-7}\\ \\text{m}$; (e)(i) blueshift due to P moving towards Earth; (e)(ii) $2.2 \\times 10^{6}\\ \\text{s}$",
+    "msNotes": "In (a)(i), ignore reference to mass and do not award MP1 if radius and/or surface temperature are mentioned. In (b), accept 6.8 x 10^-14 J; award [1] for 0.93 MeV or 1.5 x 10^-13 J if positron mass is ignored. In (c)(i), allow ECF from MP2 if mass of H rather than 4H is used per reaction. In (c)(ii), accept rate of fusion or similar. In (e)(ii), do not penalize the use of the observed wavelength."
+  }
+]

@@ -1,0 +1,731 @@
+[
+  {
+    "id": "phys-hl-2022-May-P2-TZ1-Q1",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 1,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 May 2022.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics HL Paper 2 TZ1 May 2022 markscheme.pdf",
+    "source": "2022 May P2 TZ1 (HL) · Q1",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 13,
+    "topic": 2,
+    "subtopic": "2.2",
+    "secondarySubtopics": [
+      "2.1",
+      "2.3",
+      "2.4"
+    ],
+    "archetype": "Friction, Equilibrium & Inclined Planes",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ1_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ1_Q1_p6_fig1.png"
+    ],
+    "statementLatex": "A student uses a load to pull a box up a ramp inclined at $30^{\\circ}$. A string of constant length and negligible mass connects the box to the load that falls vertically. The string passes over a pulley that runs on a frictionless axle. Friction acts between the base of the box and the ramp. Air resistance is negligible.\n\nThe load has a mass of $3.5\\ \\text{kg}$ and is initially $0.95\\ \\text{m}$ above the floor. The mass of the box is $1.5\\ \\text{kg}$. The load is released and accelerates downwards.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline **two** differences between the momentum of the box and the momentum of the load at the same instant."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The vertical acceleration of the load downwards is $2.4\\ \\text{m s}^{-2}$.\n\nCalculate the tension in the string."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Show that the speed of the load when it hits the floor is about $2.1\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(d)",
+        "marks": 4,
+        "promptLatex": "After the load has hit the floor, the box travels a further $0.35\\ \\text{m}$ along the ramp before coming to rest. Determine the average frictional force between the box and the surface of the ramp."
+      },
+      {
+        "label": "(e)",
+        "marks": 3,
+        "promptLatex": "The student then makes the ramp horizontal and applies a constant horizontal force to the box. The force is just large enough to start the box moving. The force continues to be applied after the box begins to move.\n\nExplain, with reference to the frictional force acting, why the box accelerates once it has started to move."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compare momentum of box and load",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Their **direction** of motion is different (the load moves vertically downwards, whereas the box moves up the $30^{\\circ}$ incline).\n- Their **magnitude** of momentum ($p = mv$) is different because their masses differ ($3.5\\ \\text{kg}$ vs $1.5\\ \\text{kg}$) even though their speeds are the same.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Tension from Newton's second law on the load",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "For the descending $3.5\\ \\text{kg}$ load:\n\n$$mg - T = ma \\implies T = 3.5(9.81 - 2.4) = 25.9\\ \\text{N} \\approx 26\\ \\text{N}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Speed of load on impact with floor",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $v^2 = u^2 + 2as$ with $u = 0$, $a = 2.4\\ \\text{m s}^{-2}$, and $s = 0.95\\ \\text{m}$:\n\n$$v = \\sqrt{2 \\times 2.4 \\times 0.95} = 2.14\\ \\text{m s}^{-1} \\approx 2.1\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Average frictional force while box slides to rest",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "contentLatex": "ALTERNATIVE 1 (Kinematics & Newton's 2nd law):\n\n- Deceleration of the box after the string goes slack ($v = 0$, $u = 2.1\\ \\text{m s}^{-1}$, $s = 0.35\\ \\text{m}$):\n\n$$a = \\frac{u^2}{2s} = \\frac{2.1^2}{2 \\times 0.35} = 6.3\\ \\text{m s}^{-2}$$\n\n- Net force down the ramp: $F_{\\text{net}} = ma = 1.5 \\times 6.3 = 9.45\\ \\text{N}$.\n- Component of weight down the ramp: $mg\\sin 30^{\\circ} = 1.5 \\times 9.81 \\times \\sin 30^{\\circ} = 7.36\\ \\text{N} \\approx 7.4\\ \\text{N}$.\n- Average frictional force: $F_f = 9.45 - 7.4 = 2.1\\ \\text{N}$.\n\nALTERNATIVE 2 (Work-energy):\n\n- $\\dfrac{1}{2} m u^2 = F_{\\text{net}} s \\implies 0.5 \\times 1.5 \\times 2.1^2 = F_{\\text{net}} \\times 0.35 \\implies F_{\\text{net}} = 9.45\\ \\text{N}$.\n- Subtracting $mg\\sin 30^{\\circ} = 7.4\\ \\text{N}$ gives $F_f = 2.1\\ \\text{N}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Why the box accelerates once moving",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- The coefficient of static friction is greater than the coefficient of dynamic (kinetic) friction ($\\mu_s > \\mu_k$).\n- Therefore, once moving, the dynamic frictional force is smaller than the maximum static frictional force (which the constant applied force just overcame).\n- Hence there is a net unbalanced forward force on the box, causing it to accelerate ($F_{\\text{net}} = ma$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) different directions and different magnitudes ($m_{\\text{load}} \\ne m_{\\text{box}}$); (b) $26\\ \\text{N}$; (c) $2.14\\ \\text{m s}^{-1}$; (d) $2.1\\ \\text{N}$; (e) $\\mu_k < \\mu_s$ so kinetic friction is less than the applied force, leaving a net forward force",
+    "msNotes": "In (b), $27\\ \\text{N}$ is accepted if using $g = 10\\ \\text{m s}^{-2}$. In (c), full substitution or at least 3 s.f. ($2.14\\ \\text{m s}^{-1}$) is required for MP2. In (d), $1.95\\ \\text{N}$ (from $g = 10\\ \\text{m s}^{-2}$) and $2.42\\ \\text{N}$ (from $u = 2.14\\ \\text{m s}^{-1}$) are accepted.",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-hl-2022-May-P2-TZ1-Q3",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 3,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 May 2022.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics HL Paper 2 TZ1 May 2022 markscheme.pdf",
+    "source": "2022 May P2 TZ1 (HL) · Q3",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 4,
+    "subtopic": "4.4",
+    "secondarySubtopics": [
+      "9.5"
+    ],
+    "archetype": "Diffraction & Two-Source Interference",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ1_Q3_p9_fig1.png",
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ1_Q3_p9_fig2.png"
+    ],
+    "statementLatex": "Two loudspeakers $\\text{A}$ and $\\text{B}$ are initially equidistant from a microphone $\\text{M}$. The frequency and intensity emitted by $\\text{A}$ and $\\text{B}$ are the same. $\\text{A}$ and $\\text{B}$ emit sound in phase. $\\text{A}$ is fixed in position.\n\n$\\text{B}$ is moved slowly away from $\\text{M}$ along the line $\\text{MP}$. The graph shows the variation with distance travelled by $\\text{B}$ of the received intensity at $\\text{M}$ (intensity at $\\text{M}$ against distance travelled by $\\text{B} / \\text{cm}$).",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Explain why the received intensity varies between maximum and minimum values."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "State and explain the wavelength of the sound measured at $\\text{M}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "$\\text{B}$ is placed at the first minimum. The frequency is then changed until the received intensity is again at a maximum.\n\nShow that the lowest frequency at which the intensity maximum can occur is about $3\\ \\text{kHz}$.\n\nSpeed of sound $= 340\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Loudspeaker $\\text{A}$ is switched off. Loudspeaker $\\text{B}$ moves away from $\\text{M}$ at a speed of $1.5\\ \\text{m s}^{-1}$ while emitting a frequency of $3.0\\ \\text{kHz}$.\n\nDetermine the difference between the frequency detected at $\\text{M}$ and that emitted by $\\text{B}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Path difference and two-source interference",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Moving $\\text{B}$ creates a changing path difference between paths $\\text{BM}$ and $\\text{AM}$.\n- The waves from $\\text{A}$ and $\\text{B}$ undergo superposition (interference) at $\\text{M}$.\n- A maximum occurs when the waves arrive in phase (path difference $= n\\lambda$), and a minimum occurs when they arrive $\\pi\\ \\text{rad}$ ($180^{\\circ}$) out of phase (path difference $= (n + \\frac{1}{2})\\lambda$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Determine wavelength from peak-to-peak distance",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- From the graph, the distance between consecutive peaks (or from $0$ to the first peak) is $\\lambda = 26\\ \\text{cm}$.\n- The peak-to-peak distance equals the extra path length $\\text{B}$ moves for the two waves to be back in phase, which is one full wavelength.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Lowest frequency for constructive interference at first minimum",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- At the first minimum, the path difference is $\\Delta d = \\dfrac{\\lambda_{\\text{old}}}{2} = 13\\ \\text{cm} = 0.13\\ \\text{m}$.\n- The lowest frequency producing a maximum at this position corresponds to the new wavelength equalling this path difference ($\\lambda_{\\text{new}} = 0.13\\ \\text{m}$, $n = 1$):\n\n$$f = \\frac{v}{\\lambda_{\\text{new}}} = \\frac{340}{0.13} = 2.6\\ \\text{kHz} \\approx 3\\ \\text{kHz}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Doppler frequency shift for receding loudspeaker",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "ALTERNATIVE 1:\n\n$$f' = f \\frac{v}{v + u_s} = 3000 \\times \\frac{340}{340 + 1.5} = 2987\\ \\text{Hz}$$\n\n$$\\Delta f = 3000 - 2987 = 13\\ \\text{Hz}$$\n\nALTERNATIVE 2:\n\n$$\\frac{\\Delta f}{f} \\approx \\frac{u_s}{v} \\implies \\Delta f \\approx 3000 \\times \\frac{1.5}{340} = 13\\ \\text{Hz}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) changing path difference causes alternating constructive and destructive interference; (b) $26\\ \\text{cm}$ (distance moved to return in phase); (c) $2.6\\ \\text{kHz}$; (d) $13\\ \\text{Hz}$",
+    "msNotes": "In (b), values in the range $25$–$27\\ \\text{cm}$ are accepted for MP1. In (d), when using the Doppler formula for a receding source, the $+$ sign in the denominator must be shown.",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-hl-2022-May-P2-TZ1-Q5",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 May 2022.pdf",
+    "pdfPage": 14,
+    "msFile": "IB Physics HL Paper 2 TZ1 May 2022 markscheme.pdf",
+    "source": "2022 May P2 TZ1 (HL) · Q5",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 7,
+    "subtopic": "7.3",
+    "archetype": "Particle Physics, Quarks & Feynman Diagrams",
+    "difficulty": "Easy",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ1_Q5_p14_fig1.png"
+    ],
+    "statementLatex": "A particle physics question examines the quark structure of baryons and decay modes of the $K^{+}$ meson.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Describe the quark structure of a baryon."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The Feynman diagram shows a possible decay of the $K^{+}$ meson.\n\nIdentify the interactions that are involved at points $\\text{A}$ and $\\text{B}$ in this decay."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The $K^{+}$ meson can decay as\n\n$$K^{+} \\to \\mu^{+} + \\nu_{\\mu}.$$\n\nState and explain the interaction that is responsible for this decay."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Quark composition and properties of a baryon",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- A baryon consists of **3 quarks** (for example, a proton is $uud$).\n- Plus any one valid property: integer total charge ($0, \\pm 1, +2$, no fractional charge), held together by the strong force (gluons), half-integer spin, baryon number $= +1$, or colour neutral.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Interactions at vertices A and B",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **At A**: **weak** interaction (the strange antiquark $\\bar{s}$ changes flavour to $\\bar{u}$ while emitting a $W^{+}$ boson).\n- **At B**: **strong** interaction (a gluon $g$ creates a $d\\bar{d}$ quark-antiquark pair).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Interaction responsible for leptonic kaon decay",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Weak** interaction.\n- Strangeness is not conserved ($S = +1$ before, $S = 0$ after), which is only possible in weak interactions (equivalently: quark flavour changes, a $W^{+}$ exchange boson is required, or neutrinos are only produced via the weak interaction).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) 3 quarks with integer charge (or baryon number $1$, colour neutral, held by gluons); (b) A: weak interaction, B: strong interaction; (c) weak interaction, because strangeness is not conserved (and a neutrino is produced)",
+    "msNotes": "",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-hl-2022-May-P2-TZ1-Q6",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 May 2022.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics HL Paper 2 TZ1 May 2022 markscheme.pdf",
+    "source": "2022 May P2 TZ1 (HL) · Q6",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 9,
+    "subtopic": "9.1",
+    "secondarySubtopics": [
+      "4.1",
+      "2.3"
+    ],
+    "archetype": "Simple Harmonic Motion (Quantitative)",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ1_Q6_p15_fig1.png",
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ1_Q6_p16_fig1.png"
+    ],
+    "statementLatex": "A mass-spring system oscillates horizontally on a frictionless surface. The mass has an acceleration $a$ when its displacement from its equilibrium position is $x$.\n\nThe variation of $a$ with $x$ is modelled in two different ways, A and B, by the graphs shown ($a / \\text{m s}^{-2}$ against $x / \\text{m}$).",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline **two** reasons why both models predict that the motion is simple harmonic when $a$ is small."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Determine the time period of the system when $a$ is small."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Outline, without calculation, the change to the time period of the system for the model represented by graph B when $a$ is large."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "The graph shows for model A the variation with $x$ of elastic potential energy $E_{\\text{p}}$ stored in the spring ($E_{\\text{p}} / \\text{J}$ against $x / \\text{m}$).\n\nDescribe the graph for model B."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Why small-amplitude motion is SHM in both models",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "For both models at small $x$ (where graph A and graph B coincide as a straight line):\n\n- Acceleration (or restoring force) is directly proportional to displacement ($a \\propto x$), because the graph is a straight line passing through the origin.\n- Acceleration (or restoring force) is in the opposite direction to displacement (always directed toward equilibrium), because the gradient is negative.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Time period from gradient of a-x graph",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "contentLatex": "In SHM, $a = -\\omega^2 x$, so the magnitude of the gradient equals $\\omega^2$. Reading from the linear region on graph A (e.g. from $(0,\\ 0)$ to $(0.090\\ \\text{m},\\ -2.5\\ \\text{m s}^{-2})$ or $(0.040,\\ -1.12)$):\n\n$$\\omega^2 = \\left|\\frac{\\Delta a}{\\Delta x}\\right| = 28\\ \\text{s}^{-2}$$\n\n$$T = \\frac{2\\pi}{\\omega} = \\frac{2\\pi}{\\sqrt{28}} = 1.2\\ \\text{s}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Effect of non-linearity in model B at large amplitudes",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The **time period increases**.\n- At large $x$, the magnitude of the restoring acceleration/force (slope of graph B) is smaller, so the average angular frequency $\\omega$ over a cycle is smaller (equivalently, the area under graph B is smaller so the average speed is smaller).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Potential energy curve for model B",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- For small displacements (up to about $|x| \\approx 0.05\\ \\text{m}$), the curve has the **same shape** as model A.\n- For large displacements ($|x| > 0.05\\ \\text{m}$), $E_{\\text{p}}$ is **smaller** than in model A (values lie below the parabola, making the curve flatter/wider).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) straight line through origin ($a \\propto x$) with negative gradient ($a$ opposes $x$); (b) $1.2\\ \\text{s}$; (c) period increases because restoring acceleration/average speed is smaller at large $x$; (d) same curve for $|x| \\le 0.05\\ \\text{m}$, lower values (wider curve) for $|x| > 0.05\\ \\text{m}$",
+    "msNotes": "In (d), sketching the modified curve directly on the axes is also accepted.",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-hl-2022-May-P2-TZ1-Q7",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 May 2022.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Physics HL Paper 2 TZ1 May 2022 markscheme.pdf",
+    "source": "2022 May P2 TZ1 (HL) · Q7",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 10,
+    "subtopic": "10.1",
+    "secondarySubtopics": [
+      "5.1",
+      "9.1"
+    ],
+    "archetype": "Field Lines, Potential & Equipotentials",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ1_Q7_p17_fig1.png"
+    ],
+    "statementLatex": "Two identical positive point charges $\\text{X}$ and $\\text{Y}$ are placed $0.30\\ \\text{m}$ apart on a horizontal line. $\\text{O}$ is the point midway between $\\text{X}$ and $\\text{Y}$. The charge on $\\text{X}$ and the charge on $\\text{Y}$ is $+4.0\\ \\mu\\text{C}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Calculate the electric potential at $\\text{O}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Sketch, on the axes, the variation of the electric potential $V$ with distance between $\\text{X}$ and $\\text{Y}$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "A positive charge $\\text{Z}$ is released from rest $0.010\\ \\text{m}$ from $\\text{O}$ on the line between $\\text{X}$ and $\\text{Y}$ (with $\\text{X}$, $\\text{Z}$, $\\text{O}$, $\\text{Y}$ in that order along the line). $\\text{Z}$ then begins to oscillate about point $\\text{O}$.\n\nIdentify the direction of the resultant force acting on $\\text{Z}$ as it oscillates."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Deduce whether the motion of $\\text{Z}$ is simple harmonic."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Sum electric potentials at midpoint O",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Distance from each charge to $\\text{O}$ is $r = 0.15\\ \\text{m}$. Potential due to one charge:\n\n$$V_1 = \\frac{kQ}{r} = \\frac{8.99 \\times 10^{9} \\times 4.0 \\times 10^{-6}}{0.15} = 240\\ \\text{kV}$$\n\nTotal potential at $\\text{O}$:\n\n$$V_{\\text{O}} = 2 \\times 240\\ \\text{kV} = 480\\ \\text{kV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Sketch electric potential between X and Y",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Draw a symmetric, always-positive U-shaped (\"bowl-shaped\") curve centred on a non-zero minimum at $\\text{O}$ (never touching the horizontal axis).\n- Show vertical asymptotes approaching $+\\infty$ at the positions of $\\text{X}$ and $\\text{Y}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Direction of restoring force on Z",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The resultant electrostatic force on $\\text{Z}$ is **always** directed **towards $\\text{O}$** (the equilibrium midpoint).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Whether the oscillation is simple harmonic",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "ALTERNATIVE 1:\n\n- The motion is **not** simple harmonic,\n- because SHM requires the restoring force to be directly proportional to displacement from $\\text{O}$, whereas the Coulomb force depends on $1/r^2$ (so it is non-linear in general).\n\nALTERNATIVE 2:\n\n- The motion is **not** simple harmonic,\n- because SHM requires a parabolic potential-energy vs distance curve, whereas $V(x)$ (and hence $E_p(x)$) is not parabolic.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $480\\ \\text{kV}$; (b) symmetric positive U-shaped curve with minimum above $0$ at $\\text{O}$ and asymptotes at $\\text{X}$ and $\\text{Y}$; (c)(i) always towards $\\text{O}$; (c)(ii) not SHM (force depends on $1/r^2$, potential is not parabolic)",
+    "msNotes": "",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-hl-2022-May-P2-TZ1-Q8",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 8,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 May 2022.pdf",
+    "pdfPage": 20,
+    "msFile": "IB Physics HL Paper 2 TZ1 May 2022 markscheme.pdf",
+    "source": "2022 May P2 TZ1 (HL) · Q8",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 11,
+    "subtopic": "11.3",
+    "secondarySubtopics": [
+      "11.1"
+    ],
+    "archetype": "Capacitors & RC Discharge",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ1_Q8_p20_fig1.png",
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ1_Q8_p21_fig1.png",
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ1_Q8_p22_fig1.png"
+    ],
+    "statementLatex": "Two capacitors $\\text{C}_1$ and $\\text{C}_2$ of capacitance $28\\ \\mu\\text{F}$ and $22\\ \\mu\\text{F}$ respectively are connected in a circuit with a two-way switch and a cell of emf $1.5\\ \\text{V}$ with a negligible internal resistance. The capacitors are initially uncharged. The switch is then connected to position $\\text{A}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that the charge stored on $\\text{C}_1$ is about $0.04\\ \\text{mC}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 4,
+        "promptLatex": "The switch is moved to position $\\text{B}$.\n\nCalculate the energy transferred from capacitor $\\text{C}_1$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Explain why the energy gained by capacitor $\\text{C}_2$ differs from your answer in (b)(i)."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "A cell is now connected by a switch to a coil $\\text{X}$. A second coil $\\text{Y}$ of cross-sectional area $6.4\\ \\text{cm}^{2}$ with $5$ turns is looped around coil $\\text{X}$ and connected to an ideal voltmeter.\n\nThe switch is closed at time $t = 0$. Explain how the voltmeter reading varies after the switch is closed."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "The graph shows the variation with $t$ of the magnetic flux density $B$ in coil $\\text{Y}$ ($B / \\text{mT}$ against $t / \\text{ms}$).\n\nDetermine the average emf induced across coil $\\text{Y}$ in the first $3.0\\ \\text{ms}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Charge stored on C1",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$Q = C_1 V = 28 \\times 10^{-6} \\times 1.5 = 4.2 \\times 10^{-5}\\ \\text{C} = 0.042\\ \\text{mC} \\approx 0.04\\ \\text{mC}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Energy transferred from C1 when connected to C2",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "contentLatex": "- Initial energy stored on $\\text{C}_1$:\n\n$$E_i = \\frac{1}{2} C_1 V_i^2 = \\frac{1}{2}(28 \\times 10^{-6})(1.5)^2 = 3.15 \\times 10^{-5}\\ \\text{J}$$\n\n- At position $\\text{B}$, $\\text{C}_1$ and $\\text{C}_2$ are in parallel with total capacitance $C_{\\text{total}} = 28 + 22 = 50\\ \\mu\\text{F}$ and conserved total charge $42\\ \\mu\\text{C}$, so final pd is:\n\n$$V_f = \\frac{42 \\times 10^{-6}}{50 \\times 10^{-6}} = 0.84\\ \\text{V}$$\n\n- Final energy on $\\text{C}_1$:\n\n$$E_f = \\frac{1}{2}(28 \\times 10^{-6})(0.84)^2 = 9.9 \\times 10^{-6}\\ \\text{J}$$\n\n- Energy transferred from $\\text{C}_1$:\n\n$$\\Delta E = 3.15 \\times 10^{-5} - 9.9 \\times 10^{-6} = 2.2 \\times 10^{-5}\\ \\text{J} = 22\\ \\mu\\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Why C2 gains less energy than C1 loses",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Energy is dissipated as thermal energy (heat) in the circuit components/wires (or radiated away as electromagnetic radiation) as charge redistributes.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Voltmeter reading after closing switch",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- There is an initial deflection (maximum reading) on the voltmeter that falls to zero.\n- By Faraday's law, an emf is induced in coil $\\text{Y}$ only while the magnetic field/flux through it is changing (as current builds up in coil $\\text{X}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Average induced emf over first 3.0 ms",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "From the graph, at $t = 3.0\\ \\text{ms}$, $B = 7.5\\ \\text{mT} = 7.5 \\times 10^{-3}\\ \\text{T}$. With $N = 5$ and $A = 6.4\\ \\text{cm}^2 = 6.4 \\times 10^{-4}\\ \\text{m}^2$:\n\n$$\\varepsilon = \\frac{\\Delta \\Phi}{\\Delta t} = N A \\frac{\\Delta B}{\\Delta t} = \\frac{5 \\times 7.5 \\times 10^{-3} \\times 6.4 \\times 10^{-4}}{3.0 \\times 10^{-3}} = 8.0 \\times 10^{-3}\\ \\text{V} = 8.0\\ \\text{mV}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.042\\ \\text{mC}$; (b)(i) $22\\ \\mu\\text{J}$; (b)(ii) energy dissipated as heat in circuit resistance (or EM radiation); (c)(i) initial deflection falling to zero once flux stops changing; (c)(ii) $8.0\\ \\text{mV}$",
+    "msNotes": "In (a), full substitution or a value to at least 2 significant figures ($0.042\\ \\text{mC}$) is required.",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-hl-2022-May-P2-TZ1-Q9",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 9,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 May 2022.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Physics HL Paper 2 TZ1 May 2022 markscheme.pdf",
+    "source": "2022 May P2 TZ1 (HL) · Q9",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 12,
+    "subtopic": "12.2",
+    "secondarySubtopics": [
+      "7.1"
+    ],
+    "archetype": "Nuclear Radius, Energy Levels & Decay Constant",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Potassium-40 ($^{40}_{19}\\text{K}$) decays by two processes.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "The first process is that of beta-minus ($\\beta^{-}$) decay to form a calcium ($\\text{Ca}$) nuclide.\n\nWrite down the equation for this decay."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Potassium-40 decays by a second process to argon-40. This decay accounts for $11\\%$ of the total decay of the potassium-40.\n\nRocks can be dated by measuring the quantity of argon-40 gas trapped in them. One rock sample contains $340\\ \\mu\\text{mol}$ of potassium-40 and $12\\ \\mu\\text{mol}$ of argon-40.\n\nShow that the initial quantity of potassium-40 in the rock sample was about $450\\ \\mu\\text{mol}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "The half-life of potassium-40 is $1.3 \\times 10^{9}\\ \\text{years}$. Estimate the age of the rock sample."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Outline how the decay constant of potassium-40 was determined in the laboratory for a pure sample of the nuclide."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Beta-minus decay equation for K-40",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$${}^{40}_{19}\\text{K} \\to {}^{40}_{20}\\text{Ca} + {}^{0}_{-1}\\text{e} + \\bar{\\nu}_e$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Initial moles of potassium-40",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Since $12\\ \\mu\\text{mol}$ of $\\text{Ar-40}$ represents $11\\%$ of all decayed $\\text{K-40}$, total $\\text{K-40}$ decayed is:\n\n$$\\Delta n = \\frac{12}{0.11} = 109\\ \\mu\\text{mol}$$\n\n- Initial quantity of $\\text{K-40}$:\n\n$$n_0 = 109 + 340 = 449\\ \\mu\\text{mol} \\approx 450\\ \\mu\\text{mol}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Estimate age of rock sample",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "ALTERNATIVE 1:\n\n- Decay constant: $\\lambda = \\dfrac{\\ln 2}{1.3 \\times 10^{9}} = 5.33 \\times 10^{-10}\\ \\text{year}^{-1}$.\n- Using $N = N_0 e^{-\\lambda t}$:\n\n$$340 = 449 e^{-5.33 \\times 10^{-10} t} \\implies t = -\\frac{\\ln(340/449)}{5.33 \\times 10^{-10}} = 5.2 \\times 10^{8}\\ \\text{years}$$\n\nALTERNATIVE 2:\n\n- Fraction remaining $p = \\dfrac{340}{449} = 0.76$; number of half-lives $n = \\dfrac{\\ln(0.76)}{\\ln(0.5)} = 0.40$.\n- Age $t = 0.40 \\times 1.3 \\times 10^{9} = 5.2 \\times 10^{8}\\ \\text{years}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Laboratory determination of decay constant",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Measure the mass (and molar mass) of the pure sample to determine the number of potassium-40 atoms/nuclei $N$.\n- Use a radiation counter (Geiger counter) to measure the activity $A$ of the sample.\n- Calculate the decay constant using $A = \\lambda N$ ($\\lambda = A/N$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) ${}^{40}_{19}\\text{K} \\to {}^{40}_{20}\\text{Ca} + {}^{0}_{-1}\\text{e} + \\bar{\\nu}_e$; (b)(i) $449\\ \\mu\\text{mol}$; (b)(ii) $5.2 \\times 10^{8}\\ \\text{years}$; (c) determine $N$ from mass, measure activity $A$ with a counter, and use $A = \\lambda N$",
+    "msNotes": "In (a), ${}^{0}_{-1}\\beta$ is accepted in place of ${}^{0}_{-1}\\text{e}$. In (b)(ii), $5.3 \\times 10^{8}\\ \\text{years}$ is also accepted.",
+    "hasDiagram": false,
+    "options": []
+  }
+]

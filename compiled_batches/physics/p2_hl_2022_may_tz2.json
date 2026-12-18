@@ -1,0 +1,580 @@
+[
+  {
+    "id": "phys-hl-2022-May-P2-TZ2-Q1",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2022.pdf",
+    "pdfPage": 4,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2022 markscheme.pdf",
+    "source": "2022 May P2 TZ2 (HL) · Q1",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 13,
+    "topic": 2,
+    "subtopic": "2.4",
+    "secondarySubtopics": [
+      "2.1",
+      "2.2"
+    ],
+    "archetype": "Conservation of Momentum & Collisions",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ2_Q1_p4_fig1.png",
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ2_Q1_p5_fig1.png"
+    ],
+    "statementLatex": "Airboats are used for transport across a river. To move the boat forward, air is propelled from the back of the boat by a fan blade.\n\nAn airboat has a fan blade of radius $1.8\\ \\text{m}$. This fan can propel air with a maximum speed relative to the boat of $20\\ \\text{m s}^{-1}$. The density of air is $1.2\\ \\text{kg m}^{-3}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Outline why a force acts on the airboat due to the fan blade."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "In a test the airboat is tied to the river bank with a rope normal to the bank. The fan propels the air at its maximum speed. There is no wind.\n\nShow that a mass of about $240\\ \\text{kg}$ of air moves through the fan every second."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Show that the tension in the rope is about $5\\ \\text{kN}$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The rope is untied and the airboat moves away from the bank. The variation with time $t$ of the speed $v$ of the airboat is shown for the motion ($v / \\text{m s}^{-1}$ against $t / \\text{s}$).\n\nExplain why the airboat has a maximum speed under these conditions."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Estimate the distance the airboat travels to reach its maximum speed."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 3,
+        "promptLatex": "Deduce the mass of the airboat."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Forward thrust via Newton's third law or momentum conservation",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "ALTERNATIVE 1 (Newton's third law):\n\n- The fan blade exerts a force on the air, accelerating it backwards (to the rear).\n- By Newton's third law,\n- the air exerts an equal and opposite (forward) force on the fan/airboat.\n\nALTERNATIVE 2 (Momentum):\n\n- The air gains momentum backwards.\n- By conservation of momentum (and force = rate of change of momentum),\n- the airboat gains momentum in the opposite (forward) direction.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Mass flow rate of air through the fan",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $\\dfrac{\\Delta m}{\\Delta t} = \\rho A v = \\rho (\\pi R^2) v$:\n\n$$\\frac{\\Delta m}{\\Delta t} = 1.2 \\times \\pi(1.8)^2 \\times 20 = 244\\ \\text{kg s}^{-1} \\approx 240\\ \\text{kg s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Tension from rate of change of momentum of air",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "In equilibrium, tension equals the forward thrust, which equals the rate of change of momentum of the air:\n\n$$T = \\frac{\\Delta m}{\\Delta t} v = 244 \\times 20 = 4.9 \\times 10^{3}\\ \\text{N} = 4.9\\ \\text{kN} \\approx 5\\ \\text{kN}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Why the airboat reaches a terminal speed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- As the airboat's speed increases, the resistive (drag) forces acting on it increase until they equal the forward thrust (also, relative air intake/thrust falls).\n- At that point the net force and acceleration become zero, so the speed remains constant at a maximum.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Distance travelled from area under v-t graph",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Distance travelled equals the area under the $v$–$t$ graph from $t = 0$ to $t = 40\\ \\text{s}$.\n- Counting grid squares or summing geometric regions (e.g., triangle $0$–$10\\ \\text{s}$ plus trapezoids from $10$–$40\\ \\text{s}$) gives approximately $510\\ \\text{m}$ (accepted range $480$–$560\\ \\text{m}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Mass of airboat from initial acceleration at t = 0",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- At $t = 0$, the speed is zero so drag is zero and the net force equals the thrust $F = 4900\\ \\text{N}$.\n- From the initial linear slope of the graph ($0$ to $10\\ \\text{s}$), the initial acceleration is $a = \\dfrac{10}{10} = 1.0\\ \\text{m s}^{-2}$.\n- Using $F = ma$:\n\n$$m = \\frac{4900}{1.0} = 4900\\ \\text{kg}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) fan accelerates air backwards so by Newton's 3rd law air pushes boat forwards; (b)(i) $244\\ \\text{kg s}^{-1}$; (b)(ii) $4.9\\ \\text{kN}$; (c)(i) drag increases until equal to forward thrust, giving zero net force; (c)(ii) $480$–$560\\ \\text{m}$ (approx. $510\\ \\text{m}$); (c)(iii) $4900\\ \\text{kg}$",
+    "msNotes": "In (b)(i), using kinetic energy per second $= \\frac{1}{2}\\rho A v^3 = \\frac{1}{2}\\dot{m}v^2$ is also accepted for MP1. In (c)(iii), initial acceleration in the range $1.0$–$1.1\\ \\text{m s}^{-2}$ and thrust $4800$ or $5000\\ \\text{N}$ are accepted.",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-hl-2022-May-P2-TZ2-Q6",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2022.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2022 markscheme.pdf",
+    "source": "2022 May P2 TZ2 (HL) · Q6",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 9,
+    "subtopic": "9.1",
+    "secondarySubtopics": [
+      "9.5",
+      "4.1"
+    ],
+    "archetype": "Simple Harmonic Motion (Quantitative)",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ2_Q6_p17_fig1.png",
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ2_Q6_p17_fig2.png",
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ2_Q6_p17_fig3.png",
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ2_Q6_p19_fig1.png"
+    ],
+    "statementLatex": "An experiment to investigate simple harmonic motion consists of a mass oscillating at the end of a vertical spring.\n\nThe mass oscillates vertically above a motion sensor that measures the speed of the mass. Test 1 is carried out with a $1.0\\ \\text{kg}$ mass and spring of spring constant $k_1$. Test 2 is a repeat of the experiment with a $4.0\\ \\text{kg}$ mass and spring of spring constant $k_2$.\n\nThe variation with time of the vertical speed of the masses, for one cycle of the oscillation, is shown for each test (speed / $\\text{m s}^{-1}$ against time / $\\text{s}$).",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Calculate the frequency of the oscillation for both tests."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Deduce $\\dfrac{k_1}{k_2}$."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "Determine the amplitude of oscillation for test 1."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 2,
+        "promptLatex": "In test 2, the maximum elastic potential energy $E_{\\text{p}}$ stored in the spring is $44\\ \\text{J}$. When $t = 0$ the value of $E_{\\text{p}}$ for test 2 is zero.\n\nSketch, on the axes, the variation with time of $E_{\\text{p}}$ for test 2."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "The motion sensor operates by detecting the sound waves reflected from the base of the mass. The sensor compares the frequency detected with the frequency emitted when the signal returns.\n\nThe sound frequency emitted by the sensor is $35\\ \\text{kHz}$. The speed of sound is $340\\ \\text{m s}^{-1}$.\n\nDetermine the maximum frequency change detected by the sensor for test 2."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Oscillation frequency from period",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From the graph, one full cycle takes $T = 0.80\\ \\text{s}$ for both tests:\n\n$$f = \\frac{1}{T} = \\frac{1}{0.80} = 1.25\\ \\text{Hz} \\approx 1.3\\ \\text{Hz}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Ratio of spring constants from equal periods",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since $T = 2\\pi\\sqrt{\\dfrac{m}{k}}$ is the same for both tests, $k \\propto m$ (so $\\dfrac{m_1}{k_1} = \\dfrac{m_2}{k_2}$):\n\n$$\\frac{k_1}{k_2} = \\frac{m_1}{m_2} = \\frac{1.0}{4.0} = 0.25 \\quad \\left(\\text{or } \\frac{1}{4}\\right)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Amplitude of test 1 from maximum speed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the graph for test 1, $v_{\\max} = 4.8\\ \\text{m s}^{-1}$. Using $v_{\\max} = \\omega x_0 = \\dfrac{2\\pi}{T} x_0$:\n\n$$x_0 = \\frac{v_{\\max} T}{2\\pi} = \\frac{4.8 \\times 0.80}{2\\pi} = 0.61\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Sketch elastic potential energy against time",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- All values of $E_{\\text{p}}$ are non-negative ($E_{\\text{p}} \\ge 0$).\n- Draw a smooth $\\sin^2$ curve starting at $(0, 0)$ and finishing at $(0.8, 0)$, with two smooth peaks reaching $44\\ \\text{J}$ at $t = 0.2\\ \\text{s}$ and $t = 0.6\\ \\text{s}$ (and returning to $0$ at $t = 0.4\\ \\text{s}$); alternatively, a single smooth peak at $44\\ \\text{J}$ starting and ending at $0$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Maximum Doppler shift on reflection from oscillating mass",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "contentLatex": "- From the graph for test 2, the maximum speed of the mass is $u = 9.4\\ \\text{m s}^{-1}$.\n- When the mass moves toward the stationary sensor at $9.4\\ \\text{m s}^{-1}$, the frequency received (and reflected) by the mass is:\n\n$$f_1 = 35\\ \\text{kHz} \\times \\frac{340 + 9.4}{340} = 35.97\\ \\text{kHz} \\approx 36\\ \\text{kHz}$$\n\n- Because the reflected sound comes from a moving source approaching the sensor, the Doppler shift occurs a second time:\n\n$$f_2 = 35.97\\ \\text{kHz} \\times \\frac{340}{340 - 9.4} = 37.0\\ \\text{kHz}$$\n\n- Thus the maximum frequency change detected is $\\Delta f = 37 - 35 = 2\\ \\text{kHz}$ (equivalently $33\\ \\text{kHz}$ when receding, also $\\Delta f = 2\\ \\text{kHz}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $1.3\\ \\text{Hz}$; (a)(ii) $0.25$ ($1/4$); (a)(iii) $0.61\\ \\text{m}$; (a)(iv) non-negative smooth curve from $0$ to $0.8\\ \\text{s}$ with two peaks at $44\\ \\text{J}$; (b) $2\\ \\text{kHz}$",
+    "msNotes": "In (a)(iii), $v_{\\max}$ in $4.7$–$4.9\\ \\text{m s}^{-1}$ and $x_0$ in $0.58$–$0.62\\ \\text{m}$ are accepted. In (a)(iv), straight lines or discontinuous curves are not accepted for MP2; either two peaks or one peak at $44\\ \\text{J}$ starting and finishing at $0$ is accepted. In (b), $u$ in $9.3$–$9.5\\ \\text{m s}^{-1}$ is accepted.",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-hl-2022-May-P2-TZ2-Q7",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2022.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2022 markscheme.pdf",
+    "source": "2022 May P2 TZ2 (HL) · Q7",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 10,
+    "subtopic": "10.1",
+    "archetype": "Field Lines, Potential & Equipotentials",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "A metal sphere is charged positively and placed far away from other charged objects. The electric potential at a point on the surface of the sphere is $53.9\\ \\text{kV}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline what is meant by electric potential at a point."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The electric potential at a point a distance $2.8\\ \\text{m}$ from the centre of the sphere is $7.71\\ \\text{kV}$.\n\nDetermine the radius of the sphere."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "A small positively charged object moves towards the centre of the metal sphere. When the object is $2.8\\ \\text{m}$ from the centre of the sphere, its speed is $3.1\\ \\text{m s}^{-1}$. The mass of the object is $0.14\\ \\text{g}$ and its charge is $2.4 \\times 10^{-8}\\ \\text{C}$.\n\nComment on the angle at which the object meets equipotential surfaces around the sphere."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Show that the kinetic energy of the object is about $0.7\\ \\text{mJ}$."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 3,
+        "promptLatex": "Determine whether the object will reach the surface of the sphere."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Definition of electric potential",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The work done (or energy transferred) per unit charge in bringing a small positive test charge from infinity to that point.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Sphere radius from Vr = constant",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Outside the sphere, $V = \\dfrac{kQ}{r}$ so $Vr = \\text{constant}$:\n\n$$53.9\\ R = 7.71 \\times 2.8 \\implies R = \\frac{7.71 \\times 2.8}{53.9} = 0.40\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Angle between radial path and equipotentials",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since the object moves radially towards the centre along field lines and equipotential surfaces are concentric spheres around the sphere, it meets them at $90^{\\circ}$ (**perpendicular**).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Initial kinetic energy of the charged object",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "With $m = 0.14 \\times 10^{-3}\\ \\text{kg}$ and $v = 3.1\\ \\text{m s}^{-1}$:\n\n$$E_k = \\frac{1}{2} m v^2 = \\frac{1}{2} \\times 0.14 \\times 10^{-3} \\times 3.1^2 = 6.7 \\times 10^{-4}\\ \\text{J} = 0.67\\ \\text{mJ} \\approx 0.7\\ \\text{mJ}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Compare kinetic energy with electric potential energy barrier",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Potential difference between $r = 2.8\\ \\text{m}$ and the surface:\n\n$$\\Delta V = 53.9\\ \\text{kV} - 7.71\\ \\text{kV} = 46.2\\ \\text{kV}$$\n\n- Energy required to reach the surface:\n\n$$\\Delta E_p = q\\Delta V = 2.4 \\times 10^{-8} \\times 46200 = 1.11 \\times 10^{-3}\\ \\text{J} = 1.11\\ \\text{mJ}$$\n\n- Since $1.11\\ \\text{mJ} > 0.67\\ \\text{mJ}$ (or $0.7\\ \\text{mJ}$), the object does not have enough kinetic energy and **will not reach** the surface of the sphere.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) work done per unit positive test charge brought from infinity; (b) $0.40\\ \\text{m}$; (c)(i) $90^{\\circ}$ (perpendicular); (c)(ii) $0.67\\ \\text{mJ}$; (c)(iii) will not reach ($1.11\\ \\text{mJ}$ required $> 0.67\\ \\text{mJ}$)",
+    "msNotes": "In (b), 1 max is awarded if $R + 2.8$ is used to give $0.47\\ \\text{m}$; finding $Q$ first and then solving for $R$ receives full marks.",
+    "hasDiagram": false,
+    "options": []
+  },
+  {
+    "id": "phys-hl-2022-May-P2-TZ2-Q8",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 8,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2022.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2022 markscheme.pdf",
+    "source": "2022 May P2 TZ2 (HL) · Q8",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 11,
+    "subtopic": "11.1",
+    "secondarySubtopics": [
+      "1.1"
+    ],
+    "archetype": "Faraday's & Lenz's Laws",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ2_Q8_p23_fig1.png"
+    ],
+    "statementLatex": "A fixed horizontal coil is connected to an ideal voltmeter. A bar magnet is released from rest so that it falls vertically through the coil along the central axis of the coil, with its north pole at the bottom pointing downwards.\n\nThe variation with time $t$ of the emf induced in the coil is shown (induced emf / $\\text{mV}$ against time $t$).",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Write down the maximum magnitude of the rate of change of flux linked with the coil."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "State the fundamental SI unit for your answer to (a)(i)."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "Explain why the graph becomes negative."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Part of the graph is above the $t$-axis and part is below. Outline why the areas between the $t$-axis and the curve for these two parts are likely to be the same."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Predict the changes to the graph when the magnet is dropped from a lower height above the coil."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Read maximum magnitude of induced emf",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "By Faraday's law, $\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|_{\\max} = |\\varepsilon|_{\\max}$. From the negative peak of the graph, the maximum magnitude is $5.0\\ \\text{mV} = 5.0 \\times 10^{-3}\\ \\text{V}$ (or $5.0 \\times 10^{-3}\\ \\text{Wb s}^{-1}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Fundamental SI units of volt",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since $1\\ \\text{V} = 1\\ \\text{J C}^{-1} = 1\\ \\text{kg m}^2\\ \\text{s}^{-2}\\ (\\text{A s})^{-1}$, the fundamental SI unit is $\\text{kg m}^{2}\\ \\text{A}^{-1}\\ \\text{s}^{-3}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Why the induced emf reverses sign",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "ALTERNATIVE 1 (Flux linkage):\n\n- As the magnet approaches above the coil, the magnetic flux linkage through the coil increases.\n- At the midpoint of the coil, the rate of change of flux linkage (and induced emf) is zero.\n- Once the magnet passes through the coil and moves away, the flux linkage decreases, reversing the sign of $\\varepsilon = -\\dfrac{\\Delta \\Phi}{\\Delta t}$.\n\nALTERNATIVE 2 (Lenz's law):\n\n- By Lenz's law, as the incoming N pole approaches, the coil induces an upward field to repel it.\n- When the magnet passes through the midpoint, the induced emf is zero.\n- As the outgoing S pole recedes below, the coil induces a downward field to attract it, so the induced field (and emf) reverses direction.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Why positive and negative areas are equal",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The area between the emf–time curve and the $t$-axis equals the total change in magnetic flux linkage ($\\int \\varepsilon\\,dt = \\Delta\\Phi$).\n- As the magnet approaches from far away to the midpoint, flux increases from $0$ to $\\Phi_{\\max}$; as it falls away from the midpoint to far below, flux decreases from $\\Phi_{\\max}$ back to $0$, so the magnitude of flux change (and hence area) is the same.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Effect of dropping magnet from a lower height",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Any three of:\n\n- The magnet passes through the coil at a **lower speed**;\n- therefore the interaction takes a **longer overall time** (the graph is more spread out horizontally);\n- the **peak emfs are smaller** (since rate of change of flux is smaller);\n- the **areas** between the curve and the $t$-axis **remain the same** as before (same total flux change).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $5.0\\ \\text{mV}$ ($5.0 \\times 10^{-3}\\ \\text{V}$); (a)(ii) $\\text{kg m}^{2}\\ \\text{A}^{-1}\\ \\text{s}^{-3}$; (b)(i) flux linkage increases on entry and decreases on exit (Lenz's law reverses induced polarity); (b)(ii) area equals total change in flux linkage, which has the same magnitude entering and leaving; (c) magnet moves slower, so peaks are smaller, duration is longer, and areas stay the same",
+    "msNotes": "In (a)(i), $5.1\\ \\text{mV}$ is accepted.",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-hl-2022-May-P2-TZ2-Q9",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 9,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2022.pdf",
+    "pdfPage": 27,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2022 markscheme.pdf",
+    "source": "2022 May P2 TZ2 (HL) · Q9",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 12,
+    "subtopic": "12.2",
+    "secondarySubtopics": [
+      "12.1"
+    ],
+    "archetype": "Nuclear Radius, Energy Levels & Decay Constant",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2022-May-P2-TZ2_Q9_p27_fig1.png"
+    ],
+    "statementLatex": "In an experiment a beam of electrons with energy $440\\ \\text{MeV}$ are incident on oxygen-16 ($^{16}_{8}\\text{O}$) nuclei. The variation with scattering angle of the relative intensity of the scattered electrons is shown (relative intensity of scattered electrons against scattering angle / $^{\\circ}$).",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Identify a property of electrons demonstrated by this experiment."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Show that the energy $E$ of each electron in the beam is about $7 \\times 10^{-11}\\ \\text{J}$."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 3,
+        "promptLatex": "The de Broglie wavelength for an electron is given by $\\dfrac{hc}{E}$. Show that the diameter of an oxygen-16 nucleus is about $4\\ \\text{fm}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Estimate, using the result in (a)(iii), the volume of a tin-118 ($^{118}_{50}\\text{Sn}$) nucleus. State your answer to an appropriate number of significant figures."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Property demonstrated by electron scattering minimum",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Wave properties** of electrons (diffraction / interference).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Convert electron energy from MeV to joules",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$E = 440 \\times 10^{6} \\times 1.60 \\times 10^{-19} = 7.04 \\times 10^{-11}\\ \\text{J} \\approx 7 \\times 10^{-11}\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Determine nuclear diameter from diffraction minimum",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Electron de Broglie wavelength:\n\n$$\\lambda = \\frac{hc}{E} = \\frac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^{8}}{7.04 \\times 10^{-11}} = 2.83 \\times 10^{-15}\\ \\text{m}$$\n\n- From the graph, the first diffraction minimum occurs at $\\theta = 46^{\\circ}$ (accepted range $45^{\\circ}$–$47^{\\circ}$).\n- Using $\\sin\\theta \\approx \\dfrac{\\lambda}{D}$:\n\n$$D = \\frac{\\lambda}{\\sin\\theta} = \\frac{2.83 \\times 10^{-15}}{\\sin 46^{\\circ}} = 3.9 \\times 10^{-15}\\ \\text{m} \\approx 4\\ \\text{fm}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Estimate volume of Sn-118 nucleus",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "contentLatex": "ALTERNATIVE 1 (Scaling from oxygen-16):\n\n- Since $R \\propto A^{1/3}$, nuclear volume is proportional to nucleon number ($V \\propto A$).\n- Using $D_{\\text{O}} = 4\\ \\text{fm}$ ($r_{\\text{O}} = 2.0\\ \\text{fm}$):\n\n$$V_{\\text{Sn}} = \\frac{4}{3}\\pi r_{\\text{O}}^3 \\left(\\frac{A_{\\text{Sn}}}{A_{\\text{O}}}\\right) = \\frac{4}{3}\\pi (2.0 \\times 10^{-15})^3 \\left(\\frac{118}{16}\\right) = 2.5 \\times 10^{-43}\\ \\text{m}^{3}$$\n\n(Using $D_{\\text{O}} = 3.9\\ \\text{fm}$ gives $2.3 \\times 10^{-43}\\ \\text{m}^{3}$; stated to $1$ or $2$ significant figures.)\n\nALTERNATIVE 2 (Using Fermi radius $R_0 = 1.2 \\times 10^{-15}\\ \\text{m}$):\n\n- $R_{\\text{Sn}} = R_0 A^{1/3} = 1.2 \\times 10^{-15} \\times 118^{1/3} = 5.9 \\times 10^{-15}\\ \\text{m}$, giving $V_{\\text{Sn}} = \\dfrac{4}{3}\\pi R_{\\text{Sn}}^3 = 8.5 \\times 10^{-43}\\ \\text{m}^{3}$ ($2\\ \\text{s.f.}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) wave properties (diffraction); (a)(ii) $7.0 \\times 10^{-11}\\ \\text{J}$; (a)(iii) $3.9 \\times 10^{-15}\\ \\text{m} \\approx 4\\ \\text{fm}$; (b) $2.3 \\times 10^{-43}$ to $2.5 \\times 10^{-43}\\ \\text{m}^{3}$ ($2\\ \\text{s.f.}$)",
+    "msNotes": "In (a)(iii), minimum angles between $45^{\\circ}$ and $47^{\\circ}$ are accepted. In (b), Alternative 2 using the data-booklet Fermi radius $R_0$ ($8.5 \\times 10^{-43}\\ \\text{m}^{3}$) is also accepted, and MP4 is awarded for stating the final answer to 1 or 2 significant figures.",
+    "hasDiagram": true,
+    "options": []
+  }
+]

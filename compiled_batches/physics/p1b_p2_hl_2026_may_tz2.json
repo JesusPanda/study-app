@@ -1,0 +1,730 @@
+[
+  {
+    "id": "phys-hl-2026-May-P2-TZ2-Q1",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (HL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 8,
+    "topic": 14,
+    "subtopic": "A.3",
+    "secondarySubtopics": [
+      "A.2",
+      "A.4"
+    ],
+    "archetype": "Work, Energy Conservation & Power",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ2_Q1_p3_fig1.png"
+    ],
+    "statementLatex": "A box is at the top of a $1.6\\ \\text{m}$ long ramp inclined $25^{\\circ}$ to the horizontal (see the diagram). The mass of the box is $1.3\\ \\text{kg}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that the gravitational potential energy of the box at the top of the ramp is about $9\\ \\text{J}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The box slides down the ramp from rest. At the end of the ramp, the speed of the box is $2.4\\ \\text{m s}^{-1}$.\n\nCalculate the kinetic energy of the box at the end of the ramp."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine the coefficient of dynamic friction between the ramp and the box."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The box is replaced by a solid sphere of the same mass and radius $R$. The sphere rolls down the ramp without slipping. The moment of inertia of a sphere is $\\dfrac{2}{5}MR^2$.\n\nCalculate the linear speed of the sphere at the bottom of the ramp."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "The sphere is replaced by a ring of the same mass and radius.\n\nExplain, without calculation, why the speed of the ring will be lower than that of the sphere."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Gravitational potential energy at top of ramp",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$E_{\\text{g}} = mgh = mgL\\sin\\theta = 1.3 \\times 9.8 \\times 1.6 \\times \\sin 25^{\\circ} = 8.6\\ \\text{J}\\ (\\approx 9\\ \\text{J})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Translational kinetic energy at bottom of ramp",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$E_{\\text{k}} = \\frac{1}{2}mv^2 = \\frac{1}{2} \\times 1.3 \\times 2.4^2 = 3.7\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Coefficient of dynamic friction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Method 1 (Work–energy):**\n\nWork done against friction: $W_{\\text{f}} = E_{\\text{g}} - E_{\\text{k}} = 8.6 - 3.7 = 4.9\\ \\text{J}$.\n\nSince $W_{\\text{f}} = \\mu N d = \\mu (mg\\cos 25^{\\circ}) L$:\n\n$$4.9 = \\mu \\times 1.3 \\times 9.8 \\times \\cos 25^{\\circ} \\times 1.6 \\implies \\mu = 0.26$$\n\n**Alternative (Kinematics and Newton's 2nd law):**\n\nFrom $v^2 = 2ad$, $a = \\dfrac{2.4^2}{2 \\times 1.6} = 1.8\\ \\text{m s}^{-2}$. Then $a = g(\\sin 25^{\\circ} - \\mu\\cos 25^{\\circ}) \\implies \\mu = 0.26$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Linear speed of rolling solid sphere",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Conservation of mechanical energy (no slipping, so no energy lost to sliding friction):\n\n$$E_{\\text{g}} = E_{\\text{k,trans}} + E_{\\text{k,rot}} = \\frac{1}{2}Mv^2 + \\frac{1}{2}I\\omega^2$$\n\nWith $v = \\omega R$ and $I = \\dfrac{2}{5}MR^2$, we have $E_{\\text{k,rot}} = \\dfrac{1}{2}\\left(\\dfrac{2}{5}MR^2\\right)\\dfrac{v^2}{R^2} = \\dfrac{1}{5}Mv^2$, so:\n\n$$8.6 = \\frac{7}{10}Mv^2 \\implies v = \\sqrt{\\frac{10 \\times 8.6}{7 \\times 1.3}} = 3.1\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Why the ring has lower linear speed than the sphere",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The ring has a larger moment of inertia (since the same mass is distributed further from the axis of rotation), so a greater fraction of the initial gravitational potential energy is transferred into rotational kinetic energy (leaving less for translational kinetic energy).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $8.6\\ \\text{J} \\approx 9\\ \\text{J}$; (b)(i) $3.7\\ \\text{J}$; (b)(ii) $0.26$; (c) $3.1\\ \\text{m s}^{-1}$; (d) Ring has larger moment of inertia so more energy goes into rotation",
+    "msNotes": "In (a), accept g = 10 leading to 8.8 J and do not penalize intermediate rounding of 1.6 sin 25 = 0.7 giving 8.7–9.1 J. In (b)(ii), accept 0.25–0.29 depending on rounding, g = 10, or use of 9 J; allow ECF from (b)(i) and MP1. In (c), allow [2] for v = 2 m s^-1 if the previous kinetic energy is used as the total."
+  },
+  {
+    "id": "phys-hl-2026-May-P2-TZ2-Q2",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 6,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (HL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 8,
+    "topic": 15,
+    "subtopic": "B.4",
+    "secondarySubtopics": [
+      "B.3",
+      "B.5"
+    ],
+    "archetype": "First Law, Entropy & Heat Engines",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "An ideal gas is held in a container. Thermal energy is transferred to it by a heater. The heater works at a voltage of $220\\ \\text{V}$ and the current in the heater is $2.0\\ \\text{A}$. The gas is heated for $30\\ \\text{s}$ at a constant volume.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Calculate the thermal energy transferred to the gas."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Explain, in terms of the motion of particles, how the increase in pressure arises."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Before heating, the gas was at a temperature of $293\\ \\text{K}$ and a pressure of $101\\ \\text{kPa}$. The volume of the container is $0.45\\ \\text{m}^{3}$.\n\nCalculate the increase in temperature."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "The gas is allowed to expand adiabatically to double its original volume. Assume the gas is monatomic.\n\nDetermine its final temperature."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Electrical energy transferred as thermal energy",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$Q = VIt = 220 \\times 2.0 \\times 30 = 13200\\ \\text{J} \\approx 1.3 \\times 10^{4}\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Kinetic theory explanation of pressure increase",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The (average) velocity / speed / kinetic energy of the gas particles increases.\n- Collisions (with the container walls) produce a larger change in momentum **or** the frequency of collisions (with the walls) increases.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Temperature rise at constant volume",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Since volume is constant, $W = 0$, so by the first law of thermodynamics $\\Delta U = Q = 13200\\ \\text{J}$.\n\nFor a monatomic ideal gas, $\\Delta U = \\dfrac{3}{2}nR\\Delta T = \\dfrac{3}{2}\\dfrac{pV}{T}\\Delta T$ (or find $n = \\dfrac{pV}{RT} = \\dfrac{101 \\times 10^3 \\times 0.45}{8.31 \\times 293} = 18.7\\ \\text{mol}$):\n\n$$13200 = \\frac{3}{2} \\times 18.7 \\times 8.31 \\times \\Delta T \\implies \\Delta T = 57\\ \\text{K}\\ (\\text{or } 57\\ {}^{\\circ}\\text{C})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Final temperature after adiabatic expansion",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Before expansion, the temperature is $T_{\\text{i}} = 293 + 57 = 350\\ \\text{K}$.\n\n**Method 1:** For an adiabatic process in a monatomic gas ($\\gamma = \\dfrac{5}{3}$), $TV^{2/3} = \\text{constant}$:\n\n$$T_{\\text{f}} = 350 \\times \\left(\\frac{1}{2}\\right)^{2/3} = 220\\ \\text{K}$$\n\n**Alternative:** Find $p_{\\text{i}} = \\dfrac{350}{293} \\times 101 = 121\\ \\text{kPa}$, use $pV^{5/3} = \\text{constant}$ to get $p_{\\text{f}}$, and then $\\dfrac{pV}{T} = \\text{constant}$ gives $T_{\\text{f}} = 220\\ \\text{K}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $1.3 \\times 10^{4}\\ \\text{J}$; (b) higher particle speed causes larger momentum change and more frequent wall collisions; (c) $57\\ \\text{K}$; (d) $220\\ \\text{K}$",
+    "msNotes": "In (b), do not allow MP2 if collisions explicitly refer to particle–particle collisions only. In (c), allow 56 K if 13000 J is used; allow ECF from (a). In (d), allow ECF from (c), and award [1] if a final temperature of 184 K or 185 K is obtained (using 293 K instead of 350 K)."
+  },
+  {
+    "id": "phys-hl-2026-May-P2-TZ2-Q5",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (HL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 6,
+    "topic": 14,
+    "subtopic": "A.5",
+    "archetype": "Spacetime Diagrams",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ2_Q5_p11_fig1.png"
+    ],
+    "statementLatex": "Events A and B are shown in a space–time diagram drawn for a frame of reference F (see the diagram). Events A and B are $4\\ \\text{km}$ apart, as measured in F.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Define proper length."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Calculate the space–time interval between events A and B."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "An observer O is moving at a speed $v$ away from F. Events A and B are simultaneous for O.\n\nDetermine $v$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Calculate the distance between A and B as measured by O."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Definition of proper length",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The length of an object measured by an observer at rest relative to the object (the longest possible measured length).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Space–time interval between A and B",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From the diagram, A is at $(x, ct) = (0, 2)\\ \\text{km}$ and B is at $(4, 3)\\ \\text{km}$, so $\\Delta x = 4\\ \\text{km}$ and $c\\Delta t = 1\\ \\text{km}$:\n\n$$(\\Delta s)^2 = (c\\Delta t)^2 - (\\Delta x)^2 = 1^2 - 4^2 = -15\\ \\text{km}^2\\ (\\text{or } -1.5 \\times 10^7\\ \\text{m}^2)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Speed $v$ of observer O",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Method 1 (Space–time diagram):**\n\nSince A and B are simultaneous for O, the line joining A and B is parallel to the $x'$ axis of O, whose gradient is $\\dfrac{v}{c}$:\n\n$$\\frac{v}{c} = \\frac{3 - 2}{4 - 0} = 0.25 \\implies v = 0.25c\\ (\\text{or } 7.5 \\times 10^{7}\\ \\text{m s}^{-1})$$\n\n**Alternative (Lorentz transformation):**\n\n$$\\Delta t' = \\gamma\\left(\\Delta t - \\frac{v\\Delta x}{c^2}\\right) = 0 \\implies \\Delta t = \\frac{v\\Delta x}{c^2} \\implies \\frac{1}{c} = \\frac{v \\times 4}{c^2} \\implies v = 0.25c$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Distance between A and B measured by O",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Method 1 (Invariance of space–time interval):**\n\nSince $\\Delta t' = 0$ and $(\\Delta s)^2 = -15\\ \\text{km}^2$:\n\n$$-15 = 0^2 - (\\Delta x')^2 \\implies \\Delta x' = \\sqrt{15} \\approx 3.9\\ \\text{km}$$\n\n**Alternative (Lorentz transformation):**\n\nWith $\\gamma = \\dfrac{1}{\\sqrt{1 - 0.25^2}} \\approx 1.03$, $\\Delta x' = \\gamma(\\Delta x - v\\Delta t) = 1.03(4 - 0.25) = 3.9\\ \\text{km}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Length measured by observer at rest relative to object; (b) $-15\\ \\text{km}^2$; (c) $0.25c$; (d) $3.9\\ \\text{km}$",
+    "msNotes": "In (b), ignore the sign and accept (-)1.5 x 10^7 m^2. In (c), accept 7.5 x 10^7 m s^-1; award [1] if candidate recognizes the x' axis and calculates a correct gradient slightly different from 0.25c. In (d), accept x = sqrt(15) km or L/gamma = 4/1.03; allow ECF from (a)/(c)."
+  },
+  {
+    "id": "phys-hl-2026-May-P2-TZ2-Q6",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (HL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 8,
+    "topic": 17,
+    "subtopic": "D.3",
+    "secondarySubtopics": [
+      "C.3",
+      "E.1"
+    ],
+    "archetype": "Charged Particles in Electric & Magnetic Fields",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ2_Q6_p13_fig1.png",
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ2_Q6_p14_fig1.png"
+    ],
+    "statementLatex": "A proton is accelerated from rest through a potential difference $V = 1.2\\ \\text{kV}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show that the velocity $v$ of the proton is about $5 \\times 10^{5}\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Explain why relativistic effects are negligible."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The proton enters a region of magnetic field $B = 0.14\\ \\text{T}$ perpendicular to $v$ and directed into the page so that the proton follows a curved path of radius $R$, as shown in the diagram.\n\nCalculate $R$."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "When a sample of ionized hydrogen gas is accelerated and enters a region of magnetic field, it shows multiple radii of curvature.\n\nExplain how this accounts for the existence of isotopes."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "Isotopes produce slightly different wavelengths in their emission spectra.\n\nThe emission spectrum for hydrogen is observed using a diffraction grating with $5200\\ \\text{lines cm}^{-1}$. The same electron transition in two isotopes of hydrogen produces wavelengths of $656.478\\ \\text{nm}$ and $656.296\\ \\text{nm}$. These lines are observed in the second order where they make an angle of $\\theta_1$ and $\\theta_2$, where $\\theta_1 > \\theta_2$ (see the diagram).\n\nDetermine $\\theta_1$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Proton speed from accelerating potential",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Equating electric potential energy lost to kinetic energy gained:\n\n$$qV = \\frac{1}{2}mv^2$$\n\n$$v = \\sqrt{\\frac{2qV}{m}} = \\sqrt{\\frac{2 \\times 1.6 \\times 10^{-19} \\times 1200}{1.673 \\times 10^{-27}}} = 4.8 \\times 10^{5}\\ \\text{m s}^{-1}\\ (\\approx 5 \\times 10^{5}\\ \\text{m s}^{-1})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Why relativistic effects are negligible",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The speed ($\\approx 0.0015c$) is much smaller than the speed of light $c$, so $\\gamma \\approx 1$ and relativistic effects can be ignored.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Radius of circular path in magnetic field",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Equating magnetic force to centripetal force:\n\n$$qvB = \\frac{mv^2}{R} \\implies R = \\frac{mv}{qB}$$\n\n$$R = \\frac{1.673 \\times 10^{-27} \\times 4.8 \\times 10^{5}}{1.6 \\times 10^{-19} \\times 0.14} = 0.036\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Multiple radii indicate isotopes",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Different radii for ions of the same charge accelerated through the same potential imply different masses, meaning the nuclei contain different numbers of neutrons (isotopes).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Second-order diffraction angle $\\theta_1$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since $\\theta_1 > \\theta_2$ and $n\\lambda = d\\sin\\theta$, $\\theta_1$ corresponds to the larger wavelength $\\lambda_1 = 656.478\\ \\text{nm}$.\n\nThe grating spacing is $d = \\dfrac{1}{5200\\ \\text{cm}^{-1}} = \\dfrac{1}{520000}\\ \\text{m}$:\n\n$$\\sin\\theta_1 = n\\frac{\\lambda_1}{d} = 2 \\times 520000 \\times 656.478 \\times 10^{-9} = 0.68274 \\implies \\theta_1 = 43.06^{\\circ}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $4.8 \\times 10^{5}\\ \\text{m s}^{-1}$; (b) $v \\ll c$; (c) $0.036\\ \\text{m}$; (d) different radii imply different nuclear masses/neutron numbers; (e) $43.06^{\\circ}$",
+    "msNotes": "In (e), award [1] if the shorter wavelength (656.296 nm) is used instead."
+  },
+  {
+    "id": "phys-hl-2026-May-P2-TZ2-Q7",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (HL) · Q7",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 9,
+    "topic": 18,
+    "subtopic": "E.3",
+    "archetype": "Radioactive Decay & Half-Life",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ2_Q7_p16_fig1.png"
+    ],
+    "statementLatex": "The radioactive decay of rubidium $^{87}_{37}\\text{Rb}$ into strontium $^{87}_{38}\\text{Sr}$ is used to date rocks. The rocks do not contain strontium when they are formed.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Identify the type of decay."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Explain why the energy spectrum of this type of decay led scientists to postulate the existence of the neutrino."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "A sample of a rock is analysed. It is found to contain $2.232\\ \\text{mg}$ of rubidium-87 and $0.028\\ \\text{mg}$ of strontium-87. The decay constant $\\lambda$ for this decay is $4.50 \\times 10^{-19}\\ \\text{s}^{-1}$.\n\nDetermine, in years, the age of the rock."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "The graph in the diagram shows the variation of the binding energy per nucleon, with the nucleon number, for the elements in the periodic table.\n\nA feature of this graph justifies the prediction of the short-range of the strong nuclear force.\n\nIdentify this feature."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "The nuclear mass of $^{87}_{37}\\text{Rb}$ is $86.89\\ u$.\n\nCalculate, in $\\text{MeV}$, the binding energy per nucleon of Rb-87."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identify the decay mode",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Atomic number increases from $37$ to $38$ with nucleon number unchanged at $87$, so it is **$\\beta^{-}$ (beta-minus) decay**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Evidence for the neutrino from beta energy spectrum",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The energy spectrum of the emitted beta particles is **continuous** (rather than discrete).\n- Therefore, the fixed decay energy must be **shared with another emitted particle** (the antineutrino).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Age of the rock from Rb-87 / Sr-87 ratio",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Initial mass of Rb-87 (since all Sr-87 came from Rb-87 decay and both have mass number $87$):\n\n$$m_0 = 2.232 + 0.028 = 2.260\\ \\text{mg}$$\n\nUsing $m = m_0 e^{-\\lambda t}$:\n\n$$2.232 = 2.260\\, e^{-4.50 \\times 10^{-19} t} \\implies t = \\frac{\\ln(2.260/2.232)}{4.50 \\times 10^{-19}} = 2.77 \\times 10^{16}\\ \\text{s}$$\n\nConverting to years:\n\n$$t = \\frac{2.77 \\times 10^{16}}{365 \\times 24 \\times 3600} \\approx 8.78 \\times 10^{8}\\ \\text{years}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Feature showing short range of strong nuclear force",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The (approximate) **constancy of the binding energy per nucleon for larger nuclei** (after the peak / the gradual negative slope after the peak, showing nucleons only interact with their nearest neighbours).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Binding energy per nucleon of Rb-87",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Rb-87 has $37$ protons and $87 - 37 = 50$ neutrons.\n\n**Method 1 (using atomic mass units):**\n\n$$\\Delta m = 37(1.007276) + 50(1.008665) - 86.89 = 0.812462\\ u$$\n\n$$\\frac{\\text{BE}}{A} = \\frac{0.812462 \\times 931.5}{87} = 8.7\\ \\text{MeV per nucleon}$$\n\n**Alternative (using nucleon masses in $\\text{MeV}/c^2$):**\n\n$$\\text{BE} = 37 \\times 938 + 50 \\times 940 - 86.89 \\times 931.5 = 767.965\\ \\text{MeV} \\implies \\frac{\\text{BE}}{A} = \\frac{767.965}{87} = 8.8\\ \\text{MeV per nucleon}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\beta^{-}$ (beta-minus); (b) continuous beta energy spectrum means energy is shared with another particle; (c) $8.78 \\times 10^{8}\\ \\text{years}$; (d)(i) approximate constancy / negative slope after the peak; (d)(ii) $8.7\\ \\text{MeV}$ (or $8.8\\ \\text{MeV}$)",
+    "msNotes": "In (b), allow [1 max] if conservation of momentum is referenced. In (c), allow ECF from MP1 if masses are subtracted (2.204 = 2.232 e^(-lambda t)) and allow ECF for MP3 for a correct conversion to years. In (d)(ii), allow ECF from MP1."
+  },
+  {
+    "id": "phys-hl-2026-May-P2-TZ2-Q9",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 9,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (HL) · Q9",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "extended",
+    "marks": 20,
+    "topic": 17,
+    "subtopic": "D.4",
+    "secondarySubtopics": [
+      "D.2",
+      "C.1",
+      "E.4"
+    ],
+    "archetype": "Faraday's & Lenz's Laws",
+    "difficulty": "Hard",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ2_Q9_p23_fig1.png",
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ2_Q9_p26_fig1.png",
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ2_Q9_p27_fig1.png"
+    ],
+    "statementLatex": "Two bar magnets are aligned with their opposite poles facing each other. The first diagram shows the pattern of the magnetic field lines produced by the magnets, without specifying their direction. A small magnet is placed at X. The original magnetic field pattern is negligibly disturbed.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Draw the small magnet at X, indicating its orientation and polarity."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "A bar magnet with its north pole pointing down is positioned vertically above a horizontal conducting loop of wire connected to a voltmeter. The magnet is dropped and falls through the loop of wire. The magnetic flux through the wire increases and then decreases.\n\nState the definition of magnetic flux."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain, with reference to Faraday's law, the reading of the voltmeter as the magnet approaches the wire."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 3,
+        "promptLatex": "The graph in the diagram shows the variation with time of the magnetic flux through the wire.\n\nUsing the graph, determine the maximum value of the emf induced by the fall of the magnet."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "State the direction of the current induced in the wire as the magnet enters the loop and as it leaves the loop."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "The magnet is then attached to a spring of elastic constant $k = 5.0\\ \\text{N m}^{-1}$. The wire is replaced by an open coil. The magnet and the coil are $5\\ \\text{cm}$ long. The magnet is displaced downward from its equilibrium position, shown in diagram A, until it just completely fits within the coil, as shown in diagram B. It is then released and oscillates vertically without damping.\n\nThe vertical position, $y$, of the magnet is modelled by the equation $y = -0.15\\cos(4\\pi t)$, where $t$ is the time since the magnet's release.\n\nCalculate the speed of the magnet when it is about to enter the coil."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine the mass of the magnet."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 1,
+        "promptLatex": "A resistor is connected between the ends of the coil and the oscillations die away.\n\nExplain why the oscillations of the magnet die away."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 3,
+        "promptLatex": "In nuclear power plants, the energy used to produce the power in a generator comes from fission reactions. The fission of a nucleus of uranium-235 releases $200\\ \\text{MeV}$.\n\nCalculate the minimum mass of uranium-235 needed to run a $1\\ \\text{GW}$ power plant for a year."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain how the energy released from the nucleus is harnessed in a nuclear power plant."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Orientation and polarity of small magnet at X",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The magnetic field lines leave the North pole of the right-hand magnet and curve outwards/upwards at X.\n- The small magnet is aligned **tangential to the field line at X**.\n- Its **south pole (S)** is closest to the large N pole (with N pointing away along the field line).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Definition of magnetic flux",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The product of the magnetic field strength normal to a surface and the area of the surface ($\\Phi = BA\\cos\\theta$, representing the number of magnetic field lines passing through a given area).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Voltmeter reading as magnet approaches",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- (According to Faraday's law) the rate of change of magnetic flux (through the loop) induces an emf.\n- Since the magnet accelerates downwards, the rate of change of flux increases, so the voltmeter reading **increases**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Maximum induced emf from flux–time gradient",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The maximum emf corresponds to the steepest gradient of the $\\Phi$–$t$ graph, which occurs on the falling edge between $t = 0.35\\ \\text{s}$ and $t = 0.40\\ \\text{s}$.\n\nDrawing a tangent (or taking two points on the steep linear portion between $t = 0.35\\ \\text{s}$ and $0.40\\ \\text{s}$, e.g. $(0.36\\ \\text{s},\\ 0.085\\ \\text{Wb})$ and $(0.40\\ \\text{s},\\ 0.025\\ \\text{Wb})$):\n\n$$|\\mathcal{E}_{\\max}| = \\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right| \\approx \\frac{0.085 - 0.025}{0.40 - 0.36} = 1.5\\ \\text{V}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Direction of induced current entering and leaving the loop",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "By Lenz's law, the induced current opposes the change in magnetic flux (with the north pole pointing downwards):\n- **As the magnet enters the loop:** downward flux increases, so the loop produces an upward field (a north pole on its top face); viewed from above, the current is **anticlockwise** (counterclockwise).\n- **As the magnet leaves the loop:** downward flux decreases, so the loop produces a downward field (a south pole on its top face); viewed from above, the current is **clockwise** (opposite to the entering direction).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Speed of the magnet at the top of the coil",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From diagram A, the bottom of the magnet is at $y = 0$ in equilibrium and the top of the coil is $10\\ \\text{cm} = 0.10\\ \\text{m}$ below $y = 0$, so the magnet is about to enter the coil when $y = -0.10\\ \\text{m}$.\n\nWith amplitude $y_0 = 0.15\\ \\text{m}$ and $\\omega = 4\\pi\\ \\text{rad s}^{-1}$:\n\n$$v = \\omega\\sqrt{y_0^2 - y^2} = 4\\pi\\sqrt{0.15^2 - (-0.10)^2} = 4\\pi\\sqrt{0.0125} \\approx 1.4\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Mass of the magnet from SHM angular frequency",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $T = 0.5\\ \\text{s}$ (or $f = 2\\ \\text{Hz}$) and $T = 2\\pi\\sqrt{\\dfrac{m}{k}}$ with $k = 5.0\\ \\text{N m}^{-1}$:\n\n$$m = \\frac{k}{\\omega^2} = \\frac{5.0}{(4\\pi)^2} = 0.032\\ \\text{kg}\\ (\\text{or } 32\\ \\text{g})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Electromagnetic damping of oscillations",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The oscillating magnet induces an emf and current in the closed circuit; mechanical energy is dissipated as thermal energy in the resistor (and the oscillations are damped by the interaction between the magnet and the magnetic field of the induced current).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Minimum mass of U-235 for 1 GW for 1 year",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Total energy output in one year ($365\\ \\text{d} = 3.15 \\times 10^{7}\\ \\text{s}$):\n\n$$E = Pt = (1 \\times 10^{9})(365 \\times 24 \\times 3600) = 3.15 \\times 10^{16}\\ \\text{J}$$\n\nMass of each $^{235}\\text{U}$ atom is $\\dfrac{0.235}{N_{\\text{A}}}$ with $N_{\\text{A}} = 6.02 \\times 10^{23}\\ \\text{mol}^{-1}$, and energy per fission is $200 \\times 10^{6} \\times 1.6 \\times 10^{-19}\\ \\text{J}$:\n\n$$m = \\frac{3.15 \\times 10^{16}}{200 \\times 10^{6} \\times 1.6 \\times 10^{-19}} \\times \\frac{0.235}{6.02 \\times 10^{23}} \\approx 380\\ \\text{kg}\\ (384\\ \\text{kg})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "How nuclear fission energy is harnessed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Nuclear energy is released as thermal energy (via the kinetic energy of the fission fragments).\n- Thermal energy is used to vaporize water into steam, which drives turbines / turns a generator to produce electrical energy.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Tangent to field line at X with S closest to N; (b)(i) $\\Phi = BA\\cos\\theta$; (b)(ii) rate of change of flux induces emf that increases as magnet accelerates; (c)(i) $\\approx 1.5\\ \\text{V}$ (accepted $0.8$–$1.9\\ \\text{V}$); (c)(ii) counterclockwise (anticlockwise) entering, clockwise leaving (viewed from above); (d)(i) $1.4\\ \\text{m s}^{-1}$; (d)(ii) $0.032\\ \\text{kg}$; (d)(iii) mechanical energy dissipated in resistor (damped by magnetic interaction); (e)(i) $380\\ \\text{kg}$; (e)(ii) thermal energy vaporizes water to drive turbine-generator",
+    "msNotes": "In (c)(i), ignore sign and award [3] for a tangent or two-point gradient in t = 0.35–0.40 s giving 0.8–1.9 V. In (c)(ii), MP2 is allowed for stating the opposite direction to MP1 even if MP1 is not scored. In (d)(ii) and (e)(i), allow ECF from earlier marking points. In (d)(iii), do not allow electric force or claims that the resistor decreases the current."
+  }
+]

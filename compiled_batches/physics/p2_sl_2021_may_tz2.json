@@ -1,0 +1,591 @@
+[
+  {
+    "id": "phys-sl-2021-May-P2-TZ2-Q1",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2021 May P2 TZ2 (SL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 2,
+    "subtopic": "2.1",
+    "secondarySubtopics": [
+      "2.4",
+      "6.1"
+    ],
+    "archetype": "Projectile Motion",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2021-May-P2-TZ2_Q1_p3_fig1.png"
+    ],
+    "statementLatex": "A football player kicks a stationary ball of mass $0.45\\ \\text{kg}$ towards a wall. The initial speed of the ball after the kick is $19\\ \\text{m s}^{-1}$ and the ball does not rotate. Air resistance is negligible and there is no wind. In the diagram (not to scale) the ball leaves the ground at $22^{\\circ}$ to the horizontal, the wall is $11\\ \\text{m}$ away horizontally and the top of the wall is $2.4\\ \\text{m}$ above the ground.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "The player's foot is in contact with the ball for $55\\ \\text{ms}$. Calculate the average force that acts on the ball due to the football player."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "The ball leaves the ground at an angle of $22^{\\circ}$. The horizontal distance from the initial position of the edge of the ball to the wall is $11\\ \\text{m}$. Calculate the time taken for the ball to reach the wall."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "The top of the wall is $2.4\\ \\text{m}$ above the ground. Deduce whether the ball will hit the wall."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "In practice, air resistance affects the ball. Outline the effect that air resistance has on the vertical acceleration of the ball. Take the direction of the acceleration due to gravity to be positive."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "The player kicks the ball again. It rolls along the ground without sliding with a horizontal velocity of $1.40\\ \\text{m s}^{-1}$. The radius of the ball is $0.11\\ \\text{m}$. Calculate the angular velocity of the ball. State an appropriate SI unit for your answer."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Average force from the change in momentum",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The ball starts at rest, so the impulse equals the change in momentum:\n\n$$F = \\frac{\\Delta p}{\\Delta t} = \\frac{0.45 \\times 19}{0.055} \\approx 155 \\approx 160\\ \\text{N}$$\n\nA bald correct answer earns both marks. ECF is allowed for the second mark if only $19\\sin 22^{\\circ}$ or $19\\cos 22^{\\circ}$ was used for the speed.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Time from the horizontal motion",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Horizontal speed: $v_x = 19\\cos 22^{\\circ} = 17.6\\ \\text{m s}^{-1}$.\n\nThe horizontal speed is constant (no air resistance), so\n\n$$t = \\frac{11}{19\\cos 22^{\\circ}} = \\frac{11}{17.6} = 0.62\\ \\text{s}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Height of the ball when it reaches the wall",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Initial vertical speed: $v_y = 19\\sin 22^{\\circ} = 7.1\\ \\text{m s}^{-1}$.\n\nHeight at $t = 0.62\\ \\text{s}$ (ECF from (b)(i)):\n\n$$y = v_y t - \\tfrac{1}{2}gt^{2} = 7.12 \\times 0.624 - 0.5 \\times 9.81 \\times 0.624^{2} \\approx 2.5\\ \\text{m}$$\n\nSince $2.5\\ \\text{m} > 2.4\\ \\text{m}$, the ball passes above the top of the wall, so it does not hit the wall. ($g = 10\\ \\text{m s}^{-2}$ is also accepted.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Effect of air resistance on vertical acceleration",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Air resistance opposes the motion (the velocity), so:\n\n- on the way up the vertical acceleration is greater than $g$ (the drag acts downwards as well as the weight);\n- on the way down the vertical acceleration is smaller than $g$ (the drag acts upwards against the weight).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Angular velocity of a rolling ball",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\omega = \\frac{v}{r} = \\frac{1.40}{0.11} = 12.7 \\approx 13\\ \\text{rad s}^{-1}$$\n\nThe unit must be shown. $\\text{Hz}$ is also accepted, as is $4\\pi\\ \\text{rad s}^{-1}$ as the value.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $160\\ \\text{N}$ (155 N); (b)(i) $0.62\\ \\text{s}$; (b)(ii) height $2.5\\ \\text{m} > 2.4\\ \\text{m}$, so the ball does not hit the wall; (c) acceleration greater than $g$ going up, smaller than $g$ coming down; (d) $13\\ \\text{rad s}^{-1}$",
+    "msNotes": "A bald correct answer scores full marks in (a) and (b)(ii). ECF is allowed throughout. The unit must be seen to award the mark in (d)."
+  },
+  {
+    "id": "phys-sl-2021-May-P2-TZ2-Q2",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2021 May P2 TZ2 (SL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 3,
+    "subtopic": "3.2",
+    "secondarySubtopics": [
+      "1.2"
+    ],
+    "archetype": "Ideal Gas Law & Kinetic Theory",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2021-May-P2-TZ2_Q2_p5_fig1.png"
+    ],
+    "statementLatex": "The graph shows the variation with temperature $T$ of the pressure $P$ of a fixed mass of helium gas trapped in a container with a fixed volume of $1.0 \\times 10^{-3}\\ \\text{m}^{3}$. The graph is a straight line from $(250\\ \\text{K},\\ 100\\ \\text{kPa})$ to $(500\\ \\text{K},\\ 200\\ \\text{kPa})$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Deduce whether helium behaves as an ideal gas over the temperature range $250\\ \\text{K}$ to $500\\ \\text{K}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Helium has a molar mass of $4.0\\ \\text{g}$. Calculate the mass of gas in the container."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "A second container, of the same volume as the original container, contains twice as many helium atoms. The graph of the variation of $P$ with $T$ is determined for the gas in the second container. Predict how the graph for the second container will differ from the graph for the first container."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Is P proportional to T at constant volume?",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "An ideal gas at constant volume obeys $P \\propto T$ (equivalently $P/T = \\dfrac{nR}{V}$ is constant).\n\nUse two points on the graph, e.g. $\\dfrac{100}{250} = 0.40$ and $\\dfrac{200}{500} = 0.40\\ \\text{kPa K}^{-1}$. The ratio is the same, so $P \\propto T$ and helium behaves as an ideal gas over this range. (Any correct pair of data points is accepted.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Amount and mass of gas",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Use $PV = nRT$ with a point from the graph, e.g. $P = 100 \\times 10^{3}\\ \\text{Pa}$, $T = 250\\ \\text{K}$:\n\n$$n = \\frac{PV}{RT} = \\frac{100 \\times 10^{3} \\times 1.0 \\times 10^{-3}}{8.31 \\times 250} = 0.048\\ \\text{mol}$$\n\n$$m = 0.048 \\times 4.0 = 0.19\\ \\text{g}$$\n\nECF is allowed from the value of $n$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Effect of doubling the number of atoms",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following points earn the marks:\n\n- At the same $V$ and $T$, $P = \\dfrac{nRT}{V}$ doubles when $n$ doubles ($P \\propto n$).\n- The graph is steeper (the gradient is twice as large).\n- The graph still passes through the origin when extrapolated.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $P/T = 0.40\\ \\text{kPa K}^{-1}$ is constant, so helium is ideal; (b) $0.19\\ \\text{g}$; (c) steeper line (twice the gradient) through the origin",
+    "msNotes": "Any correct data point may be used in (a) and (b). ECF is allowed for the mass in (b)."
+  },
+  {
+    "id": "phys-sl-2021-May-P2-TZ2-Q3",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 3,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2021 May P2 TZ2 (SL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 5,
+    "subtopic": "5.1",
+    "secondarySubtopics": [
+      "2.2"
+    ],
+    "archetype": "Charge, Coulomb's Law & Electric Fields",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2021-May-P2-TZ2_Q3_p7_fig1.png",
+      "assets/pages/physics/phys-sl-2021-May-P2-TZ2_Q3_p8_fig1.png"
+    ],
+    "statementLatex": "A vertical wall carries a uniform positive charge on its surface. This produces a uniform horizontal electric field perpendicular to the wall. A small, positively-charged ball is suspended in equilibrium from the vertical wall by a thread of negligible mass, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "The charge per unit area on the surface of the wall is $\\sigma$. It can be shown that the electric field strength $E$ due to the charge on the wall is given by the equation\n\n$$E = \\frac{\\sigma}{2\\varepsilon_0}.$$\n\nDemonstrate that the units of the quantities in this equation are consistent."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "The thread makes an angle of $30^{\\circ}$ with the vertical wall. The ball has a mass of $0.025\\ \\text{kg}$. Determine the horizontal force that acts on the ball."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The charge on the ball is $1.2 \\times 10^{-6}\\ \\text{C}$. Determine $\\sigma$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The centre of the ball, still carrying a charge of $1.2 \\times 10^{-6}\\ \\text{C}$, is now placed $0.40\\ \\text{m}$ from a point charge $Q$. The charge on the ball acts as a point charge at the centre of the ball. P is the point on the line joining the charges where the electric field strength is zero. The distance PQ is $0.22\\ \\text{m}$ (see the diagram).\n\nCalculate the charge on $Q$. State your answer to an appropriate number of significant figures."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Check the units of both sides",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$\\sigma$ is charge per unit area, so its unit is $\\text{C m}^{-2}$.\n\n$\\varepsilon_0$ has unit $\\text{C}^{2}\\ \\text{N}^{-1}\\ \\text{m}^{-2}$, so\n\n$$\\frac{\\sigma}{\\varepsilon_0} \\rightarrow \\frac{\\text{C}}{\\text{m}^{2}} \\times \\frac{\\text{N m}^{2}}{\\text{C}^{2}} = \\text{N C}^{-1}$$\n\nwhich is the unit of electric field strength $E$. The factor 2 has no unit, so the equation is consistent. Any correct (e.g. dimensional) analysis is accepted.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Resolve the forces on the ball",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The ball is in equilibrium under the weight $mg$, the thread tension $T$ and the horizontal electric force $F$.\n\nHorizontal: $F = T\\sin 30^{\\circ}$. Vertical: $T\\cos 30^{\\circ} = mg$, so $T = \\dfrac{mg}{\\cos 30^{\\circ}}$.\n\n$$F = mg\\tan 30^{\\circ} = 0.025 \\times 9.8 \\times \\tan 30^{\\circ} = 0.14\\ \\text{N}$$\n\nA bald correct answer earns [3]. $g = 10\\ \\text{N kg}^{-1}$ is allowed. An answer of zero (reading 'horizontal force' as the net horizontal force) earns [1] at most.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Field strength, then surface charge density",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$E = \\frac{F}{q} = \\frac{0.14}{1.2 \\times 10^{-6}} = 1.2 \\times 10^{5}\\ \\text{N C}^{-1}$$\n\n$$\\sigma = 2\\varepsilon_0 E = 2 \\times 8.85 \\times 10^{-12} \\times 1.2 \\times 10^{5} = \\frac{2 \\times 8.85 \\times 10^{-12} \\times 0.14}{1.2 \\times 10^{-6}} = 2.1 \\times 10^{-6}\\ \\text{C m}^{-2}$$\n\nECF is allowed from (b)(i). A bald correct answer earns [2].",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Fields cancel at P",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "At P the fields of the two point charges are equal in magnitude and opposite in direction. P is $0.22\\ \\text{m}$ from $Q$ and $0.40 - 0.22 = 0.18\\ \\text{m}$ from the ball:\n\n$$\\frac{kQ}{0.22^{2}} = \\frac{k(1.2 \\times 10^{-6})}{0.18^{2}}$$\n\n$$Q = 1.2 \\times 10^{-6} \\times \\frac{0.22^{2}}{0.18^{2}} = +1.8 \\times 10^{-6}\\ \\text{C}$$\n\n$Q$ must be positive (both charges are positive for the fields to cancel between them). The answer is given to 2 significant figures, matching the data. Any answer to 2 s.f. earns the final mark.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\text{C m}^{-2} \\div (\\text{C}^{2}\\ \\text{N}^{-1}\\ \\text{m}^{-2}) = \\text{N C}^{-1}$; (b)(i) $0.14\\ \\text{N}$; (b)(ii) $2.1 \\times 10^{-6}\\ \\text{C m}^{-2}$; (c) $+1.8 \\times 10^{-6}\\ \\text{C}$",
+    "msNotes": "Do not award MP2 in (c) if the charge is negative. Any answer to 2 significant figures scores MP3 in (c)."
+  },
+  {
+    "id": "phys-sl-2021-May-P2-TZ2-Q4",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 4,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2021 May P2 TZ2 (SL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 7,
+    "topic": 7,
+    "subtopic": "7.1",
+    "secondarySubtopics": [
+      "7.3"
+    ],
+    "archetype": "Radioactive Decay & Half-Life",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2021-May-P2-TZ2_Q4_p10_fig1.png"
+    ],
+    "statementLatex": "In electron capture, an atomic electron is captured by a proton in the nucleus. The stable nuclide thallium-205 ($^{205}_{81}\\text{Tl}$) can be formed when an unstable lead (Pb) nuclide captures an electron.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Write down the equation to represent this decay. Use the form $^{A}_{Z}\\text{Pb} + {}^{0}_{-1}\\text{e} \\rightarrow {}^{205}_{81}\\text{Tl} + \\nu_{\\text{e}}$ and give the missing nucleon and proton numbers."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The neutron number $N$ and the proton number $Z$ are not equal for the nuclide $^{205}_{81}\\text{Tl}$. Explain, with reference to the forces acting within the nucleus, the reason for this."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Thallium-205 ($^{205}_{81}\\text{Tl}$) can also form from successive alpha ($\\alpha$) and beta-minus ($\\beta^{-}$) decays of an unstable nuclide. The decays follow the sequence $\\alpha\\ \\beta^{-}\\ \\beta^{-}\\ \\alpha$. The diagram shows the position of $^{205}_{81}\\text{Tl}$ on a chart of neutron number $N$ (vertical axis, 116 to 134) against proton number $Z$ (horizontal axis, 76 to 86), at $Z = 81$, $N = 124$. Draw four arrows to show the sequence of changes to $N$ and $Z$ that occur as the $^{205}_{81}\\text{Tl}$ forms from the unstable nuclide."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Balance nucleon number and proton number",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The captured electron has proton number $-1$ and nucleon number 0, so proton number: $Z - 1 = 81$ gives $Z = 82$ (lead). The neutrino has $A = 0$, $Z = 0$. Nucleon number: $A + 0 = 205 + 0$ gives $A = 205$.\n\n$$^{205}_{82}\\text{Pb} + {}^{0}_{-1}\\text{e} \\rightarrow {}^{205}_{81}\\text{Tl} + {}^{0}_{0}\\nu_{\\text{e}}$$\n\nOne mark for the correct Pb numbers, one for the correct electron and neutrino numbers.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Why N is greater than Z",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Protons repel one another by the electrostatic (electromagnetic) force, which is long range; the strong nuclear force between nucleons is attractive but short range.\n- More neutrons than protons are needed to supply extra attraction (strong force) without adding repulsion, to hold the nucleus together.\n\nMaximum [2].",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Work backwards from Tl-205",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "An $\\alpha$ decay changes $(Z, N)$ by $(-2, -2)$; a $\\beta^{-}$ decay changes it by $(+1, -1)$.\n\nRunning the sequence $\\alpha\\ \\beta^{-}\\ \\beta^{-}\\ \\alpha$ forwards, the four arrows are:\n\n- start at $(Z, N) = (83, 130)$;\n- $\\alpha$: to $(81, 128)$;\n- $\\beta^{-}$: to $(82, 127)$;\n- $\\beta^{-}$: to $(83, 126)$;\n- $\\alpha$: to $(81, 124)$, the position of Tl-205.\n\nMarks: any $\\alpha$ arrow correct; any $\\beta^{-}$ arrow correct; diagram fully correct. The $\\alpha$ arrows may be drawn at any position as a $(-2, -2)$ line, and the $\\beta^{-}$ arrows as a $(+1, -1)$ line, with the direction indicated. [1] maximum if all arrows are in the opposite direction; [2] maximum for a correct diagram without arrowheads.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $^{205}_{82}\\text{Pb} + {}^{0}_{-1}\\text{e} \\rightarrow {}^{205}_{81}\\text{Tl} + {}^{0}_{0}\\nu_{\\text{e}}$; (b) extra neutrons supply short-range strong-force attraction to offset long-range proton repulsion; (c) arrows $(83,130) \\to (81,128) \\to (82,127) \\to (83,126) \\to (81,124)$ in $(Z, N)$",
+    "msNotes": "In (c) accept each arrow drawn anywhere on the grid provided it has the correct change in $(Z, N)$ and direction. The correct start point is $(83, 130)$."
+  },
+  {
+    "id": "phys-sl-2021-May-P2-TZ2-Q5",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2021 May P2 TZ2 (SL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 7,
+    "topic": 4,
+    "subtopic": "4.5",
+    "secondarySubtopics": [
+      "4.2"
+    ],
+    "archetype": "Standing Waves in Strings & Pipes",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2021-May-P2-TZ2_Q5_p12_fig1.png"
+    ],
+    "statementLatex": "A vertical tube, open at both ends, is completely immersed in a container of water. A loudspeaker above the container connected to a signal generator emits sound. As the tube is raised, the loudness of the sound heard reaches a maximum because a standing wave has formed in the tube.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Describe two ways in which standing waves differ from travelling waves."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Outline how a standing wave forms in the tube."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "The tube is raised until the loudness of the sound reaches a maximum for a second time. Draw, on the diagram, the position of the nodes in the tube when the second maximum is heard."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Between the first and second positions of maximum loudness, the tube is raised through $0.37\\ \\text{m}$. The speed of sound in the air in the tube is $320\\ \\text{m s}^{-1}$. Determine the frequency of the sound emitted by the loudspeaker."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Differences between standing and travelling waves",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of:\n\n- standing waves do not propagate (transfer) energy, travelling waves do;\n- the amplitude of a travelling wave is constant, but in a standing wave it varies with position (there are nodes and antinodes);\n- the phase varies with position along a travelling wave, but is constant between adjacent nodes of a standing wave;\n- travelling waves can have any wavelength, but standing waves in a given system have only discrete wavelengths.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Formation of the standing wave",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The sound wave travels down the tube and is reflected (at the water surface).\n- The incident and reflected waves superpose (interfere) to form a standing wave.\n\nDo not award the first mark if the reflection is described at the walls of the container.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Nodes at the second resonance",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At the second maximum the air column holds three quarters of a wavelength: a displacement node at the water surface, a second node about two thirds of the way up the tube (by eye), and an antinode at the open top. Drawing the nodes at these two positions earns the mark. Nothing drawn below the water surface is credited.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Wavelength then frequency",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Successive resonances are half a wavelength apart, so $\\dfrac{\\lambda}{2} = 0.37\\ \\text{m}$ and $\\lambda = 0.74\\ \\text{m}$.\n\n$$f = \\frac{c}{\\lambda} = \\frac{320}{0.74} = 430\\ \\text{Hz}$$\n\nECF is allowed from the wavelength.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) standing waves transfer no energy; amplitude varies with position (nodes and antinodes); (b)(i) incident and reflected waves superpose; (b)(ii) nodes at the water surface and about 2/3 of the way up the tube; (b)(iii) $430\\ \\text{Hz}$",
+    "msNotes": "Accept any two valid differences in (a). In (b)(ii) the displacement nodes need not be labelled, but the waveform must correspond to the correct harmonic and not be drawn below the water surface."
+  },
+  {
+    "id": "phys-sl-2021-May-P2-TZ2-Q6",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 6,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2021 May P2 TZ2 (SL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 5,
+    "subtopic": "5.3",
+    "secondarySubtopics": [
+      "8.1"
+    ],
+    "archetype": "EMF, Internal Resistance & Cells",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A photovoltaic cell is supplying energy to an external circuit. The photovoltaic cell can be modelled as a practical electrical cell with internal resistance. The intensity of solar radiation incident on the photovoltaic cell at a particular time is at a maximum for the place where the cell is positioned. The following data are available for this particular time:\n\n- Operating current $= 0.90\\ \\text{A}$\n- Output potential difference to external circuit $= 14.5\\ \\text{V}$\n- Output emf of photovoltaic cell $= 21.0\\ \\text{V}$\n- Area of panel $= 350\\ \\text{mm} \\times 450\\ \\text{mm}$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Explain why the output potential difference to the external circuit and the output emf of the photovoltaic cell are different."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Calculate the internal resistance of the photovoltaic cell for the maximum intensity condition using the model for the cell."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The maximum intensity of sunlight incident on the photovoltaic cell at the place on the Earth's surface is $680\\ \\text{W m}^{-2}$. A measure of the efficiency of a photovoltaic cell is the ratio\n\n$$\\frac{\\text{energy available every second to the external circuit}}{\\text{energy arriving every second at the photovoltaic cell surface}}.$$\n\nDetermine the efficiency of this photovoltaic cell when the intensity incident upon it is at a maximum."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "State two reasons why future energy demands will be increasingly reliant on sources such as photovoltaic cells."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Lost volts across the internal resistance",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- When there is a current in the cell, there is a potential difference across the internal resistance (lost volts, $V = \\varepsilon - Ir$).\n- Energy (power) is dissipated in the internal resistance as charge flows through the cell, so less than the emf is available to the external circuit.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Internal resistance from the lost volts",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "ALTERNATIVE 1: the potential difference dropped across the cell's internal resistance is $21.0 - 14.5 = 6.5\\ \\text{V}$.\n\n$$r = \\frac{6.5}{0.90} = 7.2\\ \\Omega$$\n\nALTERNATIVE 2: $\\varepsilon = V + Ir$, so $21.0 = 14.5 + 0.90 \\times r$, giving $r = 7.2\\ \\Omega$.\n\nA bald correct answer earns [3].",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Output power over input power",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Power arriving at the cell: $680 \\times 0.35 \\times 0.45 = 107\\ \\text{W}$.\n\nPower in the external circuit: $14.5 \\times 0.90 = 13.1\\ \\text{W}$.\n\n$$\\text{efficiency} = \\frac{13.1}{107} = 0.12\\ (12\\%)$$\n\nA bald correct answer earns [3]. ECF is allowed for the final mark.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Reasons for reliance on photovoltaic sources",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of:\n\n- the energy from the Sun is renewable (non-renewable sources are running out);\n- photovoltaic cells are non-polluting (clean);\n- they release no greenhouse gases, so they do not contribute to global warming (climate change).\n\nDo not accept economic arguments (e.g. free energy).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) lost volts across internal resistance (energy dissipated in the cell); (b) $7.2\\ \\Omega$; (c) $0.12$ (12 %); (d) renewable; non-polluting (no greenhouse gases)",
+    "msNotes": "Do not award marks in (d) for economic aspects such as free energy. Full credit in (a) is allowed for an answer based on $V = \\varepsilon - Ir$."
+  }
+]

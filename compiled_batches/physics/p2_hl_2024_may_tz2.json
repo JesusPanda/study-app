@@ -1,0 +1,1097 @@
+[
+  {
+    "id": "phys-hl-2024-May-P2-TZ2-Q1",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 4,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P2 TZ2 (HL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 14,
+    "topic": 2,
+    "subtopic": "2.1",
+    "secondarySubtopics": [
+      "1.1",
+      "2.2",
+      "2.3",
+      "2.4"
+    ],
+    "archetype": "Motion Graphs (s-t, v-t, a-t)",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q1_p4_fig1.png",
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q1_p5_fig1.png",
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q1_p6_fig1.png"
+    ],
+    "statementLatex": "A ball of mass $2.7\\ \\text{g}$ is released from rest from a height of $28\\ \\text{m}$ above horizontal ground.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that in the absence of air resistance the ball impacts the ground with a speed of about $23\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "An air resistance force $F$ acts on the ball. $F$ can be modeled by $F = kv^{2}$ where $v$ is the speed and $k$ is a constant.\n\nDetermine the unit of $k$ in terms of fundamental units."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Describe how the ball reaches terminal speed."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "The graph shows the variation with time $t$ of the speed $v$ of the ball from the instant it is released until it impacts the ground.\n\nState the value of the area under the curve."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine $k$."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 1,
+        "promptLatex": "On the axes below, draw a graph to show the variation of the magnitude of the **resultant** force, $F$, on the ball with time $t$. No numbers are required on the axes."
+      },
+      {
+        "label": "(c)(iv)",
+        "marks": 3,
+        "promptLatex": "Calculate the average power dissipated by the air resistance force."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "The ball rebounds from the ground with speed $7.8\\ \\text{m s}^{-1}$. The ball is in contact with the ground for a time $T$. The average **resultant** force on the ball during this time is $1.1\\ \\text{N}$.\n\nDetermine $T$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Free-fall impact speed",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using $v^{2} = 2gh$ (or $mgh = \\frac{1}{2}mv^{2}$):\n\n$$v = \\sqrt{2gh} = \\sqrt{2 \\times 9.81 \\times 28} = 23.4\\ \\text{m s}^{-1} \\approx 23\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Fundamental SI units of drag constant k",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$[k] = \\frac{[F]}{[v^{2}]} = \\frac{\\text{N}}{\\text{m}^{2}\\ \\text{s}^{-2}} = \\frac{\\text{kg m s}^{-2}}{\\text{m}^{2}\\ \\text{s}^{-2}} = \\text{kg m}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Mechanism of reaching terminal speed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Method 1 (Forces):**\n\n- As the ball accelerates downward, the upward air resistance (drag) force increases with speed.\n- Eventually the drag force becomes equal in magnitude to the weight, so the net force and acceleration become zero and the speed remains constant.\n\n**Method 2 (Energy):**\n\n- The air resistance force increases with speed until all gravitational potential energy lost is transferred into thermal energy (work done against drag) rather than kinetic energy.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Area under speed-time graph equals height fallen",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The area under the speed–time graph equals the distance fallen before impact: **$28\\ \\text{m}$** (accepted range $25\\text{–}31\\ \\text{m}$ if estimated by counting squares).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Drag constant k from terminal speed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the graph, the terminal speed is $v = 9.5\\ \\text{m s}^{-1}$, where $kv^{2} = mg$:\n\n$$k = \\frac{mg}{v^{2}} = \\frac{2.7 \\times 10^{-3} \\times 9.81}{9.5^{2}} = 2.9 \\times 10^{-4}\\ \\text{kg m}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Sketch resultant force vs time",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At $t = 0$, $v = 0$ so $F_{\\text{net}} = mg$ (non-zero positive intercept). As speed increases, drag $kv^{2}$ increases, so the curve decreases smoothly (concave up) toward zero as the ball reaches terminal speed.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iv)",
+        "title": "Work done against drag and average power",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The mechanical energy dissipated by air resistance equals the loss of gravitational potential energy minus the final kinetic energy:\n\n$$W = mgh - \\frac{1}{2}mv^{2} = (2.7 \\times 10^{-3} \\times 9.81 \\times 28) - \\frac{1}{2}(2.7 \\times 10^{-3})(9.5)^{2} = 0.742 - 0.122 = 0.620\\ \\text{J}$$\n\nReading the total fall time from the graph as $t = 3.6\\ \\text{s}$:\n\n$$P_{\\text{avg}} = \\frac{W}{t} = \\frac{0.620}{3.6} = 0.17\\ \\text{W}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Contact time from impulse-momentum theorem",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Taking upward as positive, the velocity changes from $-9.5\\ \\text{m s}^{-1}$ to $+7.8\\ \\text{m s}^{-1}$:\n\n$$\\Delta p = m\\Delta v = 2.7 \\times 10^{-3} \\times (7.8 - (-9.5)) = 0.0467\\ \\text{N s}$$\n\n$$T = \\frac{\\Delta p}{F_{\\text{net}}} = \\frac{0.0467}{1.1} = 0.042\\ \\text{s}\\ (42\\ \\text{ms})$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $23.4\\ \\text{m s}^{-1}$; (b)(i) $\\text{kg m}^{-1}$; (b)(ii) Drag increases with speed until equal to weight so net force is zero; (c)(i) $28\\ \\text{m}$; (c)(ii) $2.9 \\times 10^{-4}\\ \\text{kg m}^{-1}$; (c)(iii) Smooth curve decreasing from $mg$ at $t = 0$ toward $0$; (c)(iv) $0.17\\ \\text{W}$; (d) $0.042\\ \\text{s}$",
+    "msNotes": "In (a), $23.4\\ \\text{m s}^{-1}$ (at least 3 s.f.) or full substitution must be shown; $23.7$ is allowed for $g = 10$. In (c)(i), a numerical value is required. In (c)(ii), $3.0 \\times 10^{-4}$ is allowed for $g = 10$, and ECF from the read-off terminal speed is allowed."
+  },
+  {
+    "id": "phys-hl-2024-May-P2-TZ2-Q3",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 3,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P2 TZ2 (HL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 15,
+    "topic": 4,
+    "subtopic": "4.5",
+    "secondarySubtopics": [
+      "4.2",
+      "9.1"
+    ],
+    "archetype": "Standing Waves in Strings & Pipes",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q3_p9_fig1.png",
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q3_p10_fig1.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline what is meant by a travelling wave."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "A loudspeaker emits sound of frequency $210\\ \\text{Hz}$ into a pipe with one open and one closed end. The diagram shows a representation of the standing wave established in the pipe.\n\nThe length of the pipe is $1.20\\ \\text{m}$.\n\nOutline how the standing wave is formed in the pipe."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Determine the wavelength of the wave."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Calculate the speed of sound in the pipe stating the answer to an appropriate number of significant figures."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "The solid line represents the standing wave at time $t$ and the dotted line represents the standing wave at an instant later. The dot is the **equilibrium** position of a particle P in the pipe. The up arrow indicates displacements to the right and the down arrow displacements to the left.\n\nOn the diagram, draw a dot to indicate the approximate position of P at time $t$,"
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "an arrow to indicate the velocity of P at time $t$."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "The amplitude of oscillations of the standing wave in (b) is $4.2\\ \\text{mm}$. The mass of particle P in (c) is $1.8 \\times 10^{-6}\\ \\text{kg}$.\n\nCalculate the total energy of P,"
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "the displacement of P, when its kinetic energy is equal to its potential energy."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "The frequency of sound is reduced to $140\\ \\text{Hz}$. Explain why a standing wave will not be formed in the pipe."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Properties of a travelling wave",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following:\n\n- A wave that transfers/propagates energy (or momentum/information) from one place to another.\n- Propagation occurs through oscillations/vibrations of particles of a medium or fields.\n- Positions of maximum and minimum amplitude (crests and troughs) travel forward through the medium.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Reflection and superposition in the pipe",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The incoming sound wave from the loudspeaker is reflected from the closed end of the pipe.\n- The incident and reflected waves (of equal frequency and amplitude) superpose (interfere) to form the standing wave.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Wavelength from three-quarter wave in pipe",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The pipe holds $\\dfrac{3}{4}$ of a wavelength ($L = \\dfrac{3}{4}\\lambda$):\n\n$$\\lambda = \\frac{4L}{3} = \\frac{4 \\times 1.20}{3} = 1.6\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Wave speed in the pipe",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$c = f\\lambda = 210 \\times 1.60 = 336\\ \\text{m s}^{-1} \\approx 340\\ \\text{m s}^{-1}$$\n\nGiven to $2$ or $3$ significant figures ($340$ or $336\\ \\text{m s}^{-1}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Position of P at time t",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At P's horizontal coordinate, the solid curve at time $t$ lies below the axis (a downward displacement on the graph, which represents displacement to the **left**). Draw the dot **to the left** of P's equilibrium position on the same horizontal level.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Velocity direction of P at time t",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Just after time $t$ (dashed curve), the curve moves further downward on the graph, meaning P is moving further to the **left**. Draw a horizontal arrow pointing **to the left** from P.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Total SHM energy of particle P",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Angular frequency:\n\n$$\\omega = 2\\pi f = 2\\pi \\times 210 = 1.319 \\times 10^{3}\\ \\text{rad s}^{-1}$$\n\nTotal oscillation energy:\n\n$$E = \\frac{1}{2}m\\omega^{2} x_{0}^{2} = \\frac{1}{2} \\times 1.8 \\times 10^{-6} \\times (1.319 \\times 10^{3})^{2} \\times (4.2 \\times 10^{-3})^{2} = 2.8 \\times 10^{-5}\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Displacement when KE equals PE",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "When $E_{\\text{K}} = E_{\\text{P}}$, each equals half of the total energy ($E_{\\text{P}} = \\frac{1}{2}E_{\\text{total}}$):\n\n$$\\frac{1}{2}m\\omega^{2} x^{2} = \\frac{1}{2}\\left(\\frac{1}{2}m\\omega^{2} x_{0}^{2}\\right) \\implies x = \\frac{x_{0}}{\\sqrt{2}} = \\frac{4.2}{\\sqrt{2}} = 3.0\\ \\text{mm}\\ (3.0 \\times 10^{-3}\\ \\text{m})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Boundary conditions not met at 140 Hz",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- For a pipe with one closed end and one open end, standing waves require a **node** at the closed end and an **antinode** at the open end, so only **odd harmonics** ($L = \\frac{(2n-1)\\lambda}{4}$, giving $f = 70\\ \\text{Hz}, 210\\ \\text{Hz}, 350\\ \\text{Hz}, \\dots$) can form.\n- At $140\\ \\text{Hz}$ (twice the fundamental frequency $70\\ \\text{Hz}$), $\\lambda = \\frac{336}{140} = 2.40\\ \\text{m} = 2L$, which puts a node (not an antinode) at the open end, so resonance/standing wave formation cannot occur.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Transfers energy through oscillations with crests/troughs travelling; (b)(i) Reflection at closed end and superposition; (b)(ii) $1.6\\ \\text{m}$; (b)(iii) $340\\ \\text{m s}^{-1}$ ($336\\ \\text{m s}^{-1}$); (c)(i) Dot to the left of equilibrium; (c)(ii) Horizontal arrow to the left; (d)(i) $2.8 \\times 10^{-5}\\ \\text{J}$; (d)(ii) $3.0\\ \\text{mm}$; (e) $140\\ \\text{Hz}$ is an even harmonic ($2 \\times 70\\ \\text{Hz}$), violating open-end antinode condition",
+    "msNotes": "In (b)(iii), ECF from (b)(ii) is allowed and 2 or 3 s.f. is required. In (c)(i) and (c)(ii), any position/arrow to the left inside the tube is accepted."
+  },
+  {
+    "id": "phys-hl-2024-May-P2-TZ2-Q4",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 4,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P2 TZ2 (HL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 5,
+    "subtopic": "5.3",
+    "secondarySubtopics": [
+      "5.2",
+      "5.4"
+    ],
+    "archetype": "EMF, Internal Resistance & Cells",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q4_p13_fig1.png",
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q4_p13_fig2.png",
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q4_p14_fig1.png",
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q4_p16_fig1.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "The diagram shows a junction in a circuit.\n\nThe currents in the three wires are related by $I_{1} = I_{2} + I_{3}$.\n\nState the fundamental law of Physics from which this relation is derived."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "A cell of emf $1.50\\ \\text{V}$ and internal resistance $r$ is connected to a resistor of resistance $5.00\\ \\Omega$ and an ideal voltmeter V.\n\nThe reading of the voltmeter is $1.20\\ \\text{V}$.\n\nDetermine the internal resistance $r$ of the cell."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "A second $5.00\\ \\Omega$ resistor is connected in parallel to the first resistor.\n\nState and explain the change, if any, in the voltmeter reading without further calculation."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "A proton moves on a circular path in a region of uniform magnetic field of magnetic flux density $B$ that is directed into the plane of the page.\n\nOn the diagram, draw an arrow to indicate the velocity of the proton at the position shown."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "Show that the frequency of revolution of the proton is given by $f = \\dfrac{eB}{2\\pi m_{\\text{p}}}$."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 1,
+        "promptLatex": "The magnitude of $B$ is $2.5\\ \\text{T}$. Calculate the frequency of revolution of the proton."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Fundamental conservation law at a junction",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Conservation of (electric) charge**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Internal resistance from terminal p.d.",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Method 1 (Current and lost volts):**\n\n$$I = \\frac{V}{R} = \\frac{1.20}{5.00} = 0.240\\ \\text{A}$$\n\n$$r = \\frac{\\varepsilon - V}{I} = \\frac{1.50 - 1.20}{0.240} = 1.25\\ \\Omega$$\n\n**Method 2 (Potential divider):**\n\n$$V = \\varepsilon - \\frac{\\varepsilon r}{R + r} \\implies 1.20 = 1.50\\left(\\frac{5.00}{5.00 + r}\\right) \\implies r = 1.25\\ \\Omega$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Effect of parallel resistor on terminal voltage",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The voltmeter reading **$V$ decreases**.\n- Adding a parallel resistor reduces the total external resistance, so the circuit current $I$ **increases** and the potential drop across the internal resistance ($Ir$) increases (leaving a smaller terminal p.d. $V = \\varepsilon - Ir$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Direction of proton velocity",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "With $B$ into the page and the centripetal magnetic force on the positive proton pointing right (toward the centre of the circle), the right-hand rule gives a velocity pointing **vertically downwards** (tangent to the circle at the proton).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Derive cyclotron frequency",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The magnetic force provides the centripetal force:\n\n$$evB = \\frac{m_{\\text{p}} v^{2}}{R} \\implies \\frac{v}{R} = \\frac{eB}{m_{\\text{p}}}$$\n\nUsing the relationship between orbital frequency and speed ($f = \\dfrac{1}{T} = \\dfrac{v}{2\\pi R}$):\n\n$$f = \\frac{1}{2\\pi}\\left(\\frac{v}{R}\\right) = \\frac{eB}{2\\pi m_{\\text{p}}}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Calculate proton cyclotron frequency",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$f = \\frac{1.60 \\times 10^{-19} \\times 2.5}{2\\pi \\times 1.673 \\times 10^{-27}} = 3.8 \\times 10^{7}\\ \\text{Hz}\\ (38\\ \\text{MHz})$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Conservation of electric charge; (b)(i) $1.25\\ \\Omega$; (b)(ii) Decreases because current increases, increasing p.d. across $r$; (c)(i) Vertically downwards; (c)(ii) From $evB = m_{\\text{p}}v^{2}/R$ and $f = v/(2\\pi R)$; (c)(iii) $3.8 \\times 10^{7}\\ \\text{Hz}$",
+    "msNotes": "In (a), 'Kirchhoff's law' alone is not accepted, and listing additional unrelated conservation laws scores 0. In (b)(ii), marks are not awarded for a calculation. In (c)(i), if multiple arrows are drawn, the velocity arrow must be clearly labelled."
+  },
+  {
+    "id": "phys-hl-2024-May-P2-TZ2-Q5",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P2 TZ2 (HL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 7,
+    "topic": 6,
+    "subtopic": "6.2",
+    "secondarySubtopics": [
+      "6.1",
+      "8.2"
+    ],
+    "archetype": "Gravitational Force, Field Strength & Orbits",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q5_p17_fig1.png"
+    ],
+    "statementLatex": "A probe of mass $m$ has landed on the equator of a rotating asteroid of mass $M$ and radius $R$.\n\nThe asteroid rotates with angular speed $\\omega$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "By drawing a free-body diagram for the probe, show that the normal force, $N$, on the probe from the asteroid is given by $N = m\\left(\\dfrac{GM}{R^{2}} - \\omega^{2} R\\right)$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Deduce that the probe will remain on the asteroid surface only if $\\omega \\le \\sqrt{\\dfrac{GM}{R^{3}}}$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Another probe orbits the Sun.\n\nThe distance between the probe and the Sun is $4$ times the distance between the Earth and the Sun. Show that the intensity of the solar radiation at the surface of the probe is $85\\ \\text{W m}^{-2}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Estimate the equilibrium temperature of the probe assuming it behaves as a black body."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Free-body diagram and centripetal equation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Draw two horizontal forces on the probe: a **longer** inward arrow to the left labelled $\\dfrac{GMm}{R^{2}}$ (or $mg$ / weight $W$), and a **shorter** outward arrow to the right labelled $N$.\n- Applying Newton's second law for circular motion of radius $R$:\n\n$$\\frac{GMm}{R^{2}} - N = m\\omega^{2} R \\implies N = m\\left(\\frac{GM}{R^{2}} - \\omega^{2} R\\right)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Condition for non-negative normal force",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The probe remains in contact with the surface while $N \\ge 0$:\n\n$$m\\left(\\frac{GM}{R^{2}} - \\omega^{2} R\\right) \\ge 0 \\implies \\omega^{2} \\le \\frac{GM}{R^{3}} \\implies \\omega \\le \\sqrt{\\frac{GM}{R^{3}}}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Inverse-square law from the solar constant",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using the solar constant at Earth's orbit, $I_{\\text{Earth}} = 1360\\ \\text{W m}^{-2}$, and $I \\propto \\dfrac{1}{d^{2}}$:\n\n$$I = \\frac{1360}{4^{2}} = 85.0\\ \\text{W m}^{-2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Black-body equilibrium temperature",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Setting $\\sigma T^{4} = 85\\ \\text{W m}^{-2}$ (flat-surface approximation; or $\\sigma T^{4} = \\frac{85}{4}$ for a rotating sphere):\n\n$$T = \\left(\\frac{85}{5.67 \\times 10^{-8}}\\right)^{1/4} = 197\\ \\text{K} \\approx 2.0 \\times 10^{2}\\ \\text{K}$$\n\n(If the $\\frac{1}{4}$ spherical geometry factor is included, $T = 140\\ \\text{K}$.)",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Inward weight $\\frac{GMm}{R^{2}} > N$ outward, giving $\\frac{GMm}{R^{2}} - N = m\\omega^{2}R$; (b) $N \\ge 0 \\implies \\omega \\le \\sqrt{GM/R^{3}}$; (c)(i) $1360 / 4^{2} = 85.0\\ \\text{W m}^{-2}$; (c)(ii) $2.0 \\times 10^{2}\\ \\text{K}$ (or $140\\ \\text{K}$ with $\\frac{1}{4}$ factor)",
+    "msNotes": "In (a), the arrow for $N$ must be shorter than the weight arrow, and no extra forces may be drawn. In (c)(ii), $140\\ \\text{K}$ is also awarded full marks if the $\\frac{1}{4}$ spherical averaging factor is included."
+  },
+  {
+    "id": "phys-hl-2024-May-P2-TZ2-Q6",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P2 TZ2 (HL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 7,
+    "subtopic": "7.3",
+    "secondarySubtopics": [
+      "7.2",
+      "12.2"
+    ],
+    "archetype": "Particle Physics, Quarks & Feynman Diagrams",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Quarks are elementary particles.\n\nState what is meant by an elementary particle."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "List the fundamental forces that act on quarks."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "The lambda baryon ($\\Lambda^{0}$) has quark content $uds$. It decays according to the reaction $\\Lambda^{0} \\to p + \\pi^{-}$. The quark content of the pion is $\\bar{u}d$.\n\nState and explain which fundamental interaction is responsible for this decay."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "By reference to the concept of binding energy, explain why the combined mass of the nucleons of a nucleus is greater than the mass of the nucleus."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The following binding energies per nucleon are available:\n\n- $\\text{Th}$: $7.645074\\ \\text{MeV}$\n- $\\text{Ra}$: $7.679917\\ \\text{MeV}$\n- $\\text{He}$: $7.073915\\ \\text{MeV}$\n\nDetermine the energy released in the decay $^{228}_{90}\\text{Th} \\to {}^{224}_{88}\\text{Ra} + {}^{4}_{2}\\text{He}$."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "It is observed that, sometimes, the alpha decay of thorium is accompanied by gamma ray emission. Suggest an explanation for this observation."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Definition of elementary particle",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "A particle with **no internal structure** (no constituent/component particles).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Fundamental forces acting on quarks",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The **electromagnetic**, **weak nuclear**, **strong nuclear** (and **gravitational**) forces (or electroweak, strong, and gravitational).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Strangeness violation identifies weak interaction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The **weak** (nuclear) interaction.\n- The $\\Lambda^{0}$ ($uds$) has strangeness $-1$, while neither $p$ ($uud$) nor $\\pi^{-}$ ($\\bar{u}d$) contains a strange quark ($S = 0$), so **strangeness is violated** (quark flavour changes), which only the weak interaction can do.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Binding energy and mass defect",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- According to mass–energy equivalence ($E = \\Delta m c^{2}$), mass and energy are equivalent.\n- Energy (the binding energy) is required to completely separate the nucleons of a nucleus (or is released when the nucleons assemble into a nucleus), so the separate nucleons have more total mass than the bound nucleus.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Q-value from binding energies per nucleon",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$Q = (224 \\times 7.679917) + (4 \\times 7.073915) - (228 \\times 7.645074) = 5.520\\ \\text{MeV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "De-excitation of daughter radium nucleus",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- After alpha decay, the daughter radium nucleus can be left in an **excited nuclear energy level** (nuclei possess discrete energy levels).\n- A gamma photon is emitted when the radium nucleus transitions (falls) to a lower nuclear energy state.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) Particle with no substructure; (a)(ii) Electromagnetic, weak, strong (and gravitational); (a)(iii) Weak interaction (strangeness is not conserved); (b)(i) Energy required to separate nucleons adds mass via $E = \\Delta m c^{2}$; (b)(ii) $5.520\\ \\text{MeV}$; (b)(iii) Radium forms in an excited nuclear energy level and emits a gamma photon when de-exciting",
+    "msNotes": "In (b)(ii), $8.8 \\times 10^{-13}\\ \\text{J}$ is also accepted; a negative answer scores at most 1 mark."
+  },
+  {
+    "id": "phys-hl-2024-May-P2-TZ2-Q7",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P2 TZ2 (HL) · Q7",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 9,
+    "subtopic": "9.2",
+    "secondarySubtopics": [
+      "9.4"
+    ],
+    "archetype": "Single-Slit Diffraction",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q7_p21_fig1.png"
+    ],
+    "statementLatex": "Light of wavelength $\\lambda$ diffracts at a single rectangular slit of opening $b$. The diagram shows two rays of light leaving the top and middle of the slit. The rays come from the same wavefront. The angle of diffraction is $\\theta$. For small angles the approximation $\\sin \\theta \\approx \\theta$ may be used.\n\nThe rays meet at point P on a screen a very large distance from the slit.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Show that the phase difference between the two rays at P is $\\dfrac{\\pi b \\theta}{\\lambda}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "The two rays interfere destructively at P to form the first minimum of the single slit diffraction pattern. Explain why $\\theta = \\dfrac{\\lambda}{b}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "The James Webb Space Telescope (JWST) has an effective diameter of $6.5\\ \\text{m}$.\n\nCalculate the smallest linear size at a distance of $13.6$ billion light years ($1.3 \\times 10^{26}\\ \\text{m}$) that can be resolved by the JWST when it operates at a wavelength of $1200\\ \\text{nm}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "The JWST can also operate at wavelengths longer than $1200\\ \\text{nm}$. Suggest whether the resolution of the telescope is improved at the longer wavelengths."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Path difference and phase difference",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The two rays originate a distance $\\dfrac{b}{2}$ apart, so the path difference is:\n\n$$\\Delta x = \\frac{b}{2} \\sin \\theta \\approx \\frac{b\\theta}{2}$$\n\nConverting path difference to phase difference:\n\n$$\\Delta \\phi = \\frac{2\\pi}{\\lambda}\\left(\\frac{b\\theta}{2}\\right) = \\frac{\\pi b \\theta}{\\lambda}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Destructive interference condition",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "For destructive interference at the first minimum, the phase difference between the two rays is $\\pi$ (equivalently, path difference $= \\dfrac{\\lambda}{2}$):\n\n$$\\frac{\\pi b \\theta}{\\lambda} = \\pi \\implies \\theta = \\frac{\\lambda}{b}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Rayleigh criterion for circular aperture",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Minimum resolvable angular separation:\n\n$$\\theta = 1.22 \\frac{\\lambda}{b} = 1.22 \\times \\frac{1200 \\times 10^{-9}}{6.5} = 2.25 \\times 10^{-7}\\ \\text{rad}$$\n\nMinimum resolvable linear size at distance $D = 1.3 \\times 10^{26}\\ \\text{m}$:\n\n$$s = D\\theta = 1.3 \\times 10^{26} \\times 2.25 \\times 10^{-7} = 2.9 \\times 10^{19}\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Effect of longer wavelength on resolution",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The resolution is **not improved** (it worsens): because $\\theta = 1.22 \\dfrac{\\lambda}{b}$, increasing $\\lambda$ increases the minimum resolvable angular separation (and therefore increases the minimum linear size that can be resolved).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $\\Delta x \\approx \\frac{b\\theta}{2} \\implies \\Delta\\phi = \\frac{\\pi b\\theta}{\\lambda}$; (a)(ii) $\\Delta\\phi = \\pi \\implies \\theta = \\frac{\\lambda}{b}$; (b)(i) $2.9 \\times 10^{19}\\ \\text{m}$; (b)(ii) Not improved (diffraction angle and minimum resolvable size increase)",
+    "msNotes": "In (b)(i), omitting the $1.22$ factor ($2.4 \\times 10^{19}\\ \\text{m}$) scores 1 mark. In (b)(ii), a clear justification is required."
+  },
+  {
+    "id": "phys-hl-2024-May-P2-TZ2-Q8",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 8,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 24,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P2 TZ2 (HL) · Q8",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 10,
+    "subtopic": "10.1",
+    "secondarySubtopics": [
+      "10.2"
+    ],
+    "archetype": "Field Lines, Potential & Equipotentials",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q8_p24_fig1.png",
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q8_p25_fig1.png"
+    ],
+    "statementLatex": "A uniform, spherical planet P has mass $M$ and radius $R$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "A projectile of mass $m$ is launched with kinetic energy $\\dfrac{2GMm}{3R}$ from the surface of P.\n\nDetermine whether the projectile will escape the gravitational field of P."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "The surface of P is an equipotential surface $E_{0}$. The dotted circle labeled $E_{1}$ is an equipotential line at a distance $\\dfrac{3R}{2}$ from the centre of P. The potential difference between $E_{1}$ and $E_{0}$ is $2.2 \\times 10^{6}\\ \\text{J kg}^{-1}$.\n\nThe radius $R$ of P is $8.5 \\times 10^{6}\\ \\text{m}$.\n\nEstimate the magnitude of the gravitational field strength between $E_{1}$ and $E_{0}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "$E_{2}$ is an equipotential line such that the potential difference between $E_{2}$ and $E_{1}$ is also $2.2 \\times 10^{6}\\ \\text{J kg}^{-1}$.\n\nDraw the equipotential line $E_{2}$ on the diagram."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Total mechanical energy vs zero escape threshold",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Method 1 (Total energy):**\n\n$$E_{\\text{T}} = E_{\\text{k}} + E_{\\text{p}} = \\frac{2GMm}{3R} - \\frac{GMm}{R} = -\\frac{GMm}{3R}$$\n\nSince $E_{\\text{T}} < 0$, the projectile is gravitationally bound and **will not escape**.\n\n**Method 2 (Escape speed):**\n\n$$\\frac{1}{2}mv^{2} = \\frac{2GMm}{3R} \\implies v = \\sqrt{\\frac{4GM}{3R}}$$\n\nSince $v < v_{\\text{esc}} = \\sqrt{\\dfrac{2GM}{R}}$, the projectile **will not escape**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Field strength from potential gradient",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The separation between $E_{0}$ (at $R$) and $E_{1}$ (at $1.5R$) is $\\Delta r = 0.5R = \\dfrac{8.5 \\times 10^{6}}{2}\\ \\text{m}$:\n\n$$g = \\frac{\\Delta V_{\\text{g}}}{\\Delta r} = \\frac{2.2 \\times 10^{6}}{8.5 \\times 10^{6} / 2} = 0.52\\ \\text{N kg}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Radius of equipotential E2",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Equal potential steps mean $V(x) - V(1.5R) = V(1.5R) - V(R)$:\n\n$$-\\frac{GM}{x} + \\frac{2GM}{3R} = -\\frac{2GM}{3R} + \\frac{GM}{R} = \\frac{GM}{3R} \\implies \\frac{1}{x} = \\frac{1}{3R} \\implies x = 3R$$\n\nDraw a concentric dashed circle of radius **$3R$** (i.e., $6$ grid squares in radius, since $R$ is $2$ grid squares).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Will not escape ($E_{\\text{T}} = -\\frac{GMm}{3R} < 0$); (b)(i) $0.52\\ \\text{N kg}^{-1}$; (b)(ii) Concentric circle of radius $3R$",
+    "msNotes": "In (a), a bald statement without justification scores 0. In (b)(i), negative sign is ignored."
+  },
+  {
+    "id": "phys-hl-2024-May-P2-TZ2-Q9",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 9,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 28,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P2 TZ2 (HL) · Q9",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 11,
+    "subtopic": "11.1",
+    "secondarySubtopics": [
+      "11.2",
+      "11.3"
+    ],
+    "archetype": "Faraday's & Lenz's Laws",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q9_p28_fig1.png",
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q9_p29_fig1.png",
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q9_p30_fig1.png",
+      "assets/pages/physics/phys-hl-2024-May-P2-TZ2_Q9_p30_fig2.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 3,
+        "promptLatex": "A conducting rod of length $L$ is moved with speed $v$ at right angles to a uniform magnetic field of flux density $B$. The field is directed into the plane of the page.\n\nShow, using Faraday's law or otherwise, that the potential difference, $V$, established between the ends of the rod is $V = vBL$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Identify the end of the rod that becomes negatively charged."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "A coil is rotating in a region of magnetic field with angular speed $12.56\\ \\text{rad s}^{-1}$. At $t = 0$, the field is parallel to the surface of the coil.\n\nState the magnetic flux linkage through the coil at $t = 0$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Draw, on the axes, a graph to show the variation with time of the induced emf in the loop. (No numbers are required on the vertical axis.)"
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "A capacitor is connected to a cell. The switch S is closed and the capacitor becomes fully charged.\n\nA dielectric is then inserted in between the plates of the capacitor. Suggest what, if anything, will happen to the charge on one plate of the capacitor."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Derive motional emf V = vBL",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "**Method 1 (Faraday's law — swept area):**\n\n- In time $\\Delta t$, the rod moves a distance $v\\Delta t$ and sweeps out area $\\Delta A = Lv\\Delta t$.\n- The magnetic flux swept increases by $\\Delta \\Phi = B\\Delta A = B(Lv\\Delta t)$.\n- By Faraday's law, the induced emf is the rate of change of flux: $V = \\dfrac{\\Delta \\Phi}{\\Delta t} = \\dfrac{BLv\\Delta t}{\\Delta t} = vBL$.\n\n**Method 2 (Force balance on charge carriers):**\n\n- In steady state, electrons stop drifting along the rod so the net force on each charge $q$ is zero: $qvB = qE$.\n- Substituting $E = \\dfrac{V}{L}$ gives $vB = \\dfrac{V}{L} \\implies V = vBL$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Polarity of moving rod",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "With velocity downward and $B$ into the page, the magnetic force $q\\mathbf{v} \\times \\mathbf{B}$ pushes positive charge to the right and negative electrons to the **left end**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Flux linkage when field is parallel to coil",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Because no magnetic field lines pass through the area of the coil when $B$ is parallel to the coil plane, the magnetic flux linkage at $t = 0$ is **zero**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Sinusoidal induced emf with period 0.50 s",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Period of rotation: $T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{12.56} = 0.50\\ \\text{s}$ (so draw **$2$ complete cycles** between $t = 0$ and $t = 1\\ \\text{s}$).\n- Since $\\Phi = 0$ at $t = 0$, the rate of change of flux is maximum at $t = 0$, so draw a **cosine** curve starting at a maximum magnitude at $t = 0$, crossing zero at $t = 0.125,\\ 0.375,\\ 0.625,\\ 0.875\\ \\text{s}$, and returning to its initial peak at $t = 0.50\\ \\text{s}$ and $1.00\\ \\text{s}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Effect of inserting dielectric with switch closed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Inserting a dielectric increases the permittivity $\\varepsilon$ between the plates and therefore **increases the capacitance** ($C = \\dfrac{\\varepsilon A}{d}$).\n- Because the capacitor remains connected to the cell, the potential difference $V$ across the plates stays constant, so from $Q = CV$ the charge on each plate **increases**.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $V = \\Delta\\Phi/\\Delta t = B(Lv\\Delta t)/\\Delta t = vBL$; (a)(ii) Left end; (b)(i) Zero; (b)(ii) Cosine curve with period $0.50\\ \\text{s}$ ($2$ cycles in $1\\ \\text{s}$); (c) Charge increases because $C$ increases at constant $V$",
+    "msNotes": "In (a)(i), $V$ and $\\varepsilon$ are interchangeable and negative signs are ignored."
+  },
+  {
+    "id": "phys-hl-2024-May-P2-TZ2-Q10",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 10,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 31,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P2 TZ2 (HL) · Q10",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 7,
+    "topic": 12,
+    "subtopic": "12.1",
+    "secondarySubtopics": [
+      "12.2"
+    ],
+    "archetype": "Wave-Particle Duality, Uncertainty & Bohr Model",
+    "difficulty": "Hard",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "In the Bohr model for the hydrogen atom orbital angular momentum is quantized ($mvr = n\\dfrac{h}{2\\pi}$). Outline the effect this has on the electron energy."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "For the hydrogen atom, the orbit radius of the electron in the $n = 2$ state is four times larger than the orbit radius in the $n = 1$ state. Determine the ratio $\\dfrac{v_{2}}{v_{1}}$ of the electron speed in the $n = 2$ state to the speed in the $n = 1$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Compare and contrast the Bohr prediction for the radius of an electron orbit in hydrogen to that of the description of the electron in terms of a wave function."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Determine, using the uncertainty principle, the minimum kinetic energy of a neutron inside a nucleus of radius $3 \\times 10^{-15}\\ \\text{m}$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Quantization of angular momentum implies discrete energies",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The energy of the electron becomes **discrete / quantized** (restricted to specific allowed energy levels).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Ratio of orbital speeds in n=2 and n=1 states",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Method 1 (Coulomb circular orbit $v \\propto 1/\\sqrt{r}$):**\n\n$$\\frac{mv^{2}}{r} = \\frac{ke^{2}}{r^{2}} \\implies v \\propto \\frac{1}{\\sqrt{r}} \\implies \\frac{v_{2}}{v_{1}} = \\sqrt{\\frac{r_{1}}{r_{2}}} = \\frac{1}{\\sqrt{4}} = \\frac{1}{2}$$\n\n**Method 2 (Angular momentum quantization):**\n\n$$\\frac{m v_{2} r_{2}}{m v_{1} r_{1}} = \\frac{2h/(2\\pi)}{1h/(2\\pi)} = 2 \\implies \\frac{v_{2}}{v_{1}} = 2 \\times \\frac{r_{1}}{r_{2}} = 2 \\times \\frac{1}{4} = \\frac{1}{2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Bohr orbit vs quantum wavefunction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The Bohr model predicts a single **specific (fixed) orbit radius** for each energy level.\n- In contrast, the wavefunction gives a **probability distribution** for finding the electron at various distances from the nucleus (with the Bohr radius corresponding to the most probable distance for the ground state).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Zero-point kinetic energy from Heisenberg uncertainty",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $\\Delta x\\,\\Delta p \\ge \\dfrac{h}{4\\pi}$ with $\\Delta x \\approx R = 3 \\times 10^{-15}\\ \\text{m}$:\n\n$$\\Delta p \\approx \\frac{6.63 \\times 10^{-34}}{4\\pi \\times 3 \\times 10^{-15}} = 1.76 \\times 10^{-20}\\ \\text{kg m s}^{-1}$$\n\nMinimum kinetic energy ($m_{\\text{n}} = 1.675 \\times 10^{-27}\\ \\text{kg}$):\n\n$$E_{\\text{k, min}} = \\frac{p^{2}}{2m_{\\text{n}}} = \\frac{(1.76 \\times 10^{-20})^{2}}{2 \\times 1.675 \\times 10^{-27}} = 9.2 \\times 10^{-14}\\ \\text{J}\\ (\\approx 0.6\\ \\text{MeV})$$\n\n(Note: using the nuclear diameter $\\Delta x = 2R = 6 \\times 10^{-15}\\ \\text{m}$ gives $2.3 \\times 10^{-14}\\ \\text{J}$.)",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) Electron energy is discrete/quantized; (a)(ii) $\\frac{1}{2}$; (b) Bohr gives fixed radius; wavefunction gives probability distribution; (c) $9.2 \\times 10^{-14}\\ \\text{J}$ (or $2.3 \\times 10^{-14}\\ \\text{J}$ using diameter)",
+    "msNotes": "In (a)(ii), any of the three valid derivations ($v \\propto 1/\\sqrt{r}$, Bohr energy levels, or $mvr = nh/2\\pi$) is accepted."
+  }
+]

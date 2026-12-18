@@ -1,0 +1,996 @@
+[
+  {
+    "id": "phys-sl-2026-May-P1B-TZ2-Q1",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1B",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 1B TZ2 May 2026.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 1B TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P1B TZ2 (SL) · Q1",
+    "section": "A",
+    "calculator": true,
+    "questionType": "data",
+    "marks": 11,
+    "topic": 14,
+    "subtopic": "A.2",
+    "archetype": "Newton's Laws & Free-Body Diagrams",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P1B-TZ2_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-sl-2026-May-P1B-TZ2_Q1_p5_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "A student designs an experiment to determine the relationship between the diameter of an air bubble and its terminal speed in water. A needle is used to inject air bubbles one at a time into the bottom of a tall cylinder filled with water, as shown in the first diagram. The motion of the bubbles is captured by a video camera as they rise upwards.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State why the temperature of the water needs to be controlled during the investigation."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The student used the formula for viscous drag force to derive the following formula for the terminal speed $v_t$ of a bubble as a function of its diameter $d$:\n\n$$v_t = \\frac{\\rho g d^2}{18\\eta}$$\n\nIdentify the quantities $\\rho$, $g$, and $\\eta$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Suggest how the student will know that the terminal speed has been reached."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "The second diagram shows the variation of a bubble's terminal speed (vertical axis, in $\\text{cm s}^{-1}$) compared to its diameter (horizontal axis, in $\\text{cm}$).\n\nOn the graph, draw a suitable line of best fit for the data."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Suggest how the variables shown on the axes of the graph could be manipulated to obtain a straight line of best fit."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 1,
+        "promptLatex": "A $0.30\\ \\text{cm}$ bubble moved $(1.7 \\pm 0.1)\\ \\text{cm}$ in $10$ frames as it moved at terminal speed. The frame rate of the video was $(24 \\pm 1)$ frames per second.\n\nCalculate the terminal speed of the $0.30\\ \\text{cm}$ bubble."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the percentage uncertainty of your answer to (e)(i)."
+      },
+      {
+        "label": "(e)(iii)",
+        "marks": 2,
+        "promptLatex": "Draw the data point for $d = 0.30\\ \\text{cm}$ on the graph, including an error bar, to show the absolute uncertainty in the terminal speed."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Why water temperature must be controlled",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "A change in temperature affects the viscosity (or density) of the water, or changes the volume/diameter/size of the air bubbles.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Identifying $\\rho$, $g$, and $\\eta$",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "- $\\rho$: density (of water)\n- $g$: acceleration due to gravity / free-fall acceleration / gravitational field strength\n- $\\eta$: viscosity (of water)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Recognizing terminal speed from video analysis",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Observe the bubble positions across consecutive video frames (using the camera recording).\n- Terminal speed is reached when the bubble covers equal distances in equal time intervals (between consecutive frames), or when a displacement–time graph has a constant gradient / a $v\\text{–}t$ graph has zero gradient.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Drawing the curve of best fit",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw a smooth upward-curving line (quadratic trend, mainly increasing gradient) passing cleanly through the plotted data points.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Linearizing the graph",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since $v_t \\propto d^2$, plot $v_t$ against $d^2$ (or $\\sqrt{v_t}$ against $d$, or $\\log v_t$ against $\\log d$) to obtain a straight line.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Terminal speed of the $0.30\\ \\text{cm}$ bubble",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The time for $10$ frames is $t = \\dfrac{10}{24}\\ \\text{s}$:\n\n$$v = \\frac{d}{t} = \\frac{1.7}{10/24} = 4.1\\ \\text{cm s}^{-1}\\ \\text{(or } 0.041\\ \\text{m s}^{-1}\\text{)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Percentage uncertainty in terminal speed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Add the fractional/percentage uncertainties of distance and time (frame rate):\n\n$$\\frac{\\Delta v}{v} = \\frac{0.1}{1.7} + \\frac{1}{24} = 5.9\\% + 4.2\\% = 10\\%$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(iii)",
+        "title": "Plotting the point and vertical error bar",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Plot the point at $(0.30, 4.1)$ on the graph.\n- Absolute uncertainty: $\\Delta v = 0.10 \\times 4.1 = \\pm 0.4\\ \\text{cm s}^{-1}$, so draw a vertical error bar extending from $3.7$ to $4.5\\ \\text{cm s}^{-1}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Temperature changes water viscosity/density or bubble volume; (b)(i) $\\rho =$ water density, $g =$ acceleration due to gravity, $\\eta =$ water viscosity; (b)(ii) equal distance moved per frame in the video; (c) smooth upward-curving quadratic best-fit curve; (d) plot $v_t$ vs $d^2$ (or $\\sqrt{v_t}$ vs $d$, or $\\log v_t$ vs $\\log d$); (e)(i) $4.1\\ \\text{cm s}^{-1}$; (e)(ii) $10\\%$; (e)(iii) point at $(0.30, 4.1)$ with vertical error bar $\\pm 0.4\\ \\text{cm s}^{-1}$",
+    "msNotes": "In (a), do not accept 'pressure' alone unless bubble volume/diameter is mentioned, and do not accept bubble speed/KE or bubble density/viscosity. In (b)(i), do not accept 'gravity' or 'gravitational force' for g; all three must be correct. In (e)(i), do not accept read-off from the graph; 4 cm s^-1 or 0.04 m s^-1 accepted. In (e)(ii), MP2 must be an integer percentage only (10%)."
+  },
+  {
+    "id": "phys-sl-2026-May-P1B-TZ2-Q2",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1B",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 1B TZ2 May 2026.pdf",
+    "pdfPage": 8,
+    "msFile": "IB Physics SL Paper 1B TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P1B TZ2 (SL) · Q2",
+    "section": "A",
+    "calculator": true,
+    "questionType": "data",
+    "marks": 9,
+    "topic": 16,
+    "subtopic": "C.2",
+    "archetype": "Wave Properties & Wave Equation",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P1B-TZ2_Q2_p8_fig1.png",
+      "assets/pages/physics/phys-sl-2026-May-P1B-TZ2_Q2_p9_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "A group of students conduct an experiment to measure the speed of sound using echoes.\n\nOne of the students stands beside a data logger that is a measured distance from a wall and makes an audio recording of clapping two blocks together along with its echo, as shown in the first diagram. They then move to a new distance and repeat the experiment.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "One of the students suggested taking measurements at $0.2\\ \\text{m}$ and $30\\ \\text{m}$ from the wall.\n\nSuggest why these distances were not suitable."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Describe **one** condition of the experimental space needed to take accurate readings."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "The second diagram shows the graph of the average time of three trials (vertical axis, in $\\text{s}$) for the sound arriving at the microphone between the initial clap and its echo against the distance from the person to the wall (horizontal axis, in $\\text{m}$).\n\nFrom the graph, identify the evidence for a systematic error in the data."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Outline the most probable cause of the systematic error."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "Using the graph, determine the speed of sound."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Why $0.2\\ \\text{m}$ and $30\\ \\text{m}$ are unsuitable",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **$0.2\\ \\text{m}$:** Too close to the wall; the echo time is negligible/too small so the clap and echo overlap (or the microphone is closer/at a comparable distance).\n- **$30\\ \\text{m}$:** Too far from the wall; the echo intensity becomes too weak/small to detect clearly.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Condition for accurate acoustic measurements",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any **one** of:\n- No wind.\n- No other nearby walls or surfaces that could cause additional reflections.\n- No external background sounds or interference.\n- Sharp, quick clap sound, or placing the microphone at the same distance from the wall as the student.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Evidence of systematic error on the graph",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The straight line of best fit does not pass through the origin $(0,0)$ (it has a non-zero horizontal/vertical intercept).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Probable cause of the systematic error",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- There is a distance offset between the student (clap source) and the microphone.\n- Specifically, the microphone is positioned closer to the wall than the student is (so the time delay between the direct clap reaching the microphone and the echo returning is smaller than $2d/v$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Determining the speed of sound from the gradient",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Because the sound travels to the wall and back, $\\text{speed} = \\dfrac{2 \\times \\text{distance}}{\\text{time}} = \\dfrac{2}{\\text{gradient}}$.\n- Using two points on the line of best fit, $(0.4\\ \\text{m}, 0\\ \\text{s})$ and $(10.0\\ \\text{m}, 0.066\\ \\text{s})$:\n\n$$\\text{gradient} = \\frac{0.066 - 0}{10.0 - 0.4} = 6.875 \\times 10^{-3}\\ \\text{s m}^{-1}$$\n\n$$v = \\frac{2}{6.875 \\times 10^{-3}} = 291\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.2\\ \\text{m}$ too close (clap and echo overlap), $30\\ \\text{m}$ too far (echo too weak); (b) no wind / no other reflecting walls / quiet space; (c)(i) line does not pass through $(0,0)$; (c)(ii) microphone is closer to the wall than the clapping student; (d) $291\\ \\text{m s}^{-1}$",
+    "msNotes": "In (d), MP1 requires the factor of 2; MP2 requires gradient from two points on the line (not a single data point); allow answers in the range 270 to 310 m s^-1 and ECF from MP1 or MP2."
+  },
+  {
+    "id": "phys-sl-2026-May-P2-TZ2-Q1",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (SL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 14,
+    "subtopic": "A.3",
+    "secondarySubtopics": [
+      "A.2"
+    ],
+    "archetype": "Work, Energy Conservation & Power",
+    "difficulty": "Easy",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ2_Q1_p3_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "A box is at the top of a $1.6\\ \\text{m}$ long ramp inclined $25^{\\circ}$ to the horizontal. The mass of the box is $1.3\\ \\text{kg}$, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that the gravitational potential energy of the box at the top of the ramp is about $9\\ \\text{J}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The box slides down the ramp from rest. At the end of the ramp, the speed of the box is $2.4\\ \\text{m s}^{-1}$.\n\nCalculate the kinetic energy of the box at the end of the ramp."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine the coefficient of dynamic friction between the ramp and the box."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "The box is then pushed up a different, frictionless ramp to a vertical height of $h$.\n\nExplain why the work done is independent of the angle of the ramp."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Gravitational potential energy at the top",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$E_{\\text{p}} = mgh = 1.3 \\times 9.8 \\times (1.6 \\sin 25^{\\circ}) = 8.6\\ \\text{J} \\approx 9\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Kinetic energy at the bottom",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$E_{\\text{k}} = \\frac{1}{2}mv^2 = \\frac{1}{2} \\times 1.3 \\times 2.4^2 = 3.7\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Coefficient of dynamic friction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1 (Work–energy):**\n- Energy dissipated by friction: $W_{\\text{f}} = E_{\\text{p}} - E_{\\text{k}} = 8.6 - 3.7 = 4.9\\ \\text{J}$.\n- Since $W_{\\text{f}} = \\mu mg\\cos 25^{\\circ} \\times d$: $4.9 = \\mu \\times 1.3 \\times 9.8 \\times \\cos 25^{\\circ} \\times 1.6 \\implies \\mu = 0.26$.\n\n**Alternative 2 (Kinematics & Newton's 2nd law):**\n- $v^2 = 2ad \\implies a = \\dfrac{2.4^2}{2 \\times 1.6} = 1.8\\ \\text{m s}^{-2}$.\n- $a = g(\\sin 25^{\\circ} - \\mu\\cos 25^{\\circ}) \\implies \\mu = 0.26$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Why work done on a frictionless ramp is independent of angle",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Along a ramp of angle $\\theta$, the distance is $\\dfrac{h}{\\sin\\theta}$ and the required force against gravity is $mg\\sin\\theta$, so the product of force and distance is $W = (mg\\sin\\theta)\\left(\\dfrac{h}{\\sin\\theta}\\right) = mgh$ (force and distance vary inversely with $\\sin\\theta$; equivalently, with no friction, all work goes into the gain in gravitational potential energy $mgh$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $8.6\\ \\text{J}$; (b)(i) $3.7\\ \\text{J}$; (b)(ii) $0.26$; (c) force $mg\\sin\\theta$ and distance $h/\\sin\\theta$ multiply to $mgh$ regardless of $\\theta$",
+    "msNotes": "In (a), accept g = 10 giving 8.8 J, or intermediate rounding 1.6 sin 25 = 0.7 giving 8.7-9.1 J. In (b)(ii), accept 0.25-0.29 and allow ECF from (b)(i) and MP1. In (c), stating 'no friction' or 'mgh is the same' without algebraic or mechanical-energy detail is insufficient."
+  },
+  {
+    "id": "phys-sl-2026-May-P2-TZ2-Q2",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 4,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (SL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 3,
+    "topic": 15,
+    "subtopic": "B.3",
+    "secondarySubtopics": [
+      "B.5"
+    ],
+    "archetype": "Ideal Gas Law & Kinetic Theory",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "hasDiagram": false,
+    "statementLatex": "An ideal gas is held in a container. Thermal energy is transferred to it by a heater. The heater works at a voltage of $220\\ \\text{V}$ and the current in the heater is $2.0\\ \\text{A}$. The gas is heated for $30\\ \\text{s}$ at a constant volume.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Calculate the thermal energy transferred to the gas."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Explain, in terms of the motion of particles, how the increase in pressure arises."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Electrical energy transferred by the heater",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$E = VIt = 220 \\times 2.0 \\times 30 = 13\\,200\\ \\text{J} = 1.3 \\times 10^4\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Kinetic theory explanation of pressure increase",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Heating increases the average kinetic energy (average speed) of the gas particles.\n- Consequently, particles collide with the container walls more frequently and with a greater change in momentum per collision, increasing the force per unit area (pressure).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $1.3 \\times 10^4\\ \\text{J}$ ($13\\,200\\ \\text{J}$); (b) higher particle speed causes more frequent and harder collisions with container walls",
+    "msNotes": "In (b), do not award MP2 if collisions explicitly refer to inter-particle collisions only; collisions with the container walls (or rate of change of momentum) are required."
+  },
+  {
+    "id": "phys-sl-2026-May-P2-TZ2-Q3",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 3,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (SL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 16,
+    "subtopic": "C.3",
+    "archetype": "Reflection, Refraction & Snell's Law",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ2_Q3_p5_fig1.png",
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ2_Q3_p6_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "As a result of the variation of temperature and pressure with depth, the speed of sound $v$ in the sea varies so that it reaches a minimum value at a certain depth. This variation can be modelled by layers of constant decreasing speeds of sound up to that depth ($v > 1480\\ \\text{m s}^{-1}$, $v = 1480\\ \\text{m s}^{-1}$, $v = 1450\\ \\text{m s}^{-1}$). Layers above or below that layer have increasing $v$, as shown in the first diagram.\n\nA source at $\\text{X}$, in the layer of minimum speed ($v = 1450\\ \\text{m s}^{-1}$), emits a sound that is incident on a point in the boundary to an adjacent layer ($v = 1480\\ \\text{m s}^{-1}$) at $45.0^{\\circ}$, as shown in the second diagram. The sound is refracted at the incident point.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate the angle of refraction."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Determine the critical angle for the sound emitted from $\\text{X}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Describe the path of the sound emitted at $\\text{X}$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Angle of refraction using Snell's law",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$\\frac{\\sin 45.0^{\\circ}}{\\sin r} = \\frac{1450}{1480} \\implies \\sin r = \\frac{1480}{1450}\\sin 45.0^{\\circ} = 0.7217 \\implies r = 46.2^{\\circ}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Critical angle at the $1450/1480\\ \\text{m s}^{-1}$ boundary",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\sin\\theta_{\\text{c}} = \\frac{1450}{1480} \\implies \\theta_{\\text{c}} = 78.4^{\\circ}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Path of the sound wave through the layers",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Any **three** of:\n- The sound refracts away from the normal on entering the faster layer.\n- As it passes into successive faster layers, it continues bending away from the normal (curving back towards the minimum-speed layer).\n- Eventually it exceeds the critical angle and undergoes total internal reflection (depending on the number of layers and speed increase).\n- Consequently, the sound is trapped and propagates along the minimum-speed channel / within the layers.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $46.2^{\\circ}$; (b) $78.4^{\\circ}$; (c) refracts away from the normal, curves until undergoing total internal reflection, and propagates along the layer",
+    "msNotes": "In (a), do not penalize intermediate rounding. In (c), scoring any of MP2–MP5 also awards MP1."
+  },
+  {
+    "id": "phys-sl-2026-May-P2-TZ2-Q4",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 4,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (SL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 17,
+    "subtopic": "D.2",
+    "archetype": "Charge, Coulomb's Law & Electric Fields",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ2_Q4_p7_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "Two electric point charges, $\\text{R}$ and $\\text{S}$, are $5.0\\ \\text{cm}$ apart.\n\nThe graph shows the variation of the resultant electric field strength (vertical axis, in $10^5\\ \\text{N C}^{-1}$) due to these two charges along the line joining them, for the interval $1.0\\ \\text{cm} \\le x \\le 4.0\\ \\text{cm}$, where $x$ is the horizontal position with origin at charge $\\text{R}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "State the definition of electric field strength at a point."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Identify the sign of each charge."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Show that the ratio of the magnitudes of the charges is about $2$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Definition of electric field strength",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Electric field strength at a point is the **force per unit charge** acting on a **small positive test charge** placed at that point ($E = \\dfrac{F}{q}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Signs of charges R and S",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since the resultant electric field drops to zero at $x = 2.0\\ \\text{cm}$ between them, the two charges have the **same sign** (both are positive OR both are negative).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Ratio of magnitudes $Q_{\\text{S}} / Q_{\\text{R}}$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1 (At the null point $x = 2.0\\ \\text{cm}$):**\n- At $x = 2.0\\ \\text{cm}$, $E = 0$, so the field magnitudes from $\\text{R}$ (distance $0.02\\ \\text{m}$) and $\\text{S}$ (distance $0.03\\ \\text{m}$) are equal:\n\n$$\\frac{kQ_{\\text{R}}}{0.02^2} = \\frac{kQ_{\\text{S}}}{0.03^2} \\implies \\frac{Q_{\\text{S}}}{Q_{\\text{R}}} = \\frac{0.03^2}{0.02^2} = 2.25 \\approx 2$$\n\n**Alternative 2 (Endpoint approximations):**\n- Near $\\text{R}$ ($1.0\\ \\text{cm}$ from $\\text{R}$), $|E| \\approx 4.5 \\times 10^5\\ \\text{N C}^{-1}$; near $\\text{S}$ ($1.0\\ \\text{cm}$ from $\\text{S}$), $|E| \\approx 11 \\times 10^5\\ \\text{N C}^{-1}$, giving $\\dfrac{Q_{\\text{S}}}{Q_{\\text{R}}} \\approx \\dfrac{11}{4.5} = 2.4$ (or solving simultaneous equations at $x = 1.0\\ \\text{cm}$ and $x = 4.0\\ \\text{cm}$ gives $\\dfrac{Q_{\\text{S}}}{Q_{\\text{R}}} = 2.25$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Force per unit charge on a small positive test charge; (b) both positive or both negative (same sign); (c) $Q_{\\text{S}}/Q_{\\text{R}} = 2.25 \\approx 2$",
+    "msNotes": "In (c), award 1 mark if it is not clear which charge is larger."
+  },
+  {
+    "id": "phys-sl-2026-May-P2-TZ2-Q5",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 10,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (SL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 17,
+    "subtopic": "D.3",
+    "secondarySubtopics": [
+      "E.1"
+    ],
+    "archetype": "Charged Particles in Electric & Magnetic Fields",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ2_Q5_p10_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "A proton of velocity $v$ enters a region of magnetic field $B = 0.14\\ \\text{T}$ perpendicular to $v$ and directed into the page so that the proton follows a curved path of radius $R$, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Determine in terms of $v$, the radius $R$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "When a sample of ionized hydrogen gas is accelerated and enters a region of magnetic field, it shows multiple radii of curvature.\n\nExplain how this accounts for the existence of isotopes."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Isotopes produce slightly different wavelengths in their emission spectra.\n\nThe same electron transitions in hydrogen-1 and hydrogen-2 have wavelengths of $656.478\\ \\text{nm}$ and $656.296\\ \\text{nm}$ respectively.\n\nDetermine the difference in energy of these photons."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Radius of curvature in terms of $v$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Equating magnetic force to centripetal force: $qvB = \\dfrac{mv^2}{R} \\implies R = \\dfrac{mv}{qB}$.\n\nSubstituting $m = 1.673 \\times 10^{-27}\\ \\text{kg}$, $q = 1.60 \\times 10^{-19}\\ \\text{C}$, and $B = 0.14\\ \\text{T}$:\n\n$$R = \\frac{1.673 \\times 10^{-27}}{1.60 \\times 10^{-19} \\times 0.14} v = 7.5 \\times 10^{-8}\\,v$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Isotopes from multiple radii",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since $R = \\dfrac{mv}{qB}$, different radii of curvature for ions of the same charge imply different nuclear masses (different numbers of neutrons in the nucleus), which are isotopes.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Photon energy difference between isotopes",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $\\Delta E = hc\\left(\\dfrac{1}{\\lambda_2} - \\dfrac{1}{\\lambda_1}\\right)$:\n\n$$\\Delta E = (6.63 \\times 10^{-34})(3.00 \\times 10^8)\\left(\\frac{1}{656.296 \\times 10^{-9}} - \\frac{1}{656.478 \\times 10^{-9}}\\right) = 8.4 \\times 10^{-23}\\ \\text{J}\\ \\text{(or } 5 \\times 10^{-4}\\ \\text{eV)}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $R = 7.5 \\times 10^{-8}\\,v$; (b) different radii imply ions of different mass (different neutron numbers); (c) $8.4 \\times 10^{-23}\\ \\text{J}$ ($5 \\times 10^{-4}\\ \\text{eV}$)",
+    "msNotes": "In (c), allow values in the range 7 x 10^-23 to 10 x 10^-23 J."
+  },
+  {
+    "id": "phys-sl-2026-May-P2-TZ2-Q6",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 6,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (SL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 18,
+    "subtopic": "E.3",
+    "archetype": "Binding Energy & Mass Defect",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ2_Q6_p12_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "The radioactive decay of rubidium ${}^{87}_{37}\\text{Rb}$ into strontium ${}^{87}_{38}\\text{Sr}$ is used to date rocks. The rocks do not contain strontium when they are formed.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Identify the type of decay."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "A sample of a rock is analysed. It is found to contain $2.232\\ \\text{mg}$ of rubidium-87 and $0.028\\ \\text{mg}$ of strontium-87.\n\nExplain why the initial mass of rubidium-87 is $2.260\\ \\text{mg}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Identify the value needed to determine the age of the rock."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "The graph shows the variation of the binding energy per nucleon (vertical axis) with the nucleon number $A$ (horizontal axis) for the elements in the periodic table.\n\nDraw an $\\text{X}$ to represent the binding energy per nucleon of rubidium-87."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "The nuclear mass of ${}^{87}_{37}\\text{Rb}$ is $86.89\\ \\text{u}$.\n\nCalculate, in $\\text{MeV}$, the binding energy per nucleon of $\\text{Rb-87}$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Type of radioactive decay",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The proton number increases from $37$ to $38$ at constant nucleon number $87$, so it is **beta-minus ($\\beta^-$) decay**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Initial mass of rubidium-87",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The rock contained no strontium initially, and all the decayed ${}^{87}_{37}\\text{Rb}$ became ${}^{87}_{38}\\text{Sr}$ with the same nucleon number ($87$), so the initial mass of rubidium-87 equals the sum of the present rubidium and strontium masses ($2.232 + 0.028 = 2.260\\ \\text{mg}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Constant needed to date the rock",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The **half-life** (or **decay constant**) of rubidium-87.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Marking Rb-87 on the binding energy curve",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw an $\\text{X}$ on the curve at nucleon number $A = 87$ (just below halfway between $80$ and $100$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Binding energy per nucleon of Rb-87",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1 (Mass defect in u):**\n- ${}^{87}_{37}\\text{Rb}$ has $37$ protons and $50$ neutrons: $\\Delta m = 37(1.007276) + 50(1.008665) - 86.89 = 0.812462\\ \\text{u}$.\n- Binding energy per nucleon $= \\dfrac{0.812462 \\times 931.5}{87} = 8.7\\ \\text{MeV}$ per nucleon.\n\n**Alternative 2 (Using nucleon rest energies in MeV):**\n- $\\text{BE} = 37(938) + 50(940) - 86.89(931.5) = 767.965\\ \\text{MeV} \\implies \\dfrac{767.965}{87} = 8.8\\ \\text{MeV}$ per nucleon.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\beta^-$ (beta minus); (b)(i) decayed Rb became Sr with unchanged nucleon number, so initial mass is their sum; (b)(ii) half-life (or decay constant) of Rb-87; (c)(i) $\\text{X}$ on curve at $A = 87$; (c)(ii) $8.7\\ \\text{MeV}$ (or $8.8\\ \\text{MeV}$)",
+    "msNotes": "In (b)(i), calculation without an explanation is not enough. In (b)(ii), award 0 for 'half-life of the rock'. In (c)(ii), accept including electron masses (still 8.7 MeV in ALT 1 and 8.8 MeV in ALT 2) and allow ECF from MP1."
+  },
+  {
+    "id": "phys-sl-2026-May-P2-TZ2-Q7",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 7,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ2 (SL) · Q7",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 20,
+    "topic": 14,
+    "subtopic": "A.2",
+    "secondarySubtopics": [
+      "A.1",
+      "B.1",
+      "B.3",
+      "D.1",
+      "C.2"
+    ],
+    "archetype": "Newton's Laws & Free-Body Diagrams",
+    "difficulty": "Hard",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ2_Q7_p13_fig1.png",
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ2_Q7_p15_fig1.png",
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ2_Q7_p17_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "Scientists are planning a skydive jump from a height of $39\\ \\text{km}$ above the surface of the Earth. To reach that altitude, a skydiver is to be lifted in a capsule attached to a helium-filled balloon, as shown in the first diagram.\n\nThe fabric of the balloon has a surface area of $41\\,000\\ \\text{m}^2$ and a thickness of $0.021\\ \\text{mm}$. It is made of a plastic of density $1600\\ \\text{kg m}^{-3}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that the mass of the balloon is about $1400\\ \\text{kg}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The balloon is held stationary and helium gas is pumped into it at a nearly atmospheric pressure of $P = 102\\ \\text{kPa}$. The balloon is inflated up to a volume of $3700\\ \\text{m}^3$. The ambient temperature is $15\\ {}^{\\circ}\\text{C}$. The molar mass of helium is $4.0\\ \\text{g mol}^{-1}$.\n\nShow that the mass of helium added is about $600\\ \\text{kg}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The balloon is released, lifting the capsule and skydiver into the air. The balloon accelerates upwards at $2.2\\ \\text{m s}^{-2}$. The density of air at $15\\ {}^{\\circ}\\text{C}$ is $1.2\\ \\text{kg m}^{-3}$.\n\nDetermine the combined mass of the capsule and the skydiver. The volume of the capsule is negligible compared to the volume of the balloon."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "The balloon stops rising at a height of $39\\ \\text{km}$ (second diagram), where the external pressure and temperature are $0.35\\ \\text{kPa}$ and $-30\\ {}^{\\circ}\\text{C}$ respectively. A heater operates at $0.12\\ \\text{kW}$ to maintain the interior of the capsule at a constant temperature of $15\\ {}^{\\circ}\\text{C}$.\n\nSuggest why the conduction losses from the capsule to the surroundings can be considered negligible at $39\\ \\text{km}$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "The capsule has a surface area of $14\\ \\text{m}^2$. Estimate the emissivity of the capsule. Do not consider any thermal radiation input to the capsule."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 2,
+        "promptLatex": "The skydiver jumps from the capsule when it reaches a height of $39\\ \\text{km}$.\n\nThe radius of the Earth is $6400\\ \\text{km}$. Show that $g$ is about $9.7\\ \\text{m s}^{-2}$ at a height of $39\\ \\text{km}$."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 2,
+        "promptLatex": "The air resistance can be considered negligible from a height of $35\\ \\text{km}$ and over. Estimate the speed of the skydiver at $35\\ \\text{km}$."
+      },
+      {
+        "label": "(f)(i)",
+        "marks": 2,
+        "promptLatex": "The third diagram shows the variation with time (horizontal axis, in $\\text{s}$) of the acceleration (vertical axis, in $\\text{m s}^{-2}$) of the skydiver, from the start of the dive to the opening of the parachute $260\\ \\text{s}$ later, for a real jump performed in 2012.\n\nThe graph shows two areas, one above and one below the time axis.\n\nIdentify what the areas represent."
+      },
+      {
+        "label": "(f)(ii)",
+        "marks": 1,
+        "promptLatex": "Explain how the areas compare."
+      },
+      {
+        "label": "(g)",
+        "marks": 2,
+        "promptLatex": "The skydiver opens their parachute $260$ seconds after jumping. Describe the subsequent motion of the skydiver."
+      },
+      {
+        "label": "(h)",
+        "marks": 2,
+        "promptLatex": "The real jump was tracked using thermal-imaging cameras which operate using infrared radiation.\n\nIdentify a possible frequency for this radiation."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Mass of the plastic balloon",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$m = \\rho V = 1600 \\times 41\\,000 \\times (0.021 \\times 10^{-3}) = 1378\\ \\text{kg} \\approx 1380\\ \\text{kg} \\approx 1400\\ \\text{kg}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Mass of helium using the ideal gas law",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Moles of helium ($T = 15 + 273 = 288\\ \\text{K}$): $n = \\dfrac{PV}{RT} = \\dfrac{102\\,000 \\times 3700}{8.31 \\times 288} = 158\\,000\\ \\text{mol}$.\n- Mass of helium: $m_{\\text{He}} = nM = 158\\,000 \\times 0.0040 = 631\\ \\text{kg} \\approx 600\\ \\text{kg}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Combined mass of capsule and skydiver",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Buoyant force on the balloon: $F_{\\text{b}} = \\rho_{\\text{air}} V g = 1.2 \\times 3700 \\times 9.81 = 43\\,556\\ \\text{N}$.\n- Applying Newton's second law $F_{\\text{b}} - mg = ma$ with $a = 2.2\\ \\text{m s}^{-2}$:\n\n$$m = \\frac{F_{\\text{b}}}{g + a} = \\frac{1.2 \\times 3700 \\times 9.81}{9.81 + 2.2} = 3626\\ \\text{kg}$$\n\n- Subtracting balloon and helium masses ($1400 + 600 = 2000\\ \\text{kg}$): $m_{\\text{c}} = 3626 - 2000 \\approx 1600\\ \\text{kg}$ (or $1626\\ \\text{kg}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Negligible conduction at $39\\ \\text{km}$ altitude",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At the very low external pressure ($0.35\\ \\text{kPa}$), the air density is extremely low so there are very few air molecules in contact with the capsule to transfer thermal energy by conduction.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Estimating the capsule emissivity",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "At thermal equilibrium, heater power equals radiated power $P = e\\sigma A T^4$ (using external temperature $T = -30 + 273 = 243\\ \\text{K}$ as in the markscheme):\n\n$$e = \\frac{120}{5.67 \\times 10^{-8} \\times 14 \\times 243^4} = 0.043$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Gravitational field strength at $39\\ \\text{km}$ altitude",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since $g \\propto \\dfrac{1}{r^2}$, taking the ratio from the Earth's surface ($R_{\\text{E}} = 6400\\ \\text{km}$) to $r = R_{\\text{E}} + h = 6439\\ \\text{km}$:\n\n$$\\frac{g}{g_0} = \\frac{6400^2}{6439^2} = 0.988$$\n\n$$g = 0.988\\,g_0 = 0.988 \\times 9.8 = 9.68\\ \\text{m s}^{-2} \\approx 9.7\\ \\text{m s}^{-2}$$\n\n(Equivalently, using $g = \\dfrac{GM}{r^2}$ with the mass of the Earth gives the same result.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Speed of the skydiver at $35\\ \\text{km}$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Falling from rest over $h = 39\\ \\text{km} - 35\\ \\text{km} = 4000\\ \\text{m}$ with negligible air resistance ($g = 9.7\\ \\text{m s}^{-2}$):\n\n$$v^2 = 2gh$$\n\n$$v = \\sqrt{2 \\times 9.7 \\times 4000} = 279\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(i)",
+        "title": "Meaning of the areas under the $a\\text{–}t$ graph",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The positive area (above the time axis) represents the **increase in speed/velocity** from when the skydiver jumps from rest until maximum speed.\n- The negative area (below the time axis) represents the **decrease in speed/velocity** until terminal velocity is reached.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(ii)",
+        "title": "Comparing the two areas",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The **positive area (above the time axis) is larger** than the negative area, as the difference between the two areas represents the terminal speed at $t = 260\\ \\text{s}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)",
+        "title": "Motion after opening the parachute",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Opening the parachute increases air resistance, **decelerating / slowing down** the skydiver.\n- The skydiver **keeps falling** and reaches a **lower terminal (constant) speed/velocity**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(h)",
+        "title": "Possible frequency for infrared radiation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- From the data booklet, infrared radiation has wavelength $\\lambda$ in the range $10^{-6}\\text{–}10^{-4}\\ \\text{m}$ (e.g. $\\lambda = 10^{-5}\\ \\text{m}$).\n- Converting to frequency using $f = \\dfrac{c}{\\lambda}$ gives $f$ in the range $10^{12}\\text{–}3 \\times 10^{14}\\ \\text{Hz}$ (for example, $f = 3.0 \\times 10^{13}\\ \\text{Hz}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $1378\\ \\text{kg}$ ($1380\\ \\text{kg}$); (b) $631\\ \\text{kg}$; (c) $1600\\ \\text{kg}$; (d)(i) low pressure means very few air molecules for conduction; (d)(ii) $0.043$; (e)(i) $0.988g$ ($9.68\\ \\text{m s}^{-2}$); (e)(ii) $279\\ \\text{m s}^{-1}$; (f)(i) positive area: increase in speed/velocity until max speed, negative area: decrease until terminal velocity; (f)(ii) positive area is larger (difference equals terminal speed); (g) decelerates then keeps falling at a lower terminal speed; (h) e.g. $3.0 \\times 10^{13}\\ \\text{Hz}$ (in range $10^{12}\\text{–}3 \\times 10^{14}\\ \\text{Hz}$)",
+    "msNotes": "In (b), accept $PV = NkT$ and allow ECF from MP1. In (c), combined mass is $1626\\ \\text{kg}$ using show-that values; allow ECF for MP3. In (d)(ii), award MP2 if $T = 288\\ \\text{K}$ is used (giving $0.022$). In (e)(i), allow Earth-mass methods; MP2 scores MP1. In (e)(ii), do not award MP2 if $g = 10$ or $9.8$ is used; $280\\ \\text{m s}^{-1}$ scores $1$ max unless from rounding with correct procedure. In (f)(i), award $1$ mark for \"change in speed/velocity\" without specific detail. In (h), allow ECF for MP2, Wien's law estimates (e.g. $298\\ \\text{K}$), and CNA in the accepted range."
+  }
+]

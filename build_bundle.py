@@ -225,6 +225,10 @@ def sub_sort_key(code):
     m = re.search(r"(\d+)\.(\d+)", str(code))
     if m:
         return (int(m.group(1)), int(m.group(2)), str(code))
+    # Lettered themes from newer syllabi (e.g. Physics 2025 "A.1"–"E.5") sort after numbered topics and options
+    m = re.fullmatch(r"([A-Z])\.(\d+)", str(code))
+    if m:
+        return (100 + ord(m.group(1)) - ord("A"), int(m.group(2)), str(code))
     return (99, 99, str(code))
 
 

@@ -1,0 +1,809 @@
+[
+  {
+    "id": "phys-hl-2023-May-P2-TZ1-Q3",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 3,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 May 2023.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics HL Paper 2 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ1 (HL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 15,
+    "topic": 4,
+    "subtopic": "4.4",
+    "secondarySubtopics": [
+      "4.2",
+      "9.3",
+      "9.4"
+    ],
+    "archetype": "Diffraction & Two-Source Interference",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ1_Q3_p9_fig1.png",
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ1_Q3_p10_fig1.png",
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ1_Q3_p11_fig1.png",
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ1_Q3_p12_fig1.png"
+    ],
+    "statementLatex": "A transverse water wave travels to the right. The graph shows the shape of the surface of the water at time $t = 0$ (displacement $y$/m against position $x$/m). P and Q show two corks floating on the surface.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "State what is meant by a transverse wave."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "The frequency of the wave is $0.50\\ \\text{Hz}$. Calculate the speed of the wave."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Plot on the diagram the position of P at time $t = 0.50\\ \\text{s}$."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 1,
+        "promptLatex": "Show that the phase difference between the oscillations of the two corks is $\\pi$ radians."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Monochromatic light is incident on two very narrow slits. The light that passes through the slits is observed on a screen. M is directly opposite the midpoint of the slits. $x$ represents the displacement from M in the direction shown in the diagram.\n\nA student argues that what will be observed on the screen will be a total of two bright spots opposite the slits. Explain why the student's argument is incorrect."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The graph shows the actual variation with displacement $x$ from M of the intensity of the light on the screen ($I/I_0$ against $x$/cm). $I_0$ is the intensity of light at the screen from one slit only.\n\nExplain why the intensity of light at $x = 0$ is $4I_0$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "The slits are separated by a distance of $0.18\\ \\text{mm}$ and the distance to the screen is $2.2\\ \\text{m}$. Determine, in m, the wavelength of light."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "The two slits are replaced by many slits of the same separation. State **one** feature of the intensity pattern that will remain the same and **one** that will change."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "Two sources are viewed through a single slit. The graph shows the diffraction pattern of one source (intensity against $\\theta$).\n\nSketch, on the axes, the diffraction pattern of the second source when the images of the two sources are just resolved according to the Rayleigh criterion."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "Centaurus A is a galaxy a distance of $1.1 \\times 10^{23}\\ \\text{m}$ away. A radio telescope of diameter $300\\ \\text{m}$ operating at a wavelength of $3.2\\ \\text{cm}$ is used to observe the galaxy. Determine the minimum size of the radio emitting region of the galaxy that can be resolved by this telescope."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Definition of a transverse wave",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "A transverse wave is one in which the displacement (oscillation) of the particles of the medium is **perpendicular** to the direction of energy transfer (the direction of wave travel).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Read the wavelength and use the wave equation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From the graph one full wavelength spans $16\\ \\text{m}$ (e.g. from $x = 0$ to $x = 16\\ \\text{m}$), so $\\lambda = 16\\ \\text{m}$.\n\n$$v = f\\lambda = 0.50 \\times 16 = 8.0\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Position of P a quarter period later",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The period is $T = \\dfrac{1}{f} = 2.0\\ \\text{s}$, so $t = 0.50\\ \\text{s}$ is $\\dfrac{T}{4}$.\n\nThe wave moves to the right, so P (at $x = 8\\ \\text{m}$, $y = 0$) is about to take the displacement of the crest behind it: P is moving upwards. After a quarter period it is at the crest.\n\nP is plotted at $(8\\ \\text{m},\\ 1.2\\ \\text{m})$: same $x$, displacement equal to the amplitude. A cork does not travel along with the wave.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Phase difference between P and Q",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "P and Q are $16 - 8 = 8\\ \\text{m} = \\dfrac{\\lambda}{2}$ apart.\n\n$$\\Delta\\phi = \\frac{2\\pi}{\\lambda} \\times \\frac{\\lambda}{2} = \\pi\\ \\text{rad}$$\n\nALTERNATIVE: one wavelength (or one period) corresponds to a phase difference of $2\\pi$, and the corks are half a wavelength apart, so the phase difference is $\\pi$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Why there are not just two bright spots",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of:\n\n- light behaves as a wave (not as particles travelling in straight lines) in this situation;\n- light passing through each very narrow slit diffracts (spreads out);\n- the light from the two slits overlaps and interferes, producing a pattern of many bright and dark fringes rather than two spots.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Amplitude doubles, intensity quadruples",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- At $x = 0$ the path difference from the two slits is zero, so the waves arrive in phase and interfere constructively: the amplitude at $x = 0$ is doubled ($2A$).\n- Intensity is proportional to amplitude squared, $I \\propto A^{2}$, so the intensity is $2^{2} = 4$ times that from one slit: $I = 4I_0$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Fringe spacing from the graph",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Use $s = \\dfrac{\\lambda D}{d} \\Rightarrow \\lambda = \\dfrac{sd}{D}$ (or $s = \\dfrac{n\\lambda D}{d} \\Rightarrow \\lambda = \\dfrac{sd}{nD}$ for $n$ fringe spacings).\n\nFrom the graph, the 7 maxima from about $x = -1.70\\ \\text{cm}$ to $x = +1.70\\ \\text{cm}$ give 6 spacings, so $s \\approx \\dfrac{3.40}{6} = 0.567\\ \\text{cm}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Calculate the wavelength",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$\\lambda = \\frac{0.567 \\times 10^{-2} \\times 0.18 \\times 10^{-3}}{2.2} = 4.6 \\times 10^{-7}\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Many slits: what stays and what changes",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Stays the same:** the positions of the principal maxima / the separation between the maxima (it depends only on $\\lambda$, $d$ and $D$).\n- **Changes:** the intensity (brightness) of the maxima increases and the maxima become narrower (sharper).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Rayleigh criterion sketch",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw a second curve of the same shape whose central maximum coincides with the **first minimum** of the given pattern, so that the first minimum of the new curve coincides with the central maximum of the given one. (A curve drawn to the left of the original with these same features is also accepted.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Minimum resolvable angle",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "For a circular aperture of diameter $b$: $\\theta = 1.22\\dfrac{\\lambda}{b}$, and for a source of size $d$ at distance $D$, $\\theta \\approx \\dfrac{d}{D}$, so $d = \\dfrac{1.22\\lambda D}{b}$.\n\n$$\\theta = 1.22 \\times \\frac{3.2 \\times 10^{-2}}{300} = 1.3 \\times 10^{-4}\\ \\text{rad}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Size of the emitting region",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$d = 1.22 \\times \\frac{3.2 \\times 10^{-2} \\times 1.1 \\times 10^{23}}{300} \\approx 1.4 \\times 10^{19}\\ \\text{m}$$\n\n(Equivalently $d = (1.1 \\times 10^{23})(1.3 \\times 10^{-4}) = 1.4 \\times 10^{19}\\ \\text{m}$.)",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) particle oscillations perpendicular to the direction of energy transfer; (a)(ii) $8.0\\ \\text{m s}^{-1}$; (a)(iii) P at $(8\\ \\text{m}, 1.2\\ \\text{m})$; (a)(iv) $\\Delta\\phi = \\frac{2\\pi}{\\lambda}\\cdot\\frac{\\lambda}{2} = \\pi$; (b) diffraction and interference give many fringes; (c)(i) amplitude doubles and $I \\propto A^2$; (c)(ii) $4.6 \\times 10^{-7}\\ \\text{m}$; (c)(iii) maxima positions unchanged, maxima brighter and narrower; (d)(i) maximum of second pattern on first minimum of the first; (d)(ii) $1.4 \\times 10^{19}\\ \\text{m}$",
+    "msNotes": "(a)(i): medium, material, water, molecules or atoms are accepted for particles. (c)(iii): other phrasing for maxima (fringes, spots) is allowed. (d)(i): a second curve drawn to the left of the original with the same features is accepted."
+  },
+  {
+    "id": "phys-hl-2023-May-P2-TZ1-Q5",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 May 2023.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics HL Paper 2 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ1 (HL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 15,
+    "topic": 7,
+    "subtopic": "7.2",
+    "secondarySubtopics": [
+      "7.3",
+      "7.1",
+      "8.1"
+    ],
+    "archetype": "Binding Energy, Mass Defect, Fission & Fusion",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ1_Q5_p18_fig1.png"
+    ],
+    "statementLatex": "This question is about the forces acting on electrons and quarks, the fusion of deuterium and tritium, and the beta-minus decay of tritium.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Identify with ticks in the table the forces that can act on electrons and the forces that can act on quarks.\n\n|  | Weak nuclear | Strong nuclear |\n|---|---|---|\n| Electrons |  |  |\n| Quarks |  |  |"
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "The following data is available for atomic masses for the fusion reaction\n\n$${}^{2}_{1}\\text{H} + {}^{3}_{1}\\text{H} \\rightarrow {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n}$$\n\n| Nuclide | Atomic mass |\n|---|---|\n| ${}^{2}_{1}\\text{H}$ | $2.0141\\ \\text{u}$ |\n| ${}^{3}_{1}\\text{H}$ | $3.0160\\ \\text{u}$ |\n| ${}^{4}_{2}\\text{He}$ | $4.0026\\ \\text{u}$ |\n\nShow that the energy released is about $18\\ \\text{MeV}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Estimate the specific energy of hydrogen by finding the energy produced when $0.4\\ \\text{kg}$ of ${}^{2}_{1}\\text{H}$ and $0.6\\ \\text{kg}$ of ${}^{3}_{1}\\text{H}$ undergo fusion."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "It is hoped that nuclear fusion can be used for commercial production of energy.\n\nOutline **two** difficulties of energy production by nuclear fusion."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Outline **one** advantage of energy production by nuclear fusion compared to nuclear fission."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "Tritium (${}^{3}_{1}\\text{H}$) is unstable and decays into an isotope of helium (He) by beta minus decay with a half-life of $12.3$ years.\n\nState the nucleon number of the He isotope that ${}^{3}_{1}\\text{H}$ decays into."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 3,
+        "promptLatex": "The diagram is an incomplete Feynman diagram describing the beta minus decay of ${}^{3}_{1}\\text{H}$ into He. It shows three incoming lines labelled p, n and n; the p and the first n continue as outgoing p and n, while the line of the second n stops part-way. Complete the diagram and label all the missing particles."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 2,
+        "promptLatex": "Estimate the fraction of tritium remaining after one year."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Which interactions act on leptons and quarks",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "|  | Weak nuclear | Strong nuclear |\n|---|---|---|\n| Electrons | tick |  |\n| Quarks | tick | tick |\n\n- **Weak nuclear:** both rows ticked: the weak interaction acts on all leptons and quarks.\n- **Strong nuclear:** quarks only: electrons are leptons and carry no colour charge.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Mass defect",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using the neutron mass $1.008665\\ \\text{u}$ from the data booklet:\n\n$$\\Delta m = 2.0141 + 3.0160 - (4.0026 + 1.008665) = 0.0188\\ \\text{u}$$\n\nOR in MeV: $1876.13415 + 2809.404 - (3728.4219 + 939.5714475)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Convert to energy",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$E = 0.0188 \\times 931.5 \\approx 17.5\\ \\text{MeV} \\approx 18\\ \\text{MeV}$$\n\n(The MeV route gives $17.512\\ \\text{MeV}$.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Number of reactions",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$0.40\\ \\text{kg}$ of deuterium is $\\dfrac{400}{2} \\times 6.02 \\times 10^{23} = 1.2 \\times 10^{26}$ nuclei, and $0.60\\ \\text{kg}$ of tritium is the same number of nuclei, so there are $1.2 \\times 10^{26}$ fusion reactions.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Specific energy",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$\\text{specific energy} = \\frac{1.2 \\times 10^{26} \\times 17.51 \\times 10^{6} \\times 1.6 \\times 10^{-19}}{0.4 + 0.6} \\approx 3.4 \\times 10^{14}\\ \\text{J kg}^{-1}$$\n\nALTERNATIVE: energy per reaction $= 17.51 \\times 10^{6} \\times 1.6 \\times 10^{-19} = 2.8 \\times 10^{-12}\\ \\text{J}$ AND mass of reactants per reaction $= (2.0141 + 3.0160) \\times 1.66 \\times 10^{-27} = 8.35 \\times 10^{-27}\\ \\text{kg}$; then $\\dfrac{2.8 \\times 10^{-12}}{8.35 \\times 10^{-27}} = 3.4 \\times 10^{14}\\ \\text{J kg}^{-1}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Difficulties of fusion power",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of:\n\n- it requires very high temperature/pressure;\n- the nuclei must overcome the Coulomb (electrostatic) repulsion;\n- the hot plasma is difficult to contain/control;\n- it is difficult to produce excess energy: often the energy input is greater than the output;\n- it is difficult to capture the energy from the fusion reactions;\n- it is difficult to maintain a constant reaction rate.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Advantage over fission",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any one of: plentiful fuel supplies; larger specific energy (more energy per unit mass); larger energy density (more energy per unit volume); little or no major radioactive waste products.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Conservation of nucleon number",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "In beta-minus decay a neutron becomes a proton, so the nucleon number is unchanged: $3$ (the product is ${}^{3}_{2}\\text{He}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Completing the Feynman diagram",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- The incomplete n line turns into a **proton** (labelled p), continuing to the right.\n- A **$W^{-}$** boson is emitted from that vertex (solid, dashed or wavy line).\n- The $W^{-}$ decays into an **electron** ($e^{-}$ or $\\beta^{-}$) with its arrow pointing away from the vertex and an **antineutrino** ($\\bar{\\nu}_e$) with its arrow pointing back towards the vertex (backwards in time).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Decay constant",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\lambda = \\frac{\\ln 2}{12.3} = 0.056\\ \\text{y}^{-1}$$\n\nOR directly use $\\left(0.5\\right)^{1/12.3}$ or $e^{-1 \\times \\frac{\\ln 2}{12.3}}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Fraction remaining",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$\\frac{N}{N_0} = e^{-\\lambda t} = e^{-0.056 \\times 1} \\approx 0.945$$\n\nSo about $94.5\\%$ of the tritium remains.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) weak: electrons and quarks; strong: quarks only; (b)(i) $\\Delta m = 0.0188\\ \\text{u}$, $E \\approx 17.5\\ \\text{MeV}$; (b)(ii) $3.4 \\times 10^{14}\\ \\text{J kg}^{-1}$; (c)(i) e.g. very high temperature needed, plasma hard to contain; (c)(ii) e.g. plentiful fuel or little radioactive waste; (d)(i) $3$; (d)(ii) n to p with $W^{-}$ emitted, $W^{-}$ to $e^{-}$ and $\\bar{\\nu}_e$; (d)(iii) $0.945$",
+    "msNotes": "(b)(i): clear substitutions or an answer to at least 3 s.f. are needed for MP2. (b)(ii): about $2.1 \\times 10^{27}\\ \\text{MeV kg}^{-1}$ is allowed for MP2, with ECF from MP1. (d)(i): do not accept ${}^{3}_{2}\\text{He}$ by itself; (d)(ii): the antineutrino symbol must have its bar."
+  },
+  {
+    "id": "phys-hl-2023-May-P2-TZ1-Q6",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 May 2023.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Physics HL Paper 2 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ1 (HL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 10,
+    "subtopic": "10.1",
+    "secondarySubtopics": [
+      "9.1",
+      "6.2"
+    ],
+    "archetype": "Field Lines, Potential & Equipotentials",
+    "difficulty": "Hard",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ1_Q6_p19_fig1.png",
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ1_Q6_p20_fig1.png"
+    ],
+    "statementLatex": "The centres of two identical fixed conducting spheres each of charge $+Q$ are separated by a distance $D$. C is the midpoint of the line joining the centres of the spheres.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 3,
+        "promptLatex": "Sketch, on the axes in the diagram, how the electric potential $V$ due to the two charges varies with the distance $r$ from the centre of the left charge. No numbers are required. Your graph should extend from $r = 0$ to $r = D$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the work done to bring a small charge $q$ from infinity to point C. Data given:\n\n- $Q = 2.0 \\times 10^{-3}\\ \\text{C}$\n- $q = 4.0 \\times 10^{-9}\\ \\text{C}$\n- $D = 1.2\\ \\text{m}$"
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "The small positive charge $q$ is placed a distance $x$ to the right of C, as shown in the diagram. The distance $x$ is very small compared to $D$.\n\nThe magnitude of the net force on $q$ is given by $\\dfrac{32kQq}{D^{3}}x$. Explain why the charge $q$ will execute simple harmonic oscillations about C."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The mass of the charge $q$ is $0.025\\ \\text{kg}$.\n\nCalculate the angular frequency of the oscillations using the data in (a)(ii) and the expression in (b)(i)."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The charges $Q$ are replaced by neutral masses $M$ and the charge $q$ by a neutral mass $m$. The mass $m$ is displaced away from C by a small distance $x$ and released. Discuss whether the motion of $m$ will be the same as that of $q$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Shape of the potential graph",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Inside each conducting sphere the potential is **constant and non-zero** (horizontal sections at each end).\n- Between the spheres the potential is the sum of two positive contributions, so it has a clear **non-zero positive minimum at C**.\n- The curve between the spheres is a **symmetric, upward-curving bowl** (concave up), rising towards each sphere.\n\nA bowl that curves downwards does not earn MP3.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Potential at C",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "C is $\\dfrac{D}{2} = 0.60\\ \\text{m}$ from each centre:\n\n$$V_C = 2 \\times \\frac{kQ}{D/2} = 2 \\times \\frac{8.99 \\times 10^{9} \\times 2.0 \\times 10^{-3}}{0.60} = 6.0 \\times 10^{7}\\ \\text{V}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Work done",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$W = qV_C = 6.0 \\times 10^{7} \\times 4.0 \\times 10^{-9} = 0.24\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Conditions for SHM",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The net (restoring) force, and so the acceleration, is directed towards C (the equilibrium position), opposite to the displacement;\n- and its magnitude is proportional to the displacement from C: $F = \\dfrac{32kQq}{D^{3}}x$, so $F \\propto x$ (and $a \\propto -x$), which is the defining condition for SHM.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Compare with the SHM equation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$ma = -\\dfrac{32kQq}{D^{3}}x$ and $a = -\\omega^{2}x$ give\n\n$$\\omega = \\sqrt{\\frac{32kQq}{mD^{3}}}$$\n\n(Equivalently $F = 1.33x$ or $a = 53.3x$.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Substitute",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$\\omega = \\sqrt{\\frac{32 \\times 8.99 \\times 10^{9} \\times 2.0 \\times 10^{-3} \\times 4.0 \\times 10^{-9}}{0.025 \\times 1.2^{3}}} = 7.3\\ \\text{s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Gravitational version",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Gravitational forces are attractive: when $m$ is displaced towards one mass $M$, the attraction of the nearer mass becomes larger, so the net force points away from C. It is no longer a restoring force; $m$ is pulled towards the larger masses.\n- So no, the motion is not the same: $m$ does not perform SHM about C (C is a point of unstable equilibrium).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) constant non-zero inside spheres, symmetric concave-up curve with positive minimum at C; (a)(ii) $0.24\\ \\text{J}$; (b)(i) force towards C and proportional to $x$; (b)(ii) $\\omega \\approx 7.3\\ \\text{s}^{-1}$; (c) no: gravity is attractive so the force is not restoring and the motion is not SHM",
+    "msNotes": "(a)(i): a bowl-shaped down curve is not allowed for MP3. (a)(ii): ECF from MP1. (b)(i): discussion based on the diagram (towards C) is allowed; $F \\propto x$ or $a \\propto x$ is accepted for MP2."
+  },
+  {
+    "id": "phys-hl-2023-May-P2-TZ1-Q7",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 May 2023.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Physics HL Paper 2 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ1 (HL) · Q7",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 12,
+    "topic": 11,
+    "subtopic": "11.1",
+    "secondarySubtopics": [
+      "11.3",
+      "5.4"
+    ],
+    "archetype": "Faraday's & Lenz's Laws",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ1_Q7_p23_fig1.png",
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ1_Q7_p25_fig1.png"
+    ],
+    "statementLatex": "A vertical rectangular loop of conducting wire of width $L$ is dropped in a region of horizontal magnetic field $B$ directed into the page. The diagram shows the loop as it leaves the region of the magnetic field, moving downwards.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Explain, by reference to Faraday's law of electromagnetic induction, why there is an electromotive force (emf) induced in the loop as it leaves the region of magnetic field."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Just before the loop is about to completely exit the region of magnetic field, the loop moves with constant terminal speed $v$.\n\nThe following data is available:\n\n| Quantity | Value |\n|---|---|\n| Mass of loop | $m = 4.0\\ \\text{g}$ |\n| Resistance of loop | $R = 25\\ \\text{m}\\Omega$ |\n| Width of loop | $L = 15\\ \\text{cm}$ |\n| Magnetic flux density | $B = 0.80\\ \\text{T}$ |\n\nDetermine, in $\\text{m s}^{-1}$, the terminal speed $v$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Three capacitors $C_1 = 3.0\\ \\mu\\text{F}$, $C_2 = 2.0\\ \\mu\\text{F}$ and $C_3 = 4.0\\ \\mu\\text{F}$ are connected to a cell of emf $12\\ \\text{V}$ and negligible internal resistance, as shown in the circuit diagram: $C_2$ and $C_3$ are in parallel, and this combination is in series with $C_1$. The capacitors are initially uncharged.\n\nCalculate the total capacitance of the circuit."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the total energy stored in the three capacitors."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 3,
+        "promptLatex": "Calculate the charge on $C_2$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Faraday's law and changing flux",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Faraday's law: the induced emf is equal to (proportional to) the rate of change of magnetic flux (flux linkage) through the loop, $\\varepsilon = -\\dfrac{\\Delta\\Phi}{\\Delta t}$.\n- As the loop leaves the field, the area of the loop enclosed by (pierced by) the field lines decreases, so the flux through the loop is changing and an emf is induced.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Force balance at terminal speed",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At terminal speed the magnetic force on the bottom side (the only side still in the field that is horizontal) balances the weight:\n\n$$mg = BIL \\Rightarrow I = \\frac{0.0040 \\times 9.81}{0.80 \\times 0.15} = 0.33\\ \\text{A}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Induced emf",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "The emf induced in the moving side is $\\varepsilon = BvL$ and $\\varepsilon = IR$, so $BvL = IR$.\n\n(Numerically $\\varepsilon = 8.25 \\times 10^{-3}\\ \\text{V}$ or $\\varepsilon = 0.12v$.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Combine",
+        "marks": [
+          "MP3"
+        ],
+        "contentLatex": "$I = \\dfrac{BvL}{R}$, so $mg = \\dfrac{B^{2}L^{2}v}{R}$, giving\n\n$$v = \\frac{mgR}{B^{2}L^{2}}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Substitute",
+        "marks": [
+          "MP4"
+        ],
+        "contentLatex": "$$v = \\frac{0.0040 \\times 9.81 \\times 0.025}{0.80^{2} \\times 0.15^{2}} = 0.068\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Parallel pair",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$C_2$ and $C_3$ in parallel: $C_{23} = 2.0 + 4.0 = 6.0\\ \\mu\\text{F}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "In series with C1",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$C_T = \\left(\\frac{1}{3.0} + \\frac{1}{6.0}\\right)^{-1} = 2.0\\ \\mu\\text{F}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Energy stored",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$E = \\frac{1}{2}C_T V^{2} = \\frac{1}{2} \\times 2.0 \\times 10^{-6} \\times 12^{2} = 1.44 \\times 10^{-4}\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Voltage across C2",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$C_1$ and the parallel combination ($6.0\\ \\mu\\text{F}$) carry the same charge, so the voltage divides inversely with capacitance: the voltage across $C_2$ (and $C_3$) is half that across $C_1$.\n\nSo $V_1 = 8.0\\ \\text{V}$ and $V_2 = 4.0\\ \\text{V}$.\n\nALTERNATIVE: total charge $Q_T = C_T V = 2.0 \\times 10^{-6} \\times 12 = 24\\ \\mu\\text{C}$ is the charge on $C_1$, so $V_1 = \\dfrac{24}{3.0} = 8.0\\ \\text{V}$ and $V_2 = 12 - 8.0 = 4.0\\ \\text{V}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Charge on C2",
+        "marks": [
+          "MP3"
+        ],
+        "contentLatex": "$$Q_2 = C_2 V_2 = 2.0 \\times 10^{-6} \\times 4.0 = 8.0 \\times 10^{-6}\\ \\text{C}$$\n\nALTERNATIVE: $C_3 = 2C_2$ so $q_3 = 2q_2$; the total charge on the parallel pair is $q_2 + q_3 = 3q_2 = 24\\ \\mu\\text{C}$, so $q_2 = 8 \\times 10^{-6}\\ \\text{C}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) emf equals rate of change of flux; flux changes as the area in the field decreases; (b) $v = \\frac{mgR}{B^2L^2} = 0.068\\ \\text{m s}^{-1}$; (c)(i) $2.0\\ \\mu\\text{F}$; (c)(ii) $1.44 \\times 10^{-4}\\ \\text{J}$; (c)(iii) $8.0 \\times 10^{-6}\\ \\text{C}$",
+    "msNotes": "(a): there must be a link between the emf and the change in flux for MP1, and between the area changing (or leaving the field) and the change in flux for MP2. (b): ECF between steps if the working is clear. (c): ECF from (c)(i) in (c)(ii) (energy $= 72 \\times$ the value of (c)(i)) and for MP3 in (c)(iii); other powers of ten for capacitance are accepted with the proper unit."
+  },
+  {
+    "id": "phys-hl-2023-May-P2-TZ1-Q8",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 8,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 May 2023.pdf",
+    "pdfPage": 27,
+    "msFile": "IB Physics HL Paper 2 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ1 (HL) · Q8",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 8,
+    "topic": 12,
+    "subtopic": "12.1",
+    "secondarySubtopics": [
+      "12.2",
+      "7.3"
+    ],
+    "archetype": "Photoelectric Effect & Photons",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "This question is about the photoelectric effect and the scattering of alpha particles by lead nuclei.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Photons of wavelength $468\\ \\text{nm}$ are incident on a metallic surface. The maximum kinetic energy of the emitted electrons is $1.8\\ \\text{eV}$.\n\nCalculate the work function of the surface, in eV."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the longest wavelength of a photon that will eject an electron from this surface."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "In an experiment, alpha particles of initial kinetic energy $5.9\\ \\text{MeV}$ are directed at stationary nuclei of lead (${}^{207}_{82}\\text{Pb}$). Show that the distance of closest approach is about $4 \\times 10^{-14}\\ \\text{m}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The radius of a nucleus of ${}^{207}_{82}\\text{Pb}$ is $7.1 \\times 10^{-15}\\ \\text{m}$. Suggest why there will be no deviations from Rutherford scattering in the experiment in (b)(i)."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Einstein's photoelectric equation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$E_{\\max} = \\frac{hc}{\\lambda} - \\phi \\Rightarrow \\phi = \\frac{hc}{\\lambda} - E_{\\max}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(i)",
+        "title": "Substitute in eV",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$\\phi = \\frac{(6.63 \\times 10^{-34})(3 \\times 10^{8})}{(468 \\times 10^{-9})(1.6 \\times 10^{-19})} - 1.8 = 2.656 - 1.8 = 0.86\\ \\text{eV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Threshold wavelength",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At the longest wavelength the electrons are emitted with zero kinetic energy: $\\dfrac{hc}{\\lambda} = \\phi \\Rightarrow \\lambda = \\dfrac{hc}{\\phi}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Substitute",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$\\lambda = \\frac{(6.63 \\times 10^{-34})(3 \\times 10^{8})}{0.856 \\times 1.6 \\times 10^{-19}} = 1.45 \\times 10^{-6}\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Charges involved",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Alpha particle charge $2e = 3.2 \\times 10^{-19}\\ \\text{C}$ AND lead nucleus charge $82e = 1.312 \\times 10^{-17}\\ \\text{C}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Energy conservation",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "At closest approach all the kinetic energy has become electric potential energy: $E_K = \\dfrac{k(2e)(82e)}{d}$, with $E_K = 5.9 \\times 10^{6}e$ joules.\n\n$$d = \\frac{8.99 \\times 10^{9} \\times (2e)(82e)}{5.9 \\times 10^{6} \\times e} = 3.998 \\times 10^{-14}\\ \\text{m} \\approx 4 \\times 10^{-14}\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Compare with the nuclear radius",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The distance of closest approach ($4 \\times 10^{-14}\\ \\text{m}$) is significantly larger than the radius of the nucleus ($7.1 \\times 10^{-15}\\ \\text{m}$): the alpha particle stays far away from the nucleus.\n- Therefore the short-range strong nuclear force does not act on the alpha particle, only the Coulomb force, so the scattering follows the Rutherford prediction.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $\\phi \\approx 0.86\\ \\text{eV}$; (a)(ii) $1.45 \\times 10^{-6}\\ \\text{m}$; (b)(i) $d \\approx 3.998 \\times 10^{-14}\\ \\text{m} \\approx 4 \\times 10^{-14}\\ \\text{m}$; (b)(ii) closest approach much larger than nuclear radius, so the strong force does not act",
+    "msNotes": "(a)(ii): ECF from (a)(i). (b)(i): clear substitutions or an answer to at least 4 s.f. are needed for MP2."
+  }
+]

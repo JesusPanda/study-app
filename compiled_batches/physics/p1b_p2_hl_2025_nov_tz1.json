@@ -1,0 +1,760 @@
+[
+  {
+    "id": "phys-hl-2025-November-P2-TZ1-Q2",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 2,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 November 2025.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Physics HL Paper 2 TZ1 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ1 (HL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 15,
+    "subtopic": "B.5",
+    "secondarySubtopics": [
+      "B.1",
+      "B.4"
+    ],
+    "archetype": "EMF, Internal Resistance & Cells",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ1_Q2_p5_fig1.png",
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ1_Q2_p5_fig2.png",
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ1_Q2_p6_fig1.png"
+    ],
+    "statementLatex": "A student is investigating the emf and internal resistance of a cell, using the circuit shown. The ammeter and the voltmeter are ideal.\n\nThe graph shows the variation of the voltmeter reading $V$ with the ammeter reading $I$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Explain why $V$ changes when the resistance of the variable resistor is changed."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Show that the internal resistance of the cell is about $0.8\\ \\Omega$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Determine the emf of the cell."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "The student then replaces the variable resistor with an electric heating element in order to investigate the thermal output of the system. The heating element is used to raise the temperature of the water to the boiling point, as shown in the diagram.\n\nAfter the boiling point is reached, $12\\ \\text{g}$ of the water are vaporized. The specific latent heat of vaporization of water is $2.3 \\times 10^{6}\\ \\text{J kg}^{-1}$.\n\nCalculate the change in entropy of the vaporized water."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "Explain why this entropy change is positive."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Relate terminal potential difference to current and internal resistance",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Changing the resistance of the variable resistor changes the current $I$ in the circuit.\n- Since the terminal potential difference is $V = \\mathcal{E} - Ir$ (with constant emf $\\mathcal{E}$ and internal resistance $r$), as $I$ changes, $V$ changes.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Determine internal resistance from the gradient of V against I",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From $V = \\mathcal{E} - Ir$, the magnitude of the gradient of the $V$–$I$ line equals the internal resistance $r$.\n\nUsing two points on the line (e.g. $(3.0\\ \\text{A},\\ 22.5\\ \\text{V})$ and $(10.0\\ \\text{A},\\ 17.25\\ \\text{V})$, or extrapolating to $(0,\\ 24.7\\ \\text{V})$ and $(8.0\\ \\text{A},\\ 18.7\\ \\text{V})$):\n\n$$r = \\frac{6.0\\ \\text{V}}{8.0\\ \\text{A}} = 0.75\\ \\Omega \\approx 0.8\\ \\Omega$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Extrapolate to the vertical intercept (I = 0)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Extrapolating the straight line back to the $V$-axis ($I = 0$, or using $\\mathcal{E} = V + Ir$ with $r = 0.75\\ \\Omega$ and a point on the line such as $I = 6.0\\ \\text{A},\\ V = 20.2\\ \\text{V}$):\n\n$$\\mathcal{E} = 20.2 + 6.0 \\times 0.75 = 24.7\\ \\text{V}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Calculate entropy change during boiling at 373 K",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Vaporization occurs at the boiling temperature $T = 100 + 273 = 373\\ \\text{K}$:\n\n$$\\Delta S = \\frac{\\Delta Q}{T} = \\frac{mL}{T} = \\frac{(0.012\\ \\text{kg})(2.3 \\times 10^{6}\\ \\text{J kg}^{-1})}{100 + 273} = 74\\ \\text{J K}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Explain positive entropy change upon vaporization",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Steam has a greater number of possible particle arrangements (microstates) / greater disorder / more ways to distribute energy than liquid water (equivalently, heat $\\Delta Q$ is positive, so $\\Delta S = \\dfrac{\\Delta Q}{T} > 0$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Changing resistance changes $I$, and $V = \\mathcal{E} - Ir$; (b) $0.75\\ \\Omega$; (c) $24.7\\ \\text{V}$; (d)(i) $74\\ \\text{J K}^{-1}$; (d)(ii) Greater number of microstates / disorder in steam (or $\\Delta Q > 0$)",
+    "msNotes": "In (a), arguments based solely on Ohm's law are not accepted. In (b), full substitution or an answer to 2+ sig figs is required for MP2; 0.75 +/- 0.02 Ohm is accepted. In (c), 24.6-25.2 V is accepted."
+  },
+  {
+    "id": "phys-hl-2025-November-P2-TZ1-Q3",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 3,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 November 2025.pdf",
+    "pdfPage": 8,
+    "msFile": "IB Physics HL Paper 2 TZ1 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ1 (HL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 16,
+    "subtopic": "C.1",
+    "secondarySubtopics": [],
+    "archetype": "Simple Harmonic Motion (Quantitative)",
+    "difficulty": "Easy",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A mass–spring system oscillates on a frictionless horizontal surface with simple harmonic motion. The mass $m$ oscillates with angular frequency $\\omega$.\n\nThe total energy is $E_{\\text{T}} = \\dfrac{1}{2} m \\omega^2 x_0^2$, where $x_0$ is the maximum displacement.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show that $E_{\\text{T}}$ can be written as $E_{\\text{T}} = \\dfrac{1}{2} k x_0^2$, where $k$ is the spring constant."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "In a first trial, the spring is compressed by $0.15\\ \\text{m}$, and the mass is released from rest.\n\nCalculate the maximum elastic potential energy of this system for $k = 24.5\\ \\text{N m}^{-1}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "In a second trial, the mass is doubled, and the spring is compressed by the same amount as before.\n\nDetermine $\\dfrac{\\text{maximum speed of the mass in the first trial}}{\\text{maximum speed of the mass in the second trial}}$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Relate angular frequency to spring constant and mass",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "For a mass–spring system, $\\omega = \\dfrac{2\\pi}{T} = \\sqrt{\\dfrac{k}{m}}$ (equivalently, from $F = ma$, $kx_0 = m\\omega^2 x_0 \\implies k = m\\omega^2$).\n\nSubstituting into $E_{\\text{T}}$:\n\n$$E_{\\text{T}} = \\frac{1}{2} m \\left(\\frac{k}{m}\\right) x_0^2 = \\frac{1}{2} k x_0^2$$\n\n*(Alternative: At maximum displacement $\\Delta x = x_0$, all total energy is elastic potential energy: $E_{\\text{T}} = E_{\\text{E}} = \\frac{1}{2} k x_0^2$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate maximum elastic potential energy",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$E = \\frac{1}{2} k x_0^2 = \\frac{1}{2}(24.5)(0.15)^2 = 0.2756\\ \\text{J} = 0.28\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Compare maximum speeds when mass is doubled",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since the total energy $\\frac{1}{2} k x_0^2 = \\frac{1}{2} m v_{\\max}^2$ is unchanged, $v_{\\max} = \\sqrt{\\dfrac{k}{m}} x_0 \\propto \\dfrac{1}{\\sqrt{m}}$.\n\nWhen the mass is doubled ($m_2 = 2m_1$):\n\n$$\\frac{v_{\\max,1}}{v_{\\max,2}} = \\sqrt{\\frac{m_2}{m_1}} = \\sqrt{2} \\approx 1.4$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $E_{\\text{T}} = \\frac{1}{2}kx_0^2$ since $k = m\\omega^2$; (b) $0.28\\ \\text{J}$; (c) $\\sqrt{2}$ (or $1.4$)",
+    "msNotes": ""
+  },
+  {
+    "id": "phys-hl-2025-November-P2-TZ1-Q4",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 4,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 November 2025.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics HL Paper 2 TZ1 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ1 (HL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 17,
+    "subtopic": "D.4",
+    "secondarySubtopics": [
+      "D.2",
+      "D.3"
+    ],
+    "archetype": "Faraday's & Lenz's Laws",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ1_Q4_p9_fig1.png"
+    ],
+    "statementLatex": "A metal rod is pulled along two horizontal conducting rails X and Y so that it rolls to the right at a constant speed. The two rails are connected by a straight conducting wire of length $L = 0.60\\ \\text{m}$. The system is in a region of uniform magnetic field of magnitude $B = 1.2\\ \\text{T}$ directed into the page.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "As a result of the motion, the metal rod experiences a magnetic force of $0.084\\ \\text{N}$.\n\nShow that the current in the metal rod is about $0.1\\ \\text{A}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "State the direction of the magnetic force on an electron in the metal rod."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 3,
+        "promptLatex": "The magnitude of the magnetic field on the right-hand side of the rod is different from that on the left-hand side. Explain why."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 2,
+        "promptLatex": "Outline how Lenz's law applies to this system."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Determine, using your answer from (a)(i), the force per unit length between rails X and Y. State the fundamental SI units for your answer."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate induced current from magnetic force",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$I = \\frac{F}{BL} = \\frac{0.084}{1.2 \\times 0.60} = 0.117\\ \\text{A} \\approx 0.12\\ \\text{A} \\approx 0.1\\ \\text{A}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Direction of magnetic force on conduction electrons",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since the rod moves to the right in a magnetic field directed into the page, the magnetic force on a negatively charged electron is **down the page** (towards rail Y).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Superposition of external field and rod's magnetic field",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- The current in the rod (directed upwards from Y to X, opposite to electron flow) creates its own magnetic field around the rod.\n- By the right-hand grip rule, the rod's magnetic field is **into the page** on the right-hand side of the rod and **out of the page** on the left-hand side.\n- Therefore, adding to the uniform external field (into the page), the net magnetic field is **stronger on the right-hand side** and **weaker on the left-hand side**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Apply Lenz's law to the expanding loop",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- As the rod moves to the right, the loop encloses a larger area and the magnetic flux (into the page) increases.\n- By Lenz's law, the induced current (anticlockwise, upwards in the rod) produces a magnetic force to the **left** (and an induced field out of the page) to oppose this increase in flux / oppose the motion.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate force per unit length between parallel rails",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Both rails X and Y carry the same current $I_1 = I_2 = 0.117\\ \\text{A}$ separated by $r = L = 0.60\\ \\text{m}$:\n\n$$\\frac{F}{L} = \\mu_0 \\frac{I^2}{2\\pi r} = 4\\pi \\times 10^{-7} \\frac{(0.117)^2}{2\\pi (0.60)} = 4.6 \\times 10^{-9}\\ \\text{N m}^{-1}$$\n\nIn fundamental SI units, $\\text{N m}^{-1} = \\dfrac{\\text{kg m s}^{-2}}{\\text{m}} = \\text{kg s}^{-2}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $0.12\\ \\text{A}$ ($0.117\\ \\text{A}$); (a)(ii) Down the page; (a)(iii) Rod's current creates a field into the page on the right (stronger net field) and out of the page on the left (weaker net field); (a)(iv) Increasing flux induces anticlockwise current and leftward force opposing motion; (b) $4.6 \\times 10^{-9}\\ \\text{kg s}^{-2}$",
+    "msNotes": "In (a)(i), full substitution or 2+ sig figs is expected. In (a)(iii), drawing the wire's magnetic field on the diagram is accepted for MP2. In (b), ECF from (a)(i) is allowed, and the unit mark is awarded for kg s^-2 regardless of the numerical value."
+  },
+  {
+    "id": "phys-hl-2025-November-P2-TZ1-Q5",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 November 2025.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics HL Paper 2 TZ1 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ1 (HL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 17,
+    "subtopic": "D.1",
+    "secondarySubtopics": [],
+    "archetype": "Gravitational Potential, Escape Speed & Orbital Energy",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ1_Q5_p11_fig1.png"
+    ],
+    "statementLatex": "A moon M orbits a planet P. The graph shows the variation of the gravitational potential $V_g$ (in $\\text{MJ kg}^{-1}$) with distance $r$ (in $\\text{Mm}$). The graph is drawn between the surface of M and the surface of P.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Determine the gravitational field strength at $r = 15\\ \\text{Mm}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The distance between the centres of M and P is $19.6\\ \\text{Mm}$.\n\nDetermine the radius of P."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "A spacecraft travels from the surface of P to the surface of M. The work done by the gravitational force on the spacecraft to reach M is $-8.1 \\times 10^{10}\\ \\text{J}$.\n\nCalculate the mass of the spacecraft."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Find gravitational field strength from potential gradient",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The gravitational field strength $g$ is the negative gradient of the tangent to the $V_g$–$r$ graph at $r = 15\\ \\text{Mm}$:\n\n$$g = -\\frac{\\Delta V_g}{\\Delta r} = -\\frac{-70\\ \\text{MJ kg}^{-1}}{12\\ \\text{Mm}} \\approx 6.0\\ \\text{N kg}^{-1}\\ \\text{(slope } -6.0\\ \\text{N kg}^{-1}\\text{)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Read surface position of P from the graph endpoint",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The graph ends at the surface of P at $r = 18.2\\ \\text{Mm}$. Since the centre-to-centre distance is $19.6\\ \\text{Mm}$:\n\n$$R_{\\text{P}} = 19.6 - 18.2 = 1.4\\ \\text{Mm}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Use W = m delta-V to calculate spacecraft mass",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the graph, the potential at the surface of P is $V_{\\text{P}} = -94\\ \\text{MJ kg}^{-1}$ and at the surface of M is $V_{\\text{M}} = -38\\ \\text{MJ kg}^{-1}$, so $\\Delta V = -38 - (-94) = 56\\ \\text{MJ kg}^{-1}$.\n\n$$m = \\frac{|W|}{\\Delta V} = \\frac{8.1 \\times 10^{10}}{56 \\times 10^{6}} = 1446\\ \\text{kg} \\approx 1400\\ \\text{kg}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $6.0\\ \\text{N kg}^{-1}$ (gradient $-6.0\\ \\text{N kg}^{-1}$); (b)(i) $1.4\\ \\text{Mm}$; (b)(ii) $1400\\ \\text{kg}$ ($1446\\ \\text{kg}$)",
+    "msNotes": "In (a), 5-7 N kg^-1 is accepted. In (b)(i), 1.35-1.45 Mm is accepted. In (b)(ii), delta-V in the range 54-56 MJ kg^-1 is accepted for MP1, with ECF allowed for MP2."
+  },
+  {
+    "id": "phys-hl-2025-November-P2-TZ1-Q6",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 November 2025.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics HL Paper 2 TZ1 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ1 (HL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 18,
+    "subtopic": "E.3",
+    "secondarySubtopics": [
+      "E.1",
+      "E.2"
+    ],
+    "archetype": "Decay Constant & Activity",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A short-range attractive force operates between nucleons.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "State the name of this force."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "State and explain **one** piece of evidence that suggests the presence of this force."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Radioactive potassium-40 (${}^{40}_{19}\\text{K}$) undergoes $\\beta^{-}$ decay to form a nuclide of calcium ($\\text{Ca}$).\n\nWrite down the complete equation for this radioactive decay."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "In one decay, a negative beta particle is emitted at a speed of $580\\ \\text{m s}^{-1}$.\n\nCalculate the de Broglie wavelength of the beta particle."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "A sample of potassium has a mass of $5.00\\ \\text{g}$. The sample contains $0.012\\%$ of potassium-40 by mass. The remainder of the sample is a stable nuclide of potassium.\n\nThe half-life of potassium-40 is $1.28 \\times 10^{9}\\ \\text{years}$.\n\nShow that the decay constant of potassium-40 is about $1.7 \\times 10^{-17}\\ \\text{s}^{-1}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "The mass of one mole of potassium is $39.1\\ \\text{g mol}^{-1}$.\n\nDetermine the initial activity of the sample."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Estimate the time taken for the potassium-40 to decrease to $98\\%$ of the initial amount."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Identify the strong nuclear force",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The **strong nuclear force** (or strong force).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Evidence for the strong nuclear force",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any one of the following explanations:\n\n- **Stability of nuclei:** Protons repel each other electrostatically so no multi-proton nuclei could form unless an attractive force existed to overcome this repulsion.\n- **High-energy alpha scattering:** Alpha scattering deviates from Rutherford's model at high energies ($\\ge 28\\ \\text{MeV}$) because the strong nuclear force acts on the alpha particle at closest approach.\n- **Constant binding energy per nucleon:** Binding energy per nucleon is approximately constant for $A \\gtrsim 60$, which is a consequence of a short-range attractive force (saturation).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Complete beta-minus decay equation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$${}^{40}_{19}\\text{K} \\rightarrow {}^{40}_{20}\\text{Ca} + {}^{0}_{-1}\\beta + \\bar{\\nu}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Calculate de Broglie wavelength of the beta particle",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\lambda = \\frac{h}{m_e v} = \\frac{6.63 \\times 10^{-34}}{(9.11 \\times 10^{-31})(580)} = 1.3 \\times 10^{-6}\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Calculate decay constant in s^-1",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\lambda = \\frac{\\ln 2}{T_{1/2}} = \\frac{\\ln 2}{(1.28 \\times 10^{9})(365)(24)(3600)} = 1.72 \\times 10^{-17}\\ \\text{s}^{-1} \\approx 1.7 \\times 10^{-17}\\ \\text{s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Calculate initial number of K-40 nuclei and initial activity",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The initial number of potassium-40 nuclei is:\n\n$$N_0 = \\frac{5.00}{39.1} \\times 0.00012 \\times 6.02 \\times 10^{23} = 9.24 \\times 10^{18}$$\n\nThe initial activity is:\n\n$$A_0 = \\lambda N_0 = (1.72 \\times 10^{-17})(9.24 \\times 10^{18}) = 159\\ \\text{Bq}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Solve exponential decay for 98% remaining",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$0.98 = e^{-\\lambda t} \\implies \\ln(0.98) = -(1.72 \\times 10^{-17})t$$\n\n$$t = 1.2 \\times 10^{15}\\ \\text{s} \\quad (\\text{or } 3.7 \\times 10^{7}\\ \\text{years})$$\n\n*(Alternative: $0.98 = (\\frac{1}{2})^n \\implies n = \\dfrac{\\ln(0.98)}{\\ln(0.50)} = 0.029$, so $t = (1.28 \\times 10^{9})(0.029) = 3.7 \\times 10^{7}\\ \\text{years}$.)*",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) Strong nuclear force; (a)(ii) Overcomes electrostatic repulsion between protons (or high-energy alpha scattering deviation / constant BE/A); (b)(i) ${}^{40}_{19}\\text{K} \\rightarrow {}^{40}_{20}\\text{Ca} + {}^{0}_{-1}\\beta + \\bar{\\nu}$; (b)(ii) $1.3 \\times 10^{-6}\\ \\text{m}$; (c)(i) $1.72 \\times 10^{-17}\\ \\text{s}^{-1}$; (c)(ii) $159\\ \\text{Bq}$; (c)(iii) $3.7 \\times 10^7\\ \\text{years}$ (or $1.2 \\times 10^{15}\\ \\text{s}$)",
+    "msNotes": "In (a)(ii), MP1 is required to award MP2. In (c)(i), full substitution or an answer to 3 or more significant figures must be seen."
+  },
+  {
+    "id": "phys-hl-2025-November-P2-TZ1-Q8",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 8,
+    "pdfFile": "IB Physics HL Paper 2 TZ1 November 2025.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Physics HL Paper 2 TZ1 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ1 (HL) · Q8",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 20,
+    "topic": 14,
+    "subtopic": "A.4",
+    "secondarySubtopics": [
+      "A.1",
+      "A.2",
+      "B.3",
+      "B.4",
+      "C.1"
+    ],
+    "archetype": "Torque, Moment of Inertia & Angular Momentum",
+    "difficulty": "Hard",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ1_Q8_p19_fig1.png",
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ1_Q8_p19_fig2.png",
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ1_Q8_p23_fig1.png"
+    ],
+    "statementLatex": "A boat is moved from land to water by rolling it across a set of cylindrical airbags, as shown in the side and top views.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "When fully inflated, an unloaded airbag has a diameter of $1.80\\ \\text{m}$ and a length of $24.0\\ \\text{m}$. At a temperature of $15\\ {}^{\\circ}\\text{C}$, an airbag can hold $4200\\ \\text{mol}$ of gas.\n\nShow that the pressure in an airbag is about $0.2\\ \\text{MPa}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "When the boat is placed on the airbags, the airbags are compressed so that the effective contact area is as shown in the diagram ($24\\ \\text{m}$ by $1.8\\ \\text{m}$).\n\nIn this arrangement, the maximum safe pressure before an airbag bursts is four times the value calculated in (a)(i). The boat is supported by airbags on a slope that is at an angle of $4.0^{\\circ}$ to the horizontal. There are fifteen airbags supporting the boat at all times.\n\nEstimate the maximum safe mass that this arrangement can hold."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Identify an assumption used in this estimation."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 2,
+        "promptLatex": "The boat is then released to roll down across the airbags. When the boat loses contact with an airbag at the top of the slope, the airbag expands adiabatically.\n\nOutline the change in internal energy of the gas in the airbag."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "A boat is released from rest down the slope, and it travels $14\\ \\text{m}$ in $8.0\\ \\text{s}$. The mass of the boat is $4.5 \\times 10^{6}\\ \\text{kg}$.\n\nCalculate the average acceleration of the boat."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Show that the net resistive forces on the boat are about $1.1\\ \\text{MN}$."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Draw a free-body diagram for the boat while it is moving."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Another way to move a boat down a ramp is to place it on rigid rods. Assume that the same boat is now moved on rods of diameter $1.80\\ \\text{m}$ with the same boat acceleration as before.\n\nShow that the angular displacement of a rod during the first $8.0\\ \\text{s}$ of the motion is about $8\\ \\text{rad}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Outline how two frictional forces lead to the angular acceleration of the rod."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "During the testing of the rod, it is rotated about its central axis. Point P is on the surface of the rod. At time $t = 0$, P is at a point $45^{\\circ}$ above the horizontal, as shown in the diagram. The linear speed of P is $2.0\\ \\text{m s}^{-1}$ and the diameter is $D = 1.80\\ \\text{m}$.\n\nThe vertical displacement $x$ of P can be modelled with an equation $x = x_0 \\sin(\\omega t + \\phi)$.\n\nCalculate the angular velocity $\\omega$ of P."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the time it will take for P to reach the top of the circle."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 2,
+        "promptLatex": "Determine the vertical velocity of P at $t = 3.0\\ \\text{s}$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate cylinder volume and apply ideal gas law",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The volume of one cylindrical airbag ($r = 0.90\\ \\text{m}$, $h = 24.0\\ \\text{m}$) is:\n\n$$V = \\pi r^2 h = \\pi (0.90)^2 (24.0) = 61.07\\ \\text{m}^3$$\n\nUsing $PV = nRT$ at $T = 273 + 15 = 288\\ \\text{K}$:\n\n$$P = \\frac{nRT}{V} = \\frac{(4200)(8.31)(288)}{61.07} = 1.6 \\times 10^{5}\\ \\text{Pa} = 0.16\\ \\text{MPa} \\approx 0.2\\ \\text{MPa}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Equate maximum normal force from airbags to weight component",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The maximum normal force exerted by $15$ airbags is:\n\n$$F_{\\max} = 4 P A_{\\text{total}} = 4(1.6 \\times 10^{5})(15 \\times 24 \\times 1.8) = 4.14 \\times 10^{8}\\ \\text{N}$$\n\nThis supports the component of the boat's weight perpendicular to the $4.0^{\\circ}$ slope:\n\n$$F = mg\\cos\\theta = m(9.8)\\cos(4.0^{\\circ}) = 9.78m\\ \\text{N}$$\n\n$$m = \\frac{4.14 \\times 10^{8}}{9.78} = 4.3 \\times 10^{7}\\ \\text{kg}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "State an assumption in the mass estimate",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any one of: the weight/mass of the boat is evenly distributed across the $15$ airbags; the airbags retain their assumed shape / do not touch each other; no deformation losses at the ends of the airbags.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Apply first law of thermodynamics to adiabatic expansion",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The **internal energy** $U$ of the gas **decreases**.\n- Because the expansion is adiabatic ($\\Delta Q = 0$), $\\Delta U = -W$ where the gas does positive work $W$ expanding (equivalently, temperature $T$ decreases).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Calculate average acceleration using SUVAT",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$s = \\frac{1}{2}at^2 \\implies a = \\frac{2s}{t^2} = \\frac{2(14)}{8.0^2} = 0.44\\ \\text{m s}^{-2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Find resistive force from Newton's second law along the slope",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The component of gravity down the slope is $F_g = mg\\sin 4.0^{\\circ} = (4.5 \\times 10^{6})(9.8)(\\sin 4.0^{\\circ}) = 3.08 \\times 10^{6}\\ \\text{N}$, and the net force is $F_{\\text{net}} = ma = (4.5 \\times 10^{6})(0.4375) = 1.97 \\times 10^{6}\\ \\text{N}$.\n\n$$F_{\\text{resistive}} = F_g - F_{\\text{net}} = 3.08 \\times 10^{6} - 1.97 \\times 10^{6} = 1.11\\ \\text{MN} \\approx 1.1\\ \\text{MN}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Draw free-body diagram of the boat on the slope",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Draw three labelled arrows from the dot:\n\n- **Weight** ($mg$ or $W$) pointing vertically downwards.\n- **Normal force** ($F_{\\text{N}}$ or $N$) pointing perpendicular to the slope (up and to the left).\n- **Friction / drag** ($F_{\\text{f}}$ or $F_{\\text{d}}$) pointing parallel to the slope, opposing the motion (up the slope).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Determine angular displacement of rolling rod",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "As the boat moves $14\\ \\text{m}$ without slipping, the centre of each rod moves half that distance ($s_{\\text{rod}} = 7.0\\ \\text{m}$) while rolling relative to both the ramp and the boat:\n\n$$\\theta = \\frac{s_{\\text{rod}}}{r} = \\frac{7.0}{0.90} = 7.78\\ \\text{rad} \\approx 8\\ \\text{rad}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Couple from opposing frictional forces on top and bottom",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The frictional forces acting on the **top** of the rod (from the boat, down the slope) and on the **bottom** of the rod (from the ramp, up the slope) are in opposite directions.\n- Together they produce a net (unbalanced) anticlockwise torque about the rod's centre, causing angular acceleration.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Calculate angular velocity from linear speed and radius",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\omega = \\frac{v}{r} = \\frac{2.0}{0.90} = 2.22\\ \\text{rad s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Calculate time to rotate through 45 degrees to the top",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "P must rotate by $\\Delta\\theta = 45^{\\circ} = \\dfrac{\\pi}{4}\\ \\text{rad}$ (one-eighth of a circle):\n\n$$t = \\frac{\\pi / 4}{\\omega} = \\frac{\\pi / 4}{2.22} = 0.35\\ \\text{s}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Differentiate vertical displacement to find vertical velocity at t = 3.0 s",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "With $x_0 = r = 0.90\\ \\text{m}$ and initial phase $\\phi = \\dfrac{\\pi}{4}\\ \\text{rad}$, differentiating $x = x_0 \\sin(\\omega t + \\phi)$ gives:\n\n$$v_y(t) = \\omega x_0 \\cos(\\omega t + \\phi)$$\n\nAt $t = 3.0\\ \\text{s}$:\n\n$$v_y(3.0) = (2.22)(0.90)\\cos\\!\\left(2.22 \\times 3.0 + \\frac{\\pi}{4}\\right) = 0.79\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $0.16\\ \\text{MPa}$; (a)(ii) $4.3 \\times 10^7\\ \\text{kg}$; (a)(iii) Even weight distribution (or airbags do not touch / no end deformation); (a)(iv) Internal energy decreases ($\\Delta Q = 0$, $\\Delta U = -W$); (b)(i) $0.44\\ \\text{m s}^{-2}$; (b)(ii) $1.11\\ \\text{MN}$; (b)(iii) Weight down, normal perpendicular to slope, friction up slope; (c)(i) $7.78\\ \\text{rad}$; (c)(ii) Opposite frictions on top and bottom create net torque; (d)(i) $2.22\\ \\text{rad s}^{-1}$; (d)(ii) $0.35\\ \\text{s}$; (d)(iii) $0.79\\ \\text{m s}^{-1}$",
+    "msNotes": "In (a)(ii), omitting cos(theta) loses MP2, and ECF is allowed for MP3. In (b)(ii), full substitution or 3+ sig figs is required for MP2. In (b)(iii), do not label weight as 'g' or 'gravity'. In (d)(ii), 0.35-0.36 s is accepted."
+  }
+]

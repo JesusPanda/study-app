@@ -1,0 +1,1362 @@
+[
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q1",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q1",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 1,
+  "section": "A",
+  "questionType": "data",
+  "marks": 8,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "1.2",
+  "archetype": "Experimental Data Analysis & Graphing",
+  "difficulty": "Medium",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 4,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q1_p4_fig1.png",
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q1_p5_fig1.png"
+  ],
+  "statementLatex": "A student attaches one end of a copper wire to an oscillator operating at a fixed frequency. The other end of the wire passes over a pulley to weights that hang vertically. The first harmonic standing wave is established by using the slider to change the length of the wire. The procedure is repeated for different weights.\n\nThe mass $m$ of the weights and the wavelength $\\lambda$ of the wave are related by\n\n$$m = \\frac{\\mu f^2}{g}\\lambda^2$$\n\nwhere $\\mu$ is a constant, $f$ is the frequency of the wave and $g = 9.8\\ \\text{m s}^{-2}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Deduce the unit of $\\mu$ in terms of fundamental SI units."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 1,
+    "promptLatex": "The graph shows the data obtained by the student, plotted to show the variation of $m$ with $\\lambda^2$.\n\nDraw the line of best fit for these data."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Identify the evidence for a systematic error in the data."
+   },
+   {
+    "label": "(b)(iii)",
+    "marks": 1,
+    "promptLatex": "Suggest a possible reason for the systematic error."
+   },
+   {
+    "label": "(b)(iv)",
+    "marks": 2,
+    "promptLatex": "Calculate the gradient of the graph."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "The percentage uncertainty of the gradient is $6.0\\%$. The frequency $f$ of the wave is $(60.0 \\pm 2.0\\%)\\ \\text{Hz}$.\n\nEstimate, using the answer to (b)(iv), $\\mu$ for the string. Include the percentage uncertainty of $\\mu$ in your answer."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Express unit of mu in fundamental SI units",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Rearranging gives $\\mu = \\frac{mg}{f^2 \\lambda^2}$:\n\n$$[\\mu] = \\frac{\\text{kg} \\times \\text{m s}^{-2}}{\\text{s}^{-2} \\times \\text{m}^2} = \\text{kg m}^{-1}$$"
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Draw the line of best fit",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Draw a single straight line that passes through all the error bars."
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Identify evidence for systematic error",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "The line of best fit does not pass through the origin $(0, 0)$ (and the error bars do not allow a line through the origin)."
+   },
+   {
+    "part": "(b)(iii)",
+    "title": "Suggest cause of systematic error",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Any specific valid physical cause, such as: mass of the weight tray/hanger neglected, friction at the pulley, friction at the slider, thickness of the slider, or a zero-offset error."
+   },
+   {
+    "part": "(b)(iv)",
+    "title": "Calculate gradient of m vs lambda^2 graph",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "- Choose two points on the line of best fit spanning a large triangle with $\\Delta m \\ge 50\\ \\text{g}$ (e.g. $(0.17, 0.030\\ \\text{kg})$ and $(0.81, 0.175\\ \\text{kg})$).\n- Convert $m$ from grams to kilograms ($10^{-3}\\ \\text{kg}$):\n\n$$\\text{gradient} = \\frac{0.175 - 0.030}{0.81 - 0.17} = 0.227\\ \\text{kg m}^{-2}$$ (accepted range $0.210$ to $0.240\\ \\text{kg m}^{-2}$, or $210$ to $240\\ \\text{g m}^{-2}$)."
+   },
+   {
+    "part": "(c)",
+    "title": "Estimate mu and its percentage uncertainty",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "From $\\text{gradient} = \\frac{\\mu f^2}{g}$:\n\n$$\\mu = \\frac{g \\times \\text{gradient}}{f^2} = \\frac{9.8 \\times 0.2288}{60.0^2} = 6.23 \\times 10^{-4}\\ \\text{kg m}^{-1}$$\n\nCombine percentage uncertainties:\n\n$$\\%\\Delta\\mu = \\%\\Delta(\\text{gradient}) + 2\\%\\Delta f = 6.0\\% + 2(2.0\\%) = 10\\%$$\n\nSo $\\mu = (6.2 \\times 10^{-4} \\pm 10\\%)\\ \\text{kg m}^{-1}$."
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\text{kg m}^{-1}$; (b)(i) straight line through all error bars; (b)(ii) line does not pass through origin; (b)(iii) mass of tray neglected / pulley or slider friction / zero offset; (b)(iv) $0.210\\text{--}0.240\\ \\text{kg m}^{-2}$; (c) $6.2 \\times 10^{-4}\\ \\text{kg m}^{-1} \\pm 10\\%$",
+  "msNotes": "In (a) $\\text{kg}/\\text{m}$ is accepted but $\\text{g m}^{-1}$ is not. In (b)(iii) vague answers like 'friction neglected' or 'error in length measurement' are not accepted. In (b)(iv) $\\text{g m}^{-2}$ is accepted and no ECF is allowed from MP1 to MP2. In (c) ECF from (b) applies, and values in $(5.7\\text{--}6.6) \\times 10^{-4}\\ \\text{kg m}^{-1}$ (or equivalent in $\\text{g m}^{-1}$) are accepted.",
+  "secondarySubtopics": [
+   "4.5"
+  ]
+ },
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q2",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q2",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 2,
+  "section": "A",
+  "questionType": "data",
+  "marks": 7,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "1.2",
+  "archetype": "Experimental Data Analysis & Graphing",
+  "difficulty": "Easy",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 7,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A student wants to verify the relation $T = 2\\pi \\sqrt{\\frac{L}{g}}$ between the period $T$ of a simple pendulum and the length $L$ of the pendulum, where $g$ is the acceleration of free fall. The student operates a stopwatch to measure one oscillation and a millimeter ruler to measure the length of the pendulum.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "State, for this experiment, one variable that must be controlled."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "State, for this experiment, the main source of error in $T$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "To determine $T$ more precisely, the student measures the total time for $20$ oscillations and divides by $20$.\n\nSuggest why this is preferable to measuring the time for just one oscillation."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 1,
+    "promptLatex": "The student plots a graph with $L$ on the horizontal axis. State the variable that must be plotted on the vertical axis in order to obtain a line of best fit that is straight."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 2,
+    "promptLatex": "Calculations using the data of the experiment show that $g = 9.71622\\ \\text{m s}^{-2}$ with a percentage uncertainty of $8\\%$. Determine the value of $g$ that can be obtained from this experiment. Include the absolute uncertainty in $g$ to one significant figure."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Controlled variable in pendulum experiment",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Mass of the bob (or diameter of bob, material of bob, or initial amplitude/angle)."
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Main source of error in period T",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "The student's reaction time in starting and stopping the stopwatch."
+   },
+   {
+    "part": "(b)",
+    "title": "Advantage of timing 20 oscillations",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "- Timing 20 oscillations reduces the random error/uncertainty in $T$ (increasing precision).\n- The reaction-time uncertainty is spread over 20 periods, reducing the uncertainty in $T$ by a factor of $20$ compared with measuring a single oscillation."
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Linearizing variable for vertical axis",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Squaring $T = 2\\pi\\sqrt{\\frac{L}{g}}$ gives $T^2 = \\frac{4\\pi^2}{g} L$, so plot **$T^2$** on the vertical axis."
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Round g and its absolute uncertainty",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Calculate the absolute uncertainty:\n\n$$\\Delta g = 8\\% \\times 9.71622 = 0.777\\ \\text{m s}^{-2} \\approx 0.8\\ \\text{m s}^{-2}$$ (to 1 s.f.).\n\nMatching decimal places gives $g = 9.7 \\pm 0.8\\ \\text{m s}^{-2}$."
+   }
+  ],
+  "finalAnswerLatex": "(a)(i) mass/diameter/material of bob or initial amplitude; (a)(ii) reaction time starting/stopping stopwatch; (b) reduces random uncertainty in $T$ by a factor of $20$; (c)(i) $T^2$; (c)(ii) $g = 9.7 \\pm 0.8\\ \\text{m s}^{-2}$",
+  "msNotes": "In (a)(i), do not accept statements about rulers, stopwatches, string, number of oscillations, or constant gravity. In (b), zero marks are awarded for confusing 20 continuous oscillations with 20 separate trials of one period.",
+  "secondarySubtopics": [
+   "4.1"
+  ]
+ },
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q3",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q3",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 3,
+  "section": "B",
+  "questionType": "short",
+  "marks": 3,
+  "calculator": true,
+  "topic": 13,
+  "subtopic": "Opt A",
+  "archetype": "Reference Frames & Lorentz Transformations",
+  "difficulty": "Easy",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 10,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q3_p10_fig1.png"
+  ],
+  "statementLatex": "A proton is moving in a region of magnetic field of strength $B$. The speed of the proton relative to the magnetic field is $v$.\n\nIn the reference frame in which the magnetic field is at rest, the proton experiences an initial magnetic force $evB$ upwards.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Outline why there can be no magnetic force on the proton in the proton's rest frame."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Discuss the nature of the force in the proton's rest frame."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Zero magnetic force in proton rest frame",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "In the proton's rest frame, the speed of the proton is zero, so $F_B = qvB = 0$."
+   },
+   {
+    "part": "(b)",
+    "title": "Nature and direction of force in proton rest frame",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "- The proton observes an electric field and therefore experiences an **electric** force.\n- The force acts **upwards**."
+   }
+  ],
+  "finalAnswerLatex": "(a) Proton speed is zero in its rest frame, so magnetic force is zero; (b) upward electric force",
+  "msNotes": ""
+ },
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q4",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q4",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 4,
+  "section": "B",
+  "questionType": "short",
+  "marks": 9,
+  "calculator": true,
+  "topic": 13,
+  "subtopic": "Opt A",
+  "archetype": "Spacetime Diagrams",
+  "difficulty": "Medium",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 11,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q4_p11_fig1.png"
+  ],
+  "statementLatex": "The diagram shows the axes of a coordinate system $\\text{S}$ at rest relative to the Earth. Earth is at the origin of $\\text{S}$.\n\n$x'$ and $ct'$ are the coordinates of a reference frame $\\text{S}'$ in which a spacecraft is at rest. When the origins of the two sets of axes coincide, all clocks in the frames show zero.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Show that the speed of the spacecraft is $0.80c$ as measured in $\\text{S}$."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 2,
+    "promptLatex": "An event has coordinates $x = 0$ and $ct = 0.60\\ \\text{ly}$ in $\\text{S}$. Show, using a Lorentz transformation, that the time coordinate of this event in $\\text{S}'$ is $ct' = 1.00\\ \\text{ly}$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 2,
+    "promptLatex": "Label, on the diagram with the letter $\\text{P}$, the point on the $ct'$ axis whose $ct'$ coordinate is $1.00\\ \\text{ly}$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 2,
+    "promptLatex": "At $ct = 0$, a light beam is sent from Earth to a space station at rest $4.0\\ \\text{ly}$ away in $\\text{S}$. Event $\\text{R}$ is the arrival of the light beam at the space station.\n\nDraw lines to indicate $\\text{R}$ on the diagram."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 2,
+    "promptLatex": "Determine, using the diagram or otherwise, the space coordinate $x'$ of event $\\text{R}$ in $\\text{S}'$."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Read spacecraft speed from ct' worldline",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "The $ct'$ axis passes through $(x = 4\\ \\text{ly}, ct = 5\\ \\text{ly})$, so the spacecraft moves $4\\ \\text{ly}$ in $5\\ \\text{years}$ (gradient with respect to the $ct$ axis is $4/5 = 0.80$), giving $v = 0.80c$."
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Apply Lorentz time transformation",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Calculate the Lorentz factor:\n\n$$\\gamma = \\frac{1}{\\sqrt{1 - 0.80^2}} = \\frac{5}{3} \\approx 1.67$$\n\nSubstitute $x = 0$ and $ct = 0.60\\ \\text{ly}$ into $ct' = \\gamma\\left(ct - \\frac{vx}{c}\\right)$:\n\n$$ct' = \\frac{5}{3}(0.60 - 0) = 1.00\\ \\text{ly}$$"
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Locate point P on the ct' axis",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "- Locate $(x = 0, ct = 0.60\\ \\text{ly})$ on the vertical $ct$ axis.\n- Draw a line parallel to the $x'$ axis (slope $0.80$) from $(0, 0.60)$ until it intersects the $ct'$ axis at $(x = 1.5\\ \\text{ly}, ct = 1.875\\ \\text{ly})$, and label this point $\\text{P}$."
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Construct event R on the spacetime diagram",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "- Draw the vertical worldline of the space station at $x = 4.0\\ \\text{ly}$ and the photon worldline at $45^{\\circ}$ through the origin ($ct = x$).\n- Mark their intersection at $(x = 4, ct = 4)$ as event $\\text{R}$."
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Find space coordinate x' of event R",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "**Method 1 (graphical):**\n- Draw a line from $\\text{R}(4, 4)$ parallel to the $ct'$ axis until it meets the $x'$ axis (around $(2.2, 1.78)$).\n- Using the calibrated scale from (b), read $x' = (1.3 \\pm 0.2)\\ \\text{ly}$.\n\n**Alternative 2 (Lorentz transformation):**\n- Event $\\text{R}$ has $x = 4.00\\ \\text{ly}$ and $ct = 4.00\\ \\text{ly}$ in $\\text{S}$.\n- $x' = \\gamma(x - vt) = \\frac{5}{3}(4.00 - 0.80 \\times 4.00) = 1.33\\ \\text{ly}$."
+   }
+  ],
+  "finalAnswerLatex": "(a) $4/5 = 0.80c$; (b)(i) $ct' = \\frac{5}{3}(0.60) = 1.00\\ \\text{ly}$; (b)(ii) $\\text{P}$ at intersection of line from $(0, 0.60)$ parallel to $x'$ with $ct'$ axis; (c)(i) $\\text{R}$ at $(4, 4)$; (c)(ii) $1.33\\ \\text{ly}$ ($1.3 \\pm 0.2\\ \\text{ly}$)",
+  "msNotes": "In (b)(i), working must be shown for MP2. In (b)(ii), a correctly placed P without construction lines earns both marks. In (c)(i), MP2 is allowed even if only one of the two intersecting lines is drawn."
+ },
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q5",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q5",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 5,
+  "section": "B",
+  "questionType": "short",
+  "marks": 8,
+  "calculator": true,
+  "topic": 13,
+  "subtopic": "Opt A",
+  "archetype": "Reference Frames & Lorentz Transformations",
+  "difficulty": "Medium",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 13,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q5_p13_fig1.png"
+  ],
+  "statementLatex": "A muon is an unstable particle with a half-life of $1.56\\ \\mu\\text{s}$ as measured in the muon's rest frame. Muons are produced in a laboratory and are all directed at a speed $0.866c$ towards a muon detector. The gamma factor ($\\gamma$) for this speed is $2.00$. The detector, according to observers in the laboratory, is a distance $D$ from the muon source.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "According to laboratory observers $\\frac{\\text{number of muons detected}}{\\text{number of muons produced}} = \\frac{1}{2}$.\n\nCalculate $D$."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 1,
+    "promptLatex": "In the muon source rest frame (frame $\\text{S}$), the detector is approaching at a speed $0.866c$.\n\nIn frame $\\text{S}$, show that the distance travelled by the detector when it meets the muon source is $405\\ \\text{m}$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "In frame $\\text{S}$, determine the time taken for the detector to reach the muon source."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Calculate, using the answers to (b)(i) and (b)(ii), the ratio $\\frac{\\text{number of muons detected}}{\\text{number of muons produced}}$ in $\\text{S}$."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "Comment on the ratios in (a) and (c)."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Calculate laboratory distance D using time dilation",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Since half the muons decay, the flight time in the lab frame equals one dilated half-life:\n\n$$T_{1/2} = \\gamma t_{1/2} = 2.00 \\times 1.56 \\times 10^{-6} = 3.12 \\times 10^{-6}\\ \\text{s}$$\n\n$$D = v T_{1/2} = 0.866 \\times 3.00 \\times 10^8 \\times 3.12 \\times 10^{-6} = 811\\ \\text{m}$$"
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Length contraction of distance D in frame S",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "$$d = \\frac{D}{\\gamma} = \\frac{811}{2.00} = 405\\ \\text{m}$$\n\n*(Or $0.866c \\times 1.56 \\times 10^{-6}\\ \\text{s} = 405\\ \\text{m}$.)*"
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Transit time in frame S",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "$$t = \\frac{405}{0.866 \\times 3.00 \\times 10^8} = 1.56\\ \\mu\\text{s}$$"
+   },
+   {
+    "part": "(c)",
+    "title": "Fraction of muons detected in frame S",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "The transit time $1.56\\ \\mu\\text{s}$ equals one proper half-life in the muon rest frame, so the ratio is $\\frac{1}{2}$."
+   },
+   {
+    "part": "(d)",
+    "title": "Compare ratios across inertial frames",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "- The two ratios are the same ($\\frac{1}{2}$).\n- The number of detected particles (count rates / physical events) cannot vary from one inertial reference frame to another."
+   }
+  ],
+  "finalAnswerLatex": "(a) $811\\ \\text{m}$; (b)(i) $405\\ \\text{m}$; (b)(ii) $1.56\\ \\mu\\text{s}$; (c) $\\frac{1}{2}$; (d) same ratio because event counts are frame-invariant",
+  "msNotes": "In (b)(i), working must be shown. In (a), (b)(ii) and (c), bald correct answers earn full marks. In (d), no ECF is allowed from (c), though a well-discussed statement that count rates cannot vary scores 2 marks even if (c) was wrong or omitted."
+ },
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q6",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q6",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 6,
+  "section": "B",
+  "questionType": "extended",
+  "marks": 10,
+  "calculator": true,
+  "topic": 13,
+  "subtopic": "Opt B",
+  "archetype": "Rigid Body Mechanics & Rotational Dynamics",
+  "difficulty": "Medium",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 15,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q6_p15_fig1.png"
+  ],
+  "statementLatex": "A uniform rod of length $1.20\\ \\text{m}$ is at rest on a horizontal surface. The rod is pivoted at its centre so that it is free to rotate about a vertical axis through the centre.\n\nA particle of mass $0.200\\ \\text{kg}$ moving with speed $12.0\\ \\text{m s}^{-1}$ collides with and sticks to one end of the rod.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "The moment of inertia of the rod about the axis is $0.180\\ \\text{kg m}^2$. Show that the moment of inertia of the rod-particle system is about $0.25\\ \\text{kg m}^2$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Show that the angular speed of the system immediately after the collision is about $5.7\\ \\text{rad s}^{-1}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Calculate the energy lost during the collision."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 1,
+    "promptLatex": "A frictional torque of magnitude $0.152\\ \\text{N m}$ acts on the system just after it begins to rotate.\n\nCalculate the angular deceleration of the rod."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 2,
+    "promptLatex": "Calculate the number of revolutions made by the rod until it stops rotating."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "In another situation the rod rests on a horizontal frictionless surface with no pivot. Predict, without calculation, the motion of the rod-particle system after the collision."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Total moment of inertia",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "The particle sticks at distance $r = \\frac{1.20}{2} = 0.60\\ \\text{m}$ from the pivot:\n\n$$I = 0.180 + 0.200 \\times 0.60^2 = 0.252\\ \\text{kg m}^2 \\approx 0.25\\ \\text{kg m}^2$$"
+   },
+   {
+    "part": "(b)",
+    "title": "Angular speed via conservation of angular momentum",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Initial angular momentum of the particle about the pivot (equivalent to $I_{\\text{p}}\\omega_{\\text{p}}$ with $\\omega_{\\text{p}} = 12.0/0.60 = 20\\ \\text{rad s}^{-1}$):\n\n$$L = mvr = 0.200 \\times 12.0 \\times 0.60 = 1.44\\ \\text{J s}$$\n\nEquating to the system angular momentum $I\\omega$:\n\n$$\\omega = \\frac{1.44}{0.252} = 5.71\\ \\text{rad s}^{-1} \\approx 5.7\\ \\text{rad s}^{-1}$$"
+   },
+   {
+    "part": "(c)",
+    "title": "Kinetic energy lost in inelastic collision",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "$$\\Delta E_{\\text{k}} = \\frac{1}{2} m v^2 - \\frac{1}{2} I \\omega^2 = \\frac{1}{2}(0.200)(12.0)^2 - \\frac{1}{2}(0.252)(5.71)^2 = 14.4 - 4.11 = 10.3\\ \\text{J}$$"
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Calculate angular deceleration",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "$$\\alpha = \\frac{\\Gamma}{I} = \\frac{0.152}{0.252} = 0.603\\ \\text{rad s}^{-2}$$"
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Number of revolutions before stopping",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Using $0 = \\omega^2 - 2\\alpha\\theta$:\n\n$$\\theta = \\frac{5.71^2}{2 \\times 0.603} = 27.0\\ \\text{rad}$$\n\n$$N = \\frac{\\theta}{2\\pi} = \\frac{27.0}{2\\pi} = 4.3\\ \\text{revolutions}$$"
+   },
+   {
+    "part": "(e)",
+    "title": "Motion of unpivoted rod-particle system",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "- The rod-particle system rotates (about its new centre of mass).\n- The centre of mass moves along a straight line parallel to the particle's initial velocity (at constant linear speed)."
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.252\\ \\text{kg m}^2$; (b) $5.71\\ \\text{rad s}^{-1}$; (c) $10.3\\ \\text{J}$; (d)(i) $0.603\\ \\text{rad s}^{-2}$; (d)(ii) $4.3$; (e) rotates about centre of mass while centre of mass translates in a straight line parallel to initial velocity",
+  "msNotes": "In (b), working or answer to at least 3 s.f. must be shown for MP2. In (c), $11.5\\ \\text{J}$ (from omitting the particle's moment of inertia) scores 1 mark and is not penalized again in (d)(i). In (d)(i), negative values are accepted. In (e), mentioning translational motion without stating it is in a straight line parallel to the initial velocity does not earn MP2."
+ },
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q7",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q7",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 7,
+  "section": "B",
+  "questionType": "extended",
+  "marks": 10,
+  "calculator": true,
+  "topic": 13,
+  "subtopic": "Opt B",
+  "archetype": "Thermodynamics & Heat Engines",
+  "difficulty": "Medium",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 17,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q7_p17_fig1.png"
+  ],
+  "statementLatex": "The $pV$ diagram shows a heat engine cycle consisting of adiabatic, isothermal and isovolumetric parts. The working substance of the engine is an ideal gas.\n\nThe following data are available:\n- $p_{\\text{A}} = 5.00 \\times 10^5\\ \\text{Pa}$\n- $V_{\\text{A}} = 2.00 \\times 10^{-3}\\ \\text{m}^3$\n- $T_{\\text{A}} = 602\\ \\text{K}$\n- $p_{\\text{B}} = 3.00 \\times 10^4\\ \\text{Pa}$\n- $p_{\\text{C}} = 4.60 \\times 10^3\\ \\text{Pa}$",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Suggest why $\\text{AC}$ is the adiabatic part of the cycle."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Show that the volume at $\\text{C}$ is $3.33 \\times 10^{-2}\\ \\text{m}^3$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Suggest, for the change $\\text{A} \\rightarrow \\text{B}$, whether the entropy of the gas is increasing, decreasing or constant."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "Calculate the thermal energy (heat) taken out of the gas from $\\text{B}$ to $\\text{C}$."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "The highest and lowest temperatures of the gas during the cycle are $602\\ \\text{K}$ and $92\\ \\text{K}$.\n\nThe efficiency of this engine is about $0.6$. Outline how these data are consistent with the second law of thermodynamics."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Identify adiabatic curve AC",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "**Method 1:** Considering expansions from $\\text{A}$, an adiabatic expansion lowers the temperature (whereas an isothermal expansion keeps temperature constant), so the adiabatic curve $\\text{AC}$ must be the steeper curve.\n\n**Alternative 2:** Along the isovolumetric drop $\\text{B} \\rightarrow \\text{C}$, the pressure and temperature decrease, so the return process $\\text{C} \\rightarrow \\text{A}$ must raise the temperature back up (via adiabatic compression)."
+   },
+   {
+    "part": "(b)",
+    "title": "Calculate volume at C",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "**Method 1 (adiabatic relation for monatomic ideal gas):**\n\n$$p_{\\text{A}} V_{\\text{A}}^{5/3} = p_{\\text{C}} V_{\\text{C}}^{5/3} \\implies V_{\\text{C}} = \\left(\\frac{p_{\\text{A}}}{p_{\\text{C}}}\\right)^{\\frac{3}{5}} V_{\\text{A}}$$\n\n$$V_{\\text{C}} = \\left(\\frac{5.00 \\times 10^5}{4.60 \\times 10^3}\\right)^{\\frac{3}{5}} \\times 2.00 \\times 10^{-3} = 3.333 \\times 10^{-2}\\ \\text{m}^3$$\n\n**Alternative 2 (isothermal $\\text{AB}$ and isovolumetric $\\text{BC}$):**\n\n$V_{\\text{C}} = V_{\\text{B}}$ and $p_{\\text{A}}V_{\\text{A}} = p_{\\text{B}}V_{\\text{B}}$, so $V_{\\text{C}} = \\frac{5.00 \\times 10^5 \\times 2.00 \\times 10^{-3}}{3.00 \\times 10^4} = 3.333 \\times 10^{-2}\\ \\text{m}^3$."
+   },
+   {
+    "part": "(c)",
+    "title": "Entropy change during isothermal expansion AB",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "- The entropy is **increasing**.\n- During the isothermal expansion $\\text{A} \\rightarrow \\text{B}$, thermal energy is supplied to the gas ($\\Delta Q > 0$) at constant temperature, so $\\Delta S = \\frac{\\Delta Q}{T} > 0$."
+   },
+   {
+    "part": "(d)",
+    "title": "Heat removed during isovolumetric cooling BC",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Since $\\text{B} \\rightarrow \\text{C}$ is isovolumetric ($W = 0$), for a monatomic ideal gas:\n\n$$Q = \\Delta U = \\frac{3}{2} V_{\\text{C}} \\Delta p = \\frac{3}{2} \\times 3.333 \\times 10^{-2} \\times (3.00 \\times 10^4 - 4.60 \\times 10^3) = 1270\\ \\text{J}$$\n\n*(Alternatively, find $nR = \\frac{p_{\\text{A}}V_{\\text{A}}}{T_{\\text{A}}} = 1.661\\ \\text{J K}^{-1}$ and $T_{\\text{C}} = \\frac{p_{\\text{C}}V_{\\text{C}}}{nR} = 92.2\\ \\text{K}$, giving $\\Delta U = \\frac{3}{2}(1.661)(602 - 92.2) = 1270\\ \\text{J}$.)*"
+   },
+   {
+    "part": "(e)",
+    "title": "Compare efficiency with Carnot limit",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "The maximum theoretical (Carnot) efficiency between $T_{\\text{H}} = 602\\ \\text{K}$ and $T_{\\text{C}} = 92\\ \\text{K}$ is:\n\n$$e_{\\text{C}} = 1 - \\frac{92}{602} = 0.847$$\n\nSince the engine's efficiency ($0.6$) satisfies $e < e_{\\text{C}}$, the data are consistent with the second law of thermodynamics."
+   }
+  ],
+  "finalAnswerLatex": "(a) Adiabatic curve is steeper / raises temperature on compression; (b) $3.333 \\times 10^{-2}\\ \\text{m}^3$; (c) increasing; (d) $1270\\ \\text{J}$; (e) $e_{\\text{C}} = 0.847 > 0.6$, consistent with the second law",
+  "msNotes": "In (b), working or an answer to at least 4 s.f. must be shown for MP2. In (d), negative values ($-1270\\ \\text{J}$) are accepted and a bald correct answer scores 2 marks. In (e), 0 marks are awarded if no Carnot efficiency calculation is shown."
+ },
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q8",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q8",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 8,
+  "section": "B",
+  "questionType": "extended",
+  "marks": 10,
+  "calculator": true,
+  "topic": 13,
+  "subtopic": "Opt C",
+  "archetype": "Lenses, Mirrors & Optical Instruments",
+  "difficulty": "Medium",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 19,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q8_p19_fig1.png",
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q8_p20_fig1.png"
+  ],
+  "statementLatex": "A converging lens is placed between an object and a screen. An image of the object is formed on the screen.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Draw a ray to locate the focal point of the lens. Label this point with the letter $\\text{F}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "The focal length of the lens is $4.0\\ \\text{cm}$ and the height of the image is half the height of the object. Determine the distance of the object from the lens."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 1,
+    "promptLatex": "The lens suffers from spherical aberration.\n\nDraw lines to complete the rays in the diagram."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 1,
+    "promptLatex": "Describe the effect of spherical aberration on the image formed by the lens."
+   },
+   {
+    "label": "(c)(iii)",
+    "marks": 1,
+    "promptLatex": "State how spherical aberration may be corrected."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 2,
+    "promptLatex": "A simple optical astronomical refracting telescope consists of an objective lens of focal length $75\\ \\text{cm}$ and an eyepiece of focal length $4.0\\ \\text{cm}$. The telescope is used to view the Moon. The Moon subtends an angle of $0.51^{\\circ}$ at the unaided eye.\n\nCalculate the angle subtended by the Moon when viewed through the telescope."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 1,
+    "promptLatex": "The telescope is now turned around so that the eye of the observer is behind the objective lens. State the change, if any, in the image of the Moon."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Construct ray to locate focal point F",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Draw a ray from the top of the object parallel to the principal axis to the lens, then straight to the tip of the inverted image on the screen; label $\\text{F}$ where this refracted ray crosses the principal axis (or draw a ray from the object tip through the left focal point $\\text{F}$ on the principal axis to the lens, then parallel to the axis to the image tip)."
+   },
+   {
+    "part": "(b)",
+    "title": "Calculate object distance u",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "gdcTip": null,
+    "contentLatex": "For a real inverted image half the object's height:\n\n$$m = -\\frac{v}{u} = -\\frac{1}{2} \\implies v = \\frac{u}{2}$$\n\nSubstitute into the thin-lens equation $\\frac{1}{u} + \\frac{1}{v} = \\frac{1}{f}$:\n\n$$\\frac{1}{u} + \\frac{2}{u} = \\frac{1}{4.0} \\implies \\frac{3}{u} = \\frac{1}{4.0}$$\n\n$$u = 12\\ \\text{cm}$$"
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Complete rays showing spherical aberration",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Draw the extreme (outer) ray refracting more strongly so that it crosses the principal axis **closer** to the lens than the paraxial (inner) ray."
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Effect of spherical aberration on image",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "The image is curved, blurred, distorted, or poorly focused."
+   },
+   {
+    "part": "(c)(iii)",
+    "title": "Correction of spherical aberration",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Block non-paraxial rays (reduce aperture / use a stop so only rays closer to the axis pass) or use an aspherical/parabolic lens (or additional compensating lens/plate)."
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Calculate magnified angular size of Moon",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Angular magnification:\n\n$$M = \\frac{f_{\\text{o}}}{f_{\\text{e}}} = \\frac{75}{4.0} = 18.75$$\n\n$$\\theta' = M\\theta = 18.75 \\times 0.51^{\\circ} = 9.6^{\\circ}$$"
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Effect of reversing telescope",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "The image of the Moon would be (much) smaller."
+   }
+  ],
+  "finalAnswerLatex": "(a) Parallel ray refracting through $\\text{F}$ to image tip; (b) $12\\ \\text{cm}$; (c)(i) outer ray crosses axis closer to lens than paraxial ray; (c)(ii) blurred/curved/distorted; (c)(iii) reduce aperture / aspherical lens; (d)(i) $9.6^{\\circ}$; (d)(ii) much smaller",
+  "msNotes": "In (b), because the diagram is not to scale, measuring from the diagram scores 0; a bald correct answer scores 3 marks, and a sign mistake in MP1 still earns MP1 but no ECF."
+ },
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q9",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q9",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 9,
+  "section": "B",
+  "questionType": "extended",
+  "marks": 10,
+  "calculator": true,
+  "topic": 13,
+  "subtopic": "Opt C",
+  "archetype": "Fibre Optics",
+  "difficulty": "Medium",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 23,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q9_p23_fig1.png",
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q9_p24_fig1.png",
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q9_p26_fig1.png"
+  ],
+  "statementLatex": "A ray of monochromatic light is incident on an optical fibre making an angle of $\\theta$ with the normal. The refractive index of the core is $1.500$ and the refractive index of the cladding is $1.489$.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 2,
+    "promptLatex": "Calculate the critical angle $\\theta_{\\text{c}}$ at the core-cladding boundary."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "Determine the maximum value of $\\theta$ such that the ray is incident on the core-cladding boundary at an angle greater than the critical angle."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "The diagram shows two rays following different paths in the optical fibre. Ray $1$ travels along the axis of the fibre. Ray $2$ is incident on the core-cladding boundary at an angle $\\varphi$ just greater than $\\theta_{\\text{c}}$.\n\nThe length of the optical fibre is $1\\ \\text{km}$. Show that the time delay between the arrival of the two rays at the end of the optical fibre is about $37\\ \\text{ns}$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 2,
+    "promptLatex": "A signal transmitted by the optical fibre consists of very narrow digital pulses. The pulses are $37\\ \\text{ns}$ apart. The graph shows the variation with time of the amplitude of two consecutive pulses input to the optical fibre.\n\nSketch, on the axes, the variation with time of the amplitude of the two pulses after they have travelled by all possible ray paths along a $1\\ \\text{km}$ length of the optical fibre."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 1,
+    "promptLatex": "State what would happen when the input pulses are separated by less than $37\\ \\text{ns}$."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Calculate critical angle at core-cladding interface",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "$$1.500 \\sin\\theta_{\\text{c}} = 1.489 \\sin 90^{\\circ}$$\n\n$$\\theta_{\\text{c}} = \\arcsin\\left(\\frac{1.489}{1.500}\\right) = 83.06^{\\circ}\\ (\\text{or } 1.45\\ \\text{rad})$$"
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Find maximum acceptance angle theta",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "The maximum angle inside the core relative to the axis is $90^{\\circ} - \\theta_{\\text{c}} = 90^{\\circ} - 83.06^{\\circ} = 6.94^{\\circ}$. By Snell's law at the air-core boundary:\n\n$$1.00 \\sin\\theta_{\\max} = 1.500 \\sin(90^{\\circ} - 83.06^{\\circ})$$\n\n$$\\theta_{\\max} = 10.4^{\\circ}$$"
+   },
+   {
+    "part": "(b)",
+    "title": "Calculate waveguide dispersion time delay",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "gdcTip": null,
+    "contentLatex": "- While ray $1$ travels $1.00\\ \\text{km}$ along the axis, ray $2$ travels a path length:\n\n$$L_2 = \\frac{1.00\\ \\text{km}}{\\sin\\theta_{\\text{c}}} = \\frac{1.00}{\\sin 83.06^{\\circ}} = 1.0074\\ \\text{km}$$\n\n- The speed of light in the core is:\n\n$$v = \\frac{c}{1.500} = 2.00 \\times 10^8\\ \\text{m s}^{-1}$$\n\n- Therefore the time delay is:\n\n$$\\Delta t = \\frac{\\Delta L}{v} = \\frac{0.0074 \\times 10^3}{2.0 \\times 10^8} = 36.7\\ \\text{ns} \\approx 37\\ \\text{ns}$$"
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Sketch dispersed received pulses",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "- Sketch two rounded pulses of lower amplitude than the input pulses, centred symmetrically on the two dashed lines (or broadened forward by $37\\ \\text{ns}$).\n- Because the pulse broadening equals the $37\\ \\text{ns}$ separation, the two received pulses are **just starting to overlap** at the base."
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Effect of smaller pulse separation",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "The received pulses would overlap and merge, so the signal/information would be lost."
+   }
+  ],
+  "finalAnswerLatex": "(a)(i) $83.06^{\\circ}$ ($83^{\\circ}$ / $1.45\\ \\text{rad}$); (a)(ii) $10.4^{\\circ}$ ($11^{\\circ}$); (b) $36.7\\ \\text{ns}$ ($\\approx 37\\ \\text{ns}$); (c)(i) two lower rounded pulses just touching/overlapping; (c)(ii) pulses overlap and signal is lost",
+  "msNotes": "ECF from (a)(i) is allowed in (a)(ii) and (b). In (b), time for ray 1 is $5000\\ \\text{ns}$ and for ray 2 is $5036.9\\ \\text{ns}$; at least 3 s.f. working or answer is required for MP3."
+ },
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q10",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q10",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 10,
+  "section": "B",
+  "questionType": "short",
+  "marks": 1,
+  "calculator": true,
+  "topic": 13,
+  "subtopic": "Opt D",
+  "archetype": "Stellar Quantities & Parallax",
+  "difficulty": "Easy",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 27,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Distinguish between open stellar clusters and globular stellar clusters."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Distinguish open and globular clusters",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Any one valid distinction:\n- Open clusters are irregular in shape, whereas globular clusters are spherical.\n- Open clusters have few stars, whereas globular clusters have many stars.\n- Open clusters contain young (active) stars, whereas globular clusters contain old (mostly dead) stars.\n- Open clusters are less dense, whereas globular clusters are more dense."
+   }
+  ],
+  "finalAnswerLatex": "Open clusters are irregular, less dense, with fewer/younger stars; globular clusters are spherical, denser, with many older stars",
+  "msNotes": "Stating only that open clusters are bigger / have stars further apart, or that globular clusters are 'round' (instead of spherical), is insufficient."
+ },
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q11",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q11",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 11,
+  "section": "B",
+  "questionType": "extended",
+  "marks": 10,
+  "calculator": true,
+  "topic": 13,
+  "subtopic": "Opt D",
+  "archetype": "Stellar Characteristics, HR Diagram & Evolution",
+  "difficulty": "Medium",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 27,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q11_p27_fig1.png"
+  ],
+  "statementLatex": "The graph shows an incomplete Hertzsprung-Russell (HR) diagram. The position of the Sun and three other stars, $\\text{A}$, $\\text{B}$ and $\\text{C}$, are shown.\n\n$M_{\\odot}$, $R_{\\odot}$ and $L_{\\odot}$ are the mass, radius and luminosity of the Sun.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "The mass of star $\\text{A}$ is $52\\ M_{\\odot}$. Show that the luminosity of star $\\text{A}$ is about $10^6\\ L_{\\odot}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Determine the radius of star $\\text{B}$ in terms of $R_{\\odot}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Describe the main stages in the evolution of star $\\text{A}$ after leaving the main sequence."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "The luminosity of star $\\text{C}$ is $2.4 \\times 10^{23}\\ \\text{W}$ and its apparent brightness is $4.1 \\times 10^{-14}\\ \\text{W m}^{-2}$. Determine the distance, in $\\text{pc}$, to star $\\text{C}$."
+   },
+   {
+    "label": "(e)",
+    "marks": 1,
+    "promptLatex": "Suggest whether the method of stellar parallax can be used to measure the distance to star $\\text{C}$."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Luminosity of star A from mass-luminosity law",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "$$L = L_{\\odot} \\times 52^{3.5} = 1.01 \\times 10^6\\ L_{\\odot} \\approx 10^6\\ L_{\\odot}$$"
+   },
+   {
+    "part": "(b)",
+    "title": "Radius of star B via Stefan-Boltzmann law",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "gdcTip": null,
+    "contentLatex": "From the HR diagram, star $\\text{B}$ has the same luminosity as $\\text{A}$ ($L_{\\text{B}} = L_{\\text{A}} = 10^6\\ L_{\\odot}$) and surface temperature $T_{\\text{B}} = 3.0 \\times 10^3\\ \\text{K}$ (half the Sun's $6.0 \\times 10^3\\ \\text{K}$). Using $L = 4\\pi R^2 \\sigma T^4$:\n\n$$\\frac{L_{\\text{B}}}{L_{\\odot}} = \\left(\\frac{R_{\\text{B}}}{R_{\\odot}}\\right)^2 \\left(\\frac{3.0}{6.0}\\right)^4 \\implies 1.0 \\times 10^6 = \\left(\\frac{R_{\\text{B}}}{R_{\\odot}}\\right)^2 \\frac{1}{16}$$\n\n$$\\frac{R_{\\text{B}}}{R_{\\odot}} = \\sqrt{1.0 \\times 10^6 \\times 16} = 4 \\times 10^3$$"
+   },
+   {
+    "part": "(c)",
+    "title": "Post-main-sequence evolution of high-mass star A",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "gdcTip": null,
+    "contentLatex": "- Star $\\text{A}$ expands and cools to become a **red supergiant** star.\n- It then explodes in a **supernova**.\n- This leaves behind a **neutron star** or **black hole** (given $M_{\\text{A}} = 52\\ M_{\\odot}$, the remnant exceeds the Oppenheimer-Volkoff limit and forms a black hole)."
+   },
+   {
+    "part": "(d)",
+    "title": "Distance to star C in parsecs",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Using $b = \\frac{L}{4\\pi d^2}$:\n\n$$d = \\sqrt{\\frac{L}{4\\pi b}} = \\sqrt{\\frac{2.4 \\times 10^{23}}{4\\pi \\times 4.1 \\times 10^{-14}}} = 6.8 \\times 10^{17}\\ \\text{m}$$\n\nConverting to parsecs ($1\\ \\text{pc} = 3.09 \\times 10^{16}\\ \\text{m}$):\n\n$$d = \\frac{6.8 \\times 10^{17}}{3.09 \\times 10^{16}} \\approx 22\\ \\text{pc}$$"
+   },
+   {
+    "part": "(e)",
+    "title": "Feasibility of stellar parallax for star C",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Yes, $22\\ \\text{pc}$ is well within the stellar parallax limit (about $100\\ \\text{pc}$ from Earth, or up to $\\sim 1000\\ \\text{pc}$ with space telescopes)."
+   }
+  ],
+  "finalAnswerLatex": "(a) $52^{3.5} L_{\\odot} = 1.01 \\times 10^6\\ L_{\\odot}$; (b) $4 \\times 10^3\\ R_{\\odot}$; (c) red supergiant $\\rightarrow$ supernova $\\rightarrow$ neutron star or black hole; (d) $22\\ \\text{pc}$; (e) yes, well within the parallax limit",
+  "msNotes": "In (a) working must be seen. In (b) bald correct answer scores 3 marks; no ECF from MP2 to MP3. In (c) mentioning either neutron star or black hole earns MP3. In (e) both $100\\ \\text{pc}$ and $1000\\ \\text{pc}$ limits are accepted, with ECF from (d)."
+ },
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q12",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q12",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 12,
+  "section": "B",
+  "questionType": "short",
+  "marks": 4,
+  "calculator": true,
+  "topic": 13,
+  "subtopic": "Opt D",
+  "archetype": "Cosmology & Hubble's Law",
+  "difficulty": "Easy",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 29,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A distant galaxy emits light of wavelength $486\\ \\text{nm}$. The light received on Earth has wavelength $512\\ \\text{nm}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Determine the recession speed of the galaxy."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Estimate the distance to the galaxy in $\\text{pc}$. Take the Hubble constant as $72\\ \\text{km s}^{-1}\\text{Mpc}^{-1}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Astrophysicists continue to seek an accurate value of the Hubble constant. State the importance of this constant for cosmology."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Calculate recession speed from Doppler shift",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "gdcTip": null,
+    "contentLatex": "$$\\frac{v}{c} = \\frac{\\Delta\\lambda}{\\lambda_0} = \\frac{512 - 486}{486} = 0.0535$$\n\n$$v = 0.0535 \\times 3.00 \\times 10^8 = 1.6 \\times 10^7\\ \\text{m s}^{-1} = 1.6 \\times 10^4\\ \\text{km s}^{-1}$$"
+   },
+   {
+    "part": "(b)",
+    "title": "Estimate distance using Hubble's law",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "$$d = \\frac{v}{H_0} = \\frac{1.6 \\times 10^4\\ \\text{km s}^{-1}}{72\\ \\text{km s}^{-1}\\text{Mpc}^{-1}} = 222\\ \\text{Mpc} \\approx 220\\ \\text{Mpc}$$\n\nIn parsecs: $d = 2.2 \\times 10^8\\ \\text{pc}$."
+   },
+   {
+    "part": "(c)",
+    "title": "Cosmological importance of Hubble constant",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "It is related to (used to estimate) the age of the universe, or used to test cosmological models of the universe, or used to determine distances to galaxies."
+   }
+  ],
+  "finalAnswerLatex": "(a) $1.6 \\times 10^4\\ \\text{km s}^{-1}$ ($1.6 \\times 10^7\\ \\text{m s}^{-1}$ or $0.053c$); (b) $2.2 \\times 10^8\\ \\text{pc}$ ($220\\ \\text{Mpc}$); (c) determines age/distances/models of the universe",
+  "msNotes": "In (a) $0.053c$ and answers in $\\text{m s}^{-1}$ are accepted; bald correct answer earns 2 marks. In (b) the question asks for $\\text{pc}$ while the official markscheme writes $222 \\approx 220\\ \\text{Mpc}$ ($2.2 \\times 10^8\\ \\text{pc}$); ECF applies from (a)."
+ },
+ {
+  "id": "phys-sl-2023-May-P3-TZ1-Q13",
+  "subject": "physics",
+  "level": "SL",
+  "syllabus": "2016",
+  "source": "2023 May P3 TZ1 (SL) · Q13",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 13,
+  "section": "B",
+  "questionType": "short",
+  "marks": 5,
+  "calculator": true,
+  "topic": 13,
+  "subtopic": "Opt D",
+  "archetype": "Cosmology & Hubble's Law",
+  "difficulty": "Easy",
+  "pdfFile": "IB Physics SL Paper 3 TZ1 May 2023.pdf",
+  "pdfPage": 30,
+  "msFile": "IB Physics SL Paper 3 TZ1 May 2023 markscheme.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2023-May-P3-TZ1_Q13_p30_fig1.png"
+  ],
+  "statementLatex": "",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Describe how the existence of the cosmic microwave background (CMB) radiation is evidence of a Hot Big Bang."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 1,
+    "promptLatex": "Draw, on the axes, a graph to show the variation of the intensity of the CMB with wavelength $\\lambda$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Suggest how your graph can be used to estimate the temperature of the CMB."
+   }
+  ],
+  "options": [],
+  "correctOption": null,
+  "gdcTip": null,
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "CMB as evidence for the Hot Big Bang",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Any three of:\n- The radiation filling the early universe was at a very high temperature.\n- The observed CMB at $\\approx 3\\ \\text{K}$ ($2.7\\ \\text{K}$) shows cooling of this radiation.\n- The cooling/redshift occurred due to the expansion (stretching) of space.\n- The CMB is homogeneous and isotropic.\n- It was predicted by the Big Bang theory."
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Sketch CMB black-body spectrum",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Draw a standard black-body radiation curve starting near $(0, 0)$, rising steeply to a single peak at $\\lambda_{\\max}$, and decaying asymptotically towards zero at long wavelengths."
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Estimate CMB temperature from Wien's law",
+    "marks": [
+     "MP1"
+    ],
+    "gdcTip": null,
+    "contentLatex": "Identify the peak wavelength $\\lambda_{\\max}$ from the graph **and** apply Wien's displacement law ($\\lambda_{\\max} T = 2.90 \\times 10^{-3}\\ \\text{m K}$)."
+   }
+  ],
+  "finalAnswerLatex": "(a) Early hot radiation cooled to $\\sim 3\\ \\text{K}$ by expansion, isotropic/homogeneous as predicted by Big Bang; (b)(i) standard black-body curve; (b)(ii) read peak wavelength and apply Wien's law",
+  "msNotes": "In (a) maximum 3 marks from the five listed points."
+ }
+]

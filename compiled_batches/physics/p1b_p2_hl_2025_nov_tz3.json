@@ -1,0 +1,493 @@
+[
+  {
+    "id": "phys-hl-2025-November-P2-TZ3-Q5",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 November 2025.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics HL Paper 2 TZ3 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ3 (HL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 15,
+    "subtopic": "B.4",
+    "secondarySubtopics": [
+      "B.3"
+    ],
+    "archetype": "First Law, Entropy & Heat Engines",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ3_Q5_p15_fig1.png"
+    ],
+    "statementLatex": "The graph shows the cycle of a heat engine operating with an ideal monatomic gas ($P / \\text{kPa}$ against $V / 10^{-2}\\ \\text{m}^3$). It consists of three stages: an isothermal $\\text{A} \\rightarrow \\text{B}$, an isobaric $\\text{B} \\rightarrow \\text{C}$ and an adiabatic $\\text{C} \\rightarrow \\text{A}$.\n\nThe temperature at A is $560\\ \\text{K}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that the thermal energy transferred from the gas along $\\text{B} \\rightarrow \\text{C}$ is about $700\\ \\text{J}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "The work done along $\\text{A} \\rightarrow \\text{B}$ is $840\\ \\text{J}$. Calculate the efficiency of the engine."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate heat rejected along isobaric compression B -> C",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Along the isobaric process $\\text{B} \\rightarrow \\text{C}$, $P = 22\\ \\text{kPa} = 22 \\times 10^{3}\\ \\text{Pa}$, $V_{\\text{B}} = 4.5 \\times 10^{-2}\\ \\text{m}^3$, and $V_{\\text{C}} = 3.2 \\times 10^{-2}\\ \\text{m}^3$.\n\nUsing $\\Delta U = \\frac{3}{2} n R \\Delta T = \\frac{3}{2} P \\Delta V$ and the first law $Q = \\Delta U + W = \\frac{3}{2} P \\Delta V + P \\Delta V = \\frac{5}{2} P \\Delta V$:\n\n$$Q = \\frac{5}{2} \\times 22 \\times 10^{3} \\times (3.2 - 4.5) \\times 10^{-2} = -7.15 \\times 10^{2}\\ \\text{J} \\approx -700\\ \\text{J}$$\n\n*(So about $700\\ \\text{J}$ of thermal energy is transferred from the gas.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate engine efficiency from heat input and output",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Along the isothermal expansion $\\text{A} \\rightarrow \\text{B}$, $\\Delta U = 0$, so the heat input is $Q_{\\text{in}} = \\Delta U + W = 840\\ \\text{J}$. No heat is exchanged along adiabatic $\\text{C} \\rightarrow \\text{A}$, so $Q_{\\text{out}} = 715\\ \\text{J}$.\n\n$$\\eta = \\frac{W_{\\text{net}}}{Q_{\\text{in}}} = \\frac{Q_{\\text{in}} - Q_{\\text{out}}}{Q_{\\text{in}}} = \\frac{840 - 715}{840} = 0.149 \\approx 0.15\\ \\text{(or } 15\\%\\text{)}$$\n\n*(Alternative: Estimating the enclosed loop area by counting squares gives $W_{\\text{net}} = 125 \\pm 20\\ \\text{J}$ and $\\eta = \\dfrac{125}{840} = 0.15 \\pm 0.02$.)*",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $715\\ \\text{J}$ (approx. $700\\ \\text{J}$); (b) $0.15$ (or $15\\%$)",
+    "msNotes": "In (a), absence of a minus sign is not penalized, and using n = 0.21 mol is allowed. In (b), eta = 0.17 is allowed if the rounded 700 J is used."
+  },
+  {
+    "id": "phys-hl-2025-November-P2-TZ3-Q6",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 November 2025.pdf",
+    "pdfPage": 16,
+    "msFile": "IB Physics HL Paper 2 TZ3 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ3 (HL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 4,
+    "topic": 14,
+    "subtopic": "A.4",
+    "secondarySubtopics": [
+      "A.2",
+      "A.3"
+    ],
+    "archetype": "Torque, Moment of Inertia & Angular Momentum",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ3_Q6_p16_fig1.png"
+    ],
+    "statementLatex": "Two blocks of mass $m$ and $2m$ are connected with a string that goes over a pulley of mass $m$.\n\nWhen the blocks are released, the pulley turns about the axle as the blocks move. The string does not slip relative to the pulley. The radius of the pulley is $r$ and its moment of inertia about the axle is $\\dfrac{mr^2}{2}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that the acceleration $a$ of the blocks is given by $a = \\dfrac{2g}{7}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Suggest whether the angular momentum of the pulley–blocks system is conserved."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Apply rotational and translational dynamics (or energy conservation)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "**Method 1 (Newton's second law for blocks and pulley):**\n\n- For the two blocks: $2mg - T_1 = 2ma$ and $T_2 - mg = ma$.\n- For the pulley ($I = \\frac{1}{2}mr^2$, $\\alpha = a/r$): $(T_1 - T_2)r = I\\alpha = \\dfrac{mr^2}{2} \\cdot \\dfrac{a}{r} \\implies T_1 - T_2 = \\dfrac{ma}{2}$.\n- Adding the block equations gives $mg - (T_1 - T_2) = 3ma \\implies mg - \\dfrac{ma}{2} = 3ma \\implies mg = \\dfrac{7}{2}ma \\implies a = \\dfrac{2g}{7}$.\n\n*(Method 2 (Energy conservation): $\\frac{1}{2}\\left(\\frac{mr^2}{2}\\right)\\omega^2 + \\frac{1}{2}mv^2 + \\frac{1}{2}(2m)v^2 = 2mgh - mgh$, with $\\omega = v/r$ giving $v^2 = \\frac{4}{7}gh = 2ah \\implies a = \\frac{2g}{7}$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Non-zero external torque means angular momentum is not conserved",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**No**, because there is a non-zero net external torque (due to gravity on the unbalanced masses) acting on the system, so the system has angular acceleration.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $a = \\dfrac{2g}{7}$; (b) No, there is a non-zero external torque / angular acceleration",
+    "msNotes": ""
+  },
+  {
+    "id": "phys-hl-2025-November-P2-TZ3-Q7",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 November 2025.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Physics HL Paper 2 TZ3 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ3 (HL) · Q7",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 4,
+    "topic": 16,
+    "subtopic": "C.3",
+    "secondarySubtopics": [],
+    "archetype": "Single-Slit Diffraction & Gratings",
+    "difficulty": "Easy",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ3_Q7_p17_fig1.png",
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ3_Q7_p18_fig1.png"
+    ],
+    "statementLatex": "A monochromatic light beam is incident on a single slit. M is the point on a screen far from the slit, directly across from the mid-point of the slit. The diagram shows two of the incident rays that reach M after they have diffracted at the slit. These rays are symmetrical with respect to the dotted line.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline, by considering pairs of rays arriving at M such as the ones shown, why a maximum in intensity will be observed at M."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The graph shows the variation with diffraction angle $\\theta$ (in $\\text{rad}$) of the intensity $I$ on the screen.\n\nThe slit width is $1.3 \\times 10^{-5}\\ \\text{m}$. Calculate the wavelength of the light."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Symmetrical ray pairs have zero path difference at M",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- All pairs of rays that are symmetrical with respect to the central dotted line travel equal distances to M, so they have **zero path/phase difference**.\n- Therefore, they arrive in phase and **interfere constructively** at M, producing a central intensity maximum.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Read first diffraction minimum angle and apply single-slit equation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the graph, the first diffraction minimum occurs at $\\theta = 0.04\\ \\text{rad}$. Using $\\theta = \\dfrac{\\lambda}{b}$:\n\n$$\\lambda = b\\theta = (1.3 \\times 10^{-5})(0.04) = 5.2 \\times 10^{-7}\\ \\text{m}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Symmetrical ray pairs have zero path difference and interfere constructively at M; (b) $5.2 \\times 10^{-7}\\ \\text{m}$",
+    "msNotes": "In (a), a generic reference that a path difference of an integer number of wavelengths produces constructive interference scores 1 mark. In (b), ECF from MP1 is allowed."
+  },
+  {
+    "id": "phys-hl-2025-November-P2-TZ3-Q8",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 8,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 November 2025.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Physics HL Paper 2 TZ3 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ3 (HL) · Q8",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 17,
+    "subtopic": "D.4",
+    "secondarySubtopics": [
+      "D.3"
+    ],
+    "archetype": "Faraday's & Lenz's Laws",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ3_Q8_p19_fig1.png",
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ3_Q8_p20_fig1.png"
+    ],
+    "statementLatex": "A conducting rod is placed on horizontal, conducting, frictionless rails, as shown in the view from above. A uniform magnetic field is directed into the plane of the page.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "The rod begins to move to the right after it is given a short push. Explain why the rod will quickly stop moving."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "In another experiment, the rod is at rest on the rails. A cell and a switch are inserted as shown in the diagram.\n\nThe switch is closed.\n\nSuggest what happens to the rod."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain why the rod will eventually reach terminal speed."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Induced emf, Lenz's law, and opposing magnetic braking force",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- As the rod moves to the right, the magnetic flux through the closed loop increases, inducing an emf and current in the loop.\n- By Lenz's law, the induced current is counter-clockwise (upwards through the rod) to oppose the increase in flux.\n- This current in the magnetic field experiences a magnetic force to the **left**, opposing the rod's motion and bringing it to rest.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Magnetic force accelerates the rod to the right",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "With the positive terminal at the top, a clockwise current flows (downwards through the rod), so the magnetic force acts to the right and the rod **accelerates (moves) to the right**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Back emf grows with speed until net emf and current reach zero",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- As the rod speeds up, the motional induced emf $\\mathcal{E}_{\\text{induced}} = BLv$ (opposing the cell's emf) increases proportionally with speed $v$.\n- Eventually the induced emf equals the emf of the cell, so the net current and net force on the rod become zero and it moves at constant terminal speed.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Increasing flux induces counter-clockwise current, giving a leftward magnetic force that stops the rod; (b)(i) Moves/accelerates to the right; (b)(ii) Opposing induced emf $BLv$ increases until it equals the cell emf, making current and net force zero",
+    "msNotes": ""
+  },
+  {
+    "id": "phys-hl-2025-November-P2-TZ3-Q10",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 10,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 November 2025.pdf",
+    "pdfPage": 25,
+    "msFile": "IB Physics HL Paper 2 TZ3 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ3 (HL) · Q10",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 20,
+    "topic": 18,
+    "subtopic": "E.2",
+    "secondarySubtopics": [
+      "D.1",
+      "A.1"
+    ],
+    "archetype": "Wave-Particle Duality & Compton Scattering",
+    "difficulty": "Hard",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ3_Q10_p25_fig1.png",
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ3_Q10_p28_fig1.png",
+      "assets/pages/physics/phys-hl-2025-November-P2-TZ3_Q10_p29_fig1.png"
+    ],
+    "statementLatex": "Photons carry both energy and momentum, enabling radiation pressure to propel spacecraft.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline **one** experimental piece of evidence that shows that photons have momentum."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Photons of wavelength $\\lambda$ are incident normally on a flat surface of area $A$. The photons are reflected without change in wavelength. There are $N$ photons incident per second.\n\nShow that the intensity $I$ that is incident on the surface is given by $I = \\dfrac{N}{A}\\dfrac{hc}{\\lambda}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "Deduce that the pressure $P$ exerted on the surface is given by $P = \\dfrac{2I}{c}$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "It is proposed to send a spacecraft to Jupiter. The spacecraft would be launched to a point Q far from Earth and would then be accelerated by the pressure of the Sun's radiation on a sail attached to the spacecraft. The following data are available:\n\n- total mass of spacecraft $= 1400\\ \\text{kg}$\n- sail area $= 1600\\ \\text{m}^2$\n- solar radiation intensity at Q $= 420\\ \\text{W m}^{-2}$\n\nShow that the acceleration of the spacecraft at Q due to solar radiation alone is about $3 \\times 10^{-6}\\ \\text{m s}^{-2}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "The distance between Q and Jupiter is $6.1 \\times 10^{11}\\ \\text{m}$. Estimate the time, in years, it would take the spacecraft to reach Jupiter, assuming that the spacecraft moves with the acceleration in (c)(i)."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 1,
+        "promptLatex": "State **one** reason why the acceleration of the spacecraft will **not** be constant."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "The spacecraft enters an elliptical orbit around Jupiter.\n\nAt the position shown in the diagram, the spacecraft has its maximum orbital speed.\n\nDraw, on the diagram, a possible position of Jupiter."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain your answer to (d)(i)."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 3,
+        "promptLatex": "The spacecraft changes its orbit into a circular orbit just above the surface of Jupiter, so that the orbit radius is essentially equal to the radius of Jupiter.\n\nShow that the orbital period, $T$, of the spacecraft is given by $T = \\sqrt{\\dfrac{3\\pi}{G\\rho}}$, where $\\rho$ is the density of Jupiter."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 2,
+        "promptLatex": "The orbital period is $2.9\\ \\text{hours}$. Estimate the density of Jupiter."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Experimental evidence for photon momentum",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "In **Compton scattering** (X-ray scattering off electrons), a photon collides with an electron and scatters at a longer wavelength, showing that momentum (as well as energy) is transferred from the photon to the recoiling electron.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Express incident intensity from photon energy and rate",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Each photon has energy $\\dfrac{hc}{\\lambda}$, so the energy incident per second (power) is $P_{\\text{rad}} = N\\dfrac{hc}{\\lambda}$.\n\nSince intensity is power per unit area:\n\n$$I = \\frac{P_{\\text{rad}}}{A} = \\frac{N}{A}\\frac{hc}{\\lambda}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Relate radiation pressure to momentum change on reflection",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Each photon has momentum $p = \\dfrac{h}{\\lambda}$. Upon normal reflection without change in wavelength, each photon's momentum reverses, giving $\\Delta p = \\dfrac{2h}{\\lambda}$ per photon.\n\nThe force on the surface is the rate of change of total momentum, $F = N\\dfrac{2h}{\\lambda}$, so the pressure is:\n\n$$P = \\frac{F}{A} = \\frac{N}{A}\\frac{2h}{\\lambda} = \\frac{2}{c}\\left(\\frac{N}{A}\\frac{hc}{\\lambda}\\right) = \\frac{2I}{c}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Calculate radiation force and acceleration at Q",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$F = P A = \\frac{2I}{c} A = \\frac{2 \\times 420}{3.00 \\times 10^{8}} \\times 1600 = 4.48 \\times 10^{-3}\\ \\text{N}$$\n\n$$a = \\frac{F}{m} = \\frac{4.48 \\times 10^{-3}}{1400} = 3.2 \\times 10^{-6}\\ \\text{m s}^{-2} \\approx 3 \\times 10^{-6}\\ \\text{m s}^{-2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Estimate travel time assuming constant acceleration",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $s = \\frac{1}{2}at^2$:\n\n$$t = \\sqrt{\\frac{2s}{a}} = \\sqrt{\\frac{2 \\times 6.1 \\times 10^{11}}{3.2 \\times 10^{-6}}} = 6.175 \\times 10^{8}\\ \\text{s}$$\n\n$$t = \\frac{6.175 \\times 10^{8}}{365 \\times 24 \\times 3600} = 19.6\\ \\text{years} \\approx 20\\ \\text{years}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Reason why acceleration varies during the trip",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any one of: the solar radiation intensity decreases with distance from the Sun ($I \\propto 1/r^2$); gravitational forces from the Sun, Earth, Jupiter, or other planets act on the spacecraft; light may not always strike the sail normally; or part of the radiation may be absorbed rather than reflected.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Locate Jupiter at the left focus of the ellipse",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Mark Jupiter at a point along the dotted major axis **between the spacecraft (left vertex) and the centre of the ellipse** (i.e. at the left focus).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Explain maximum orbital speed at periapsis",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Jupiter is located at a focus of the elliptical orbit (not the centre).\n- Where orbital speed is a maximum, gravitational potential energy is a minimum / angular momentum $mvr$ is conserved, so the spacecraft is **closest to Jupiter** (periapsis), placing Jupiter at the focus nearer the spacecraft.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Derive orbital period in terms of planet density",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Equating centripetal acceleration to gravitational field strength for orbit radius $r$:\n\n$$\\omega^2 r = \\frac{GM}{r^2} \\implies \\left(\\frac{2\\pi}{T}\\right)^2 r = \\frac{GM}{r^2} \\implies T^2 = \\frac{4\\pi^2 r^3}{GM}$$\n\nSubstituting Jupiter's mass $M = \\rho V = \\rho \\dfrac{4\\pi r^3}{3}$:\n\n$$T^2 = \\frac{4\\pi^2 r^3}{G \\rho \\left(\\frac{4}{3}\\pi r^3\\right)} = \\frac{3\\pi}{G\\rho} \\implies T = \\sqrt{\\frac{3\\pi}{G\\rho}}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Estimate Jupiter's density from the 2.9-hour orbital period",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$\\rho = \\frac{3\\pi}{G T^2} = \\frac{3\\pi}{(6.67 \\times 10^{-11})(2.9 \\times 60 \\times 60)^2} = 1.3 \\times 10^{3}\\ \\text{kg m}^{-3}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Compton scattering shows photon momentum transfer; (b)(i) $I = (N/A)(hc/\\lambda)$; (b)(ii) $P = 2I/c$; (c)(i) $3.2 \\times 10^{-6}\\ \\text{m s}^{-2}$; (c)(ii) $20\\ \\text{years}$ ($19.6\\ \\text{years}$); (c)(iii) Solar intensity decreases with distance (or gravitational forces act); (d)(i) Left focus between spacecraft and ellipse centre; (d)(ii) Focus of ellipse closest to spacecraft at max speed; (e)(i) $T = \\sqrt{3\\pi/(G\\rho)}$; (e)(ii) $1.3 \\times 10^3\\ \\text{kg m}^{-3}$",
+    "msNotes": "In (a), any correct experimental reference (even if focused on energy transfer) is accepted. In (b)(i), using energy consistently instead of power scores max 1. In (c)(ii), a correct answer in seconds (6.18 x 10^8 s) or years scores full marks."
+  }
+]

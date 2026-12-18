@@ -13,7 +13,7 @@ An interactive multi-subject **IB Diploma Programme** study platform deployed on
 
 1. **Mathematics: Analysis & Approaches** (`math-aa`) — **460 SL + 21 HL problems live**
 2. **Mathematics: Applications & Interpretation** (`math-ai`) — SL & HL skeleton ready
-3. **Physics** (`physics`) — Pre-2025 Topics 1–8 Core + 9–12 AHL + Options A–D skeleton ready
+3. **Physics** (`physics`) — **1,486 SL & HL problems live** (2020–2026): 2016 syllabus Topics 1–12 + Options A–D (P1/P2/P3) and 2025 syllabus Themes A–E (P1A/P1B/P2), 1,096 cropped diagrams
 4. **Chemistry** (`chemistry`) — Pre-2025 Topics 1–11 Core + 12–21 AHL + Options A–D skeleton ready
 5. **Biology** (`biology`) — Pre-2025 Topics 1–6 Core + 7–11 AHL + Options A–D skeleton ready
 6. **Economics** (`economics`) — **228 SL & HL problems live** (Units 1–4, 2020–2026 P1/P2/P3)
@@ -30,7 +30,7 @@ An interactive multi-subject **IB Diploma Programme** study platform deployed on
 > Follow the exact 4-stage pipeline established for Math AA SL:
 > 1. Read **[`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md)** — the complete end-to-end conversion playbook, batching guidelines, verification gates, and hard-won lessons.
 > 2. Read **[`AGENT_GUIDE.md`](AGENT_GUIDE.md)** and **[`SCHEMA.md`](SCHEMA.md)** — exact folder layout, ID prefix rules, and JSON/MCQ schemas.
-> 3. Read **[`data/subjects.json`](data/subjects.json)** — the locked official syllabus subtopic codes, papers, and SL/HL splits for all 8 subjects (note: Physics, Chemistry, and Biology intentionally use **Pre-2025 numbered Topics 1–12 / 1–21 / 1–11 + Options** to match the IB Questionbank archive).
+> 3. Read **[`data/subjects.json`](data/subjects.json)** — the locked official syllabus subtopic codes, papers, and SL/HL splits for all 8 subjects (note: Chemistry and Biology intentionally use **Pre-2025 numbered Topics 1–21 / 1–11 + Options** to match the IB Questionbank archive; Physics carries both taxonomies: Topics 1–12 + Options for 2016-syllabus papers and Themes A–E for 2025-syllabus papers).
 
 ### The 4-Stage Conversion Pipeline (How Math AA SL's 460 Problems Were Built)
 
@@ -62,7 +62,7 @@ diagram/placeholder/live spot-checks → generates data/<subject-id>/bundle.js &
 | :--- | :--- | :--- | :--- | :--- |
 | `math-aa` (HL) | `compiled_batches/math-aa/` | `math-aa-hl-...` | `SL 1.1`–`5.11` + `AHL 1.10`–`5.19` | Keep existing 460 SL IDs untouched; add Paper 3 (`"level": "HL"`). |
 | `math-ai` | `compiled_batches/math-ai/` | `math-ai-<sl\|hl>-...` | `SL 1.1`–`5.8` + `AHL 1.9`–`5.18` | GDC allowed on all papers; include `gdcTip` steps & Markdown tables. |
-| `physics` | `compiled_batches/physics/` | `phys-<sl\|hl>-...` | Pre-2025 `1.1`–`8.2` (SL), `9.1`–`12.2` (HL), `Opt A`–`D` | P1 MCQs use `questionType: "mcq"`, `options: [{label, textLatex}]`, `correctOption`. |
+| `physics` | `compiled_batches/physics/` | `phys-<sl\|hl>-...` | 2016 syllabus `1.1`–`8.2` (SL), `9.1`–`12.2` (HL), `Opt A`–`D`; 2025 syllabus `A.1`–`E.5` (`syllabus` field) | P1/P1A `mcq`, P1B and P3 Section A `data`, P2/P3 options `short`/`extended`. Pipeline in `tools/physics/` (`physics_contract.md`, `validate_batch.py`, `run_gates.py`). |
 | `chemistry` | `compiled_batches/chemistry/` | `chem-<sl\|hl>-...` | Pre-2025 `1.1`–`11.3` (SL), `12.1`–`21.1` (HL), `Opt A`–`D` | Same P1 MCQ format; use standard KaTeX (`\text{H}_2\text{O}`, `\rightleftharpoons`). |
 | `biology` | `compiled_batches/biology/` | `bio-<sl\|hl>-...` | Pre-2025 `1.1`–`6.6` (SL), `7.1`–`11.4` (HL), `Opt A`–`D` | Same P1 MCQ format; capture *"any N of the following"* & `OWTTE`/`Accept` in `steps[]`/`msNotes`. |
 | `ess` | `compiled_batches/ess/` | `ess-<sl\|hl>-...` | Topics 1–8 and HL lenses `HL.a`–`HL.c` | P1 case study with resource booklet, P2 short answers, data and structured essays. |

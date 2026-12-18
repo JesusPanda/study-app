@@ -1,0 +1,658 @@
+[
+  {
+    "id": "phys-sl-2024-November-P2-TZ0-Q1",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 2 November 2024.pdf",
+    "pdfPage": 4,
+    "msFile": "IB Physics SL Paper 2 November 2024 markscheme.pdf",
+    "source": "2024 November P2 TZ0 (SL) · Q1",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 13,
+    "topic": 2,
+    "subtopic": "2.3",
+    "secondarySubtopics": [
+      "6.1",
+      "2.4",
+      "2.2"
+    ],
+    "archetype": "Work, Energy Conservation & Power",
+    "difficulty": "Hard",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P2-TZ0_Q1_p4_fig1.png",
+      "assets/pages/physics/phys-sl-2024-November-P2-TZ0_Q1_p5_fig1.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "In a \"loop-the-loop\" toy, a car of mass $0.12\\ \\text{kg}$ is released from rest. The initial position of the car is $45\\ \\text{cm}$ above level ground. The radius of the circular loop is $15\\ \\text{cm}$. The car reaches the top of the loop at position P. Frictional and air resistance forces are negligible.\n\nShow that the speed of the car at P is $1.7\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "Determine the normal force exerted by the loop on the car at P."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "State why the car stays in contact with the loop."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "At point A the car collides with a block of mass $0.18\\ \\text{kg}$ and sticks to it. After the collision, the car and the block move together with speed $1.2\\ \\text{m s}^{-1}$.\n\nCalculate the speed of the car just before it collides with the block."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "The surface from A to B is rough and the combined car and block come to rest at B. The distance AB is $0.20\\ \\text{m}$. Determine the rate of change of momentum of the combined car and block from A to B."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Calculate the dynamic coefficient of friction between the rough surface and the combined car and block."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Speed at top of loop from energy conservation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The height of P above level ground is $2r = 0.30\\ \\text{m}$, so the drop in height from the initial position is $0.45 - 0.30 = 0.15\\ \\text{m}$.\n\nEquating kinetic energy gained to gravitational potential energy lost (MP1):\n\n$$mg \\times 0.15 = \\frac{1}{2}mv^2$$\n\n$$v = \\sqrt{2 \\times 9.81 \\times 0.15} = 1.72\\ \\text{m s}^{-1} \\approx 1.7\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Normal force at the top of the loop",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "At the top of the loop, both the normal force $N$ and the weight $mg$ act downwards to provide the centripetal force (MP1):\n\n$$N + mg = \\frac{mv^2}{r}$$\n\nSubstitute values (MP2):\n\n$$N = 0.12 \\times \\left(\\frac{1.72^2}{0.15} - 9.81\\right) = 1.2\\ \\text{N}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Condition for staying in contact",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Alternative 1:** The normal force exerted by the loop on the car is greater than zero.\n\n**Alternative 2:** The minimum speed required to stay in contact at P is $\\sqrt{gr} = \\sqrt{9.81 \\times 0.15} = 1.2\\ \\text{m s}^{-1}$, and the actual speed ($1.7\\ \\text{m s}^{-1}$) is greater.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Car speed before inelastic collision",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1 (Conservation of energy):**\n\n$$mg \\times 0.45 = \\frac{1}{2}mv^2 \\implies v = \\sqrt{2 \\times 9.81 \\times 0.45} = 3.0\\ \\text{m s}^{-1}$$\n\n**Alternative 2 (Conservation of linear momentum at A):**\n\n$$0.12\\,v = (0.12 + 0.18)(1.2) \\implies v = 3.0\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Rate of change of momentum from A to B",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The rate of change of momentum is equal to the net force.\n\n**Alternative 1 (Work–energy):**\n\n$$Fd = \\frac{1}{2}(m_1 + m_2)u^2 \\implies F = \\frac{0.30 \\times 1.2^2}{2 \\times 0.20} = 1.08 \\approx 1.1\\ \\text{N}$$\n\n**Alternative 2 (Kinematics and $F = ma$):**\n\n$$a = \\frac{u^2}{2d} = \\frac{1.2^2}{2 \\times 0.20} = 3.6\\ \\text{m s}^{-2} \\implies F = ma = 0.30 \\times 3.6 = 1.08 \\approx 1.1\\ \\text{N}$$\n\n**Alternative 3 (Impulse–time):**\n\n$$t = \\frac{2 \\times 0.20}{1.2} = 0.333\\ \\text{s},\\quad \\Delta p = (0.18 + 0.12) \\times 1.2 = 0.36\\ \\text{N s} \\implies F = \\frac{\\Delta p}{\\Delta t} = \\frac{0.36}{0.333} = 1.1\\ \\text{N}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Dynamic coefficient of friction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The magnitude of the friction force equals the magnitude of the rate of change of momentum ($F = 1.08\\ \\text{N}$), and the normal reaction is $(m_1 + m_2)g = 0.30 \\times 9.81$:\n\n$$\\mu = \\frac{F}{(m_1 + m_2)g} = \\frac{1.08}{0.30 \\times 9.81} = 0.367 \\approx 0.37$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $1.72\\ \\text{m s}^{-1}$; (a)(ii) $1.2\\ \\text{N}$; (a)(iii) normal force is greater than zero (or speed exceeds $\\sqrt{gr}$); (b)(i) $3.0\\ \\text{m s}^{-1}$; (b)(ii) $1.1\\ \\text{N}$ opposing motion ($-1.1\\ \\text{N}$); (b)(iii) $0.37$",
+    "msNotes": "In (a)(i), do not award MP1 for answers using suvat equations (since the track is curved), though MP2 can still be awarded for a correct answer. In (a)(ii), allow $1.1\\ \\text{N}$ or $1.2\\ \\text{N}$ depending on $g$ and rounding of $v$; award [0] for $N = W$. In (a)(iii), do not accept simply stating $N = 1.2\\ \\text{N}$. In (b)(i), do not award a bald correct answer, and in Alternative 1 do not award MP1 for suvat equations. In (b)(ii), do not award a bald correct answer. In (b)(iii), allow ECF from (b)(ii).",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-sl-2024-November-P2-TZ0-Q2",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 2 November 2024.pdf",
+    "pdfPage": 8,
+    "msFile": "IB Physics SL Paper 2 November 2024 markscheme.pdf",
+    "source": "2024 November P2 TZ0 (SL) · Q2",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 3,
+    "subtopic": "3.2",
+    "secondarySubtopics": [
+      "2.2"
+    ],
+    "archetype": "Ideal Gas Law & Kinetic Theory",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P2-TZ0_Q2_p8_fig1.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline, by reference to Newton's third law, how a gas in a container exerts pressure on the container walls."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "State **one** difference between an ideal gas and a real gas."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Two containers of volume $0.20\\ \\text{m}^{3}$ and $0.10\\ \\text{m}^{3}$ are filled with an ideal gas. The pressure in the larger container is $3.0 \\times 10^{4}\\ \\text{Pa}$. The pressure in the smaller container is $9.0 \\times 10^{4}\\ \\text{Pa}$. The temperature of the gas in both containers is the same. A thin tube with a valve joins the containers. The valve is initially closed.\n\nThe valve is opened so that gas can move from one container to the other. The temperature remains unchanged.\n\nDetermine the new pressure of the gas."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Gas pressure via Newton's third law",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following points (2 marks maximum):\n\n- The momentum of the gas molecules/particles changes at each collision with the container walls.\n- Therefore the container walls exert a force on the molecules/particles (MP1).\n- By Newton's third law, the molecules/particles exert an equal and opposite force on the container walls (which produces pressure over the wall area) (MP2).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Ideal gas vs real gas",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "An ideal gas has point particles (negligible molecular volume), perfectly elastic collisions, no intermolecular forces (zero intermolecular potential energy), cannot change phase, and obeys the ideal gas equation for all $P$ and $T$ (whereas a real gas does not).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Equilibrium pressure after opening the valve",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "**Alternative 1 (partial pressures):** Total volume is $0.20 + 0.10 = 0.30\\ \\text{m}^{3}$.\n\n- Pressure contribution from the left gas: $3.0 \\times 10^{4} \\times \\dfrac{0.20}{0.30} = 2.0 \\times 10^{4}\\ \\text{Pa}$ (MP1).\n- Pressure contribution from the right gas: $9.0 \\times 10^{4} \\times \\dfrac{0.10}{0.30} = 3.0 \\times 10^{4}\\ \\text{Pa}$ (MP2).\n- Adding gives $P = 2.0 \\times 10^{4} + 3.0 \\times 10^{4} = 5.0 \\times 10^{4}\\ \\text{Pa}$ (MP3).\n\n**Alternative 2 & 3 (conservation of moles / Boyle's law):**\n\n$$P_1 V_1 + P_2 V_2 = P(V_1 + V_2)$$\n\n$$(3.0 \\times 10^{4})(0.20) + (9.0 \\times 10^{4})(0.10) = P(0.20 + 0.10) \\implies P = 5.0 \\times 10^{4}\\ \\text{Pa}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) wall exerts force on colliding molecules so by Newton's third law molecules exert force on the wall; (b) ideal gas has zero intermolecular forces / point particles / obeys $PV = nRT$ at all $P, T$; (c) $5.0 \\times 10^{4}\\ \\text{Pa}$",
+    "msNotes": "In (a), award [1 max] if 'gas' is used instead of 'molecules' or 'particles'. In (b), opposite statements describing a real gas are accepted.",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-sl-2024-November-P2-TZ0-Q3",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 3,
+    "pdfFile": "IB Physics SL Paper 2 November 2024.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 2 November 2024 markscheme.pdf",
+    "source": "2024 November P2 TZ0 (SL) · Q3",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 4,
+    "subtopic": "4.2",
+    "secondarySubtopics": [
+      "4.1",
+      "4.5"
+    ],
+    "archetype": "Wave Properties & Wave Equation",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P2-TZ0_Q3_p9_fig1.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "State what is meant by a transverse wave."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "A transverse wave is travelling to the right on a string. The graph shows, at one particular time, the variation of the displacement $y$ with distance $x$ along the string. Two points, P and Q, on the string have been marked.\n\nExplain whether P or Q has the greater acceleration."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "The speed of the wave is $62\\ \\text{m s}^{-1}$. Calculate the period of the wave giving your answer to the correct number of significant figures."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 2,
+        "promptLatex": "Calculate the average speed of P during one complete oscillation."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The string is now stretched between an oscillator and a fixed point. When the oscillator is set to a frequency of $120\\ \\text{Hz}$ the standing wave shown in the diagram is observed on the string (two loops, second harmonic).\n\nDraw the standing wave that would be observed on the same string when the oscillator is set to a frequency of $180\\ \\text{Hz}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Physicists and engineers study simple harmonic oscillations even though most oscillations are not simple harmonic. Suggest why this is a useful thing to do."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Definition of a transverse wave",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "A wave in which the displacement / oscillation (vibration of particles) is at right angles (perpendicular) to the direction of energy transfer / propagation.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Comparing acceleration at P and Q",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following points (2 marks maximum):\n\n- Both P and Q are performing simple harmonic motion (SHM).\n- In SHM, acceleration is proportional to displacement ($a = -\\omega^2 y$), so P has the greater acceleration (MP1).\n- Acceleration has maximum magnitude at P (where displacement is $-4\\ \\text{cm}$) and is zero at Q (where displacement is $0$) (MP2).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Period of the wave",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the graph, one full wavelength is $\\lambda = 1.20\\ \\text{m}$ (two and a half waves span $3.0\\ \\text{m}$) (MP1).\n\n$$T = \\frac{\\lambda}{c} = \\frac{1.20}{62} = 1.936 \\times 10^{-2}\\ \\text{s} \\approx 1.9 \\times 10^{-2}\\ \\text{s}$$\n\nThe answer is rounded to 2 significant figures to match $c = 62\\ \\text{m s}^{-1}$ (MP2).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Average speed of P in one oscillation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "With amplitude $4\\ \\text{cm} = 0.04\\ \\text{m}$, in one complete oscillation P travels a total vertical distance of $4 \\times 0.04 = 0.16\\ \\text{m}$ (MP1).\n\n$$v_{\\text{avg}} = \\frac{0.16}{1.936 \\times 10^{-2}} = 8.3\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Standing wave at 180 Hz",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At $120\\ \\text{Hz}$ the string shows the $2$nd harmonic ($2$ loops, so $f_1 = 60\\ \\text{Hz}$). At $180\\ \\text{Hz} = 3f_1$, draw the $3$rd harmonic: $3$ half-wavelength loops between the two fixed endpoints (with $2$ internal nodes evenly spaced at $\\frac{1}{3}$ and $\\frac{2}{3}$ of the length).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Usefulness of studying SHM",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any one valid reason:\n\n- SHM helps us understand wave motion.\n- Real or complex oscillating systems resemble SHM for small oscillations.\n- Complex oscillations can be modelled as a combination (superposition) of SHM (Fourier analysis).\n- When friction / damping is small, SHM is a good approximation to the real system.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) oscillation perpendicular to direction of energy transfer; (a)(ii) P has greater acceleration ($a \\propto -y$, maximum at P and zero at Q); (a)(iii) $1.9 \\times 10^{-2}\\ \\text{s}$; (a)(iv) $8.3\\ \\text{m s}^{-1}$; (b) 3 loops (third harmonic); (c) real systems approximate SHM for small amplitudes/damping or can be decomposed into SHM",
+    "msNotes": "In (a)(iii), MP2 requires the final answer to be given to 2 s.f. (ECF allowed from MP1 if given to 2 s.f.). In (a)(iv), allow ECF from (a)(iii) and accept $8.3$ or $8.4\\ \\text{m s}^{-1}$. In (b), either a single solid/dashed wave curve or both solid and dashed envelopes are accepted.",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-sl-2024-November-P2-TZ0-Q4",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 4,
+    "pdfFile": "IB Physics SL Paper 2 November 2024.pdf",
+    "pdfPage": 12,
+    "msFile": "IB Physics SL Paper 2 November 2024 markscheme.pdf",
+    "source": "2024 November P2 TZ0 (SL) · Q4",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 8,
+    "topic": 5,
+    "subtopic": "5.2",
+    "secondarySubtopics": [],
+    "archetype": "Resistance, Resistivity & Circuits",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P2-TZ0_Q4_p12_fig1.png",
+      "assets/pages/physics/phys-sl-2024-November-P2-TZ0_Q4_p12_fig2.png",
+      "assets/pages/physics/phys-sl-2024-November-P2-TZ0_Q4_p13_fig1.png",
+      "assets/pages/physics/phys-sl-2024-November-P2-TZ0_Q4_p14_fig1.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Two resistors, X and Y, are connected in series to a cell of emf $E$ and negligible internal resistance. The resistances of X and Y are constant.\n\nThe power dissipated in X is greater than that in Y.\n\nState and explain how the resistance of X compares with the resistance of Y."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "X and Y are now connected in parallel to the same cell.\n\nState and explain which resistor has the greater power dissipation."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "A lamp Z and a resistor R have the $I$–$V$ characteristics shown in the graph (voltage $V$ in volts on the horizontal axis).\n\nCalculate the resistance of R."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "R and Z are connected in series to a cell of emf $12\\ \\text{V}$ and negligible internal resistance.\n\nDetermine, using the graph, the power dissipated in lamp Z."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Comparing resistances in series",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- X has a greater resistance than Y (MP1).\n- In series, the current $I$ is the same in both resistors, and since power is $P = I^2 R$, greater power means greater resistance (MP2).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Comparing power dissipation in parallel",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Y has the greater power dissipation (MP1).\n- In parallel, the voltage $V$ across each resistor is the same, and since $P = \\dfrac{V^2}{R}$, the smaller resistance (Y) dissipates more power (or since $V$ is the same, X has a smaller current and $P = IV$) (MP2).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Resistance of R from the I–V graph",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "R is ohmic (a straight line through the origin). At $V = 8.0\\ \\text{V}$, $I = 50\\ \\text{mA} = 0.050\\ \\text{A}$:\n\n$$R = \\frac{8.0}{0.050} = 160\\ \\Omega$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Power in lamp Z in series with R",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "In series, R and Z carry the same current $I$ and their potential differences must sum to $12\\ \\text{V}$ ($V_R + V_Z = 12\\ \\text{V}$).\n\n- From the graph, at $I = 0.050\\ \\text{A}$ ($50\\ \\text{mA}$) (MP1), $V_R = 8.0\\ \\text{V}$ and $V_Z = 4.0\\ \\text{V}$ (MP2), which sum to $12.0\\ \\text{V}$.\n- Power dissipated in lamp Z:\n\n$$P = IV = 0.050 \\times 4.0 = 0.20\\ \\text{W} \\quad (0.2\\ \\text{W})$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) X has greater resistance ($I$ is the same and $P = I^2 R$); (b) Y has greater power ($V$ is the same and $P = V^2/R$); (c)(i) $160\\ \\Omega$; (c)(ii) $0.2\\ \\text{W}$",
+    "msNotes": "In (b), allow ECF from (a); for MP2 allow any correct argument provided $V$ is stated as constant and a correct expression for power is included. In (c)(ii), allow ECF for MP3 if the current chosen for Z matches the corresponding $V$ for Z read from the graph.",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-sl-2024-November-P2-TZ0-Q5",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 5,
+    "pdfFile": "IB Physics SL Paper 2 November 2024.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics SL Paper 2 November 2024 markscheme.pdf",
+    "source": "2024 November P2 TZ0 (SL) · Q5",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 7,
+    "subtopic": "7.2",
+    "secondarySubtopics": [
+      "7.1",
+      "7.3"
+    ],
+    "archetype": "Binding Energy, Mass Defect, Fission & Fusion",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P2-TZ0_Q5_p16_fig1.png"
+    ],
+    "statementLatex": "The binding energy of the stable nuclide ${}^{131}_{54}\\text{Xe}$ is $1.105\\ \\text{GeV}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Outline what is meant by binding energy."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate, in $\\text{GeV c}^{-2}$, the mass of a nucleus of ${}^{131}_{54}\\text{Xe}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "${}^{133}_{54}\\text{Xe}$ and ${}^{131}_{54}\\text{Xe}$ are two isotopes of xenon.\n\nOutline what is meant by isotopes."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "${}^{133}_{54}\\text{Xe}$ is radioactive. Suggest how the binding energy per nucleon for ${}^{131}_{54}\\text{Xe}$ compares with that of ${}^{133}_{54}\\text{Xe}$."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Determine the number of up quarks (u quarks) in the nucleus of ${}^{131}_{54}\\text{Xe}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "The graph shows the variation with time (in days) of the activity of a pure sample of ${}^{133}_{54}\\text{Xe}$.\n\nEstimate the half-life of ${}^{133}_{54}\\text{Xe}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Definition of nuclear binding energy",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The (minimum) energy required to (completely) separate the nucleons of a nucleus (or the energy released when a nucleus is assembled from its separated nucleons).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Mass of the Xe-131 nucleus",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The nucleus has $54$ protons (mass $938\\ \\text{MeV c}^{-2}$ each) and $131 - 54 = 77$ neutrons (mass $940\\ \\text{MeV c}^{-2}$ each). Using $\\text{Binding energy} = (\\text{mass of separate nucleons} - \\text{mass of nucleus})c^2$ (MP1):\n\n$$1105 = 54 \\times 938 + 77 \\times 940 - Mc^2$$\n\n$$Mc^2 = 50\\,652 + 72\\,380 - 1105 = 121\\,927\\ \\text{MeV} \\approx 122\\ \\text{GeV}$$\n\n$$M = 122\\ \\text{GeV c}^{-2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Definition of isotopes",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Nuclei (atoms) with the same number of protons (MP1),\n- and a different number of neutrons (MP2).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Comparing binding energy per nucleon",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Binding energy per nucleon is a measure of nuclear stability; since ${}^{131}_{54}\\text{Xe}$ is stable and ${}^{133}_{54}\\text{Xe}$ is radioactive, ${}^{131}_{54}\\text{Xe}$ has the greater binding energy per nucleon.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Number of up quarks in Xe-131",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- A proton has quark structure $\\text{uud}$ ($2$ up quarks) and a neutron has quark structure $\\text{udd}$ ($1$ up quark) (MP1).\n- With $54$ protons and $77$ neutrons:\n\n$$N_{\\text{u}} = (2 \\times 54) + (1 \\times 77) = 108 + 77 = 185$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Half-life from the activity graph",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At $t = 0$, $A_0 = 9.0 \\times 10^{7}\\ \\text{Bq}$. Half of this activity is $4.5 \\times 10^{7}\\ \\text{Bq}$, which occurs at $t \\approx 5.3\\ \\text{days}$ (accepted range $5.2$ to $5.4\\ \\text{days}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) minimum energy to completely separate the nucleons of a nucleus; (a)(ii) $122\\ \\text{GeV c}^{-2}$; (b)(i) same number of protons, different number of neutrons; (b)(ii) ${}^{131}_{54}\\text{Xe}$ has greater binding energy per nucleon (more stable); (b)(iii) $185$; (c) $5.3\\ \\text{days}$",
+    "msNotes": "In (a)(i), 'protons and neutrons' is accepted for 'nucleons'. In (a)(ii), a bald correct answer is not awarded; ECF is allowed if binding energy is applied with the wrong sign, and an answer omitting binding energy scores [0]. In (b)(ii), a correct mention of stability is required for the mark. In (c), accept $5.2\\ \\text{days}$ to $5.4\\ \\text{days}$.",
+    "hasDiagram": true,
+    "options": []
+  },
+  {
+    "id": "phys-sl-2024-November-P2-TZ0-Q6",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 6,
+    "pdfFile": "IB Physics SL Paper 2 November 2024.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Physics SL Paper 2 November 2024 markscheme.pdf",
+    "source": "2024 November P2 TZ0 (SL) · Q6",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 8,
+    "subtopic": "8.1",
+    "secondarySubtopics": [],
+    "archetype": "Energy Sources, Power Stations & Sankey Diagrams",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Describe the energy transfers taking place in a wind generator."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The maximum power that can be extracted from a wind generator is given by $P = \\dfrac{1}{2}\\rho A v^3$.\n\nState **one** assumption made in deriving this equation."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The following data are available for a wind generator:\n\n- Blade radius $= 2.5\\ \\text{m}$\n- Air density $= 1.2\\ \\text{kg m}^{-3}$\n- Wind speed incident on blades $= 6.8\\ \\text{m s}^{-1}$\n- Wind speed after leaving blades $= 2.6\\ \\text{m s}^{-1}$\n\nDetermine the maximum power, stating the correct unit, produced by this wind generator."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Energy transfers in a wind generator",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Kinetic energy of the wind is transferred to rotational (kinetic / mechanical) energy of the turbine/generator (MP1).\n- Rotational (kinetic / mechanical) energy of the turbine/generator is transferred to electrical energy (MP2).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Assumption in the wind power equation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any one of: the wind stops completely at the blades; the air is incompressible; the airflow is not turbulent (laminar); the wind direction is normal to the plane of the rotors; the Betz limit is ignored.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Maximum power output",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using the swept area $A = \\pi r^2 = \\pi (2.5)^2$ and the change in $v^3$ across the blades:\n\n$$P = \\frac{1}{2}\\rho A (v_1^3 - v_2^3) = \\frac{1}{2} \\times 1.2 \\times \\pi \\times 2.5^2 \\times (6.8^3 - 2.6^3)$$\n\n$$P = 3498 \\approx 3500\\ \\text{W}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) wind KE $\\rightarrow$ turbine rotational/mechanical KE $\\rightarrow$ electrical energy; (b) wind stops at the blades (or air incompressible / non-turbulent / normal to rotor); (c) $3500\\ \\text{W}$",
+    "msNotes": "In (b), do not allow answers stating that quantities in the formula are constant, or discussing friction/energy losses to the surroundings. In (c), do not award a bald correct answer; award [1 max] for $3704\\ \\text{W}$ (not subtracting the outgoing wind speed), award [0] for using $(6.8 - 2.6)^3$, and the unit ($\\text{W}$) is required for MP2.",
+    "hasDiagram": false,
+    "options": []
+  }
+]

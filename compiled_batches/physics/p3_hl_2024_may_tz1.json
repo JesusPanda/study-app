@@ -1,0 +1,598 @@
+[
+  {
+    "id": "phys-hl-2024-May-P3-TZ1-Q6",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P3 TZ1 (HL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 13,
+    "subtopic": "Opt A",
+    "archetype": "Relativistic Mechanics",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "An electron is accelerated from rest by a potential difference in a laboratory.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate the potential difference required to accelerate the electron to a speed corresponding to a Lorentz factor $\\gamma = 2.0$ with respect to the laboratory."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "A baryon is moving with respect to both the laboratory and the electron.\n\n**Laboratory reference frame:**\n- Momentum of the baryon: $450\\ \\text{MeV c}^{-1}$\n- Energy of the baryon: $1100\\ \\text{MeV}$\n\n**Electron reference frame:**\n- Energy of the baryon: $1700\\ \\text{MeV}$\n\nDetermine the momentum of the baryon in the reference frame of the electron."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Relate accelerating potential difference to relativistic kinetic energy",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The work done by the electric field equals the relativistic kinetic energy gained by the electron:\n\n$$eV = (\\gamma - 1)m_e c^2 \\implies V = \\frac{1}{e}(\\gamma - 1)m_e c^2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Calculate the potential difference",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "Using $m_e c^2 = 0.511\\ \\text{MeV}$ and $\\gamma = 2.0$:\n\n$$V = (2.0 - 1) \\times 0.511\\ \\text{MV} = 0.51\\ \\text{MV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Evaluate the invariant in the laboratory frame",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Recognize that $E^2 - p^2 c^2 = (m_0 c^2)^2$ is Lorentz invariant (constant across all inertial reference frames).\n\nIn the laboratory frame:\n\n$$E^2 - p^2 c^2 = 1100^2 - 450^2 = 1000^2\\ \\text{MeV}^2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Determine the momentum in the electron frame",
+        "marks": [
+          "MP3"
+        ],
+        "contentLatex": "In the electron reference frame, $E' = 1700\\ \\text{MeV}$, so:\n\n$$p' = \\sqrt{1700^2 - 1000^2} = 1374\\ \\text{MeV c}^{-1}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.51\\ \\text{MV}$; (b) $1374\\ \\text{MeV c}^{-1}$",
+    "msNotes": "In (a), for an answer of $0.51\\ \\text{V}$ a power-of-ten (POT) penalty applies (MP2 is not awarded); otherwise units are ignored. In (b), a negative value for $p$ is also accepted."
+  },
+  {
+    "id": "phys-hl-2024-May-P3-TZ1-Q7",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 12,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P3 TZ1 (HL) · Q7",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 13,
+    "subtopic": "Opt A",
+    "archetype": "General Relativity",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Explain the path followed by light near massive objects."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "An experiment is to be conducted on Earth to investigate gravitational redshift. A beam of gamma photons of energy $14\\ \\text{keV}$ is to be emitted and then detected at a height of $10\\ \\text{m}$ above the emission.\n\nCalculate the expected change in the frequency of a gamma photon due to the gravitational redshift."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Curvature of spacetime and photon geodesics",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- The presence of mass warps (curves) spacetime.\n- A photon follows the shortest / straight-line path (a geodesic) in spacetime.\n- Consequently, the path of the light is curved (bent) in space.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find the photon frequency",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$f = \\frac{E}{h} = \\frac{14000 \\times 1.6 \\times 10^{-19}}{6.63 \\times 10^{-34}} = 3.4 \\times 10^{18}\\ \\text{Hz}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate the gravitational frequency shift",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$\\Delta f = \\frac{fg\\Delta h}{c^2} = \\frac{3.4 \\times 10^{18} \\times 9.8 \\times 10}{(3 \\times 10^8)^2} = 3700\\ \\text{Hz}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Mass warps spacetime, light follows a geodesic in spacetime, so its spatial path is bent; (b) $3700\\ \\text{Hz}$",
+    "msNotes": "In (b), a minus sign is allowed for the frequency change."
+  },
+  {
+    "id": "phys-hl-2024-May-P3-TZ1-Q11",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 11,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 20,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P3 TZ1 (HL) · Q11",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 13,
+    "subtopic": "Opt B",
+    "archetype": "Fluids & Fluid Dynamics",
+    "difficulty": "Easy",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-May-P3-TZ1_Q11_p20_fig1.png"
+    ],
+    "statementLatex": "An ideal fluid is travelling through a pipe that has a large diameter at one end A and a smaller diameter at the other end B, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline why the speed of the fluid is larger at B than at A."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "The fluid enters the pipe at A at a rate of $2.3\\ \\text{kg s}^{-1}$. The smaller radius at B is $1.2\\ \\text{cm}$ and the density of the fluid is $900\\ \\text{kg m}^{-3}$.\n\nCalculate the speed of the fluid at B."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Apply the continuity principle",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The flow rate at A is the same as at B (same volume or mass per unit time passing through A and B, i.e. $A_A v_A = A_B v_B$).\n- Since the diameter (cross-sectional area) at B is smaller, a larger speed $v$ is needed to maintain a constant flow rate.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Relate mass flow rate to fluid speed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The mass flow rate is given by $\\text{rate at A} = \\rho A_B v_B = \\rho \\pi r^2 v_B$, so:\n\n$$v_B = \\frac{\\text{rate at A}}{\\rho \\pi r^2} = \\frac{2.3}{900 \\times \\pi \\times 0.012^2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Evaluate the speed at B",
+        "marks": [
+          "MP3"
+        ],
+        "contentLatex": "$$v_B = 5.6\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Constant mass/volume flow rate with smaller cross-sectional area at B requires greater speed; (b) $5.6\\ \\text{m s}^{-1}$",
+    "msNotes": "In (a), MP1 is awarded if expressed via the continuity equation $A_A v_A = A_B v_B$."
+  },
+  {
+    "id": "phys-hl-2024-May-P3-TZ1-Q12",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 12,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P3 TZ1 (HL) · Q12",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 13,
+    "subtopic": "Opt B",
+    "archetype": "Forced Vibrations & Resonance",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-May-P3-TZ1_Q12_p21_fig1.png"
+    ],
+    "statementLatex": "A mass is attached to a horizontal spring. The mass is displaced so that it is at a position $x_0$ from the equilibrium. The mass is released from rest and starts oscillating. After one complete oscillation the amplitude is measured to be $x_1$. The $Q$ factor for the system is $200$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that $\\dfrac{x_1}{x_0}$ is about $0.98$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The spring is now connected to an oscillator that drives the oscillations. The graph in the diagram shows the variation of the amplitude of oscillations with the driving frequency.\n\nDraw on the graph how the amplitude would vary for a system with a much larger $Q$ factor."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Justify the curve drawn in (b)(i)."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Relate Q factor to fractional energy and amplitude loss",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- From the definition of the $Q$ factor ($Q = 2\\pi \\frac{\\text{energy stored}}{\\text{energy dissipated per cycle}}$), the energy remaining after one oscillation is $E_1 = E_0\\left(1 - \\frac{2\\pi}{Q}\\right)$.\n- Since the elastic potential energy stored is $E = \\frac{1}{2}k x^2$ (so $E \\propto x^2$), we obtain $\\frac{x_1^2}{x_0^2} = 1 - \\frac{2\\pi}{Q}$.\n- Substituting $Q = 200$:\n\n$$\\frac{x_1}{x_0} = \\sqrt{1 - \\frac{2\\pi}{200}} = 0.984 \\approx 0.98$$\n\nALTERNATIVE: Using $Q = 2\\pi \\frac{x_0^2}{x_0^2 - x_1^2} = 200$ directly gives $\\frac{x_1}{x_0} = 0.984$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Sketch resonance curve for larger Q factor",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw a curve of similar shape with a significantly larger (and sharper) peak amplitude at the resonant frequency.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Justify higher resonance peak",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "A larger $Q$ factor implies less damping, so less energy is lost per cycle and the maximum (resonant) amplitude will be larger.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\frac{x_1}{x_0} = 0.984$; (b)(i) Curve of similar shape with higher peak at resonant frequency; (b)(ii) Larger $Q$ implies less damping, giving a larger maximum amplitude",
+    "msNotes": "In (a), at least 3 significant figures ($0.984$) or clear evidence of correct substitution must be seen for MP3. In (b)(i), allow the peak at a slightly higher frequency."
+  },
+  {
+    "id": "phys-hl-2024-May-P3-TZ1-Q16",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 16,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 27,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P3 TZ1 (HL) · Q16",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Medical Imaging (X-ray, Ultrasound, MRI)",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-May-P3-TZ1_Q16_p27_fig1.png"
+    ],
+    "statementLatex": "An X-ray image is taken of a patient's leg. Part of the beam, ray A, passes through soft tissue only and leaves the leg with an intensity $I_A$. The remainder of the beam, ray B, passes through soft tissue and bone and leaves the leg with an intensity $I_B$.\n\nThe diagram shows a simplified model of a cross-section of the leg.\n\nThe following data are given:\n- Width of the leg: $20\\ \\text{cm}$\n- Width of the bone: $9\\ \\text{cm}$\n- Attenuation coefficient of soft tissue: $0.13\\ \\text{cm}^{-1}$\n- Attenuation coefficient of bone: $0.59\\ \\text{cm}^{-1}$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Determine the ratio $\\dfrac{I_A}{I_B}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The same leg is to be imaged using ultrasound. State what is meant by acoustic impedance."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "When the ultrasound passes from soft tissue to bone, some of the ultrasound is reflected. The fraction of reflected ultrasound is given by:\n\n$$\\frac{(Z_2 - Z_1)^2}{(Z_1 + Z_2)^2}$$\n\nwhere $Z_1$ is the acoustic impedance of soft tissue and $Z_2$ is the acoustic impedance of bone.\n\nThe following data are given:\n- Density of soft tissue: $1100\\ \\text{kg m}^{-3}$\n- Speed of sound in soft tissue: $1600\\ \\text{m s}^{-1}$\n- Density of bone: $1950\\ \\text{kg m}^{-3}$\n- Speed of sound in bone: $4100\\ \\text{m s}^{-1}$\n\nCalculate the fraction of ultrasound reflected at the soft tissue-bone boundary."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "State **one** advantage and **one** disadvantage of using X-ray over ultrasound for a medical image."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "Explain, with reference to the protons, how nuclear magnetic resonance (NMR) imaging can distinguish between bone and soft tissue."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Express transmitted intensities for rays A and B",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Ray A travels through $20\\ \\text{cm}$ of soft tissue:\n\n$$I_A = I_0 e^{-0.13 \\times 20}$$\n\nRay B travels through $20 - 9 = 11\\ \\text{cm}$ of soft tissue and $9\\ \\text{cm}$ of bone:\n\n$$I_B = I_0 e^{-0.13 \\times 11} e^{-0.59 \\times 9}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Calculate the intensity ratio",
+        "marks": [
+          "MP3"
+        ],
+        "contentLatex": "$$\\frac{I_A}{I_B} = \\frac{e^{-0.13 \\times 20}}{e^{-0.13 \\times 11} e^{-0.59 \\times 9}} = e^{-0.13 \\times 9 + 0.59 \\times 9} = e^{4.14} = 62.8$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Define acoustic impedance",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Acoustic impedance is a measure of how much resistance (opposition) an ultrasound beam encounters as it passes through a medium (or the product of the density of the medium and the speed of sound in that medium, $Z = \\rho c$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Calculate acoustic impedances of soft tissue and bone",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$Z_1 = \\rho_1 c_1 = 1100 \\times 1600 = 1.76 \\times 10^6\\ \\text{kg m}^{-2}\\text{ s}^{-1}$$\n\n$$Z_2 = \\rho_2 c_2 = 1950 \\times 4100 = 7.995 \\times 10^6\\ \\text{kg m}^{-2}\\text{ s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Calculate fraction reflected",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$\\text{Fraction reflected} = \\frac{(7995000 - 1760000)^2}{(1760000 + 7995000)^2} = 0.41$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Advantage and disadvantage of X-rays over ultrasound",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Advantage (one of):\n- higher penetration;\n- gives better images of bones and internal organs / higher resolution.\n\nDisadvantage (one of):\n- X-ray machines are more difficult to transport;\n- uses ionizing radiation / is more harmful;\n- X-rays cannot be used on pregnant women without risk.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Proton density and relaxation time in NMR",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The NMR signal strength depends on the number (density) of protons relaxing.\n- The number of protons depends on the water (hydrogen) density (OR bone takes less time to relax than soft tissue).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $62.8$; (b) Opposition an ultrasound beam encounters in a medium ($\\text{density} \\times \\text{speed of sound}$); (c) $0.41$; (d) Advantage: higher resolution/penetration; Disadvantage: ionizing radiation/more harmful; (e) Signal strength depends on relaxing proton density, which varies with water/hydrogen content (or relaxation time differs between bone and soft tissue)",
+    "msNotes": "In (a), award full marks for a bald correct answer; if soft tissue around the bone is omitted (giving $15$), award 2 marks. In (b), terms in the equation must be defined and 'absorption' is not accepted. In (c), award 2 marks for a bald correct answer. In (d), award max 1 for advantage (must be more specific than 'better for bones') and max 1 for disadvantage (answers like 'causes damage to body' without detail are not accepted)."
+  },
+  {
+    "id": "phys-hl-2024-May-P3-TZ1-Q19",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 19,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 36,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P3 TZ1 (HL) · Q19",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Stellar Processes & Further Cosmology",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "In the core of a red giant star, helium fusion occurs for about one billion years before the star enters the next stage of its stellar evolution. However, a super red giant fuses the helium in its core in about one million years.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Deduce the cause of the difference in times."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Some super red giants evolve into supernovae. Elements heavier than iron can be produced through the r process in a supernova. Describe the r process and the conditions in a supernova that allow the r process to occur."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Higher core temperature and fusion rate",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of:\n- a red super giant has a higher temperature in its core;\n- fusion reactions take place at a larger rate;\n- outward (fusion) pressure is higher.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Rapid neutron capture and supernova conditions",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Any three of:\n- the r process is the (rapid) absorption of neutrons;\n- neutron absorption happens faster than beta decay occurs;\n- high temperature is required;\n- high neutron density is required.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Higher core temperature leads to a much higher fusion rate; (b) Rapid absorption of neutrons faster than beta decay, requiring high temperature and high neutron density",
+    "msNotes": "In (a), stating greater mass or pressure alone is not enough for MP1."
+  },
+  {
+    "id": "phys-hl-2024-May-P3-TZ1-Q20",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 20,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 37,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 May P3 TZ1 (HL) · Q20",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Cosmology & Hubble's Law",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-May-P3-TZ1_Q20_p38_fig1.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show, using Newton's universal law of gravitation, that the rotational speed of stars near the centre of the galaxy, $V_{\\text{rot}}$, is proportional to the distance of each star from the centre of the galaxy, $d$. Assume the mass density near the centre of the galaxy to be constant and that the galaxy is spherical."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The graph in the diagram shows how $V_{\\text{rot}}$ was originally predicted to vary with $d$.\n\nSketch the observed relationship on the same axes."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Outline **one** current hypothesis which supports your answer to (b)(i)."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Equate gravitational and centripetal forces",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Equate the gravitational force from the enclosed galactic mass $M$ to the centripetal force on a star of mass $m$:\n\n$$F = G\\frac{Mm}{d^2} = \\frac{m V_{\\text{rot}}^2}{d}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Substitute enclosed spherical mass",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "For uniform density $\\rho$, the enclosed mass within radius $d$ is $M = \\rho \\frac{4}{3}\\pi d^3$. Substituting this gives:\n\n$$V_{\\text{rot}} = \\sqrt{\\frac{GM}{d}} = \\sqrt{\\frac{4\\pi G \\rho}{3}}\\,d$$\n\nSince $\\rho$ is constant, $V_{\\text{rot}} \\propto d$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Sketch observed galaxy rotation curve",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw a roughly horizontal line (approximately constant $V_{\\text{rot}}$) for large $d$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Dark matter hypothesis",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Because $V_{\\text{rot}}$ remains roughly constant at large distances, there must be more mass than is observed optically at the edge of or around galaxies.\n- Hence, dark matter (non-luminous matter interacting gravitationally) was proposed.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $V_{\\text{rot}} = \\sqrt{\\frac{4\\pi G \\rho}{3}}\\,d \\propto d$; (b)(i) Roughly horizontal line at large $d$; (b)(ii) Unseen mass around galaxies, leading to the dark matter hypothesis",
+    "msNotes": ""
+  }
+]

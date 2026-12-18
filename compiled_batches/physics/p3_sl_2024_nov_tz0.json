@@ -1,0 +1,1200 @@
+[
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q1",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q1",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 1,
+    "section": "A",
+    "questionType": "data",
+    "marks": 7,
+    "calculator": true,
+    "topic": 1,
+    "subtopic": "1.2",
+    "secondarySubtopics": [
+      "5.2"
+    ],
+    "archetype": "Experimental Data Analysis & Graphing",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P3-TZ0_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-sl-2024-November-P3-TZ0_Q1_p4_fig1.png"
+    ],
+    "statementLatex": "Two students investigate the variation with temperature $\\theta$ of the resistance $R$ of a copper wire. The plastic covered copper wire is wrapped around a mercury-in-glass thermometer and immersed in a beaker of water, as shown in the diagram.\n\nThe students allow the water to cool slowly from $95\\ {}^{\\circ}\\text{C}$.\n\nThe students measure the resistance of the wire and the temperature of the water at the same instant.\n\nTheir results are shown in the graph with error bars for $R$. Errors in $\\theta$ can be ignored.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "The students suggest that $R$ is given by $R = R_0(1 + \\alpha\\theta)$.\n\nDraw a line of best fit for these data that is consistent with this equation."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the gradient of your best-fit line."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 4,
+        "promptLatex": "Deduce $\\alpha$. State an appropriate unit for $\\alpha$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Draw straight line of best fit",
+        "contentLatex": "Draw a single straight line of best fit passing within all six vertical error bars.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate gradient of best-fit line",
+        "contentLatex": "- Choose two points on the best-fit line separated by at least $35\\ {}^{\\circ}\\text{C}$, for example $(0\\ {}^{\\circ}\\text{C}, 5.82\\ \\Omega)$ and $(95\\ {}^{\\circ}\\text{C}, 7.88\\ \\Omega)$.\n- Compute the gradient:\n$$\\text{gradient} = \\frac{7.88 - 5.82}{95 - 0} = 0.022\\ \\Omega\\ {}^{\\circ}\\text{C}^{-1}$$ (accepted range $0.019$ to $0.024\\ \\Omega\\ {}^{\\circ}\\text{C}^{-1}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "title": "Deduce alpha and its unit",
+        "contentLatex": "- Read the $y$-intercept $R_0$ from the extended line of best fit at $\\theta = 0\\ {}^{\\circ}\\text{C}$, giving $R_0 \\approx 5.8\\ \\Omega$ (accepted range $5.6$ to $6.1\\ \\Omega$).\n- Expanding $R = R_0(1 + \\alpha\\theta) = R_0 + (\\alpha R_0)\\theta$ shows that $\\text{gradient} = \\alpha R_0$ (alternatively, substitute a point from the line into the equation).\n- Calculate $\\alpha = \\dfrac{\\text{gradient}}{R_0} = \\dfrac{0.022}{5.8} = 3.8 \\times 10^{-3}$.\n- Unit: $\\text{K}^{-1}$ or ${}^{\\circ}\\text{C}^{-1}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) straight line through all error bars; (a)(ii) $0.022\\ \\Omega\\ {}^{\\circ}\\text{C}^{-1}$ (range $0.019$–$0.024$); (a)(iii) $\\approx 3.8 \\times 10^{-3}\\ \\text{K}^{-1}$ (or ${}^{\\circ}\\text{C}^{-1}$)",
+    "msNotes": "In (a)(ii), ECF from (a)(i) is allowed if the line mark was not scored. In (a)(iii), if no line was drawn or extended to the $y$-axis, $R_0$ from $5.6$ to $6.1$ is accepted, and ECF is allowed for MP3."
+  },
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q2",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q2",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 2,
+    "section": "A",
+    "questionType": "data",
+    "marks": 8,
+    "calculator": true,
+    "topic": 1,
+    "subtopic": "1.2",
+    "secondarySubtopics": [
+      "2.1"
+    ],
+    "archetype": "Uncertainty Propagation & Error Bars",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P3-TZ0_Q2_p5_fig1.png"
+    ],
+    "statementLatex": "A small ball is released from rest at time $t = 0$ in front of a vertical ruler. A multi-flash photograph is taken of the ball at $t = 0$ and every $0.050\\ \\text{s}$ from then on, as shown in the diagram.\n\nThe distance $s$ fallen by the ball is related to the acceleration $g$ of the ball and $t$ by $s = \\frac{1}{2}gt^2$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Determine $g$ using the photograph."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "The percentage uncertainty in $t$ is $\\pm 5\\%$.\n\nEstimate the absolute uncertainty in your value of $g$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Suggest a suitable value for the maximum duration of the flash."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Determine g from ruler positions",
+        "contentLatex": "- Read the centre positions of the ball on the $\\text{cm}$ scale consistently: at $t = 0\\ \\text{s}$, $y_0 = 5.0\\ \\text{cm}$; at $t = 0.200\\ \\text{s}$ (fourth flash after release), $y_4 = 24.6\\ \\text{cm}$ (intermediate flashes are at $6.2\\ \\text{cm}$, $9.9\\ \\text{cm}$, and $16.0\\ \\text{cm}$).\n- Use a non-consecutive interval $s = y_4 - y_0 = 24.6 - 5.0 = 19.6\\ \\text{cm} = 0.196\\ \\text{m}$ over $t = 0.200\\ \\text{s}$ in $s = \\frac{1}{2}gt^2$:\n$$g = \\frac{2s}{t^2} = \\frac{2 \\times 0.196}{0.200^2} = 9.8\\ \\text{m s}^{-2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Estimate uncertainty in g",
+        "contentLatex": "- Estimate the reading uncertainty in $s$ from the ruler ($\\Delta s \\approx 1\\text{--}2\\ \\text{mm}$, giving $\\dfrac{\\Delta s}{s} \\approx \\dfrac{0.002}{0.196} \\approx 1\\%$, which is small compared to the timing uncertainty).\n- Propagate uncertainties for $g = \\dfrac{2s}{t^2}$:\n$$\\frac{\\Delta g}{g} = \\frac{\\Delta s}{s} + 2\\frac{\\Delta t}{t} \\approx 1\\% + 2(5\\%) = 11\\% \\quad (\\text{or } 10\\% \\text{ if } \\Delta s \\text{ is neglected})$$\n- Absolute uncertainty: $\\Delta g = 0.11 \\times 9.8 \\approx 1.1\\ \\text{m s}^{-2} \\approx 1\\ \\text{m s}^{-2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Suitable maximum flash duration",
+        "contentLatex": "- The flash duration must be short enough that the ball moves a negligible distance during the flash (minimal motion blur, $\\lesssim 1\\ \\text{mm}$) and much shorter than the $0.050\\ \\text{s}$ flash interval / timing uncertainty ($2.5\\ \\text{ms}$).\n- At $t = 0.20\\ \\text{s}$, $v = gt \\approx 2.0\\ \\text{m s}^{-1}$, so moving $\\le 1\\ \\text{mm}$ requires $\\Delta t_{\\text{flash}} \\le \\dfrac{0.001}{2.0} = 0.5\\ \\text{ms}$ (a suitable value is $\\sim 0.5\\ \\text{ms}$ to $1\\ \\text{ms}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $9.8\\ \\text{m s}^{-2}$; (b) $\\pm 1\\ \\text{m s}^{-2}$; (c) $\\le 0.5\\ \\text{ms}$ (or $\\sim 1\\ \\text{ms}$)",
+    "msNotes": "In (a), using a single interval between consecutive points is capped at 2 marks, and forgetting to subtract the initial position or using inconsistent time intervals is capped at 1 mark; significant figures are not penalized. In (b), allow ECF for MP3 and do not penalize significant figures. In (c), award [1 max] for arguing images might merge with $\\le 0.025\\ \\text{s}$ or using time uncertainty $(2 \\times)\\ 0.05 \\times 0.05 = 0.005\\ \\text{s}$ (or less); award MP2 for stating $0.001\\ \\text{s}$ or less."
+  },
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q3",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q3",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 3,
+    "section": "B",
+    "questionType": "short",
+    "marks": 4,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt A",
+    "archetype": "Reference Frames & Lorentz Transformations",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 8,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "P transmits a radio signal to Q. Relative to the Earth's surface, Q is stationary and P moves towards Q at a speed of $0.70c$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State, using Galilean relativity, the speed of the radio signal relative to Q."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Determine, using relativistic velocity addition, the speed of the radio signal relative to Q."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "A paradigm shift in science replaced Galilean relativity with the theory of special relativity.\n\nExplain how this paradigm shift was linked to Maxwell's discovery of a set of electromagnetic equations."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Galilean velocity addition",
+        "contentLatex": "In Galilean relativity, $v = c + 0.70c = 1.7c$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Relativistic velocity addition",
+        "contentLatex": "- Using the relativistic velocity addition formula with $u' = c$ and $v = 0.70c$:\n$$u = \\frac{c + 0.70c}{1 + \\dfrac{c(0.70c)}{c^2}} = \\frac{1.70c}{1.70} = c$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Link to Maxwell's equations",
+        "contentLatex": "Maxwell's equations implied that the speed of electromagnetic waves (light) in vacuum is a constant ($c$), invariant across all inertial reference frames and independent of the speed of the source, contradicting Galilean velocity addition.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $1.7c$; (b) $c$; (c) Maxwell's equations imply $c$ is constant/invariant in all inertial frames",
+    "msNotes": "In (b), MP2 can be awarded even if no intermediate calculation is shown."
+  },
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q4",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q4",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 4,
+    "section": "B",
+    "questionType": "extended",
+    "marks": 11,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt A",
+    "archetype": "Spacetime Diagrams",
+    "difficulty": "Hard",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P3-TZ0_Q4_p9_fig1.png",
+      "assets/pages/physics/phys-sl-2024-November-P3-TZ0_Q4_p11_fig1.png"
+    ],
+    "statementLatex": "The spacetime diagram $(x, ct)$ for a space station S shows the worldlines of two clocks (clock 1 and clock 2). Each clock is $2.0\\ \\text{km}$ from S. The spacetime diagram also shows the worldline of spaceship A.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Outline how clock 1 and clock 2 can be synchronized with a clock on S."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine, in terms of $c$, the speed of A in the reference frame of S."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "Clock 1 and clock 2 emit separate light signals when A is at $(0, 0)$.\n\nIdentify, on the diagram, the proper time that elapses between the arrival of the light signals at A."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "At event E, spaceship P leaves S to intercept spaceship A. The speed of P is $0.50c$ in the reference frame of S.\n\nIdentify, with the letter X on the diagram, the event of P intercepting A."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "State, in seconds, the time of event X for clock 2."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Spaceship A then returns to S. The second spacetime diagram shows the rest frame of A on its outward journey $(x', ct')$ and on its return journey $(x^{\\prime\\prime}, ct^{\\prime\\prime})$.\n\nAn observer in A determines, for the **reference frame of S**, the time $t_1$ immediately before the change of velocity of A and the time $t_2$ immediately after the change of velocity of A.\n\nIdentify, with lines and labels on the spacetime diagram, the difference between $t_1$ and $t_2$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Explain how the difference between $t_1$ and $t_2$ arises."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Synchronize clocks 1 and 2 with S",
+        "contentLatex": "**Alternative 1:** Place a light source at S (origin O, midway between clock 1 and clock 2). Pre-set clock 1 and clock 2 to $t = \\dfrac{2000\\ \\text{m}}{c}$ and start them when a flash of light from O arrives.\n\n**Alternative 2:** Synchronize clock 1 and clock 2 together with S's clock at the origin, then move them apart infinitely slowly to $x = \\pm 2.0\\ \\text{km}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Speed of spaceship A",
+        "contentLatex": "The worldline of A passes through $(x, ct) = (2\\ \\text{km}, 8\\ \\text{km})$ (or $(1, 4)$), so:\n\n$$v = \\frac{\\Delta x}{\\Delta(ct)}c = \\tan\\theta \\cdot c = \\frac{1}{4}c = 0.25c$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Identify proper time interval on A's worldline",
+        "contentLatex": "- Draw light cone lines from the two emissions at $t = 0$: a ray of gradient $-1$ from clock 1 at $(2, 0)$ intersecting A's worldline ($x = 0.25ct$) at $(0.4\\ \\text{km}, 1.6\\ \\text{km})$, and a ray of gradient $+1$ from clock 2 at $(-2, 0)$ intersecting A's worldline at $(0.67\\ \\text{km}, 2.67\\ \\text{km})$.\n- Identify the segment along spaceship A's worldline between these two intersection points as the proper time elapsed in A's frame.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Locate interception event X",
+        "contentLatex": "From event E at $(0, 4)$, draw spaceship P's worldline with speed $0.50c$ (gradient $\\Delta(ct)/\\Delta x = 2$, passing through $(1, 6)$ and $(2, 8)$). It intersects A's worldline at $(x, ct) = (2\\ \\text{km}, 8\\ \\text{km})$ (on clock 1's worldline); label this point **X**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Time of event X for clock 2",
+        "contentLatex": "In frame S (where clock 2 is stationary and synchronized with S), event X occurs at $ct = 8\\ \\text{km} = 8000\\ \\text{m}$:\n\n$$t = \\frac{8000}{3.00 \\times 10^8} = 2.7 \\times 10^{-5}\\ \\text{s}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Identify t_2 - t_1 on spacetime diagram",
+        "contentLatex": "- From the turnaround event (where $ct'$ meets $ct^{\\prime\\prime}$), draw a line parallel to $x'$ intersecting the $ct$ axis at $ct_1$ (label $t_1$), and a line parallel to $x^{\\prime\\prime}$ intersecting the $ct$ axis at $ct_2$ (label $t_2$).\n- Mark and label the vertical interval between $t_1$ and $t_2$ along the $ct$ axis as $t_2 - t_1$ (or $\\Delta t$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Explain origin of time jump",
+        "contentLatex": "When spaceship A accelerates (changes velocity to return), it switches between two different inertial reference frames, which tilts its line of simultaneity from parallel to $x'$ to parallel to $x^{\\prime\\prime}$ and shifts which event on S's worldline is simultaneous with the turnaround.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) flash from S at $t = 0$ sets clocks at $2000/c$, or synchronize together and separate infinitely slowly; (a)(ii) $0.25c$; (a)(iii) segment on A's worldline between light rays from $(2,0)$ and $(-2,0)$; (b)(i) X at $(2, 8)$; (b)(ii) $2.7 \\times 10^{-5}\\ \\text{s}$; (c)(i) interval between $x'$-parallel and $x^{\\prime\\prime}$-parallel intersections on $ct$ axis; (c)(ii) frame change tilts planes of simultaneity",
+    "msNotes": "In (b)(ii), ECF is allowed from (b)(i). In (c)(ii), 'due to acceleration at turnaround' is accepted."
+  },
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q5",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q5",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 5,
+    "section": "B",
+    "questionType": "short",
+    "marks": 5,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt A",
+    "archetype": "Reference Frames & Lorentz Transformations",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 12,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Muons are formed in the Earth's atmosphere $2.5\\ \\text{km}$ above the surface and then travel vertically downwards at a speed of $0.975c$. The mean lifetime of a muon is $2.2\\ \\mu\\text{s}$ when measured in a frame in which the muon is at rest.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate the mean lifetime of the muon for the reference frame of the Earth."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Muons are detected at the Earth's surface.\n\nExplain, with supporting calculations, why this is evidence for time dilation."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate dilated muon lifetime",
+        "contentLatex": "- Lorentz factor:\n$$\\gamma = \\frac{1}{\\sqrt{1 - 0.975^2}} = 4.50$$\n- Mean lifetime in Earth's frame:\n$$\\Delta t = \\gamma \\Delta t_0 = 4.50 \\times 2.2\\ \\mu\\text{s} = 9.9\\ \\mu\\text{s}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Evidence for time dilation",
+        "contentLatex": "**Alternative 1 (comparing times):**\n\n- Time of flight in Earth's frame: $t_{\\text{flight}} = \\dfrac{2500\\ \\text{m}}{0.975 \\times 3.00 \\times 10^8\\ \\text{m s}^{-1}} = 8.5\\ \\mu\\text{s}$.\n- Without time dilation, $8.5\\ \\mu\\text{s} \\gg 2.2\\ \\mu\\text{s}$, so nearly all muons would have decayed before reaching the surface.\n- With time dilation, the dilated mean lifetime ($9.9\\ \\mu\\text{s}$) exceeds $8.5\\ \\mu\\text{s}$, so a large fraction of muons survive to reach the surface.\n\n**Alternative 2 (comparing distances):**\n\n- Without time dilation, distance travelled in one mean lifetime $= 0.975c \\times 2.2 \\times 10^{-6}\\ \\text{s} = 0.64\\ \\text{km} < 2.5\\ \\text{km}$, so most muons would decay before reaching the surface.\n- With time dilation, distance travelled $= 0.975c \\times 9.9 \\times 10^{-6}\\ \\text{s} = 2.9\\ \\text{km} > 2.5\\ \\text{km}$, allowing many muons to reach the surface.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $9.9\\ \\mu\\text{s}$; (b) Earth flight time is $8.5\\ \\mu\\text{s}$ (between $2.2\\ \\mu\\text{s}$ and $9.9\\ \\mu\\text{s}$), or travel distance $2.9\\ \\text{km}$ vs $0.64\\ \\text{km}$",
+    "msNotes": ""
+  },
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q6",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q6",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 6,
+    "section": "B",
+    "questionType": "short",
+    "marks": 8,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt B",
+    "archetype": "Rigid Body Mechanics & Rotational Dynamics",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P3-TZ0_Q6_p13_fig1.png"
+    ],
+    "statementLatex": "A flywheel is a rotating cylinder used to store rotational kinetic energy. Energy can be transferred from the flywheel as it slows down.\n\nA flywheel used to store energy has a moment of inertia of $0.072\\ \\text{kg m}^2$ and a maximum angular speed of $8400\\ \\text{rad s}^{-1}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "The rotational speed of the flywheel is reduced uniformly from the maximum speed to $3600\\ \\text{rad s}^{-1}$ in a time of $9.6\\ \\text{s}$.\n\nShow that an average power of about $200\\ \\text{kW}$ is transferred from the flywheel as its speed is reduced."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the torque acting on the flywheel as it decelerates."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "Calculate the number of revolutions that the flywheel makes as it slows down."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "An engineer changes the flywheel design to increase the maximum energy that it can store.\n\nIdentify **two** factors that the engineer can change to do this."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate average power transferred",
+        "contentLatex": "- Change in rotational kinetic energy: $\\Delta E_k = \\frac{1}{2}I(\\omega_i^2 - \\omega_f^2)$.\n- Average power:\n$$P = \\frac{\\Delta E_k}{\\Delta t} = \\frac{\\tfrac{1}{2} \\times 0.072 \\times (8400^2 - 3600^2)}{9.6} = 216\\,000\\ \\text{W} = 216\\ \\text{kW} \\approx 200\\ \\text{kW}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate decelerating torque",
+        "contentLatex": "**Alternative 1 (from angular acceleration):**\n\n- Angular acceleration magnitude: $\\alpha = \\dfrac{8400 - 3600}{9.6} = 500\\ \\text{rad s}^{-2}$.\n- Torque: $\\Gamma = I\\alpha = 0.072 \\times 500 = 36\\ \\text{N m}$.\n\n**Alternative 2 (from power):**\n\n- $\\Gamma = \\dfrac{P}{\\omega_{\\text{ave}}} = \\dfrac{2.16 \\times 10^5}{(8400 + 3600)/2} = 36\\ \\text{N m}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate number of revolutions",
+        "contentLatex": "- Total angular displacement: $\\theta = \\omega_{\\text{ave}} t = \\left(\\dfrac{8400 + 3600}{2}\\right) \\times 9.6 = 57\\,600\\ \\text{rad}$.\n- Number of revolutions:\n$$N = \\frac{57\\,600}{2\\pi} = 9170\\ \\text{rev}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Factors to increase stored rotational energy",
+        "contentLatex": "Since $E_{\\max} = \\frac{1}{2}I\\omega_{\\max}^2$ (with $I = \\frac{1}{2}MR^2$ for a uniform cylinder):\n\n- Increase the **moment of inertia $I$** of the flywheel (by increasing its mass, increasing its radius, or concentrating more mass at the outer rim).\n- Increase the **maximum angular speed $\\omega_{\\max}$** (for example, using a stronger material capable of withstanding larger stresses).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $216\\ \\text{kW}$; (a)(ii) $36\\ \\text{N m}$; (a)(iii) $9170\\ \\text{rev}$; (b) increase moment of inertia (mass/radius/mass distribution) and increase maximum angular speed",
+    "msNotes": "In (a)(i), using $(8400 - 3600)^2$ is capped at 1 mark max. In (a)(ii) and (a)(iii), ECF is allowed from previous subparts."
+  },
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q7",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q7",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 7,
+    "section": "B",
+    "questionType": "extended",
+    "marks": 12,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt B",
+    "archetype": "Thermodynamics & Heat Engines",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P3-TZ0_Q7_p15_fig1.png"
+    ],
+    "statementLatex": "A fixed mass of an ideal gas is taken through a cycle that consists of three processes:\n\n- $\\text{X} \\to \\text{Y}$: Isothermal compression from a pressure of $0.10\\ \\text{MPa}$ and volume of $1.20 \\times 10^{-3}\\ \\text{m}^3$ to a pressure of $0.48\\ \\text{MPa}$\n- $\\text{Y} \\to \\text{Z}$: Isobaric expansion\n- $\\text{Z} \\to \\text{X}$: Adiabatic expansion to the initial state",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Draw, on the axes in the diagram, the $pV$ diagram for this cycle. X and Y are plotted for you. Numbers are not required on the axes."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Show that the volume of the gas at Y is $0.25 \\times 10^{-3}\\ \\text{m}^3$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 3,
+        "promptLatex": "An algebraic statement of the first law of thermodynamics is $Q = \\Delta U + W$. Data for the cycle are provided in the table.\n\n| Process | $Q / \\text{J}$ | $\\Delta U / \\text{J}$ | $W / \\text{J}$ |\n| :--- | :---: | :---: | :---: |\n| $\\text{X} \\to \\text{Y}$ | | | $-188$ |\n| $\\text{Y} \\to \\text{Z}$ | $+262$ | | $+105$ |\n| $\\text{Z} \\to \\text{X}$ | | | $+157$ |\n| whole cycle | | | $+74$ |\n\nComplete the table."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine the volume of the gas at Z."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Determine the efficiency of this cycle."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Outline why this theoretical cycle is unsuitable for use in a practical heat engine."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Sketch pV cycle",
+        "contentLatex": "- Place Z horizontally to the right of Y (at the same high pressure as Y, with volume between $V_Y$ and $V_X$).\n- Connect $\\text{X} \\to \\text{Y}$ with a shallower isothermal curve, $\\text{Y} \\to \\text{Z}$ with a horizontal isobaric segment, and $\\text{Z} \\to \\text{X}$ with a steeper adiabatic curve returning to X.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Calculate volume at Y",
+        "contentLatex": "For isothermal compression ($p_X V_X = p_Y V_Y$):\n\n$$V_Y = \\frac{0.10 \\times 1.20 \\times 10^{-3}}{0.48} = 0.25 \\times 10^{-3}\\ \\text{m}^3$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Complete thermodynamic table",
+        "contentLatex": "Using $\\Delta U = 0$ for isothermal $\\text{X} \\to \\text{Y}$, $Q = 0$ for adiabatic $\\text{Z} \\to \\text{X}$, $\\Delta U_{\\text{cycle}} = 0$, and $Q = \\Delta U + W$:\n\n| Process | $Q / \\text{J}$ | $\\Delta U / \\text{J}$ | $W / \\text{J}$ |\n| :--- | :---: | :---: | :---: |\n| $\\text{X} \\to \\text{Y}$ | $-188$ | $0$ | $-188$ |\n| $\\text{Y} \\to \\text{Z}$ | $+262$ | $+157$ | $+105$ |\n| $\\text{Z} \\to \\text{X}$ | $0$ | $-157$ | $+157$ |\n| whole cycle | $+74$ | $0$ | $+74$ |",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Determine volume at Z",
+        "contentLatex": "For the isobaric expansion $\\text{Y} \\to \\text{Z}$, $W = p_Y(V_Z - V_Y)$:\n\n$$105 = 0.48 \\times 10^6 (V_Z - 0.25 \\times 10^{-3}) \\Rightarrow V_Z = 0.47 \\times 10^{-3}\\ \\text{m}^3$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate cycle efficiency",
+        "contentLatex": "Using $\\eta = \\dfrac{W_{\\text{net}}}{Q_{\\text{in}}}$, where $W_{\\text{net}} = +74\\ \\text{J}$ and thermal energy input occurs only during $\\text{Y} \\to \\text{Z}$ ($Q_{\\text{in}} = +262\\ \\text{J}$):\n\n$$\\eta = \\frac{74}{262} = 0.28 \\text{ (or } 28\\%\\text{)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Practical limitations of theoretical cycle",
+        "contentLatex": "- The **isothermal process** requires the engine to run very (infinitely) slowly so the gas remains at constant temperature.\n- The **adiabatic process** requires the engine to run very (infinitely) quickly (or requires perfect thermal insulation) so no heat is exchanged.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) horizontal $\\text{Y} \\to \\text{Z}$ rightwards, steeper adiabatic $\\text{Z} \\to \\text{X}$; (b) $0.25 \\times 10^{-3}\\ \\text{m}^3$; (c)(i) $\\text{X}\\to\\text{Y}: -188, 0, -188$; $\\text{Y}\\to\\text{Z}: +262, +157, +105$; $\\text{Z}\\to\\text{X}: 0, -157, +157$; whole cycle: $+74, 0, +74$; (c)(ii) $0.47 \\times 10^{-3}\\ \\text{m}^3$; (c)(iii) $0.28$ ($28\\%$); (d) isothermal needs infinitely slow operation while adiabatic needs infinitely fast operation or perfect insulation",
+    "msNotes": "In (a), arrows are not required. In (b), a bare correct answer is accepted if given to 3 significant figures. In (c)(ii), using the adiabatic equation correctly also earns full marks. In (c)(iii), allow ECF from incorrect values in the table, award [0] if $\\eta \\ge 1$ ($100\\%$), and award [2] for a bald correct answer. In (d), references to frictional and other dissipative losses are treated as neutral."
+  },
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q8",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q8",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 8,
+    "section": "B",
+    "questionType": "short",
+    "marks": 5,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Lenses, Mirrors & Optical Instruments",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 18,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P3-TZ0_Q8_p18_fig1.png"
+    ],
+    "statementLatex": "A real image, four times larger than the object, is formed $0.40\\ \\text{m}$ from a converging lens.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Calculate the focal length of the lens."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The converging lens is replaced by a diverging lens of focal length $f$. The position of the object is shown in the diagram.\n\nDetermine, using a ray diagram, the nature of the image formed."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Calculate focal length of converging lens",
+        "contentLatex": "- For a real image $4$ times larger, magnification is $m = -\\dfrac{v}{u} = -4$ (so $\\dfrac{v}{u} = 4$ and $\\dfrac{1}{u} = \\dfrac{4}{v}$).\n- Substitute into the thin lens equation with $v = 0.40\\ \\text{m} = 40\\ \\text{cm}$:\n$$\\frac{1}{f} = \\frac{1}{u} + \\frac{1}{v} = \\frac{4}{v} + \\frac{1}{v} = \\frac{5}{v} \\Rightarrow f = \\frac{v}{5} = \\frac{40}{5} = 8.0\\ \\text{cm}\\ (0.080\\ \\text{m})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Ray diagram and image nature for diverging lens",
+        "contentLatex": "- Draw two rays from the top of the object: one parallel to the principal axis diverging away as if from the left focal point $f$ (dashed backward extension), and one passing undeflected through the optical centre.\n- The backward extensions intersect on the left of the lens between the object and lens, showing the image is **virtual**, **upright**, and **diminished**.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $8.0\\ \\text{cm}$ ($0.080\\ \\text{m}$); (b) virtual, upright, and diminished",
+    "msNotes": "In (a), using $v/u = -4$ leading to $f = -0.13\\ \\text{cm}$ is capped at 1 mark max. In (b), ECF is allowed for MP2, and 0 marks are awarded for MP2 if any stated image feature is incorrect."
+  },
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q9",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q9",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 9,
+    "section": "B",
+    "questionType": "short",
+    "marks": 8,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Telescopes & Astronomical Imaging",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P3-TZ0_Q9_p20_fig1.png"
+    ],
+    "statementLatex": "This question is about Newtonian and Cassegrain reflecting telescopes.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Identify the optical components in an astronomical reflecting telescope with Newtonian mounting."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Explain **one** advantage that an astronomical reflecting telescope with a Cassegrain mounting has over one with a Newtonian mounting."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "In a reflecting telescope with a Cassegrain mounting, the primary mirror has a focal length of $8.0\\ \\text{m}$. The telescope is used to view a feature on the Moon that subtends an angle of $2.5\\ \\text{mrad}$ at the axis of the primary mirror.\n\nCalculate the height of the image formed by the primary mirror."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The initial paths of two rays parallel to the principal axis are shown on the diagram. Show, by completing the paths of these rays, the formation of the final image at X."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "The secondary mirror is $4.5\\ \\text{m}$ from X. Calculate the focal length of the secondary mirror."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Optical components of Newtonian telescope",
+        "contentLatex": "A concave (converging / parabolic) primary mirror and a plane (flat) secondary mirror (plus an eyepiece lens).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Advantage of Cassegrain over Newtonian",
+        "contentLatex": "A Cassegrain mounting gives a longer effective focal length for a given tube length, providing higher magnification for a particular eyepiece (or a brighter image / less intensity loss).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Height of primary mirror image",
+        "contentLatex": "$$h = f\\theta = 8.0 \\times 2.5 \\times 10^{-3} = 2.0 \\times 10^{-2}\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Complete ray paths in Cassegrain telescope",
+        "contentLatex": "- Both rays reflect off the concave primary mirror and converge towards a focal point behind the convex secondary mirror.\n- Before reaching that point, they strike the convex secondary mirror and reflect back along converging paths that meet at X.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate focal length of secondary mirror",
+        "contentLatex": "- The primary image (virtual object for the secondary mirror) lies at distance $8.0 - 4.5 = 3.5\\ \\text{m}$ behind the secondary mirror, so $u = -3.5\\ \\text{m}$, and the final image at X is at $v = +4.5\\ \\text{m}$.\n- Using the mirror equation:\n$$\\frac{1}{f} = \\frac{1}{u} + \\frac{1}{v} = -\\frac{1}{3.5} + \\frac{1}{4.5} \\Rightarrow f = -15.8\\ \\text{m}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) concave primary mirror and plane secondary mirror; (a)(ii) longer focal length for a given tube length / higher magnification; (b)(i) $2.0 \\times 10^{-2}\\ \\text{m}$; (b)(ii) rays converge from primary to secondary and reflect to X; (b)(iii) $-15.8\\ \\text{m}$",
+    "msNotes": "In (a)(i), mentioning an eyepiece is treated as neutral. In (b)(i), $20$ without a unit is not accepted, and using $\\sin$ or $\\tan$ is not penalized. In (b)(ii), MP2 is not awarded if rays hit the secondary mirror parallel to the principal axis."
+  },
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q10",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q10",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 10,
+    "section": "B",
+    "questionType": "short",
+    "marks": 7,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Fibre Optics",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-November-P3-TZ0_Q10_p21_fig1.png"
+    ],
+    "statementLatex": "Light propagates along an optic fibre that has a core of refractive index $1.59$ and a cladding of refractive index $1.48$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show that the critical angle at the core-cladding boundary is approximately $70^{\\circ}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "A ray enters the optic fibre from the air through a core surface that is at $90^{\\circ}$ to the axis of the fibre, as shown in the diagram.\n\nDetermine the largest angle of incidence $I$ that this ray can have in the air for total internal reflection to occur at the core-cladding boundary."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Describe what happens to rays of light with angles of incidence greater than $I$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The attenuation per unit length in the core material is $5.5\\ \\text{dB km}^{-1}$.\n\nEstimate the length of the optic fibre that will reduce the brightness of light by a factor of $10^6$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate critical angle",
+        "contentLatex": "Using Snell's law $n_{\\text{core}}\\sin c = n_{\\text{cladding}}\\sin 90^{\\circ}$:\n\n$$1.59\\sin c = 1.48\\sin 90^{\\circ} \\Rightarrow c = \\arcsin\\left(\\frac{1.48}{1.59}\\right) = 68.6^{\\circ} \\approx 69^{\\circ} \\approx 70^{\\circ}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate maximum acceptance angle I",
+        "contentLatex": "- Maximum angle of refraction in the core: $r = 90^{\\circ} - 68.6^{\\circ} = 21.4^{\\circ}$.\n- Using Snell's law at the air-core interface:\n$$1 \\times \\sin I = 1.59 \\sin 21.4^{\\circ} \\Rightarrow I = 35.5^{\\circ}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Rays exceeding acceptance angle",
+        "contentLatex": "These rays strike the core-cladding boundary at less than the critical angle, so they refract out and enter the cladding (and are lost).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Estimate fibre length for 10^6 attenuation",
+        "contentLatex": "- Decibel loss: $10\\log_{10}(10^6) = 60\\ \\text{dB}$.\n- Fibre length: $L = \\dfrac{60}{5.5} = 10.9\\ \\text{km} \\approx 11\\ \\text{km}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $68.6^{\\circ}$; (b)(i) $35.5^{\\circ}$; (b)(ii) rays enter the cladding; (c) $10.9\\ \\text{km}$ ($11\\ \\text{km}$)",
+    "msNotes": "In (b)(i), ECF is allowed from (a) and from MP1."
+  },
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q11",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q11",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 11,
+    "section": "B",
+    "questionType": "short",
+    "marks": 7,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Stellar Characteristics, HR Diagram & Evolution",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "This question is about stellar clusters and Cepheid variable stars.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline the differences between open stellar clusters and globular stellar clusters."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Discuss how Cepheid variable stars are used for distance determinations in astronomy."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Galactic dust absorbs light.\n\nPredict the effect that galactic dust has on the estimate of the distance to a Cepheid variable star."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Compare open and globular clusters",
+        "contentLatex": "Any two valid comparisons:\n\n- **Number of stars:** Globular clusters contain many more stars ($\\sim 10^4\\text{--}10^6$) than open clusters ($\\sim 10^2$).\n- **Gravitational binding:** Globular clusters are tightly gravitationally bound, whereas open clusters are loosely bound (and easily disrupted).\n- **Age / shape / gas:** Globular clusters contain older stars and are roughly spherical, whereas open clusters are younger, more irregular in shape, and contain gas and dust.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Distance determination using Cepheids",
+        "contentLatex": "- Cepheid variable stars pulsate periodically (varying in size and luminosity).\n- The period-luminosity relationship connects the pulsation period to the average luminosity $L$.\n- Measuring the apparent brightness $b$ from Earth allows the distance $d$ to be calculated using $L = 4\\pi b d^2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Effect of galactic dust on distance estimate",
+        "contentLatex": "- Absorption by galactic dust makes the measured apparent brightness $b$ lower (underestimated) than its true value.\n- Since $d = \\sqrt{\\dfrac{L}{4\\pi b}}$, the estimated distance will be **too large (an overestimate)**.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) globular clusters have more stars ($10^4$–$10^6$), are older, spherical, and tightly bound vs open clusters ($10^2$, younger, irregular, loosely bound); (b) pulsation period gives $L$, then $L = 4\\pi b d^2$ gives $d$; (c) lower apparent brightness causes an overestimate of distance",
+    "msNotes": ""
+  },
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q12",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q12",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 12,
+    "section": "B",
+    "questionType": "short",
+    "marks": 7,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Stellar Characteristics, HR Diagram & Evolution",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 24,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Data for the main-sequence star 10 Lacertae are provided. $T_{\\odot}$ and $L_{\\odot}$ refer to the temperature of the Sun and to the luminosity of the Sun.\n\n- Surface temperature of 10 Lacertae $= 6.3 T_{\\odot}$\n- Luminosity of 10 Lacertae $= 100\\,000 L_{\\odot}$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Calculate $\\dfrac{\\text{radius of 10 Lacertae}}{\\text{radius of the Sun}}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Show that the mass of 10 Lacertae is about $30$ times the mass of the Sun."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Outline, with reference to its mass, the likely final state of 10 Lacertae."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Calculate radius ratio",
+        "contentLatex": "- Using $L = \\sigma A T^4$ with $A = 4\\pi R^2$, taking the ratio to the Sun:\n$$\\frac{L_L}{L_{\\odot}} = \\left(\\frac{R_L}{R_{\\odot}}\\right)^2 \\left(\\frac{T_L}{T_{\\odot}}\\right)^4$$\n- Solve for $\\dfrac{R_L}{R_{\\odot}}$:\n$$\\frac{R_L}{R_{\\odot}} = \\sqrt{\\frac{100\\,000}{6.3^4}} = 8.0$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Estimate mass via mass-luminosity relation",
+        "contentLatex": "Using the main-sequence mass-luminosity relationship $\\dfrac{L}{L_{\\odot}} = \\left(\\dfrac{M}{M_{\\odot}}\\right)^{3.5}$:\n\n$$M = (1.0 \\times 10^5)^{1/3.5} M_{\\odot} = 27 M_{\\odot} \\approx 30 M_{\\odot}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Predict final stellar state",
+        "contentLatex": "- With a high initial mass around $30 M_{\\odot}$ (well above $8 M_{\\odot}$), the star will undergo a supernova leaving a core above the Tolman-Oppenheimer-Volkoff limit ($\\sim 3 M_{\\odot}$).\n- Therefore its likely final state is a **black hole** (or **neutron star** if sufficient mass is lost).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $8.0$; (b) $27 M_{\\odot} \\approx 30 M_{\\odot}$; (c) black hole (or neutron star), exceeding the Oppenheimer-Volkoff limit ($\\sim 3 M_{\\odot}$)",
+    "msNotes": ""
+  },
+  {
+    "id": "phys-sl-2024-November-P3-TZ0-Q13",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 November P3 TZ0 (SL) · Q13",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 13,
+    "section": "B",
+    "questionType": "short",
+    "marks": 6,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Cosmology & Hubble's Law",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 November 2024.pdf",
+    "pdfPage": 25,
+    "msFile": "IB Physics SL Paper 3 November 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The galaxy NGC 6251 is $350\\ \\text{Mly}$ from Earth and has a redshift of $0.025$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that the NGC 6251 data lead to an estimate for the Hubble constant of about $70\\ \\text{km s}^{-1}\\ \\text{Mpc}^{-1}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Estimate, using your answer to (a), the age of the universe in seconds."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "State the assumption you made in your estimate for (b)(i)."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Estimate Hubble constant",
+        "contentLatex": "- Recession speed from redshift: $v = zc = 0.025 \\times 3.00 \\times 10^5\\ \\text{km s}^{-1} = 7500\\ \\text{km s}^{-1}$.\n- Convert distance to megaparsecs ($1\\ \\text{pc} = 3.26\\ \\text{ly}$): $d = \\dfrac{350}{3.26} = 107.4\\ \\text{Mpc}$.\n- Using Hubble's law $v = H_0 d$:\n$$H_0 = \\frac{v}{d} = \\frac{7500}{107.4} = 69.9\\ \\text{km s}^{-1}\\ \\text{Mpc}^{-1} \\approx 70\\ \\text{km s}^{-1}\\ \\text{Mpc}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Estimate age of universe",
+        "contentLatex": "- Convert $H_0$ to SI units ($\\text{s}^{-1}$) using $1\\ \\text{Mpc} = 10^6 \\times 3.26 \\times 9.46 \\times 10^{15}\\ \\text{m}$:\n$$T \\approx \\frac{1}{H_0} = \\frac{10^6 \\times 3.26 \\times 9.46 \\times 10^{15}}{70 \\times 10^3} = 4.4 \\times 10^{17}\\ \\text{s}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "State assumption for age estimate",
+        "contentLatex": "The rate of expansion of the universe (and recession speed of galaxies) has remained constant at its present value since the Big Bang.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $69.9\\ \\text{km s}^{-1}\\ \\text{Mpc}^{-1}$; (b)(i) $4.4 \\times 10^{17}\\ \\text{s}$; (b)(ii) rate of expansion is constant",
+    "msNotes": "In (a), values close to $70$ (e.g. $70.1$) due to rounding are accepted. In (b)(i), ECF is allowed from (a)."
+  }
+]

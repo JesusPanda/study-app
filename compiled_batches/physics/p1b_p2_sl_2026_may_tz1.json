@@ -1,0 +1,938 @@
+[
+ {
+  "id": "phys-sl-2026-May-P1B-TZ1-Q1",
+  "level": "SL",
+  "syllabus": "2025",
+  "year": 2026,
+  "session": "May",
+  "paper": "P1B",
+  "tz": "TZ1",
+  "qnum": 1,
+  "pdfFile": "IB Physics SL Paper 1B TZ1 May 2026.pdf",
+  "pdfPage": 3,
+  "msFile": "IB Physics SL Paper 1B TZ1 May 2026 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2026 May P1B TZ1 (SL) · Q1",
+  "section": "A",
+  "calculator": true,
+  "questionType": "data",
+  "marks": 13,
+  "topic": 14,
+  "subtopic": "A.2",
+  "archetype": "Friction, Equilibrium & Inclined Planes",
+  "difficulty": "Medium",
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2026-May-P1B-TZ1_Q1_p3_fig1.png",
+   "assets/pages/physics/phys-sl-2026-May-P1B-TZ1_Q1_p3_fig2.png",
+   "assets/pages/physics/phys-sl-2026-May-P1B-TZ1_Q1_p6_fig1.png",
+   "assets/pages/physics/phys-sl-2026-May-P1B-TZ1_Q1_p6_fig2.png",
+   "assets/pages/physics/phys-sl-2026-May-P1B-TZ1_Q1_p7_fig1.png"
+  ],
+  "hasDiagram": true,
+  "statementLatex": "Two students measure the force needed to keep a block at rest.\n\n**Student A** uses a frictionless pulley. The block is attached to one end of a string. The other end passes over the frictionless pulley to a force sensor, as shown in the first diagram.\n\nData are collected for $30$ seconds. The second diagram shows the graph of force (vertical axis, in $\\text{N}$) against time (horizontal axis, in $\\text{s}$) and the line of best fit.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "State the average measured force."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "Estimate the percentage uncertainty in the measured force."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "The students use a value of $g = 9.81\\ \\text{m s}^{-2}$ in their calculation. This value has percentage uncertainty of $0.4\\%$. Determine the mass of the block and its absolute uncertainty. State your answer to the appropriate number of significant figures."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "**Student B** designs an experiment using a fixed rod. In the experiment, the minimum force $F$ needed to keep the block at rest is measured. The angle $\\theta$, subtended by the string in contact with the rod, is increased.\n\nThe position of the force sensor for $\\theta = \\dfrac{\\pi}{2}\\ \\text{rad}$ is shown in the third diagram. Angle $\\theta$ is increased by moving the force sensor.\n\nDraw, on the fourth diagram, the position of the force sensor for the value $\\theta = \\pi\\ \\text{rad}$."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 1,
+    "promptLatex": "$F$ and $\\theta$ are related by\n\n$$\\ln(F) = \\ln(mg) - k\\theta$$\n\nwhere $m$ is the mass of the block and $k$ is a constant.\n\nData were taken for four positions of the force sensor. The fifth diagram shows the variation of $\\ln(F / \\text{N})$ (vertical axis) with $\\theta / \\text{rad}$ (horizontal axis), and the line of best fit.\n\nState how the value of $\\ln(mg)$ can be obtained from the graph."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 3,
+    "promptLatex": "Determine the value of $k$."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "Identify **two** control variables in this experiment."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Reading the average force from the horizontal best-fit line",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "The horizontal line of best fit lies at $20.10\\ \\text{N}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Estimating percentage uncertainty from the scatter",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "- Maximum value $= 20.22\\ \\text{N}$, minimum value $= 19.98\\ \\text{N}$, so half-range $\\Delta F = \\dfrac{20.22 - 19.98}{2} = \\pm 0.12\\ \\text{N}$.\n- Percentage uncertainty: $\\dfrac{0.12}{20.10} \\times 100\\% = 0.6\\%$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Mass of the block and its absolute uncertainty",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "contentLatex": "- Mass: $m = \\dfrac{F}{g} = \\dfrac{20.10}{9.81} = 2.05\\ \\text{kg}$.\n- Total percentage uncertainty: $0.6\\% + 0.4\\% = 1.0\\%$, so absolute uncertainty $\\Delta m = 2.05 \\times (0.006 + 0.004) = \\pm 0.02\\ \\text{kg}$.\n- Stating to matching precision with 1 s.f. uncertainty: $m = (2.05 \\pm 0.02)\\ \\text{kg}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Force sensor position for $\\theta = \\pi\\ \\text{rad}$",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "For $\\theta = \\pi\\ \\text{rad}$ ($180^{\\circ}$), the string wraps over the top semicircle of the rod and extends **vertically downwards** on the left side to the force sensor.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Obtaining $\\ln(mg)$ from the graph",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "When $\\theta = 0$, $\\ln(F) = \\ln(mg)$, so $\\ln(mg)$ is equal to the **$y$-intercept** (vertical intercept) of the graph (which is $3.0$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Determining the constant $k$",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "contentLatex": "**Alternative 1 (Gradient):**\n- Comparing $\\ln(F) = \\ln(mg) - k\\theta$ with $y = c + mx$, the gradient is $-k$.\n- Choosing two widely separated points on the line ($\\Delta\\theta \\ge 1.5\\pi$), such as $(0, 3.0)$ and $(3\\pi, 0.6)$:\n\n$$k = -\\frac{0.6 - 3.0}{3\\pi - 0} = \\frac{2.4}{3\\pi} = 0.25$$\n\n**Alternative 2 (Using $y$-intercept and line equation):**\n- Using $(0, 3.0)$ and a point with $\\theta \\ge 1.5\\pi$, e.g. $(3\\pi, 0.6)$: $0.6 = 3.0 - k(3\\pi) \\implies k = 0.25$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Control variables in Student B's experiment",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Any **two** of:\n- Same (mass of) block.\n- Same rod (or material of the rod).\n- Same string (or material of the string).\n- Coefficient of friction between string and rod held constant.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a)(i) $20.10\\ \\text{N}$; (a)(ii) $0.6\\%$; (b) $(2.05 \\pm 0.02)\\ \\text{kg}$; (c) string drawn vertically downwards on left side of rod; (d)(i) $y$-intercept ($3.0$); (d)(ii) $0.25$; (e) same mass/block, same rod/string material (constant coefficient of friction)",
+  "msNotes": "In (a)(ii), allow ±0.1 N and 0.5%, or standard deviation giving ±0.09 N and 0.4%. In (b), allow ECF from (a)(i) and (a)(ii); MP3 requires 1 s.f. uncertainty and matching precision. In (d)(ii), accept CNA from 0.24 to 0.26 with 2 max, and ignore sign of k. In (e), accept references to the material of string/rod rather than dimensions such as length or radius."
+ },
+ {
+  "id": "phys-sl-2026-May-P1B-TZ1-Q2",
+  "level": "SL",
+  "syllabus": "2025",
+  "year": 2026,
+  "session": "May",
+  "paper": "P1B",
+  "tz": "TZ1",
+  "qnum": 2,
+  "pdfFile": "IB Physics SL Paper 1B TZ1 May 2026.pdf",
+  "pdfPage": 10,
+  "msFile": "IB Physics SL Paper 1B TZ1 May 2026 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2026 May P1B TZ1 (SL) · Q2",
+  "section": "A",
+  "calculator": true,
+  "questionType": "data",
+  "marks": 7,
+  "topic": 15,
+  "subtopic": "B.3",
+  "archetype": "Ideal Gas Law & Kinetic Theory",
+  "difficulty": "Medium",
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2026-May-P1B-TZ1_Q2_p11_fig1.png",
+   "assets/pages/physics/phys-sl-2026-May-P1B-TZ1_Q2_p11_fig2.png"
+  ],
+  "hasDiagram": true,
+  "statementLatex": "A group of students conducts an experiment to confirm the relationship between pressure $P$ and volume $V$, for a constant mass $M$ of air at a constant absolute temperature $T$. They use the equation\n\n$$PV = \\frac{M}{m_{\\text{A}}} k_{\\text{B}} T$$\n\nwhere $m_{\\text{A}}$ is the average mass of a molecule of the air.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Outline why the equation suggests a directly proportional relationship between $\\dfrac{1}{P}$ and $V$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "The students constructed an apparatus containing a plastic syringe and a pressure sensor, connected by a plastic tube, as shown in the first diagram.\n\nThe temperature inside the syringe is kept at room temperature. $V$ is measured using the scale on the syringe.\n\nThe second diagram shows the variation with $V$ (horizontal axis, in $\\text{ml}$) of $\\dfrac{1}{P}$ (vertical axis, in $\\text{kPa}^{-1}$) and the line of best fit.\n\nThe unit of the slope of the graph can be written as $\\text{kg}^X \\times \\text{m}^Y \\times \\text{s}^2$.\n\nDetermine the value of $X$ and the value of $Y$."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "For $V = 20\\ \\text{ml}$, show that the pressure measured is about $60\\ \\text{kPa}$."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 1,
+    "promptLatex": "The graph shows a systematic error.\n\nIdentify the feature of the graph that shows a systematic error."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 1,
+    "promptLatex": "Identify the source of the error in part (i)."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Direct proportionality between $1/P$ and $V$",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "**Alternative 1:**\n- Rearrange the equation to $\\dfrac{1}{P} = \\left(\\dfrac{m_{\\text{A}}}{M k_{\\text{B}} T}\\right) V$.\n- Since $M$, $T$, $m_{\\text{A}}$, and $k_{\\text{B}}$ are all constant, this has the form $y = \\text{constant} \\times x$, so $\\dfrac{1}{P} \\propto V$.\n\n**Alternative 2:**\n- $PV = \\text{constant}$, which means $P$ is inversely proportional to $V$, equivalently $\\dfrac{1}{P}$ is directly proportional to $V$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "SI units of the slope",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "The slope has units of $\\dfrac{1/P}{V}$:\n\n$$\\text{Pa}^{-1}\\,\\text{m}^{-3} = \\frac{\\text{m}^2}{\\text{kg m s}^{-2}} \\times \\text{m}^{-3} = \\text{kg}^{-1}\\,\\text{m}^{-2}\\,\\text{s}^2$$\n\nComparing with $\\text{kg}^X \\times \\text{m}^Y \\times \\text{s}^2$ gives $X = -1$ and $Y = -2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Pressure at $V = 20\\ \\text{ml}$",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "From the graph at $V = 20\\ \\text{ml}$, $\\dfrac{1}{P} = 0.016\\ \\text{kPa}^{-1}$ (accept $0.0156\\text{–}0.0160\\ \\text{kPa}^{-1}$), giving $P = \\dfrac{1}{0.016} = 63\\ \\text{kPa} \\approx 60\\ \\text{kPa}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Graphical feature showing systematic error",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "The line of best fit does not pass through the origin $(0,0)$ (it is shifted to the left / has a non-zero intercept).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Source of the systematic error",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "There is trapped air inside the plastic tube and pressure sensor, so the total gas volume includes the volume of the tube and sensor (not measured on the syringe scale).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $1/P = (m_{\\text{A}}/Mk_{\\text{B}}T)V$ with constant prefactor; (b) $X = -1$, $Y = -2$; (c) $63\\ \\text{kPa}$; (d)(i) line does not pass through the origin (shifted left); (d)(ii) air volume inside the connecting tube and pressure sensor",
+  "msNotes": "In (b), allow CNA without working and accept units written directly as kg^-1 m^-2 s^2. In (c), award mark only for at least 2 s.f. (62.5-64.1 kPa) or working shown. In (d)(ii), explicit reference to the tube/sensor volume is required."
+ },
+ {
+  "id": "phys-sl-2026-May-P2-TZ1-Q1",
+  "level": "SL",
+  "syllabus": "2025",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 1,
+  "pdfFile": "IB Physics SL Paper 2 TZ1 May 2026.pdf",
+  "pdfPage": 4,
+  "msFile": "IB Physics SL Paper 2 TZ1 May 2026 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2026 May P2 TZ1 (SL) · Q1",
+  "section": "B",
+  "calculator": true,
+  "questionType": "short",
+  "marks": 5,
+  "topic": 14,
+  "subtopic": "A.1",
+  "archetype": "Projectile Motion",
+  "difficulty": "Easy",
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2026-May-P2-TZ1_Q1_p4_fig1.png"
+  ],
+  "hasDiagram": true,
+  "statementLatex": "A ball is thrown horizontally from a height of $2.4\\ \\text{m}$ above the ground. The horizontal distance travelled by the ball is $5.3\\ \\text{m}$. Air resistance is negligible.\n\nThe diagram shows the path of the ball. $\\text{P}$ is an instantaneous position of the ball.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "Draw, on the diagram, labelled arrows to show\n\nthe velocity $v$ of the ball at $\\text{P}$."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "the acceleration $a$ of the ball at $\\text{P}$."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 2,
+    "promptLatex": "Calculate\n\nthe time the ball is in the air."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "the initial speed of the ball."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Velocity vector at P",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Draw an arrow starting at $\\text{P}$, tangent to the curved path and pointing downwards to the right (in the direction of motion), labelled $v$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Acceleration vector at P",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Draw an arrow starting at $\\text{P}$ pointing **vertically downwards** (due to gravity), labelled $a$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Time of flight",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Since the ball is thrown horizontally ($u_y = 0$), use $s_y = \\dfrac{1}{2}gt^2$:\n\n$$2.4 = \\frac{1}{2} \\times 9.8 \\times t^2 \\implies t = \\sqrt{\\frac{4.8}{9.8}} = 0.70\\ \\text{s}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Initial horizontal speed",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "$$u = \\frac{s_x}{t} = \\frac{5.3}{0.70} = 7.6\\ \\text{m s}^{-1}$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a)(i) Tangent arrow at $\\text{P}$ in direction of motion; (a)(ii) vertically downward arrow at $\\text{P}$; (b)(i) $0.70\\ \\text{s}$; (b)(ii) $7.6\\ \\text{m s}^{-1}$",
+  "msNotes": "In (b)(i), accept 0.69 s if g = 10 m s^-2 is used; do not award ECF for MP2 from horizontal distance 5.3 m."
+ },
+ {
+  "id": "phys-sl-2026-May-P2-TZ1-Q2",
+  "level": "SL",
+  "syllabus": "2025",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 2,
+  "pdfFile": "IB Physics SL Paper 2 TZ1 May 2026.pdf",
+  "pdfPage": 5,
+  "msFile": "IB Physics SL Paper 2 TZ1 May 2026 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2026 May P2 TZ1 (SL) · Q2",
+  "section": "B",
+  "calculator": true,
+  "questionType": "short",
+  "marks": 6,
+  "topic": 15,
+  "subtopic": "B.5",
+  "archetype": "Potential Dividers & Meters",
+  "difficulty": "Easy",
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2026-May-P2-TZ1_Q2_p5_fig1.png"
+  ],
+  "hasDiagram": true,
+  "statementLatex": "A light-dependent resistor (LDR) and a fixed $50\\ \\text{k}\\Omega$ resistor are connected to a cell of emf $9.0\\ \\text{V}$, as shown in the diagram.\n\nThe ammeter and the voltmeter are ideal. The cell has no internal resistance.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "State what is meant by an ideal ammeter."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "The resistance of the LDR is $200\\ \\text{k}\\Omega$ in complete darkness, and it decreases with increasing intensity of incident light.\n\nCalculate the reading of the ammeter when the LDR is in complete darkness."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 2,
+    "promptLatex": "The intensity of light incident on the LDR is increased.\n\nExplain the change, if any, to\n\nthe reading of the voltmeter."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 1,
+    "promptLatex": "the power transferred from the cell."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Definition of an ideal ammeter",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "An ideal ammeter has zero (negligible) resistance (so there is zero potential difference across it when a current flows through it).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Circuit current in complete darkness",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "- Total series resistance: $R = 200 + 50 = 250\\ \\text{k}\\Omega = 250 \\times 10^3\\ \\Omega$.\n- Current: $I = \\dfrac{V}{R} = \\dfrac{9.0}{250 \\times 10^3} = 3.6 \\times 10^{-5}\\ \\text{A}$ (or $0.036\\ \\text{mA}$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Effect of brighter light on voltmeter reading",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "**Alternative 1:**\n- As light intensity increases, $R_{\\text{LDR}}$ decreases, so the total series resistance decreases.\n- The current in the circuit increases, so the potential difference $V = IR_{\\text{fixed}}$ measured by the voltmeter **increases**.\n\n**Alternative 2 (Potential divider):**\n- As $R_{\\text{LDR}}$ decreases, the fixed $50\\ \\text{k}\\Omega$ resistor becomes an increasing fraction of the total resistance, so the potential difference across it (the voltmeter reading) **increases**.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Effect on power transferred from the cell",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Since the current $I$ increases (from $P = \\varepsilon I$) or total resistance $R$ decreases (from $P = \\dfrac{\\varepsilon^2}{R}$), the power transferred from the cell **increases**.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) Zero resistance; (b) $3.6 \\times 10^{-5}\\ \\text{A}$; (c)(i) increases (total resistance decreases / larger share of pd); (c)(ii) increases",
+  "msNotes": "In (b), allow ECF from MP1 and answers with prefixes such as mA if power of ten matches. In (c)(ii), justification must be given."
+ },
+ {
+  "id": "phys-sl-2026-May-P2-TZ1-Q3",
+  "level": "SL",
+  "syllabus": "2025",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 3,
+  "pdfFile": "IB Physics SL Paper 2 TZ1 May 2026.pdf",
+  "pdfPage": 8,
+  "msFile": "IB Physics SL Paper 2 TZ1 May 2026 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2026 May P2 TZ1 (SL) · Q3",
+  "section": "B",
+  "calculator": true,
+  "questionType": "short",
+  "marks": 5,
+  "topic": 18,
+  "subtopic": "E.1",
+  "archetype": "Atomic Energy Levels & Spectra",
+  "difficulty": "Easy",
+  "diagramImages": [],
+  "hasDiagram": false,
+  "statementLatex": "",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Explain, with reference to energy levels, the formation of the **absorption** spectrum of a gas."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "An atom has energy levels $E_0 < E_1 < E_2$. The wavelengths of photons emitted in some of the atomic transitions between these energy levels are given in the table.\n\n| Transition | Wavelength / $\\text{nm}$ |\n| :--- | :---: |\n| From $E_1$ to $E_0$ | $514$ |\n| From $E_2$ to $E_0$ | $309$ |\n\nCalculate, in $\\text{eV}$, the energy difference $E_2 - E_1$."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Formation of an absorption spectrum",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "contentLatex": "Any **three** of:\n- Radiation (light of a continuous spectrum) passes through the gas.\n- Atoms/electrons absorb photons (and jump to higher energy levels).\n- Only photons whose energy matches the exact energy gap $\\Delta E$ between discrete energy levels are absorbed.\n- Because $E = hf = \\dfrac{hc}{\\lambda}$, dark lines appear at those missing wavelengths/frequencies in the transmitted spectrum.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Energy difference $E_2 - E_1$",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "- $E_2 - E_0 = \\dfrac{hc}{\\lambda_{20}} = \\dfrac{1.24 \\times 10^{-6}}{309 \\times 10^{-9}} = 4.01\\ \\text{eV}$.\n- $E_1 - E_0 = \\dfrac{hc}{\\lambda_{10}} = \\dfrac{1.24 \\times 10^{-6}}{514 \\times 10^{-9}} = 2.41\\ \\text{eV}$.\n- Subtracting: $E_2 - E_1 = 4.01 - 2.41 = 1.60\\ \\text{eV}$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) Continuous light passes through gas; electrons absorb photons matching discrete level gaps, leaving dark missing wavelengths; (b) $1.60\\ \\text{eV}$",
+  "msNotes": "In (a), do not allow 'dark lines' without linking to missing frequencies/wavelengths. In (b), allow energy transitions calculated in J for MP1."
+ },
+ {
+  "id": "phys-sl-2026-May-P2-TZ1-Q4",
+  "level": "SL",
+  "syllabus": "2025",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 4,
+  "pdfFile": "IB Physics SL Paper 2 TZ1 May 2026.pdf",
+  "pdfPage": 9,
+  "msFile": "IB Physics SL Paper 2 TZ1 May 2026 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2026 May P2 TZ1 (SL) · Q4",
+  "section": "B",
+  "calculator": true,
+  "questionType": "short",
+  "marks": 6,
+  "topic": 18,
+  "subtopic": "E.5",
+  "archetype": "Fusion, Stellar Evolution & HR Diagram",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "hasDiagram": false,
+  "statementLatex": "",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "State **one** difference between a red giant star and the Sun."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 1,
+    "promptLatex": "The following data are given about star $\\text{X}$:\n- surface temperature $= 4.5\\,T_{\\odot}$\n- luminosity $= 0.056\\,L_{\\odot}$\n- parallax angle $= 0.37\\ \\text{arc-second}$\n\n$T_{\\odot}$ and $L_{\\odot}$ are the surface temperature and luminosity of the Sun respectively.\n\nState the SI units of luminosity."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Calculate, in $\\text{ly}$, the distance to star $\\text{X}$."
+   },
+   {
+    "label": "(b)(iii)",
+    "marks": 2,
+    "promptLatex": "Determine the radius of star $\\text{X}$ in terms of the solar radius $R_{\\odot}$."
+   },
+   {
+    "label": "(b)(iv)",
+    "marks": 1,
+    "promptLatex": "Suggest the evolutionary stage of star $\\text{X}$."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Difference between a red giant and the Sun",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Any **one** of:\n- A red giant has a greater radius (larger physical dimensions), lower surface temperature, greater core temperature, or greater luminosity than the Sun.\n- A red giant is at a later evolutionary stage (evolved off the main sequence, fusing heavier elements after exhausting core hydrogen), whereas the Sun is a main-sequence star fusing hydrogen.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "SI units of luminosity",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "$\\text{W}$ (watt) or $\\text{J s}^{-1}$ or $\\text{kg m}^2\\text{ s}^{-3}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Distance to star X in light-years",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "$$d = \\frac{1}{p}\\ \\text{pc} = \\frac{1}{0.37} \\times 3.26 = 8.8\\ \\text{ly}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iii)",
+    "title": "Radius of star X in terms of $R_{\\odot}$",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Using the Stefan–Boltzmann law $\\dfrac{L}{L_{\\odot}} = \\left(\\dfrac{R}{R_{\\odot}}\\right)^2 \\left(\\dfrac{T}{T_{\\odot}}\\right)^4$:\n\n$$\\frac{R}{R_{\\odot}} = \\sqrt{0.056}\\left(\\frac{1}{4.5}\\right)^2 = 0.012 \\implies R = 0.012\\,R_{\\odot}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iv)",
+    "title": "Evolutionary stage of star X",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "With a very high surface temperature ($4.5\\,T_{\\odot} \\approx 26\\,000\\ \\text{K}$) and tiny radius ($0.012\\,R_{\\odot}$) and low luminosity, star $\\text{X}$ is a **white dwarf**.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) Larger radius / lower surface temperature / greater luminosity / evolved off main sequence; (b)(i) $\\text{W}$ ($\\text{J s}^{-1}$ or $\\text{kg m}^2\\text{ s}^{-3}$); (b)(ii) $8.8\\ \\text{ly}$; (b)(iii) $0.012\\,R_{\\odot}$; (b)(iv) white dwarf",
+  "msNotes": "In (a), 'surface' or 'core' must be specified when comparing temperatures, and do not allow 'brighter' for luminosity."
+ },
+ {
+  "id": "phys-sl-2026-May-P2-TZ1-Q5",
+  "level": "SL",
+  "syllabus": "2025",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 5,
+  "pdfFile": "IB Physics SL Paper 2 TZ1 May 2026.pdf",
+  "pdfPage": 11,
+  "msFile": "IB Physics SL Paper 2 TZ1 May 2026 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2026 May P2 TZ1 (SL) · Q5",
+  "section": "B",
+  "calculator": true,
+  "questionType": "short",
+  "marks": 8,
+  "topic": 17,
+  "subtopic": "D.3",
+  "secondarySubtopics": [
+   "D.2"
+  ],
+  "archetype": "Charged Particles in Electric & Magnetic Fields",
+  "difficulty": "Medium",
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2026-May-P2-TZ1_Q5_p11_fig1.png",
+   "assets/pages/physics/phys-sl-2026-May-P2-TZ1_Q5_p12_fig1.png"
+  ],
+  "hasDiagram": true,
+  "statementLatex": "An electron is moving in a uniform magnetic field of strength $B$. The path of the electron is a circle of radius $R$. The first diagram shows the path of the electron and the direction of the electron's velocity, $u$, at one instant.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "State the direction of the magnetic field."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Outline why the kinetic energy of the electron remains constant."
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 2,
+    "promptLatex": "It is given that $B = 1.5\\ \\text{mT}$ and $R = 4.0\\ \\text{cm}$.\n\nDetermine $u$."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 3,
+    "promptLatex": "Another electron enters a region of uniform electric field between two horizontal parallel charged plates. The potential difference between the plates is $12\\ \\text{V}$ and their separation is $5.0\\ \\text{cm}$. The second diagram shows the plates and the initial velocity of the electron.\n\nDeduce, with an appropriate calculation, whether gravitational effects on the motion of the electron are negligible."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Describe the subsequent path of the electron."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Direction of the magnetic field",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "The electron is negatively charged and curves clockwise (centripetal force towards the right-downwards centre); by the hand rule, the magnetic field is **into the page**.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Why kinetic energy remains constant",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "The magnetic force is always perpendicular to the velocity $u$ (motion), so it does no work on the electron and does not change its speed.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Determining the electron speed $u$",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Equating centripetal force to magnetic force: $\\dfrac{m_e u^2}{R} = euB$.\n\n$$u = \\frac{eBR}{m_e} = \\frac{1.60 \\times 10^{-19} \\times 1.5 \\times 10^{-3} \\times 0.040}{9.11 \\times 10^{-31}} = 1.1 \\times 10^7\\ \\text{m s}^{-1}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Comparing electric and gravitational effects",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "contentLatex": "Electric field strength between the plates: $E = \\dfrac{V}{d} = \\dfrac{12}{0.050} = 240\\ \\text{V m}^{-1}$.\n\n**Alternative 1 (Accelerations):**\n- Acceleration due to electric force: $a_e = \\dfrac{eE}{m_e} = \\dfrac{240 \\times 1.6 \\times 10^{-19}}{9.11 \\times 10^{-31}} = 4.2 \\times 10^{13}\\ \\text{m s}^{-2}$.\n- Since $a_e \\gg g$ ($9.81\\ \\text{m s}^{-2}$), gravitational effects are negligible.\n\n**Alternative 2 (Forces):**\n- Electric force: $F_e = eE = 240 \\times 1.6 \\times 10^{-19} = 3.8 \\times 10^{-17}\\ \\text{N}$; weight: $F_g = m_e g = 9.11 \\times 10^{-31} \\times 9.8 = 8.9 \\times 10^{-30}\\ \\text{N}$.\n- Since $F_e \\gg F_g$, gravitational effects are negligible.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Path of the electron between the plates",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "The electron follows a **curved (parabolic) path bending upwards towards the positive ($+12\\ \\text{V}$) plate**.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a)(i) Into the page; (a)(ii) magnetic force is perpendicular to $u$ so does no work; (a)(iii) $1.1 \\times 10^7\\ \\text{m s}^{-1}$; (b)(i) $a_e = 4.2 \\times 10^{13}\\ \\text{m s}^{-2} \\gg g$ (or $F_e = 3.8 \\times 10^{-17}\\ \\text{N} \\gg F_g$), so gravity is negligible; (b)(ii) parabolic/curved path bending towards the positive ($+12\\ \\text{V}$) plate",
+  "msNotes": "In (b)(ii), do not accept bald 'upwards' or 'towards the positive plate' without mentioning a curved or parabolic path."
+ },
+ {
+  "id": "phys-sl-2026-May-P2-TZ1-Q6",
+  "level": "SL",
+  "syllabus": "2025",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 6,
+  "pdfFile": "IB Physics SL Paper 2 TZ1 May 2026.pdf",
+  "pdfPage": 13,
+  "msFile": "IB Physics SL Paper 2 TZ1 May 2026 markscheme.pdf",
+  "subject": "physics",
+  "sourceType": "past-paper",
+  "msAvailable": true,
+  "source": "2026 May P2 TZ1 (SL) · Q6",
+  "section": "B",
+  "calculator": true,
+  "questionType": "extended",
+  "marks": 20,
+  "topic": 14,
+  "subtopic": "A.2",
+  "secondarySubtopics": [
+   "C.3",
+   "B.1",
+   "A.3"
+  ],
+  "archetype": "Newton's Laws & Free-Body Diagrams",
+  "difficulty": "Hard",
+  "diagramImages": [
+   "assets/pages/physics/phys-sl-2026-May-P2-TZ1_Q6_p13_fig1.png",
+   "assets/pages/physics/phys-sl-2026-May-P2-TZ1_Q6_p17_fig1.png"
+  ],
+  "hasDiagram": true,
+  "statementLatex": "A ray of light enters a rectangular block of ice from the air at point $\\text{P}$, as shown in the first diagram. The angle of incidence at $\\text{P}$ is $45^{\\circ}$ and the angle of refraction is $33^{\\circ}$. The refracted ray is incident on the adjacent ice–air boundary at point $\\text{Q}$.\n\nThe speed of light in air is $c$.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 2,
+    "promptLatex": "Calculate the speed of light in the ice."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "State and explain the change in the wavelength of light as it enters the ice from the air."
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 3,
+    "promptLatex": "Deduce whether the light will emerge from the block of ice at $\\text{Q}$."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 3,
+    "promptLatex": "The block of ice is then fully submerged in cold water and released from rest.\n\nThe following data are given:\n- density of ice $= 920\\ \\text{kg m}^{-3}$\n- density of water $= 1000\\ \\text{kg m}^{-3}$\n\nDetermine the initial acceleration of the block of ice."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "A drag force acts on the block of ice. The magnitude of the drag force increases with the speed of the block. The block is released from a sufficient depth that it can reach terminal speed.\n\nState how the acceleration of the block of ice changes with time."
+   },
+   {
+    "label": "(b)(iii)",
+    "marks": 2,
+    "promptLatex": "Draw a free-body diagram of the forces acting on the block of ice when it is moving at terminal speed."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 1,
+    "promptLatex": "Another block of ice is pulled across a rough horizontal table by a constant force $F$, as shown in the second diagram. The block moves at a constant speed.\n\nThe following data are given:\n- rate of work done by $F = 3.1\\ \\text{W}$\n- speed of the block $= 0.50\\ \\text{m s}^{-1}$\n- mass of the block $= 5.5\\ \\text{kg}$\n- height of the block $= 8.0 \\times 10^{-2}\\ \\text{m}$\n- contact area of the block and the surface $= 7.5 \\times 10^{-2}\\ \\text{m}^2$\n- thermal conductivity of ice $= 2.3\\ \\text{W m}^{-1}\\text{ K}^{-1}$\n\nCalculate\n\nthe magnitude of $F$."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 1,
+    "promptLatex": "the coefficient of dynamic friction between the block of ice and the table."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 2,
+    "promptLatex": "The initial temperature of the block of ice is $-8.0\\ {}^{\\circ}\\text{C}$, which is the same as the temperature of the surrounding air and the table.\n\nExplain why, as the block of ice is pulled across the table, there will be a temperature gradient through the ice."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 2,
+    "promptLatex": "Estimate the temperature of the bottom surface of the block of ice. Assume that the top surface of the block remains at the temperature of the environment, and that thermal conduction vertically through the ice is the primary route of energy transfer in the system."
+   },
+   {
+    "label": "(d)(iii)",
+    "marks": 1,
+    "promptLatex": "Suggest **one** other way in which energy is transferred through conduction in the system."
+   }
+  ],
+  "options": [],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Speed of light in ice",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "By Snell's law, $\\dfrac{v}{c} = \\dfrac{\\sin 33^{\\circ}}{\\sin 45^{\\circ}}$:\n\n$$v = 3.00 \\times 10^8 \\times \\frac{\\sin 33^{\\circ}}{\\sin 45^{\\circ}} = 2.3 \\times 10^8\\ \\text{m s}^{-1}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Change in wavelength in ice",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "- The wavelength **decreases** because, from $v = f\\lambda$, the frequency $f$ stays constant while the wave speed decreases in ice.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Checking for total internal reflection at Q",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "contentLatex": "- Since the block is rectangular, the angle of incidence at $\\text{Q}$ is $\\theta_{\\text{Q}} = 90^{\\circ} - 33^{\\circ} = 57^{\\circ}$.\n\n**Alternative 1 (Critical angle):**\n- Critical angle: $\\sin\\theta_{\\text{c}} = \\dfrac{\\sin 33^{\\circ}}{\\sin 45^{\\circ}} = 0.77 \\implies \\theta_{\\text{c}} = 50^{\\circ}$.\n- Since $57^{\\circ} > 50^{\\circ}$, total internal reflection occurs and the light **does not emerge** at $\\text{Q}$.\n\n**Alternative 2 (Snell's law):**\n- $\\sin\\theta_r = \\dfrac{\\sin 45^{\\circ}}{\\sin 33^{\\circ}} \\sin 57^{\\circ} = 1.09 > 1$, which has no real solution, so the light **does not emerge**.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Initial acceleration of submerged ice block",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "contentLatex": "- Net upward force $= F_{\\text{buoyancy}} - W = (\\rho_{\\text{water}} - \\rho_{\\text{ice}})Vg$.\n- Dividing by mass $m = \\rho_{\\text{ice}} V$:\n\n$$a = \\frac{(\\rho_{\\text{water}} - \\rho_{\\text{ice}})g}{\\rho_{\\text{ice}}} = \\frac{1000 - 920}{920} \\times 9.8 = 0.85\\ \\text{m s}^{-2}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "How acceleration changes with time",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "As the speed and downward drag force increase, the net upward force decreases, so the acceleration **decreases and tends to zero**.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iii)",
+    "title": "Free-body diagram at terminal speed",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "- Draw an upward arrow labelled **buoyancy** ($F_{\\text{b}}$).\n- Draw two downward arrows labelled **weight** ($W$) and **drag** ($F_{\\text{d}}$), such that the sum of the two downward arrow lengths equals the length of the upward buoyancy arrow.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Magnitude of the pulling force $F$",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Using $P = Fv$: $F = \\dfrac{P}{v} = \\dfrac{3.1}{0.50} = 6.2\\ \\text{N}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Coefficient of dynamic friction",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Since the block moves at constant speed, $F_{\\text{f}} = F = 6.2\\ \\text{N}$, so $\\mu_{\\text{d}} = \\dfrac{F}{mg} = \\dfrac{6.2}{5.5 \\times 9.8} = 0.12$ (or $0.11$ with $g = 9.81$ or $10$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Why a temperature gradient forms",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "- Work done by the pulling force $F$ against friction is transferred into thermal/internal energy of the ice.\n- This energy transfer happens at the contact interface (bottom of the block), making the bottom surface warmer than the top surface.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Estimating the bottom surface temperature",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Equating the rate of work done ($3.1\\ \\text{W}$) to the rate of vertical thermal conduction through the ice:\n\n$$3.1 = k A \\frac{\\Delta T}{\\Delta x} = 2.3 \\times (7.5 \\times 10^{-2}) \\times \\frac{\\Delta T}{0.080} \\implies \\Delta T = 1.4\\ \\text{K}$$\n\nHence the bottom temperature is $T = -8.0 + 1.4 = -6.6\\ {}^{\\circ}\\text{C}$ (or $266\\ \\text{K}$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(iii)",
+    "title": "Other conduction pathways",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Thermal conduction **into the table** (from the bottom of the ice block) or **out through the sides** of the ice block (into the surrounding air).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a)(i) $2.3 \\times 10^8\\ \\text{m s}^{-1}$; (a)(ii) decreases ($f$ constant, speed decreases); (a)(iii) does not emerge ($57^{\\circ} > 50^{\\circ}$); (b)(i) $0.85\\ \\text{m s}^{-2}$; (b)(ii) decreases to zero; (b)(iii) upward $F_{\\text{b}}$ balanced by downward $W + F_{\\text{d}}$; (c)(i) $6.2\\ \\text{N}$; (c)(ii) $0.12$; (d)(i) frictional work heats the bottom contact interface; (d)(ii) $-6.6\\ {}^{\\circ}\\text{C}$ ($266\\ \\text{K}$); (d)(iii) conduction into the table or out through the sides of the block",
+  "msNotes": "In (b)(i), award 0 if weight is not subtracted from buoyancy force. In (b)(ii), award 0 for bald 'decreases' without mentioning tending to zero. In (b)(iii), award 1 max if total upward length does not equal total downward length. In (c)(ii), allow 0.11 from g = 9.81 or 10 and watch for ECF from (c)(i). In (d)(i), do not accept 'heat' for thermal/internal energy. In (d)(iii), direction of conduction must be clear."
+ }
+]

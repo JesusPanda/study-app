@@ -1,0 +1,841 @@
+[
+  {
+    "id": "phys-hl-2023-May-P2-TZ2-Q1",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2023.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ2 (HL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 12,
+    "topic": 2,
+    "subtopic": "2.1",
+    "secondarySubtopics": [
+      "2.4",
+      "2.3",
+      "2.2"
+    ],
+    "archetype": "Motion Graphs (s-t, v-t, a-t)",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ2_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ2_Q1_p3_fig2.png"
+    ],
+    "statementLatex": "A toy rocket is made from a plastic bottle that contains some water.\n\nAir is pumped into the vertical bottle until the pressure inside forces water and air out of the bottle. The bottle then travels vertically upwards.\n\nThe air–water mixture is called the propellant.\n\nThe variation with time of the vertical velocity of the bottle is shown.\n\nThe bottle reaches its highest point at time $T_{1}$ on the graph and returns to the ground at time $T_{2}$. The bottle then bounces. The motion of the bottle after the bounce is shown as a dashed line.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Estimate, using the graph, the maximum height of the bottle."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Estimate the acceleration of the bottle when it is at its maximum height."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The bottle bounces when it returns to the ground.\n\nCalculate the fraction of the kinetic energy of the bottle that remains after the bounce."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "The mass of the bottle is $27\\ \\text{g}$ and it is in contact with the ground for $85\\ \\text{ms}$.\n\nDetermine the average force exerted by the ground on the bottle. Give your answer to an appropriate number of significant figures."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "The maximum height reached by the bottle is greater with an air–water mixture than with only high-pressure air in the bottle.\n\nAssume that the speed at which the propellant leaves the bottle is the same in both cases.\n\nExplain why the bottle reaches a greater maximum height with an air–water mixture."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Area under the velocity-time graph to T1",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The maximum height equals the area under the velocity–time graph from $t = 0$ to $t = T_{1} = 1.2\\ \\text{s}$.\n\n**Method 1 (Triangle area):**\n\nUsing a triangle of base $1.2\\ \\text{s}$ and peak height $12\\ \\text{m s}^{-1}$:\n\n$$h_{\\max} = \\frac{1}{2} \\times 1.2 \\times 12 = 7.2\\ \\text{m}$$\n\n**Method 2 (Counting grid squares):**\n\nEach small grid square has width $0.1\\ \\text{s}$ and height $1\\ \\text{m s}^{-1}$, so area $= 0.1\\ \\text{m}$. Counting approximately $72$ squares under the curve up to $T_{1}$ gives $h_{\\max} \\approx 7.2\\ \\text{m}$ (accepted range $6.4\\text{–}7.4\\ \\text{m}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Gradient of the velocity-time graph at T1",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "At maximum height ($t = T_{1} = 1.2\\ \\text{s}$), the acceleration is the gradient of the straight descending segment (from $(0.16\\ \\text{s},\\ 12\\ \\text{m s}^{-1})$ to $(2.44\\ \\text{s},\\ -10.3\\ \\text{m s}^{-1})$):\n\n$$a = \\frac{\\Delta v}{\\Delta t} = \\frac{-10.3 - 12}{2.44 - 0.16} \\approx -9.8\\ \\text{m s}^{-2}$$\n\n(Accepted range $9.6\\text{–}10.0\\ \\text{m s}^{-2}$ downward.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Ratio of kinetic energy after and before bounce",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the graph, the impact speed just before the bounce is $v_{\\text{initial}} = 10\\ \\text{m s}^{-1}$ and the rebound speed just after the bounce is $v_{\\text{final}} = 4.5\\ \\text{m s}^{-1}$.\n\n$$\\frac{E_{\\text{k, final}}}{E_{\\text{k, initial}}} = \\left(\\frac{v_{\\text{final}}}{v_{\\text{initial}}}\\right)^{2} = \\left(\\frac{4.5}{10}\\right)^{2} = 0.20\\ \\text{(or } 20\\%\\text{, } \\frac{1}{5}\\text{)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Average force from impulse and weight",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The net upward force equals the rate of change of momentum:\n\n$$F_{\\text{net}} = \\frac{\\Delta p}{\\Delta t} = \\frac{0.027 \\times (4.5 - (-10))}{85 \\times 10^{-3}} = 4.6\\ \\text{N}$$\n\nSince $F_{\\text{net}} = F_{\\text{ground}} - mg$ and $mg = 0.027 \\times 9.81 \\approx 0.26\\ \\text{N} \\approx 0.3\\ \\text{N}$:\n\n$$F_{\\text{ground}} = 4.6 + 0.26 \\approx 4.9\\ \\text{N}$$\n\nGiven to $2$ significant figures to match the data ($27\\ \\text{g}$ and $85\\ \\text{ms}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Greater propellant mass flow rate with water",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Because water is much denser than air, the mass of propellant leaving the bottle per second is much larger for the air–water mixture.\n- At the same ejection speed, this produces a greater rate of change of momentum and therefore a greater upward thrust force on the bottle.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $7.2\\ \\text{m}$; (b) $-9.8\\ \\text{m s}^{-2}$; (c)(i) $0.20$ ($20\\%$); (c)(ii) $4.9\\ \\text{N}$; (d) Greater mass ejected per second gives greater momentum change and thrust",
+    "msNotes": "In (a), values in the range $6.4\\text{–}7.4\\ \\text{m}$ are accepted. In (c)(i) and (c)(ii), velocity readings from the graph are accepted within $\\pm 0.5\\ \\text{m s}^{-1}$; 1 mark in (c)(ii) is specifically for giving an answer to 2 significant figures."
+  },
+  {
+    "id": "phys-hl-2023-May-P2-TZ2-Q3",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 3,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2023.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ2 (HL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 4,
+    "subtopic": "4.4",
+    "secondarySubtopics": [
+      "1.2"
+    ],
+    "archetype": "Diffraction & Two-Source Interference",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ2_Q3_p7_fig1.png"
+    ],
+    "statementLatex": "Blue light of wavelength $\\lambda$ is incident on a double slit. Light from the double slit falls on a screen. A student measures the distance between nine successive fringes on the screen to be $15\\ \\text{cm}$.\n\nThe separation of the double slit is $60\\ \\mu\\text{m}$; the double slit is $2.5\\ \\text{m}$ from the screen.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Explain the pattern seen on the screen."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "Calculate, in nm, $\\lambda$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The student moves the screen closer to the double slit and repeats the measurements. The instruments used to make the measurements are unchanged.\n\nDiscuss the effect this movement has on the fractional uncertainty in the value of $\\lambda$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The student changes the light source to one that emits two colours:\n\n- blue light of wavelength $\\lambda$, and\n- red light of wavelength $1.5\\lambda$.\n\nPredict the pattern that the student will see on the screen."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Two-source interference and phase difference",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Light from the two slits diffracts, overlaps, and undergoes superposition (interference) on the screen.\n- **Bright fringes** occur where waves from the two slits arrive in phase (constructive interference; path difference $= n\\lambda$).\n- **Dark fringes** occur where waves from the two slits arrive $180^{\\circ}$ ($\\pi\\ \\text{rad}$) out of phase (destructive interference; path difference $= (n + \\frac{1}{2})\\lambda$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Fringe spacing and double-slit equation",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Nine successive fringes span $8$ fringe spacings, so the fringe separation is:\n\n$$s = \\frac{0.15}{8} = 0.01875\\ \\text{m} \\approx 0.0188\\ \\text{m}$$\n\nUsing $\\lambda = \\dfrac{ds}{D}$:\n\n$$\\lambda = \\frac{60 \\times 10^{-6} \\times 0.01875}{2.5} = 4.5 \\times 10^{-7}\\ \\text{m} = 450\\ \\text{nm}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Effect of smaller D and s on fractional uncertainty",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Moving the screen closer reduces both $D$ and the fringe separation $s$, while the absolute uncertainties $\\Delta D$ and $\\Delta s$ from the instruments remain unchanged, so the fractional uncertainties $\\dfrac{\\Delta D}{D}$ and $\\dfrac{\\Delta s}{s}$ increase.\n- Since $\\lambda = \\dfrac{ds}{D}$, fractional uncertainties add ($\\dfrac{\\Delta\\lambda}{\\lambda} = \\dfrac{\\Delta d}{d} + \\dfrac{\\Delta s}{s} + \\dfrac{\\Delta D}{D}$), so the fractional uncertainty in $\\lambda$ increases.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Superposition of blue and red fringe patterns",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Any three of the following:\n\n- The blue fringe positions remain unchanged.\n- Red fringes have a larger fringe separation than the blue fringes.\n- Specifically, the red fringe spacing is $1.5$ times the blue fringe spacing (since $s \\propto \\lambda$).\n- At certain positions (e.g., central maximum, and every $3$rd blue / $2$nd red fringe), blue and red bright fringes coincide and appear purple/magenta.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Superposition/interference with bright fringes in phase and dark fringes $\\pi$ out of phase; (b)(i) $450\\ \\text{nm}$; (b)(ii) Increases because $\\Delta D/D$ and $\\Delta s/s$ increase; (c) Blue fringes unchanged, red fringes $1.5\\times$ farther apart, coinciding as purple fringes",
+    "msNotes": "In (b)(ii), explanations can be expressed symbolically using $\\Delta s / s$ and $\\Delta D / D$."
+  },
+  {
+    "id": "phys-hl-2023-May-P2-TZ2-Q5",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2023.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ2 (HL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 7,
+    "subtopic": "7.3",
+    "secondarySubtopics": [
+      "7.1",
+      "7.2"
+    ],
+    "archetype": "Particle Physics, Quarks & Feynman Diagrams",
+    "difficulty": "Easy",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "When tritium ($^{3}_{1}\\text{H}$) decays by beta-minus ($\\beta^{-}$) decay, one of the products is a stable isotope of helium ($\\text{He}$).",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Outline what is meant by an isotope."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Identify, for the helium isotope produced in the tritium decay, its\n\nmass number."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "proton number."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Outline the quark change that occurs during this decay."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "Compare the properties of the strong nuclear force and of the electromagnetic force that allow the helium nucleus to be stable."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "A beta-minus particle and an alpha particle have the same initial kinetic energy.\n\nOutline why the beta-minus particle can travel further in air than the alpha particle."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Definition of isotope",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Atoms (nuclei) with the **same number of protons** and **different numbers of neutrons** (same chemical properties and different physical properties).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Mass number of helium product",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "In $\\beta^{-}$ decay, a neutron changes to a proton so the total nucleon number is conserved: $A = 3$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Proton number of helium product",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Atomic number increases by $1$ ($^{3}_{1}\\text{H} \\to {}^{3}_{2}\\text{He} + {}^{0}_{-1}e + \\bar{\\nu}_{e}$): $Z = 2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Quark transformation in beta-minus decay",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "A down quark changes into an up quark: $d \\to u$ (turning a neutron $udd$ into a proton $uud$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Balance of strong nuclear and electromagnetic forces",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Any three of the following:\n\n- The strong nuclear force is **short range** whereas the electromagnetic force is **long range**.\n- The strong nuclear force is **attractive** between nucleons (protons and neutrons).\n- The electromagnetic force is **repulsive** between protons.\n- Overall, inside the small helium nucleus, the attractive strong nuclear force dominates over the electrostatic repulsion.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Ionizing power of alpha vs beta-minus particles",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following:\n\n- Alpha particles have double the charge ($+2e$ vs $-1e$), making them much stronger ionisers.\n- Alpha particles have a much larger mass and therefore travel much slower for the same kinetic energy (conversely, beta particles travel much faster).\n- Moving slower, alpha particles spend more time near atomic electrons and are more likely to ionise air molecules, losing their kinetic energy over a much shorter distance.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Same number of protons, different numbers of neutrons; (b)(i) $3$; (b)(ii) $2$; (c) $d \\to u$; (d) Strong force is short-range and attractive between nucleons and dominates over long-range proton repulsion; (e) Alpha has double charge and much lower speed so ionises more strongly",
+    "msNotes": "In (a), simply saying 'same atomic number and mass number' is not accepted. In (e), reverse arguments in terms of beta-minus particles travelling faster are accepted."
+  },
+  {
+    "id": "phys-hl-2023-May-P2-TZ2-Q6",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2023.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ2 (HL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 10,
+    "subtopic": "10.1",
+    "secondarySubtopics": [
+      "6.2",
+      "10.2"
+    ],
+    "archetype": "Field Lines, Potential & Equipotentials",
+    "difficulty": "Hard",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ2_Q6_p15_fig1.png",
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ2_Q6_p15_fig2.png"
+    ],
+    "statementLatex": "A moon M orbits a planet P. The gravitational field strength at the surface of P due to P is $g_{\\text{P}}$. The gravitational field strength at the surface of M due to M is $g_{\\text{M}}$.\n\nFor M and P:\n\n$$\\frac{\\text{radius of M}}{\\text{radius of P}} = 0.27 \\quad \\text{and} \\quad \\frac{\\text{mass of M}}{\\text{mass of P}} = 0.055$$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Determine $\\dfrac{g_{\\text{M}}}{g_{\\text{P}}}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Point O lies on the line joining the centre of M to the centre of P.\n\nThe graph shows the variation of gravitational potential $V$ with distance $x$ from the surface of P to O. The gradient of the graph is zero at point O.\n\nState and explain the magnitude of the resultant gravitational field strength at O."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Outline why the graph between P and O is negative."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Show that the gravitational potential $V_{\\text{P}}$ at the surface of P due to the mass of P is given by $V_{\\text{P}} = -g_{\\text{P}} R_{\\text{P}}$ where $R_{\\text{P}}$ is the radius of the planet."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 2,
+        "promptLatex": "The gravitational potential due to the mass of M at the surface of P can be assumed to be negligible.\n\nEstimate, using the graph, the gravitational potential at the surface of M due to the mass of M."
+      },
+      {
+        "label": "(b)(v)",
+        "marks": 1,
+        "promptLatex": "Draw on the axes the variation of gravitational potential between O and M."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Ratio of surface gravitational field strengths",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $g = \\dfrac{Gm}{r^{2}} \\propto \\dfrac{m}{r^{2}}$:\n\n$$\\frac{g_{\\text{M}}}{g_{\\text{P}}} = \\frac{m_{\\text{M}}}{m_{\\text{P}}} \\left(\\frac{r_{\\text{P}}}{r_{\\text{M}}}\\right)^{2} = 0.055 \\times \\left(\\frac{1}{0.27}\\right)^{2} = 0.75$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Field strength at zero-gradient point O",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The resultant gravitational field strength at O is **$g = 0$**.\n- Since gravitational field strength is the negative gradient of the potential graph ($g = -\\dfrac{\\Delta V_{g}}{\\Delta r}$) and the gradient at O is zero (equivalently, the opposing gravitational field strengths of P and M are equal in magnitude at O), the resultant field strength is zero.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Why gravitational potential is negative",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Gravitational potential is defined to be **zero at infinity**.\n- Because the gravitational force is **attractive**, positive work is required (energy must be supplied) to move a mass away from P to infinity, so the potential at any finite distance must be negative.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Relate surface potential to surface field strength",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "At the surface of P:\n\n$$V_{\\text{P}} = -\\frac{GM}{R_{\\text{P}}} \\quad \\text{and} \\quad g_{\\text{P}} = \\frac{GM}{R_{\\text{P}}^{2}}$$\n\nCancelling $G$ and $M$ (substituting $GM = g_{\\text{P}} R_{\\text{P}}^{2}$):\n\n$$V_{\\text{P}} = -\\frac{g_{\\text{P}} R_{\\text{P}}^{2}}{R_{\\text{P}}} = -g_{\\text{P}} R_{\\text{P}}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Surface potential of M from ratio and graph",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From $V = -gR$:\n\n$$\\frac{V_{\\text{M}}}{V_{\\text{P}}} = \\frac{g_{\\text{M}} R_{\\text{M}}}{g_{\\text{P}} R_{\\text{P}}} = 0.75 \\times 0.27 = 0.20$$\n\nReading $V_{\\text{P}}$ at $x = 0$ from the graph gives $V_{\\text{P}} = -64\\ \\text{MJ kg}^{-1} = -6.4 \\times 10^{7}\\ \\text{J kg}^{-1}$, so:\n\n$$V_{\\text{M}} = -6.4 \\times 10^{7} \\times 0.20 = -1.3 \\times 10^{7}\\ \\text{J kg}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(v)",
+        "title": "Sketch potential from O to M",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw a continuous curve from O ($x = 80\\ \\text{Mm}$) to the surface of M ($x = 100\\ \\text{Mm}$) that remains negative throughout, curves downward with increasing negative gradient toward M, and ends between $-8\\ \\text{MJ kg}^{-1}$ and $-20\\ \\text{MJ kg}^{-1}$ (at approximately $-13\\ \\text{MJ kg}^{-1}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.75$; (b)(i) $0$ (gradient of $V$ is zero); (b)(ii) Potential is $0$ at infinity and gravity is attractive; (b)(iii) $V_{\\text{P}} = -GM/R_{\\text{P}} = -g_{\\text{P}}R_{\\text{P}}$; (b)(iv) $-1.3 \\times 10^{7}\\ \\text{J kg}^{-1}$; (b)(v) Downward curve from O to between $-8$ and $-20\\ \\text{MJ kg}^{-1}$ at M",
+    "msNotes": "In (b)(iii), the negative sign must be explicitly shown. In (b)(v), ECF is allowed from the value found in (b)(iv)."
+  },
+  {
+    "id": "phys-hl-2023-May-P2-TZ2-Q7",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2023.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ2 (HL) · Q7",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 8,
+    "topic": 11,
+    "subtopic": "11.2",
+    "secondarySubtopics": [
+      "11.1",
+      "11.3"
+    ],
+    "archetype": "Generators, Transformers & Rectification",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ2_Q7_p17_fig1.png",
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ2_Q7_p18_fig1.png",
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ2_Q7_p20_fig1.png"
+    ],
+    "statementLatex": "Three identical secondary coils, P, Q and R, are wound onto the iron core of a transformer. The coils form a power supply that provides two output voltages, one between A and B and another between C and D.\n\nThe primary coil of the transformer is connected to a $110\\ \\text{V}$ rms mains supply.\n\nThe primary coil has $1500$ turns. Each secondary coil has $75$ turns.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Two of the secondary coils, P and Q, are connected in series to a diode bridge. There is no load resistor between A and B. X and Y are points in the circuit connected to the ends of the coils.\n\nCalculate the peak emf between X and Y."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "The graph shows the variation with time of the output emf between X and Y.\n\nDraw, on the graph, the variation with time of the potential difference between A and B. You do not need to put numbers on the axes."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "A resistor is now connected between A and B.\n\nState and explain the reason why the peak potential difference across XY will be smaller than the emf you calculated in (a)(i)."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Coil R is connected to a single diode and a load that consists of a capacitor and a resistor.\n\nThe graph shows the variation with time of the potential difference across coil R.\n\nSketch, on the graph, the potential difference between C and D."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "State and explain the effect of adding another capacitor in parallel with the original capacitor."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Transformer turns ratio and rms-to-peak conversion",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "P and Q are in series, giving $n_{\\text{S}} = 75 + 75 = 150$ turns. The peak primary voltage is $V_{0,\\text{P}} = \\sqrt{2} \\times 110\\ \\text{V}$, so:\n\n$$\\varepsilon_{0,\\text{XY}} = \\sqrt{2} \\times V_{\\text{rms, P}} \\times \\frac{n_{\\text{S}}}{n_{\\text{P}}} = \\sqrt{2} \\times 110 \\times \\frac{150}{1500} = 15.6\\ \\text{V} \\approx 16\\ \\text{V}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Full-wave rectified output waveform",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The diode bridge produces full-wave rectification: keep the positive half-cycles unchanged and invert the negative half-cycles upward so all half-cycles are positive with the same peak amplitude.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Effect of load current on terminal potential difference",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Connecting a load resistor causes a current to flow in the secondary coils.\n- This leads to energy loss due to resistance/heating in the coils (a potential drop across internal coil resistance), or by Lenz's law the secondary current creates an opposing flux that reduces the net induced emf and therefore lowers the potential difference across XY.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Half-wave rectified and smoothed waveform",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Follow the positive half-cycle up to the first peak as the capacitor charges, then draw a gentle decay (exponential/nearly linear downward slope) while the diode blocks during the negative half-cycle until the rising next positive half-cycle exceeds the capacitor voltage and recharges it to the peak.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Parallel capacitor increases time constant and smoothing",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Adding a capacitor in parallel increases the total capacitance $C$, which increases the time constant $\\tau = RC$.\n- Because the capacitor discharges more slowly between peaks, the output waveform becomes smoother (reduced voltage ripple).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $16\\ \\text{V}$; (a)(ii) Full-wave rectified arches (all positive); (b) Secondary current causes resistive heating/internal drop (or Lenz opposition), reducing terminal p.d.; (c) Half-wave smoothed sawtooth-like curve staying near peak; (d) Increases capacitance/time constant $RC$, making output smoother",
+    "msNotes": "In (a)(i), converting rms to peak at any valid stage earns MP1."
+  },
+  {
+    "id": "phys-hl-2023-May-P2-TZ2-Q8",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 8,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2023.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ2 (HL) · Q8",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 9,
+    "subtopic": "9.3",
+    "secondarySubtopics": [
+      "9.5"
+    ],
+    "archetype": "Multiple-Slit, Gratings & Thin-Film Interference",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P2-TZ2_Q8_p21_fig1.png"
+    ],
+    "statementLatex": "A girl looks at a flat vertical glass window on an automobile. The window has a thin transparent coating.\n\nWhite light from a source is reflected to the girl from the coating and from the window.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline why the light reflected to the girl has one wavelength missing."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "The refractive index of the coating is $1.63$ and the refractive index of the glass is $1.52$.\n\nThe thickness of the coating is $143\\ \\text{nm}$.\n\nDetermine the wavelength, in nm, that is missing in the light reflected to the girl assuming that the light is incident normally on the window."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The automobile is driven directly away from the girl at a steady speed of $15\\ \\text{m s}^{-1}$. A musical note is emitted by a loudspeaker in the automobile. The frequency of the musical note heard by the girl is $410\\ \\text{Hz}$.\n\nOutline why the driver of the automobile and the girl hear different frequencies for the musical note."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "The speed of sound in air is $330\\ \\text{m s}^{-1}$.\n\nCalculate the frequency of the musical note emitted by the loudspeaker."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Thin-film reflection and destructive interference",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Light undergoes partial reflection at both the front surface of the thin coating and the coating–glass interface.\n- Destructive interference occurs between these two reflected rays for the missing wavelength.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Thin-film destructive interference condition",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Since $n_{\\text{air}} (1.00) < n_{\\text{coating}} (1.63) > n_{\\text{glass}} (1.52)$, a $\\pi$ phase shift occurs at the air–coating boundary and no phase shift occurs at the coating–glass boundary. Thus, destructive interference in reflection occurs for:\n\n$$2dn = m\\lambda$$\n\nTaking $m = 1$ with $n = 1.63$ and $d = 143\\ \\text{nm}$:\n\n$$\\lambda = 2 \\times 143 \\times 1.63 = 466\\ \\text{nm} \\approx 470\\ \\text{nm}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Doppler shift mechanism",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- There is relative motion between the girl (observer) and the moving automobile (source), whereas the driver is stationary relative to the source.\n- Relative to the girl, the wavefronts are stretched out so the wavelength of the sound increases (and the frequency decreases).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Calculate source frequency using Doppler formula",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "For a source moving away from a stationary observer, $f' = f \\left(\\dfrac{c}{c + u}\\right)$, so:\n\n$$f = f' \\left(\\frac{c + u}{c}\\right) = 410 \\left(\\frac{330 + 15}{330}\\right) = 429\\ \\text{Hz} \\approx 430\\ \\text{Hz}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Partial reflections at front and back of coating interfere destructively; (b) $470\\ \\text{nm}$; (c)(i) Relative motion increases wavelength heard by girl; (c)(ii) $430\\ \\text{Hz}$",
+    "msNotes": "In (c)(i), simply naming the 'Doppler effect' without explaining the relative motion and wavelength change is insufficient."
+  },
+  {
+    "id": "phys-hl-2023-May-P2-TZ2-Q9",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 9,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2023.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ2 (HL) · Q9",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 12,
+    "subtopic": "12.2",
+    "secondarySubtopics": [
+      "7.1",
+      "7.2",
+      "7.3"
+    ],
+    "archetype": "Nuclear Radius, Energy Levels & Decay Constant",
+    "difficulty": "Hard",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Magnesium-27 nuclei ($^{27}_{12}\\text{Mg}$) decay by beta-minus ($\\beta^{-}$) decay to form nuclei of aluminium-27 ($\\text{Al}$).",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show, using the data, that the energy released in the decay of one magnesium-27 nucleus is about $2.62\\ \\text{MeV}$.\n\n- Mass of aluminium-27 atom $= 26.98153\\ \\text{u}$\n- Mass of magnesium-27 atom $= 26.98434\\ \\text{u}$\n- The unified atomic mass unit is $931.5\\ \\text{MeV c}^{-2}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "A Magnesium-27 nucleus can decay by one of two routes:\n\n- **Route 1:** $70\\%$ of the beta particles are emitted with a maximum kinetic energy of $1.76656\\ \\text{MeV}$, accompanied by a gamma photon of energy $0.84376\\ \\text{MeV}$.\n- **Route 2:** $30\\%$ of the beta particles have a maximum kinetic energy of $1.59587\\ \\text{MeV}$ with a gamma photon of energy $1.01445\\ \\text{MeV}$.\n\nThe final state of the aluminium-27 nucleus is the same for both routes.\n\nState the conclusion that can be drawn from the existence of these two routes."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the difference between the magnitudes of the total energy transfers in parts (a) and (b)."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Explain how the difference in part (b)(ii) arises."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Small amounts of magnesium in a material can be detected by firing neutrons at magnesium-26 nuclei. This process is known as irradiation.\n\nMagnesium-27 is formed because of irradiation. The products of the beta-particle emission are observed as the magnesium-27 decays to aluminium-27.\n\nThe smallest mass of magnesium that can be detected with this technique is $1.1 \\times 10^{-8}\\ \\text{kg}$.\n\nShow that the smallest number of magnesium atoms that can be detected with this technique is about $10^{17}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "A sample of glass is irradiated with neutrons so that all the magnesium atoms become magnesium-27. The sample contains $9.50 \\times 10^{15}$ magnesium atoms. The decay constant of magnesium-27 is $1.22 \\times 10^{-3}\\ \\text{s}^{-1}$.\n\nDetermine the number of aluminium atoms that form in $10.0$ minutes after the irradiation ends."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Estimate, in W, the average rate at which energy is transferred by the decay of magnesium-27 during the $10.0$ minutes after the irradiation ends."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Energy released from mass defect",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$Q = (26.98434 - 26.98153) \\times 931.5 = 0.00281 \\times 931.5 = 2.6175\\ \\text{MeV} \\approx 2.62\\ \\text{MeV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Evidence for discrete nuclear energy levels",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The two distinct decay routes with fixed gamma energies provide evidence for **discrete nuclear energy levels** (in the daughter aluminium-27 nucleus).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Energy discrepancy between (a) and (b)",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "For either route, the sum of the beta maximum kinetic energy and the gamma energy is $1.76656 + 0.84376 = 2.61032\\ \\text{MeV}$ (or $1.59587 + 1.01445 = 2.61032\\ \\text{MeV}$).\n\n$$\\text{Difference} = 2.617515 - 2.61032 = 0.007195\\ \\text{MeV} \\approx 0.0072\\ \\text{MeV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Antineutrino emission",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Another particle — an **(electron) antineutrino** — is emitted during beta-minus decay, which accounts for this remaining mass/energy.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Number of magnesium atoms from mass",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using the mass of one $^{27}\\text{Mg}$ atom $\\approx 27 \\times 1.66 \\times 10^{-27}\\ \\text{kg}$ (or molar mass $0.027\\ \\text{kg mol}^{-1}$ with $N_{\\text{A}}$):\n\n$$N = \\frac{1.1 \\times 10^{-8}}{27 \\times 1.66 \\times 10^{-27}} = 2.45 \\times 10^{17}\\ \\text{atoms} \\approx 10^{17}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Number of aluminium-27 atoms formed in 10 minutes",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "With $t = 10.0 \\times 60 = 600\\ \\text{s}$, the remaining number of magnesium-27 nuclei is:\n\n$$N_{10} = 9.50 \\times 10^{15} \\times e^{-0.00122 \\times 600} = 4.57 \\times 10^{15}$$\n\nTherefore, the number of aluminium-27 nuclei formed is:\n\n$$N_{\\text{Al}} = (9.50 - 4.57) \\times 10^{15} = 4.93 \\times 10^{15}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Average power transferred over 10 minutes",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Total energy released in $600\\ \\text{s}$:\n\n$$E_{\\text{total}} = 4.93 \\times 10^{15} \\times 2.62 \\times 10^{6} \\times 1.60 \\times 10^{-19} \\approx 2.07 \\times 10^{3}\\ \\text{J}\\ (\\approx 2100\\ \\text{J})$$\n\nDividing by $t = 600\\ \\text{s}$:\n\n$$P_{\\text{avg}} = \\frac{2070}{600} = 3.4\\text{–}3.5\\ \\text{W}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $2.6175\\ \\text{MeV} \\approx 2.62\\ \\text{MeV}$; (b)(i) Evidence for discrete nuclear energy levels; (b)(ii) $0.0072\\ \\text{MeV}$; (b)(iii) Emission of an antineutrino; (c)(i) $2.45 \\times 10^{17}$ atoms; (c)(ii) $4.93 \\times 10^{15}$; (c)(iii) $3.4\\text{–}3.5\\ \\text{W}$",
+    "msNotes": "In (c)(i), accepted values are $2.4\\text{–}2.5 \\times 10^{17}$ atoms. In (c)(iii), $3.4\\text{–}3.5\\ \\text{W}$ is accepted depending on rounding of intermediate values."
+  }
+]
