@@ -6,6 +6,7 @@ window.IBFOLIO_CATALOG = {
       "slCount": 460,
       "hlOnlyCount": 21,
       "pastPaperCount": 416,
+      "pastPaperSlCount": 395,
       "questionbankCount": 65,
       "paperCounts": {
         "P1": 217,
@@ -26,6 +27,7 @@ window.IBFOLIO_CATALOG = {
       "slCount": 0,
       "hlOnlyCount": 0,
       "pastPaperCount": 0,
+      "pastPaperSlCount": 0,
       "questionbankCount": 0,
       "paperCounts": {
         "P1": 0,
@@ -40,6 +42,7 @@ window.IBFOLIO_CATALOG = {
       "slCount": 825,
       "hlOnlyCount": 661,
       "pastPaperCount": 1486,
+      "pastPaperSlCount": 825,
       "questionbankCount": 0,
       "paperCounts": {
         "P1": 714,
@@ -75,6 +78,7 @@ window.IBFOLIO_CATALOG = {
       "slCount": 0,
       "hlOnlyCount": 0,
       "pastPaperCount": 0,
+      "pastPaperSlCount": 0,
       "questionbankCount": 0,
       "paperCounts": {
         "P1": 0,
@@ -89,6 +93,7 @@ window.IBFOLIO_CATALOG = {
       "slCount": 0,
       "hlOnlyCount": 0,
       "pastPaperCount": 0,
+      "pastPaperSlCount": 0,
       "questionbankCount": 0,
       "paperCounts": {
         "P1": 0,
@@ -98,11 +103,26 @@ window.IBFOLIO_CATALOG = {
       "topicCounts": {},
       "status": "skeleton"
     },
+    "ess": {
+      "totalProblems": 0,
+      "slCount": 0,
+      "hlOnlyCount": 0,
+      "pastPaperCount": 0,
+      "pastPaperSlCount": 0,
+      "questionbankCount": 0,
+      "paperCounts": {
+        "P1": 0,
+        "P2": 0
+      },
+      "topicCounts": {},
+      "status": "skeleton"
+    },
     "economics": {
       "totalProblems": 228,
       "slCount": 112,
       "hlOnlyCount": 116,
       "pastPaperCount": 228,
+      "pastPaperSlCount": 112,
       "questionbankCount": 0,
       "paperCounts": {
         "P1": 139,
@@ -121,24 +141,12 @@ window.IBFOLIO_CATALOG = {
       "slCount": 0,
       "hlOnlyCount": 0,
       "pastPaperCount": 0,
+      "pastPaperSlCount": 0,
       "questionbankCount": 0,
       "paperCounts": {
         "P1": 0,
         "P2": 0,
         "P3": 0
-      },
-      "topicCounts": {},
-      "status": "skeleton"
-    },
-    "ess": {
-      "totalProblems": 0,
-      "slCount": 0,
-      "hlOnlyCount": 0,
-      "pastPaperCount": 0,
-      "questionbankCount": 0,
-      "paperCounts": {
-        "P1": 0,
-        "P2": 0
       },
       "topicCounts": {},
       "status": "skeleton"
