@@ -1,0 +1,433 @@
+[
+ {
+  "id": "math-aa-hl-2025-May-P3-TZ3-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P3 TZ3 · Q1",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ3",
+  "qnum": 1,
+  "section": "B",
+  "marks": 27,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.15",
+  "archetype": "Proof by Induction & Contradiction",
+  "difficulty": "Hard",
+  "pdfFile": "2025-May-P3-TZ3.pdf",
+  "pdfPage": 3,
+  "msFile": "2025-May-P3-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "**This question asks you to explore self-composite linear functions, of the form $f(x)=mx+c$, for varying values of $m$.**\n\nA function composed with itself is called a self-composite function. For a function $f$, the function composition with itself is given by $(f\\circ f)(x)=f(f(x))$. Let $f^n$ denote the $n$th composition of $f$ with itself, where $f^n(x)=(\\underbrace{f\\circ f\\circ\\cdots\\circ f}_{n\\text{ times}})(x)$. Hence, for example, $f^2(x)=(f\\circ f)(x)$ and $f^3(x)=(f\\circ f\\circ f)(x)=f(f(f(x)))$.\n\nConsider the linear function $f(x)=mx+c$, where $x\\in\\mathbb R$ and $m,c\\in\\mathbb R$.\n\nIn part (d), consider $f^n(x)=m^nx+c\\left(\\dfrac{1-m^n}{1-m}\\right)$ where $-1<m<1$. In part (e), consider the same expression where $m=-1$.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 3,
+    "promptLatex": "Show that $f^2(x)=m^2x+c(1+m)$."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "Show that $f^3(x)=m^3x+c\\left(1+m+m^2\\right)$."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 1,
+    "promptLatex": "Write down an expression for $f^4(x)$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 2,
+    "promptLatex": "Suggest a similar expression for $f^n(x)$, $n\\in\\mathbb Z^+$."
+   },
+   {
+    "label": "(b)(iii)",
+    "marks": 3,
+    "promptLatex": "By using your expression from part (b)(ii), or otherwise, find an expression in terms of $n$ for $f^n(x)$ when $m=1$."
+   },
+   {
+    "label": "(c)",
+    "marks": 8,
+    "promptLatex": "For $m\\ne1$, use mathematical induction to prove that $f^n(x)=m^nx+c\\left(\\dfrac{1-m^n}{1-m}\\right)$ for $n\\in\\mathbb Z^+$."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "As $n\\to\\infty$, the family of graphs $y=f^n(x)$ approaches the graph of a straight line, $L$. Determine the equation of $L$, giving your answer in terms of $c$ and $m$."
+   },
+   {
+    "label": "(e)(i)",
+    "marks": 2,
+    "promptLatex": "For $m=-1$, show that $f^n(x)=-x+c$ when $n$ is odd."
+   },
+   {
+    "label": "(e)(ii)",
+    "marks": 2,
+    "promptLatex": "Find an expression for $f^n(x)$ when $n$ is even."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Compose",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$f^2(x)=f(mx+c)=m(mx+c)+c=m^2x+cm+c=m^2x+c(1+m)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Compose again",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$f^3(x)=f\\left(f^2(x)\\right)=m\\left(m^2x+c(1+m)\\right)+c=m^3x+c\\left(1+m+m^2\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Pattern",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$f^4(x)=m^4x+c\\left(1+m+m^2+m^3\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "General term",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$f^n(x)=m^nx+c\\left(1+m+m^2+\\cdots+m^{n-1}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iii)",
+    "title": "Set $m=1$",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$f^n(x)=x+c(1+1+\\cdots+1)=x+nc$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Base case",
+    "marks": [
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "$n=1$: $m^1x+c\\left(\\dfrac{1-m}{1-m}\\right)=mx+c=f(x)$, so true for $n=1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Assume for $n=k$",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Assume $f^k(x)=m^kx+c\\left(\\dfrac{1-m^k}{1-m}\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Inductive step",
+    "marks": [
+     "M1",
+     "A1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f^{k+1}(x)=f\\left(f^k(x)\\right)=m^{k+1}x+cm\\left(\\dfrac{1-m^k}{1-m}\\right)+c$\n\n$=m^{k+1}x+c\\left(\\dfrac{m-m^{k+1}+1-m}{1-m}\\right)=m^{k+1}x+c\\left(\\dfrac{1-m^{k+1}}{1-m}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Conclusion",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "Since it is true for $n=1$, and true for $n=k+1$ whenever it is true for $n=k$, it is true for all $n\\in\\mathbb Z^+$ by mathematical induction.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Limit",
+    "marks": [
+     "M1",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "For $-1<m<1$, $m^n\\to0$ as $n\\to\\infty$, so $m^nx\\to0$ and $c\\left(\\dfrac{1-m^n}{1-m}\\right)\\to\\dfrac c{1-m}$.\n\n$L$: $y=\\dfrac c{1-m}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(i)",
+    "title": "Odd $n$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f^n(x)=(-1)^nx+c\\left(\\dfrac{1-(-1)^n}{2}\\right)$. For odd $n$, $(-1)^n=-1$, so $f^n(x)=-x+c\\cdot\\dfrac22=-x+c$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(ii)",
+    "title": "Even $n$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "For even $n$, $(-1)^n=1$, so $f^n(x)=x+0=x$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $f^n(x)=m^nx+c(1+m+\\cdots+m^{n-1})$; $x+nc$ when $m=1$; (d) $y=\\frac c{1-m}$; (e) $f^n(x)=x$ for even $n$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 2.5",
+   "SL 1.8",
+   "SL 1.3"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2025-May-P3-TZ3-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P3 TZ3 · Q2",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ3",
+  "qnum": 2,
+  "section": "B",
+  "marks": 28,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "SL 5.8",
+  "archetype": "Extrema, Optimization & Inflection",
+  "difficulty": "Hard",
+  "pdfFile": "2025-May-P3-TZ3.pdf",
+  "pdfPage": 5,
+  "msFile": "2025-May-P3-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2025-May-P3-TZ3_p5.png"
+  ],
+  "statementLatex": "**This question asks you to consider open-topped boxes formed by cutting square corners from an $a\\times b$ sheet of cardboard and folding the sides. In particular, you are asked to investigate conditions for which the maximum volume of a box is an integer.**\n\nA rectangular sheet of cardboard measures $a$ cm by $b$ cm where $a<b$. A square of side length $x$ cm is cut from each corner and the resulting sheet of cardboard is then folded to form an open-topped box with a rectangular base, as shown in the diagrams.\n\nThe volume, $V\\text{ cm}^3$, of a box is given by $V=x(a-2x)(b-2x)$ where $0\\le x\\le\\dfrac a2$.\n\nIn parts (d) and (e), the following three results are given: $x=\\dfrac{(a+b)+\\sqrt{a^2-ab+b^2}}6$ lies outside the interval $0\\le x\\le\\dfrac a2$; $x=\\dfrac{(a+b)-\\sqrt{a^2-ab+b^2}}6$ lies inside the interval $0\\le x\\le\\dfrac a2$; and $\\sqrt{a^2-ab+b^2}>0$. Let $x_m=\\dfrac{(a+b)-\\sqrt{a^2-ab+b^2}}6$.\n\nIn parts (f) to (h), consider a method for generating sets of positive integer values for $x_m$ and hence $V_m$. Consider the case where $a=2st-s^2$, $b=t^2-s^2$, and $s,t\\in\\mathbb Z^+$. It is given that $\\sqrt{a^2-ab+b^2}=s^2-st+t^2$ (you are not required to show this result).",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "Write down the value of $V$ when $x=0$."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Write down the value of $V$ when $x=\\dfrac a2$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Show that $V=4x^3-2(a+b)x^2+abx$."
+   },
+   {
+    "label": "(c)",
+    "marks": 6,
+    "promptLatex": "Show that the only solutions of $\\dfrac{\\mathrm dV}{\\mathrm dx}=0$ are $x=\\dfrac{(a+b)\\pm\\sqrt{a^2-ab+b^2}}6$."
+   },
+   {
+    "label": "(d)",
+    "marks": 5,
+    "promptLatex": "Use $\\dfrac{\\mathrm d^2V}{\\mathrm dx^2}$ to show that there is a local maximum of $V$ at $x=x_m$."
+   },
+   {
+    "label": "(e)",
+    "marks": 1,
+    "promptLatex": "Use your answers to parts (a) and (d) to explain why $x_m$ will give the maximum volume, $V_m$, of the box."
+   },
+   {
+    "label": "(f)",
+    "marks": 2,
+    "promptLatex": "Given that $a<b$, show that $t>2s$."
+   },
+   {
+    "label": "(g)",
+    "marks": 3,
+    "promptLatex": "By substituting for each of $a$, $b$ and $\\sqrt{a^2-ab+b^2}$ in terms of $s$ and $t$, show that $x_m=\\dfrac{s(t-s)}2$."
+   },
+   {
+    "label": "(h)(i)",
+    "marks": 2,
+    "promptLatex": "Given that $a,b\\in\\mathbb Z^+$, use $V_m=x_m(a-2x_m)(b-2x_m)$ to explain why $s$ being even implies that $V_m$ is an integer."
+   },
+   {
+    "label": "(h)(ii)",
+    "marks": 1,
+    "promptLatex": "State another condition on $s$ and a corresponding condition on $t$ that implies that both $x_m$ and $V_m$ are integers."
+   },
+   {
+    "label": "(h)(iii)",
+    "marks": 4,
+    "promptLatex": "Hence, or otherwise, find an integer value of $x_m$ and the corresponding integer value of $V_m$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "No height",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$V=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "No width",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$V=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Expand",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$V=x\\left(4x^2-2ax-2bx+ab\\right)=4x^3-2(a+b)x^2+abx$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Differentiate",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dV}{\\mathrm dx}=12x^2-4(a+b)x+ab$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Quadratic formula",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$x=\\dfrac{4(a+b)\\pm\\sqrt{16(a+b)^2-48ab}}{24}=\\dfrac{4(a+b)\\pm4\\sqrt{a^2+2ab+b^2-3ab}}{24}=\\dfrac{(a+b)\\pm\\sqrt{a^2-ab+b^2}}6$. Being a quadratic, $\\dfrac{\\mathrm dV}{\\mathrm dx}=0$ has no other solutions.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Second derivative",
+    "marks": [
+     "(M1)",
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm d^2V}{\\mathrm dx^2}=24x-4(a+b)$; a local maximum needs $\\dfrac{\\mathrm d^2V}{\\mathrm dx^2}<0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Evaluate at $x_m$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$24\\cdot\\dfrac{(a+b)-\\sqrt{a^2-ab+b^2}}6-4(a+b)=-4\\sqrt{a^2-ab+b^2}<0$, so $x_m$ gives a local maximum.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Compare with endpoints",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "The maximum on $0\\le x\\le\\frac a2$ occurs at an endpoint or at a turning point inside the interval. $V=0$ at both endpoints and $V(x_m)>0$, so the local maximum at $x_m$ is the global maximum.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Inequality",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$2st-s^2<t^2-s^2\\Rightarrow t^2>2st\\Rightarrow t>2s$ (dividing by $t>0$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)",
+    "title": "Substitute",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$x_m=\\dfrac{\\left(2st-s^2\\right)+\\left(t^2-s^2\\right)-\\left(s^2-st+t^2\\right)}6=\\dfrac{3st-3s^2}6=\\dfrac{s(t-s)}2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)(i)",
+    "title": "Integer products",
+    "marks": [
+     "R1",
+     "R1"
+    ],
+    "contentLatex": "If $s$ is even then $x_m=\\dfrac s2(t-s)$ is an integer, so $V_m=x_m(a-2x_m)(b-2x_m)$ is a product of integers (as $a,b\\in\\mathbb Z^+$), hence an integer.",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)(ii)",
+    "title": "Odd case",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$s$ odd and $t$ odd: then $t-s$ is even, so $x_m$ and $V_m$ are integers.",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)(iii)",
+    "title": "Example",
+    "marks": [
+     "M1",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Take $s=1$, $t=3$ (both odd, $t>2s$): $a=5$, $b=8$, $x_m=\\dfrac{1\\cdot2}2=1$, $V_m=1\\times3\\times6=18$.\n\n(Other answers: $s=2,t=5$ gives $a=16$, $b=21$, $x_m=3$, $V_m=450$.)",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0$, $0$; (h) e.g. $s=1,t=3$: $x_m=1$, $V_m=18$",
+  "msNotes": "In (h)(iii), any valid $s,t$ with $t>2s$ and $s$ even or both odd is accepted.",
+  "secondarySubtopics": [
+   "SL 5.7",
+   "SL 2.7",
+   "SL 1.1"
+  ]
+ }
+]
