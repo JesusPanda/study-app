@@ -86,3 +86,4 @@ Text layer drops roots, exponents and inequality signs, so exam pages must be re
 - P3 2025 May TZ3: done (2 q, 55 marks)
 - P3 2025 May (none): skipped (scan of TZ1, polynomial-probability paper)
 - P3 2025 Nov TZ1: done (2 q, 55 marks)
+- P3 2025 Nov TZ3: done (2 q, 55 marks)

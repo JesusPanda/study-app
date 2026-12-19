@@ -1,0 +1,427 @@
+[
+ {
+  "id": "math-aa-hl-2025-Nov-P3-TZ3-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P3 TZ3 · Q1",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P3",
+  "tz": "TZ3",
+  "qnum": 1,
+  "section": "B",
+  "marks": 26,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.15",
+  "archetype": "Proof by Induction & Contradiction",
+  "difficulty": "Hard",
+  "pdfFile": "2025-Nov-P3-TZ3.pdf",
+  "pdfPage": 3,
+  "msFile": "2025-Nov-P3-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "**The following question explores features of composed trigonometric functions, such as $\\sin(\\sin x)$, $\\sin(\\sin(\\sin x))$.**\n\nSuppose $S_n(x)$ denotes the function $\\sin x$ composed within itself $n-1$ times, defined for $n\\ge1$, $n\\in\\mathbb Z^+$, where $0\\le x\\le2\\pi$. For example, $S_1(x)=\\sin x$ and $S_2(x)=\\sin(\\sin x)$ where $0\\le x\\le2\\pi$.\n\nThe derivative $S_n'(x)=\\dfrac{\\mathrm d}{\\mathrm dx}\\left(S_n(x)\\right)$ can be expressed as a product of cosine functions, as follows:\n\n$$S_n'(x)=\\cos\\left(S_{n-1}(x)\\right)\\cos\\left(S_{n-2}(x)\\right)\\cdots\\cos\\left(S_1(x)\\right)\\cos x.$$",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "On the same axes, sketch and label the graphs of $y=S_1(x)$ and $y=S_2(x)$. On your sketch, show the values of the intercepts with the axes."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 1,
+    "promptLatex": "Determine the maximum value of $S_1(x)$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Determine the maximum value of $S_2(x)$."
+   },
+   {
+    "label": "(b)(iii)",
+    "marks": 1,
+    "promptLatex": "Determine the maximum value of $S_3(x)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Find the least value of $n$ for which the maximum value of $S_n(x)$ is less than $0.6$."
+   },
+   {
+    "label": "(d)",
+    "marks": 6,
+    "promptLatex": "Consider the graph of $y=S_2(x)$. By considering the equation $\\dfrac{\\mathrm dy}{\\mathrm dx}=0$, show that there are exactly two points of zero gradient, one at $x=\\dfrac\\pi2$ and one at $x=\\dfrac{3\\pi}2$."
+   },
+   {
+    "label": "(e)",
+    "marks": 1,
+    "promptLatex": "Hence, show that $S_3'(x)=\\cos(\\sin(\\sin x))\\cos(\\sin x)\\cos x$."
+   },
+   {
+    "label": "(f)",
+    "marks": 6,
+    "promptLatex": "Use mathematical induction to prove that for all $n\\in\\mathbb Z^+$, $S_n'(x)=\\cos\\left(S_{n-1}(x)\\right)\\cos\\left(S_{n-2}(x)\\right)\\cdots\\cos\\left(S_1(x)\\right)\\cos x$."
+   },
+   {
+    "label": "(g)",
+    "marks": 3,
+    "promptLatex": "Use l'Hôpital's rule to show that $\\displaystyle\\lim_{x\\to0}\\frac{S_n(x)}{x}=1$, for $n\\in\\mathbb Z^+$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$y=\\sin x$ on $0\\le x\\le2\\pi$ with $x$-intercepts $0,\\pi,2\\pi$; $y=\\sin(\\sin x)$ has the same $x$-intercepts and a similar shape but a smaller maximum ($0.841$) and a larger minimum ($-0.841$).",
+    "gdcTip": "Graph both on $0\\le x\\le2\\pi$."
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Maximum",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Maximum",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\sin1=0.841470\\ldots\\approx0.841$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iii)",
+    "title": "Maximum",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\sin(\\sin1)=0.745624\\ldots\\approx0.746$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Iterate",
+    "marks": [
+     "(M1)",
+     "A2"
+    ],
+    "contentLatex": "The maximum is $S_n\\left(\\frac\\pi2\\right)$: $S_4=0.678430\\ldots$, $S_5=0.627571\\ldots$, $S_6=0.587180\\ldots$. Least $n=6$.",
+    "gdcTip": "Use a table of iterated values of $\\sin$ starting from $1$."
+   },
+   {
+    "part": "(d)",
+    "title": "Chain rule",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}=\\cos(\\sin x)\\cos x=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Case $\\cos x=0$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$x=\\dfrac\\pi2$ or $x=\\dfrac{3\\pi}2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Case $\\cos(\\sin x)=0$",
+    "marks": [
+     "M1",
+     "R1"
+    ],
+    "contentLatex": "This needs $\\sin x=\\pm\\dfrac\\pi2$, impossible since $|\\sin x|\\le1<\\dfrac\\pi2$. So there are exactly two points of zero gradient, at $x=\\dfrac\\pi2$ and $x=\\dfrac{3\\pi}2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Apply the formula",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$S_3'(x)=\\cos\\left(S_2(x)\\right)\\cos\\left(S_1(x)\\right)\\cos x=\\cos(\\sin(\\sin x))\\cos(\\sin x)\\cos x$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Base case",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$n=1$: $\\dfrac{\\mathrm d}{\\mathrm dx}(\\sin x)=\\cos x$ = RHS (empty product times $\\cos x$). True for $n=1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Assume for $n=k$",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Assume $S_k'(x)=\\cos\\left(S_{k-1}(x)\\right)\\cdots\\cos\\left(S_1(x)\\right)\\cos x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Inductive step",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$S_{k+1}(x)=\\sin\\left(S_k(x)\\right)$, so by the chain rule $S_{k+1}'(x)=\\cos\\left(S_k(x)\\right)S_k'(x)=\\cos\\left(S_k(x)\\right)\\cos\\left(S_{k-1}(x)\\right)\\cdots\\cos\\left(S_1(x)\\right)\\cos x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Conclusion",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "True for $n=1$, and true for $n=k+1$ whenever true for $n=k$, so true for all $n\\in\\mathbb Z^+$ by mathematical induction.",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)",
+    "title": "l'Hôpital",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Both $S_n(x)\\to0$ and $x\\to0$, so $\\displaystyle\\lim_{x\\to0}\\frac{S_n(x)}{x}=\\lim_{x\\to0}\\frac{\\cos\\left(S_{n-1}(x)\\right)\\cdots\\cos\\left(S_1(x)\\right)\\cos x}{1}=\\cos0\\cdots\\cos0=1$, since every $S_j(0)=0$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $1$, $0.841$, $0.746$; (c) $n=6$",
+  "msNotes": "In (a), graphs on separate axes earn at most A1A1A1A0.",
+  "secondarySubtopics": [
+   "SL 5.6",
+   "AHL 5.13",
+   "SL 2.5"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2025-Nov-P3-TZ3-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P3 TZ3 · Q2",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P3",
+  "tz": "TZ3",
+  "qnum": 2,
+  "section": "B",
+  "marks": 29,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.19",
+  "archetype": "Maclaurin Series",
+  "difficulty": "Hard",
+  "pdfFile": "2025-Nov-P3-TZ3.pdf",
+  "pdfPage": 5,
+  "msFile": "2025-Nov-P3-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "**The following question uses Maclaurin series to investigate approximations of mathematical constants and the accuracies of such approximations.**\n\nThe Maclaurin series of $\\arctan x$ is an example of an alternating series, ie a series where consecutive terms are positive and negative. Consider the following theorem.\n\n> **Theorem:** For alternating series with terms of decreasing magnitude, the error obtained in using a finite number of terms is less than or equal to the absolute value of the next term in the sequence.\n\nUsing the theorem, the maximum error in using the first three (non-zero) terms as an approximation to $\\arctan x$ is given by $\\left|-\\dfrac{x^7}7\\right|$. In other words, $\\left|\\arctan x-\\left(x-\\dfrac{x^3}3+\\dfrac{x^5}5\\right)\\right|\\le\\left|-\\dfrac{x^7}7\\right|$.\n\n$\\displaystyle\\int_0^{1/\\sqrt3}\\left(x-\\frac{x^3}3+\\frac{x^5}5-\\frac{x^7}7+\\ldots\\right)\\mathrm dx$ may be considered as the sum of alternating terms:\n\n$$\\int_0^{1/\\sqrt3}\\left(x-\\frac{x^3}3+\\frac{x^5}5-\\ldots\\right)\\mathrm dx=\\int_0^{1/\\sqrt3}x\\,\\mathrm dx-\\int_0^{1/\\sqrt3}\\frac{x^3}3\\,\\mathrm dx+\\int_0^{1/\\sqrt3}\\frac{x^5}5\\,\\mathrm dx-\\ldots$$\n\n$\\displaystyle\\int_0^{1/\\sqrt3}\\arctan x\\,\\mathrm dx$ is approximated using the sum of the first four definite integrals.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Given $|x|<1$, find the sum to infinity of the geometric series $1-x^2+x^4-x^6+\\ldots$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Hence, use integration to show that the Maclaurin series of $\\arctan x$ may be expressed as $\\arctan x=x-\\dfrac{x^3}3+\\dfrac{x^5}5-\\dfrac{x^7}7+\\ldots$"
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Using $x=\\dfrac1{\\sqrt3}$ and the first three (non-zero) terms of the Maclaurin series of $\\arctan x$, find an approximation for $\\pi$ to three decimal places."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Determine how many (non-zero) terms of the series would need to be used, such that the error in approximating $\\arctan\\left(\\dfrac1{\\sqrt3}\\right)$ is less than $0.0001$."
+   },
+   {
+    "label": "(e)",
+    "marks": 4,
+    "promptLatex": "By using integration by parts, show that $\\displaystyle\\int_0^{1/\\sqrt3}\\arctan x\\,\\mathrm dx=\\frac{\\pi}{6\\sqrt3}-\\frac12\\ln\\frac43$."
+   },
+   {
+    "label": "(f)",
+    "marks": 2,
+    "promptLatex": "Determine the value of $\\displaystyle\\int_0^{1/\\sqrt3}\\left(x-\\frac{x^3}3+\\frac{x^5}5-\\frac{x^7}7\\right)\\mathrm dx$, giving your answer to six decimal places."
+   },
+   {
+    "label": "(g)",
+    "marks": 2,
+    "promptLatex": "Use the results in parts (e) and (f) to find an approximation for $\\pi$. Give your answer to four decimal places."
+   },
+   {
+    "label": "(h)",
+    "marks": 5,
+    "promptLatex": "Verify that the theorem used in part (d) holds in this case."
+   },
+   {
+    "label": "(i)",
+    "marks": 5,
+    "promptLatex": "Suppose that the maximum error in approximating $\\displaystyle\\int_0^{1/\\sqrt3}\\arctan x\\,\\mathrm dx$ is required to be at most $1\\times10^{-6}$. Determine the smallest number of (non-zero) terms of the Maclaurin series for $\\arctan x$ that should be used."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Geometric series",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "First term $1$, ratio $-x^2$: $S_\\infty=\\dfrac1{1+x^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Integrate both sides",
+    "marks": [
+     "A1",
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "$\\displaystyle\\int\\frac1{1+x^2}\\,\\mathrm dx=\\arctan x$ and $\\displaystyle\\int\\left(1-x^2+x^4-\\ldots\\right)\\mathrm dx=c+x-\\frac{x^3}3+\\frac{x^5}5-\\ldots$\n\nAt $x=0$: $\\arctan0=0=c$, so $\\arctan x=x-\\dfrac{x^3}3+\\dfrac{x^5}5-\\dfrac{x^7}7+\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Approximate $\\frac\\pi6$",
+    "marks": [
+     "M1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\arctan\\dfrac1{\\sqrt3}=\\dfrac\\pi6\\approx\\dfrac1{\\sqrt3}-\\dfrac13\\left(\\dfrac1{\\sqrt3}\\right)^3+\\dfrac15\\left(\\dfrac1{\\sqrt3}\\right)^5$, so $\\pi\\approx6\\times0.526030\\ldots=3.156$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Error terms",
+    "marks": [
+     "(M1)",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "The next term after $m$ terms has size $\\dfrac{(1/\\sqrt3)^{2m+1}}{2m+1}$: $\\dfrac{(1/\\sqrt3)^{11}}{11}=0.000216$, $\\dfrac{(1/\\sqrt3)^{13}}{13}=0.0000610<0.0001$. So $6$ (non-zero) terms are needed.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Parts with $u=\\arctan x$, $v'=1$",
+    "marks": [
+     "(A1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_0^{1/\\sqrt3}\\arctan x\\,\\mathrm dx=\\left[x\\arctan x\\right]_0^{1/\\sqrt3}-\\int_0^{1/\\sqrt3}\\frac{x}{1+x^2}\\,\\mathrm dx=\\left[x\\arctan x\\right]_0^{1/\\sqrt3}-\\left[\\tfrac12\\ln\\left(1+x^2\\right)\\right]_0^{1/\\sqrt3}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Evaluate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$=\\dfrac1{\\sqrt3}\\cdot\\dfrac\\pi6-\\dfrac12\\ln\\dfrac43=\\dfrac{\\pi}{6\\sqrt3}-\\dfrac12\\ln\\dfrac43$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Integrate",
+    "marks": [
+     "A2"
+    ],
+    "contentLatex": "$\\left[\\dfrac{x^2}2-\\dfrac{x^4}{12}+\\dfrac{x^6}{30}-\\dfrac{x^8}{56}\\right]_0^{1/\\sqrt3}=0.158422$",
+    "gdcTip": "Use numerical integration."
+   },
+   {
+    "part": "(g)",
+    "title": "Solve for $\\pi$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\pi}{6\\sqrt3}-\\dfrac12\\ln\\dfrac43\\approx0.158422\\Rightarrow\\pi\\approx3.1412$",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)",
+    "title": "Theorem bound",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The next term is $\\displaystyle\\int_0^{1/\\sqrt3}\\frac{x^9}9\\,\\mathrm dx=\\left[\\frac{x^{10}}{90}\\right]_0^{1/\\sqrt3}=4.57\\times10^{-5}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)",
+    "title": "Actual error",
+    "marks": [
+     "(M1)",
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "Actual error $=\\left(\\dfrac\\pi{6\\sqrt3}-\\dfrac12\\ln\\dfrac43\\right)-0.158422=0.158458\\ldots-0.158422=3.69\\times10^{-5}$.\n\n$3.69\\times10^{-5}<4.57\\times10^{-5}$, so the theorem holds.",
+    "gdcTip": null
+   },
+   {
+    "part": "(i)",
+    "title": "Error term",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The error term has the form $\\displaystyle\\int_0^{1/\\sqrt3}\\frac{x^n}n\\,\\mathrm dx=\\frac{(1/\\sqrt3)^{n+1}}{n(n+1)}<1\\times10^{-6}$ ($n$ odd).",
+    "gdcTip": null
+   },
+   {
+    "part": "(i)",
+    "title": "Solve",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$n=14.33\\ldots$, so the first odd $n$ satisfying this is $15$: $\\displaystyle\\int_0^{1/\\sqrt3}\\frac{x^{15}}{15}\\,\\mathrm dx=6.35\\times10^{-7}$ (while $n=13$ gives $2.51\\times10^{-6}$). The $x^{15}$ term is the 8th term, so $7$ (non-zero) terms are required.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\frac1{1+x^2}$; (c) $3.156$; (d) $6$ terms; (f) $0.158422$; (g) $3.1412$; (i) $7$ terms",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 1.8",
+   "AHL 5.15",
+   "SL 5.5"
+  ]
+ }
+]
