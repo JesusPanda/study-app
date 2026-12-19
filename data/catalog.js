@@ -2,22 +2,22 @@ window.IBFOLIO_CATALOG = {
   "generated": "2026-12-19",
   "subjects": {
     "math-aa": {
-      "totalProblems": 978,
+      "totalProblems": 980,
       "slCount": 460,
-      "hlOnlyCount": 518,
-      "pastPaperCount": 913,
+      "hlOnlyCount": 520,
+      "pastPaperCount": 915,
       "questionbankCount": 65,
       "paperCounts": {
         "P1": 458,
         "P2": 502,
-        "P3": 18
+        "P3": 20
       },
       "topicCounts": {
         "1": 220,
         "2": 163,
         "3": 178,
-        "4": 184,
-        "5": 233
+        "4": 185,
+        "5": 234
       },
       "status": "populated"
     },

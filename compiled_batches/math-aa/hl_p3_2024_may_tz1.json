@@ -1,0 +1,466 @@
+[
+ {
+  "id": "math-aa-hl-2024-May-P3-TZ1-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P3 TZ1 · Q1",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 1,
+  "section": "B",
+  "marks": 27,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.7",
+  "archetype": "Discrete Random Variables",
+  "difficulty": "Hard",
+  "pdfFile": "2024-May-P3-TZ1.pdf",
+  "pdfPage": 3,
+  "msFile": "2024-May-P3-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "**This question considers two possible models for the occurrence of random events in a computer game.**\n\nIn a new computer game, each time a player performs an action, there is a random chance that the action will be boosted, meaning that it provides a benefit to the player. The designer of this computer game is considering two possible models for when to boost an action.\n\nIn the first model, the probability that an action will be boosted is constant. Let $X$ be the number of actions until the first boost occurs.\n\nConsider the sum of an infinite geometric sequence, with first term $a$ and common ratio $r$ ($|r|<1$): $a+ar+ar^2+ar^3+\\ldots=\\dfrac{a}{1-r}$.\n\nIt can be shown that $\\mathrm{Var}(X)=\\dfrac{1-p}{p^2}$.\n\nIn the designer's second model, the initial probability that an action is boosted is $0.2$, and each time an action occurs that is not boosted, the probability that the next action is boosted increases by $0.2$. After an action has been boosted, the probability resets to $0.2$ for the next action. Let $Y$ be the number of actions until the first boost occurs. The probability distribution of $Y$ is:\n\n| $y$ | $1$ | $2$ | $3$ | $4$ | $5$ |\n|---|---|---|---|---|---|\n| $\\mathrm P(Y=y)$ | $0.2$ | $m$ | $0.288$ | $n$ | $0.0384$ |",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 2,
+    "promptLatex": "Suppose the probability that an action will be boosted is $0.1$. Find the probability that the first boost occurs on the third action."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 3,
+    "promptLatex": "Find the probability that at least one boost occurs in the first six actions."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 1,
+    "promptLatex": "Suppose the probability that an action will be boosted is $p$, where $0<p<1$. Explain why the probability that the first boost occurs on the $x$th action is $p(1-p)^{x-1}$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Hence, write down an expression, using sigma notation, for $\\mathrm E(X)$ in terms of $x$ and $p$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 4,
+    "promptLatex": "By differentiating both sides of the geometric series equation with respect to $r$, find an expression for $\\displaystyle\\sum_{n=1}^{\\infty}nar^{n-1}$ in terms of $a$ and $r$."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 2,
+    "promptLatex": "Hence, show that $\\mathrm E(X)=\\dfrac1p$."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "Find $\\mathrm E(X)$ and $\\mathrm{Var}(X)$ when $p=0.1$."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "For the second model, show that the probability that the first boost occurs on the third action is $0.288$."
+   },
+   {
+    "label": "(f)",
+    "marks": 1,
+    "promptLatex": "Explain why $Y\\le5$."
+   },
+   {
+    "label": "(g)(i)",
+    "marks": 2,
+    "promptLatex": "Find the value of $m$ and the value of $n$."
+   },
+   {
+    "label": "(g)(ii)",
+    "marks": 2,
+    "promptLatex": "Show that $\\mathrm E(Y)=2.5104$."
+   },
+   {
+    "label": "(g)(iii)",
+    "marks": 2,
+    "promptLatex": "Find $\\mathrm{Var}(Y)$."
+   },
+   {
+    "label": "(h)(i)",
+    "marks": 1,
+    "promptLatex": "Use the expression given in (c)(ii) to find the value of $p$ for which $\\mathrm E(X)=\\mathrm E(Y)$."
+   },
+   {
+    "label": "(h)(ii)",
+    "marks": 1,
+    "promptLatex": "Find $\\mathrm{Var}(X)$ for this value of $p$."
+   },
+   {
+    "label": "(h)(iii)",
+    "marks": 1,
+    "promptLatex": "Hence determine, with a reason, which model provides a more consistent experience for the player with respect to boosted actions."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Two misses then a boost",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$0.9\\times0.9\\times0.1=0.081$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Complement",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$1-\\mathrm P(\\text{no boost in 6})=1-0.9^6=0.468558\\ldots\\approx0.469$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Reason",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The first $x-1$ actions are not boosted (each with probability $1-p$) and the $x$th action is boosted (probability $p$), so the probability is $p(1-p)^{x-1}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Expectation",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm E(X)=\\displaystyle\\sum_{x=1}^{\\infty}xp(1-p)^{x-1}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Differentiate both sides",
+    "marks": [
+     "A1",
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "LHS: $\\dfrac{\\mathrm d}{\\mathrm dr}\\left(a+ar+ar^2+\\ldots\\right)=a+2ar+3ar^2+\\ldots=\\displaystyle\\sum_{n=1}^\\infty nar^{n-1}$\n\nRHS: $\\dfrac{\\mathrm d}{\\mathrm dr}\\,a(1-r)^{-1}=\\dfrac{a}{(1-r)^2}$, so $\\displaystyle\\sum_{n=1}^\\infty nar^{n-1}=\\frac{a}{(1-r)^2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Match the series",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "With $a=p$, $r=1-p$: $\\mathrm E(X)=\\dfrac{p}{(1-(1-p))^2}=\\dfrac p{p^2}=\\dfrac1p$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Substitute $p=0.1$",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm E(X)=10$, $\\mathrm{Var}(X)=\\dfrac{0.9}{0.01}=90$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Increasing probabilities",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "Not boosted ($0.8$), not boosted ($0.6$), boosted ($0.6$): $0.8\\times0.6\\times0.6=0.288$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Probability reaches 1",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "After four actions that are not boosted, the probability that the next action is boosted is $0.2+4\\times0.2=1$, so the fifth action is certain to be boosted.",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(i)",
+    "title": "Products of probabilities",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$m=0.8\\times0.4=0.32$, $n=0.8\\times0.6\\times0.4\\times0.8=0.1536$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(ii)",
+    "title": "Expected value",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm E(Y)=0.2+2(0.32)+3(0.288)+4(0.1536)+5(0.0384)=2.5104$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(iii)",
+    "title": "Variance",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm{Var}(Y)=0.2+4(0.32)+9(0.288)+16(0.1536)+25(0.0384)-2.5104^2=1.18749\\ldots\\approx1.19$",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)(i)",
+    "title": "Equal means",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac1p=2.5104\\Rightarrow p=0.398342\\ldots\\approx0.398$",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)(ii)",
+    "title": "Variance of $X$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm{Var}(X)=\\dfrac{1-p}{p^2}=3.79170\\ldots\\approx3.79$",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)(iii)",
+    "title": "Compare",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$\\mathrm{Var}(X)>\\mathrm{Var}(Y)$, so the second model gives a more consistent experience (less variation in the wait for a boost).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.081$; $0.469$; (c) $\\frac{a}{(1-r)^2}$; (d) $10$, $90$; (g) $m=0.32$, $n=0.1536$; $\\mathrm{Var}(Y)=1.19$; (h) $p=0.398$, $\\mathrm{Var}(X)=3.79$; second model",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 1.8",
+   "SL 4.8",
+   "SL 5.6"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2024-May-P3-TZ1-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P3 TZ1 · Q2",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 2,
+  "section": "B",
+  "marks": 28,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "SL 5.7",
+  "archetype": "Second Derivative & Curve Behaviour",
+  "difficulty": "Hard",
+  "pdfFile": "2024-May-P3-TZ1.pdf",
+  "pdfPage": 5,
+  "msFile": "2024-May-P3-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2024-May-P3-TZ1_p5.png"
+  ],
+  "statementLatex": "**This question investigates a ratio of lengths found from the line passing through the points of inflexion of a quartic curve of the form $y=x^4-mx^3+nx$.**\n\nThe curve $y=x^4-3x^3+3x$ has points of inflexion at B and C. The line passing through B and C intersects the curve again at points A and D. This is shown in the graph.\n\nLater, consider the general curve $y=x^4-mx^3+nx$, where $m,n\\in\\mathbb R$ and $m>0$. Let its points of inflexion be B and C. The line passing through B and C intersects the curve again at points A and D. Let $x_A$ be the $x$-coordinate of point A, and similarly for $x_B$, $x_C$ and $x_D$. It is given that $x_A<x_B<x_C<x_D$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "For $y=x^4-3x^3+3x$, find $\\dfrac{\\mathrm d^2y}{\\mathrm dx^2}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Find the coordinates of B and C."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Show that the equation of the line through B and C is $y=-0.375x$."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "Find, correct to three decimal places, the $x$-coordinate of D."
+   },
+   {
+    "label": "(e)",
+    "marks": 3,
+    "promptLatex": "For $y=x^4-mx^3+nx$, find the $x$-coordinates of the two points of inflexion in terms of $m$."
+   },
+   {
+    "label": "(f)(i)",
+    "marks": 1,
+    "promptLatex": "Write down the coordinates of B."
+   },
+   {
+    "label": "(f)(ii)",
+    "marks": 2,
+    "promptLatex": "Find, in terms of $m$ and $n$, the coordinates of C."
+   },
+   {
+    "label": "(g)",
+    "marks": 2,
+    "promptLatex": "Show that the equation of the line through B and C is $y=\\left(n-\\dfrac{m^3}{8}\\right)x$."
+   },
+   {
+    "label": "(h)",
+    "marks": 7,
+    "promptLatex": "Show that $x_A=\\dfrac m4-\\dfrac m4\\sqrt5$."
+   },
+   {
+    "label": "(i)",
+    "marks": 2,
+    "promptLatex": "Hence, find the exact value of $\\dfrac{x_B-x_A}{x_C-x_B}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Differentiate twice",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}=4x^3-9x^2+3$, $\\dfrac{\\mathrm d^2y}{\\mathrm dx^2}=12x^2-18x$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve $y''=0$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$6x(2x-3)=0\\Rightarrow x=0$ or $x=\\dfrac32$ (the sign of $y''$ changes at each).\n\nB$(0,0)$, C$\\left(\\dfrac32,-\\dfrac9{16}\\right)=(1.5,-0.5625)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Line through B and C",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "The line passes through the origin, with gradient $\\dfrac{-0.5625}{1.5}=-0.375$, so $y=-0.375x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Intersection",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$x^4-3x^3+3x=-0.375x\\Rightarrow x(x^3-3x^2+3.375)=0$. The largest root is $x_D=2.427$ (to 3 d.p.).",
+    "gdcTip": "Graph both and find the right-most intersection."
+   },
+   {
+    "part": "(e)",
+    "title": "General second derivative",
+    "marks": [
+     "(A1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}=4x^3-3mx^2+n$, $\\dfrac{\\mathrm d^2y}{\\mathrm dx^2}=12x^2-6mx=6x(2x-m)=0\\Rightarrow x=0,\\ \\dfrac m2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(i)",
+    "title": "B",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "B$(0,0)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(ii)",
+    "title": "C",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$y_C=\\left(\\dfrac m2\\right)^4-m\\left(\\dfrac m2\\right)^3+n\\dfrac m2=-\\dfrac{m^4}{16}+\\dfrac{nm}2$, so C is $\\left(\\dfrac m2,\\ -\\dfrac{m^4}{16}+\\dfrac{nm}2\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)",
+    "title": "Gradient of BC",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Gradient $=\\left(-\\dfrac{m^4}{16}+\\dfrac{nm}2\\right)\\div\\dfrac m2=n-\\dfrac{m^3}8$, and the line passes through the origin: $y=\\left(n-\\dfrac{m^3}8\\right)x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)",
+    "title": "Form the intersection equation",
+    "marks": [
+     "(M1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$x^4-mx^3+nx=\\left(n-\\dfrac{m^3}8\\right)x\\Rightarrow x^4-mx^3+\\dfrac{m^3}8x=0$. Since $x=0$ and $x=\\dfrac m2$ are roots:\n\n$x\\left(x-\\dfrac m2\\right)\\left(x^2-\\dfrac m2x-\\dfrac{m^2}4\\right)=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)",
+    "title": "Solve the quadratic",
+    "marks": [
+     "A1",
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$x_A$ and $x_D$ satisfy $x^2-\\dfrac m2x-\\dfrac{m^2}4=0$:\n\n$x=\\dfrac{\\frac m2\\pm\\sqrt{\\frac{m^2}4+m^2}}{2}=\\dfrac m4\\pm\\dfrac m4\\sqrt5$. The smaller root is $x_A=\\dfrac m4-\\dfrac m4\\sqrt5$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(i)",
+    "title": "Ratio",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{x_B-x_A}{x_C-x_B}=\\dfrac{0-\\left(\\frac m4-\\frac m4\\sqrt5\\right)}{\\frac m2-0}=\\dfrac{\\sqrt5-1}2$ (the reciprocal of the golden ratio).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $12x^2-18x$; (b) B$(0,0)$, C$(1.5,-0.5625)$; (d) $2.427$; (e) $0,\\frac m2$; (f) C$\\left(\\frac m2,-\\frac{m^4}{16}+\\frac{nm}2\\right)$; (i) $\\frac{\\sqrt5-1}2$",
+  "msNotes": "In (h), dividing by $x$ without justification loses the first A1 only.",
+  "secondarySubtopics": [
+   "SL 5.8",
+   "AHL 2.12",
+   "SL 2.1"
+  ]
+ }
+]
