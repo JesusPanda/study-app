@@ -66,3 +66,7 @@ Text layer drops roots, exponents and inequality signs, so exam pages must be re
 - P2 2025 May TZ1: done (12 q, 110 marks)
 - P2 2025 May TZ2: done (12 q, 110 marks)
 - P2 2025 May TZ3: done (12 q, 110 marks)
+- P2 2025 May TZA: skipped (scan of TZ1, code 2225-7107)
+- P2 2025 May TZB: skipped (scan of TZ2)
+- P2 2025 May TZC: skipped (scan of TZ3)
+- P2 2025 Nov TZ1: done (12 q, 110 marks)
