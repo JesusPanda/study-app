@@ -1,0 +1,483 @@
+[
+ {
+  "id": "math-aa-hl-2025-Nov-P3-TZ1-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P3 TZ1 · Q1",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 1,
+  "section": "B",
+  "marks": 26,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "SL 5.4",
+  "archetype": "Tangents & Normals",
+  "difficulty": "Hard",
+  "pdfFile": "2025-Nov-P3-TZ1.pdf",
+  "pdfPage": 4,
+  "msFile": "2025-Nov-P3-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2025-Nov-P3-TZ1_p5.png",
+   "assets/pages/math-aa/2025-Nov-P3-TZ1_p6.png"
+  ],
+  "statementLatex": "**This question asks you to investigate lines normal to curves of the form $y=\\dfrac{k^2}x$.**\n\nThe curve $H$ has equation $y=\\dfrac1x$ where $x\\in\\mathbb R$, $x\\ne0$.\n\nThe curve $F$ has equation $y=\\dfrac{k^2}x$ where $x\\in\\mathbb R$, $x\\ne0$ and $k\\in\\mathbb R$, $k\\ne0$. The point $\\mathrm A\\left(kt,\\dfrac kt\\right)$, where $t\\in\\mathbb R$, $t\\ne\\pm1$, lies on $F$. The line normal to $F$ at A intersects $F$ again at point B (first diagram).\n\nFrom A, the line passing through the origin O intersects $F$ again at point C. Points A, B and C form triangle ABC (second diagram).",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 2,
+    "promptLatex": "A line $N$ is normal to $H$ at $x=t$. Show that the gradient of $N$ is $t^2$."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Hence, show that the equation of $N$ is $y=t^2x+\\dfrac1t-t^3$."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 4,
+    "promptLatex": "The equation for $N$ is of the form $y=mx+c$. Show that either $c=\\dfrac1{\\sqrt m}\\left(1-m^2\\right)$ or $c=\\dfrac1{\\sqrt m}\\left(m^2-1\\right)$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Determine the set of values of $m$ for which there exists at least one line normal to $H$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 1,
+    "promptLatex": "Hence, or otherwise, determine the set of values of $m$ for which there exists exactly one line normal to $H$."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 2,
+    "promptLatex": "Determine the set of values of $m$ for which there exist exactly two lines normal to $H$."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 1,
+    "promptLatex": "On the same set of axes, sketch the curve $H$."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 2,
+    "promptLatex": "On the same axes, sketch, for an appropriate value of $m$, two lines that satisfy the result found in part (c)(ii). Clearly indicate the point at which each line is normal to $H$. You are not required to state the equations of these lines nor determine where they intersect $H$ or the coordinate axes."
+   },
+   {
+    "label": "(e)(i)",
+    "marks": 3,
+    "promptLatex": "The equation of the line normal to $F$ at A is given by $y=t^2x-kt^3+\\dfrac kt$. Show that the $x$-coordinates of A and B satisfy the quadratic equation $x^2-k\\left(t-\\dfrac1{t^3}\\right)x-\\dfrac{k^2}{t^2}=0$."
+   },
+   {
+    "label": "(e)(ii)",
+    "marks": 3,
+    "promptLatex": "Hence, by considering either the sum or product of the roots of this quadratic equation, or otherwise, determine the coordinates of B."
+   },
+   {
+    "label": "(f)",
+    "marks": 6,
+    "promptLatex": "Prove that $\\mathrm{B\\hat CA}$ is a right angle."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Gradient of the normal",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}=-\\dfrac1{x^2}=-\\dfrac1{t^2}$ at $x=t$, so the normal gradient is $-\\dfrac{1}{-1/t^2}=t^2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Equation",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$y-\\dfrac1t=t^2(x-t)\\Rightarrow y=t^2x+\\dfrac1t-t^3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Express $c$ in terms of $m$",
+    "marks": [
+     "A1",
+     "A1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$m=t^2$ and $c=\\dfrac1t-t^3=\\dfrac1t\\left(1-t^4\\right)=\\dfrac1t\\left(1-m^2\\right)$. Since $t=\\pm\\sqrt m$:\n\n$c=\\dfrac1{\\sqrt m}\\left(1-m^2\\right)$ or $c=-\\dfrac1{\\sqrt m}\\left(1-m^2\\right)=\\dfrac1{\\sqrt m}\\left(m^2-1\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Positive gradients",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$m=t^2$ with $t\\ne0$, so $m\\in\\mathbb R^+$ ($m>0$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "One normal",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The two values of $c$ coincide when $m^2-1=0$, so $m=1$ (both give $c=0$, the line $y=x$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Two normals",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$m>0$, $m\\ne1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Sketch $H$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The rectangular hyperbola $y=\\dfrac1x$ in the first and third quadrants, with the axes as asymptotes.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Two parallel normals",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "For example $m=4$: one line is normal to $H$ at $x=2$ (first quadrant) and a parallel line is normal at $x=-2$ (third quadrant), the two lines being roughly equidistant from O and neither passing through O.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(i)",
+    "title": "Intersect with $F$",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{k^2}x=t^2x-kt^3+\\dfrac kt\\Rightarrow k^2=t^2x^2-kt^3x+\\dfrac ktx$. Divide by $t^2$:\n\n$x^2-k\\left(t-\\dfrac1{t^3}\\right)x-\\dfrac{k^2}{t^2}=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(ii)",
+    "title": "Product of roots",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "One root is $x_A=kt$, and the product of roots is $-\\dfrac{k^2}{t^2}$, so $x_B=-\\dfrac{k}{t^3}$, and $y_B=\\dfrac{k^2}{x_B}=-kt^3$.\n\n$\\mathrm B\\left(-\\dfrac k{t^3},-kt^3\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Point C",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "By symmetry of $F$ about O, $\\mathrm C\\left(-kt,-\\dfrac kt\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Gradients",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$m_{AC}=\\dfrac{\\frac kt-\\left(-\\frac kt\\right)}{kt-(-kt)}=\\dfrac1{t^2}$\n\n$m_{BC}=\\dfrac{-\\frac kt-\\left(-kt^3\\right)}{-kt-\\left(-\\frac k{t^3}\\right)}=\\dfrac{k\\left(t^4-1\\right)/t}{-k\\left(t^4-1\\right)/t^3}=-t^2$ (as $t\\ne\\pm1$)",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Perpendicular",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$m_{AC}\\times m_{BC}=\\dfrac1{t^2}\\times\\left(-t^2\\right)=-1$, so $[\\mathrm{BC}]\\perp[\\mathrm{CA}]$ and $\\mathrm{B\\hat CA}$ is a right angle.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $m>0$; (c) $m=1$; $m>0$, $m\\ne1$; (e) $\\mathrm B\\left(-\\frac k{t^3},-kt^3\\right)$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 2.8",
+   "AHL 2.12",
+   "SL 2.1"
+  ]
+ },
+ {
+  "id": "math-aa-hl-2025-Nov-P3-TZ1-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P3 TZ1 · Q2",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 2,
+  "section": "B",
+  "marks": 29,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.17",
+  "archetype": "First-Order Differential Equations & Euler's Method",
+  "difficulty": "Hard",
+  "pdfFile": "2025-Nov-P3-TZ1.pdf",
+  "pdfPage": 7,
+  "msFile": "2025-Nov-P3-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "**In this question researchers are trying to find the most accurate model to use when modelling a population of wolves.**\n\nHistorically, a population of wolves in an area had a stable size of $200$. After some years of disruption, the population was reduced to $40$ wolves. At this point, the area became a protected space and the population began to grow again. Researchers wish to model the size of the wolf population, $x$, as a function of $t$, the time in years since the area became protected.\n\nInitially, the researchers consider using the logistic model $x=\\dfrac{L}{1+C\\mathrm e^{-kt}}$, where $L,C,k\\in\\mathbb R^+$. The researchers decide to let $L=200$. At $t=0$ the population is $40$; at $t=5$ it has increased to $70$.\n\nAn alternative model is the Gompertz model. When applied by the researchers to the wolf population, this model satisfies the differential equation $\\dfrac{\\mathrm dx}{\\mathrm dt}=ax\\ln\\left(\\dfrac{200}{x}\\right)$, $a\\in\\mathbb R^+$.\n\nConsider the function $f(x)=\\ln(\\ln200-\\ln x)$, where $0<x<200$.\n\nAfter 10 years, the wolf population is measured and is found to be $85$.\n\nBy tracking individual wolves, the researchers find that about $3\\%$ of the wolf population emigrate from the protected area each year. The adapted Gompertz model satisfies $\\dfrac{\\mathrm dx}{\\mathrm dt}=0.0855x\\ln\\left(\\dfrac{200}{x}\\right)-0.03x$.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "State the assumption being made in assuming $L=200$."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "Find the value of $C$."
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 2,
+    "promptLatex": "Find the value of $k$."
+   },
+   {
+    "label": "(a)(iv)",
+    "marks": 2,
+    "promptLatex": "Use your model to predict the size of the wolf population $10$ years after the area became protected. Give your answer correct to the nearest whole number."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 1,
+    "promptLatex": "Write down the value of $\\dfrac{\\mathrm dx}{\\mathrm dt}$ when $x=200$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Interpret your answer to part (b)(i) in context."
+   },
+   {
+    "label": "(b)(iii)",
+    "marks": 2,
+    "promptLatex": "Show that $f'(x)=-\\dfrac1{x\\ln\\left(\\frac{200}x\\right)}$."
+   },
+   {
+    "label": "(b)(iv)",
+    "marks": 5,
+    "promptLatex": "Hence, use separation of variables to show that the general solution of $\\dfrac{\\mathrm dx}{\\mathrm dt}=ax\\ln\\left(\\dfrac{200}x\\right)$, where $0<x<200$, can be written as $\\ln x=\\ln200-A\\mathrm e^{-at}$, where $A$ is an arbitrary positive constant."
+   },
+   {
+    "label": "(b)(v)",
+    "marks": 2,
+    "promptLatex": "Use the size of the wolf population at $t=0$ to find the value of $A$. Give your answer in the form $A=\\ln p$, where $p\\in\\mathbb Z^+$."
+   },
+   {
+    "label": "(b)(vi)",
+    "marks": 2,
+    "promptLatex": "Use the size of the wolf population at $t=5$ to show that $a=0.0855$, correct to three significant figures."
+   },
+   {
+    "label": "(b)(vii)",
+    "marks": 3,
+    "promptLatex": "Use the Gompertz model to predict the size of the wolf population at $t=10$. Give your answer correct to the nearest whole number."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Comment on the predictions made by the two models."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 4,
+    "promptLatex": "Use Euler's method, with a step size of $0.5$ years and an initial value of $x_0=70$ when $t=5$, to find an estimate for the size of the wolf population when $t=10$. Give your answer correct to the nearest whole number."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 1,
+    "promptLatex": "Comment on your answer."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Assumption",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "The long-term (stable) population will be the same as it was before the reduction.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Use $t=0$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$40=\\dfrac{200}{1+C}\\Rightarrow C=4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Use $t=5$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$70=\\dfrac{200}{1+4\\mathrm e^{-5k}}\\Rightarrow\\mathrm e^{-5k}=\\dfrac{130}{280}\\Rightarrow k=-\\dfrac15\\ln\\dfrac{13}{28}=0.153451\\ldots\\approx0.153$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iv)",
+    "title": "Predict",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$x=\\dfrac{200}{1+4\\mathrm e^{-10(0.153451\\ldots)}}=107.397\\ldots\\approx107$ wolves",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Substitute",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\ln1=0$, so $\\dfrac{\\mathrm dx}{\\mathrm dt}=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Interpret",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "At $200$ wolves the population is stable: $200$ is the equilibrium population.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iii)",
+    "title": "Chain rule",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f'(x)=\\dfrac1{\\ln200-\\ln x}\\times\\left(-\\dfrac1x\\right)=-\\dfrac1{x\\ln\\left(\\frac{200}x\\right)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iv)",
+    "title": "Separate",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int\\frac{-1}{x\\ln\\left(\\frac{200}x\\right)}\\,\\mathrm dx=\\int-a\\,\\mathrm dt$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iv)",
+    "title": "Integrate using (iii)",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\ln(\\ln200-\\ln x)=-at+c\\Rightarrow\\ln200-\\ln x=\\mathrm e^c\\mathrm e^{-at}=A\\mathrm e^{-at}$ with $A=\\mathrm e^c>0$, so $\\ln x=\\ln200-A\\mathrm e^{-at}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(v)",
+    "title": "Initial value",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\ln40=\\ln200-A\\Rightarrow A=\\ln5$ ($p=5$)",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(vi)",
+    "title": "Use $t=5$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\ln70=\\ln200-\\ln5\\,\\mathrm e^{-5a}\\Rightarrow a=\\dfrac15\\ln\\left(\\dfrac{\\ln5}{\\ln(200/70)}\\right)=0.0854528\\ldots\\approx0.0855$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(vii)",
+    "title": "Predict",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\ln x=\\ln200-\\ln5\\,\\mathrm e^{-10(0.0854528\\ldots)}\\Rightarrow x=100.839\\ldots\\approx101$ wolves",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Compare with $85$",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "Both models overestimate the actual population of $85$, but the Gompertz model ($101$) is closer than the logistic model ($107$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Euler's method",
+    "marks": [
+     "M1",
+     "A1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$x_{n+1}=x_n+0.5\\left(0.0855x_n\\ln\\left(\\dfrac{200}{x_n}\\right)-0.03x_n\\right)$ with $x_0=70$, for $10$ steps from $t=5$ to $t=10$: $x\\approx89.428\\ldots\\approx89$ wolves.",
+    "gdcTip": "Use a recursive sequence or spreadsheet with $10$ steps."
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Comment",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$89$ is much closer to the observed $85$ than either earlier model, so including emigration gives a more accurate model.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $C=4$, $k=0.153$, $107$; (b) $0$; $A=\\ln5$; $101$; (d) $89$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 2.9",
+   "AHL 5.18",
+   "SL 1.7"
+  ]
+ }
+]
