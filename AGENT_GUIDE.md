@@ -1,10 +1,21 @@
 # IBfolio Sub-Agent & Contributor Ingestion Guide (`AGENT_GUIDE.md`)
 
-Use this guide alongside **[`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md)** (the full 4-stage PDF → JSON conversion playbook, quality gates, and lessons learned) and **[`SCHEMA.md`](SCHEMA.md)** when delegating past-paper or IB Questionbank extraction to sub-agents or friends working from the shared Google Drive archive.
+Use this guide with the [conversion playbook](IB_STUDY_PLATFORM_PLAYBOOK.md) and [data contract](SCHEMA.md) when adding subjects, past papers or IB Questionbank material.
+
+## Sub-agent use
+
+**Start solo.** For a large import, validate one representative batch before deciding whether to delegate. Use scripts for repetitive extraction, counting and validation.
+
+- **Delegate only substantial, independent work.** Start with one helper. Add a second only if it can own separate files and enough usage remains for integration and verification. Unless the user requests more, use at most two helpers over the entire job, including replacements. Helpers must not spawn more agents.
+- **Reuse the same conversation.** Give each helper a queue of related papers or batches, including fixes and rechecks. Keep the syllabus, schema and examples in context. Pass file paths and only what changed on follow-up. Read the next batch as needed instead of loading the whole queue at once.
+- **Save progress after each batch.** Write the output to disk, check it and report the paths, counts, failed checks and next unfinished item. If context runs short, resume from that checkpoint. If usage runs low, finish and verify work in progress before starting more.
+- **Keep integration with the main agent.** It handles subject registration, shared files, the final bundle build and all six quality gates. Helpers edit only their assigned files.
+
+For example, one helper can compile successive SL Paper 2 batches across several years while the main agent handles HL. Send corrections back to the same helper. There is no need for a new session per year, paper, question or review.
 
 ## 1. Where Files Go
 
-Every subject has its own isolated batch folder and diagram folder so multiple agents/contributors can work in parallel with zero merge conflicts:
+Each subject has its own batch and diagram folders. Even single-subject builds write shared files such as `subjects.js` and `data/catalog.js`, so run builds one at a time.
 
 ```text
 compiled_batches/
