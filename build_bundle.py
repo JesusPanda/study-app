@@ -195,7 +195,7 @@ def build_subtopic_lookup(subject):
                 "topic": tnum,
                 "level": s.get("level", t.get("level", "SL")),
             }
-            m = re.search(r"(\d+\.\d+)", code)
+            m = re.match(r"^(?:(?:SL|AHL)\s+)?(\d+\.\d+)$", code)
             if m:
                 num_to_code[m.group(1)] = code
             if code.lower().startswith("opt "):
@@ -222,14 +222,20 @@ def normalize_subtopic(raw_code, raw_topic, sub_meta, num_to_code, first_sub_by_
 
 
 def sub_sort_key(code):
-    m = re.search(r"(\d+)\.(\d+)", str(code))
+    s = str(code)
+    # Chemistry 2025 syllabus codes: S1.1-S3.2 then R1.1-R3.4 after numbered topics and options
+    m = re.fullmatch(r"([SR])(\d+)\.(\d+)", s)
     if m:
-        return (int(m.group(1)), int(m.group(2)), str(code))
+        base = 110 if m.group(1) == "S" else 120
+        return (base + int(m.group(2)), int(m.group(3)), s)
+    m = re.search(r"(\d+)\.(\d+)", s)
+    if m:
+        return (int(m.group(1)), int(m.group(2)), s)
     # Lettered themes from newer syllabi (e.g. Physics 2025 "A.1"–"E.5") sort after numbered topics and options
-    m = re.fullmatch(r"([A-Z])\.(\d+)", str(code))
+    m = re.fullmatch(r"([A-Z])\.(\d+)", s)
     if m:
-        return (100 + ord(m.group(1)) - ord("A"), int(m.group(2)), str(code))
-    return (99, 99, str(code))
+        return (100 + ord(m.group(1)) - ord("A"), int(m.group(2)), s)
+    return (99, 99, s)
 
 
 def collect_batch_files(subject_id):

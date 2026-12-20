@@ -1,5 +1,5 @@
 window.IBFOLIO_CATALOG = {
-  "generated": "2026-12-18",
+  "generated": "2026-12-20",
   "subjects": {
     "math-aa": {
       "totalProblems": 481,
@@ -74,19 +74,50 @@ window.IBFOLIO_CATALOG = {
       "status": "populated"
     },
     "chemistry": {
-      "totalProblems": 0,
-      "slCount": 0,
-      "hlOnlyCount": 0,
-      "pastPaperCount": 0,
-      "pastPaperSlCount": 0,
+      "totalProblems": 1589,
+      "slCount": 870,
+      "hlOnlyCount": 719,
+      "pastPaperCount": 1589,
+      "pastPaperSlCount": 870,
       "questionbankCount": 0,
       "paperCounts": {
-        "P1": 0,
-        "P2": 0,
-        "P3": 0
+        "P1": 690,
+        "P1A": 384,
+        "P1B": 41,
+        "P2": 246,
+        "P3": 228
       },
-      "topicCounts": {},
-      "status": "skeleton"
+      "topicCounts": {
+        "1": 74,
+        "2": 41,
+        "3": 44,
+        "4": 71,
+        "5": 52,
+        "6": 45,
+        "7": 22,
+        "8": 45,
+        "9": 60,
+        "10": 87,
+        "11": 50,
+        "12": 13,
+        "13": 18,
+        "14": 27,
+        "15": 29,
+        "16": 36,
+        "17": 19,
+        "18": 40,
+        "19": 33,
+        "20": 47,
+        "21": 13,
+        "22": 214,
+        "23": 83,
+        "24": 77,
+        "25": 81,
+        "26": 44,
+        "27": 106,
+        "28": 118
+      },
+      "status": "populated"
     },
     "biology": {
       "totalProblems": 0,

@@ -1,0 +1,1195 @@
+[
+ {
+  "id": "chem-hl-2023-May-P2-TZ2-Q1",
+  "subtopic": "11.3",
+  "secondarySubtopics": [
+   "1.2",
+   "1.3"
+  ],
+  "archetype": "Mass Spectrometry, IR & Low-Resolution 1H NMR",
+  "difficulty": "Medium",
+  "diagramImages": [
+   "assets/pages/chemistry/chem-hl-2023-May-P2-TZ2_Q1_p5_fig1.png"
+  ],
+  "statementLatex": "Analytical and spectroscopic techniques enable chemists to identify and determine structures of compounds.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 3,
+    "promptLatex": "An unknown organic compound, **X**, comprising of only carbon, hydrogen and oxygen was found to contain $48.6\\%$ of carbon and $43.2\\%$ of oxygen.\n\nDetermine the empirical formula."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "The mass spectrum of **X** is shown.\n\n*(Removed for copyright reasons)*\n\nIdentify fragments responsible for the peaks at $m/z\\ 74$ and $45$ using section 28 of the data booklet."
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 2,
+    "promptLatex": "The infrared spectrum of **X** is shown in the diagram.\n\nIdentify the bonds making the major contribution to peaks **A** and **B** using section 26 of the data booklet."
+   },
+   {
+    "label": "(a)(iv)",
+    "marks": 1,
+    "promptLatex": "Deduce the structural formula of **X**."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "$0.363\\ \\text{g}$ of organic liquid **Y** was vaporized completely at $95.0\\ {}^\\circ\\text{C}$ and $100.0\\ \\text{kPa}$. The gas volume was measured to be $81.0\\ \\text{cm}^3$. Determine the molar mass of **Y**."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Calculate moles of C and O, and percentage/moles of H",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Assume a $100.0\\ \\text{g}$ sample of **X**:\n\n$$n(\\text{C}) = \\frac{48.6}{12.01} = 4.05\\ \\text{mol} \\quad \\text{AND} \\quad n(\\text{O}) = \\frac{43.2}{16.00} = 2.70\\ \\text{mol}$$\n\nFind the percentage and moles of hydrogen:\n\n$$\\%\\ \\text{H} = 100 - (48.6 + 43.2) = 8.2\\%$$\n\n$$n(\\text{H}) = \\frac{8.2}{1.01} = 8.12\\ \\text{mol}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(i)",
+    "title": "Determine the simplest whole-number mole ratio",
+    "marks": [
+     "MP3"
+    ],
+    "contentLatex": "Divide each mole value by the smallest number of moles ($2.70\\ \\text{mol}$):\n\n$$\\text{C} : \\text{H} : \\text{O} = \\frac{4.05}{2.70} : \\frac{8.12}{2.70} : \\frac{2.70}{2.70} = 1.50 : 3.01 : 1.00$$\n\nMultiply by $2$ to obtain whole numbers ($3 : 6 : 2$):\n\n$$\\text{Empirical formula} = \\text{C}_3\\text{H}_6\\text{O}_2$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Identify mass spectrum fragments at m/z 74 and 45",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "- **$m/z\\ 74$:** molecular ion / $\\text{M}^+$ / $\\text{C}_3\\text{H}_6\\text{O}_2^+$ (matching $M(\\text{C}_3\\text{H}_6\\text{O}_2) = 3(12.01) + 6(1.01) + 2(16.00) \\approx 74\\ \\text{g mol}^{-1}$)\n- **$m/z\\ 45$:** $\\text{COOH}^+$ / $\\text{C}_2\\text{H}_5\\text{O}^+$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Identify IR absorption bonds for peaks A and B",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Using section 26 of the data booklet and the infrared spectrum shown in the diagram:\n\n- **Peak A** (very broad absorption around $2500$–$3300\\ \\text{cm}^{-1}$): $\\text{O}-\\text{H}$ (in carboxylic acids)\n- **Peak B** (strong sharp absorption around $1700$–$1750\\ \\text{cm}^{-1}$): $\\text{C}=\\text{O}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iv)",
+    "title": "Deduce the structural formula of X",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Since the molecular formula is $\\text{C}_3\\text{H}_6\\text{O}_2$ ($m/z\\ 74$), the IR spectrum confirms a carboxylic acid ($\\text{O}-\\text{H}$ and $\\text{C}=\\text{O}$), and the fragment at $m/z\\ 45$ corresponds to $\\text{COOH}^+$ (loss of $\\text{CH}_3\\text{CH}_2$), **X** is propanoic acid:\n\n$$\\text{CH}_3\\text{CH}_2\\text{COOH} \\quad \\text{or} \\quad \\text{CH}_3-\\text{CH}_2-\\text{C}(=\\text{O})-\\text{OH}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Convert temperature, pressure, and volume to consistent units",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "$$T = 95.0 + 273 = 368\\ \\text{K} \\quad \\text{AND} \\quad P = 100.0\\ \\text{kPa} \\quad \\text{AND} \\quad V = \\frac{81.0}{1000} = 0.0810\\ \\text{dm}^3$$\n\n(**OR** in SI units: $T = 368\\ \\text{K}$, $P = 100\\,000\\ \\text{Pa}$, and $V = 8.10 \\times 10^{-5}\\ \\text{m}^3$.)",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Calculate moles of Y using the ideal gas law",
+    "marks": [
+     "MP2"
+    ],
+    "contentLatex": "Using $PV = nRT$ with $R = 8.31\\ \\text{J K}^{-1}\\ \\text{mol}^{-1}$:\n\n$$n = \\frac{PV}{RT} = \\frac{100.0 \\times 0.0810}{8.31 \\times 368} = 0.00265\\ \\text{mol}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Determine the molar mass of Y",
+    "marks": [
+     "MP3"
+    ],
+    "contentLatex": "$$M = \\frac{m}{n} = \\frac{0.363\\ \\text{g}}{0.00265\\ \\text{mol}} = 137\\ \\text{g mol}^{-1}$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)(i)** $\\text{C}_3\\text{H}_6\\text{O}_2$ | **(a)(ii)** $m/z\\ 74$: $\\text{C}_3\\text{H}_6\\text{O}_2^+$, $m/z\\ 45$: $\\text{COOH}^+$ / $\\text{C}_2\\text{H}_5\\text{O}^+$ | **(a)(iii)** **A**: $\\text{O}-\\text{H}$ (in carboxylic acids), **B**: $\\text{C}=\\text{O}$ | **(a)(iv)** $\\text{CH}_3\\text{CH}_2\\text{COOH}$ | **(b)** $137\\ \\text{g mol}^{-1}$",
+  "msNotes": "For (a)(i), award [2] for the simplest ratio \"1.5 C : 3 H : 1 O\". For (a)(ii), accept loss of CH3CH2 / C2H5 / CHO for m/z 45. For (a)(iv), do not accept molecular formula (e.g. C3H6O2; note the official markscheme prints C2H6O2). For (b), award [3] for the correct final answer (137 g mol^-1).",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 1,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2023.pdf",
+  "pdfPage": 4,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2023 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2023 May P2 TZ2 (HL) · Q1",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 11,
+  "hasDiagram": true,
+  "options": [],
+  "marks": 11,
+  "questionType": "extended"
+ },
+ {
+  "id": "chem-hl-2023-May-P2-TZ2-Q2",
+  "subtopic": "17.1",
+  "secondarySubtopics": [
+   "5.3",
+   "15.2",
+   "4.3",
+   "14.1",
+   "8.5"
+  ],
+  "archetype": "Equilibrium Law Calculations (ICE Tables) & Delta G = -RT ln K",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "Nitrogen (IV) oxide, $\\text{NO}_2$, is a brown gas found in photochemical smog and has a pollutant causing acid deposition.\n\n**(a)** Nitrogen (IV) oxide exists in equilibrium with dinitrogen tetroxide, $\\text{N}_2\\text{O}_4\\text{(g)}$, which is colourless.\n\n$$2\\text{NO}_2\\text{(g)} \\rightleftharpoons \\text{N}_2\\text{O}_4\\text{(g)}$$",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "At $100\\ {}^\\circ\\text{C}$ $K_c$ for this reaction is $0.0665$. Outline what this indicates about the extent of this reaction."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Calculate the Gibbs free energy change, $\\Delta G^\\ominus$, for this equilibrium at $100\\ {}^\\circ\\text{C}$. Use sections 1 and 2 of the data booklet."
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 1,
+    "promptLatex": "Calculate the value of $K_c$ at $100\\ {}^\\circ\\text{C}$ for the equilibrium:\n\n$$\\text{N}_2\\text{O}_4\\text{(g)} \\rightleftharpoons 2\\text{NO}_2\\text{(g)}$$"
+   },
+   {
+    "label": "(a)(iv)",
+    "marks": 1,
+    "promptLatex": "Calculate the standard enthalpy change, in $\\text{kJ mol}^{-1}$, for the reaction:\n\n$$\\text{N}_2\\text{O}_4\\text{(g)} \\rightarrow 2\\text{NO}_2\\text{(g)}$$\n\n| Species | $\\Delta H^\\ominus_f\\ (\\text{kJ mol}^{-1})$ |\n| :--- | :---: |\n| $\\text{NO}_2$ | $33.18$ |\n| $\\text{N}_2\\text{O}_4$ | $9.16$ |"
+   },
+   {
+    "label": "(a)(v)",
+    "marks": 1,
+    "promptLatex": "Calculate the standard entropy change, in $\\text{J mol}^{-1}$, for the reaction:\n\n$$\\text{N}_2\\text{O}_4\\text{(g)} \\rightarrow 2\\text{NO}_2\\text{(g)}$$\n\n| Species | $S^\\ominus\\ (\\text{J mol}^{-1})$ |\n| :--- | :---: |\n| $\\text{NO}_2$ | $240.06$ |\n| $\\text{N}_2\\text{O}_4$ | $304.29$ |"
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Deduce the Lewis structure of $\\text{N}_2\\text{O}_4$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 1,
+    "promptLatex": "The $\\text{NO}$ bond lengths in $\\text{N}_2\\text{O}_4$ are all $1.19 \\times 10^{-10}\\ \\text{m}$. Suggest what the bond lengths indicate about the structure of $\\text{N}_2\\text{O}_4$."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 1,
+    "promptLatex": "Predict the $\\text{ONN}$ bond angle in $\\text{N}_2\\text{O}_4$."
+   },
+   {
+    "label": "(d)",
+    "marks": 1,
+    "promptLatex": "Acid deposition is formed when nitrogen oxides dissolve in water. Write an equation for nitrogen (IV) oxide reacting with water to produce two acids."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Interpret the magnitude of Kc",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Since $K_c = 0.0665 \\ll 1$, the reaction hardly proceeds (the reverse reaction / formation of $\\text{NO}_2$ is favoured, so the concentration of reactants is greater than the concentration of products at equilibrium).",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Calculate standard Gibbs free energy change",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Convert the temperature to kelvin: $T = 100 + 273 = 373\\ \\text{K}$, and use $R = 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1}$ from section 2 of the data booklet:\n\n$$\\Delta G^\\ominus = -RT\\ln K = -8.31 \\times 373 \\times \\ln(0.0665) = +8402\\ \\text{J mol}^{-1} = 8.40\\ \\text{kJ mol}^{-1}$$",
+    "gdcTip": "Remember to convert $\\Delta G^\\ominus$ from $\\text{J mol}^{-1}$ to $\\text{kJ mol}^{-1}$ by dividing by $1000$, and keep 3 significant figures to match $K_c = 0.0665$."
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Calculate Kc for the reverse equilibrium",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Reversing the equilibrium equation takes the reciprocal of the equilibrium constant:\n\n$$K_c' = \\frac{1}{K_c} = \\frac{1}{0.0665} = 15.0$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iv)",
+    "title": "Calculate standard enthalpy change from enthalpies of formation",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Use $\\Delta H^\\ominus = \\sum \\Delta H^\\ominus_f(\\text{products}) - \\sum \\Delta H^\\ominus_f(\\text{reactants})$:\n\n$$\\Delta H^\\ominus = 2(33.18) - 9.16 = +57.20\\ \\text{kJ mol}^{-1}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(v)",
+    "title": "Calculate standard entropy change",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Use $\\Delta S^\\ominus = \\sum S^\\ominus(\\text{products}) - \\sum S^\\ominus(\\text{reactants})$:\n\n$$\\Delta S^\\ominus = 2(240.06) - 304.29 = +175.83\\ \\text{J K}^{-1}\\text{ mol}^{-1}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Deduce the Lewis structure of N2O4",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Total valence electrons $= 2(5) + 4(6) = 34$. Join the two nitrogen atoms with a single $\\text{N}-\\text{N}$ bond. Each $\\text{N}$ atom is bonded to two $\\text{O}$ atoms: one $\\text{N}=\\text{O}$ double bond (with two lone pairs on that $\\text{O}$) and one $\\text{N}-\\text{O}$ single bond (with three lone pairs on that $\\text{O}$), giving both $\\text{N}$ atoms an octet and no lone pairs on $\\text{N}$:\n\n$$\\begin{array}{c}\\ddot{\\text{O}}:\\\\ \\parallel \\\\ :\\!\\ddot{\\text{O}}-\\text{N}-\\text{N}-\\ddot{\\text{O}}\\!:\\\\ \\phantom{:\\ddot{\\text{O}}-} \\phantom{\\text{N}} \\phantom{-} \\parallel \\\\ \\phantom{:\\ddot{\\text{O}}-} \\phantom{\\text{N}} \\phantom{-} :\\!\\ddot{\\text{O}}:\\end{array}$$\n\n(Any combination of dots, crosses, or lines representing electron pairs is accepted, provided all bonding pairs and lone pairs are shown.)",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Interpret equal NO bond lengths",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "All four $\\text{NO}$ bonds have the same intermediate length ($1.19 \\times 10^{-10}\\ \\text{m}$), which indicates that $\\text{N}_2\\text{O}_4$ has resonance structures (delocalized electrons across the $\\text{NO}$ bonds, giving a bond order of $1.5$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Predict the ONN bond angle",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Each nitrogen atom has three electron domains and no lone pairs (trigonal planar electron domain geometry). Because the $\\text{N}-\\text{N}$ single bond repels less than the $\\text{NO}$ bonds of bond order $1.5$, the $\\text{ONN}$ bond angle is in the range $110\\text{--}120{}^\\circ$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Write the equation for NO2 reacting with water",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Nitrogen (IV) oxide disproportionates in water to form nitrous acid and nitric acid:\n\n$$2\\text{NO}_2\\text{(g)} + \\text{H}_2\\text{O(l)} \\rightarrow \\text{HNO}_2\\text{(aq)} + \\text{HNO}_3\\text{(aq)}$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)(i)** Reaction hardly proceeds / reverse reaction is favoured ($\\text{reactants} > \\text{products}$ at equilibrium)\n\n**(a)(ii)** $\\Delta G^\\ominus = 8.40\\ \\text{kJ mol}^{-1}$\n\n**(a)(iii)** $K_c = 15.0$\n\n**(a)(iv)** $\\Delta H^\\ominus = +57.20\\ \\text{kJ mol}^{-1}$\n\n**(a)(v)** $\\Delta S^\\ominus = +175.83\\ \\text{J K}^{-1}\\text{ mol}^{-1}$\n\n**(b)** Symmetric $\\text{O}_2\\text{N}-\\text{NO}_2$ Lewis structure with one $\\text{N}-\\text{N}$ single bond; each $\\text{N}$ has one $\\text{N}=\\text{O}$ double bond ($2$ lone pairs on $\\text{O}$) and one $\\text{N}-\\text{O}$ single bond ($3$ lone pairs on $\\text{O}$)\n\n**(c)(i)** $\\text{N}_2\\text{O}_4$ has resonance structures (bond order $= 1.5$ / delocalized electrons in $\\text{NO}$ bonds)\n\n**(c)(ii)** $110\\text{--}120{}^\\circ$\n\n**(d)** $2\\text{NO}_2\\text{(g)} + \\text{H}_2\\text{O(l)} \\rightarrow \\text{HNO}_2\\text{(aq)} + \\text{HNO}_3\\text{(aq)}$",
+  "msNotes": "• **(a)(i)** Accept: equilibrium lies to the left.\n• **(b)** Accept any combination of dots, crosses, or lines to represent electron pairs.\n• **(c)(i)** Accept: bond order $= 1.5$, or delocalized electrons (in $\\text{NO}$ bonds).\n• **(c)(ii)** Accept any value in the range $110\\text{--}120{}^\\circ$ (the actual bond angle is $112.3{}^\\circ$).\n• **(d)** Accept $\\text{N}_2\\text{O}_4\\text{(g)} + \\text{H}_2\\text{O(l)} \\rightarrow \\text{HNO}_2\\text{(aq)} + \\text{HNO}_3\\text{(aq)}$.",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 2,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2023.pdf",
+  "pdfPage": 7,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2023 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2023 May P2 TZ2 (HL) · Q2",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 17,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 9,
+  "questionType": "short"
+ },
+ {
+  "id": "chem-hl-2023-May-P2-TZ2-Q3",
+  "subtopic": "19.1",
+  "secondarySubtopics": [
+   "9.1",
+   "4.3"
+  ],
+  "archetype": "Electrolysis of Aqueous Solutions & Electroplating (Faraday's Laws)",
+  "difficulty": "Medium",
+  "diagramImages": [
+   "assets/pages/chemistry/chem-hl-2023-May-P2-TZ2_Q3_p10_fig1.png"
+  ],
+  "statementLatex": "Electrolysis and Winkler titrations are both applications of redox reactions.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 2,
+    "promptLatex": "An electrolytic cell was set up using inert electrodes and a dilute aqueous solution of magnesium chloride, $\\text{MgCl}_2\\text{(aq)}$, as shown in the diagram.\n\nAnnotate the diagram to show the movement of particles that conduct electricity in this cell."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "Deduce the half-equation for the reaction at each electrode. Use section 24 of the data booklet.\n\nPositive electrode:\n\nNegative electrode:"
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 2,
+    "promptLatex": "Graphite rods are sometimes used as inert electrodes. Describe the structure of graphite and explain why graphite conducts electricity."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 3,
+    "promptLatex": "Winkler titrations can be used to determine the biochemical oxygen demand, BOD, of a water sample. One set of equations for the reactions occurring is:\n\n$$2\\text{Mn}^{2+}\\text{(aq)} + \\text{O}_2\\text{(aq)} + 4\\text{OH}^- \\rightarrow 2\\text{MnO(OH)}_2\\text{(s)}$$\n$$\\text{MnO(OH)}_2\\text{(s)} + 2\\text{I}^-\\text{(aq)} + 4\\text{H}^+ \\rightarrow \\text{Mn}^{2+}\\text{(aq)} + \\text{I}_2\\text{(aq)} + 3\\text{H}_2\\text{O}$$\n$$\\text{I}^-\\text{(aq)} + \\text{I}_2\\text{(aq)} \\rightarrow \\text{I}_3^-\\text{(aq)}$$\n$$2\\text{S}_2\\text{O}_3^{2-}\\text{(aq)} + \\text{I}_3^-\\text{(aq)} \\rightarrow \\text{S}_4\\text{O}_6^{2-}\\text{(aq)} + 3\\text{I}^-\\text{(aq)}$$\n\n$150\\ \\text{cm}^3$ of a water sample was tested using a Winkler titration. $36.0\\ \\text{cm}^3$ of $0.00500\\ \\text{mol dm}^{-3}$ sodium thiosulfate solution, $\\text{Na}_2\\text{S}_2\\text{O}_3\\text{(aq)}$, was required to reach the end point.\n\nDetermine the concentration, in $\\text{mol dm}^{-3}$, of oxygen dissolved in the water sample."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 2,
+    "promptLatex": "Outline how the BOD of the water sample could be determined."
+   },
+   {
+    "label": "(b)(iii)",
+    "marks": 1,
+    "promptLatex": "Suggest what a low BOD value indicates about a water sample."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Electron and ion movement in the electrolytic cell",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Annotate the diagram to show both external circuit conduction and electrolytic conduction:\n- **External circuit (wires):** Show electron ($\\text{e}^-$) flow from the positive electrode (anode, left) to the positive terminal of the battery, **OR** from the negative terminal of the battery to the negative electrode (cathode, right) **[MP1]**.\n- **Electrolyte:** Show cations ($\\text{Mg}^{2+}$ and $\\text{H}^+$) moving towards the negative ($-$) electrode **AND** anions ($\\text{Cl}^-$ and $\\text{OH}^-$) moving towards the positive ($+$) electrode **[MP2]**.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Electrode half-equations",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Using standard electrode potentials from Section 24 of the data booklet for a dilute aqueous $\\text{MgCl}_2\\text{(aq)}$ solution:\n- **Positive electrode (anode, oxidation):**\n$$\\text{H}_2\\text{O(l)} \\rightarrow \\frac{1}{2}\\text{O}_2\\text{(g)} + 2\\text{H}^+\\text{(aq)} + 2\\text{e}^-$$\n**OR**\n$$2\\text{OH}^-\\text{(aq)} \\rightarrow \\frac{1}{2}\\text{O}_2\\text{(g)} + \\text{H}_2\\text{O(l)} + 2\\text{e}^-$$ **[MP1]**\n- **Negative electrode (cathode, reduction):**\n$$2\\text{H}_2\\text{O(l)} + 2\\text{e}^- \\rightarrow \\text{H}_2\\text{(g)} + 2\\text{OH}^-\\text{(aq)}$$\n**OR**\n$$2\\text{H}^+\\text{(aq)} + 2\\text{e}^- \\rightarrow \\text{H}_2\\text{(g)}$$ **[MP2]**",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Structure and electrical conductivity of graphite",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "- **Structure:** Graphite consists of layers of carbon atoms in a giant covalent structure (or a two-dimensional hexagonal network) **[MP1]**.\n- **Conductivity:** Each carbon atom is bonded to three others, leaving delocalized electrons that can flow along the layers **[MP2]**.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Calculate dissolved oxygen concentration",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "contentLatex": "1. Calculate the amount of thiosulfate ions used:\n$$n(\\text{S}_2\\text{O}_3^{2-}) = 0.00500\\ \\text{mol dm}^{-3} \\times 0.0360\\ \\text{dm}^3 = 1.80 \\times 10^{-4}\\ \\text{mol}\\ (0.000180\\ \\text{mol})$$ **[MP1]**\n2. Relate moles of $\\text{O}_2$ to moles of $\\text{S}_2\\text{O}_3^{2-}$ using the stoichiometric ratio ($1\\ \\text{O}_2 : 2\\ \\text{MnO(OH)}_2 : 2\\ \\text{I}_2 : 2\\ \\text{I}_3^- : 4\\ \\text{S}_2\\text{O}_3^{2-}$):\n$$n(\\text{O}_2) = \\frac{n(\\text{S}_2\\text{O}_3^{2-})}{4} = \\frac{1.80 \\times 10^{-4}\\ \\text{mol}}{4} = 4.50 \\times 10^{-5}\\ \\text{mol}\\ (0.0000450\\ \\text{mol})$$ **[MP2]**\n3. Calculate the concentration of dissolved oxygen in the $150\\ \\text{cm}^3$ ($0.150\\ \\text{dm}^3$) water sample:\n$$[\\text{O}_2] = \\frac{4.50 \\times 10^{-5}\\ \\text{mol}}{0.150\\ \\text{dm}^3} = 3.00 \\times 10^{-4}\\ \\text{mol dm}^{-3}\\ (0.000300\\ \\text{mol dm}^{-3})$$ **[MP3]**",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Procedure to determine BOD",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "- Titrate (or measure) the dissolved oxygen in another identical water sample stored under controlled conditions (in the dark at $20\\ {}^\\circ\\text{C}$) five days later **[MP1]**.\n- Calculate the difference between the two dissolved oxygen values (initial minus final), which gives the BOD **[MP2]**.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iii)",
+    "title": "Interpretation of a low BOD value",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "A low BOD value indicates low levels of (organic or oxygen-consuming) water pollution **[MP1]**.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)(i)** Electrons flow in the wire from the $+$ electrode to the battery (or from the battery to the $-$ electrode); $\\text{Mg}^{2+}/\\text{H}^+$ ions move to the $-$ electrode and $\\text{Cl}^-/\\text{OH}^-$ ions move to the $+$ electrode.  \n**(a)(ii)** Positive electrode: $\\text{H}_2\\text{O(l)} \\rightarrow \\frac{1}{2}\\text{O}_2\\text{(g)} + 2\\text{H}^+\\text{(aq)} + 2\\text{e}^-$ (or $2\\text{OH}^-\\text{(aq)} \\rightarrow \\frac{1}{2}\\text{O}_2\\text{(g)} + \\text{H}_2\\text{O(l)} + 2\\text{e}^-$); Negative electrode: $2\\text{H}_2\\text{O(l)} + 2\\text{e}^- \\rightarrow \\text{H}_2\\text{(g)} + 2\\text{OH}^-\\text{(aq)}$ (or $2\\text{H}^+\\text{(aq)} + 2\\text{e}^- \\rightarrow \\text{H}_2\\text{(g)}$).  \n**(a)(iii)** Layers of carbon atoms in a giant covalent structure with delocalized electrons flowing along the layers.  \n**(b)(i)** $[\\text{O}_2] = 3.00 \\times 10^{-4}\\ \\text{mol dm}^{-3}$.  \n**(b)(ii)** Measure/titrate dissolved oxygen in a second sample stored under controlled conditions five days later and find the difference between the two values.  \n**(b)(iii)** Low levels of organic/oxygen-consuming water pollution.",
+  "msNotes": "(a)(i) Do not award M1 if electrons are shown moving in the electrolyte.\n(a)(ii) Accept 2Cl^-(aq) -> Cl2(g) + 2e^- for M1. Award [1 max] for correct equations at the wrong electrodes.\n(a)(iii) Accept a suitable labelled diagram or 'two-dimensional network' for M1. Accept 'electrons are mobile/flow' for M2.\n(b)(i) Award [3] for the correct final answer (0.000300 or 3.00 x 10^-4 mol dm^-3).",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 3,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2023.pdf",
+  "pdfPage": 10,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2023 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2023 May P2 TZ2 (HL) · Q3",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 19,
+  "hasDiagram": true,
+  "options": [],
+  "marks": 12,
+  "questionType": "extended"
+ },
+ {
+  "id": "chem-hl-2023-May-P2-TZ2-Q4",
+  "subtopic": "2.1",
+  "secondarySubtopics": [
+   "2.2",
+   "3.1",
+   "4.5",
+   "5.1"
+  ],
+  "archetype": "Relative Atomic Mass & Mass Spectrometry",
+  "difficulty": "Easy",
+  "diagramImages": [],
+  "statementLatex": "The periodic table provides information about electron configuration, and physical and chemical properties of elements.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Bismuth has atomic number 83. Deduce **two** pieces of information about the electron configuration of bismuth from its position on the periodic table."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Outline why aluminium is malleable."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "An $11.98\\ \\text{g}$ block of pure aluminium was heated. Calculate the heat energy absorbed, in $\\text{J}$, to increase its temperature from $18.0\\ {}^\\circ\\text{C}$ to $40.0\\ {}^\\circ\\text{C}$. The specific heat capacity of aluminium is $0.902\\ \\text{J g}^{-1}\\ \\text{K}^{-1}$."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 1,
+    "promptLatex": "Argon has three naturally occurring isotopes, $^{36}\\text{Ar}$, $^{38}\\text{Ar}$ and $^{40}\\text{Ar}$.\n\nIdentify the technique used to determine the relative proportions of the isotopes of argon."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 2,
+    "promptLatex": "The isotopic composition of a sample of argon is $0.34\\ \\%$ of $^{36}\\text{Ar}$, $0.06\\ \\%$ of $^{38}\\text{Ar}$ and $99.6\\ \\%$ of $^{40}\\text{Ar}$.\n\nCalculate the relative atomic mass of this sample, giving your answer to two decimal places."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Deduce electron configuration features from periodic table position",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Any **two** of the following (1 mark each, up to 2 marks):\n- (Group 15 so $\\text{Bi}$ has) $5$ valence electrons.\n- (Period 6 so $\\text{Bi}$ has) $6$ (occupied) electron shells / energy levels.\n- (In the p-block so) $\\text{p}$ orbitals are the highest occupied orbitals.\n- Has occupied $\\text{d}$ and/or $\\text{f}$ orbitals.\n- Has unpaired electrons.\n- Has incomplete shell(s) / subshell(s).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Explain malleability in terms of metallic bonding",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "(Layers of) cations can slide over each other without disrupting the bonding.\n\n*Acceptable alternatives:*\n- Attraction between metal ions and delocalized electrons (metallic bonding) is not disrupted by changing the position of the metal ions.\n- Metallic bonds are non-directional.\n- Changing the shape does not disrupt the bonding.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Calculate heat energy absorbed",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Determine the temperature change:\n$$\\Delta T = 40.0\\ {}^\\circ\\text{C} - 18.0\\ {}^\\circ\\text{C} = 22.0\\ \\text{K}$$\n\nApply $q = mc\\Delta T$:\n$$q = 11.98\\ \\text{g} \\times 0.902\\ \\text{J g}^{-1}\\ \\text{K}^{-1} \\times 22.0\\ \\text{K} = 238\\ \\text{J}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Identify the analytical technique",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Mass spectrometry (also accept mass spectroscopy, mass spectrum, or MS).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Calculate relative atomic mass",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "**MP1:** Write the weighted average expression using the isotopic abundances:\n$$A_r = (0.0034 \\times 36) + (0.0006 \\times 38) + (0.996 \\times 40)$$\n\n**MP2:** Evaluate and round to two decimal places:\n$$A_r = 0.1224 + 0.0228 + 39.84 = 39.9852 \\approx 39.99$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)** Any two valid deductions from position (e.g. $5$ valence electrons; $6$ occupied shells/energy levels)  \n**(b)** Layers of cations slide over each other without disrupting metallic bonding  \n**(c)** $238\\ \\text{J}$  \n**(d)(i)** Mass spectrometry  \n**(d)(ii)** $39.99$",
+  "msNotes": "- **(a):** Award [1] for the full or condensed electron configuration ($[\\text{Xe}]\\ 4\\text{f}^{14}\\ 5\\text{d}^{10}\\ 6\\text{s}^2\\ 6\\text{p}^3$). Accept other valid statements about the electron configuration.\n- **(d)(ii):** Do not accept $39.96$, which is the Data Booklet value. M2 can only be awarded for an answer given to 2 decimal places. Award [2] for the correct final answer ($39.99$).",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 4,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2023.pdf",
+  "pdfPage": 12,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2023 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2023 May P2 TZ2 (HL) · Q4",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 2,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 7,
+  "questionType": "short"
+ },
+ {
+  "id": "chem-hl-2023-May-P2-TZ2-Q5",
+  "subtopic": "18.2",
+  "secondarySubtopics": [
+   "18.3",
+   "8.3",
+   "1.3"
+  ],
+  "archetype": "Weak Acid/Base Calculations (Ka, Kb, pKa, pKb & Kw)",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "Methanoic acid is a monoprotic weak acid.\n\n(a) The concentration of methanoic acid was found by titration with a $0.200\\ \\text{mol dm}^{-3}$ standard solution of sodium hydroxide, $\\text{NaOH(aq)}$, using an indicator to determine the end point.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 2,
+    "promptLatex": "Calculate the pH of the sodium hydroxide solution."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Write an equation for the reaction of methanoic acid with sodium hydroxide."
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 1,
+    "promptLatex": "$22.5\\ \\text{cm}^3$ of $\\text{NaOH(aq)}$ neutralized $25.0\\ \\text{cm}^3$ of methanoic acid. Determine the concentration of the methanoic acid."
+   },
+   {
+    "label": "(a)(iv)",
+    "marks": 2,
+    "promptLatex": "Calculate the pH of the original solution of methanoic acid. Use your answer to (a)(iii) and section 21 of the data booklet. If you did not get an answer to (a)(iii) use $0.300\\ \\text{mol dm}^{-3}$, but this is not the correct answer."
+   },
+   {
+    "label": "(a)(v)",
+    "marks": 2,
+    "promptLatex": "Identify, giving a reason, a suitable indicator for this titration. Use section 22 of the data booklet."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Write an ionic equation to show why a solution of sodium methanoate does not have a pH of 7."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Calculate pH of NaOH(aq)",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "Since $\\text{NaOH}$ is a strong base, $[\\text{OH}^-] = 0.200\\ \\text{mol dm}^{-3}$.\n\n**Alternative 1 (via pOH):**\n- Calculate $\\text{pOH}$: $\\text{pOH} = -\\log_{10}(0.200) = 0.699$ **[M1]**\n- Calculate $\\text{pH}$: $\\text{pH} = 14.000 - 0.699 = 13.301$ **[M2]**\n\n**Alternative 2 (via $K_w$):**\n- Calculate $[\\text{H}^+]$: $[\\text{H}^+] = \\frac{1.00 \\times 10^{-14}}{0.200} = 5.00 \\times 10^{-14}\\ \\text{mol dm}^{-3}$ **[M1]**\n- Calculate $\\text{pH}$: $\\text{pH} = -\\log_{10}(5.00 \\times 10^{-14}) = 13.301$ **[M2]**",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Neutralization equation",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$$\\text{HCOOH(aq)} + \\text{NaOH(aq)} \\rightarrow \\text{HCOONa(aq)} + \\text{H}_2\\text{O(l)}$$ **[M1]**",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Determine methanoic acid concentration",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "At the equivalence point of the $1:1$ reaction, $n(\\text{acid}) = n(\\text{OH}^-)$:\n\n$$[\\text{acid}] = \\frac{0.200\\ \\text{mol dm}^{-3} \\times 22.5 \\times 10^{-3}\\ \\text{dm}^3}{25.0 \\times 10^{-3}\\ \\text{dm}^3} = 0.180\\ \\text{mol dm}^{-3}$$ **[M1]**",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iv)",
+    "title": "Calculate pH of methanoic acid solution",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "From Section 21 of the data booklet, $\\text{p}K_a(\\text{HCOOH}) = 3.75$.\n\n**Alternative 1 (via $K_a$ and $[\\text{H}^+]$):**\n- $K_a = 10^{-3.75} = 1.78 \\times 10^{-4}$\n- $[\\text{H}^+] = \\sqrt{K_a \\times [\\text{HCOOH}]} = \\sqrt{1.78 \\times 10^{-4} \\times 0.180} = 5.66 \\times 10^{-3}\\ \\text{mol dm}^{-3}$ **[M1]**\n- $\\text{pH} = -\\log_{10}(5.66 \\times 10^{-3}) = 2.247$ **[M2]**\n\n**Alternative 2 (formula method):**\n- $\\text{pH} = 0.5(\\text{p}K_a - \\log_{10}[\\text{HCOOH}])$ **[M1]**\n- $\\text{pH} = 0.5(3.75 - \\log_{10}(0.180)) = 2.247$ **[M2]**",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(v)",
+    "title": "Select and justify indicator",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "- **Indicator:** phenolphthalein **or** phenol red **[M1]**\n- **Reason:** colour change is in the pH range of the equivalence point (since the equivalence point $\\text{pH} > 7$) **[M2]**",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Hydrolysis of methanoate ion",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$$\\text{HCOO}^-\\text{(aq)} + \\text{H}_2\\text{O(l)} \\rightarrow \\text{HCOOH(aq)} + \\text{OH}^-\\text{(aq)}$$ **[M1]**",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)(i)** $\\text{pH} = 13.301$\n\n**(a)(ii)** $\\text{HCOOH(aq)} + \\text{NaOH(aq)} \\rightarrow \\text{HCOONa(aq)} + \\text{H}_2\\text{O(l)}$\n\n**(a)(iii)** $0.180\\ \\text{mol dm}^{-3}$\n\n**(a)(iv)** $\\text{pH} = 2.247$\n\n**(a)(v)** Phenolphthalein (or phenol red); its colour change occurs in the pH range of the equivalence point ($\\text{pH} > 7$).\n\n**(b)** $\\text{HCOO}^-\\text{(aq)} + \\text{H}_2\\text{O(l)} \\rightarrow \\text{HCOOH(aq)} + \\text{OH}^-\\text{(aq)}$",
+  "msNotes": "(a)(i) Award [2] for the correct final answer (13.301). (a)(ii) Accept ionic equation or net ionic equation. (a)(iv) Award [2] for the correct final answer (2.247). (a)(v) Accept 'pH (at equivalence) > 7' for M2. (b) Accept $\\text{HCOO}^-\\text{(aq)} + \\text{Na}^+\\text{(aq)} + \\text{H}_2\\text{O(l)} \\rightarrow \\text{HCOOH(aq)} + \\text{Na}^+\\text{(aq)} + \\text{OH}^-\\text{(aq)}$.",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 5,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2023.pdf",
+  "pdfPage": 15,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2023 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2023 May P2 TZ2 (HL) · Q5",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 18,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 9,
+  "questionType": "short"
+ },
+ {
+  "id": "chem-hl-2023-May-P2-TZ2-Q6",
+  "subtopic": "6.1",
+  "secondarySubtopics": [
+   "5.3",
+   "10.1",
+   "10.2",
+   "11.3",
+   "21.1"
+  ],
+  "archetype": "Collision Theory, Rate Graphs & Measuring Rates",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "Bromine, $\\text{Br}_2\\text{(l)}$, and methanoic acid, $\\text{HCOOH(aq)}$, react in the presence of sulfuric acid.\n\n$$\\text{Br}_2\\text{(l)} + \\text{HCOOH(aq)} \\rightarrow 2\\text{HBr(aq)} + \\text{CO}_2\\text{(g)}$$",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Suggest an experimental method that could be used to determine the rate of reaction."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "The sulfuric acid is a catalyst in this reaction. Explain how a catalyst increases the reaction rate."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 2,
+    "promptLatex": "Methanoic acid can react with ethanol to produce an ester.\n\nDraw the full structural formula of the organic product and state its name."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 2,
+    "promptLatex": "Predict the number of signals, and their splitting patterns, in the $^1\\text{H}$ NMR spectrum of this organic product."
+   },
+   {
+    "label": "(c)(iii)",
+    "marks": 2,
+    "promptLatex": "State **one** reason why tetramethylsilane, TMS, is often chosen as an internal reference standard for the calibration of $^1\\text{H}$ NMR spectroscopy."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 1,
+    "promptLatex": "Write the equation for the complete combustion of ethanol."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 3,
+    "promptLatex": "Determine the enthalpy change for the combustion of ethanol, in $\\text{kJ mol}^{-1}$, using section 11 of the data booklet."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Measure a changing physical quantity over time",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "Measure the change in any one of the following quantities (M1):\n- **mass** (perform the experiment on a balance as $\\text{CO}_2\\text{(g)}$ escapes),\n- **pressure** (use a pressure probe in a closed vessel),\n- **volume of gas / $\\text{CO}_2$ produced** (collect the gas using a gas syringe),\n- **(intensity of) colour** (use a colorimeter as orange-brown $\\text{Br}_2$ is consumed),\n- **(electrical) conductivity** (use a conductivity meter as strong acid $\\text{HBr(aq)}$ forms),\n- **pH** (use a pH meter as $\\text{H}^+$ concentration increases),\n\n**with time** (M2).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Effect of a catalyst on activation energy and collisions",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "A catalyst provides an **alternative reaction pathway** with a **lower activation energy**, $E_{\\text{a}}$ (M1).\n\nConsequently, a **larger fraction (or number) of molecules** have kinetic energy $E \\ge E_{\\text{a}}$ (enough energy for a successful collision) (M2).",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Full structural formula and name of the ester",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "Methanoic acid ($\\text{HCOOH}$) reacts with ethanol ($\\text{CH}_3\\text{CH}_2\\text{OH}$) to form the ester **ethyl methanoate** ($\\text{HCOOCH}_2\\text{CH}_3$).\n\n**Structural formula** (showing all bonds, M1):\n\"`text\n        H   H\n        |   |\nH - C - O - C - C - H\n    ||      |   |\n    O       H   H\n\"`\n\n**Name:** ethyl methanoate (M2).",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Number of $^1\\text{H}$ NMR signals and splitting patterns",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "In $\\text{HCOOCH}_2\\text{CH}_3$, there are three chemically distinct proton environments: the methanoate proton ($\\text{H-C(=O)O-}$), the $-\\text{CH}_2-$ protons, and the $-\\text{CH}_3$ protons.\n\n- **Number of signals:** $3$ (M1)\n- **Splitting patterns:** **singlet** ($1$, for $\\text{H-C=O}$), **quartet** ($4$, for $-\\text{CH}_2-$ adjacent to $-\\text{CH}_3$), and **triplet** ($3$, for $-\\text{CH}_3$ adjacent to $-\\text{CH}_2-$) (M2)",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(iii)",
+    "title": "Reasons for choosing TMS as an internal standard",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "Any **two** of the following reasons (2 max):\n- Its chemical shift / signal lies **outside the range** of common $^1\\text{H}$ NMR chemical shifts / signals (so it does not overlap with sample peaks).\n- It produces a **strong signal** because all $12$ hydrogen atoms are in the **same chemical environment**.\n- Its signal is a **singlet** (no splitting of the signal).\n- It is **volatile** (easily separated / easily removed from the sample).\n- It is chemically **inert / stable**.\n- It is **soluble** in most organic solvents.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Balanced equation for complete combustion of ethanol",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$$\\text{CH}_3\\text{CH}_2\\text{OH(l)} + 3\\text{O}_2\\text{(g)} \\rightarrow 2\\text{CO}_2\\text{(g)} + 3\\text{H}_2\\text{O(g)}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Calculate enthalpy of combustion using bond enthalpies",
+    "marks": [
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "contentLatex": "**Bonds broken (reactants):**\n$1\\text{ C-C} + 5\\text{ C-H} + 1\\text{ C-O} + 1\\text{ O-H} + 3\\text{ O=O}$\n$$\\sum E_{\\text{broken}} = 346 + 5(414) + 358 + 463 + 3(498) = 4731\\text{ kJ}$$ (M1)\n\n**Bonds formed (products):**\n$4\\text{ C=O} + 6\\text{ O-H}$\n$$\\sum E_{\\text{formed}} = 4(804) + 6(463) = 5994\\text{ kJ}$$ (M2)\n\n**Enthalpy change of combustion:**\n$$\\Delta H = \\sum E_{\\text{broken}} - \\sum E_{\\text{formed}} = 4731 - 5994 = -1263\\text{ kJ mol}^{-1}$$ (M3)",
+    "gdcTip": "Sum each side carefully: $346 + 2070 + 358 + 463 + 1494 = 4731$, and $3216 + 2778 = 5994$; subtract in order (broken minus formed) to preserve the negative sign."
+   }
+  ],
+  "finalAnswerLatex": "(a) Measure change in mass, pressure, gas ($\\text{CO}_2$) volume, colour intensity, conductivity, or pH **with time**; (b) Alternative pathway with lower $E_{\\text{a}}$, so a larger fraction/number of molecules have $E \\ge E_{\\text{a}}$; (c)(i) **ethyl methanoate** ($\\text{HCOOCH}_2\\text{CH}_3$, full structural formula drawn); (c)(ii) $3$ signals: **singlet, quartet, triplet**; (c)(iii) Any two of: signal outside common chemical shift range / strong signal ($12$ equivalent H atoms) / singlet / volatile / inert / soluble in organic solvents; (d)(i) $\\text{CH}_3\\text{CH}_2\\text{OH(l)} + 3\\text{O}_2\\text{(g)} \\rightarrow 2\\text{CO}_2\\text{(g)} + 3\\text{H}_2\\text{O(g)}$; (d)(ii) $-1263\\text{ kJ mol}^{-1}$.",
+  "msNotes": "6(a): Accept perform experiment on balance / use pressure probe / collect gas or gas syringe / use colorimeter / use conductivity meter / use pH meter for M1. Do not accept \"measure rate of change\" for M2.\n6(c)(iii): Question asks for \"one reason\" for [2], while markscheme awards [2 max] for any two listed reasons. Do not accept \"chemical shift = 0\".\n6(d)(i): Accept C2H6O for ethanol.\n6(d)(ii): Award [3] for correct final answer (-1263 kJ mol^-1).",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 6,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2023.pdf",
+  "pdfPage": 17,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2023 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2023 May P2 TZ2 (HL) · Q6",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 6,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 14,
+  "questionType": "extended"
+ },
+ {
+  "id": "chem-hl-2023-May-P2-TZ2-Q7",
+  "subtopic": "20.1",
+  "secondarySubtopics": [
+   "10.2",
+   "14.2",
+   "20.3"
+  ],
+  "archetype": "Nucleophilic Substitution (SN1/SN2) & Electrophilic Addition/Substitution",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "Hydrogen bromide, $\\text{HBr}$, reacts with but-1-ene.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Identify the type of reaction."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 4,
+    "promptLatex": "Two products are possible.\n\nExplain the mechanism for the formation of the major product, using curly arrows to indicate the movement of electron pairs."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 2,
+    "promptLatex": "Explain why the mechanism results in one product being formed in greater quantities than the other."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Draw the structure of a section of a polymer formed from **three** monomers of but-1-ene."
+   },
+   {
+    "label": "(d)",
+    "marks": 1,
+    "promptLatex": "Deduce the hybridization of the first **two** carbon atoms in but-1-ene."
+   },
+   {
+    "label": "(e)",
+    "marks": 3,
+    "promptLatex": "Describe the bonding between the first two carbon atoms in but-1-ene in terms of orbitals on these atoms."
+   },
+   {
+    "label": "(f)",
+    "marks": 2,
+    "promptLatex": "One isomer of $\\text{C}_4\\text{H}_9\\text{Br}$ can exist as stereoisomers. Draw the three-dimensional structures of the **two** stereoisomers using wedge-dash notation, clearly showing the relationship between them."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Identify the reaction type",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "**Electrophilic addition** (or $A_\\text{E}$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Electrophilic addition mechanism for the major product (2-bromobutane)",
+    "marks": [
+     "M1",
+     "M2",
+     "M3",
+     "M4"
+    ],
+    "contentLatex": "**Step 1 (Electrophilic attack by $\\text{HBr}$):**\n- Draw but-1-ene, $\\text{H}_2\\text{C}=\\text{CH}(\\text{CH}_2\\text{CH}_3)$, and $\\text{H}-\\text{Br}$.\n- **M1:** Draw a curly arrow starting from the $\\text{C}=\\text{C}$ double bond and pointing to the $\\text{H}$ atom of $\\text{H}-\\text{Br}$, **AND** a second curly arrow starting from the $\\text{H}-\\text{Br}$ covalent bond and pointing to the $\\text{Br}$ atom (showing heterolytic fission with $\\text{Br}$ leaving).\n\n**Step 2 (Carbocation intermediate and nucleophilic attack):**\n- **M2:** Draw the correct secondary carbocation intermediate: $\\text{CH}_3-\\text{C}^+(\\text{H})-\\text{CH}_2\\text{CH}_3$, alongside the bromide ion $:\\text{Br}^-$.\n- **M3:** Draw a curly arrow starting from the lone pair (or negative charge) on $:\\text{Br}^-$ and pointing to the positively charged carbon atom ($\text{C}^+$).\n- **M4:** Draw the correct final product: $\\text{CH}_3\\text{CHBr}(\\text{CH}_2\\text{CH}_3)$ (2-bromobutane, showing all four bonds on the central carbons: $\\text{H}_3\\text{C}-\\text{CH}(\\text{Br})-\\text{CH}_2\\text{CH}_3$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Explain why 2-bromobutane is the major product",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "- **M1:** The secondary carbocation (with the ethyl group on the $\\text{C}^+$) is stabilized / more stable (than the primary carbocation).\n- **M2:** This is due to the greater electron-releasing (positive inductive) effect of the (two) alkyl groups attached to the secondary carbocation compared to only one alkyl group on the primary carbocation.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Draw a three-monomer section of poly(but-1-ene)",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Draw a six-carbon backbone with open continuation bonds at both ends, where every repeating two-carbon unit carries one ethyl group ($-\\text{C}_2\\text{H}_5$ or $-\\text{CH}_2\\text{CH}_3$) and three hydrogens:\n\n$$-\\text{CH}_2-\\text{CH}(\\text{C}_2\\text{H}_5)-\\text{CH}_2-\\text{CH}(\\text{C}_2\\text{H}_5)-\\text{CH}_2-\\text{CH}(\\text{C}_2\\text{H}_5)-$$\n\n(Ensure the continuation bonds on the leftmost and rightmost backbone carbons are clearly drawn.)",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Deduce the hybridization of C1 and C2",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Both carbon atoms are **$sp^2$** hybridized.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Describe the $\\text{C}=\\text{C}$ bonding in terms of atomic and hybrid orbitals",
+    "marks": [
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "contentLatex": "Any three of the following four points (each worth 1 mark):\n- Mixing of one $s$ **and** two $p$ orbitals on each carbon forms (three) $sp^2$ hybrid orbitals.\n- The $\\sigma$ bond is formed by overlap (of $sp^2$ orbitals) along the axial / internuclear axis (or head-on / end-to-end overlap of $sp^2$ orbitals).\n- One $p$ electron (in an unhybridized $p$ orbital) from each $\\text{C}$ atom does not hybridize.\n- The $\\pi$ bond is formed by overlap (of unhybridized $p$ orbitals) above and below the internuclear axis (or sideways overlap of parallel $p$ orbitals).",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Draw the two enantiomers of 2-bromobutane in 3D wedge-dash notation",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "- **M1:** Draw the chiral isomer, 2-bromobutane, with a central chiral carbon bonded to four different groups: $-\\text{H}$, $-\\text{CH}_3$, $-\\text{C}_2\\text{H}_5$, and $-\\text{Br}$, arranged tetrahedrally using solid wedges (pointing out of the page), dashed wedges (pointing into the page), and solid lines (in the plane).\n  - For example (left enantiomer): central $\\text{C}$ with $-\\text{C}_2\\text{H}_5$ straight up in the plane, $-\\text{CH}_3$ down-left in the plane, $-\\text{Br}$ down-right on a solid wedge, and $-\\text{H}$ down-right on a dashed wedge.\n- **M2:** Draw the second structure clearly as the non-superimposable **mirror image** of the first (e.g., separated by a dashed mirror plane line): central $\\text{C}$ with $-\\text{C}_2\\text{H}_5$ straight up in the plane, $-\\text{CH}_3$ down-right in the plane, $-\\text{Br}$ down-left on a solid wedge, and $-\\text{H}$ down-left on a dashed wedge.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)** Electrophilic addition ($A_\\text{E}$). **(b)(i)** Curly arrow from $\\text{C}=\\text{C}$ to $\\text{H}$ and $\\text{H}-\\text{Br}$ bond to $\\text{Br}$, forming secondary carbocation $\\text{CH}_3\\text{C}^+\\text{HCH}_2\\text{CH}_3$, followed by curly arrow from $:\\text{Br}^-$ to $\\text{C}^+$ giving $\\text{CH}_3\\text{CHBrCH}_2\\text{CH}_3$. **(b)(ii)** Secondary carbocation is more stable than primary due to greater electron-releasing inductive effect of two alkyl groups. **(c)** $-\\text{CH}_2-\\text{CH}(\\text{C}_2\\text{H}_5)-\\text{CH}_2-\\text{CH}(\\text{C}_2\\text{H}_5)-\\text{CH}_2-\\text{CH}(\\text{C}_2\\text{H}_5)-$. **(d)** Both $sp^2$. **(e)** Mixing of one $s$ and two $p$ orbitals gives three $sp^2$ orbitals; $\\sigma$ bond from head-on $sp^2$ overlap; one unhybridized $p$ orbital on each $\\text{C}$ overlaps sideways above and below the internuclear axis to form a $\\pi$ bond. **(f)** Pair of tetrahedral wedge-dash mirror images of 2-bromobutane ($\\text{CH}_3\\text{CHBrC}_2\\text{H}_5$).",
+  "msNotes": "Part (a): Do not accept nucleophilic addition. Part (b)(i): Award [3 max] for the correct mechanism of formation of the minor product (1-bromobutane). Part (b)(ii): Do not accept 'Markovnikov's rule' or 'C with most hydrogen atoms' without reference to stability of the carbocation. Part (c): Ignore brackets and 'n'; continuation bonds must be shown; ethyl groups do not all have to be on one side; accept head-to-tail or head-to-head orientation of monomer units. Part (e): Accept suitable diagrams. Part (f): Do not accept Fischer projections.",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 7,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2023.pdf",
+  "pdfPage": 19,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2023 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2023 May P2 TZ2 (HL) · Q7",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 20,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 14,
+  "questionType": "extended"
+ },
+ {
+  "id": "chem-hl-2023-May-P2-TZ2-Q8",
+  "subtopic": "15.1",
+  "secondarySubtopics": [
+   "13.1",
+   "13.2"
+  ],
+  "archetype": "Enthalpy of Solution & Hydration",
+  "difficulty": "Medium",
+  "diagramImages": [
+   "assets/pages/chemistry/chem-hl-2023-May-P2-TZ2_Q8_p23_fig1.png"
+  ],
+  "statementLatex": "Solid ionic compounds form crystal lattices.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 2,
+    "promptLatex": "Enthalpy of solution, enthalpy of hydration and lattice enthalpy are related in an energy cycle.\n\nAnnotate the energy cycle in the diagram for the enthalpy of solution of solid magnesium chloride, $\\text{MgCl}_2\\text{(s)}$, by naming the processes A, B and C and completing the boxes. Include state symbols."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Calculate the enthalpy of solution for magnesium chloride, $\\text{MgCl}_2$. Use sections 18 and 20 of the data booklet."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Explain why the lattice enthalpy of barium chloride, $\\text{BaCl}_2$, is lower than that of magnesium chloride."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 1,
+    "promptLatex": "Cobalt also forms chlorides with the formula $\\text{CoCl}_2$.\n\nState the full electron configuration of the cobalt(II) ion, $\\text{Co}^{2+}$."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 2,
+    "promptLatex": "Hydrated cobalt(II) ions, $\\text{Co(H}_2\\text{O)}_6^{2+}$, are pink. Describe the interaction between the cobalt ion and a water molecule in terms of the type of bond and how this bond is formed."
+   },
+   {
+    "label": "(c)(iii)",
+    "marks": 2,
+    "promptLatex": "$\\text{CoCl}_4^{2-}$ ions are blue.\n\nExplain why the different ligands cause different coloured complexes."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Complete the boxes in the energy cycle",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Complete the two empty boxes in the diagram with the correct ions and state symbols:\n- Top-right box: $\\text{Mg}^{2+}\\text{(aq)} + 2\\text{Cl}^-\\text{(aq)}$\n- Bottom box: $\\text{Mg}^{2+}\\text{(g)} + 2\\text{Cl}^-\\text{(g)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(i)",
+    "title": "Identify processes A, B and C",
+    "marks": [
+     "M2"
+    ],
+    "contentLatex": "Name the three enthalpy changes corresponding to the arrows:\n- **A:** enthalpy of solution / $\\Delta H_{\\text{solution}}$ / $\\Delta H_{\\text{sol}}$\n- **B:** lattice enthalpy / $\\Delta H_{\\text{lattice}}$\n- **C:** enthalpy of hydration / $\\Delta H_{\\text{hydration}}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Calculate the enthalpy of solution of MgCl2",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Apply Hess's law using the lattice enthalpy from Section 18 ($\\Delta H_{\\text{lattice}}(\\text{MgCl}_2) = +2540\\ \\text{kJ mol}^{-1}$) and enthalpies of hydration from Section 20 ($\\Delta H_{\\text{hyd}}(\\text{Mg}^{2+}) = -1963\\ \\text{kJ mol}^{-1}$, $\\Delta H_{\\text{hyd}}(\\text{Cl}^-) = -359\\ \\text{kJ mol}^{-1}$):\n$$\\Delta H_{\\text{solution}} = \\Delta H_{\\text{lattice}} + \\Delta H_{\\text{hydration}}$$\n$$\\Delta H_{\\text{solution}} = 2540 + (-1963) + 2(-359) = -141\\ \\text{kJ mol}^{-1}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Compare ionic radii and electrostatic attraction",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "- **M1:** The ionic radius of $\\text{Ba}^{2+}$ is greater than that of $\\text{Mg}^{2+}$.\n- **M2:** Therefore, there is a weaker electrostatic attraction between the ($\\text{Ba}^{2+}$ and $\\text{Cl}^-$) ions in the lattice.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Write the full electron configuration of Co2+",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "A neutral cobalt atom ($Z = 27$) has configuration $1\\text{s}^2\\ 2\\text{s}^2\\ 2\\text{p}^6\\ 3\\text{s}^2\\ 3\\text{p}^6\\ 3\\text{d}^7\\ 4\\text{s}^2$. Removing two $4\\text{s}$ electrons gives $\\text{Co}^{2+}$:\n$$1\\text{s}^2\\ 2\\text{s}^2\\ 2\\text{p}^6\\ 3\\text{s}^2\\ 3\\text{p}^6\\ 3\\text{d}^7$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Describe the cobalt–water interaction",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "- **Type of bond (M1):** coordinate / dative / covalent bond.\n- **How the bond forms (M2):** the oxygen / water molecule / ligand donates an electron pair to the cobalt((II) ion).",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(iii)",
+    "title": "Explain how ligands affect complex ion colour",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "- **M1:** The magnitude of $\\Delta E$ / energy gap between the split d-orbitals differs (according to the ligand).\n- **M2:** $\\Delta E$ / the energy gap determines the wavelength of light absorbed / colour (of the complex) (or: energy absorbed by electrons to transition / be promoted to higher levels corresponds to different wavelengths of light / colour).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)(i)** Top-right box: $\\text{Mg}^{2+}\\text{(aq)} + 2\\text{Cl}^-\\text{(aq)}$; Bottom box: $\\text{Mg}^{2+}\\text{(g)} + 2\\text{Cl}^-\\text{(g)}$; A: enthalpy of solution; B: lattice enthalpy; C: enthalpy of hydration  \n**(a)(ii)** $-141\\ \\text{kJ mol}^{-1}$  \n**(b)** Ionic radius of $\\text{Ba}^{2+}$ is greater than that of $\\text{Mg}^{2+}$, resulting in weaker attraction between ions  \n**(c)(i)** $1\\text{s}^2\\ 2\\text{s}^2\\ 2\\text{p}^6\\ 3\\text{s}^2\\ 3\\text{p}^6\\ 3\\text{d}^7$  \n**(c)(ii)** Coordinate / dative covalent bond; oxygen / water molecule / ligand donates an electron pair to the cobalt(II) ion  \n**(c)(iii)** Different ligands cause different $\\Delta E$ (splitting of d-orbitals), which changes the wavelength of light absorbed when electrons transition between d-orbitals",
+  "msNotes": "(a)(i) Both boxes must be correct with state symbols for M1; all three process labels A, B, and C must be correct for M2.\n(a)(ii) Units (kJ mol^-1) are optional in parentheses in the markscheme.\n(c)(iii) Reference to different energy gap / splitting of d-orbitals is required for M1.",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 8,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2023.pdf",
+  "pdfPage": 23,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2023 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2023 May P2 TZ2 (HL) · Q8",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 15,
+  "hasDiagram": true,
+  "options": [],
+  "marks": 10,
+  "questionType": "extended"
+ },
+ {
+  "id": "chem-hl-2023-May-P2-TZ2-Q9",
+  "subtopic": "16.1",
+  "secondarySubtopics": [
+   "16.2"
+  ],
+  "archetype": "Rate Expressions, Orders of Reaction & Initial Rates",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "The initial rate of reaction was determined for the reaction between bromide ions, $\\text{Br}^-\\text{(aq)}$, and bromate ions, $\\text{BrO}_3^-\\text{(aq)}$, in acidic solution.\n\n$$5\\text{Br}^-\\text{(aq)} + \\text{BrO}_3^-\\text{(aq)} + 6\\text{H}^+\\text{(aq)} \\rightarrow 3\\text{Br}_2\\text{(aq)} + 3\\text{H}_2\\text{O(l)}$$\n\nFour trials were carried out and the results are given in the following table.\n\n| Experiment | $[\\text{BrO}_3^-]\\ (\\text{mol dm}^{-3})$ | $[\\text{Br}^-]\\ (\\text{mol dm}^{-3})$ | $[\\text{H}^+]\\ (\\text{mol dm}^{-3})$ | Initial rate $(\\text{mol dm}^{-3}\\ \\text{s}^{-1})$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | $0.050$ | $0.250$ | $0.300$ | $2.13 \\times 10^{-6}$ |\n| 2 | $0.050$ | $0.250$ | $0.600$ | $8.60 \\times 10^{-6}$ |\n| 3 | $0.100$ | $0.250$ | $0.600$ | $17.2 \\times 10^{-6}$ |\n| 4 | $0.050$ | $0.500$ | $0.300$ | $4.26 \\times 10^{-6}$ |",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Deduce the overall rate equation."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "The rate of a reaction at $50\\ {}^\\circ\\text{C}$ is three times the rate at $25\\ {}^\\circ\\text{C}$. Calculate the activation energy, in $\\text{kJ mol}^{-1}$, for this reaction using sections 1 and 2 of the data booklet."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Determine the order of reaction with respect to each reactant",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Compare pairs of experiments where only one reactant concentration changes:\n\n- **Comparing Experiments 1 and 2** ($[\\text{BrO}_3^-]$ and $[\\text{Br}^-]$ constant): $[\\text{H}^+]$ doubles ($0.300 \\rightarrow 0.600\\ \\text{mol dm}^{-3}$) and the initial rate increases by a factor of $\\frac{8.60 \\times 10^{-6}}{2.13 \\times 10^{-6}} \\approx 4 = 2^2$. Therefore, the reaction is **second order** with respect to $\\text{H}^+$.\n- **Comparing Experiments 2 and 3** ($[\\text{Br}^-]$ and $[\\text{H}^+]$ constant): $[\\text{BrO}_3^-]$ doubles ($0.050 \\rightarrow 0.100\\ \\text{mol dm}^{-3}$) and the initial rate doubles ($\\frac{17.2 \\times 10^{-6}}{8.60 \\times 10^{-6}} = 2 = 2^1$). Therefore, the reaction is **first order** with respect to $\\text{BrO}_3^-$.\n- **Comparing Experiments 1 and 4** ($[\\text{BrO}_3^-]$ and $[\\text{H}^+]$ constant): $[\\text{Br}^-]$ doubles ($0.250 \\rightarrow 0.500\\ \\text{mol dm}^{-3}$) and the initial rate doubles ($\\frac{4.26 \\times 10^{-6}}{2.13 \\times 10^{-6}} = 2 = 2^1$). Therefore, the reaction is **first order** with respect to $\\text{Br}^-$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Write the overall rate equation",
+    "marks": [
+     "MP2"
+    ],
+    "contentLatex": "Combine the individual orders into the rate expression:\n\n$$\\text{rate} = k[\\text{Br}^-][\\text{BrO}_3^-][\\text{H}^+]^2$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Substitute temperatures, rate ratio, and R into the Arrhenius equation",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Convert the temperatures to Kelvin: $T_1 = 25 + 273 = 298\\ \\text{K}$ and $T_2 = 50 + 273 = 323\\ \\text{K}$. From sections 1 and 2 of the data booklet, use $R = 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1}$ and the two-point Arrhenius equation:\n\n$$\\ln\\left(\\frac{k_1}{k_2}\\right) = \\frac{E_a}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$$\n\nSince the rate at $50\\ {}^\\circ\\text{C}$ ($T_2$) is three times the rate at $25\\ {}^\\circ\\text{C}$ ($T_1$), $\\frac{k_1}{k_2} = \\frac{1}{3}$:\n\n$$\\ln\\left(\\frac{1}{3}\\right) = \\frac{E_a}{8.31}\\left(\\frac{1}{323} - \\frac{1}{298}\\right)$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve for the activation energy in kJ mol^-1",
+    "marks": [
+     "MP2"
+    ],
+    "contentLatex": "Rearrange for $E_a$:\n\n$$E_a = \\frac{\\ln\\left(\\frac{1}{3}\\right) \\times 8.31}{\\left(\\frac{1}{323} - \\frac{1}{298}\\right)} = 35150\\ \\text{J mol}^{-1}$$\n\nDivide by $1000$ to convert from $\\text{J mol}^{-1}$ to $\\text{kJ mol}^{-1}$:\n\n$$E_a = 35.1\\ \\text{kJ mol}^{-1}$$",
+    "gdcTip": "Enter the full expression ln(1/3)*8.31/(1/323 - 1/298) in one step on your GDC to avoid intermediate rounding errors, then divide by 1000."
+   }
+  ],
+  "finalAnswerLatex": "**(a)** $\\text{rate} = k[\\text{Br}^-][\\text{BrO}_3^-][\\text{H}^+]^2$\n\n**(b)** $E_a = 35.1\\ \\text{kJ mol}^{-1}$",
+  "msNotes": "For (a), award [2] for the correct rate equation directly; [1] is awarded for stating all three orders ($\\text{H}^+$: second order, $\\text{BrO}_3^-$: first order, $\\text{Br}^-$: first order). For (b), award [2] for the correct final answer ($35.1\\ \\text{kJ mol}^{-1}$).",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 9,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2023.pdf",
+  "pdfPage": 26,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2023 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2023 May P2 TZ2 (HL) · Q9",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 16,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 4,
+  "questionType": "short"
+ }
+]

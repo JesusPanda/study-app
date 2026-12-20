@@ -1116,7 +1116,9 @@
   let editing;
   function openEditor(entry) {
     editing = entry;
-    const spec = entry?.spec || {level,name:'',includeEarlier:subject.id==='physics'};
+    const hasEarlier = subject.id==='physics' || subject.id==='chemistry';
+    const earlierLabel = subject.id==='chemistry' ? 'Structure & Reactivity' : 'Themes A–E';
+    const spec = entry?.spec || {level,name:'',includeEarlier:hasEarlier};
     editor.innerHTML = `<form id="scope-form">
       <div class="scope-head"><h2 id="scope-title">${entry?'Edit':'Create'} study scope</h2>
       <button type="button" class="icon-btn" data-action="cancel-scope" aria-label="Close dialog">${icon('x')}</button></div>
@@ -1125,9 +1127,9 @@
           <div>Level${select('scopeLevel','Scope level',[['sl','SL'],['hl','HL']],spec.level)}</div></div>
         <div class="picker-heading"><strong>${escape(subject.shortName)} syllabus</strong>
           ${button('select-all','Select all','','btn link')}${button('clear-all','Clear all','','btn link')}</div>
-        ${subject.id==='physics' ? `<label class="earlier-matches">
+        ${hasEarlier ? `<label class="earlier-matches">
           <input type="checkbox" id="include-earlier" ${spec.includeEarlier?'checked':''}>
-          <span>Include matching pre-2025 questions for Themes A–E
+          <span>Include matching pre-2025 questions for ${earlierLabel}
             <small id="earlier-count"></small></span></label>` : ''}
         <div id="scope-tree"></div>
         <h3>Optional filters</h3><div id="scope-filters"></div>
@@ -1153,9 +1155,10 @@
         <button type="button" data-action="expand-scope" aria-expanded="false">${topicLabel(topic)}${icon('down')}</button></div>
         <div class="picker-subs" hidden>${join(topic.subtopics,sub=>`<label><input type="checkbox" value="${escape(sub.code)}"
           ${!selected || selected.has(sub.code)?'checked':''}><span>${escape(sub.code)} ${escape(sub.name)} ${hlBadge(sub)}</span></label>`)}</div></div>`);
-    if (subject.id==='physics') {
+    if (subject.id==='physics' || subject.id==='chemistry') {
       // Reorder only the picker. Saved links depend on the registry's original order.
-      const current = topics.filter(t=>t.subtopics.some(sub=>/^[A-E]\./.test(sub.code)));
+      const re = subject.id==='chemistry' ? /^[SR]\d\./ : /^[A-E]\./;
+      const current = topics.filter(t=>t.subtopics.some(sub=>re.test(sub.code)));
       $('#scope-tree').innerHTML = rows(current) + '<h4>Pre-2025 topics and options</h4>' +
         rows(topics.filter(t=>!current.includes(t)));
     } else $('#scope-tree').innerHTML = rows(topics);

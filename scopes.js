@@ -75,6 +75,12 @@ window.IBfolioScopes = (() => {
     }
   }
 
+  function earlierRulesFor(subjectId) {
+    if (subjectId === 'physics') return window.IBfolioPhysicsMatches || null;
+    if (subjectId === 'chemistry') return window.IBfolioChemistryMatches || null;
+    return null;
+  }
+
   function normalizeSpec(input) {
     const subjectId = String(input?.subject || 'math-aa');
     const subject = getSubject(subjectId);
@@ -94,7 +100,7 @@ window.IBfolioScopes = (() => {
       level,
       name,
       subtopics,
-      includeEarlier: subjectId === 'physics' && input?.includeEarlier === true,
+      includeEarlier: (subjectId === 'physics' || subjectId === 'chemistry') && input?.includeEarlier === true,
       paper,
       section,
       difficulty,
@@ -180,9 +186,10 @@ window.IBfolioScopes = (() => {
   }
 
   function matchesEarlier(spec, problem) {
-    if (!spec.includeEarlier || spec.subject !== 'physics' || problem.syllabus !== '2016') return false;
+    const rules = earlierRulesFor(spec.subject);
+    if (!spec.includeEarlier || !rules || problem.syllabus !== '2016') return false;
     return spec.subtopics.some(code => {
-      const rule = window.IBfolioPhysicsMatches?.[code];
+      const rule = rules[code];
       // Multi-part questions can also cover a directly equivalent secondary topic.
       return rule?.subtopics?.some(old=>old===problem.subtopic || problem.secondarySubtopics?.includes(old)) ||
         rule?.archetypes?.includes(problem.archetype) || rule?.questions?.includes(problem.id);
@@ -205,9 +212,10 @@ window.IBfolioScopes = (() => {
   function summarize(spec) {
     if (!spec) return '';
     const bits = [];
+    const rules = earlierRulesFor(spec.subject);
     if (spec.subtopics.length) {
       bits.push(`${spec.subtopics.length} subtopic${spec.subtopics.length === 1 ? '' : 's'}`);
-      if (spec.includeEarlier && spec.subtopics.some(code=>window.IBfolioPhysicsMatches?.[code])) bits.push('Includes earlier matches');
+      if (spec.includeEarlier && rules && spec.subtopics.some(code=>rules[code])) bits.push('Includes earlier matches');
     } else {
       bits.push('All topics');
     }

@@ -1,0 +1,870 @@
+[
+ {
+  "id": "chem-sl-2021-November-P2-TZ0-Q1",
+  "subtopic": "11.3",
+  "secondarySubtopics": [
+   "1.2"
+  ],
+  "archetype": "Mass Spectrometry, IR & Low-Resolution 1H NMR",
+  "difficulty": "Medium",
+  "diagramImages": [
+   "assets/pages/chemistry/chem-sl-2021-November-P2-TZ0_Q1_p5_fig1.png",
+   "assets/pages/chemistry/chem-sl-2021-November-P2-TZ0_Q1_p5_fig2.png",
+   "assets/pages/chemistry/chem-sl-2021-November-P2-TZ0_Q1_p5_fig3.png"
+  ],
+  "statementLatex": "A $4.406\\ \\text{g}$ sample of a compound containing only $\\text{C}$, $\\text{H}$ and $\\text{O}$ was burnt in excess oxygen. $8.802\\ \\text{g}$ of $\\text{CO}_2$ and $3.604\\ \\text{g}$ of $\\text{H}_2\\text{O}$ were produced.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Determine the empirical formula of the compound using section 6 of the data booklet."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Determine the molecular formula of this compound if its molar mass is $88.12\\ \\text{g mol}^{-1}$.\n\nIf you did not obtain an answer in (a) use $\\text{CS}$, but this is not the correct answer."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "The diagrams show the Infrared spectra of propan-1-ol, propanal and propanoic acid (Spectrum A, Spectrum B, and Spectrum C).\n\nIdentify each compound from the spectra given, use absorptions from the range of $1700\\ \\text{cm}^{-1}$ to $3500\\ \\text{cm}^{-1}$. Explain the reason for your choice, referring to section 26 of the data booklet.\n\n| Spectrum | Identity | Reason |\n| --- | --- | --- |\n| A | | |\n| B | | |\n| C | | |"
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Calculate moles or masses of C and H",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Using molar masses from section 6 of the data booklet ($M(\\text{CO}_2) = 44.01\\ \\text{g mol}^{-1}$, $M(\\text{H}_2\\text{O}) = 18.02\\ \\text{g mol}^{-1}$):\n$$n(\\text{C}) = n(\\text{CO}_2) = \\frac{8.802\\ \\text{g}}{44.01\\ \\text{g mol}^{-1}} = 0.2000\\ \\text{mol}$$\n$$n(\\text{H}_2\\text{O}) = \\frac{3.604\\ \\text{g}}{18.02\\ \\text{g mol}^{-1}} = 0.2000\\ \\text{mol} \\implies n(\\text{H}) = 2 \\times 0.2000\\ \\text{mol} = 0.4000\\ \\text{mol}$$\n\nAlternatively, finding the masses of $\\text{C}$ and $\\text{H}$:\n$$m(\\text{C}) = \\frac{8.802\\ \\text{g}}{44.01\\ \\text{g mol}^{-1}} \\times 12.01\\ \\text{g mol}^{-1} = 2.402\\ \\text{g}$$\n$$m(\\text{H}) = \\frac{3.604\\ \\text{g}}{18.02\\ \\text{g mol}^{-1}} \\times 2 \\times 1.01\\ \\text{g mol}^{-1} = 0.404\\ \\text{g}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Calculate the mass of O",
+    "marks": [
+     "MP2"
+    ],
+    "contentLatex": "Subtract the combined mass of carbon and hydrogen ($2.402\\ \\text{g} + 0.404\\ \\text{g} = 2.806\\ \\text{g}$) from the total sample mass:\n$$m(\\text{O}) = 4.406\\ \\text{g} - 2.806\\ \\text{g} = 1.600\\ \\text{g}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Determine mole ratio and empirical formula",
+    "marks": [
+     "MP3"
+    ],
+    "contentLatex": "Convert the masses of each element to moles:\n$$n(\\text{C}) = \\frac{2.402\\ \\text{g}}{12.01\\ \\text{g mol}^{-1}} = 0.2000\\ \\text{mol}$$\n$$n(\\text{H}) = \\frac{0.404\\ \\text{g}}{1.01\\ \\text{g mol}^{-1}} = 0.400\\ \\text{mol}$$\n$$n(\\text{O}) = \\frac{1.600\\ \\text{g}}{16.00\\ \\text{g mol}^{-1}} = 0.1000\\ \\text{mol}$$\n\nDividing by the smallest number of moles ($0.1000\\ \\text{mol}$) gives a ratio of $\\text{C} : \\text{H} : \\text{O} = 2 : 4 : 1$. Thus, the empirical formula is $\\text{C}_2\\text{H}_4\\text{O}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Determine the molecular formula",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Calculate the molar mass of the empirical formula $\\text{C}_2\\text{H}_4\\text{O}$:\n$$M(\\text{C}_2\\text{H}_4\\text{O}) = (2 \\times 12.01) + (4 \\times 1.01) + 16.00 = 44.06\\ \\text{g mol}^{-1}$$\n\nDivide the compound's molar mass by the empirical formula mass:\n$$\\frac{88.12\\ \\text{g mol}^{-1}}{44.06\\ \\text{g mol}^{-1}} = 2$$\n\nMultiply the subscripts by $2$ to obtain the molecular formula: $\\text{C}_4\\text{H}_8\\text{O}_2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Identify and justify Spectrum A",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "**Identity:** Propan-1-ol\n\n**Reason:** Absence of a carbonyl ($\\text{C=O}$) absorption (no peak in the $1700 - 1750\\ \\text{cm}^{-1}$ range), OR presence of a hydroxyl ($\\text{O-H}$ in alcohols) absorption/peak in the $3200 - 3600\\ \\text{cm}^{-1}$ range.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Identify and justify Spectrum B",
+    "marks": [
+     "MP2"
+    ],
+    "contentLatex": "**Identity:** Propanoic acid\n\n**Reason (Alternative 1):** Presence of both carbonyl ($\\text{C=O}$) AND hydroxyl ($\\text{O-H}$ in carboxylic acids) absorptions, i.e. (strong) peaks in both the $2500 - 3000\\ \\text{cm}^{-1}$ AND $1700 - 1750\\ \\text{cm}^{-1}$ ranges.\n\n**Reason (Alternative 2):** $\\text{O-H}$ in carboxylic acids (absorption) AND peak in the $2500 - 3000\\ \\text{cm}^{-1}$ range.\n\n**Reason (Alternative 3):** Strong/broad (peak) AND in the $2500 - 3000\\ \\text{cm}^{-1}$ range.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Identify and justify Spectrum C",
+    "marks": [
+     "MP3"
+    ],
+    "contentLatex": "**Identity:** Propanal\n\n**Reason:** Presence of a carbonyl ($\\text{C=O}$) absorption/peak in the $1700 - 1750\\ \\text{cm}^{-1}$ range AND absence of a hydroxyl ($\\text{O-H}$ in carboxylic acids) absorption (no broad peak in the $2500 - 3000\\ \\text{cm}^{-1}$ range).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)** $\\text{C}_2\\text{H}_4\\text{O}$\n\n**(b)** $\\text{C}_4\\text{H}_8\\text{O}_2$\n\n**(c)**\n\n| Spectrum | Identity | Reason |\n| --- | --- | --- |\n| A | Propan-1-ol | Absence of $\\text{C=O}$ peak in $1700 - 1750\\ \\text{cm}^{-1}$ (or presence of alcohol $\\text{O-H}$ peak in $3200 - 3600\\ \\text{cm}^{-1}$) |\n| B | Propanoic acid | Presence of $\\text{C=O}$ peak in $1700 - 1750\\ \\text{cm}^{-1}$ and broad carboxylic acid $\\text{O-H}$ peak in $2500 - 3000\\ \\text{cm}^{-1}$ |\n| C | Propanal | Presence of $\\text{C=O}$ peak in $1700 - 1750\\ \\text{cm}^{-1}$ and absence of broad $\\text{O-H}$ peak in $2500 - 3000\\ \\text{cm}^{-1}$ |",
+  "msNotes": "Part (a): Award [3] for correct final answer ($\\text{C}_2\\text{H}_4\\text{O}$).\nPart (b): Award [1] for $\\text{C}_2\\text{S}_2$ if $\\text{CS}$ is used from part (a).\nPart (c): Award [1 max] for correctly identifying all 3 compounds without valid reasons given. Accept specific values of wavenumbers within each range.",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2021,
+  "session": "November",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 1,
+  "pdfFile": "IB Chemistry SL Paper 2 November 2021.pdf",
+  "pdfPage": 4,
+  "msFile": "IB Chemistry SL Paper 2 November 2021 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2021 November P2 TZ0 (SL) · Q1",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 11,
+  "hasDiagram": true,
+  "options": [],
+  "marks": 7,
+  "questionType": "short"
+ },
+ {
+  "id": "chem-sl-2021-November-P2-TZ0-Q2",
+  "subtopic": "3.2",
+  "archetype": "Atomic & Ionic Radius, Ionization Energy & Electronegativity",
+  "difficulty": "Easy",
+  "diagramImages": [],
+  "statementLatex": "Explain the general increase in trend in the first ionization energies of the period 3 elements, $\\text{Na}$ to $\\text{Ar}$.",
+  "parts": [
+   {
+    "label": "2",
+    "marks": 2,
+    "promptLatex": "Explain the general increase in trend in the first ionization energies of the period 3 elements, $\\text{Na}$ to $\\text{Ar}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "2",
+    "title": "Nuclear charge across period 3",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Across period 3 from $\\text{Na}$ to $\\text{Ar}$, there is an **increasing number of protons** (or **increasing nuclear charge**), which increases the electrostatic attraction between the nucleus and the outer electrons.",
+    "gdcTip": null
+   },
+   {
+    "part": "2",
+    "title": "Atomic radius and electron shielding",
+    "marks": [
+     "MP2"
+    ],
+    "contentLatex": "At the same time, **(atomic) radius/size decreases** across the period, because electrons are added to the **same shell (same number of shells)** and experience **similar shielding (by inner electrons)**.\n\nConsequently, the outer electrons are held more strongly and more energy is required to remove an electron.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "Across period 3 ($\\text{Na}$ to $\\text{Ar}$), first ionization energy generally increases due to **increasing nuclear charge (number of protons)** and **decreasing atomic radius** (electrons occupy the **same shell** with **similar shielding** by inner electrons).",
+  "msNotes": "Award 1 mark for increasing number of protons OR increasing nuclear charge. Award 1 mark for (atomic) radius/size decreases OR same number of shells/electrons occupy same shell OR similar shielding (by inner electrons).",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2021,
+  "session": "November",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 2,
+  "pdfFile": "IB Chemistry SL Paper 2 November 2021.pdf",
+  "pdfPage": 6,
+  "msFile": "IB Chemistry SL Paper 2 November 2021 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2021 November P2 TZ0 (SL) · Q2",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 3,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 2,
+  "questionType": "short"
+ },
+ {
+  "id": "chem-sl-2021-November-P2-TZ0-Q3",
+  "subtopic": "4.3",
+  "secondarySubtopics": [
+   "5.1",
+   "7.1"
+  ],
+  "archetype": "Lewis Structures, VSEPR Shapes & Bond Angles",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "White phosphorus is an allotrope of phosphorus and exists as $\\text{P}_4$.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "Sketch the Lewis (electron dot) structure of the $\\text{P}_4$ molecule, containing only single bonds."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Write an equation for the reaction of white phosphorus ($\\text{P}_4$) with chlorine gas to form phosphorus trichloride ($\\text{PCl}_3$)."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 3,
+    "promptLatex": "Deduce the electron domain and molecular geometry using VSEPR theory, and estimate the $\\text{Cl–P–Cl}$ bond angle in $\\text{PCl}_3$.\n\nElectron domain geometry:\n\nMolecular geometry:\n\nBond angle:"
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Explain the polarity of $\\text{PCl}_3$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 1,
+    "promptLatex": "An equilibrium exists between $\\text{PCl}_3$ and $\\text{PCl}_5$.\n\n$$\\text{PCl}_3\\text{(g)} + \\text{Cl}_2\\text{(g)} \\rightleftharpoons \\text{PCl}_5\\text{(g)}$$\n\nCalculate the standard enthalpy change ($\\Delta H^\\ominus$) for the forward reaction in $\\text{kJ mol}^{-1}$.\n\n$$\\Delta H^\\ominus_{\\text{f}}\\text{PCl}_3\\text{(g)} = -306.4\\ \\text{kJ mol}^{-1}$$\n\n$$\\Delta H^\\ominus_{\\text{f}}\\text{PCl}_5\\text{(g)} = -398.9\\ \\text{kJ mol}^{-1}$$"
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 1,
+    "promptLatex": "State the equilibrium constant expression, $K_c$, for this reaction."
+   },
+   {
+    "label": "(c)(iii)",
+    "marks": 1,
+    "promptLatex": "State, with a reason, the effect of an increase in temperature on the position of this equilibrium."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Lewis structure of P4",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Each phosphorus atom ($\\text{P}$, group 15) has $5$ valence electrons, giving $4 \\times 5 = 20$ valence electrons in total. To form a molecule with only single bonds and complete octets, each $\\text{P}$ atom is joined by a single covalent bond to each of the other three $\\text{P}$ atoms ($6$ $\\text{P–P}$ single bonds in a tetrahedral arrangement), leaving **one lone pair** ($2$ non-bonding electrons) on each $\\text{P}$ atom.\n\nA valid sketch shows four $\\text{P}$ atoms at the vertices of a tetrahedron (or a square with both diagonals drawn so each $\\text{P}$ is bonded to the other three), with a lone pair on each $\\text{P}$ atom (using any combination of dots, crosses, and lines).",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Balanced equation for the reaction of P4 with Cl2",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Balance the phosphorus and chlorine atoms with state symbols:\n\n$$\\text{P}_4\\text{(s)} + 6\\text{Cl}_2\\text{(g)} \\rightarrow 4\\text{PCl}_3\\text{(l)}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "VSEPR geometries and bond angle of PCl3",
+    "marks": [
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "contentLatex": "In $\\text{PCl}_3$, the central $\\text{P}$ atom has $3$ bonding pairs and $1$ lone pair, giving $4$ electron domains in total:\n\n- **Electron domain geometry:** tetrahedral (M1)\n- **Molecular geometry:** trigonal pyramidal (M2)\n- **Bond angle:** $100{}^\\circ$ (lone pair–bonding pair repulsion is greater than bonding pair–bonding pair repulsion, compressing the angle below the ideal $109.5{}^\\circ$ tetrahedral angle) (M3)",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Polarity of PCl3",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$\\text{PCl}_3$ is **polar** because it has an **unsymmetrical distribution of charge** (or the $\\text{P–Cl}$ bond dipoles **do not cancel**; the dipoles add to give a partial positive charge, $\\delta^+$, at $\\text{P}$ and a partial negative charge, $\\delta^-$, at the opposite/$\\text{Cl}$ side of the molecule).",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Standard enthalpy change of the forward reaction",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Using $\\Delta H^\\ominus = \\sum \\Delta H^\\ominus_{\\text{f}}(\\text{products}) - \\sum \\Delta H^\\ominus_{\\text{f}}(\\text{reactants})$, with $\\Delta H^\\ominus_{\\text{f}}(\\text{Cl}_2\\text{(g)}) = 0\\ \\text{kJ mol}^{-1}$:\n\n$$\\Delta H^\\ominus = -398.9\\ \\text{kJ mol}^{-1} - (-306.4\\ \\text{kJ mol}^{-1} + 0) = -92.5\\ \\text{kJ mol}^{-1}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Equilibrium constant expression",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Write the ratio of equilibrium product concentration to reactant concentrations:\n\n$$K_c = \\frac{[\\text{PCl}_5]}{[\\text{PCl}_3][\\text{Cl}_2]}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(iii)",
+    "title": "Effect of temperature increase on equilibrium position",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "The equilibrium **(shifts) left / towards the reactants** because the **(forward reaction is) exothermic / $\\Delta H$ is negative** (so increasing temperature favours the endothermic reverse reaction).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)(i)** Tetrahedral $\\text{P}_4$ Lewis structure with each $\\text{P}$ singly bonded to the other three $\\text{P}$ atoms and one lone pair on each $\\text{P}$ atom\n**(a)(ii)** $\\text{P}_4\\text{(s)} + 6\\text{Cl}_2\\text{(g)} \\rightarrow 4\\text{PCl}_3\\text{(l)}$\n**(b)(i)** Electron domain geometry: tetrahedral; Molecular geometry: trigonal pyramidal; Bond angle: $100{}^\\circ$ (accept $91\\text{–}108{}^\\circ$)\n**(b)(ii)** Polar AND unsymmetrical distribution of charge / dipoles do not cancel\n**(c)(i)** $-92.5\\ \\text{kJ mol}^{-1}$\n**(c)(ii)** $K_c = \\frac{[\\text{PCl}_5]}{[\\text{PCl}_3][\\text{Cl}_2]}$\n**(c)(iii)** Shifts left/towards reactants AND forward reaction is exothermic/$\\Delta H$ is negative",
+  "msNotes": "For (a)(i), accept any diagram with each P joined to the other three, and accept any combination of dots, crosses, and lines. For (b)(i) M3, accept any value or range within 91–108 degrees. For (b)(ii), accept 'polar AND unsymmetrical molecule'.",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2021,
+  "session": "November",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 3,
+  "pdfFile": "IB Chemistry SL Paper 2 November 2021.pdf",
+  "pdfPage": 7,
+  "msFile": "IB Chemistry SL Paper 2 November 2021 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2021 November P2 TZ0 (SL) · Q3",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 4,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 9,
+  "questionType": "short"
+ },
+ {
+  "id": "chem-sl-2021-November-P2-TZ0-Q4",
+  "subtopic": "6.1",
+  "secondarySubtopics": [
+   "10.2"
+  ],
+  "archetype": "Maxwell-Boltzmann Distribution & Catalysts",
+  "difficulty": "Medium",
+  "diagramImages": [
+   "assets/pages/chemistry/chem-sl-2021-November-P2-TZ0_Q4_p10_fig1.png"
+  ],
+  "statementLatex": "1-chloropentane reacts with aqueous sodium hydroxide.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "Identify the type of reaction."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Outline the role of the hydroxide ion in this reaction."
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 2,
+    "promptLatex": "Suggest, with a reason, why 1-iodopentane reacts faster than 1-chloropentane under the same conditions. Use section 11 of the data booklet for consistency."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 2,
+    "promptLatex": "The reaction was repeated at a lower temperature.\n\nSketch labelled Maxwell–Boltzmann energy distribution curves at the original temperature ($T_1$) and the new lower temperature ($T_2$) on the axes shown in the diagram."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 2,
+    "promptLatex": "Explain the effect of lowering the temperature on the rate of the reaction."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Identify the reaction type",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "The reaction between a primary halogenoalkane (1-chloropentane) and aqueous $\\text{NaOH}$ is **(nucleophilic) substitution** (or $\\text{S}_\\text{N}2$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Role of the hydroxide ion",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "The hydroxide ion ($\\text{OH}^-$) acts as a **nucleophile** (or **Lewis base**); alternatively, it **donates/provides a lone pair (of electrons)** or **attacks the (partially) positive carbon** atom.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Compare bond strengths and activation energy",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "**M1:** The bond enthalpy of $\\text{C}-\\text{I}$ ($228\\ \\text{kJ mol}^{-1}$) is lower than that of $\\text{C}-\\text{Cl}$ ($324\\ \\text{kJ mol}^{-1}$), so the $\\text{C}-\\text{I}$ bond is weaker than the $\\text{C}-\\text{Cl}$ bond.\n\n**M2:** Because the $\\text{C}-\\text{I}$ bond is weaker, it is **broken more easily / with less energy**, resulting in a **lower activation energy ($E_\\text{a}$)** and a faster reaction.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Sketch Maxwell–Boltzmann curves at T1 and T2",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "On the axes of Fraction of particles against Kinetic energy shown in the diagram (where $T_2 < T_1$):\n\n- **M1:** The peak of the $T_1$ curve is **to the right of and lower than** the peak of the $T_2$ curve (so the $T_2$ peak is taller and shifted to the left).\n- **M2:** Both curves **begin at the origin** $(0, 0)$, and the high-energy tail of **$T_1$ finishes above $T_2$** (approaching the kinetic energy axis asymptotically).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Explain the effect of lower temperature on rate",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "**M1:** The rate of reaction is **lower** because the **(average) kinetic energy of the molecules is lower** (OR there are **less frequent collisions / fewer collisions per unit time**).\n\n**M2:** The rate is **lower** because a **smaller fraction of molecules/collisions (or fewer molecules/collisions) have energy $E \\ge E_\\text{a}$**.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)(i)** (Nucleophilic) substitution / $\\text{S}_\\text{N}2$\n\n**(a)(ii)** Acts as a nucleophile / Lewis base (donates a lone pair of electrons to / attacks the partially positive carbon)\n\n**(a)(iii)** The $\\text{C}-\\text{I}$ bond has a lower bond enthalpy (is weaker) than $\\text{C}-\\text{Cl}$, so it breaks more easily / with less energy (lower $E_\\text{a}$).\n\n**(b)(i)** Both curves start at $(0,0)$; $T_1$ has a lower peak to the right of $T_2$ and finishes above $T_2$ at high kinetic energy.\n\n**(b)(ii)** The rate is lower because molecules have lower average kinetic energy (fewer collisions per unit time) and a smaller fraction of molecules/collisions have $E \\ge E_\\text{a}$.",
+  "msNotes": "4(a)(i): Do not accept if \"electrophilic\" or \"free radical\" substitution is stated.\n4(a)(iii): Accept the bond enthalpy values for C–I and C–Cl from section 11 of the data booklet for M1.\n4(b)(ii): Lower (rate) needs to be mentioned once only. Do not accept \"fewer collisions\" without reference to time/frequency/probability for M1.",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2021,
+  "session": "November",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 4,
+  "pdfFile": "IB Chemistry SL Paper 2 November 2021.pdf",
+  "pdfPage": 9,
+  "msFile": "IB Chemistry SL Paper 2 November 2021 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2021 November P2 TZ0 (SL) · Q4",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 6,
+  "hasDiagram": true,
+  "options": [],
+  "marks": 8,
+  "questionType": "short"
+ },
+ {
+  "id": "chem-sl-2021-November-P2-TZ0-Q5",
+  "subtopic": "8.1",
+  "secondarySubtopics": [
+   "1.3"
+  ],
+  "archetype": "Bronsted-Lowry Conjugate Acid-Base Pairs & Amphiprotic Species",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "Phosphoric acid, $\\text{H}_3\\text{PO}_4$, can undergo stepwise neutralization, forming amphiprotic species.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Formulate an equation for the reaction of one mole of phosphoric acid with one mole of sodium hydroxide."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Formulate **two** equations to show the amphiprotic nature of $\\text{H}_2\\text{PO}_4^-$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Calculate the concentration of $\\text{H}_3\\text{PO}_4$ if $25.00\\ \\text{cm}^3$ is completely neutralised by the addition of $28.40\\ \\text{cm}^3$ of $0.5000\\ \\text{mol dm}^{-3}$ $\\text{NaOH}$."
+   },
+   {
+    "label": "(d)",
+    "marks": 1,
+    "promptLatex": "Outline the reason that sodium hydroxide is considered a Brønsted–Lowry base."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Equation for 1:1 neutralization",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Reacting one mole of $\\text{H}_3\\text{PO}_4$ with one mole of $\\text{NaOH}$ removes one proton to form sodium dihydrogen phosphate and water:\n$$\\text{H}_3\\text{PO}_4\\text{(aq)} + \\text{NaOH(aq)} \\rightarrow \\text{NaH}_2\\text{PO}_4\\text{(aq)} + \\text{H}_2\\text{O(l)}$$\n*(Net ionic equation also accepted: $\\text{H}_3\\text{PO}_4\\text{(aq)} + \\text{OH}^-\\text{(aq)} \\rightarrow \\text{H}_2\\text{PO}_4^-\\text{(aq)} + \\text{H}_2\\text{O(l)}$.)*",
+    "gdcTip": ""
+   },
+   {
+    "part": "(b)",
+    "title": "Acting as a Brønsted–Lowry base (accepting a proton)",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Show $\\text{H}_2\\text{PO}_4^-$ accepting a proton to form $\\text{H}_3\\text{PO}_4$:\n$$\\text{H}_2\\text{PO}_4^-\\text{(aq)} + \\text{H}^+\\text{(aq)} \\rightarrow \\text{H}_3\\text{PO}_4\\text{(aq)}$$",
+    "gdcTip": ""
+   },
+   {
+    "part": "(b)",
+    "title": "Acting as a Brønsted–Lowry acid (donating a proton)",
+    "marks": [
+     "M2"
+    ],
+    "contentLatex": "Show $\\text{H}_2\\text{PO}_4^-$ donating a proton to form $\\text{HPO}_4^{2-}$:\n$$\\text{H}_2\\text{PO}_4^-\\text{(aq)} + \\text{OH}^-\\text{(aq)} \\rightarrow \\text{HPO}_4^{2-}\\text{(aq)} + \\text{H}_2\\text{O(l)}$$\n*(Alternatively, dissociation $\\text{H}_2\\text{PO}_4^-\\text{(aq)} \\rightarrow \\text{HPO}_4^{2-}\\text{(aq)} + \\text{H}^+\\text{(aq)}$ or reactions with $\\text{H}_3\\text{O}^+$, $\\text{NH}_3$, or $\\text{H}_2\\text{O}$ are accepted.)*",
+    "gdcTip": ""
+   },
+   {
+    "part": "(c)",
+    "title": "Calculate moles of NaOH and H3PO4",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "First, find the amount of $\\text{NaOH}$ used:\n$$n(\\text{NaOH}) = \\frac{28.40\\ \\text{cm}^3}{1000} \\times 0.5000\\ \\text{mol dm}^{-3} = 0.01420\\ \\text{mol}$$\nComplete neutralisation follows $\\text{H}_3\\text{PO}_4 + 3\\text{NaOH} \\rightarrow \\text{Na}_3\\text{PO}_4 + 3\\text{H}_2\\text{O}$ ($1:3$ mole ratio):\n$$n(\\text{H}_3\\text{PO}_4) = \\frac{0.01420\\ \\text{mol}}{3} = 0.004733\\ \\text{mol}$$",
+    "gdcTip": "Keep the unrounded value $0.0047333\\dots$ in your calculator before dividing by the volume in the next step."
+   },
+   {
+    "part": "(c)",
+    "title": "Calculate concentration of H3PO4",
+    "marks": [
+     "M2"
+    ],
+    "contentLatex": "Divide the moles of $\\text{H}_3\\text{PO}_4$ by its volume in $\\text{dm}^3$:\n$$[\\text{H}_3\\text{PO}_4] = \\frac{0.004733\\ \\text{mol}}{\\left(\\frac{25.00\\ \\text{cm}^3}{1000}\\right)} = 0.1893\\ \\text{mol dm}^{-3}$$",
+    "gdcTip": ""
+   },
+   {
+    "part": "(d)",
+    "title": "Brønsted–Lowry definition",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$\\text{OH}^-$ is a proton ($\\text{H}^+$) acceptor.",
+    "gdcTip": ""
+   }
+  ],
+  "finalAnswerLatex": "**(a)** $\\text{H}_3\\text{PO}_4\\text{(aq)} + \\text{NaOH(aq)} \\rightarrow \\text{NaH}_2\\text{PO}_4\\text{(aq)} + \\text{H}_2\\text{O(l)}$\n**(b)** $\\text{H}_2\\text{PO}_4^-\\text{(aq)} + \\text{H}^+\\text{(aq)} \\rightarrow \\text{H}_3\\text{PO}_4\\text{(aq)}$ and $\\text{H}_2\\text{PO}_4^-\\text{(aq)} + \\text{OH}^-\\text{(aq)} \\rightarrow \\text{HPO}_4^{2-}\\text{(aq)} + \\text{H}_2\\text{O(l)}$\n**(c)** $0.1893\\ \\text{mol dm}^{-3}$\n**(d)** $\\text{OH}^-$ is a proton acceptor.",
+  "msNotes": "For (a), accept the net ionic equation. For (b), accept reactions of $\\text{H}_2\\text{PO}_4^-$ with any acidic, basic, or amphiprotic species such as $\\text{H}_3\\text{O}^+$, $\\text{NH}_3$, or $\\text{H}_2\\text{O}$, and accept $\\text{H}_2\\text{PO}_4^-\\text{(aq)} \\rightarrow \\text{HPO}_4^{2-}\\text{(aq)} + \\text{H}^+\\text{(aq)}$ for M2. For (c), award [2] for the correct final answer ($0.1893\\ \\text{mol dm}^{-3}$).",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2021,
+  "session": "November",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 5,
+  "pdfFile": "IB Chemistry SL Paper 2 November 2021.pdf",
+  "pdfPage": 12,
+  "msFile": "IB Chemistry SL Paper 2 November 2021 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2021 November P2 TZ0 (SL) · Q5",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 8,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 6,
+  "questionType": "short"
+ },
+ {
+  "id": "chem-sl-2021-November-P2-TZ0-Q6",
+  "subtopic": "1.3",
+  "secondarySubtopics": [
+   "9.1",
+   "11.1"
+  ],
+  "archetype": "Solution Concentration & Back Titration",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "Biochemical oxygen demand (BOD) can be determined by the Winkler Method.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Outline what is measured by BOD."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "A student dissolved $0.1240 \\pm 0.0001\\ \\text{g}$ of $\\text{Na}_2\\text{S}_2\\text{O}_3$ to make $1000.0 \\pm 0.4\\ \\text{cm}^3$ of solution to use in the Winkler Method.\n\nDetermine the percentage uncertainty in the molar concentration."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 1,
+    "promptLatex": "A $25.00\\ \\text{cm}^3$ sample of water was treated according to the Winkler Method.\n\nStep I: $2\\text{Mn}^{2+}\\text{(aq)} + \\text{O}_2\\text{(g)} + 4\\text{OH}^-\\text{(aq)} \\rightarrow 2\\text{MnO}_2\\text{(s)} + 2\\text{H}_2\\text{O(l)}$\n\nStep II: $\\text{MnO}_2\\text{(s)} + 2\\text{I}^-\\text{(aq)} + 4\\text{H}^+\\text{(aq)} \\rightarrow \\text{Mn}^{2+}\\text{(aq)} + \\text{I}_2\\text{(aq)} + 2\\text{H}_2\\text{O(l)}$\n\nStep III: $2\\text{S}_2\\text{O}_3^{2-}\\text{(aq)} + \\text{I}_2\\text{(aq)} \\rightarrow 2\\text{I}^-\\text{(aq)} + \\text{S}_4\\text{O}_6^{2-}\\text{(aq)}$\n\nThe iodine produced was titrated with $37.50\\ \\text{cm}^3$ of $5.000 \\times 10^{-4}\\ \\text{mol dm}^{-3}\\ \\text{Na}_2\\text{S}_2\\text{O}_3$.\n\nCalculate the amount, in moles, of $\\text{Na}_2\\text{S}_2\\text{O}_3$ used in the titration."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 1,
+    "promptLatex": "Deduce the mole ratio of $\\text{O}_2$ consumed in step I to $\\text{S}_2\\text{O}_3^{2-}$ used in step III."
+   },
+   {
+    "label": "(c)(iii)",
+    "marks": 2,
+    "promptLatex": "Calculate the concentration of dissolved oxygen, in $\\text{mol dm}^{-3}$, in the sample."
+   },
+   {
+    "label": "(c)(iv)",
+    "marks": 1,
+    "promptLatex": "The three steps of the Winkler Method are redox reactions.\n\nDeduce the reduction half-equation for step II."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Definition of BOD",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "BOD measures the amount of oxygen used (by microorganisms) to decompose the organic matter in water.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Percentage Uncertainties of Mass and Volume",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Calculate the percentage uncertainty for each measurement:\n\n$$\\text{Percentage uncertainty in mass} = \\frac{0.0001\\ \\text{g}}{0.1240\\ \\text{g}} \\times 100\\% = 0.08\\%$$\n\n$$\\text{Percentage uncertainty in volume} = \\frac{0.4\\ \\text{cm}^3}{1000.0\\ \\text{cm}^3} \\times 100\\% = 0.04\\%$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Total Percentage Uncertainty in Concentration",
+    "marks": [
+     "M2"
+    ],
+    "contentLatex": "Since molar concentration $c = \\frac{m}{M \\times V}$ involves multiplication/division, sum the percentage uncertainties (assuming negligible uncertainty in molar mass $M$):\n\n$$\\text{Total percentage uncertainty} = 0.08\\% + 0.04\\% = 0.12\\%\\ \\text{(or } 0.1\\%\\text{)}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Moles of Sodium Thiosulfate",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Convert the volume from $\\text{cm}^3$ to $\\text{dm}^3$ and multiply by the molar concentration:\n\n$$n(\\text{Na}_2\\text{S}_2\\text{O}_3) = \\frac{37.50\\ \\text{cm}^3}{1000} \\times 5.000 \\times 10^{-4}\\ \\text{mol dm}^{-3} = 1.875 \\times 10^{-5}\\ \\text{mol}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Stoichiometric Mole Ratio",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Link the stoichiometry across Steps I, II, and III:\n- Step I: $1\\ \\text{mol}\\ \\text{O}_2 \\rightarrow 2\\ \\text{mol}\\ \\text{MnO}_2$\n- Step II: $2\\ \\text{mol}\\ \\text{MnO}_2 \\rightarrow 2\\ \\text{mol}\\ \\text{I}_2$\n- Step III: $2\\ \\text{mol}\\ \\text{I}_2$ reacts with $4\\ \\text{mol}\\ \\text{S}_2\\text{O}_3^{2-}$\n\nTherefore, the mole ratio of $\\text{O}_2 : \\text{S}_2\\text{O}_3^{2-}$ is **$1:4$**.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(iii)",
+    "title": "Moles of Dissolved Oxygen",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Using the $1:4$ mole ratio from (c)(ii), calculate the moles of $\\text{O}_2$ in the $25.00\\ \\text{cm}^3$ sample:\n\n$$n(\\text{O}_2) = 1.875 \\times 10^{-5}\\ \\text{mol} \\times \\frac{1}{4} = 4.688 \\times 10^{-6}\\ \\text{mol}$$",
+    "gdcTip": "Keep the unrounded value $4.6875 \\times 10^{-6}$ stored in your calculator for the next step."
+   },
+   {
+    "part": "(c)(iii)",
+    "title": "Concentration of Dissolved Oxygen",
+    "marks": [
+     "M2"
+    ],
+    "contentLatex": "Divide the moles of $\\text{O}_2$ by the volume of the water sample in $\\text{dm}^3$:\n\n$$[\\text{O}_2] = \\frac{4.688 \\times 10^{-6}\\ \\text{mol}}{\\frac{25.00\\ \\text{cm}^3}{1000}} = 1.875 \\times 10^{-4}\\ \\text{mol dm}^{-3}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(iv)",
+    "title": "Reduction Half-Equation for Step II",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "In Step II, manganese is reduced from $+4$ in $\\text{MnO}_2$ to $+2$ in $\\text{Mn}^{2+}$:\n\n$$\\text{MnO}_2\\text{(s)} + 2\\text{e}^- + 4\\text{H}^+\\text{(aq)} \\rightarrow \\text{Mn}^{2+}\\text{(aq)} + 2\\text{H}_2\\text{O(l)}$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)** Amount of oxygen used to decompose the organic matter in water\n\n**(b)** $0.12\\%$ (or $0.1\\%$)\n\n**(c)(i)** $1.875 \\times 10^{-5}\\ \\text{mol}$\n\n**(c)(ii)** $1:4$\n\n**(c)(iii)** $1.875 \\times 10^{-4}\\ \\text{mol dm}^{-3}$\n\n**(c)(iv)** $\\text{MnO}_2\\text{(s)} + 2\\text{e}^- + 4\\text{H}^+\\text{(aq)} \\rightarrow \\text{Mn}^{2+}\\text{(aq)} + 2\\text{H}_2\\text{O(l)}$",
+  "msNotes": "Part (b): Award [2] for the correct final answer. Accept fractional uncertainties for M1 (i.e., $0.0008$ OR $0.0004$). Part (c)(ii): Accept \"$4\\ \\text{mol}\\ \\text{S}_2\\text{O}_3^{2-} : 1\\ \\text{mol}\\ \\text{O}_2$\", but do not accept just $4:1$. Part (c)(iii): Award [2] for the correct final answer.",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2021,
+  "session": "November",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 6,
+  "pdfFile": "IB Chemistry SL Paper 2 November 2021.pdf",
+  "pdfPage": 13,
+  "msFile": "IB Chemistry SL Paper 2 November 2021 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2021 November P2 TZ0 (SL) · Q6",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 1,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 8,
+  "questionType": "short"
+ },
+ {
+  "id": "chem-sl-2021-November-P2-TZ0-Q7",
+  "subtopic": "10.2",
+  "secondarySubtopics": [
+   "5.1"
+  ],
+  "archetype": "Alkanes, Alkenes & Free-Radical/Addition Reactions",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "Alkanes undergo combustion and substitution.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Determine the molar enthalpy of combustion of an alkane if $8.75 \\times 10^{-4}$ moles are burned, raising the temperature of $20.0\\ \\text{g}$ of water by $57.3\\ {}^\\circ\\text{C}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Formulate equations for the two propagation steps and one termination step in the formation of chloroethane from ethane."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Calculate the heat energy absorbed by the water",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Use $q = mc\\Delta T$ with the mass of water ($m = 20.0\\ \\text{g}$), the specific heat capacity of water ($c = 4.18\\ \\text{J g}^{-1}\\ {}^\\circ\\text{C}^{-1}$), and the temperature change ($\\Delta T = 57.3\\ {}^\\circ\\text{C}$):\n$$q = 20.0\\ \\text{g} \\times 4.18\\ \\text{J g}^{-1}\\ {}^\\circ\\text{C}^{-1} \\times 57.3\\ {}^\\circ\\text{C} = 4790\\ \\text{J}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Determine the molar enthalpy of combustion",
+    "marks": [
+     "M2"
+    ],
+    "contentLatex": "Convert $q$ to kilojoules and divide by the moles of alkane burned, including a negative sign because combustion is exothermic:\n$$\\Delta H_c = -\\frac{\\frac{4790\\ \\text{J}}{1000}}{8.75 \\times 10^{-4}\\ \\text{mol}} = -5470\\ \\text{kJ mol}^{-1}$$",
+    "gdcTip": "Keep the unrounded value $4790.28\\ \\text{J}$ in your calculator; dividing by $1000 \\times 8.75 \\times 10^{-4}$ gives $-5474.6\\ \\text{kJ mol}^{-1}$, which rounds to $-5470\\ \\text{kJ mol}^{-1}$ (to 3 significant figures)."
+   },
+   {
+    "part": "(b)",
+    "title": "Formulate the two propagation steps",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "In the first propagation step, a chlorine radical abstracts a hydrogen atom from ethane to form an ethyl radical and hydrogen chloride:\n$$\\text{Cl}\\cdot + \\text{C}_2\\text{H}_6 \\rightarrow \\cdot\\text{C}_2\\text{H}_5 + \\text{HCl}$$\n\nIn the second propagation step, the ethyl radical reacts with a chlorine molecule to form chloroethane and regenerate a chlorine radical:\n$$\\cdot\\text{C}_2\\text{H}_5 + \\text{Cl}_2 \\rightarrow \\text{Cl}\\cdot + \\text{C}_2\\text{H}_5\\text{Cl}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Formulate one termination step",
+    "marks": [
+     "M3"
+    ],
+    "contentLatex": "Any equation showing two free radicals combining to form a stable molecule is accepted:\n$$\\cdot\\text{C}_2\\text{H}_5 + \\text{Cl}\\cdot \\rightarrow \\text{C}_2\\text{H}_5\\text{Cl}$$\n\n**OR**\n$$\\text{Cl}\\cdot + \\text{Cl}\\cdot \\rightarrow \\text{Cl}_2$$\n\n**OR**\n$$\\cdot\\text{C}_2\\text{H}_5 + \\cdot\\text{C}_2\\text{H}_5 \\rightarrow \\text{C}_4\\text{H}_{10}$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)** $\\Delta H_c = -5470\\ \\text{kJ mol}^{-1}$\n\n**(b)** Propagation: $\\text{Cl}\\cdot + \\text{C}_2\\text{H}_6 \\rightarrow \\cdot\\text{C}_2\\text{H}_5 + \\text{HCl}$ and $\\cdot\\text{C}_2\\text{H}_5 + \\text{Cl}_2 \\rightarrow \\text{Cl}\\cdot + \\text{C}_2\\text{H}_5\\text{Cl}$; Termination (any one): $\\cdot\\text{C}_2\\text{H}_5 + \\text{Cl}\\cdot \\rightarrow \\text{C}_2\\text{H}_5\\text{Cl}$ (or $\\text{Cl}\\cdot + \\text{Cl}\\cdot \\rightarrow \\text{Cl}_2$ or $\\cdot\\text{C}_2\\text{H}_5 + \\cdot\\text{C}_2\\text{H}_5 \\rightarrow \\text{C}_4\\text{H}_{10}$).",
+  "msNotes": "Part (a): Award [2] for the correct final answer. Accept answers in the range -5470 to -5480 kJ mol^-1. Accept the correct answer in any units, e.g. -5.47 MJ mol^-1 or -5.47 x 10^6 J mol^-1.\nPart (b): Do not penalize an incorrectly placed radical sign, e.g. C2H5·.",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2021,
+  "session": "November",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 7,
+  "pdfFile": "IB Chemistry SL Paper 2 November 2021.pdf",
+  "pdfPage": 14,
+  "msFile": "IB Chemistry SL Paper 2 November 2021 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2021 November P2 TZ0 (SL) · Q7",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 10,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 5,
+  "questionType": "short"
+ },
+ {
+  "id": "chem-sl-2021-November-P2-TZ0-Q8",
+  "subtopic": "2.2",
+  "secondarySubtopics": [
+   "2.1"
+  ],
+  "archetype": "Electron Configurations & Orbitals",
+  "difficulty": "Easy",
+  "diagramImages": [
+   "assets/pages/chemistry/chem-sl-2021-November-P2-TZ0_Q8_p15_fig1.png"
+  ],
+  "statementLatex": "Fast moving helium nuclei ($^4\\text{He}^{2+}$) were fired at a thin piece of gold foil with most passing undeflected but a few deviating largely from their path. The diagram illustrates this historic experiment.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Suggest what can be concluded about the gold atom from this experiment.\n\nMost $^4\\text{He}^{2+}$ passing straight through:\n\nVery few $^4\\text{He}^{2+}$ deviating largely from their path:"
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 2,
+    "promptLatex": "Subsequent experiments showed electrons existing in energy levels occupying various orbital shapes.\n\nSketch diagrams of $1\\text{s}$, $2\\text{s}$ and $2\\text{p}$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "State the electron configuration of copper."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Conclusion from undeflected $^4\\text{He}^{2+}$ nuclei",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Most $^4\\text{He}^{2+}$ passing straight through shows that **most of the atom is empty space** (OR the space between nuclei is much larger than $^4\\text{He}^{2+}$ particles, OR the nucleus/centre is (very) small (compared to the size of the atom)).",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Conclusion from largely deflected $^4\\text{He}^{2+}$ nuclei",
+    "marks": [
+     "MP2"
+    ],
+    "contentLatex": "Very few $^4\\text{He}^{2+}$ deviating largely from their path shows that the **nucleus/centre is positive** (and repels $^4\\text{He}^{2+}$ particles) (OR the nucleus/centre is (more) dense/heavy (than $^4\\text{He}^{2+}$ particles and deflects them), OR the nucleus/centre is (very) small (compared to the size of the atom)).\n\n*(Note: Two distinct reasons must be given for MP1 and MP2.)*",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Sketching $1\\text{s}$ and $2\\text{s}$ orbitals",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Draw both the **$1\\text{s}$ and $2\\text{s}$ orbitals as spheres** (circles in 2D), with the $2\\text{s}$ sphere drawn larger than the $1\\text{s}$ sphere.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Sketching the $2\\text{p}$ orbital",
+    "marks": [
+     "MP2"
+    ],
+    "contentLatex": "Draw one or more **$2\\text{p}$ orbital(s) as figure-of-8 (dumbbell) shape(s)** in any orientation ($p_x$, $p_y$, or $p_z$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Electron configuration of copper",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Copper ($Z = 29$) has an exception to the expected filling order because a full $3\\text{d}$ subshell ($3\\text{d}^{10}$) with a half-filled $4\\text{s}$ subshell ($4\\text{s}^1$) is lower in energy:\n$$1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^6 4\\text{s}^1 3\\text{d}^{10} \\quad \\text{OR} \\quad [\\text{Ar}]\\ 4\\text{s}^1 3\\text{d}^{10}$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)** Most passing straight through: most of the atom is empty space; very few deviating largely: the nucleus is positive (and repels $^4\\text{He}^{2+}$) / very dense / very small.\n\n**(b)(i)** $1\\text{s}$ and $2\\text{s}$ drawn as spheres (with $2\\text{s}$ larger than $1\\text{s}$); $2\\text{p}$ drawn as a figure-of-8 (dumbbell) shape in any orientation ($p_x$, $p_y$, or $p_z$).\n\n**(b)(ii)** $1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^6 4\\text{s}^1 3\\text{d}^{10}$ (or $[\\text{Ar}]\\ 4\\text{s}^1 3\\text{d}^{10}$).",
+  "msNotes": "For (a): Do not accept the same reason for both M1 and M2. Accept \"most of the atom is an electron cloud\" for M1. Do not accept only \"nucleus repels $^4\\text{He}^{2+}$ particles\" for M2. For (b)(ii): Accept configuration written with $3\\text{d}$ before $4\\text{s}$ (e.g., $1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^6 3\\text{d}^{10} 4\\text{s}^1$ or $[\\text{Ar}]\\ 3\\text{d}^{10} 4\\text{s}^1$).",
+  "level": "SL",
+  "syllabus": "2016",
+  "year": 2021,
+  "session": "November",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 8,
+  "pdfFile": "IB Chemistry SL Paper 2 November 2021.pdf",
+  "pdfPage": 15,
+  "msFile": "IB Chemistry SL Paper 2 November 2021 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2021 November P2 TZ0 (SL) · Q8",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 2,
+  "hasDiagram": true,
+  "options": [],
+  "marks": 5,
+  "questionType": "short"
+ }
+]

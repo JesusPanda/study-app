@@ -686,7 +686,7 @@
     "group": "Group 4 · Sciences",
     "groupNum": 4,
     "icon": "flask",
-    "tagline": "Stoichiometry, bonding, energetics, kinetics, organic chemistry, and spectroscopy (Topics 1–21).",
+    "tagline": "Stoichiometry, bonding, energetics, kinetics, organic chemistry, and spectroscopy: Topics 1–21 + Options (2016 syllabus) and Structure 1–3 & Reactivity 1–3 (2025 syllabus).",
     "accent": "amber",
     "bundlePath": "data/chemistry/bundle.js",
     "jsonPath": "data/chemistry/all_problems.json",
@@ -701,8 +701,8 @@
     "papers": [
       {
         "code": "P1",
-        "label": "Paper 1 (MCQ · No Calc)",
-        "shortLabel": "P1 · MCQ",
+        "label": "Paper 1 (MCQ · No Calc · 2016 syllabus)",
+        "shortLabel": "P1 · MCQ (2016)",
         "badge": "No Calc · MCQ",
         "calculator": false,
         "hlOnly": false,
@@ -712,6 +712,30 @@
         "hlMinutes": 60
       },
       {
+        "code": "P1A",
+        "label": "Paper 1A (MCQ · Calc · 2025 syllabus)",
+        "shortLabel": "P1A · MCQ (2025)",
+        "badge": "Calc · MCQ",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 30,
+        "slMinutes": 50,
+        "hlMarks": 40,
+        "hlMinutes": 65
+      },
+      {
+        "code": "P1B",
+        "label": "Paper 1B (Data-Based · Calc · 2025 syllabus)",
+        "shortLabel": "P1B · Data (2025)",
+        "badge": "Calc · Data-based",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 25,
+        "slMinutes": 40,
+        "hlMarks": 35,
+        "hlMinutes": 55
+      },
+      {
         "code": "P2",
         "label": "Paper 2 (Structured & Extended · Calc)",
         "shortLabel": "P2 · Structured",
@@ -719,14 +743,14 @@
         "calculator": true,
         "hlOnly": false,
         "slMarks": 50,
-        "slMinutes": 75,
+        "slMinutes": 90,
         "hlMarks": 90,
-        "hlMinutes": 135
+        "hlMinutes": 150
       },
       {
         "code": "P3",
-        "label": "Paper 3 (Experimental & Option · Calc)",
-        "shortLabel": "P3 · Data & Option",
+        "label": "Paper 3 (Experimental & Option · Calc · 2016 syllabus)",
+        "shortLabel": "P3 · Data & Option (2016)",
         "badge": "Calc · Practical/Option",
         "calculator": true,
         "hlOnly": false,
@@ -972,6 +996,82 @@
           { "code": "Opt B", "name": "Option B · Biochemistry", "level": "SL" },
           { "code": "Opt C", "name": "Option C · Energy", "level": "SL" },
           { "code": "Opt D", "name": "Option D · Medicinal Chemistry", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 23,
+        "name": "Structure 1 · Models of the Particulate Nature of Matter (2025 syllabus)",
+        "short": "Structure 1",
+        "level": "SL",
+        "numbered": false,
+        "subtopics": [
+          { "code": "S1.1", "name": "Introduction to the Particulate Nature of Matter", "level": "SL" },
+          { "code": "S1.2", "name": "The Nuclear Atom", "level": "SL" },
+          { "code": "S1.3", "name": "Electron Configurations", "level": "SL" },
+          { "code": "S1.4", "name": "Counting Particles by Mass: The Mole", "level": "SL" },
+          { "code": "S1.5", "name": "Ideal Gases", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 24,
+        "name": "Structure 2 · Models of Bonding & Structure (2025 syllabus)",
+        "short": "Structure 2",
+        "level": "SL",
+        "numbered": false,
+        "subtopics": [
+          { "code": "S2.1", "name": "The Ionic Model", "level": "SL" },
+          { "code": "S2.2", "name": "The Covalent Model", "level": "SL" },
+          { "code": "S2.3", "name": "The Metallic Model", "level": "SL" },
+          { "code": "S2.4", "name": "From Models to Materials", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 25,
+        "name": "Structure 3 · Classification of Matter (2025 syllabus)",
+        "short": "Structure 3",
+        "level": "SL",
+        "numbered": false,
+        "subtopics": [
+          { "code": "S3.1", "name": "The Periodic Table: Classification of Elements", "level": "SL" },
+          { "code": "S3.2", "name": "Functional Groups: Classification of Organic Compounds", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 26,
+        "name": "Reactivity 1 · What Drives Chemical Reactions? (2025 syllabus)",
+        "short": "Reactivity 1",
+        "level": "SL",
+        "numbered": false,
+        "subtopics": [
+          { "code": "R1.1", "name": "Measuring Enthalpy Changes", "level": "SL" },
+          { "code": "R1.2", "name": "Energy Cycles in Reactions", "level": "SL" },
+          { "code": "R1.3", "name": "Energy from Fuels", "level": "SL" },
+          { "code": "R1.4", "name": "Entropy & Spontaneity", "level": "HL" }
+        ]
+      },
+      {
+        "topic": 27,
+        "name": "Reactivity 2 · How Much, How Fast & How Far? (2025 syllabus)",
+        "short": "Reactivity 2",
+        "level": "SL",
+        "numbered": false,
+        "subtopics": [
+          { "code": "R2.1", "name": "How Much? The Amount of Chemical Change", "level": "SL" },
+          { "code": "R2.2", "name": "How Fast? The Rate of Chemical Change", "level": "SL" },
+          { "code": "R2.3", "name": "How Far? The Extent of Chemical Change", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 28,
+        "name": "Reactivity 3 · Mechanisms of Chemical Change (2025 syllabus)",
+        "short": "Reactivity 3",
+        "level": "SL",
+        "numbered": false,
+        "subtopics": [
+          { "code": "R3.1", "name": "Proton Transfer Reactions", "level": "SL" },
+          { "code": "R3.2", "name": "Electron Transfer Reactions", "level": "SL" },
+          { "code": "R3.3", "name": "Electron Sharing Reactions", "level": "SL" },
+          { "code": "R3.4", "name": "Electron-Pair Sharing Reactions", "level": "SL" }
         ]
       }
     ]

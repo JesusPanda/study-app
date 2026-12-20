@@ -1,0 +1,947 @@
+[
+ {
+  "id": "chem-hl-2022-May-P2-TZ2-Q3",
+  "subtopic": "19.1",
+  "secondarySubtopics": [
+   "9.2"
+  ],
+  "archetype": "Standard Electrode Potentials, Cell Voltage & Delta G = -nFE",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "Standard electrode potential values, $E^\\ominus$, can be used to predict spontaneity.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "Iron(II) is oxidized by bromine.\n\n$$2\\text{Fe}^{2+}\\text{(aq)} + \\text{Br}_2\\text{(l)} \\rightleftharpoons 2\\text{Fe}^{3+}\\text{(aq)} + 2\\text{Br}^-\\text{(aq)}$$\n\nCalculate the $E^\\ominus_{\\text{cell}}$, in V, for the reaction using section 24 of the data booklet."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Determine, giving a reason, if iodine will also oxidize iron(II)."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 2,
+    "promptLatex": "Molten zinc chloride undergoes electrolysis in an electrolytic cell at $450\\ {}^\\circ\\text{C}$.\n\nDeduce the half-equations for the reaction at each electrode.\n\nCathode (negative electrode):\n\nAnode (positive electrode):"
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 2,
+    "promptLatex": "Deduce the overall cell reaction including state symbols. Use section 7 of the data booklet."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Calculate standard cell potential",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "From section 24 of the data booklet:\n\n$$E^\\ominus(\\text{Br}_2 / \\text{Br}^-) = +1.09\\ \\text{V}$$\n$$E^\\ominus(\\text{Fe}^{3+} / \\text{Fe}^{2+}) = +0.77\\ \\text{V}$$\n\nSince $\\text{Br}_2$ is reduced (cathode) and $\\text{Fe}^{2+}$ is oxidized (anode):\n\n$$E^\\ominus_{\\text{cell}} = E^\\ominus_{\\text{reduction}} - E^\\ominus_{\\text{oxidation}} = 1.09 - 0.77 = 0.32\\ \\text{V}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Predict spontaneity for iodine and iron(II)",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "**No**, iodine will not oxidize iron(II) (the reaction $2\\text{Fe}^{2+}\\text{(aq)} + \\text{I}_2\\text{(s)} \\rightarrow 2\\text{Fe}^{3+}\\text{(aq)} + 2\\text{I}^-\\text{(aq)}$ is non-spontaneous), because from section 24 of the data booklet $E^\\ominus(\\text{I}_2 / \\text{I}^-) = +0.54\\ \\text{V}$, so:\n\n$$E^\\ominus_{\\text{cell}} = 0.54 - 0.77 = -0.23\\ \\text{V} < 0$$\n\n**Alternative explanation:** No, because the standard reduction potential of $\\text{I}_2$ ($+0.54\\ \\text{V}$) is lower than that of $\\text{Fe}^{3+}$ ($+0.77\\ \\text{V}$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Deduce electrode half-equations",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "At $450\\ {}^\\circ\\text{C}$, zinc has melted (section 7 gives the melting point of zinc as $419.5\\ {}^\\circ\\text{C}$), so zinc is formed as a liquid:\n\n- **Cathode (negative electrode, reduction):** $\\text{Zn}^{2+} + 2\\text{e}^- \\rightarrow \\text{Zn(l)}$ (**[MP1]**)\n- **Anode (positive electrode, oxidation):** $2\\text{Cl}^- \\rightarrow \\text{Cl}_2\\text{(g)} + 2\\text{e}^-$ (or $\\text{Cl}^- \\rightarrow \\frac{1}{2}\\text{Cl}_2\\text{(g)} + \\text{e}^-$) (**[MP2]**)",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Deduce overall cell equation with state symbols",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Combining the two half-equations for molten $\\text{ZnCl}_2$ at $450\\ {}^\\circ\\text{C}$:\n\n$$\\text{ZnCl}_2\\text{(l)} \\rightarrow \\text{Zn(l)} + \\text{Cl}_2\\text{(g)}$$\n\n- Correctly balanced equation (**[MP1]**)\n- Correct state symbols: $\\text{(l)}$ for $\\text{ZnCl}_2$, $\\text{(l)}$ for $\\text{Zn}$ (since $450\\ {}^\\circ\\text{C} > 419.5\\ {}^\\circ\\text{C}$ from section 7), and $\\text{(g)}$ for $\\text{Cl}_2$ (**[MP2]**)",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)(i)** $0.32\\ \\text{V}$  \n**(a)(ii)** No; $E^\\ominus_{\\text{cell}} = -0.23\\ \\text{V} < 0$ (or the reduction potential of $\\text{I}_2$ is lower than that of $\\text{Fe}^{3+}$, $0.54\\ \\text{V} < 0.77\\ \\text{V}$)  \n**(b)(i)** Cathode: $\\text{Zn}^{2+} + 2\\text{e}^- \\rightarrow \\text{Zn(l)}$; Anode: $2\\text{Cl}^- \\rightarrow \\text{Cl}_2\\text{(g)} + 2\\text{e}^-$  \n**(b)(ii)** $\\text{ZnCl}_2\\text{(l)} \\rightarrow \\text{Zn(l)} + \\text{Cl}_2\\text{(g)}$",
+  "msNotes": "(a)(ii): Accept \"standard electrode potential of I2 lower / less positive than iron\".\n(b)(i): For the anode, accept either 2Cl- -> Cl2(g) + 2e- or Cl- -> 1/2 Cl2(g) + e-.\n(b)(ii): Accept ionic equation (Zn2+(l) + 2Cl-(l) -> Zn(l) + Cl2(g)).",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 3,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2022.pdf",
+  "pdfPage": 8,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2022 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2022 May P2 TZ2 (HL) · Q3",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 19,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 6,
+  "questionType": "short"
+ },
+ {
+  "id": "chem-hl-2022-May-P2-TZ2-Q4",
+  "subtopic": "16.1",
+  "secondarySubtopics": [
+   "6.1",
+   "7.1",
+   "15.2",
+   "17.1"
+  ],
+  "archetype": "Rate Expressions, Orders of Reaction & Initial Rates",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "Hydrogen and iodine react to form hydrogen iodide.\n\n$$\\text{H}_2\\text{(g)} + \\text{I}_2\\text{(g)} \\rightleftharpoons 2\\text{HI(g)}$$",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "The following experimental data was obtained.\n\n| Experiment | Initial concentration of $\\text{H}_2$ / $\\text{mol dm}^{-3}$ | Initial concentration of $\\text{I}_2$ / $\\text{mol dm}^{-3}$ | Initial rate / $\\text{mol dm}^{-3}\\text{ s}^{-1}$ |\n| --- | --- | --- | --- |\n| 1 | $2.0 \\times 10^{-3}$ | $3.0 \\times 10^{-3}$ | $1.2 \\times 10^{-6}$ |\n| 2 | $6.0 \\times 10^{-3}$ | $3.0 \\times 10^{-3}$ | $3.6 \\times 10^{-6}$ |\n| 3 | $6.0 \\times 10^{-3}$ | $6.0 \\times 10^{-3}$ | $7.2 \\times 10^{-6}$ |\n\nDeduce the order of reaction with respect to hydrogen."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Deduce the rate expression for the reaction."
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 2,
+    "promptLatex": "Calculate the value of the rate constant stating its units."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "State **two** conditions necessary for a successful collision between reactants."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "State the equilibrium constant expression, $K_c$, for this reaction."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 1,
+    "promptLatex": "Consider the reaction of hydrogen with solid iodine.\n\n$$\\text{H}_2\\text{(g)} + \\text{I}_2\\text{(s)} \\rightleftharpoons 2\\text{HI(g)} \\qquad \\Delta H^\\ominus = +53.0\\ \\text{kJ mol}^{-1}$$\n\nCalculate the entropy change of reaction, $\\Delta S^\\ominus$, in $\\text{J K}^{-1}\\text{ mol}^{-1}$.\n\n| Species | $S^\\ominus$ / $\\text{J K}^{-1}\\text{ mol}^{-1}$ |\n| --- | --- |\n| $\\text{H}_2\\text{(g)}$ | $130.6$ |\n| $\\text{I}_2\\text{(s)}$ | $116.1$ |\n| $\\text{HI(g)}$ | $206.6$ |"
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 1,
+    "promptLatex": "Predict, giving a reason, how the value of the $\\Delta S^\\ominus_{\\text{reaction}}$ would be affected if $\\text{I}_2\\text{(g)}$ were used as a reactant."
+   },
+   {
+    "label": "(d)(iii)",
+    "marks": 1,
+    "promptLatex": "Calculate the Gibbs free energy change, $\\Delta G^\\ominus$, in $\\text{kJ mol}^{-1}$, for the reaction at $298\\ \\text{K}$. Use section 1 of the data booklet."
+   },
+   {
+    "label": "(d)(iv)",
+    "marks": 2,
+    "promptLatex": "Calculate the equilibrium constant, $K_c$, for this reaction at $298\\ \\text{K}$. Use your answer to (d)(iii) and sections 1 and 2 of the data booklet.\n\n(If you did not obtain an answer to (d)(iii) use a value of $2.0\\ \\text{kJ mol}^{-1}$, although this is not the correct answer)."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Deduce order with respect to hydrogen",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Comparing experiments $1$ and $2$, $[\\text{I}_2]$ remains constant at $3.0 \\times 10^{-3}\\ \\text{mol dm}^{-3}$ while $[\\text{H}_2]$ increases by a factor of $3$ (from $2.0 \\times 10^{-3}$ to $6.0 \\times 10^{-3}\\ \\text{mol dm}^{-3}$). The initial rate also increases by a factor of $3$ (from $1.2 \\times 10^{-6}$ to $3.6 \\times 10^{-6}\\ \\text{mol dm}^{-3}\\text{ s}^{-1}$).\n\nTherefore, the reaction is **first order** with respect to hydrogen.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Deduce the rate expression",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Comparing experiments $2$ and $3$, $[\\text{H}_2]$ remains constant at $6.0 \\times 10^{-3}\\ \\text{mol dm}^{-3}$ while $[\\text{I}_2]$ doubles (from $3.0 \\times 10^{-3}$ to $6.0 \\times 10^{-3}\\ \\text{mol dm}^{-3}$), and the initial rate also doubles (from $3.6 \\times 10^{-6}$ to $7.2 \\times 10^{-6}\\ \\text{mol dm}^{-3}\\text{ s}^{-1}$). Thus, the reaction is also first order with respect to $\\text{I}_2$.\n\n$$\\text{Rate} = k[\\text{H}_2][\\text{I}_2]$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Calculate the rate constant and its units",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Substitute data from experiment $1$ into the rate expression:\n\n$$k = \\frac{\\text{Rate}}{[\\text{H}_2][\\text{I}_2]} = \\frac{1.2 \\times 10^{-6}\\ \\text{mol dm}^{-3}\\text{ s}^{-1}}{2.0 \\times 10^{-3}\\ \\text{mol dm}^{-3} \\times 3.0 \\times 10^{-3}\\ \\text{mol dm}^{-3}} = 0.20$$\n\nDetermining the units:\n\n$$\\text{Units} = \\frac{\\text{mol dm}^{-3}\\text{ s}^{-1}}{(\\text{mol dm}^{-3})^2} = \\text{mol}^{-1}\\text{ dm}^3\\text{ s}^{-1}$$\n\nSo $k = 0.20\\ \\text{mol}^{-1}\\text{ dm}^3\\text{ s}^{-1}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "State two conditions for a successful collision",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "The colliding particles must have:\n1. Kinetic energy greater than or equal to the activation energy ($E \\ge E_a$).\n2. Appropriate (collision) geometry / correct orientation.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "State the equilibrium constant expression",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "$$K_c = \\frac{[\\text{HI}]^2}{[\\text{H}_2][\\text{I}_2]}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Calculate the standard entropy change of reaction",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Using $\\Delta S^\\ominus_{\\text{reaction}} = \\sum S^\\ominus(\\text{products}) - \\sum S^\\ominus(\\text{reactants})$:\n\n$$\\Delta S^\\ominus_{\\text{reaction}} = 2 \\times 206.6 - (130.6 + 116.1) = 413.2 - 246.7 = 166.5\\ \\text{J K}^{-1}\\text{ mol}^{-1}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Predict effect of using gaseous iodine on entropy change",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "$\\Delta S^\\ominus_{\\text{reaction}}$ would be **lower / less positive** because there is the same number of moles of gas on both sides of the equation (or because a solid has less entropy than a gas, so starting with $\\text{I}_2\\text{(g)}$ increases the entropy of the reactants).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(iii)",
+    "title": "Calculate Gibbs free energy change at 298 K",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Using $\\Delta G^\\ominus = \\Delta H^\\ominus - T\\Delta S^\\ominus$ from section 1 of the data booklet, converting $\\Delta S^\\ominus$ to $\\text{kJ K}^{-1}\\text{ mol}^{-1}$ ($166.5\\ \\text{J K}^{-1}\\text{ mol}^{-1} = 0.1665\\ \\text{kJ K}^{-1}\\text{ mol}^{-1}$):\n\n$$\\Delta G^\\ominus = 53.0\\ \\text{kJ mol}^{-1} - (298\\ \\text{K} \\times 0.1665\\ \\text{kJ K}^{-1}\\text{ mol}^{-1}) = 53.0 - 49.617 = 3.4\\ \\text{kJ mol}^{-1}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(iv)",
+    "title": "Calculate the equilibrium constant at 298 K",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Using $\\Delta G^\\ominus = -RT \\ln K_c$ from section 1 of the data booklet with $R = 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1}$ (section 2) and $\\Delta G^\\ominus = 3.4 \\times 10^3\\ \\text{J mol}^{-1}$:\n\n$$\\ln K_c = -\\frac{\\Delta G^\\ominus}{RT} = -\\frac{3.4 \\times 10^3\\ \\text{J mol}^{-1}}{8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1} \\times 298\\ \\text{K}} = -1.37$$\n\nTaking the exponential:\n\n$$K_c = e^{-1.37} = 0.25$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)(i)** first order; **(a)(ii)** $\\text{Rate} = k[\\text{H}_2][\\text{I}_2]$; **(a)(iii)** $0.20\\ \\text{mol}^{-1}\\text{ dm}^3\\text{ s}^{-1}$; **(b)** $E \\ge E_a$ and correct collision geometry/orientation; **(c)** $K_c = \\frac{[\\text{HI}]^2}{[\\text{H}_2][\\text{I}_2]}$; **(d)(i)** $166.5\\ \\text{J K}^{-1}\\text{ mol}^{-1}$; **(d)(ii)** $\\Delta S^\\ominus_{\\text{reaction}}$ lower/less positive because same number of moles of gas (or solid has less entropy than gas); **(d)(iii)** $3.4\\ \\text{kJ mol}^{-1}$; **(d)(iv)** $0.25$",
+  "msNotes": "In (d)(iv), award [2] for $0.45$ if the candidate used the fallback value of $2.0\\ \\text{kJ mol}^{-1}$ for $\\Delta G^\\ominus$.",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 4,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2022.pdf",
+  "pdfPage": 9,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2022 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2022 May P2 TZ2 (HL) · Q4",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 16,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 11,
+  "questionType": "extended"
+ },
+ {
+  "id": "chem-hl-2022-May-P2-TZ2-Q5",
+  "subtopic": "12.1",
+  "secondarySubtopics": [
+   "2.2",
+   "9.1",
+   "4.5"
+  ],
+  "archetype": "Successive Ionization Energies & Convergence Limits (E = hv)",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "Iron(II) disulfide, $\\text{FeS}_2$, has been mistaken for gold.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "State the full electronic configuration of $\\text{Fe}^{2+}$."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "Explain why there is a large increase from the 8th to the 9th ionization energy of iron."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Calculate the oxidation state of sulfur in iron(II) disulfide, $\\text{FeS}_2$."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Describe the bonding in iron, $\\text{Fe(s)}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Electronic configuration of Fe2+",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "A neutral iron atom ($Z = 26$) has the full electronic configuration $1\\text{s}^2\\ 2\\text{s}^2\\ 2\\text{p}^6\\ 3\\text{s}^2\\ 3\\text{p}^6\\ 3\\text{d}^6\\ 4\\text{s}^2$. When forming $\\text{Fe}^{2+}$, the two $4\\text{s}$ electrons are lost first, giving:\n\n$$1\\text{s}^2\\ 2\\text{s}^2\\ 2\\text{p}^6\\ 3\\text{s}^2\\ 3\\text{p}^6\\ 3\\text{d}^6$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Reason for jump between 8th and 9th ionization energies",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "The first 8 electrons removed from iron are the two $4\\text{s}$ and six $3\\text{d}$ electrons. The 9th electron is removed from the $n = 3$ ($3\\text{p}$) sub-level/inner shell (resulting in a large jump in ionization energy).\n\nAny **two** of the following reasons:\n- For $\\text{IE}_9$, the electron is in a lower energy level **OR** is removed from a more stable/full electron level.\n- For $\\text{IE}_9$, the electron is closer to the nucleus **OR** is more tightly held by the nucleus.\n- For $\\text{IE}_9$, there is less shielding by (complete) inner levels.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Oxidation state of sulfur in FeS2",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Since iron is in the $+2$ oxidation state in iron(II) disulfide, let $x$ be the oxidation state of each sulfur atom:\n\n$$(+2) + 2x = 0 \\implies 2x = -2 \\implies x = -1$$\n\nTherefore, the oxidation state of sulfur is $-1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Metallic bonding in Fe(s)",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Iron exhibits metallic bonding, which is the **electrostatic attraction** (or hold) between a (lattice of) **positive ions/cations** AND **delocalized (valence) electrons**.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)(i)** $1\\text{s}^2\\ 2\\text{s}^2\\ 2\\text{p}^6\\ 3\\text{s}^2\\ 3\\text{p}^6\\ 3\\text{d}^6$  \n**(a)(ii)** Any two of: for $\\text{IE}_9$, the electron is in a lower energy level (or more stable/full electron level); the electron is closer to the nucleus (or more tightly held by the nucleus); there is less shielding by (complete) inner levels.  \n**(b)** $-1$  \n**(c)** Electrostatic attraction between a (lattice of) positive ions/cations and delocalized (valence) electrons.",
+  "msNotes": "For (b), accept \"$-\\text{I}$\".",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 5,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2022.pdf",
+  "pdfPage": 12,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2022 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2022 May P2 TZ2 (HL) · Q5",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 12,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 5,
+  "questionType": "short"
+ },
+ {
+  "id": "chem-hl-2022-May-P2-TZ2-Q6",
+  "subtopic": "6.1",
+  "secondarySubtopics": [
+   "7.1",
+   "4.3",
+   "8.1",
+   "8.4"
+  ],
+  "archetype": "Maxwell-Boltzmann Distribution & Catalysts",
+  "difficulty": "Medium",
+  "diagramImages": [
+   "assets/pages/chemistry/chem-hl-2022-May-P2-TZ2_Q6_p13_fig1.png"
+  ],
+  "statementLatex": "Sulfur trioxide is produced from sulfur dioxide.\n\n$$2\\text{SO}_2\\text{(g)} + \\text{O}_2\\text{(g)} \\rightleftharpoons 2\\text{SO}_3\\text{(g)} \\qquad \\Delta H = -196\\text{ kJ mol}^{-1}$$",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Outline, giving a reason, the effect of a catalyst on a reaction."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 3,
+    "promptLatex": "The reaction between sulfur dioxide and oxygen can be carried out at different temperatures.\n\nOn the axes shown in the diagram, sketch Maxwell–Boltzmann energy distribution curves for the reacting species at two temperatures $T_1$ and $T_2$, where $T_2 > T_1$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 2,
+    "promptLatex": "Explain the effect of increasing temperature on the yield of $\\text{SO}_3$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 1,
+    "promptLatex": "Draw the Lewis structure of $\\text{SO}_3$."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 2,
+    "promptLatex": "Explain the electron domain geometry of $\\text{SO}_3$."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 1,
+    "promptLatex": "State the product formed from the reaction of $\\text{SO}_3$ with water."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 2,
+    "promptLatex": "State the meaning of a strong Brønsted–Lowry acid."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Effect of a catalyst on reaction rate",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "- **M1:** A catalyst increases the rate of reaction **and** lowers the activation energy ($E_\\text{a}$).\n- **M2:** It provides an alternative reaction pathway (with lower $E_\\text{a}$) **OR** a larger fraction/proportion of molecules have energy greater than or equal to the (lower) $E_\\text{a}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Maxwell–Boltzmann distribution curves at T1 and T2",
+    "marks": [
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "contentLatex": "- **M1:** Label both axes correctly: horizontal ($x$) axis as **Kinetic energy** (or $KE$ / $E_\\text{k}$) and vertical ($y$) axis as **Fraction of particles** (or probability density / number of particles / $N$).\n- **M2:** Draw the peak (most probable kinetic energy) of the $T_2$ curve **lower and to the right** of the peak of the $T_1$ curve.\n- **M3:** Both curves must begin at the origin $(0,0)$, have the characteristic asymmetric bell-like shape approaching the $x$-axis asymptotically without touching it at high energy, and the $T_2$ curve must finish **above** the $T_1$ curve at higher kinetic energies.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Effect of temperature on equilibrium yield of SO3",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "- **M1:** The yield of $\\text{SO}_3$ decreases **and** the equilibrium shifts to the left (favouring the reverse reaction).\n- **M2:** The forward reaction is exothermic ($\\Delta H = -196\\text{ kJ mol}^{-1} < 0$), so increasing temperature favours the endothermic (reverse) direction to absorb the added heat.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Lewis structure of SO3",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "- **M1:** Draw a central sulfur atom ($\text{S}$) bonded to three oxygen atoms ($\text{O}$). With an expanded octet (zero formal charges), $\\text{S}$ forms three $\\text{S}=\\text{O}$ double bonds and each $\\text{O}$ atom has two lone pairs (4 non-bonding electrons). Alternatively, resonance structures with one or two $\\text{S}-\\text{O}$ single bonds (with three lone pairs on each singly bonded $\\text{O}$ and one lone pair on $\\text{S}$ only if fewer than 6 bonds are drawn, ensuring 24 total valence electrons and octets on all $\\text{O}$ atoms) are accepted.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Explanation of electron domain geometry of SO3",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "- **M1:** There are **three electron domains** around the central sulfur atom (and no lone pairs on $\\text{S}$).\n- **M2:** The electron domains repel each other to get as far apart as possible, at $120{}^\\circ$ apart (giving a trigonal planar electron domain geometry).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Product of SO3 reacting with water",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "- **M1:** Sulfuric acid / $\\text{H}_2\\text{SO}_4$ (from $\\text{SO}_3\\text{(g)} + \\text{H}_2\\text{O(l)} \\rightarrow \\text{H}_2\\text{SO}_4\\text{(aq)}$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Definition of a strong Brønsted–Lowry acid",
+    "marks": [
+     "M1",
+     "M2"
+    ],
+    "contentLatex": "- **M1:** It fully ionizes / dissociates (in aqueous solution).\n- **M2:** It is a proton ($\\text{H}^+$) donor.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "**(a)** Increases rate by lowering $E_\\text{a}$ (provides an alternative pathway / greater fraction of molecules have $E \\ge E_\\text{a}$). **(b)(i)** Axes labelled (Fraction of particles vs. Kinetic energy); curves start at $(0,0)$; $T_2$ peak lower and to the right of $T_1$, finishing above $T_1$. **(b)(ii)** Yield decreases; equilibrium shifts left because forward reaction is exothermic ($\\Delta H < 0$). **(c)(i)** Central $\\text{S}$ with three $\\text{S}=\\text{O}$ double bonds and two lone pairs on each $\\text{O}$ (or valid resonance form). **(c)(ii)** Three electron domains around central $\\text{S}$ repel to be as far apart as possible ($120{}^\\circ$ apart, trigonal planar). **(d)(i)** Sulfuric acid ($\\text{H}_2\\text{SO}_4$). **(d)(ii)** A proton ($\\text{H}^+$) donor that fully ionizes/dissociates.",
+  "msNotes": "Part (a): Accept descriptions of how a catalyst lowers $E_a$ for M2 (e.g., \"reactants adsorb on surface (of catalyst)\", \"reactant bonds weaken (when adsorbed)\", or \"helps favourable orientation of molecules\").\nPart (b)(i): Accept \"probability (density) / number of particles / $N$ / fraction\" on the $y$-axis. Accept \"kinetic $E$ / $KE$ / $E_k$\" on the $x$-axis, but do not accept just \"Energy / $E$\".\nPart (c)(i): Accept any valid Lewis resonance structure of $\\text{SO}_3$ (from three $\\text{S}=\\text{O}$ double bonds to three $\\text{S}-\\text{O}$ single bonds with octets on $\\text{O}$), as formal charge is not being assessed.\nPart (d)(i): Also accept \"disulfuric acid / $\\text{H}_2\\text{S}_2\\text{O}_7$\".",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 6,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2022.pdf",
+  "pdfPage": 13,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2022 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2022 May P2 TZ2 (HL) · Q6",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 6,
+  "hasDiagram": true,
+  "options": [],
+  "marks": 13,
+  "questionType": "extended"
+ },
+ {
+  "id": "chem-hl-2022-May-P2-TZ2-Q7",
+  "subtopic": "18.2",
+  "secondarySubtopics": [
+   "18.1",
+   "18.3",
+   "14.2",
+   "4.4",
+   "13.2"
+  ],
+  "archetype": "Weak Acid/Base Calculations (Ka, Kb, pKa, pKb & Kw)",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "The overall equation for the production of hydrogen cyanide, $\\text{HCN}$, is shown below.\n\n$$\\text{CH}_4\\text{(g)} + \\text{NH}_3\\text{(g)} + \\frac{3}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{HCN(g)} + 3\\text{H}_2\\text{O(g)}$$",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "State why $\\text{NH}_3$ is a Lewis base."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 3,
+    "promptLatex": "Calculate the pH of a $1.00 \\times 10^{-2}\\ \\text{mol dm}^{-3}$ aqueous solution of ammonia.\n\n$\\text{p}K_\\text{b} = 4.75$ at $298\\ \\text{K}$."
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 1,
+    "promptLatex": "Justify whether a $1.0\\ \\text{dm}^3$ solution made from $0.10\\ \\text{mol}$ $\\text{NH}_3$ and $0.20\\ \\text{mol}$ $\\text{HCl}$ will form a buffer solution."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 2,
+    "promptLatex": "Sketch the shape of one sigma ($\\sigma$) and one pi ($\\pi$) bond.\n\nSigma ($\\sigma$):\n\nPi ($\\pi$):"
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Identify the number of sigma and pi bonds in $\\text{HCN}$.\n\nSigma ($\\sigma$):\n\nPi ($\\pi$):"
+   },
+   {
+    "label": "(b)(iii)",
+    "marks": 1,
+    "promptLatex": "State the hybridization of the carbon atom in $\\text{HCN}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Suggest why hydrogen chloride, $\\text{HCl}$, has a lower boiling point than hydrogen cyanide, $\\text{HCN}$.\n\n| | $M_\\text{r}$ | Boiling point |\n| :--- | :---: | :---: |\n| $\\text{HCN}$ | $27.03$ | $26.00\\ {}^\\circ\\text{C}$ |\n| $\\text{HCl}$ | $36.51$ | $-85.05\\ {}^\\circ\\text{C}$ |"
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Explain why transition metal cyanide complexes are coloured."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Lewis base definition",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$\\text{NH}_3$ donates a (lone/non-bonding) pair of electrons.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Determine Kb and expression",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Calculate $K_\\text{b}$ from $\\text{p}K_\\text{b}$ and set up the base dissociation expression for $\\text{NH}_3\\text{(aq)} + \\text{H}_2\\text{O(l)} \\rightleftharpoons \\text{NH}_4^+\\text{(aq)} + \\text{OH}^-\\text{(aq)}$:\n\n$$K_\\text{b} = 10^{-4.75} = 1.78 \\times 10^{-5}$$\n\n$$K_\\text{b} = \\frac{[\\text{OH}^-]^2}{[\\text{NH}_3]}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Calculate [OH-]",
+    "marks": [
+     "M2"
+    ],
+    "contentLatex": "Assuming $[\\text{NH}_3] \\approx 1.00 \\times 10^{-2}\\ \\text{mol dm}^{-3}$:\n\n$$[\\text{OH}^-] = \\sqrt{1.00 \\times 10^{-2} \\times 10^{-4.75}} = 4.22 \\times 10^{-4}\\ (\\text{mol dm}^{-3})$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Calculate pH",
+    "marks": [
+     "M3"
+    ],
+    "contentLatex": "$$\\text{pOH} = -\\log_{10}(4.22 \\times 10^{-4}) = 3.37$$\n\n$$\\text{pH} = 14 - 3.37 = 10.6$$\n\n**Alternative method using $K_\\text{w}$:**\n\n$$[\\text{H}^+] = \\frac{1.00 \\times 10^{-14}}{4.22 \\times 10^{-4}} = 2.37 \\times 10^{-11}\\ \\text{mol dm}^{-3}$$\n\n$$\\text{pH} = -\\log_{10}(2.37 \\times 10^{-11}) = 10.6$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Buffer system justification",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "**No**, because it is not a weak acid/conjugate base (or weak base/conjugate acid) system.\n\n**Alternative valid reasons:**\n- **No**, the weak base ($\\text{NH}_3$) is (totally) neutralized / the weak base is not in excess (all $0.10\\ \\text{mol}$ $\\text{NH}_3$ reacts with $0.10\\ \\text{mol}$ $\\text{HCl}$, leaving $0.10\\ \\text{mol}$ $\\text{NH}_4\\text{Cl}$ and $0.10\\ \\text{mol}$ excess strong acid $\\text{HCl}$).\n- **No**, it will not neutralize a small amount of added acid.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Sketch of sigma bond",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "**Sigma ($\\sigma$):** Sketch showing axial (head-on) overlap along the internuclear axis between two $\\text{s}$ orbitals, an $\\text{s}$ orbital and a $\\text{p}$ orbital, or two $\\text{p}$ orbitals, with electron density concentrated directly between the two nuclei.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Sketch of pi bond",
+    "marks": [
+     "M2"
+    ],
+    "contentLatex": "**Pi ($\\pi$):** Sketch showing sideways (lateral) overlap of two parallel $\\text{p}$ orbitals (or two parallel electron-density lobes above and below the internuclear axis).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Count sigma and pi bonds in HCN",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "In $\\text{H}-\\text{C}\\equiv\\text{N}$, the single $\\text{H}-\\text{C}$ bond is $1\\ \\sigma$, and the triple $\\text{C}\\equiv\\text{N}$ bond consists of $1\\ \\sigma$ and $2\\ \\pi$ bonds:\n\n- **Sigma ($\\sigma$):** $2$\n- **Pi ($\\pi$):** $2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iii)",
+    "title": "Hybridization of carbon in HCN",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Since the carbon atom has two electron domains ($\\text{H}-\\text{C}$ and $\\text{C}\\equiv\\text{N}$), its hybridization is **$\\text{sp}$**.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Intermolecular forces comparison",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$\\text{HCN}$ has stronger dipole–dipole attraction than $\\text{HCl}$ (so more energy is required to overcome the intermolecular forces in $\\text{HCN}$, giving it a higher boiling point despite its lower $M_\\text{r}$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Origin of colour in transition metal cyanide complexes",
+    "marks": [
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "contentLatex": "Any **three** of the following four points:\n1. The transition metal ion has **partially filled $\\text{d}$-orbitals**.\n2. The $\\text{CN}^-$ ligands cause the **$\\text{d}$-orbitals to split** (into two sets of different energy).\n3. **Light is absorbed** as electrons transit to a higher energy level (in $\\text{d}$–$\\text{d}$ transitions) / light is absorbed as electrons are promoted.\n4. The **energy gap** ($\\Delta E$) corresponds to light in the **visible region** of the spectrum.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "- **(a)(i)** Donates a lone/non-bonding pair of electrons\n- **(a)(ii)** $\\text{pH} = 10.6$\n- **(a)(iii)** No; the weak base is completely neutralized (not a weak acid/conjugate base buffer system)\n- **(b)(i)** Head-on overlap for $\\sigma$ bond; sideways overlap of parallel $\\text{p}$ orbitals for $\\pi$ bond\n- **(b)(ii)** Sigma ($\\sigma$): $2$, Pi ($\\pi$): $2$\n- **(b)(iii)** $\\text{sp}$\n- **(c)** $\\text{HCN}$ has stronger dipole–dipole attraction\n- **(d)** Partially filled $\\text{d}$-orbitals; $\\text{CN}^-$ ligands split $\\text{d}$-orbitals; light in the visible region is absorbed as electrons undergo $\\text{d}$–$\\text{d}$ transitions",
+  "msNotes": "- **(a)(ii):** Award [3] for the correct final answer ($10.6$).\n- **(a)(iii):** Accept \"no AND contains $0.10\\ \\text{mol}$ $\\text{NH}_4\\text{Cl} + 0.10\\ \\text{mol}$ $\\text{HCl}$\".\n- **(b)(i):** Accept overlapping $\\text{p}$-orbital(s) with both lobes of equal size/shape. Shaded areas are not required in either diagram.\n- **(c):** Do not accept any reference to hydrogen bonds (H-bonds).\n- **(d):** Maximum 3 marks. Do not accept \"colour observed is the complementary colour\" for the fourth marking point.",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 7,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2022.pdf",
+  "pdfPage": 15,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2022 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2022 May P2 TZ2 (HL) · Q7",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 18,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 13,
+  "questionType": "extended"
+ },
+ {
+  "id": "chem-hl-2022-May-P2-TZ2-Q8",
+  "subtopic": "10.2",
+  "secondarySubtopics": [
+   "4.3",
+   "5.1",
+   "5.3",
+   "10.1",
+   "11.3",
+   "20.1",
+   "21.1"
+  ],
+  "archetype": "Alkanes, Alkenes & Free-Radical/Addition Reactions",
+  "difficulty": "Medium",
+  "diagramImages": [],
+  "statementLatex": "Carbon forms many compounds.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 2,
+    "promptLatex": "$\\text{C}_{60}$ and diamond are allotropes of carbon.\n\nOutline **two** differences between the bonding of carbon atoms in $\\text{C}_{60}$ and diamond."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "Explain why $\\text{C}_{60}$ and diamond sublime at different temperatures and pressures."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 2,
+    "promptLatex": "State **two** features showing that propane and butane are members of the same homologous series."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Suggest the fragment causing peak **R** in the mass spectrum of butane.\n\n*(Note: The mass spectrum diagram was removed for copyright reasons in the published paper.)*"
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Describe a test and the expected result to indicate the presence of carbon–carbon double bonds.\n\nTest:\n\nResult:"
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 1,
+    "promptLatex": "Draw the full structural formula of *(Z)*-but-2-ene."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 2,
+    "promptLatex": "Write the equation for the reaction between but-2-ene and hydrogen bromide."
+   },
+   {
+    "label": "(d)(iii)",
+    "marks": 1,
+    "promptLatex": "State the type of reaction."
+   },
+   {
+    "label": "(d)(iv)",
+    "marks": 2,
+    "promptLatex": "Suggest **two** differences in the $^1\\text{H}$ NMR of but-2-ene and the organic product from (d)(ii)."
+   },
+   {
+    "label": "(d)(v)",
+    "marks": 2,
+    "promptLatex": "Predict, giving a reason, the major product of reaction between but-1-ene and steam."
+   },
+   {
+    "label": "(e)(i)",
+    "marks": 4,
+    "promptLatex": "Explain the mechanism of the reaction between 1-bromopropane, $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{Br}$, and aqueous sodium hydroxide, $\\text{NaOH(aq)}$, using curly arrows to represent the movement of electron pairs."
+   },
+   {
+    "label": "(e)(ii)",
+    "marks": 1,
+    "promptLatex": "Deduce the splitting pattern in the $^1\\text{H}$ NMR spectrum for 1-bromopropane."
+   },
+   {
+    "label": "(f)(i)",
+    "marks": 3,
+    "promptLatex": "Chlorine reacts with methane:\n\n$$\\text{CH}_4\\text{(g)} + \\text{Cl}_2\\text{(g)} \\rightarrow \\text{CH}_3\\text{Cl(g)} + \\text{HCl(g)}$$\n\nCalculate the enthalpy change of the reaction, $\\Delta H$, using section 11 of the data booklet."
+   },
+   {
+    "label": "(f)(ii)",
+    "marks": 2,
+    "promptLatex": "Draw and label an enthalpy level diagram for this reaction."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Differences in Bonding Between C60 and Diamond",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Any **two** of the following comparisons:\n- **Coordination number:** In $\\text{C}_{60}$ fullerene, each carbon is bonded to $3$ carbon atoms, whereas in diamond, each carbon is bonded to $4$ carbon atoms.\n- **Delocalization:** In $\\text{C}_{60}$ fullerene, there is delocalized bonding / resonance, whereas in diamond, electrons are not delocalized / there is no resonance.\n- **Hybridization:** $\\text{C}_{60}$ fullerene has $\\text{sp}^2$ hybridized carbon atoms, whereas diamond has $\\text{sp}^3$ hybridized carbon atoms.\n- **Bond angles:** $\\text{C}_{60}$ fullerene has bond angles between $109\\text{--}120{}^\\circ$, whereas diamond has bond angles of $109{}^\\circ$ ($109.5{}^\\circ$).",
+    "gdcTip": ""
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Sublimation of C60 vs Diamond",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "- **MP1:** Diamond has a giant/network covalent structure **and** sublimes at a higher temperature (because strong covalent bonds require more energy to break than intermolecular forces).\n- **MP2:** $\\text{C}_{60}$ has a molecular structure with weak London (dispersion) / intermolecular forces between molecules.",
+    "gdcTip": ""
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Features of a Homologous Series",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "- **MP1:** Both share the same general formula ($\\text{C}_n\\text{H}_{2n+2}$).\n- **MP2:** Successive members differ by a $-\\text{CH}_2-$ / common structural unit.\n\n*(Other valid points accepted by the markscheme: similar chemical properties; gradual change/gradation in physical properties.)*",
+    "gdcTip": ""
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Fragment Causing Peak R in Butane",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Peak **R** corresponds to the propyl cation fragment: $^+\\text{C}_3\\text{H}_7$ (i.e., $\\text{C}_3\\text{H}_7^+$, at $m/z = 43$, formed by loss of a $\\cdot\\text{CH}_3$ radical from the molecular ion $\\text{C}_4\\text{H}_{10}^+$).",
+    "gdcTip": ""
+   },
+   {
+    "part": "(c)",
+    "title": "Chemical Test for C=C Double Bonds",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "**Alternative 1 (Bromine water):**\n- **Test (MP1):** Add bromine (water) / $\\text{Br}_2\\text{(aq)}$.\n- **Result (MP2):** Solution changes from orange/brown/yellow to colourless (decolourised).\n\n**Alternative 2 (Potassium manganate(VII)):**\n- **Test (MP1):** Add (acidified) $\\text{KMnO}_4$.\n- **Result (MP2):** Solution changes from purple to colourless / decolourised / brown.\n\n**Alternative 3 (Iodine):**\n- **Test (MP1):** Add iodine / $\\text{I}_2$.\n- **Result (MP2):** Solution changes from brown to colourless / decolourised.",
+    "gdcTip": ""
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Full Structural Formula of (Z)-but-2-ene",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "Draw the full structural formula showing **all** carbon and hydrogen atoms and all covalent bonds, with both $-\\text{CH}_3$ groups on the same side of the $\\text{C}=\\text{C}$ double bond and both $-\\text{H}$ atoms on the opposite side (cis arrangement):\n\n- The central $\\text{C}=\\text{C}$ double bond has one $\\text{H}$ pointing up-left and one $\\text{H}$ pointing up-right.\n- On the opposite side, the two $-\\text{CH}_3$ groups point down-left and down-right, with all three $\\text{C}-\\text{H}$ single bonds drawn explicitly on each methyl carbon.",
+    "gdcTip": ""
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Equation for Reaction of But-2-ene with HBr",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "$$\\text{CH}_3\\text{CH}=\\text{CHCH}_3 + \\text{HBr} \\rightarrow \\text{CH}_3\\text{CH}_2\\text{CHBrCH}_3$$\n\n- **MP1:** Correct reactants ($\\text{CH}_3\\text{CH}=\\text{CHCH}_3 + \\text{HBr}$).\n- **MP2:** Correct product ($\\text{CH}_3\\text{CH}_2\\text{CHBrCH}_3$, 2-bromobutane).",
+    "gdcTip": ""
+   },
+   {
+    "part": "(d)(iii)",
+    "title": "Type of Reaction",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "(Electrophilic) addition / $\\text{E}_\\text{A}$.",
+    "gdcTip": ""
+   },
+   {
+    "part": "(d)(iv)",
+    "title": "Differences in 1H NMR Spectra",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "**Alternative 1 (Any two of the following):**\n- **Number of signals:** But-2-ene has $2$ signals, **and** the product (2-bromobutane) has $4$ signals.\n- **Integration (area ratio):** But-2-ene has an area ratio of $3:1$ (or $6:2$), **and** the product has an area ratio of $3:3:2:1$.\n- **Chemical shift of $-\\text{CHBr}-$:** The product has a signal at $3.5\\text{--}4.4\\ \\text{ppm}$, **and** but-2-ene does not.\n- **Chemical shift of $=\\text{CH}-$:** But-2-ene has a signal at $4.5\\text{--}6.0\\ \\text{ppm}$, **and** the product does not.\n\n**Alternative 2 (Splitting patterns):**\n- **MP1:** But-2-ene shows a doublet **and** a quartet / multiplet ($4$).\n- **MP2:** The product shows a doublet, **and** a triplet, **and** a quintet / multiplet ($5$), **and** a sextet / multiplet ($6$).",
+    "gdcTip": ""
+   },
+   {
+    "part": "(d)(v)",
+    "title": "Major Product of But-1-ene with Steam",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "- **MP1:** The major product is $\\text{CH}_3\\text{CH}_2\\text{CH(OH)CH}_3$ (butan-2-ol).\n- **MP2:** It forms via the secondary carbocation intermediate, $\\text{CH}_3\\text{CH}_2\\text{CH}^+\\text{CH}_3$, which is more stable than the primary carbocation intermediate ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2^+$).",
+    "gdcTip": ""
+   },
+   {
+    "part": "(e)(i)",
+    "title": "SN2 Mechanism for 1-Bromopropane with NaOH(aq)",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3",
+     "MP4"
+    ],
+    "contentLatex": "The reaction proceeds via a concerted $\\text{S}_\\text{N}2$ nucleophilic substitution mechanism:\n- **MP1:** A curly arrow originating from the lone pair / negative charge on the oxygen atom of $\\text{HO}^-$ pointing to the carbon atom bonded to $\\text{Br}$ in $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{Br}$.\n- **MP2:** A curly arrow starting on the $\\text{C}-\\text{Br}$ bond and pointing to the $\\text{Br}$ atom, showing $\\text{C}-\\text{Br}$ bond breaking.\n- **MP3:** Representation of the five-coordinate transition state enclosed in square brackets with an overall negative charge and partial bonds to both $\\text{HO}$ and $\\text{Br}$: $[\\text{HO}\\cdots\\text{CH}_2(\\text{CH}_2\\text{CH}_3)\\cdots\\text{Br}]^-$.\n- **MP4:** Formation of the organic product propan-1-ol, $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{OH}$, **and** the bromide ion, $\\text{Br}^-$.",
+    "gdcTip": ""
+   },
+   {
+    "part": "(e)(ii)",
+    "title": "1H NMR Splitting Pattern for 1-Bromopropane",
+    "marks": [
+     "MP1"
+    ],
+    "contentLatex": "In $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{Br}$, the three proton environments have neighbouring protons giving the $(n+1)$ splitting pattern:\n- $-\\text{CH}_3$ (adjacent to $-\\text{CH}_2-$): **triplet** ($3$)\n- central $-\\text{CH}_2-$ (adjacent to $-\\text{CH}_3$ and $-\\text{CH}_2\\text{Br}$, $n=5$): **multiplet / sextet** ($6$)\n- $-\\text{CH}_2\\text{Br}$ (adjacent to $-\\text{CH}_2-$): **triplet** ($3$)",
+    "gdcTip": ""
+   },
+   {
+    "part": "(f)(i)",
+    "title": "Enthalpy Change Calculation Using Bond Enthalpies",
+    "marks": [
+     "MP1",
+     "MP2",
+     "MP3"
+    ],
+    "contentLatex": "Using average bond enthalpies from section 11 of the data booklet ($\\text{C}-\\text{H} = 414$, $\\text{Cl}-\\text{Cl} = 242$, $\\text{C}-\\text{Cl} = 324$, $\\text{H}-\\text{Cl} = 431\\ \\text{kJ mol}^{-1}$):\n\n- **MP1 (Bonds broken):**\n$$\\text{C}-\\text{H} + \\text{Cl}-\\text{Cl} = 414 + 242 = 656\\ \\text{kJ}$$\n*(Alternative counting all bonds: $4(\\text{C}-\\text{H}) + \\text{Cl}-\\text{Cl} = 4(414) + 242 = 1898\\ \\text{kJ}$.)*\n\n- **MP2 (Bonds formed):**\n$$\\text{C}-\\text{Cl} + \\text{H}-\\text{Cl} = 324 + 431 = 755\\ \\text{kJ}$$\n*(Alternative counting all bonds: $3(\\text{C}-\\text{H}) + \\text{C}-\\text{Cl} + \\text{H}-\\text{Cl} = 3(414) + 324 + 431 = 1997\\ \\text{kJ}$.)*\n\n- **MP3 (Enthalpy change):**\n$$\\Delta H = \\text{bond breaking} - \\text{bond forming} = 656\\ \\text{kJ} - 755\\ \\text{kJ} = -99\\ \\text{kJ}$$\n*(Or $1898\\ \\text{kJ} - 1997\\ \\text{kJ} = -99\\ \\text{kJ}$.)*",
+    "gdcTip": ""
+   },
+   {
+    "part": "(f)(ii)",
+    "title": "Enthalpy Level Diagram",
+    "marks": [
+     "MP1",
+     "MP2"
+    ],
+    "contentLatex": "Since $\\Delta H = -99\\ \\text{kJ}$ ($\\Delta H < 0$), the reaction is exothermic:\n- **MP1:** Draw the horizontal line for reactants ($\\text{CH}_4\\text{(g)} + \\text{Cl}_2\\text{(g)}$) at a **higher** enthalpy level than the horizontal line for products ($\\text{CH}_3\\text{Cl(g)} + \\text{HCl(g)}$).\n- **MP2:** Label $\\Delta H$ / $-99\\ \\text{kJ}$ on a downward arrow from the reactants level to the products level (or label activation energy, $E_\\text{a}$, on an upward arrow from the reactants level to the peak of the energy profile curve).",
+    "gdcTip": ""
+   }
+  ],
+  "finalAnswerLatex": "**(a)(i)** Any two: $\\text{C}_{60}$ bonded to 3 C vs diamond 4 C; $\\text{C}_{60}$ delocalized/resonance vs diamond localized; $\\text{C}_{60}$ $\\text{sp}^2$ vs diamond $\\text{sp}^3$; $\\text{C}_{60}$ bond angles $109\\text{--}120{}^\\circ$ vs diamond $109{}^\\circ$.  \n**(a)(ii)** Diamond is giant covalent (sublimes at higher $T$); $\\text{C}_{60}$ is molecular with London dispersion forces.  \n**(b)(i)** Same general formula ($\\text{C}_n\\text{H}_{2n+2}$) and differ by $-\\text{CH}_2-$.  \n**(b)(ii)** $^+\\text{C}_3\\text{H}_7$.  \n**(c)** Add $\\text{Br}_2\\text{(aq)}$; orange/brown to colourless.  \n**(d)(i)** Full structural formula of *(Z)*-but-2-ene (cis).  \n**(d)(ii)** $\\text{CH}_3\\text{CH}=\\text{CHCH}_3 + \\text{HBr} \\rightarrow \\text{CH}_3\\text{CH}_2\\text{CHBrCH}_3$.  \n**(d)(iii)** Electrophilic addition ($\\text{E}_\\text{A}$).  \n**(d)(iv)** But-2-ene: 2 signals ($3:1$) vs product: 4 signals ($3:3:2:1$) (or chemical shift / splitting differences).  \n**(d)(v)** $\\text{CH}_3\\text{CH}_2\\text{CH(OH)CH}_3$; secondary carbocation $\\text{CH}_3\\text{CH}_2\\text{CH}^+\\text{CH}_3$ is more stable.  \n**(e)(i)** $\\text{S}_\\text{N}2$ mechanism with curly arrows, bracketed transition state, forming $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{OH} + \\text{Br}^-$.  \n**(e)(ii)** Triplet ($3$), multiplet ($6$), triplet ($3$).  \n**(f)(i)** $\\Delta H = -99\\ \\text{kJ}$.  \n**(f)(ii)** Exothermic enthalpy profile: reactants above products with $\\Delta H = -99\\ \\text{kJ}$ (or $E_\\text{a}$) labelled.",
+  "msNotes": "- **(a)(i):** Accept \"bonds in fullerene are shorter/stronger/have higher bond order OR bonds in diamond longer/weaker/have lower bond order\".\n- **(a)(ii):** Accept \"diamond has strong covalent bonds AND requires more energy to break (than intermolecular forces)\" for MP1.\n- **(b)(i):** Accept \"similar chemical properties\" and \"gradation/gradual change in physical properties\".\n- **(c):** Do **not** accept \"clear\" for MP2 in Alternative 1; accept \"colour change\" for MP2 in Alternative 2.\n- **(d)(i):** Accept condensed methyl groups ($\\text{H}_3\\text{C}-$ and $-\\text{CH}_3$) in the cis arrangement.\n- **(d)(ii):** Accept molecular formulas for both reactants and product.\n- **(d)(iii):** Do **not** accept nucleophilic or free radical addition.\n- **(d)(iv):** Accept \"product (has signal at) $1.3\\text{--}1.4\\ \\text{ppm}$ (and but-2-ene does not)\".\n- **(d)(v):** Do **not** accept \"Markovnikov's rule\" without reference to carbocation stability.\n- **(e)(i):** Do **not** allow curly arrow originating on $\\text{H}$ in $\\text{HO}^-$. Accept curly arrow either going from bond between $\\text{C}$ and $\\text{Br}$ to $\\text{Br}$ in 1-bromopropane or in the transition state. Do **not** penalize if $\\text{HO}$ and $\\text{Br}$ are not at $180{}^\\circ$ to each other. Award **[3 max]** for $\\text{S}_\\text{N}1$ mechanism.\n- **(f)(i):** Award **[3]** for correct final answer ($-99\\ \\text{kJ}$). Award **[2 max]** for $+99\\ \\text{kJ}$.\n- **(f)(ii):** Accept a double-headed arrow between reactants and products labelled as $\\Delta H$ for MP2.",
+  "level": "HL",
+  "syllabus": "2016",
+  "year": 2022,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 8,
+  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2022.pdf",
+  "pdfPage": 17,
+  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2022 markscheme.pdf",
+  "subject": "chemistry",
+  "sourceType": "past-paper",
+  "source": "2022 May P2 TZ2 (HL) · Q8",
+  "msAvailable": true,
+  "calculator": true,
+  "section": "B",
+  "topic": 10,
+  "hasDiagram": false,
+  "options": [],
+  "marks": 27,
+  "questionType": "extended"
+ }
+]
