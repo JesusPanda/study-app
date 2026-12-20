@@ -1116,8 +1116,8 @@
   let editing;
   function openEditor(entry) {
     editing = entry;
-    const hasEarlier = subject.id==='physics' || subject.id==='chemistry';
-    const earlierLabel = subject.id==='chemistry' ? 'Structure & Reactivity' : 'Themes A–E';
+    const hasEarlier = ['physics','chemistry','biology'].includes(subject.id);
+    const earlierLabel = {chemistry:'Structure & Reactivity',biology:'Themes A–D'}[subject.id] || 'Themes A–E';
     const spec = entry?.spec || {level,name:'',includeEarlier:hasEarlier};
     editor.innerHTML = `<form id="scope-form">
       <div class="scope-head"><h2 id="scope-title">${entry?'Edit':'Create'} study scope</h2>
@@ -1155,9 +1155,9 @@
         <button type="button" data-action="expand-scope" aria-expanded="false">${topicLabel(topic)}${icon('down')}</button></div>
         <div class="picker-subs" hidden>${join(topic.subtopics,sub=>`<label><input type="checkbox" value="${escape(sub.code)}"
           ${!selected || selected.has(sub.code)?'checked':''}><span>${escape(sub.code)} ${escape(sub.name)} ${hlBadge(sub)}</span></label>`)}</div></div>`);
-    if (subject.id==='physics' || subject.id==='chemistry') {
+    if (['physics','chemistry','biology'].includes(subject.id)) {
       // Reorder only the picker. Saved links depend on the registry's original order.
-      const re = subject.id==='chemistry' ? /^[SR]\d\./ : /^[A-E]\./;
+      const re = {chemistry:/^[SR]\d\./,biology:/^[A-D]\d\./}[subject.id] || /^[A-E]\./;
       const current = topics.filter(t=>t.subtopics.some(sub=>re.test(sub.code)));
       $('#scope-tree').innerHTML = rows(current) + '<h4>Pre-2025 topics and options</h4>' +
         rows(topics.filter(t=>!current.includes(t)));

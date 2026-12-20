@@ -228,6 +228,10 @@ def sub_sort_key(code):
     if m:
         base = 110 if m.group(1) == "S" else 120
         return (base + int(m.group(2)), int(m.group(3)), s)
+    # Biology 2025 syllabus codes: A1.1-D4.3 after numbered topics and options
+    m = re.fullmatch(r"([A-D])(\d+)\.(\d+)", s)
+    if m:
+        return (130 + (ord(m.group(1)) - ord("A")) * 10 + int(m.group(2)), int(m.group(3)), s)
     m = re.search(r"(\d+)\.(\d+)", s)
     if m:
         return (int(m.group(1)), int(m.group(2)), s)

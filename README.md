@@ -15,7 +15,7 @@ An interactive multi-subject **IB Diploma Programme** study platform deployed on
 2. **Mathematics: Applications & Interpretation** (`math-ai`) — SL & HL skeleton ready
 3. **Physics** (`physics`) — **1,486 SL & HL problems live** (2020–2026): 2016 syllabus Topics 1–12 + Options A–D (P1/P2/P3) and 2025 syllabus Themes A–E (P1A/P1B/P2), 1,096 cropped diagrams
 4. **Chemistry** (`chemistry`) — **1,589 SL & HL problems live** (2020–2026): 2016 syllabus Topics 1–21 + Options A–D (P1/P2/P3) and 2025 syllabus Structure 1–3 & Reactivity 1–3 (P1A/P1B/P2), 796 cropped diagrams
-5. **Biology** (`biology`) — Pre-2025 Topics 1–6 Core + 7–11 AHL + Options A–D skeleton ready
+5. **Biology** (`biology`) — **1,977 SL & HL problems live** (2020–2026): 2016 syllabus Topics 1–11 + Options A–D (P1/P2/P3) and 2025 syllabus Themes A–D (P1A/P1B/P2), 1,270 cropped diagrams
 6. **Economics** (`economics`) — **228 SL & HL problems live** (Units 1–4, 2020–2026 P1/P2/P3)
 7. **Business Management** (`business-management`) — Units 1–5 SL & HL skeleton ready
 8. **Environmental Systems and Societies** (`ess`) — [2026 syllabus](https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf) ready for SL and HL, with eight shared topics and three HL lenses.

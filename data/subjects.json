@@ -1084,7 +1084,7 @@
     "group": "Group 4 · Sciences",
     "groupNum": 4,
     "icon": "dna",
-    "tagline": "Cell biology, molecular genetics, ecology, evolution, and physiology (Topics 1–11).",
+    "tagline": "Cell biology, molecular genetics, ecology, evolution, and physiology: Topics 1–11 + Options (2016 syllabus) and Themes A–D (2025 syllabus).",
     "accent": "leaf",
     "bundlePath": "data/biology/bundle.js",
     "jsonPath": "data/biology/all_problems.json",
@@ -1099,8 +1099,8 @@
     "papers": [
       {
         "code": "P1",
-        "label": "Paper 1 (MCQ)",
-        "shortLabel": "P1 · MCQ",
+        "label": "Paper 1 (MCQ · 2016 syllabus)",
+        "shortLabel": "P1 · MCQ (2016)",
         "badge": "MCQ",
         "calculator": false,
         "hlOnly": false,
@@ -1110,6 +1110,30 @@
         "hlMinutes": 60
       },
       {
+        "code": "P1A",
+        "label": "Paper 1A (MCQ · 2025 syllabus)",
+        "shortLabel": "P1A · MCQ (2025)",
+        "badge": "MCQ",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 30,
+        "slMinutes": 50,
+        "hlMarks": 40,
+        "hlMinutes": 65
+      },
+      {
+        "code": "P1B",
+        "label": "Paper 1B (Data-Based · 2025 syllabus)",
+        "shortLabel": "P1B · Data (2025)",
+        "badge": "Data-based",
+        "calculator": true,
+        "hlOnly": false,
+        "slMarks": 25,
+        "slMinutes": 40,
+        "hlMarks": 35,
+        "hlMinutes": 55
+      },
+      {
         "code": "P2",
         "label": "Paper 2 (Data, Short & Extended)",
         "shortLabel": "P2 · Data & Essay",
@@ -1117,14 +1141,14 @@
         "calculator": true,
         "hlOnly": false,
         "slMarks": 50,
-        "slMinutes": 75,
-        "hlMarks": 72,
-        "hlMinutes": 135
+        "slMinutes": 90,
+        "hlMarks": 80,
+        "hlMinutes": 150
       },
       {
         "code": "P3",
-        "label": "Paper 3 (Experimental & Option)",
-        "shortLabel": "P3 · Practical & Option",
+        "label": "Paper 3 (Experimental & Option · 2016 syllabus)",
+        "shortLabel": "P3 · Practical & Option (2016)",
         "badge": "Practical / Option",
         "calculator": true,
         "hlOnly": false,
@@ -1294,6 +1318,82 @@
           { "code": "Opt B", "name": "Option B · Biotechnology & Bioinformatics", "level": "SL" },
           { "code": "Opt C", "name": "Option C · Ecology & Conservation", "level": "SL" },
           { "code": "Opt D", "name": "Option D · Human Physiology", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 13,
+        "name": "Theme A · Unity & Diversity (2025 syllabus)",
+        "short": "Theme A",
+        "level": "SL",
+        "numbered": false,
+        "subtopics": [
+          { "code": "A1.1", "name": "Water", "level": "SL" },
+          { "code": "A1.2", "name": "Nucleic Acids", "level": "SL" },
+          { "code": "A2.1", "name": "Origins of Cells", "level": "HL" },
+          { "code": "A2.2", "name": "Cell Structure", "level": "SL" },
+          { "code": "A2.3", "name": "Viruses", "level": "HL" },
+          { "code": "A3.1", "name": "Diversity of Organisms", "level": "SL" },
+          { "code": "A3.2", "name": "Classification & Cladistics", "level": "HL" },
+          { "code": "A4.1", "name": "Evolution & Speciation", "level": "SL" },
+          { "code": "A4.2", "name": "Conservation of Biodiversity", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 14,
+        "name": "Theme B · Form & Function (2025 syllabus)",
+        "short": "Theme B",
+        "level": "SL",
+        "numbered": false,
+        "subtopics": [
+          { "code": "B1.1", "name": "Carbohydrates & Lipids", "level": "SL" },
+          { "code": "B1.2", "name": "Proteins", "level": "SL" },
+          { "code": "B2.1", "name": "Membranes & Membrane Transport", "level": "SL" },
+          { "code": "B2.2", "name": "Organelles & Compartmentalization", "level": "SL" },
+          { "code": "B2.3", "name": "Cell Specialization", "level": "SL" },
+          { "code": "B3.1", "name": "Gas Exchange", "level": "SL" },
+          { "code": "B3.2", "name": "Transport", "level": "SL" },
+          { "code": "B3.3", "name": "Muscle & Motility", "level": "HL" },
+          { "code": "B4.1", "name": "Adaptation to Environment", "level": "SL" },
+          { "code": "B4.2", "name": "Ecological Niches", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 15,
+        "name": "Theme C · Interaction & Interdependence (2025 syllabus)",
+        "short": "Theme C",
+        "level": "SL",
+        "numbered": false,
+        "subtopics": [
+          { "code": "C1.1", "name": "Enzymes & Metabolism", "level": "SL" },
+          { "code": "C1.2", "name": "Cell Respiration", "level": "SL" },
+          { "code": "C1.3", "name": "Photosynthesis", "level": "SL" },
+          { "code": "C2.1", "name": "Chemical Signalling", "level": "HL" },
+          { "code": "C2.2", "name": "Neural Signalling", "level": "SL" },
+          { "code": "C3.1", "name": "Integration of Body Systems", "level": "SL" },
+          { "code": "C3.2", "name": "Defence Against Disease", "level": "SL" },
+          { "code": "C4.1", "name": "Populations & Communities", "level": "SL" },
+          { "code": "C4.2", "name": "Transfers of Energy & Matter", "level": "SL" }
+        ]
+      },
+      {
+        "topic": 16,
+        "name": "Theme D · Continuity & Change (2025 syllabus)",
+        "short": "Theme D",
+        "level": "SL",
+        "numbered": false,
+        "subtopics": [
+          { "code": "D1.1", "name": "DNA Replication", "level": "SL" },
+          { "code": "D1.2", "name": "Protein Synthesis", "level": "SL" },
+          { "code": "D1.3", "name": "Mutation & Gene Editing", "level": "SL" },
+          { "code": "D2.1", "name": "Cell & Nuclear Division", "level": "SL" },
+          { "code": "D2.2", "name": "Gene Expression", "level": "HL" },
+          { "code": "D2.3", "name": "Water Potential", "level": "SL" },
+          { "code": "D3.1", "name": "Reproduction", "level": "SL" },
+          { "code": "D3.2", "name": "Inheritance", "level": "SL" },
+          { "code": "D3.3", "name": "Homeostasis", "level": "SL" },
+          { "code": "D4.1", "name": "Natural Selection", "level": "SL" },
+          { "code": "D4.2", "name": "Stability & Change", "level": "SL" },
+          { "code": "D4.3", "name": "Climate Change", "level": "SL" }
         ]
       }
     ]

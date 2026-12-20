@@ -78,6 +78,7 @@ window.IBfolioScopes = (() => {
   function earlierRulesFor(subjectId) {
     if (subjectId === 'physics') return window.IBfolioPhysicsMatches || null;
     if (subjectId === 'chemistry') return window.IBfolioChemistryMatches || null;
+    if (subjectId === 'biology') return window.IBfolioBiologyMatches || null;
     return null;
   }
 
