@@ -124,12 +124,12 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
-          command: pages deploy dist --project-name=mathfolio-k7x4m9 --branch=main --commit-dirty=true
+          command: pages deploy dist --project-name=ibfolio --branch=main --commit-dirty=true
 
       - name: Post-deploy live smoke check
         run: |
           set -euo pipefail
-          BASE_URL="https://mathfolio-k7x4m9.pages.dev"
+          BASE_URL="https://ibfolio.pages.dev"
 
           check_site() {
             local headers_file body_file status
