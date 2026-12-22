@@ -20,8 +20,14 @@
   --blue:#14597f;
   --orange-bg:#fff3dd;
   --orange:#9a500d;
+  --teal-bg:#dff6ef;
+  --teal-ink:#0f6b56;
   --coral-bg:#ffebe5;
   --coral:#a13e25;
+  --violet-bg:#efe8ff;
+  --violet:#6236a8;
+  --indigo-bg:#e7ebff;
+  --indigo:#37499e;
   --lime:#fff;
   --lime-bg:#ededed;
   --lime-text:#252525;
@@ -56,8 +62,14 @@
     --blue:#94d4ff;
     --orange-bg:#402f1d;
     --orange:#ffca88;
+    --teal-bg:#143b34;
+    --teal-ink:#7be3c8;
     --coral-bg:#452c24;
     --coral:#ffb19b;
+    --violet-bg:#30234d;
+    --violet:#cbb2ff;
+    --indigo-bg:#232a4a;
+    --indigo:#aebcff;
     --lime-bg:#333;
     --lime-text:#f2f2f2;
     --shadow:0 2px 6px #0001;
@@ -181,10 +193,13 @@ summary::-webkit-details-marker {display:none}
 .t1 {background:var(--tint);color:var(--accent)}
 .t2,.mark.mM {background:var(--blue-bg);color:var(--blue)}
 .t3 {background:var(--orange-bg);color:var(--orange)}
-.t4 {background:var(--aqua-bg);color:var(--aqua)}
+.t4 {background:var(--teal-bg);color:var(--teal-ink)}
 .t5 {background:var(--coral-bg);color:var(--coral)}
+.t6 {background:var(--violet-bg);color:var(--violet)}
+.t7 {background:var(--indigo-bg);color:var(--indigo)}
 #syllabus .topic {padding:9px 5px 9px 9px;gap:8px}
-.topic .icon {width:14px;color:#94a3b8}
+.topic>.icon {width:14px;color:#94a3b8}
+.topic .number .icon {width:14px;height:14px;color:currentColor}
 .subs {margin:5px 0 7px 20px;padding:0 0 0 6px;border-left:1px solid var(--line)}
 #syllabus .subs button {min-height:33px;padding:7px 9px;font-size:12px}
 #syllabus .archetype {margin:0 7px}

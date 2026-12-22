@@ -306,6 +306,13 @@
   const scopeLink = ({spec,token}) => '#/'+spec.subject+'/'+spec.level+'?scope='+encodeURIComponent(token);
   const hlBadge = item => item.level==='HL' ? '<span class="hl-badge">HL</span>' : '';
   const topicLabel = t => t.numbered===false ? escape(t.name) : `${t.topic}. ${escape(t.name)} ${hlBadge(t)}`;
+  function topicColor(topicNum) {
+    const idx = syllabus.findIndex(t => t.topic === topicNum);
+    if (idx >= 0) return (idx % 7) + 1;
+    const legIdx = legacySyllabus.findIndex(t => t.topic === topicNum);
+    if (legIdx >= 0) return (legIdx % 7) + 1;
+    return ((Math.abs(Number(topicNum) || 1) - 1) % 7) + 1;
+  }
   const eligible = (p,l) => l === 'hl' || p.level !== 'HL';
   let page = 1, expanded = 0, practice = null, mock = null, building = true;
   const pageSize = 12;
@@ -380,9 +387,10 @@
     const retiredCount = subject.hasSyllabusToggle && !activeScope ? problems.filter(p=>p.syllabus2025Fit==='retired').length : 0;
     const topicRow = topic => {
       const {topic:t,name,subtopics} = topic;
+      const color = topicColor(t);
+      const label = topic.numbered===false ? escape(name) : `${t}. ${escape(name)}`;
       return `<button class="topic ${filters.topic === t ? 'active' : ''}" data-action="topic" data-value="${t}" aria-expanded="${expanded === t}">
-        ${topic.numbered===false ? `<span class="number t1">${icon('layers')}</span><span>${escape(name)}</span>` :
-          `<span class="number t${t}">${t}</span><span>${escape(name)} ${hlBadge(topic)}</span>`}
+        <span class="number t${color}">${icon('layers')}</span><span>${label} ${hlBadge(topic)}</span>
         <span class="num">${numbers.get(t)||0}</span>${icon(expanded === t ? 'down' : 'right')}</button>
       ${expanded === t ? `<div class="subs">${join(subtopics, sub =>
         `<button data-action="sub" data-value="${escape(sub.code)}" aria-pressed="${filters.sub === sub.code}"><span>${escape(sub.code)} ${escape(sub.name)} ${hlBadge(sub)}</span><span class="num">${numbers.get(sub.code)||0}</span></button>`)}</div>` : ''}`;
@@ -637,7 +645,7 @@
   }
 
   function tag(p) {
-    return `<span class="pill t${p.topic}">${escape(p.subtopic)} · ${math(p.subtopicName)}</span>`;
+    return `<span class="pill t${topicColor(p.topic)}">${escape(p.subtopic)} · ${math(p.subtopicName)}</span>`;
   }
   function toggle(p, key, symbol, label) {
     const active = flags[key].has(p.id);
