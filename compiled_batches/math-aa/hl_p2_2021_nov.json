@@ -2,7 +2,7 @@
  {
   "id": "math-aa-hl-2021-Nov-P2-Q1",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2021 Nov P2 · Q1",
   "sourceType": "past-paper",
   "year": 2021,
@@ -101,326 +101,10 @@
    }
   ],
   "finalAnswerLatex": "(a) $0.884$; (b) $a=1.37,\\ b=64.5$; (c) increase of about $6.83$ (about $7$ marks); (e) no effect",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2021-Nov-P2-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 Nov P2 · Q2",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 2,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.2",
-  "archetype": "Sine Rule, Cosine Rule & Area",
-  "difficulty": "Medium",
-  "pdfFile": "2021-Nov-P2.pdf",
-  "pdfPage": 6,
-  "msFile": "2021-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider a triangle $\\mathrm{ABC}$, where $\\mathrm{AC}=12$, $\\mathrm{CB}=7$ and $\\mathrm B\\hat{\\mathrm A}\\mathrm C=25^\\circ$.\n\nFind the smallest possible perimeter of triangle $\\mathrm{ABC}$.",
-  "parts": [
-   {
-    "label": "",
-    "marks": 5,
-    "promptLatex": "Find the smallest possible perimeter of triangle $\\mathrm{ABC}$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "",
-    "title": "Cosine rule with unknown $\\mathrm{AB}$",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$7^2=12^2+\\mathrm{AB}^2-2(12)(\\mathrm{AB})\\cos25^\\circ$, so $\\mathrm{AB}^2-21.7513\\ldots\\mathrm{AB}+95=0$.",
-    "gdcTip": "Solve the quadratic with the polynomial solver."
-   },
-   {
-    "part": "",
-    "title": "Two possible triangles",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\mathrm{AB}=6.05068\\ldots$ or $\\mathrm{AB}=15.7007\\ldots$ (this is the ambiguous case).",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Minimum perimeter",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "Use the smaller value: $12+7+6.05068\\ldots=25.0506\\ldots\\approx25.1$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$25.1$",
-  "msNotes": "The sine rule finds the angle at $\\mathrm B$ (two possible values) and then $\\mathrm{AB}$. The cosine-rule quadratic gives both triangles directly."
- },
- {
-  "id": "math-aa-hl-2021-Nov-P2-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 Nov P2 · Q3",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 3,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.8",
-  "archetype": "Binomial Distribution",
-  "difficulty": "Medium",
-  "pdfFile": "2021-Nov-P2.pdf",
-  "pdfPage": 7,
-  "msFile": "2021-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A factory manufactures lamps. The probability that a lamp is found to be defective is $0.05$. A random sample of $30$ lamps is tested.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find the probability that there is at least one defective lamp in the sample."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Given that there is at least one defective lamp in the sample, find the probability that there are at most two defective lamps."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Binomial model",
-    "marks": [
-     "(M1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$X\\sim\\mathrm B(30,\\,0.05)$, so $\\mathrm P(X\\ge1)=1-0.95^{30}=0.785$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Conditional probability",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\mathrm P(X\\le2\\mid X\\ge1)=\\dfrac{\\mathrm P(1\\le X\\le2)}{\\mathrm P(X\\ge1)}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Evaluate",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$=\\dfrac{0.812178\\ldots-0.214638\\ldots}{0.785361\\ldots}=\\dfrac{0.597540\\ldots}{0.785361\\ldots}=0.761$",
-    "gdcTip": "$\\mathrm P(1\\le X\\le2)=\\text{binomcdf}(30,0.05,2)-\\text{binompdf}(30,0.05,0)$."
-   }
-  ],
-  "finalAnswerLatex": "(a) $0.785$; (b) $0.761$",
   "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.11"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-Nov-P2-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 Nov P2 · Q4",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 4,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.4",
-  "archetype": "Radians, Arcs & Sectors",
-  "difficulty": "Medium",
-  "pdfFile": "2021-Nov-P2.pdf",
-  "pdfPage": 8,
-  "msFile": "2021-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2021-Nov-P2_p8.png"
-  ],
-  "statementLatex": "The diagram shows a semicircle with centre $\\mathrm O$ and radius $r$. Points $\\mathrm P$, $\\mathrm Q$ and $\\mathrm R$ lie on the circumference of the circle, such that $\\mathrm{PQ}=2r$ and $\\mathrm R\\hat{\\mathrm O}\\mathrm Q=\\theta$, where $0<\\theta<\\pi$. The shaded regions are triangle $\\mathrm{POR}$ and the segment cut off by the chord $[\\mathrm{RQ}]$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 5,
-    "promptLatex": "Given that the areas of the two shaded regions are equal, show that $\\theta=2\\sin\\theta$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Hence determine the value of $\\theta$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Area of the segment",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$\\text{segment}=\\tfrac12r^2\\theta-\\tfrac12r^2\\sin\\theta$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Area of triangle $\\mathrm{POR}$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P\\hat{\\mathrm O}\\mathrm R=\\pi-\\theta$, so $\\text{triangle}=\\tfrac12r^2\\sin(\\pi-\\theta)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Equate and simplify",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$\\theta-\\sin\\theta=\\sin(\\pi-\\theta)=\\sin\\theta$, so $\\theta=2\\sin\\theta$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\theta=1.89549\\ldots\\approx1.90$ (radians)",
-    "gdcTip": "Graph $y=x-2\\sin x$ on $0<x<\\pi$ and find the non-zero root."
-   }
-  ],
-  "finalAnswerLatex": "(b) $\\theta=1.90$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.2",
-   "SL 2.10"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-Nov-P2-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 Nov P2 · Q5",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 5,
-  "section": "A",
-  "marks": 9,
-  "calculator": true,
-  "topic": 1,
-  "subtopic": "SL 1.8",
-  "archetype": "Infinite Geometric Series",
-  "difficulty": "Medium",
-  "pdfFile": "2021-Nov-P2.pdf",
-  "pdfPage": 9,
-  "msFile": "2021-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The sum of the first $n$ terms of a geometric sequence is given by $S_n=\\displaystyle\\sum_{r=1}^{n}\\frac23\\left(\\frac78\\right)^r$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the first term of the sequence, $u_1$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find $S_\\infty$."
-   },
-   {
-    "label": "(c)",
-    "marks": 4,
-    "promptLatex": "Find the least value of $n$ such that $S_\\infty-S_n<0.001$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "First term",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$u_1=S_1=\\dfrac23\\cdot\\dfrac78=\\dfrac{7}{12}\\ (0.583)$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Sum to infinity",
-    "marks": [
-     "(A1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$r=\\dfrac78$, so $S_\\infty=\\dfrac{7/12}{1-7/8}=\\dfrac{14}{3}\\ (4.67)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Set up the inequality",
-    "marks": [
-     "(M1)",
-     "(M1)"
-    ],
-    "contentLatex": "$S_\\infty-S_n=\\dfrac{14}{3}\\left(\\dfrac78\\right)^n<0.001$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Solve",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$n>\\dfrac{\\ln(0.003/14)}{\\ln(7/8)}=63.27\\ldots$, so the least value is $n=64$.",
-    "gdcTip": "Check with a table: $S_\\infty-S_{63}=0.001036\\ldots$ and $S_\\infty-S_{64}=0.000906\\ldots$"
-   }
-  ],
-  "finalAnswerLatex": "(a) $\\frac{7}{12}$; (b) $\\frac{14}{3}$; (c) $n=64$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 1.3"
-  ]
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-Nov-P2-Q6",
@@ -437,8 +121,8 @@
   "marks": 8,
   "calculator": true,
   "topic": 2,
-  "subtopic": "SL 2.7",
-  "archetype": "Quadratic Equations, Inequalities & Discriminant",
+  "subtopic": "AHL 2.12",
+  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
   "difficulty": "Hard",
   "pdfFile": "2021-Nov-P2.pdf",
   "pdfPage": 10,
@@ -446,7 +130,7 @@
   "msAvailable": true,
   "hasDiagram": false,
   "diagramImages": [],
-  "statementLatex": "The equation $2x^2-5x+1=0$ has two real roots, $\\alpha$ and $\\beta$. Consider the equation $x^2+mx+n=0$, where $m,n\\in\\mathbb R$, which has roots $\\dfrac{1}{\\alpha^3}$ and $\\dfrac{1}{\\beta^3}$.",
+  "statementLatex": "The equation $2x^2-5x+1=0$ has two real roots, $\\alpha$ and $\\beta$. Consider the equation $x^2+mx+n=0$, where $m,n\\in\\mathbb Z$, which has roots $\\dfrac{1}{\\alpha^3}$ and $\\dfrac{1}{\\beta^3}$.",
   "parts": [
    {
     "label": "(a)",
@@ -505,7 +189,11 @@
   "msNotes": "For $x^2+mx+n=0$, the sum of the roots is $-m$ and the product is $n$.",
   "secondarySubtopics": [
    "SL 1.6"
-  ]
+  ],
+  "legacySubtopic": "SL 2.7",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.7 (Quadratic Equations, Inequalities & Discriminant) to AHL 2.12 (Polynomial Functions, Factor & Remainder Theorems): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-Nov-P2-Q7",
@@ -577,7 +265,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $m=0.360$; (b) $a=0.125$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-Nov-P2-Q8",
@@ -671,12 +360,13 @@
   "secondarySubtopics": [
    "SL 5.4",
    "SL 5.6"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-Nov-P2-Q9",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2021 Nov P2 · Q9",
   "sourceType": "past-paper",
   "year": 2021,
@@ -823,7 +513,10 @@
   "secondarySubtopics": [
    "SL 3.8",
    "SL 2.11"
-  ]
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-Nov-P2-Q10",
@@ -840,8 +533,8 @@
   "marks": 18,
   "calculator": true,
   "topic": 2,
-  "subtopic": "SL 2.8",
-  "archetype": "Rational Functions & Asymptotes",
+  "subtopic": "AHL 2.13",
+  "archetype": "Rational Functions (Higher Degree & Oblique Asymptotes)",
   "difficulty": "Medium",
   "pdfFile": "2021-Nov-P2.pdf",
   "pdfPage": 14,
@@ -864,7 +557,7 @@
    {
     "label": "(c)",
     "marks": 4,
-    "promptLatex": "The oblique asymptote of the graph of $f$ can be written as $y=ax+b$, where $a,b\\in\\mathbb R$. Find the value of $a$ and the value of $b$."
+    "promptLatex": "The oblique asymptote of the graph of $f$ can be written as $y=ax+b$, where $a,b\\in\\mathbb Q$. Find the value of $a$ and the value of $b$."
    },
    {
     "label": "(d)",
@@ -958,7 +651,11 @@
   "secondarySubtopics": [
    "AHL 1.11",
    "SL 5.10"
-  ]
+  ],
+  "legacySubtopic": "SL 2.8",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.8 (Rational Functions & Asymptotes) to AHL 2.13 (Rational Functions (Higher Degree & Oblique Asymptotes)): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-Nov-P2-Q11",
@@ -975,8 +672,8 @@
   "marks": 21,
   "calculator": true,
   "topic": 3,
-  "subtopic": "AHL 3.17",
-  "archetype": "Vector, Parametric & Cartesian Equations of Planes",
+  "subtopic": "AHL 3.18",
+  "archetype": "Intersections of Lines & Planes",
   "difficulty": "Hard",
   "pdfFile": "2021-Nov-P2.pdf",
   "pdfPage": 15,
@@ -1114,8 +811,12 @@
   "msNotes": "$\\mathrm P$ lies on $\\Pi_3$, so it is its own reflection. The reflected line passes through $\\mathrm P$ and $\\mathrm B'$.",
   "secondarySubtopics": [
    "AHL 3.16",
-   "AHL 3.18",
-   "AHL 3.14"
-  ]
+   "AHL 3.14",
+   "AHL 3.17"
+  ],
+  "legacySubtopic": "AHL 3.17",
+  "legacyTopic": 3,
+  "remapNote": "Moved from AHL 3.17 (Vector, Parametric & Cartesian Equations of Planes) to AHL 3.18 (Intersections of Lines & Planes): that is what most marks assess.",
+  "syllabus": "2021"
  }
 ]

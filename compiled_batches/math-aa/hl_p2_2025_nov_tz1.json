@@ -1,95 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2025-Nov-P2-TZ1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P2 TZ1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 1,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.4",
-  "archetype": "Radians, Arcs & Sectors",
-  "difficulty": "Easy",
-  "pdfFile": "2025-Nov-P2-TZ1.pdf",
-  "pdfPage": 3,
-  "msFile": "2025-Nov-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-Nov-P2-TZ1_p3.png"
-  ],
-  "statementLatex": "The diagram shows a regular pentagon inscribed in a circle with centre $\\mathrm O$ and radius $r$ cm (diagram not to scale). The angle $\\mathrm A\\hat{\\mathrm O}\\mathrm B$ is $\\theta$, where $\\theta$ is measured in radians. The arc $\\mathrm{AB}$ is $12$ cm.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "Find $\\theta$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Find $r$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find the area of the shaded region."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Regular pentagon",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\theta=\\dfrac{2\\pi}{5}=1.25663\\ldots\\approx1.26$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Arc length",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{2\\pi}{5}r=12\\Rightarrow r=\\dfrac{30}{\\pi}=9.54929\\ldots\\approx9.55$ cm",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "One segment",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "Segment area $=\\tfrac12r^2(\\theta-\\sin\\theta)=57.2957\\ldots-43.3629\\ldots=13.9328\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Five segments",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "Shaded area $=5\\times13.9328\\ldots=69.6640\\ldots\\approx69.7\\text{ cm}^2$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) $\\frac{2\\pi}{5}\\approx1.26$; (a)(ii) $9.55$ cm; (b) $69.7\\text{ cm}^2$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.2"
-  ]
- },
- {
   "id": "math-aa-hl-2025-Nov-P2-TZ1-Q2",
   "subject": "math-aa",
   "level": "HL",
@@ -152,215 +62,13 @@
    }
   ],
   "finalAnswerLatex": "$25\\,200$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2025-Nov-P2-TZ1-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P2 TZ1 · Q3",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 3,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.4",
-  "archetype": "Correlation & Regression (y on x)",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P2-TZ1.pdf",
-  "pdfPage": 6,
-  "msFile": "2025-Nov-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Data was collected on two variables, $x$ and $y$, from eight members of a population. The data is shown in the table below.\n\n| $x$ | $3.8$ | $6.3$ | $2.5$ | $2.4$ | $8.9$ | $10.7$ | $6.7$ | $10.3$ |\n|---|---|---|---|---|---|---|---|---|\n| $y$ | $11.8$ | $9.7$ | $6.1$ | $4.1$ | $p$ | $23.3$ | $13.7$ | $24.5$ |\n\nThe regression line of $y$ on $x$ for this data is $y=0.014375+2.1625x$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find $\\bar x$."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "Find $\\bar y$."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "Find the value of $p$."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "Hence, find Pearson's product-moment correlation coefficient, $r$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Mean of $x$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\bar x=\\dfrac{51.6}{8}=6.45$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Mean point lies on the line",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\bar y=0.014375+2.1625(6.45)=13.9625\\approx14.0$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Sum of $y$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\sum y=8\\times13.9625=111.7$, and $p+93.2=111.7$, so $p=18.5$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Correlation",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "With $p=18.5$: $r=0.953958\\ldots\\approx0.954$",
-    "gdcTip": "Enter both lists and run linear regression."
-   }
-  ],
-  "finalAnswerLatex": "(a) $6.45$; (b)(i) $13.9625\\approx14.0$; (b)(ii) $p=18.5$; (c) $r=0.954$",
-  "msNotes": "Substituting $x=8.9$ into the regression line to find $p$ is not valid: the data points do not lie on the line.",
-  "secondarySubtopics": [
-   "SL 4.3"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-Nov-P2-TZ1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P2 TZ1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 4,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.7",
-  "archetype": "Sinusoidal Modelling",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P2-TZ1.pdf",
-  "pdfPage": 7,
-  "msFile": "2025-Nov-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-Nov-P2-TZ1_p7.png"
-  ],
-  "statementLatex": "Consider the function $g(x)=a\\cos(bx)-3$, where $x\\in\\mathbb R$ and $a,b\\in\\mathbb R$. The diagram shows part of the graph of $g$.\n\nThe graph of $g$ has a local minimum at $(0,\\,-8)$ and a local maximum at $(16,\\,2)$.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "Find the value of $a$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Find the value of $b$, where $b>0$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Write down the smallest positive value of the constant $k$ such that $g(x+k)=g(x)$ for all $x$."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 2,
-    "promptLatex": "The function $g(x)$ can be written in the form $f(x)=p\\sin b(x-q)-3$ where $p,q\\in\\mathbb Z^+$. Find the smallest positive value of $q$."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "For this value of $q$, write down the value of $p$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Amplitude and orientation",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "The graph starts at a minimum, so $a$ is negative: $a=-5$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Period",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "Minimum to maximum is half a period, so the period is $32$ and $b=\\dfrac{2\\pi}{32}=\\dfrac{\\pi}{16}\\approx0.196$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Period",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$k=32$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Horizontal translation",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$p\\sin$ with $p>0$ rises through its midline at $x=q$; $g$ crosses its midline going up at $x=8$, so $q=8$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Amplitude",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$p=5$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) $-5$; (a)(ii) $\\frac{\\pi}{16}$; (b) $32$; (c)(i) $q=8$; (c)(ii) $p=5$",
   "msNotes": "",
-  "secondarySubtopics": [
-   "SL 2.11"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P2-TZ1-Q5",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2025 Nov P2 TZ1 · Q5",
   "sourceType": "past-paper",
   "year": 2025,
@@ -442,12 +150,15 @@
   "msNotes": "",
   "secondarySubtopics": [
    "SL 4.9"
-  ]
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P2-TZ1-Q6",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2025 Nov P2 TZ1 · Q6",
   "sourceType": "past-paper",
   "year": 2025,
@@ -505,83 +216,10 @@
    }
   ],
   "finalAnswerLatex": "(a) $\\frac{53}{990}$; (b) $\\frac{251}{990}$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2025-Nov-P2-TZ1-Q7",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P2 TZ1 · Q7",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 7,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.8",
-  "archetype": "Binomial Distribution",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P2-TZ1.pdf",
-  "pdfPage": 12,
-  "msFile": "2025-Nov-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Two machines are used in a factory to manufacture semiconductors. Machine A manufactures defective semiconductors $10\\%$ of the time, while machine B manufactures defective semiconductors $5\\%$ of the time.\n\nA randomly selected machine manufactures ten semiconductors. Both machines are equally likely to be selected.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 4,
-    "promptLatex": "Find the probability that exactly two semiconductors are defective."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Given that exactly two semiconductors are defective, find the probability that they were manufactured by machine A."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Binomial for each machine",
-    "marks": [
-     "(M1)",
-     "(M1)"
-    ],
-    "contentLatex": "$\\mathrm B(10,0.1)$: $\\mathrm P(2)=0.193710\\ldots$; $\\mathrm B(10,0.05)$: $\\mathrm P(2)=0.0746347\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Total probability",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$0.5(0.193710\\ldots)+0.5(0.0746347\\ldots)=0.134172\\ldots\\approx0.134$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Conditional probability",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(A\\mid2)=\\dfrac{0.5\\times0.193710\\ldots}{0.134172\\ldots}=0.721870\\ldots\\approx0.722$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $0.134$; (b) $0.722$",
   "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.6"
-  ]
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P2-TZ1-Q8",
@@ -658,7 +296,8 @@
    }
   ],
   "finalAnswerLatex": "$\\frac{89\\pi}{2}\\approx140$ cubic units",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P2-TZ1-Q9",
@@ -739,169 +378,8 @@
   "msNotes": "A positive answer, $0.724$, loses the final mark.",
   "secondarySubtopics": [
    "SL 3.2"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-Nov-P2-TZ1-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P2 TZ1 · Q10",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 10,
-  "section": "B",
-  "marks": 17,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.9",
-  "archetype": "Kinematics",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P2-TZ1.pdf",
-  "pdfPage": 16,
-  "msFile": "2025-Nov-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-Nov-P2-TZ1_p16.png"
   ],
-  "statementLatex": "An airplane lands on a runway $100$ metres in front of a stationary car. At the instant the airplane lands, the car begins to travel in the same direction towards the airplane (diagram not to scale).\n\nLet $t$ represent the number of seconds after the airplane lands. For $t\\ge0$, the velocities of the airplane and the car in $\\text{m s}^{-1}$ can be modelled by\n\n$$v_{\\text{air}}=60\\mathrm e^{-0.1t},\\qquad v_{\\text{car}}=5t.$$\n\nLet $d(t)$ represent the distance, in metres, between the car and the back of the airplane after $t$ seconds.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "When the airplane lands, write down the speed of the airplane."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "When the airplane lands, write down the speed of the car."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "Find the value of $t$ when the airplane and the car have the same speed."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Find the speed at this time."
-   },
-   {
-    "label": "(c)",
-    "marks": 7,
-    "promptLatex": "If $d(0)=100$, find $d(t)$."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Hence, find how long it takes for the car to reach the back of the airplane."
-   },
-   {
-    "label": "(e)",
-    "marks": 3,
-    "promptLatex": "Find the distance travelled by the car when it reaches the back of the airplane."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "At $t=0$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$60\\text{ m s}^{-1}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "At $t=0$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$0\\text{ m s}^{-1}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Equal speeds",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$60\\mathrm e^{-0.1t}=5t\\Rightarrow t=6.35564\\ldots\\approx6.36$ s",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Speed",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$5(6.35564\\ldots)=31.7782\\ldots\\approx31.8\\text{ m s}^{-1}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Integrate the velocities",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "$s_{\\text{air}}=-600\\mathrm e^{-0.1t}+c_1$ and $s_{\\text{car}}=\\tfrac52t^2+c_2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Gap between them",
-    "marks": [
-     "(M1)",
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$d(t)=s_{\\text{air}}-s_{\\text{car}}=-600\\mathrm e^{-0.1t}-\\tfrac52t^2+C$. With $d(0)=100$: $100=-600+C$, so $C=700$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Result",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$d(t)=700-600\\mathrm e^{-0.1t}-\\tfrac52t^2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Solve $d(t)=0$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$t=15.0586\\ldots\\approx15.1$ s",
-    "gdcTip": "Find the positive zero of $d(t)$."
-   },
-   {
-    "part": "(e)",
-    "title": "Distance travelled by the car",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\displaystyle\\int_0^{15.0586\\ldots}5t\\,\\mathrm dt=\\tfrac52(15.0586\\ldots)^2=566.904\\ldots\\approx567$ m",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $60$, $0\\text{ m s}^{-1}$; (b) $t=6.36$ s, $31.8\\text{ m s}^{-1}$; (c) $d(t)=700-600\\mathrm e^{-0.1t}-\\frac52t^2$; (d) $15.1$ s; (e) $567$ m",
-  "msNotes": "In (e), $570$ m is accepted when the 3 s.f. value from (d) is used.",
-  "secondarySubtopics": [
-   "SL 5.5",
-   "SL 2.10"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P2-TZ1-Q11",
@@ -1057,7 +535,8 @@
   "secondarySubtopics": [
    "AHL 5.15",
    "SL 4.7"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P2-TZ1-Q12",
@@ -1264,6 +743,7 @@
    "AHL 3.16",
    "AHL 3.14",
    "AHL 3.15"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

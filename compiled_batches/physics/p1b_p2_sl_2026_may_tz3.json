@@ -1,0 +1,851 @@
+[
+  {
+    "id": "phys-sl-2026-May-P1B-TZ3-Q1",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1B",
+    "tz": "TZ3",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 1B TZ3 May 2026.pdf",
+    "pdfPage": 4,
+    "msFile": "IB Physics SL Paper 1B TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "A",
+    "options": [],
+    "source": "May 2026 TZ3 Paper 1B SL Q1",
+    "questionType": "data",
+    "marks": 9,
+    "topic": 14,
+    "subtopic": "A.2",
+    "secondarySubtopics": [],
+    "archetype": "Newton's Laws & Free-Body Diagrams",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P1B-TZ3_Q1_p4_fig1.png",
+      "assets/pages/physics/phys-sl-2026-May-P1B-TZ3_Q1_p5_fig1.png"
+    ],
+    "statementLatex": "A student investigates the density of a type of wood and the density of a liquid.\n\nThe student suspends a solid cylinder made of the wood from a force sensor so that part of the cylinder is submerged in the liquid. When a length $x$ of the cylinder is in the liquid, the force indicated by the sensor is $F$. The student varies $x$ using a stand. The height of this stand can be adjusted.\n\nThe student records $F$ for each value of $x$. The graph shows how $F$ varies with $x$.\n\nThe relationship between $F$ and $x$ is\n\n$$F = F_0 - \\rho_{\\text{l}} A g x$$\n\nwhere $F_0$ is the weight of the cylinder, $\\rho_{\\text{l}}$ is the density of the liquid, and $A$ is the cross-sectional area of the cylinder.\n\nThe radius of the cylinder is $0.028\\ \\text{m}$ and the length of the cylinder is $0.30\\ \\text{m}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "textLatex": "Suggest, with reference to the gradient and an intercept, how the graph supports this relationship.",
+        "marks": 2
+      },
+      {
+        "label": "(b)",
+        "textLatex": "Calculate the gradient of the line.",
+        "marks": 2
+      },
+      {
+        "label": "(c)",
+        "textLatex": "Calculate $\\rho_{\\text{l}}$ in $\\text{kg}\\,\\text{m}^{-3}$.",
+        "marks": 2
+      },
+      {
+        "label": "(d)",
+        "textLatex": "The density of the wood is $\\rho_{\\text{w}}$. Determine $\\dfrac{\\rho_{\\text{w}}}{\\rho_{\\text{l}}}$.",
+        "marks": 3
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compare the graph with $y = mx + c$",
+        "marks": [
+          "Any two of: equation matches the form of a straight line $y = mx + c$ [1]",
+          "$c$ is a positive intercept corresponding to $F_0$ when $x = 0$ (about $7.0\\text{–}7.1\\ \\text{N}$, the weight of the cylinder when not submerged) [1]",
+          "The gradient on the graph is negative, matching the minus sign in the equation [1]"
+        ],
+        "contentLatex": "Rewriting $F = F_0 - \\rho_{\\text{l}} A g x$ as $F = (-\\rho_{\\text{l}} A g)x + F_0$ matches the equation of a straight line $y = mx + c$.\n\n- The line has a positive vertical intercept $F_0 \\approx 7.0\\text{–}7.1\\ \\text{N}$ when $x = 0$ (the weight of the cylinder in air).\n- The line has a constant negative gradient, matching $-\\rho_{\\text{l}} A g$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate the gradient of the best-fit line",
+        "marks": [
+          "Correctly reads any two data points from the line drawn and attempts to calculate the gradient [1]",
+          "Gradient calculated correctly in the range $-18.4$ to $-19.5\\ \\text{N}\\,\\text{m}^{-1}$ (or magnitude $18.4\\text{–}19.5\\ \\text{N}\\,\\text{m}^{-1}$) [1]"
+        ],
+        "contentLatex": "Reading two widely separated points on the best-fit line, for example $(0.040\\ \\text{m},\\ 6.35\\ \\text{N})$ and $(0.240\\ \\text{m},\\ 2.55\\ \\text{N})$:\n\n$$\\text{gradient} = \\frac{2.55 - 6.35}{0.240 - 0.040} = \\frac{-3.80}{0.200} = -19.0\\ \\text{N}\\,\\text{m}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Determine the density of the liquid",
+        "marks": [
+          "ALT 1: Equates the magnitude of the gradient to $\\rho_{\\text{l}} A g$ [1] | ALT 2: Substitutes $F_0$ and a point $(F, x)$ on the line into the equation and solves for density [1]",
+          "Calculates $\\rho_{\\text{l}}$ in the range $762\\ \\text{kg}\\,\\text{m}^{-3}$ to $808\\ \\text{kg}\\,\\text{m}^{-3}$ [1]"
+        ],
+        "contentLatex": "The cross-sectional area of the cylinder is\n\n$$A = \\pi r^2 = \\pi (0.028)^2 = 2.463 \\times 10^{-3}\\ \\text{m}^2$$\n\nEquating the magnitude of the gradient to $\\rho_{\\text{l}} A g$ (with $g = 9.8\\ \\text{m}\\,\\text{s}^{-2}$):\n\n$$\\rho_{\\text{l}} = \\frac{|\\text{gradient}|}{A g} = \\frac{19.0}{(2.463 \\times 10^{-3})(9.8)} \\approx 787\\ \\text{kg}\\,\\text{m}^{-3}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Determine the density ratio $\\rho_{\\text{w}} / \\rho_{\\text{l}}$",
+        "marks": [
+          "Intercept read off as $F_0 = 7.1\\ \\text{N}$ (allow $7.0\\text{–}7.2\\ \\text{N}$) [1]",
+          "ALT 1: Calculates $\\rho_{\\text{w}} = m_{\\text{w}} / V_{\\text{w}}$ using $m_{\\text{w}} = F_0 / g$ and $V_{\\text{w}} = \\pi r^2 l$ to obtain $\\rho_{\\text{w}} \\approx 970\\text{–}990\\ \\text{kg}\\,\\text{m}^{-3}$ [1] | ALT 2: Uses $\\dfrac{\\rho_{\\text{w}}}{\\rho_{\\text{l}}} = \\dfrac{F_0}{l \\times |\\text{gradient}|}$ and substitutes values [1]",
+          "Ratio $\\dfrac{\\rho_{\\text{w}}}{\\rho_{\\text{l}}} = 1.3$ (allow $1.2\\text{–}1.3$) [1]"
+        ],
+        "contentLatex": "Extrapolating the line to $x = 0$ gives the vertical intercept $F_0 \\approx 7.1\\ \\text{N}$.\n\nThe mass and volume of the wood cylinder are\n\n$$m_{\\text{w}} = \\frac{F_0}{g} = \\frac{7.1}{9.8} \\approx 0.724\\ \\text{kg}, \\qquad V_{\\text{w}} = \\pi r^2 l = \\pi (0.028)^2 (0.30) = 7.39 \\times 10^{-4}\\ \\text{m}^3$$\n\n$$\\rho_{\\text{w}} = \\frac{m_{\\text{w}}}{V_{\\text{w}}} = \\frac{0.724}{7.39 \\times 10^{-4}} \\approx 980\\ \\text{kg}\\,\\text{m}^{-3}$$\n\nTherefore,\n\n$$\\frac{\\rho_{\\text{w}}}{\\rho_{\\text{l}}} = \\frac{980}{787} \\approx 1.25 \\approx 1.3$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Straight line matching $y = mx + c$ with positive $y$-intercept $F_0$ and negative gradient; (b) Gradient $\\approx -19.0\\ \\text{N}\\,\\text{m}^{-1}$ (accepted $18.4\\text{–}19.5\\ \\text{N}\\,\\text{m}^{-1}$); (c) $\\rho_{\\text{l}} \\approx 787\\ \\text{kg}\\,\\text{m}^{-3}$ (accepted $762\\text{–}808\\ \\text{kg}\\,\\text{m}^{-3}$); (d) $\\dfrac{\\rho_{\\text{w}}}{\\rho_{\\text{l}}} \\approx 1.3$ (accepted $1.2\\text{–}1.3$)",
+    "msNotes": "1(b): Allow range 18.4-19.5 N m^-1 (magnitude). 1(c): Allow ECF from incorrect gradient/area (not wrong circumference/surface area expressions) and allow g = 10 m s^-2. 1(d): Expect F_0 in 7.0-7.2 N, m_w in 0.71-0.74 kg, V_w = 7.39 x 10^-4 m^3, rho_w in 970-990 kg m^-3, ratio in 1.2-1.3; allow ECF and g = 10 m s^-2.",
+    "hasDiagram": true,
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2026-May-P1B-TZ3-Q2",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1B",
+    "tz": "TZ3",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 1B TZ3 May 2026.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 1B TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "A",
+    "options": [],
+    "source": "May 2026 TZ3 Paper 1B SL Q2",
+    "questionType": "data",
+    "marks": 11,
+    "topic": 15,
+    "subtopic": "B.5",
+    "secondarySubtopics": [
+      "B.1"
+    ],
+    "archetype": "Resistance, Resistivity & Circuits",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P1B-TZ3_Q2_p7_fig1.png",
+      "assets/pages/physics/phys-sl-2026-May-P1B-TZ3_Q2_p8_fig1.png"
+    ],
+    "statementLatex": "A group of students investigate how the resistance $R$ of a metal wire varies with temperature $T$.\n\nThe students make an insulated wire of the metal into a coil. The coil is placed in hot water and connected to the circuit shown. The air temperature in the laboratory is $20\\ {}^{\\circ}\\text{C}$.\n\nAs the water and coil cool, the students measure the temperature $T$ of the water and calculate the resistance $R$ of the coil.\n\nThe students plot a graph to show how $R$ varies with $T$. Error bars for each value of $R$ are $\\pm 0.04\\ \\Omega$.\n\nOne data point is missing from the graph. When $T$ was $54.0\\ {}^{\\circ}\\text{C}$, the potential difference across the coil was $0.950\\ \\text{V}$ and the current in the coil was $263\\ \\text{mA}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "textLatex": "Calculate the value of $R$ for the missing data point.",
+        "marks": 1
+      },
+      {
+        "label": "(a)(ii)",
+        "textLatex": "Draw the missing point and the best-fit line for the data.",
+        "marks": 1
+      },
+      {
+        "label": "(b)(i)",
+        "textLatex": "The students waited for five minutes between taking each reading. This produces unequal spacing between points on the graph.\n\nSuggest what this implies about the rate of heat loss from the liquid and the coil.",
+        "marks": 1
+      },
+      {
+        "label": "(b)(ii)",
+        "textLatex": "Suggest **one** way to modify the experiment that will improve the graph.",
+        "marks": 1
+      },
+      {
+        "label": "(c)(i)",
+        "textLatex": "The students measured the dimensions of the wire after the experiment. The length $l$ of the wire in the coil was $(2.50 \\pm 0.01)\\ \\text{m}$. The cross-sectional area $A$ of the wire was calculated to be $(1.43 \\pm 0.01) \\times 10^{-8}\\ \\text{m}^2$. Assume that these values do not change over the temperature range used in this experiment.\n\nThe students calculated the resistivity $\\rho$ of the metal. The resistance $R$ of the metal wire is given by $R = \\rho\\dfrac{l}{A}$.\n\nFor the temperature of $50.0\\ {}^{\\circ}\\text{C}$, calculate the resistivity of the metal.",
+        "marks": 1
+      },
+      {
+        "label": "(c)(ii)",
+        "textLatex": "For the temperature of $50.0\\ {}^{\\circ}\\text{C}$, determine the fractional uncertainty in the resistivity of the metal.",
+        "marks": 2
+      },
+      {
+        "label": "(c)(iii)",
+        "textLatex": "For the temperature of $50.0\\ {}^{\\circ}\\text{C}$, state the resistivity of the metal together with its absolute uncertainty and an appropriate SI unit.",
+        "marks": 2
+      },
+      {
+        "label": "(d)(i)",
+        "textLatex": "When the students finished their experiment, they checked the thermometer by placing it in a stirred mixture of ice and water. The thermometer showed a reading of $-0.6\\ {}^{\\circ}\\text{C}$. The students then drew a corrected graph of $R$ against $T$.\n\nState the type of error in the thermometer readings.",
+        "marks": 1
+      },
+      {
+        "label": "(d)(ii)",
+        "textLatex": "Suggest how the original graph compares with the corrected graph.",
+        "marks": 1
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate the missing resistance",
+        "marks": [
+          "$R = \\dfrac{V}{I} = 3.61\\ \\Omega$ [1]"
+        ],
+        "contentLatex": "Using Ohm's law with $V = 0.950\\ \\text{V}$ and $I = 263\\ \\text{mA} = 0.263\\ \\text{A}$:\n\n$$R = \\frac{V}{I} = \\frac{0.950}{0.263} = 3.61\\ \\Omega$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Plot the missing point and draw the line of best fit",
+        "marks": [
+          "Plots the point at $(54.0\\ {}^{\\circ}\\text{C},\\ 3.61\\ \\Omega)$ (a dot with no error bar is sufficient) AND draws a straight line passing through all the error bars [1]"
+        ],
+        "contentLatex": "Plot the point at $T = 54.0\\ {}^{\\circ}\\text{C}$ and $R = 3.61\\ \\Omega$ on the grid, then draw a single straight best-fit line passing through the error bars of all data points.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Interpret the cooling rate",
+        "marks": [
+          "The rate of heat loss is decreasing (as the water and coil cool toward room temperature) [1]"
+        ],
+        "contentLatex": "Because equal $5\\text{-minute}$ intervals produce smaller temperature drops at lower temperatures, the rate of heat loss is decreasing as the temperature approaches the laboratory air temperature.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Modify the experiment for better spacing",
+        "marks": [
+          "Take readings at equal temperature increments, OR take readings more frequently at the beginning of the experiment (OWTTE) [1]"
+        ],
+        "contentLatex": "To achieve evenly spaced points along the temperature axis, record $V$ and $I$ at equal temperature intervals (e.g. every $10\\ {}^{\\circ}\\text{C}$) rather than equal time intervals, or take readings more frequently at the start while cooling is fastest.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Calculate the resistivity at $50.0\\ {}^{\\circ}\\text{C}$",
+        "marks": [
+          "Uses $\\rho = \\dfrac{R A}{l}$ with $R$ read from the best-fit line at $50.0\\ {}^{\\circ}\\text{C}$ to obtain $\\rho = 2.06 \\times 10^{-8}\\ \\Omega\\,\\text{m}$ (accept $1.9 \\times 10^{-8}$ to $2.1 \\times 10^{-8}\\ \\Omega\\,\\text{m}$) [1]"
+        ],
+        "contentLatex": "From the best-fit line at $T = 50.0\\ {}^{\\circ}\\text{C}$, $R \\approx 3.60\\ \\Omega$ (consistent with $(54.0,\\ 3.61)$ and the lower points).\n\n$$\\rho = \\frac{R A}{l} = \\frac{3.60 \\times 1.43 \\times 10^{-8}}{2.50} = 2.06 \\times 10^{-8}\\ \\Omega\\,\\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Calculate the fractional uncertainty in resistivity",
+        "marks": [
+          "Calculates fractional uncertainty correctly for one of $R$, $l$, or $A$ ($0.011$, $0.004$, or $0.007$) [1]",
+          "All three fractional uncertainties calculated correctly and summed to give $0.022$ (accept $0.02$, $0.03$, or as a percentage) [1]"
+        ],
+        "contentLatex": "Since $\\rho = \\dfrac{R A}{l}$, the fractional uncertainty in $\\rho$ is\n\n$$\\frac{\\Delta \\rho}{\\rho} = \\frac{\\Delta R}{R} + \\frac{\\Delta l}{l} + \\frac{\\Delta A}{A}$$\n\n$$\\frac{\\Delta \\rho}{\\rho} = \\frac{0.04}{3.60} + \\frac{0.01}{2.50} + \\frac{0.01 \\times 10^{-8}}{1.43 \\times 10^{-8}} = 0.011 + 0.004 + 0.007 = 0.022\\ (\\text{or } 2.2\\%)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "State resistivity with absolute uncertainty and SI unit",
+        "marks": [
+          "Attempts to calculate $(\\text{answer to c(i)}) \\times (\\text{answer to c(ii)})$ [1]",
+          "States $(2.06 \\pm 0.05) \\times 10^{-8}\\ \\Omega\\,\\text{m}$ or $(2.1 \\pm 0.1) \\times 10^{-8}\\ \\Omega\\,\\text{m}$ with matching decimal places and unit $\\Omega\\,\\text{m}$ [1]"
+        ],
+        "contentLatex": "The absolute uncertainty in $\\rho$ is\n\n$$\\Delta \\rho = 2.06 \\times 10^{-8} \\times 0.022 = 0.045 \\times 10^{-8} \\approx 0.05 \\times 10^{-8}\\ \\Omega\\,\\text{m}$$\n\nMatching decimal places:\n\n$$\\rho = (2.06 \\pm 0.05) \\times 10^{-8}\\ \\Omega\\,\\text{m} \\quad (\\text{or } (2.1 \\pm 0.1) \\times 10^{-8}\\ \\Omega\\,\\text{m})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Identify the error type",
+        "marks": [
+          "Systematic error (accept calibration error or zero/offset error) [1]"
+        ],
+        "contentLatex": "A fixed $-0.6\\ {}^{\\circ}\\text{C}$ offset at the ice point ($0\\ {}^{\\circ}\\text{C}$) is a **systematic error** (zero/calibration offset error).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Compare the original and corrected graphs",
+        "marks": [
+          "The original points/line/graph are shifted to the left of the corrected graph (by $0.6\\ {}^{\\circ}\\text{C}$), OR the original line/graph is shifted upwards [1]"
+        ],
+        "contentLatex": "Because every recorded temperature was $0.6\\ {}^{\\circ}\\text{C}$ too low, the original points and line lie $0.6\\ {}^{\\circ}\\text{C}$ to the **left** of the corrected graph (equivalently, the original line is shifted **upwards** relative to the corrected line).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $3.61\\ \\Omega$; (a)(ii) Point plotted at $(54.0,\\ 3.61)$ with straight line through all error bars; (b)(i) Rate of heat loss is decreasing; (b)(ii) Take readings at equal temperature increments; (c)(i) $2.06 \\times 10^{-8}\\ \\Omega\\,\\text{m}$; (c)(ii) $0.022$; (c)(iii) $(2.06 \\pm 0.05) \\times 10^{-8}\\ \\Omega\\,\\text{m}$; (d)(i) Systematic (zero/offset) error; (d)(ii) Original graph is shifted left by $0.6\\ {}^{\\circ}\\text{C}$ (or upwards)",
+    "msNotes": "2(b)(ii): Do not allow 'take more trials and average' or 'insulating the container' unless allowing for/taking more readings. 2(c)(i): Allow ECF from 2(a)(ii); accept 1.9 x 10^-8 to 2.1 x 10^-8 Omega m. 2(c)(ii): Allow ECF from MP1. 2(c)(iii): Decimal places in value and absolute uncertainty must match.",
+    "hasDiagram": true,
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2026-May-P2-TZ3-Q1",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "options": [],
+    "source": "May 2026 TZ3 Paper 2 SL Q1",
+    "questionType": "short",
+    "marks": 7,
+    "topic": 15,
+    "subtopic": "B.5",
+    "secondarySubtopics": [],
+    "archetype": "Potential Dividers & Meters",
+    "difficulty": "Easy",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ3_Q1_p3_fig1.png"
+    ],
+    "statementLatex": "A battery of emf $12\\ \\text{V}$ and negligible internal resistance is connected to two resistors and a thermistor as shown.\n\nThe resistor values are $R_1 = 180\\ \\Omega$ and $R_2 = 240\\ \\Omega$, with $R_2$ connected in parallel with the thermistor, and a voltmeter V connected across this parallel combination.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "textLatex": "At a particular temperature the reading of the voltmeter is $3.0\\ \\text{V}$. Show that, at this temperature, the current in the battery is $50\\ \\text{mA}$.",
+        "marks": 2
+      },
+      {
+        "label": "(a)(ii)",
+        "textLatex": "Calculate the resistance of the thermistor.",
+        "marks": 2
+      },
+      {
+        "label": "(b)",
+        "textLatex": "The resistance of the thermistor decreases when the temperature increases. State and explain what happens to the voltmeter reading as the temperature increases.",
+        "marks": 3
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate the battery current",
+        "marks": [
+          "Finds potential difference across the $180\\ \\Omega$ resistor: $12 - 3.0 = 9.0\\ \\text{V}$ (can be awarded if $9 / 180$ is seen) [1]",
+          "Calculates $I = \\dfrac{V}{R} = \\dfrac{9.0}{180} = 0.050\\ \\text{A} = 50\\ \\text{mA}$ (calculation needed) [1]"
+        ],
+        "contentLatex": "Since the battery has negligible internal resistance, the potential difference across $R_1$ is\n\n$$V_1 = 12 - 3.0 = 9.0\\ \\text{V}$$\n\nThe current in $R_1$ (and therefore the current in the battery) is\n\n$$I = \\frac{V_1}{R_1} = \\frac{9.0}{180} = 0.050\\ \\text{A} = 50\\ \\text{mA}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Calculate the thermistor resistance",
+        "marks": [
+          "ALT 1: Finds total resistance of thermistor and $R_2$ in parallel: $R_{\\text{p}} = \\dfrac{3.0}{0.050} = 60\\ \\Omega$ [1] | ALT 2: Finds current in $R_2$ ($3.0 / 240 = 0.0125\\ \\text{A}$) and thermistor current $0.050 - 0.0125 = 0.0375\\ \\text{A}$ [1]",
+          "ALT 1: Uses $\\dfrac{1}{60} = \\dfrac{1}{240} + \\dfrac{1}{R}$ to find $R = 80\\ \\Omega$ [1] | ALT 2: Uses $R = \\dfrac{3.0}{0.0375} = 80\\ \\Omega$ [1]"
+        ],
+        "contentLatex": "**Method 1 (parallel resistance):**\n\n$$R_{\\text{p}} = \\frac{V_2}{I} = \\frac{3.0}{0.050} = 60\\ \\Omega$$\n\n$$\\frac{1}{60} = \\frac{1}{240} + \\frac{1}{R} \\implies \\frac{1}{R} = \\frac{4 - 1}{240} = \\frac{3}{240} \\implies R = 80\\ \\Omega$$\n\n**Method 2 (current division):** $I_2 = \\dfrac{3.0}{240} = 0.0125\\ \\text{A}$, so $I_{\\text{thermistor}} = 0.050 - 0.0125 = 0.0375\\ \\text{A}$ and $R = \\dfrac{3.0}{0.0375} = 80\\ \\Omega$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Effect of increasing temperature on the voltmeter reading",
+        "marks": [
+          "Total circuit resistance (or resistance of the parallel combination) decreases [1]",
+          "Hence the current in the circuit (and in $R_1$) increases [1]",
+          "Since potential difference across $R_1$ increases, the potential difference across $R_2$ (the voltmeter reading) decreases [1]"
+        ],
+        "contentLatex": "As the temperature increases, the resistance of the thermistor decreases, so the resistance of the parallel combination (and total circuit resistance) **decreases**.\n\nConsequently, the battery current increases, which increases the potential difference across $R_1$ ($V_1 = I R_1$). Because $V_1 + V_2 = 12\\ \\text{V}$, the potential difference across $R_2$ (the voltmeter reading) **decreases**.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $50\\ \\text{mA}$; (a)(ii) $80\\ \\Omega$; (b) Decreases",
+    "msNotes": "",
+    "hasDiagram": true,
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2026-May-P2-TZ3-Q2",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 6,
+    "msFile": "IB Physics SL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "options": [],
+    "source": "May 2026 TZ3 Paper 2 SL Q2",
+    "questionType": "short",
+    "marks": 2,
+    "topic": 15,
+    "subtopic": "B.1",
+    "secondarySubtopics": [],
+    "archetype": "Specific Heat Capacity & Latent Heat",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "statementLatex": "A mass of $0.25\\ \\text{kg}$ of ice at $-32\\ {}^{\\circ}\\text{C}$ is placed in water at $0\\ {}^{\\circ}\\text{C}$. When thermal equilibrium is reached the temperature is $0\\ {}^{\\circ}\\text{C}$. The only transfers of thermal energy are between the ice and the water.\n\nThe following data are available:\n- Specific heat capacity of ice $= 2100\\ \\text{J}\\,\\text{kg}^{-1}\\,\\text{K}^{-1}$\n- Specific latent heat of fusion of ice $= 334\\ \\text{kJ}\\,\\text{kg}^{-1}$",
+    "parts": [
+      {
+        "label": "(a)",
+        "textLatex": "Show that when thermal equilibrium is reached about $50\\ \\text{g}$ of water have turned into ice.",
+        "marks": 2
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Equate thermal energy gained by the ice to energy lost by freezing water",
+        "marks": [
+          "Calculates thermal energy transferred from the water to warm the ice to $0\\ {}^{\\circ}\\text{C}$: $Q = 0.25 \\times 2100 \\times 32 = 1.680 \\times 10^4\\ \\text{J}$ [1]",
+          "Calculates mass of water that freezes at $0\\ {}^{\\circ}\\text{C}$: $m = \\dfrac{1.680 \\times 10^4}{334 \\times 10^3} = 0.0503\\ \\text{kg}$ ($\\approx 50\\ \\text{g}$) [1]"
+        ],
+        "contentLatex": "The thermal energy gained by the ice as it warms from $-32\\ {}^{\\circ}\\text{C}$ to $0\\ {}^{\\circ}\\text{C}$ is\n\n$$Q = m_{\\text{ice}} c_{\\text{ice}} \\Delta T = 0.25 \\times 2100 \\times 32 = 1.680 \\times 10^4\\ \\text{J}$$\n\nThis energy is supplied by a mass $m$ of water at $0\\ {}^{\\circ}\\text{C}$ freezing into ice at $0\\ {}^{\\circ}\\text{C}$:\n\n$$Q = m L_{\\text{f}} \\implies m = \\frac{1.680 \\times 10^4}{334 \\times 10^3} = 0.0503\\ \\text{kg} \\approx 50\\ \\text{g}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$m = 0.0503\\ \\text{kg} \\approx 50\\ \\text{g}$",
+    "msNotes": "Must see full substitution OR answer to 3 (or more) significant figures. Backwards working setting the two Qs equal using 50 g earns MP1 only.",
+    "hasDiagram": false,
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2026-May-P2-TZ3-Q3",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 3,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "options": [],
+    "source": "May 2026 TZ3 Paper 2 SL Q3",
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 17,
+    "subtopic": "D.3",
+    "secondarySubtopics": [
+      "D.2",
+      "A.1"
+    ],
+    "archetype": "Charged Particles in Electric & Magnetic Fields",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ3_Q3_p7_fig1.png"
+    ],
+    "statementLatex": "Two horizontal parallel plates of length $16\\ \\text{cm}$ are separated by $3.0\\ \\text{cm}$ in a vacuum. The potential difference between the plates is $14\\ \\text{V}$ (upper plate positive, lower plate negative). A proton enters the region midway between the plates ($1.5\\ \\text{cm}$ above the lower plate) with an initial horizontal velocity of $2.0 \\times 10^5\\ \\text{m}\\,\\text{s}^{-1}$ as shown. Gravitational forces and edge effects are negligible.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "textLatex": "Calculate the magnitude of the electric field strength between the plates, including its unit.",
+        "marks": 2
+      },
+      {
+        "label": "(a)(ii)",
+        "textLatex": "Show that the acceleration of the proton is about $4.5 \\times 10^{10}\\ \\text{m}\\,\\text{s}^{-2}$.",
+        "marks": 2
+      },
+      {
+        "label": "(a)(iii)",
+        "textLatex": "Determine whether the proton will hit the lower plate.",
+        "marks": 3
+      },
+      {
+        "label": "(b)(i)",
+        "textLatex": "An alpha particle enters the field at the same point and with the same initial velocity as the proton.\n\nState and explain whether the alpha particle will hit the lower plate.",
+        "marks": 2
+      },
+      {
+        "label": "(b)(ii)",
+        "textLatex": "A magnetic field is established between the plates so that the alpha particle is not deflected. Determine the magnitude **and** direction of the magnetic field.",
+        "marks": 2
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate the electric field strength",
+        "marks": [
+          "$E = \\dfrac{V}{d} = \\dfrac{14}{3.0 \\times 10^{-2}} = 4.7 \\times 10^2$ ($467$) [1]",
+          "Correct unit: $\\text{N}\\,\\text{C}^{-1}$ or $\\text{V}\\,\\text{m}^{-1}$ (accept $4.7\\ \\text{V}\\,\\text{cm}^{-1}$ or valid equivalent SI units) [1]"
+        ],
+        "contentLatex": "For parallel plates separated by $d = 3.0 \\times 10^{-2}\\ \\text{m}$ with potential difference $V = 14\\ \\text{V}$:\n\n$$E = \\frac{V}{d} = \\frac{14}{3.0 \\times 10^{-2}} = 467\\ \\text{V}\\,\\text{m}^{-1} \\approx 4.7 \\times 10^2\\ \\text{N}\\,\\text{C}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Calculate the downward acceleration of the proton",
+        "marks": [
+          "$F = qE = 1.6 \\times 10^{-19} \\times 467 = 7.47 \\times 10^{-17}\\ \\text{N}$ [1]",
+          "$a = \\dfrac{F}{m} = \\dfrac{7.47 \\times 10^{-17}}{1.673 \\times 10^{-27}} = 4.46 \\times 10^{10}\\ \\text{m}\\,\\text{s}^{-2}$ [1]"
+        ],
+        "contentLatex": "The electric force on the proton is\n\n$$F = qE = (1.60 \\times 10^{-19})(467) = 7.47 \\times 10^{-17}\\ \\text{N}$$\n\nUsing $m_{\\text{p}} = 1.673 \\times 10^{-27}\\ \\text{kg}$:\n\n$$a = \\frac{F}{m_{\\text{p}}} = \\frac{7.47 \\times 10^{-17}}{1.673 \\times 10^{-27}} = 4.46 \\times 10^{10}\\ \\text{m}\\,\\text{s}^{-2} \\approx 4.5 \\times 10^{10}\\ \\text{m}\\,\\text{s}^{-2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Determine whether the proton hits the lower plate",
+        "marks": [
+          "ALT 1: Time to travel length of plates $t = \\dfrac{L}{v} = \\dfrac{16 \\times 10^{-2}}{2.0 \\times 10^5} = 8.0 \\times 10^{-7}\\ \\text{s}$ [1] | ALT 2: Time to fall $1.5\\ \\text{cm}$ is $t = \\sqrt{\\dfrac{2s}{a}} = 8.20 \\times 10^{-7}\\ \\text{s}$ [1] | ALT 3: Time to cross plates $t = 8.0 \\times 10^{-7}\\ \\text{s}$ [1]",
+          "ALT 1: Vertical distance fallen $y = \\dfrac{1}{2}at^2 = \\dfrac{1}{2}(4.46 \\times 10^{10})(8.0 \\times 10^{-7})^2 = 1.43 \\times 10^{-2}\\ \\text{m}$ [1] | ALT 2: Horizontal distance travelled $x = vt = 0.164\\ \\text{m}$ [1] | ALT 3: Time to fall $1.5\\ \\text{cm}$ is $8.20 \\times 10^{-7}\\ \\text{s}$ [1]",
+          "Explicit comparison: $1.43\\ \\text{cm} < 1.5\\ \\text{cm}$ (ALT 2: $16.4\\ \\text{cm} > 16\\ \\text{cm}$; ALT 3: $800\\ \\text{ns} < 820\\ \\text{ns}$), so the proton does **not** hit the lower plate [1]"
+        ],
+        "contentLatex": "**Method 1 (vertical deflection across the plates):**\nThe time to travel the horizontal length $L = 0.16\\ \\text{m}$ of the plates is\n\n$$t = \\frac{L}{v} = \\frac{16 \\times 10^{-2}}{2.0 \\times 10^5} = 8.0 \\times 10^{-7}\\ \\text{s}$$\n\nDuring this time, the vertical distance fallen is\n\n$$y = \\frac{1}{2} a t^2 = \\frac{1}{2}(4.46 \\times 10^{10})(8.0 \\times 10^{-7})^2 = 1.43 \\times 10^{-2}\\ \\text{m} = 1.43\\ \\text{cm}$$\n\nSince $1.43\\ \\text{cm} < 1.5\\ \\text{cm}$, the proton **does not hit** the lower plate.\n\n**Alternative 2 (horizontal distance before falling $1.5\\ \\text{cm}$):**\nTime to fall $1.5\\ \\text{cm}$ is $t = \\sqrt{\\dfrac{2 \\times 1.5 \\times 10^{-2}}{4.46 \\times 10^{10}}} = 8.20 \\times 10^{-7}\\ \\text{s}$, in which the proton travels $x = vt = 2.0 \\times 10^5 \\times 8.165 \\times 10^{-7} = 0.164\\ \\text{m} = 16.4\\ \\text{cm} > 16\\ \\text{cm}$, so it does not hit.\n\n**Alternative 3 (time comparison):**\nComparing the crossing time ($800\\ \\text{ns}$) with the fall time ($820\\ \\text{ns}$): $800\\ \\text{ns} < 820\\ \\text{ns}$, so it does not hit.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Compare the alpha particle deflection with the proton",
+        "marks": [
+          "Alpha particle has $4\\times$ the mass AND $2\\times$ the charge, therefore its acceleration is smaller (half as large) [1]",
+          "It will **not** hit the plate [1]"
+        ],
+        "contentLatex": "An alpha particle has charge $2e$ and mass $\\approx 4m_{\\text{p}}$, so its charge-to-mass ratio $\\dfrac{q}{m}$ is half that of a proton, giving **half the downward acceleration** ($a_\\alpha = \\dfrac{1}{2} a_{\\text{p}}$).\n\nSince it enters with the same horizontal speed, its vertical deflection is also halved, so it will **not hit** the lower plate.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Find the magnetic field needed for zero deflection",
+        "marks": [
+          "$B = \\dfrac{E}{v} = \\dfrac{4.667 \\times 10^2}{2.0 \\times 10^5} = 2.3 \\times 10^{-3}\\ \\text{T}$ [1]",
+          "Direction: **into the page** ($\\otimes$) (do not accept just 'down') [1]"
+        ],
+        "contentLatex": "For no net deflection, the magnetic force balances the electric force ($qvB = qE$):\n\n$$B = \\frac{E}{v} = \\frac{4.667 \\times 10^2}{2.0 \\times 10^5} = 2.3 \\times 10^{-3}\\ \\text{T}$$\n\nSince the electric force on the positively charged alpha particle is downwards, the magnetic force $q(\\mathbf{v} \\times \\mathbf{B})$ must be upwards. With $\\mathbf{v}$ to the right, $\\mathbf{B}$ must be directed **into the page** ($\\otimes$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $4.7 \\times 10^2\\ \\text{N}\\,\\text{C}^{-1}$ (or $\\text{V}\\,\\text{m}^{-1}$); (a)(ii) $4.46 \\times 10^{10}\\ \\text{m}\\,\\text{s}^{-2}$; (a)(iii) Does not hit ($1.43\\ \\text{cm} < 1.5\\ \\text{cm}$); (b)(i) Will not hit (acceleration is halved); (b)(ii) $2.3 \\times 10^{-3}\\ \\text{T}$, into the page",
+    "msNotes": "3(a)(i): Allow $4.7\\ \\text{V}\\,\\text{cm}^{-1}$ if proper unit is shown, fractional units (e.g. $\\text{N/C}$), or other valid equivalent units regardless of MP1. 3(a)(ii): $1$ max for backwards working; must see full substitution or answer to $3+$ significant figures for MP2. 3(a)(iii): Explicit comparison required in all alternatives. 3(b)(ii): Do not accept just \"down\"; allow $\\otimes$ for into the page.",
+    "hasDiagram": true,
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2026-May-P2-TZ3-Q4",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 4,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "options": [],
+    "source": "May 2026 TZ3 Paper 2 SL Q4",
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 18,
+    "subtopic": "E.5",
+    "secondarySubtopics": [
+      "E.3"
+    ],
+    "archetype": "Fusion, Stellar Evolution & HR Diagram",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "The mass of star Lambda Cephei ($\\lambda$ Cephei) is $50$ solar masses. One nuclear fusion reaction taking place in $\\lambda$ Cephei is\n\n$${}^{16}_{8}\\text{O} + {}^{16}_{8}\\text{O} \\to {}^{28}_{14}\\text{Si} + {}^{4}_{2}\\text{He}$$",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "textLatex": "State the main element produced in fusion reactions in main sequence stars.",
+        "marks": 1
+      },
+      {
+        "label": "(a)(ii)",
+        "textLatex": "Describe how main sequence stars maintain equilibrium.",
+        "marks": 2
+      },
+      {
+        "label": "(b)(i)",
+        "textLatex": "The following data are available for atomic masses:\n\n${}^{16}_{8}\\text{O} = 15.9949\\ \\text{u}$; $\\quad {}^{28}_{14}\\text{Si} = 27.9769\\ \\text{u}$; $\\quad {}^{4}_{2}\\text{He} = 4.0026\\ \\text{u}$.\n\nCalculate, in $\\text{MeV}$, the energy released in this reaction.",
+        "marks": 2
+      },
+      {
+        "label": "(b)(ii)",
+        "textLatex": "Explain why this reaction can only happen in very massive stars.",
+        "marks": 2
+      },
+      {
+        "label": "(b)(iii)",
+        "textLatex": "Suggest why nuclear fusion reactions will not produce any elements heavier than iron.",
+        "marks": 1
+      },
+      {
+        "label": "(b)(iv)",
+        "textLatex": "Outline the likely evolution of $\\lambda$ Cephei.",
+        "marks": 2
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Main fusion product in main sequence stars",
+        "marks": [
+          "Helium [1]"
+        ],
+        "contentLatex": "Main sequence stars fuse hydrogen into **helium**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Hydrostatic and radiation equilibrium in main sequence stars",
+        "marks": [
+          "Inward gravitational pressure (or force) [1]",
+          "is balanced by outward radiation/thermal pressure (or force) [1]"
+        ],
+        "contentLatex": "A main sequence star remains in hydrostatic equilibrium because the **inward gravitational pressure** (force) is balanced by the **outward radiation and thermal gas pressure** (force) generated by fusion in the core.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Calculate the energy released in MeV",
+        "marks": [
+          "$\\Delta m = 2 \\times 15.9949 - 27.9769 - 4.0026 = 1.03 \\times 10^{-2}\\ \\text{u}$ [1]",
+          "$Q = 1.03 \\times 10^{-2} \\times 931.5 = 9.6\\ \\text{MeV}$ [1]"
+        ],
+        "contentLatex": "The mass defect for the reaction is\n\n$$\\Delta m = 2(15.9949) - (27.9769 + 4.0026) = 31.9898 - 31.9795 = 0.0103\\ \\text{u}$$\n\nUsing $1\\ \\text{u} \\equiv 931.5\\ \\text{MeV}$:\n\n$$Q = 0.0103 \\times 931.5 = 9.59\\ \\text{MeV} \\approx 9.6\\ \\text{MeV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Why oxygen fusion requires very massive stars",
+        "marks": [
+          "High-$Z$ nuclei ($Z = 8$) must overcome a large Coulomb/electrostatic repulsion barrier in order to fuse [1]",
+          "This requires extremely high core temperatures (only achieved in very massive stars) [1]"
+        ],
+        "contentLatex": "Oxygen nuclei have a large atomic number ($Z = 8$), so there is a very strong **electrostatic (Coulomb) repulsion** between them. Overcoming this barrier requires extremely **high core temperatures** (and pressures), which only very massive stars can produce.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Why fusion stops at iron",
+        "marks": [
+          "Any one of: for elements heavier than iron, fusion would require/absorb energy rather than release energy; OR iron has the highest/maximum binding energy per nucleon; OR iron is at the peak of the binding energy per nucleon curve [1]"
+        ],
+        "contentLatex": "Iron lies at the peak of the binding energy per nucleon curve (it has the **maximum binding energy per nucleon**). Fusing nuclei heavier than iron decreases binding energy per nucleon, so energy would be **absorbed rather than released**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Outline the evolution of a $50\\ M_\\odot$ star",
+        "marks": [
+          "It is/will become a **supergiant** AND then explode as a **supernova** [1]",
+          "It will leave behind a **neutron star** or **black hole** [1]"
+        ],
+        "contentLatex": "With a mass of $50\\ M_\\odot$, $\\lambda$ Cephei leaves the main sequence to become a **supergiant** (undergoing successive fusion stages up to iron), then undergoes core collapse and explodes in a **supernova**, leaving behind a **neutron star** or **black hole** (most likely a black hole at this mass).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) Helium; (a)(ii) Inward gravitational pressure balanced by outward radiation/thermal pressure; (b)(i) $9.6\\ \\text{MeV}$; (b)(ii) Large Coulomb repulsion between high-$Z$ nuclei requires very high core temperatures; (b)(iii) Iron has maximum binding energy per nucleon (fusion beyond Fe absorbs energy); (b)(iv) Supergiant $\\to$ supernova $\\to$ neutron star / black hole",
+    "msNotes": "",
+    "hasDiagram": false,
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2026-May-P2-TZ3-Q5",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 5,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics SL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "options": [],
+    "source": "May 2026 TZ3 Paper 2 SL Q5",
+    "questionType": "extended",
+    "marks": 20,
+    "topic": 16,
+    "subtopic": "C.3",
+    "secondarySubtopics": [
+      "A.2",
+      "A.3",
+      "C.1",
+      "C.2"
+    ],
+    "archetype": "Diffraction & Two-Source Interference",
+    "difficulty": "Hard",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ3_Q5_p11_fig1.png",
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ3_Q5_p13_fig1.png",
+      "assets/pages/physics/phys-sl-2026-May-P2-TZ3_Q5_p14_fig1.png"
+    ],
+    "statementLatex": "An elastic rope behaves as a spring that obeys Hooke's law with a spring constant $k$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "textLatex": "State what is meant by Hooke's law.",
+        "marks": 1
+      },
+      {
+        "label": "(b)(i)",
+        "textLatex": "A ball of mass $4.0\\ \\text{kg}$ is attached to an elastic rope of an unstretched length of $2.2\\ \\text{m}$. The other end of the rope is fixed at S. The ball is released from rest at S and falls vertically. The diagram shows the position of the ball at three different times. Air resistance is negligible.\n\nThe ball falls freely to A (where the rope has just reached its unstretched length of $2.2\\ \\text{m}$) before the rope begins to stretch. Calculate the speed of the ball at A.",
+        "marks": 2
+      },
+      {
+        "label": "(b)(ii)",
+        "textLatex": "At B the rope has reached its maximum extension of $0.58\\ \\text{m}$. Show that $k$ for the rope is about $650\\ \\text{N}\\,\\text{m}^{-1}$.",
+        "marks": 2
+      },
+      {
+        "label": "(b)(iii)",
+        "textLatex": "State and explain whether the ball is in equilibrium at position B.",
+        "marks": 2
+      },
+      {
+        "label": "(b)(iv)",
+        "textLatex": "The time to fall from A to B is $0.13\\ \\text{s}$. Estimate the average force exerted on the ball by the rope.",
+        "marks": 3
+      },
+      {
+        "label": "(c)(i)",
+        "textLatex": "Two identical wedges are attached to two identical vertical springs. The wedges touch a water surface at $\\text{S}_1$ and $\\text{S}_2$. As the wedges oscillate, they create travelling waves on the water surface. The wedges oscillate in phase with the same amplitude. P is a point on the surface of the water ($1.8\\ \\text{m}$ from $\\text{S}_1$ and $1.4\\ \\text{m}$ from $\\text{S}_2$).\n\nThe mass of each wedge is $0.200\\ \\text{kg}$ and the spring constant is $504\\ \\text{N}\\,\\text{m}^{-1}$. Damping is negligible. Show that the frequency of oscillations is about $8\\ \\text{Hz}$.",
+        "marks": 2
+      },
+      {
+        "label": "(c)(ii)",
+        "textLatex": "The speed of the water waves is $1.6\\ \\text{m}\\,\\text{s}^{-1}$. Show that the wavelength of the water waves is $0.20\\ \\text{m}$.",
+        "marks": 1
+      },
+      {
+        "label": "(c)(iii)",
+        "textLatex": "P is $1.8\\ \\text{m}$ from $\\text{S}_1$ and $1.4\\ \\text{m}$ from $\\text{S}_2$. Explain why the amplitude of oscillations at P will be maximum.",
+        "marks": 2
+      },
+      {
+        "label": "(c)(iv)",
+        "textLatex": "The diagram shows, at an instant of time, another point Q on the water surface and wavefronts that were emitted by $\\text{S}_1$ and $\\text{S}_2$. State and explain what will be observed at Q.",
+        "marks": 2
+      },
+      {
+        "label": "(d)",
+        "textLatex": "The frequency of oscillation of the two wedges is increased. Determine the next frequency above $8\\ \\text{Hz}$ for which the amplitude at P is again a maximum.",
+        "marks": 3
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "State Hooke's law",
+        "marks": [
+          "Force is proportional to the stretch/extension/compression/displacement (OR force equals spring constant times extension; do not accept 'linear') [1]"
+        ],
+        "contentLatex": "Within the elastic limit, the restoring force (or tension) is directly **proportional to the extension** (or compression/displacement) of the spring ($F = kx$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Calculate the speed of the ball at A",
+        "marks": [
+          "Uses $v^2 = 0^2 + 2gL \\implies v = \\sqrt{2gL}$ (or $mgL = \\frac{1}{2}mv^2$) [1]",
+          "$v = \\sqrt{2 \\times 9.8 \\times 2.2} = 6.57\\ \\text{m}\\,\\text{s}^{-1} \\approx 6.6\\ \\text{m}\\,\\text{s}^{-1}$ [1]"
+        ],
+        "contentLatex": "Between S and A the ball falls freely through $L = 2.2\\ \\text{m}$:\n\n$$v = \\sqrt{2gL} = \\sqrt{2 \\times 9.8 \\times 2.2} = 6.57\\ \\text{m}\\,\\text{s}^{-1} \\approx 6.6\\ \\text{m}\\,\\text{s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Calculate the spring constant $k$ from energy conservation",
+        "marks": [
+          "Uses conservation of energy between S and B ($\\frac{1}{2}kx^2 = mg(L + x)$) or between A and B ($\\frac{1}{2}kx^2 = mgx + \\frac{1}{2}mv^2$) [1]",
+          "Full substitution / $3+$ sig. figs.: $k = \\dfrac{2 \\times 4.0 \\times 9.8 \\times (2.2 + 0.58)}{0.58^2} = 648\\ \\text{N}\\,\\text{m}^{-1}$ [1]"
+        ],
+        "contentLatex": "At the lowest point B the speed is zero and the total vertical drop from S is $L + x = 2.2 + 0.58 = 2.78\\ \\text{m}$. Equating the loss in gravitational potential energy to the elastic potential energy stored in the rope:\n\n$$\\frac{1}{2} k x^2 = m g (L + x)$$\n\n$$k = \\frac{2 \\times 4.0 \\times 9.8 \\times (2.2 + 0.58)}{0.58^2} = 648\\ \\text{N}\\,\\text{m}^{-1} \\approx 650\\ \\text{N}\\,\\text{m}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Explain whether the ball is in equilibrium at B",
+        "marks": [
+          "No [1]",
+          "Because the net force is non-zero / forces are not balanced / tension force is greater than gravitational force / object is accelerating upwards [1]"
+        ],
+        "contentLatex": "**No.** At position B the upward tension in the rope ($T = kx \\approx 376\\ \\text{N}$) is greater than the downward gravitational weight ($mg = 39.2\\ \\text{N}$), so the forces are unbalanced and the ball has a net upward acceleration.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Estimate the average force exerted by the rope from A to B",
+        "marks": [
+          "Change in momentum $\\Delta p = 4.0 \\times 6.57 = 26.28\\ \\text{kg}\\,\\text{m}\\,\\text{s}^{-1}$ (or $a = \\Delta v / \\Delta t = 6.57 / 0.13 = 50.5\\ \\text{m}\\,\\text{s}^{-2}$) [1]",
+          "Net average force $F_{\\text{net}} = \\dfrac{\\Delta p}{\\Delta t} = \\dfrac{26.28}{0.13} = 202.2\\ \\text{N}$ (or $F_{\\text{net}} = ma = 4.0 \\times 50.5 = 202.2\\ \\text{N}$) [1]",
+          "Average rope force $F_{\\text{rope}} = F_{\\text{net}} + mg = 202.2 + 39.2 = 241\\ \\text{N}$ [1]"
+        ],
+        "contentLatex": "Taking upwards as positive, the velocity changes from $-6.57\\ \\text{m}\\,\\text{s}^{-1}$ at A to $0$ at B in $\\Delta t = 0.13\\ \\text{s}$:\n\n$$F_{\\text{net}} = \\frac{\\Delta p}{\\Delta t} = \\frac{4.0 \\times 6.57}{0.13} = 202.2\\ \\text{N}\\ \\text{(upwards)}$$\n\nSince $F_{\\text{net}} = F_{\\text{rope}} - mg$:\n\n$$F_{\\text{rope}} = F_{\\text{net}} + mg = 202.2 + (4.0 \\times 9.8) = 241\\ \\text{N}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Show that the spring oscillation frequency is about $8\\ \\text{Hz}$",
+        "marks": [
+          "Uses $T = 2\\pi\\sqrt{\\dfrac{m}{k}} \\implies f = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{m}}$ (or calculates $T = 0.12516\\ \\text{s}$ or $\\omega^2 = k/m = 2520\\ \\text{s}^{-2}$) [1]",
+          "$f = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{504}{0.200}} = 7.99\\ \\text{Hz}$ (with full substitution or $3+$ sig. figs.) [1]"
+        ],
+        "contentLatex": "For a mass-spring system executing simple harmonic motion:\n\n$$f = \\frac{1}{T} = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}} = \\frac{1}{2\\pi}\\sqrt{\\frac{504}{0.200}} = 7.99\\ \\text{Hz} \\approx 8\\ \\text{Hz}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Show that the wavelength is $0.20\\ \\text{m}$",
+        "marks": [
+          "$\\lambda = \\dfrac{v}{f} = \\dfrac{1.6}{8.0} = 0.20\\ \\text{m}$ (or $\\lambda = vT = 1.6 \\times 0.125$; equation and full substitution required) [1]"
+        ],
+        "contentLatex": "Using the wave equation $v = f\\lambda$:\n\n$$\\lambda = \\frac{v}{f} = \\frac{1.6}{8.0} = 0.20\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Explain constructive interference at P",
+        "marks": [
+          "Path difference is $2\\lambda$ (or a whole number of wavelengths, or both path lengths $1.8\\ \\text{m} = 9\\lambda$ and $1.4\\ \\text{m} = 7\\lambda$ are multiples of $\\lambda$) [1]",
+          "Hence the waves arrive in phase at P (constructive interference, maximum amplitude) [1]"
+        ],
+        "contentLatex": "The path difference at P is\n\n$$\\Delta s = 1.8 - 1.4 = 0.40\\ \\text{m} = 2\\lambda$$\n\nBecause the path difference is an integer number of wavelengths (and the sources oscillate in phase), the waves arrive **in phase** at P and interfere constructively to give a maximum amplitude.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iv)",
+        "title": "Determine what is observed at Q from the wavefronts",
+        "marks": [
+          "A maximum / peak / constructive interference / double amplitude will be observed [1]",
+          "Because the path difference at Q is $6.5\\lambda - 5.5\\lambda = \\lambda$ (an integral multiple of $\\lambda$, OR waves arrive trough-to-trough / maxima line up / in phase) [1]"
+        ],
+        "contentLatex": "Counting circular wavefronts (crests) from each source, Q lies halfway between the 5th and 6th wavefronts from $\\text{S}_2$ ($5.5\\lambda$, a trough) and halfway between the 6th and 7th wavefronts from $\\text{S}_1$ ($6.5\\lambda$, also a trough).\n\nThus the path difference is $6.5\\lambda - 5.5\\lambda = \\lambda$ (an integer multiple of $\\lambda$), so the waves arrive **in phase** (trough meets trough), producing **constructive interference** and a **maximum** amplitude at Q.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Determine the next frequency giving maximum amplitude at P",
+        "marks": [
+          "Next possible integer order is $n = 3$ [1]",
+          "ALT 1: $\\lambda = \\dfrac{0.40}{3} = 0.13\\ \\text{m}$ [1], $f = \\dfrac{1.6}{0.13} = 12.3\\ \\text{Hz}$ [1] | ALT 2: $0.40 = n\\lambda = n\\dfrac{1.6}{f}$ [1], $f = 4n$ [1], $f_{\\text{min}} = 4 \\times 3 = 12\\ \\text{Hz}$ [1]"
+        ],
+        "contentLatex": "Constructive interference at P requires a path difference of an integer number of wavelengths:\n\n$$0.40 = n\\lambda = n\\frac{v}{f} \\implies f = n\\frac{1.6}{0.40} = 4.0n\\ \\text{Hz}$$\n\nAt $f \\approx 8\\ \\text{Hz}$, $n = 2$. Increasing the frequency gives the next maximum at $n = 3$:\n\n$$f = 4.0 \\times 3 = 12\\ \\text{Hz} \\quad (\\text{or using rounded } \\lambda = 0.13\\ \\text{m}:\\ f = \\frac{1.6}{0.13} = 12.3\\ \\text{Hz})$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Force is proportional to extension; (b)(i) $6.6\\ \\text{m}\\,\\text{s}^{-1}$; (b)(ii) $648\\ \\text{N}\\,\\text{m}^{-1}$; (b)(iii) No (tension $>$ weight, accelerating upwards); (b)(iv) $241\\ \\text{N}$; (c)(i) $7.99\\ \\text{Hz}$; (c)(ii) $0.20\\ \\text{m}$; (c)(iii) Path difference $= 2\\lambda$, waves arrive in phase; (c)(iv) Maximum / constructive interference (path difference $= \\lambda$); (d) $12\\ \\text{Hz}$ (or $12.3\\ \\text{Hz}$)",
+    "msNotes": "5(b)(iii): Award 1 max for 'yes' only if candidate specifies forces are balanced. 5(c)(iii): Do not award MP2 if MP1 is missing; note the official MS PDF omitted the lambda glyph in the printed text (e.g. '2 [lambda]').",
+    "hasDiagram": true,
+    "syllabus2025Fit": "native"
+  }
+]

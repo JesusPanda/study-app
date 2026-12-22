@@ -1,0 +1,1466 @@
+[
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q1",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q1",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 1,
+    "section": "A",
+    "questionType": "data",
+    "marks": 11,
+    "calculator": true,
+    "topic": 19,
+    "subtopic": "T.1",
+    "archetype": "Measurements, Uncertainties & Experimental Data Analysis",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q1_p5_fig1.png"
+    ],
+    "statementLatex": "A student investigates the relationship between the pressure in a ball and the maximum force that the ball produces when it rebounds.\n\nA pressure gauge measures a difference $\\Delta p$ between the atmospheric pressure and the pressure in the ball. A force sensor measures the maximum force $F_{\\max}$ exerted on it by the ball during the rebound.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State **one** variable that needs to be controlled during the investigation."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "The student collects the following data.\n\n| Gauge pressure $\\Delta p / \\text{kPa}$ | Maximum force $F_{\\max} / \\text{N}$ |\n| :---: | :---: |\n| $10$ | $108$ |\n| $20$ | $133$ |\n| $30$ | $158$ |\n| $40$ | $170$ |\n| $50$ | $188$ |\n| $60$ | $192$ |\n| $70$ | $206$ |\n| $80$ | $220$ |\n\nThe student initially hypothesizes that $F_{\\max}$ is proportional to $\\Delta p$.\n\nDeduce, using **two** suitable data points from the table, that the student's initial hypothesis is not supported."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "The student now proposes that $F_{\\max}^3 = k\\Delta p$.\n\nThe student plots a graph of the variation of $F_{\\max}^3$ with $\\Delta p$ (vertical axis $F_{\\max}^3 \\times 10^5 / \\text{N}^3$, horizontal axis $\\Delta p / \\text{kPa}$).\n\nState the unit for $k$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Plot on the graph the position of the missing point for the $\\Delta p$ value of $40\\ \\text{kPa}$."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 3,
+        "promptLatex": "The percentage uncertainty in $F_{\\max}$ is $\\pm 5\\%$. The error bars for $F_{\\max}^3$ at $\\Delta p = 10\\ \\text{kPa}$ and $\\Delta p = 80\\ \\text{kPa}$ are shown.\n\nCalculate the absolute uncertainty in $F_{\\max}^3$ for $\\Delta p = 30\\ \\text{kPa}$. State an appropriate number of significant figures for your answer."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "Plot the absolute uncertainty determined in part (d)(i) as an error bar on the graph."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 1,
+        "promptLatex": "Explain why the new hypothesis is supported."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Controlled variable in rebound investigation",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Height of drop (or velocity/kinetic energy of ball on impact, spin on the ball, or temperature/mass/radius/surface area/volume of the ball)."
+      },
+      {
+        "part": "(b)",
+        "title": "Test direct proportionality using two non-adjacent points",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Select two non-adjacent data points, e.g. $(10\\ \\text{kPa}, 108\\ \\text{N})$ and $(80\\ \\text{kPa}, 220\\ \\text{N})$.\n- Compute the ratio $\\frac{F_{\\max}}{\\Delta p}$ for each: $\\frac{108}{10} = 10.8\\ \\text{N kPa}^{-1}$ and $\\frac{220}{80} = 2.75\\ \\text{N kPa}^{-1}$ (or doubling $\\Delta p$ from $20$ to $40\\ \\text{kPa}$ does not double $F_{\\max}$, since $170/133 = 1.28 \\neq 2$).\n- Since the ratios differ significantly, $F_{\\max}$ is not proportional to $\\Delta p$, so the initial hypothesis is not supported."
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Determine unit of proportionality constant k",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "From $k = \\frac{F_{\\max}^3}{\\Delta p}$, the unit is $\\text{N}^3\\text{Pa}^{-1}$ (which simplifies to $\\text{N}^2\\text{m}^2$ or $\\text{kg}^2\\text{m}^4\\text{s}^{-4}$)."
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Calculate and plot missing point at 40 kPa",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "At $\\Delta p = 40\\ \\text{kPa}$, $F_{\\max} = 170\\ \\text{N}$, so:\n\n$$F_{\\max}^3 = 170^3 = 4.913 \\times 10^6\\ \\text{N}^3 = 49.1 \\times 10^5\\ \\text{N}^3$$\n\nPlot the point at $(40\\ \\text{kPa}, 49 \\times 10^5\\ \\text{N}^3)$."
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Propagate uncertainty to F_max^3 at 30 kPa",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- The percentage uncertainty in $F_{\\max}^3$ is $3 \\times 5\\% = 15\\%$.\n- At $\\Delta p = 30\\ \\text{kPa}$, $F_{\\max} = 158\\ \\text{N}$, so $F_{\\max}^3 = 158^3 = 39.4 \\times 10^5\\ \\text{N}^3$ (reading $40 \\times 10^5\\ \\text{N}^3$ from the graph is also accepted).\n- Absolute uncertainty: $\\Delta(F_{\\max}^3) = 39.4 \\times 10^5 \\times 0.15 = 5.9 \\times 10^5\\ \\text{N}^3$, rounded to 1 significant figure as $\\pm 6 \\times 10^5\\ \\text{N}^3$."
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Draw error bar at 30 kPa",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Draw a vertical error bar at $\\Delta p = 30\\ \\text{kPa}$ extending $\\pm 6 \\times 10^5\\ \\text{N}^3$ from $34 \\times 10^5\\ \\text{N}^3$ to $46 \\times 10^5\\ \\text{N}^3$."
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Justify new hypothesis from the graph",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "A straight line of best fit can be drawn through all the error bars that passes through the origin $(0, 0)$."
+      }
+    ],
+    "finalAnswerLatex": "(a) drop height / impact speed / ball mass or temperature; (b) $F_{\\max}/\\Delta p$ is not constant ($10.8$ vs $2.75$); (c)(i) $\\text{N}^3\\text{Pa}^{-1}$ ($\\text{N}^2\\text{m}^2$ or $\\text{kg}^2\\text{m}^4\\text{s}^{-4}$); (c)(ii) $(40, 49 \\times 10^5)$; (d)(i) $\\pm 6 \\times 10^5\\ \\text{N}^3$; (d)(ii) error bar from $34 \\times 10^5$ to $46 \\times 10^5\\ \\text{N}^3$; (d)(iii) straight line passes through origin",
+    "msNotes": "In (a) do not accept bald 'temperature', 'mass', 'surface area', or 'volume' without specifying 'of ball'. In (b) using at least 3 points to show unequal force increments for equal pressure increments scores max 2 marks. In (c)(i) incorrect base-unit conversion scores 0. In (c)(ii) 46 to 56 x 10^5 N^3 is accepted. In (d)(i)-(ii) ECF applies and 40 x 10^5 from the graph is allowed.",
+    "legacyTopic": 1,
+    "legacySubtopic": "1.2",
+    "legacyArchetype": "Experimental Data Analysis & Graphing",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "tools",
+    "remapConfidence": 0.9617
+  },
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q2",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q2",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 2,
+    "section": "A",
+    "questionType": "data",
+    "marks": 4,
+    "calculator": true,
+    "topic": 15,
+    "subtopic": "B.1",
+    "archetype": "Specific Heat Capacity & Latent Heat",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A student conducts an experiment to determine the specific heat capacity of a metal cube.\n\nThe cube is heated in a beaker of boiling water to a temperature of $100\\ {}^{\\circ}\\text{C}$ and then quickly transferred into an insulated vessel of negligible thermal capacity. The vessel contains water at $20\\ {}^{\\circ}\\text{C}$ and of known specific heat capacity.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State **one** other measurement that the student will need to make."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Suggest **one** modification that the student can make to reduce the fractional uncertainty for the change in temperature of the metal cube."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Some water from the beaker is accidentally transferred with the cube.\n\nDiscuss how this will affect the value of the calculated specific heat capacity of the cube."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identify required measurement",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Final equilibrium temperature of the water/cube, or the mass of the water, or the mass of the metal cube."
+      },
+      {
+        "part": "(b)",
+        "title": "Reduce fractional uncertainty in cube temperature change",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Use a more precise (higher-resolution) thermometer, or increase the temperature drop of the cube (e.g. smaller mass of cube, hotter initial cube, larger mass of water, or colder initial water), or repeat the experiment and take a mean value."
+      },
+      {
+        "part": "(c)",
+        "title": "Effect of transferring hot water with cube",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- The calculated specific heat capacity of the cube will be **too large** (overestimated).\n- The transferred boiling water supplies additional thermal energy to the water in the vessel, making the temperature rise of the water larger (and the equilibrium temperature higher, so the cube's temperature drop is smaller)."
+      }
+    ],
+    "finalAnswerLatex": "(a) final equilibrium temperature / mass of water / mass of cube; (b) more precise thermometer / larger water mass / colder water / smaller cube; (c) specific heat capacity overestimated because extra thermal energy raises final temperature",
+    "msNotes": "In (a) do not award the mark if any additional incorrect measurement is included. In (b) do not accept 'more accurate thermometer' (must be 'precise' or increase \\Delta T).",
+    "legacyTopic": 1,
+    "legacySubtopic": "1.2",
+    "legacyArchetype": "Experimental Data Analysis & Graphing",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.7249
+  },
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q3",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q3",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 3,
+    "section": "B",
+    "questionType": "short",
+    "marks": 5,
+    "calculator": true,
+    "topic": 14,
+    "subtopic": "A.5",
+    "archetype": "Time Dilation & Length Contraction",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 8,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q3_p8_fig1.png"
+    ],
+    "statementLatex": "A wire carries an electric current. An external electron $\\text{e}$ moves with the drift velocity $v$ of the electrons in the wire. Observer $\\text{O}$ is at rest relative to the wire.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State what is meant by a frame of reference."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "State and explain the nature of the electromagnetic force acting on electron $\\text{e}$ in the frame of reference of observer $\\text{O}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "State and explain the nature of the electromagnetic force acting on electron $\\text{e}$ in the frame of reference of electron $\\text{e}$."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Define frame of reference",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "A set of coordinates/axes (rulers and clocks) used to record the position and time of an event (at rest relative to the observer)."
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Force on electron e in frame of observer O",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- The force is **magnetic**.\n- Observer $\\text{O}$ sees a moving charge (electron $\\text{e}$) moving in the magnetic field produced by the current in the neutral wire."
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Force on electron e in its own rest frame",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- The force is **electric / electrostatic**.\n- In the rest frame of $\\text{e}$, the positive lattice ions move and are length-contracted (while the conduction electrons are stationary and uncontracted), so the wire has a net positive charge density and exerts an attractive electric force on $\\text{e}$."
+      }
+    ],
+    "finalAnswerLatex": "(a) Coordinate system (axes/clocks) for position and time; (b)(i) magnetic force on moving charge in magnetic field; (b)(ii) electric/electrostatic force due to length contraction of moving positive ions",
+    "msNotes": "In (a) both position and time must be referenced. In (b)(i) 'electromagnetic' is not accepted for MP1.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Reference Frames & Lorentz Transformations",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "D.3",
+      "D.2"
+    ]
+  },
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q4",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q4",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 4,
+    "section": "B",
+    "questionType": "extended",
+    "marks": 10,
+    "calculator": true,
+    "topic": 14,
+    "subtopic": "A.5",
+    "archetype": "Galilean & Lorentz Transformations",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q4_p9_fig1.png"
+    ],
+    "statementLatex": "Star $\\text{A}$ and star $\\text{B}$ are separated by a fixed distance of $4.8$ light years as measured in the reference frame in which they are stationary. An observer $\\text{P}$ at rest in a space station moves to the right with speed $0.78c$ relative to the stars. A shuttle $\\text{S}$ travels from star $\\text{A}$ to star $\\text{B}$ at a speed of $0.30c$ relative to the stars.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State the value of the maximum distance between the stars that can be measured in any reference frame."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Write down the speed of shuttle $\\text{S}$ relative to observer $\\text{P}$ using Galilean relativity."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Calculate the distance between star $\\text{A}$ and star $\\text{B}$ relative to observer $\\text{P}$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Show that the speed of shuttle $\\text{S}$ relative to observer $\\text{P}$ is approximately $0.6c$."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "Calculate the time, according to observer $\\text{P}$, that the shuttle $\\text{S}$ takes to travel from star $\\text{A}$ to star $\\text{B}$."
+      },
+      {
+        "label": "(f)",
+        "marks": 2,
+        "promptLatex": "Identify and explain the reference frame in which the proper time for shuttle $\\text{S}$ to journey from star $\\text{A}$ to star $\\text{B}$ can be measured."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Maximum distance is proper length",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$4.8\\ \\text{light years}$ (proper length, measured in the rest frame of the stars)."
+      },
+      {
+        "part": "(b)",
+        "title": "Galilean relative speed",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$v_{\\text{S},\\text{P}} = 0.30c - 0.78c = -0.48c$ (speed $0.48c$)."
+      },
+      {
+        "part": "(c)",
+        "title": "Length-contracted distance for observer P",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$\\gamma = \\frac{1}{\\sqrt{1 - 0.78^2}} = 1.60$$\n\n$$D = \\frac{4.8}{1.60} = 3.0\\ \\text{ly}$$"
+      },
+      {
+        "part": "(d)",
+        "title": "Relativistic velocity subtraction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$u' = \\frac{0.30c - 0.78c}{1 - \\frac{0.78c \\times 0.30c}{c^2}} = \\frac{-0.48c}{0.766} = -0.63c$$ (speed $0.63c \\approx 0.6c$)."
+      },
+      {
+        "part": "(e)",
+        "title": "Journey time in frame of observer P",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "In P's frame, the stars move left at $0.78c$ while S moves left at $0.627c$, so the closing speed between S and star B is $(0.78 - 0.627)c = 0.153c$:\n\n$$\\Delta t_{\\text{P}} = \\frac{3.0\\ \\text{ly}}{(0.78 - 0.627)c} = 19\\text{--}20\\ \\text{years}$$\n\n*(Alternatively, using the Lorentz transformation $\\Delta t_{\\text{P}} = \\gamma\\left(\\Delta t - \\frac{v\\Delta x}{c^2}\\right) = 1.60\\left(\\frac{4.8}{0.30} - 0.78 \\times 4.8\\right) = 19.6\\ \\text{years}$.)*"
+      },
+      {
+        "part": "(f)",
+        "title": "Frame measuring proper time",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- The **shuttle** ($\\text{S}$) reference frame measures the proper time.\n- Both events (leaving star $\\text{A}$ and arriving at star $\\text{B}$) occur at the same spatial position in the shuttle's rest frame (the shuttle is present at both events)."
+      }
+    ],
+    "finalAnswerLatex": "(a) $4.8\\ \\text{ly}$; (b) $0.48c$ ($-0.48c$); (c) $3.0\\ \\text{ly}$; (d) $-0.63c$ (magnitude $0.63c$); (e) $19\\text{--}20\\ \\text{years}$; (f) shuttle frame, since both events occur at the same place",
+    "msNotes": "In (b) the sign is ignored. In (c) ECF from MP1 is allowed. In (d) giving 1 s.f. still earns 2 marks if MP1 is shown. In (e) bald correct answer ($19$ or $20$ years) scores 2 marks.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Reference Frames & Lorentz Transformations",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q5",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q5",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 5,
+    "section": "B",
+    "questionType": "short",
+    "marks": 5,
+    "calculator": true,
+    "topic": 14,
+    "subtopic": "A.5",
+    "archetype": "Spacetime Diagrams",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q5_p11_fig1.png"
+    ],
+    "statementLatex": "The spacetime diagram shows the Earth frame with the worldline of a spaceship $\\text{S}$ moving away from Earth. $ct' = 0$ when $ct = 0$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Determine the speed of the spaceship relative to Earth."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "A flash of light sent by an Earth observer at $ct = 2.0\\ \\text{km}$ is directed towards the spaceship.\n\nEstimate, using the spacetime diagram, the time in seconds when the flash of light reaches the spaceship according to the Earth observer."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Determine the time coordinate $ct'$ when the flash of light reaches the spaceship, according to an observer at rest in the spaceship."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Speed of spaceship from worldline",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "At $ct = 5\\ \\text{km}$, $x = 3\\ \\text{km}$, so $v = \\frac{3}{5}c = 0.6c$ ($1.8 \\times 10^8\\ \\text{m s}^{-1}$)."
+      },
+      {
+        "part": "(b)",
+        "title": "Time when flash reaches spaceship in Earth frame",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Draw a light-cone line at $45^{\\circ}$ from $(x = 0, ct = 2.0\\ \\text{km})$ upwards and to the right; it intersects the spaceship worldline $\\text{S}$ at $(x = 3\\ \\text{km}, ct = 5\\ \\text{km})$.\n- Convert $ct = 5000\\ \\text{m}$ to time:\n\n$$t = \\frac{5000}{3.00 \\times 10^8} = 1.7 \\times 10^{-5}\\ \\text{s}$$"
+      },
+      {
+        "part": "(c)",
+        "title": "Time coordinate ct' in spaceship frame",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Using the invariant spacetime interval $(ct')^2 - 0 = (ct)^2 - x^2 = 5^2 - 3^2 = 16$ (or $\\gamma = 1.25$ and $ct' = ct/\\gamma = 5/1.25$):\n\n$$ct' = 4\\ \\text{km}$$ (or $t' = 13\\ \\mu\\text{s}$)."
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.6c$ ($1.8 \\times 10^8\\ \\text{m s}^{-1}$); (b) $1.7 \\times 10^{-5}\\ \\text{s}$; (c) $ct' = 4\\ \\text{km}$ (or $t' = 13\\ \\mu\\text{s}$)",
+    "msNotes": "In (b) a bald correct answer earns 2 marks. In (c) ECF applies from (b) and from MP1.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Spacetime Diagrams",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q6",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q6",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 6,
+    "section": "B",
+    "questionType": "extended",
+    "marks": 10,
+    "calculator": true,
+    "topic": 14,
+    "subtopic": "A.4",
+    "archetype": "Torque, Moment of Inertia & Angular Momentum",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q6_p13_fig1.png",
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q6_p13_fig2.png",
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q6_p15_fig1.png"
+    ],
+    "statementLatex": "A student models a rotating dancer using a system that consists of a vertical cylinder, a horizontal rod and two spheres.\n\nThe cylinder rotates from rest about the central vertical axis. A rod passes through the cylinder with a sphere on each side of the cylinder. Each sphere can move along the rod. Initially the spheres are close to the cylinder.\n\nA horizontal force of $50\\ \\text{N}$ is applied perpendicular to the rod at a distance of $0.50\\ \\text{m}$ from the central axis. Another horizontal force of $40\\ \\text{N}$ is applied in the opposite direction at a distance of $0.20\\ \\text{m}$ from the central axis. Air resistance is negligible.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that the net torque on the system about the central axis is approximately $30\\ \\text{N m}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The system rotates from rest and reaches a maximum angular speed of $20\\ \\text{rad s}^{-1}$ in a time of $5.0\\ \\text{s}$. Calculate the angular acceleration of the system."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Determine the moment of inertia of the system about the central axis."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "When the system has reached its maximum angular speed, the two forces are removed. The spheres now move outward, away from the central axis.\n\nOutline why the angular speed $\\omega$ decreases when the spheres move outward."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "Show that the rotational kinetic energy is $\\frac{1}{2}L\\omega$ where $L$ is the angular momentum of the system."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 2,
+        "promptLatex": "When the spheres move outward, the angular speed decreases from $20\\ \\text{rad s}^{-1}$ to $12\\ \\text{rad s}^{-1}$. Calculate the percentage change in rotational kinetic energy that occurs when the spheres move outward."
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "Outline **one** reason why this model of a dancer is unrealistic."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Sum torques about the central axis",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Both forces produce clockwise torques about the central axis:\n\n$$\\sum \\Gamma = 50 \\times 0.50 + 40 \\times 0.20 = 25 + 8.0 = 33\\ \\text{N m} \\approx 30\\ \\text{N m}$$"
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate angular acceleration",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$\\alpha = \\frac{\\Delta \\omega}{\\Delta t} = \\frac{20 - 0}{5.0} = 4.0\\ \\text{rad s}^{-2}$$"
+      },
+      {
+        "part": "(c)",
+        "title": "Determine moment of inertia",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$I = \\frac{\\Gamma}{\\alpha} = \\frac{33}{4.0} = 8.25\\ \\text{kg m}^2$$"
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Explain decrease in angular speed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Moving the spheres outward increases the moment of inertia $I$ of the system.\n- With no external torque, angular momentum $L = I\\omega$ is conserved, so $\\omega = \\frac{L}{I}$ decreases."
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Express rotational KE in terms of L and omega",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$E_{\\text{k}} = \\frac{1}{2}I\\omega^2 = \\frac{1}{2}(I\\omega)\\omega = \\frac{1}{2}L\\omega$$"
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Percentage change in rotational kinetic energy",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Because angular momentum $L$ is constant, $E_{\\text{k}} = \\frac{1}{2}L\\omega$ is directly proportional to $\\omega$.\n- Percentage change:\n\n$$\\frac{E_{\\text{k}2} - E_{\\text{k}1}}{E_{\\text{k}1}} = \\frac{\\omega_2 - \\omega_1}{\\omega_1} = \\frac{12 - 20}{20} = -40\\%\\ (40\\%\\ \\text{energy loss})$$"
+      },
+      {
+        "part": "(e)",
+        "title": "Limitation of the rotating dancer model",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Any reasonable physical limitation, e.g. friction at the pivot/rod or air resistance is neglected, or the mass distribution of a human body/arms is not accurately modelled by two point-like spheres on a rod."
+      }
+    ],
+    "finalAnswerLatex": "(a) $33\\ \\text{N m}$; (b) $4\\ \\text{rad s}^{-2}$; (c) $8.25\\ \\text{kg m}^2$; (d)(i) $I$ increases while $L$ is conserved so $\\omega$ decreases; (d)(ii) $E_{\\text{k}} = \\frac{1}{2}(I\\omega)\\omega = \\frac{1}{2}L\\omega$; (d)(iii) $40\\%$ decrease ($-40\\%$); (e) friction/air resistance/mass distribution not modelled",
+    "msNotes": "In (c) ECF from (a) and (b) applies (using $30\\ \\text{N m}$ gives $7.5\\ \\text{kg m}^2$), and bald correct answer gets 2 marks. In (d)(iii) using $E_{\\text{k}} = \\frac{1}{2}I\\omega^2$ with the same $I$ scores 0.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Rigid Body Mechanics & Rotational Dynamics",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q7",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q7",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 7,
+    "section": "B",
+    "questionType": "extended",
+    "marks": 10,
+    "calculator": true,
+    "topic": 15,
+    "subtopic": "B.4",
+    "archetype": "First Law, Entropy & Heat Engines",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q7_p17_fig1.png",
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q7_p17_fig2.png"
+    ],
+    "statementLatex": "A frictionless piston traps a fixed mass of an ideal gas. The gas undergoes three thermodynamic processes in a cycle.\n\nThe initial conditions of the gas at $\\text{A}$ are:\n- $\\text{volume} = 0.330\\ \\text{m}^3$\n- $\\text{pressure} = 129\\ \\text{kPa}$\n- $\\text{temperature} = 27.0\\ {}^{\\circ}\\text{C}$\n\nProcess $\\text{AB}$ is an isothermal change, as shown on the pressure-volume ($pV$) diagram, in which the gas expands to three times its initial volume.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate the pressure of the gas at $\\text{B}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The gas now undergoes adiabatic compression $\\text{BC}$ until it returns to the initial volume. To complete the cycle, the gas returns to $\\text{A}$ via the isovolumetric process $\\text{CA}$.\n\nSketch, on the $pV$ diagram, the remaining two processes $\\text{BC}$ and $\\text{CA}$ that the gas undergoes."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Show that the temperature of the gas at $\\text{C}$ is approximately $350\\ {}^{\\circ}\\text{C}$."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Explain why the change of entropy for the gas during the process $\\text{BC}$ is equal to zero."
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "Explain why the work done by the gas during the isothermal expansion $\\text{AB}$ is less than the work done on the gas during the adiabatic compression $\\text{BC}$."
+      },
+      {
+        "label": "(f)",
+        "marks": 2,
+        "promptLatex": "The quantity of trapped gas is $53.2\\ \\text{mol}$. Calculate the thermal energy removed from the gas during process $\\text{CA}$."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Pressure at B using Boyle's law",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "For the isothermal process $\\text{AB}$, $pV = \\text{constant}$:\n\n$$p_{\\text{B}} = \\frac{p_{\\text{A}} V_{\\text{A}}}{V_{\\text{B}}} = \\frac{129\\ \\text{kPa} \\times V_{\\text{A}}}{3 V_{\\text{A}}} = 43\\ \\text{kPa}$$"
+      },
+      {
+        "part": "(b)",
+        "title": "Sketch adiabatic BC and isovolumetric CA",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Draw a steeper concave-up curve from $\\text{B}$ up and left to $\\text{C}$ at $V_{\\text{C}} = V_{\\text{A}}$, ending at a pressure **higher** than $p_{\\text{A}}$.\n- Draw a vertical straight line downwards from $\\text{C}$ back to $\\text{A}$."
+      },
+      {
+        "part": "(c)",
+        "title": "Temperature at C after adiabatic compression",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "**Method 1 (using $TV^{2/3} = \\text{constant}$):**\nWith $T_{\\text{B}} = T_{\\text{A}} = 27.0 + 273 = 300\\ \\text{K}$ and $V_{\\text{B}} = 3V_{\\text{A}}$:\n\n$$T_{\\text{B}} (3V_{\\text{A}})^{2/3} = T_{\\text{C}} V_{\\text{A}}^{2/3} \\implies T_{\\text{C}} = 300 \\times 3^{2/3} = 624\\ \\text{K} = 351\\ {}^{\\circ}\\text{C} \\approx 350\\ {}^{\\circ}\\text{C}$$\n\n**Alternative 2 (via $p_{\\text{C}}$):**\n$p_{\\text{C}} = 43 \\times 3^{5/3} = 268\\ \\text{kPa}$, so $T_{\\text{C}} = \\frac{268}{129} \\times 300 = 624\\ \\text{K} = 351\\ {}^{\\circ}\\text{C}$."
+      },
+      {
+        "part": "(d)",
+        "title": "Zero entropy change during adiabatic process BC",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "The process $\\text{BC}$ is adiabatic so $\\Delta Q = 0$ (and reversible), giving $\\Delta S = \\frac{\\Delta Q}{T} = 0$."
+      },
+      {
+        "part": "(e)",
+        "title": "Compare work via areas under pV curves",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Since work equals the area under a $pV$ curve and curve $\\text{BC}$ lies above curve $\\text{AB}$, the area under curve $\\text{AB}$ is less than the area under curve $\\text{BC}$."
+      },
+      {
+        "part": "(f)",
+        "title": "Thermal energy removed during isovolumetric cooling CA",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Since $\\text{CA}$ is isovolumetric ($W = 0$), $Q = \\Delta U$:\n\n$$\\Delta U = \\frac{3}{2} n R \\Delta T = \\frac{3}{2} \\times 53.2 \\times 8.31 \\times (351 - 27) = 2.15 \\times 10^5\\ \\text{J}$$"
+      }
+    ],
+    "finalAnswerLatex": "(a) $43\\ \\text{kPa}$; (b) steeper curve $\\text{BC}$ ending above $\\text{A}$ and vertical line $\\text{CA}$ down to $\\text{A}$; (c) $624\\ \\text{K}$ ($351\\ {}^{\\circ}\\text{C}$); (d) adiabatic ($\\Delta Q = 0$) and reversible; (e) area under $\\text{AB}$ is smaller than under $\\text{BC}$; (f) $2.15 \\times 10^5\\ \\text{J}$",
+    "msNotes": "In (a) and (f) bald correct answers earn full marks. In (b) ECF applies if C is drawn below A followed by a vertical line to A (1 mark max). In (e) no ECF from (b).",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Thermodynamics & Heat Engines",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "B.3"
+    ]
+  },
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q8",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q8",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 8,
+    "section": "B",
+    "questionType": "short",
+    "marks": 5,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Lenses, Mirrors & Optical Instruments",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q8_p19_fig1.png",
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q8_p20_fig1.png"
+    ],
+    "statementLatex": "An object is placed in front of a concave mirror with the focal point $f$ as shown.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Construct a ray diagram to locate the position of the image produced."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Describe the features of the image produced."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Parallel light rays are incident on a spherical concave mirror as shown.\n\nState the problem illustrated by the diagram and how it is corrected in reflecting telescopes."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Construct ray diagram for concave mirror",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Draw two standard rays from the top of the object: e.g. one parallel to the principal axis reflecting through $f$, and one through $f$ reflecting parallel to the principal axis (or hitting the vertex at equal angles).\n- Locate the inverted real image where the reflected rays intersect (between the object and $f$, inverted, smaller than the object)."
+      },
+      {
+        "part": "(b)",
+        "title": "State properties of the image",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Real, inverted, and diminished (smaller than the object, magnification $< 1$)."
+      },
+      {
+        "part": "(c)",
+        "title": "Identify spherical aberration and its correction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- **Problem**: spherical aberration (parallel rays do not reflect to a common focal point, producing a blurred image).\n- **Correction**: use a **parabolic** mirror shape."
+      }
+    ],
+    "finalAnswerLatex": "(a) Ray construction intersecting between object and $f$; (b) real, inverted, diminished; (c) spherical aberration, corrected using a parabolic mirror",
+    "msNotes": "In (b) at least two correct features (consistent with (a)) are required for 1 mark.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Lenses, Mirrors & Optical Instruments",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9945
+  },
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q9",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q9",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 9,
+    "section": "B",
+    "questionType": "short",
+    "marks": 9,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Lenses, Mirrors & Optical Instruments",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q9_p21_fig1.png",
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q9_p21_fig2.png",
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q9_p21_fig3.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "The eye of an observer has a near point of $25\\ \\text{cm}$. A pencil is placed at the near point. A convex lens of focal length $8\\ \\text{cm}$ is then placed between the pencil and the observer as shown. The pencil is positioned at the focal point of the lens.\n\nDetermine the angular magnification of the lens when the image of the pencil is viewed at infinity."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "A student increases the magnification of the pencil by using two $8\\ \\text{cm}$ focal length convex lenses placed $25\\ \\text{cm}$ apart. The pencil is placed $14\\ \\text{cm}$ from one of the lenses.\n\nShow that the magnitude of the magnification of the pencil produced by the lens closest to the pencil is approximately $1.3$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the total magnification observed by the student using the two lenses as shown."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "The two $8\\ \\text{cm}$ focal length convex lenses are now used to construct a telescope in normal adjustment. The diameter of the lenses is much greater than the diameter of the pupil of the eye. State, compared with the naked eye, **one** advantage of using this telescope for astronomical observations."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "State, compared with the naked eye, **one** disadvantage of using this telescope for astronomical observations."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Describe how international collaboration can improve the quality of the image of radio array telescopes."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Angular magnification at infinity",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$M = \\frac{D}{f} = \\frac{25}{8} = 3.1$$"
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Magnification of first lens",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Using $\\frac{1}{f} = \\frac{1}{u_1} + \\frac{1}{v_1}$:\n\n$$\\frac{1}{8} = \\frac{1}{14} + \\frac{1}{v_1} \\implies v_1 = 18.7\\ \\text{cm}$$\n\n$$|m_1| = \\frac{v_1}{u_1} = \\frac{18.7}{14} = 1.33\\ (\\text{or } 1.34) \\approx 1.3$$"
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Total magnification of two-lens system",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "The intermediate image is at $u_2 = 25 - 18.66 = 6.34\\ \\text{cm}$ in front of the second lens:\n\n$$\\frac{1}{8} = \\frac{1}{6.34} + \\frac{1}{v_2} \\implies v_2 = -30.4\\ \\text{cm}$$\n\n$$m_{\\text{total}} = m_1 \\times m_2 = 1.33 \\times \\frac{30.4}{25 - 18.66} = 1.33 \\times 4.8 = 6.4$$"
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Advantage of large-aperture telescope",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Better angular resolution (or a brighter/clearer/sharper image because the larger lens collects more light)."
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Disadvantage of equal-focal-length telescope",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "No angular magnification ($M = \\frac{f_{\\text{o}}}{f_{\\text{e}}} = \\frac{8}{8} = 1$, and image is inverted)."
+      },
+      {
+        "part": "(d)",
+        "title": "Benefit of international radio array baseline",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- International collaboration allows telescopes to be separated across countries/continents, giving a much larger baseline.\n- A larger baseline increases the effective diameter (aperture) of the dish/array, which improves angular resolution."
+      }
+    ],
+    "finalAnswerLatex": "(a) $3.1$; (b)(i) $1.33$; (b)(ii) $6.4$; (c)(i) better resolution / brighter image; (c)(ii) no magnification ($M = 1$); (d) larger baseline across continents increases effective aperture and improves resolution",
+    "msNotes": "In (b)(i) no ECF is allowed for a wrong value of $v$. In (b)(ii) ECF from MP1 and from (b)(i) applies.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Lenses, Mirrors & Optical Instruments",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9938
+  },
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q10",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q10",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 10,
+    "section": "B",
+    "questionType": "short",
+    "marks": 6,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Fibre Optics",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 25,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q10_p25_fig1.png"
+    ],
+    "statementLatex": "Signals in an optic fibre require amplification when intensity levels in the fibre have fallen to $1.5\\%$ of the original signal. A light signal of initial intensity $I_0$ is sent down the optic fibre.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "The fibre has an attenuation per unit length of $0.30\\ \\text{dB km}^{-1}$. Deduce that the length of the fibre is approximately $60\\ \\text{km}$ before the signal requires amplification."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "A signal is sent down a $27\\ \\text{km}$ step-index fibre and received according to the intensity-time graph shown (horizontal axis $\\text{time} / 10^{-5}\\ \\text{s}$).\n\nCalculate the refractive index of the fibre."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Discuss how using a graded-index fibre could reduce waveguide dispersion."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate fibre length from dB attenuation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$\\text{attenuation} = 10 \\log_{10}(0.015) = -18.2\\ \\text{dB}$$\n\n$$L = \\frac{-18.2}{-0.30} = 60.8\\ \\text{km} \\approx 60\\ \\text{km}$$"
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate refractive index from pulse transit time",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "From the graph, the leading edge of the sent pulse leaves at $2 \\times 10^{-5}\\ \\text{s}$ and arrives at $16 \\times 10^{-5}\\ \\text{s}$, so the shortest transit time is $\\Delta t = 14 \\times 10^{-5}\\ \\text{s}$.\n\n$$v = \\frac{L}{\\Delta t} = \\frac{c}{n} \\implies n = \\frac{c\\Delta t}{L} = \\frac{3.00 \\times 10^8 \\times 14 \\times 10^{-5}}{27 \\times 10^3} = 1.56$$"
+      },
+      {
+        "part": "(c)",
+        "title": "How graded-index fibre reduces waveguide dispersion",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- In a graded-index fibre, the refractive index decreases towards the edges of the core.\n- Light travelling along longer outer paths moves faster (in lower-$n$ glass), reducing the time difference between longer-path and axial signals."
+      }
+    ],
+    "finalAnswerLatex": "(a) $60.8\\ \\text{km}$ ($\\approx 60\\ \\text{km}$); (b) $1.56$; (c) lower refractive index near edges speeds up longer-path rays and reduces arrival-time spread",
+    "msNotes": "In (a) ECF from MP1 is allowed and signs may be ignored. In (b) ECF allows $n = 1.67$ if $\\Delta t = 18 - 3 = 15 \\times 10^{-5}\\ \\text{s}$ or $n = 1.78$ if $\\Delta t = 20 - 4 = 16 \\times 10^{-5}\\ \\text{s}$.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Fibre Optics",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9934
+  },
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q11",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q11",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 11,
+    "section": "B",
+    "questionType": "short",
+    "marks": 7,
+    "calculator": true,
+    "topic": 18,
+    "subtopic": "E.5",
+    "archetype": "Stellar Quantities & Parallax",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 27,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "The Ghost of Jupiter is a nebula.\n\nOutline what is meant by a nebula."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Astrophysicists have deduced the nature of this nebula from Earth. Outline how they can make these deductions."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Star $\\text{X}$ and star $\\text{Y}$ are in our own galaxy. They appear to move with respect to very distant stars when viewed from Earth during a six-month period. The following data are provided.\n\n| | Parallax angle | Apparent brightness |\n| :--- | :--- | :--- |\n| **Star X** | $0.019\\ \\text{arc-second}$ | $8.4 \\times 10^{-9}\\ \\text{W m}^{-2}$ |\n| **Star Y** | $0.038\\ \\text{arc-second}$ | $3.1 \\times 10^{-9}\\ \\text{W m}^{-2}$ |\n\nDeduce which star will appear to move more."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate, in $\\text{m}$, the distance to star $\\text{X}$."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Determine the ratio $\\frac{\\text{luminosity of star X}}{\\text{luminosity of star Y}}$."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Define a nebula",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "An interstellar cloud (body) of dust and gas."
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "How nebulae are studied from Earth",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "By observing light/radiation emitted from or passing through the nebula (e.g. spectroscopy to find chemical composition, temperature, or Doppler shift; or comparing with models of stellar evolution)."
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Compare parallax shift of stars X and Y",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- **Star Y** will appear to move more.\n- Star Y has a larger parallax angle ($0.038\\ \\text{arcsec} > 0.019\\ \\text{arcsec}$), meaning it is closer to Earth and therefore shifts more relative to distant background stars."
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Distance to star X in metres",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$d_{\\text{X}} = \\frac{1}{0.019}\\ \\text{pc} = \\left(\\frac{1}{0.019}\\right) \\times 3.26 \\times 9.46 \\times 10^{15}\\ \\text{m} = 1.6 \\times 10^{18}\\ \\text{m}$$"
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Ratio of luminosities of star X and star Y",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Since $L = 4\\pi d^2 b$ and $d \\propto \\frac{1}{p}$, we have $\\frac{d_{\\text{X}}}{d_{\\text{Y}}} = \\frac{0.038}{0.019} = 2$:\n\n$$\\frac{L_{\\text{X}}}{L_{\\text{Y}}} = \\frac{b_{\\text{X}} d_{\\text{X}}^2}{b_{\\text{Y}} d_{\\text{Y}}^2} = \\frac{8.4 \\times 10^{-9}}{3.1 \\times 10^{-9}} \\times 2^2 = 10.8 \\approx 11$$"
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) cloud of dust and gas; (a)(ii) observing/analysing emitted or transmitted radiation; (b)(i) Star Y (larger parallax angle / closer); (b)(ii) $1.6 \\times 10^{18}\\ \\text{m}$; (b)(iii) $10.8$ (or $11$)",
+    "msNotes": "In (b)(iii) a bald correct answer scores 2 marks, and ECF applies for incorrect distances from (b)(i) or (b)(ii). Note: on the printed exam paper, the table heading printed 'W m^2' as a minor typo for 'W m^-2'.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Stellar Quantities & Parallax",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "E.1"
+    ]
+  },
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q12",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q12",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 12,
+    "section": "B",
+    "questionType": "short",
+    "marks": 7,
+    "calculator": true,
+    "topic": 18,
+    "subtopic": "E.5",
+    "archetype": "Fusion, Stellar Evolution & HR Diagram",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 29,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P3-TZ2_Q12_p29_fig1.png"
+    ],
+    "statementLatex": "Three stars $\\text{A}$, $\\text{B}$ and $\\text{C}$ are labelled on the Hertzsprung-Russell (HR) diagram (vertical axis $\\text{luminosity} / L_{\\odot}$, horizontal axis $\\text{temperature} / \\text{K}$). $L_{\\odot}$ is the luminosity of the Sun.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State the main element that is undergoing nuclear fusion in star $\\text{C}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Explain why star $\\text{B}$ has a greater surface area than star $\\text{A}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "White dwarfs with similar volumes to each other are shown on the HR diagram.\n\nConstruct a line, on the HR diagram, to show the possible positions of other white dwarf stars with similar volumes to those marked on the HR diagram."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Some stars on the HR diagram are likely to evolve into neutron stars.\n\nOutline why the radius of a neutron star reaches a stable value."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Main fusion fuel in main-sequence star C",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Hydrogen."
+      },
+      {
+        "part": "(b)",
+        "title": "Compare surface areas of stars B and A",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Star $\\text{B}$ and star $\\text{A}$ have the same/similar luminosity $L$, while star $\\text{B}$ has a lower surface temperature $T$.\n- By the Stefan-Boltzmann law ($L = \\sigma A T^4 \\propto A T^4$), a lower $T$ at the same $L$ requires a larger surface area $A$."
+      },
+      {
+        "part": "(c)",
+        "title": "Draw line of constant radius for white dwarfs",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Identify the three points in the bottom-left region of the HR diagram (around $L \\sim 10^{-4}\\text{--}10^{-2}\\ L_{\\odot}$, $T \\sim 7000\\text{--}15000\\ \\text{K}$) as the white dwarfs.\n- Draw a straight line passing through those three points and extending further along the same negative-slope trend (constant-radius line)."
+      },
+      {
+        "part": "(d)",
+        "title": "Hydrostatic equilibrium of a neutron star",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- The inward gravitational force/pressure\n- is balanced by the outward (neutron) degeneracy pressure/force."
+      }
+    ],
+    "finalAnswerLatex": "(a) Hydrogen; (b) same $L$ and lower $T$ for B, with $L \\propto AT^4$; (c) straight line through/extending from the three bottom-left white-dwarf points; (d) inward gravity balanced by outward neutron degeneracy pressure",
+    "msNotes": "In (c) MP2 can be awarded if a line is drawn continuing just beyond the three dots in either direction.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Stellar Characteristics, HR Diagram & Evolution",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "B.1"
+    ]
+  },
+  {
+    "id": "phys-sl-2023-May-P3-TZ2-Q13",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 May P3 TZ2 (SL) · Q13",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 13,
+    "section": "B",
+    "questionType": "short",
+    "marks": 6,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Cosmology & Hubble's Law",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2023.pdf",
+    "pdfPage": 31,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Galaxy $\\text{D}$ has a redshift $z = 0.13$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate, in $\\text{Mpc}$, the distance to $\\text{D}$ using a Hubble constant value of $73\\ \\text{km s}^{-1}\\text{Mpc}^{-1}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "A Hubble constant value of $73\\ \\text{km s}^{-1}\\text{Mpc}^{-1}$ gives an age of the universe to be $13.4 \\times 10^9\\ \\text{years}$ when assuming a constant rate of expansion has occurred.\n\nDetermine in years, the age of the universe when the light detected on Earth now was originally emitted from $\\text{D}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Evidence based on observations of type Ia supernovae affects the result in (b)(i).\n\nState the relevant conclusion from these observations."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Distance to galaxy D via Hubble's law",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$v = zc = 0.13 \\times 3.00 \\times 10^8 = 3.9 \\times 10^7\\ \\text{m s}^{-1} = 3.9 \\times 10^4\\ \\text{km s}^{-1}$$\n\n$$d = \\frac{v}{H_0} = \\frac{3.9 \\times 10^4}{73} = 534\\ \\text{Mpc} \\approx 530\\ \\text{Mpc}$$"
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Age of universe when light was emitted",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "**Method 1 (using cosmic scale factor $R \\propto t$):**\n- From $1 + z = \\frac{R}{R_0} = 1.13$.\n- For constant expansion rate, $\\frac{R}{R_0} = \\frac{t}{t_0} = 1.13$, so:\n\n$$t_0 = \\frac{13.4 \\times 10^9}{1.13} = 11.9 \\times 10^9\\ \\text{years}$$\n\n**Alternative 2 (using light travel time):**\n- Distance $530\\ \\text{Mpc} = 530 \\times 10^6 \\times 3.26 = 1.7 \\times 10^9\\ \\text{ly}$, so light was emitted $1.7 \\times 10^9\\ \\text{years}$ ago.\n- Age at emission $= 13.4 \\times 10^9 - 1.7 \\times 10^9 = 11.7 \\times 10^9\\ \\text{years}$."
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Conclusion from type Ia supernovae observations",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Type Ia supernovae observations show that the expansion of the universe is **accelerating** (distant galaxies are further away than expected for constant expansion)."
+      }
+    ],
+    "finalAnswerLatex": "(a) $530\\ \\text{Mpc}$; (b)(i) $11.9 \\times 10^9\\ \\text{years}$ (or $11.7 \\times 10^9\\ \\text{years}$); (b)(ii) accelerating expansion of the universe",
+    "msNotes": "In (a) and (b)(i) bald correct answers earn full marks, and ECF applies from (a) to (b)(i) Alt 2. In (b)(i) Alt 1, using $H_{\\text{now}}/H_{\\text{then}} = 1/1.13$ with $H = 1/t$ is also accepted.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Cosmology & Hubble's Law",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "C.5"
+    ]
+  }
+]

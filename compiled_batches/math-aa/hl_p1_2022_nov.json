@@ -1,271 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2022-Nov-P1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 1,
-  "section": "A",
-  "marks": 4,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.6",
-  "archetype": "Chain, Product & Quotient Rules",
-  "difficulty": "Easy",
-  "pdfFile": "2022-Nov-P1.pdf",
-  "pdfPage": 3,
-  "msFile": "2022-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The function $g$ is defined by $g(x)=e^{x^2+1}$, where $x\\in\\mathbb{R}$. Find $g'(-1)$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Chain rule",
-    "marks": [
-     "(A2)"
-    ],
-    "contentLatex": "$g'(x)=2xe^{x^2+1}$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Substitute $x=-1$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$g'(-1)=-2e^2$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$-2e^2$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2022-Nov-P1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 2,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 3,
-  "subtopic": "SL 3.1",
-  "archetype": "3D Geometry & Solids",
-  "difficulty": "Medium",
-  "pdfFile": "2022-Nov-P1.pdf",
-  "pdfPage": 4,
-  "msFile": "2022-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2022-Nov-P1_p4.png"
-  ],
-  "statementLatex": "Consider a circle with a diameter AB, where A has coordinates $(1,4,0)$ and B has coordinates $(-3,2,-4)$. The circle forms the base of a right cone whose vertex V has coordinates $(-1,-1,0)$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 4,
-    "promptLatex": "Find (i) the coordinates of the centre of the circle; (ii) the radius of the circle."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find the exact volume of the cone."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Midpoint of AB",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "Centre $(-1,3,-2)$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Half of AB",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{\\sqrt{4^2+2^2+4^2}}2=\\dfrac62=3$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Height = distance from centre to V",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\sqrt{0^2+4^2+2^2}=\\sqrt{20}=2\\sqrt5$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Volume",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$V=\\frac13\\pi(3)^2(2\\sqrt5)=6\\sqrt5\\pi$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $(-1,3,-2)$, radius $3$ &nbsp; (b) $6\\sqrt5\\pi$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "AHL 3.10"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-Nov-P1-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P1 · Q3",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 3,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.6",
-  "archetype": "Simple Deductive Proof",
-  "difficulty": "Easy",
-  "pdfFile": "2022-Nov-P1.pdf",
-  "pdfPage": 5,
-  "msFile": "2022-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Let $a$ be a constant, where $a>1$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Show that $a^2+\\left(\\dfrac{a^2-1}2\\right)^2=\\left(\\dfrac{a^2+1}2\\right)^2$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Consider a right-angled triangle with sides of length $a$, $\\left(\\dfrac{a^2-1}2\\right)$ and $\\left(\\dfrac{a^2+1}2\\right)$. Find an expression for the area of the triangle in terms of $a$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Expand the LHS",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$a^2+\\dfrac{a^4-2a^2+1}4=\\dfrac{4a^2+a^4-2a^2+1}4$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Simplify",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$=\\dfrac{a^4+2a^2+1}4=\\left(\\dfrac{a^2+1}2\\right)^2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "The hypotenuse is $\\frac{a^2+1}2$, so the legs are base and height",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "Area $=\\dfrac12\\cdot a\\cdot\\dfrac{a^2-1}2=\\dfrac{a^3-a}4$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $\\dfrac{a(a^2-1)}4$",
-  "msNotes": "In (a), the proof must work from one side to the other.",
-  "secondarySubtopics": [
-   "SL 3.1"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-Nov-P1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 4,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.5",
-  "archetype": "Intro to Integration & Definite Integrals",
-  "difficulty": "Medium",
-  "pdfFile": "2022-Nov-P1.pdf",
-  "pdfPage": 6,
-  "msFile": "2022-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The derivative of the function $f$ is given by $f'(x)=\\dfrac{6x}{x^2+1}$. The graph of $y=f(x)$ passes through the point $(1,5)$. Find an expression for $f(x)$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Integrate by inspection or $u=x^2+1$",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$f(x)=\\displaystyle\\int\\frac{6x}{x^2+1}dx=3\\ln(x^2+1)+c$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Use the point $(1,5)$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$5=3\\ln2+c\\Rightarrow c=5-3\\ln2$, so $$f(x)=3\\ln(x^2+1)+5-3\\ln2\\ \\left(=3\\ln\\frac{x^2+1}2+5\\right)$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$f(x)=3\\ln(x^2+1)+5-3\\ln2$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "AHL 5.16"
-  ]
- },
- {
   "id": "math-aa-hl-2022-Nov-P1-Q5",
   "subject": "math-aa",
   "level": "HL",
@@ -279,9 +13,9 @@
   "section": "A",
   "marks": 7,
   "calculator": false,
-  "topic": 1,
-  "subtopic": "AHL 1.14",
-  "archetype": "De Moivre's Theorem & Roots",
+  "topic": 2,
+  "subtopic": "AHL 2.12",
+  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
   "difficulty": "Medium",
   "pdfFile": "2022-Nov-P1.pdf",
   "pdfPage": 7,
@@ -337,86 +71,10 @@
   ],
   "finalAnswerLatex": "(a) $\\alpha=2$ &nbsp; (b) $p=-12$",
   "msNotes": "",
-  "secondarySubtopics": [
-   "AHL 2.12"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-Nov-P1-Q6",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P1 · Q6",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 6,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 4,
-  "subtopic": "SL 4.6",
-  "archetype": "Venn & Tree Diagrams",
-  "difficulty": "Medium",
-  "pdfFile": "2022-Nov-P1.pdf",
-  "pdfPage": 8,
-  "msFile": "2022-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Events $A$ and $B$ are such that $\\mathrm P(A)=0.3$ and $\\mathrm P(B)=0.8$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Determine the value of $\\mathrm P(A\\cap B)$ in the case where the events $A$ and $B$ are independent."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Determine the minimum possible value of $\\mathrm P(A\\cap B)$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Determine the maximum possible value of $\\mathrm P(A\\cap B)$, justifying your answer."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Multiply",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$0.3\\times0.8=0.24$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Use $\\mathrm P(A\\cup B)\\le1$",
-    "marks": [
-     "(A1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(A\\cup B)=1.1-\\mathrm P(A\\cap B)\\le1\\Rightarrow\\mathrm P(A\\cap B)\\ge0.1$, so the minimum is $0.1$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Largest overlap",
-    "marks": [
-     "R1",
-     "A1"
-    ],
-    "contentLatex": "The maximum occurs when $A\\subseteq B$, so $\\mathrm P(A\\cap B)=\\mathrm P(A)=0.3$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $0.24$ &nbsp; (b) $0.1$ &nbsp; (c) $0.3$",
-  "msNotes": ""
+  "legacySubtopic": "AHL 1.14",
+  "legacyTopic": 1,
+  "remapNote": "Moved from AHL 1.14 (De Moivre's Theorem & Roots) to AHL 2.12 (Polynomial Functions, Factor & Remainder Theorems): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-Nov-P1-Q7",
@@ -433,8 +91,8 @@
   "marks": 7,
   "calculator": false,
   "topic": 5,
-  "subtopic": "AHL 5.12",
-  "archetype": "Continuity, Differentiability & First Principles",
+  "subtopic": "AHL 5.14",
+  "archetype": "Implicit Differentiation & Related Rates",
   "difficulty": "Hard",
   "pdfFile": "2022-Nov-P1.pdf",
   "pdfPage": 9,
@@ -490,7 +148,11 @@
   "msNotes": "",
   "secondarySubtopics": [
    "SL 5.7"
-  ]
+  ],
+  "legacySubtopic": "AHL 5.12",
+  "legacyTopic": 5,
+  "remapNote": "Moved from AHL 5.12 (Continuity, Differentiability & First Principles) to AHL 5.14 (Implicit Differentiation & Related Rates): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-Nov-P1-Q8",
@@ -507,8 +169,8 @@
   "marks": 5,
   "calculator": false,
   "topic": 2,
-  "subtopic": "SL 2.5",
-  "archetype": "Composite & Inverse Functions",
+  "subtopic": "AHL 2.14",
+  "archetype": "Odd & Even Functions and Restricted Inverses",
   "difficulty": "Hard",
   "pdfFile": "2022-Nov-P1.pdf",
   "pdfPage": 10,
@@ -567,8 +229,13 @@
   "finalAnswerLatex": "(a) $\\frac\\pi2$ &nbsp; (b) $\\pi$ &nbsp; (c) $k-\\pi$",
   "msNotes": "Award A1A0 in (a) for a horizontal line test with an incorrect $a$.",
   "secondarySubtopics": [
-   "SL 3.7"
-  ]
+   "SL 3.7",
+   "SL 2.5"
+  ],
+  "legacySubtopic": "SL 2.5",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.5 (Composite & Inverse Functions) to AHL 2.14 (Odd & Even Functions and Restricted Inverses): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-Nov-P1-Q9",
@@ -635,7 +302,7 @@
      "A1",
      "A1"
     ],
-    "contentLatex": "$\\dfrac{v^2}2=-2\\ln x+c\\Rightarrow\\dfrac{y^2}{2x^2}=-2\\ln x+c$",
+    "contentLatex": "$\\dfrac{v^2}2=-2\\ln|x|+c\\Rightarrow\\dfrac{y^2}{2x^2}=-2\\ln|x|+c$",
     "gdcTip": null
    },
    {
@@ -653,7 +320,7 @@
     "marks": [
      "A1"
     ],
-    "contentLatex": "$$y^2=4x^2(1-\\ln x)$$",
+    "contentLatex": "$$y^2=4x^2(1-\\ln|x|)$$",
     "gdcTip": null
    },
    {
@@ -667,8 +334,9 @@
     "gdcTip": null
    }
   ],
-  "finalAnswerLatex": "(a) $y^2=4x^2(1-\\ln x)$ &nbsp; (b) $m=\\pm\\sqrt2$",
-  "msNotes": ""
+  "finalAnswerLatex": "(a) $y^2=4x^2(1-\\ln|x|)$ &nbsp; (b) $m=\\pm\\sqrt2$",
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-Nov-P1-Q10",
@@ -809,7 +477,8 @@
    "SL 5.6",
    "AHL 2.16",
    "SL 3.6"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-Nov-P1-Q11",
@@ -825,9 +494,9 @@
   "section": "B",
   "marks": 16,
   "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.9",
-  "archetype": "Binomial Theorem",
+  "topic": 2,
+  "subtopic": "AHL 2.12",
+  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
   "difficulty": "Hard",
   "pdfFile": "2022-Nov-P1.pdf",
   "pdfPage": 12,
@@ -926,9 +595,12 @@
   "finalAnswerLatex": "(a) $125$, $60$ &nbsp; (b)(i) $b=3a-7$ &nbsp; (iii) $(x+2)(x+1)^2$",
   "msNotes": "In (b)(i), comparing coefficients in $(x^2+3x+2)(x+d)$ or polynomial division is equivalent.",
   "secondarySubtopics": [
-   "AHL 1.10",
-   "AHL 2.12"
-  ]
+   "AHL 1.10"
+  ],
+  "legacySubtopic": "SL 1.9",
+  "legacyTopic": 1,
+  "remapNote": "Moved from SL 1.9 (Binomial Theorem) to AHL 2.12 (Polynomial Functions, Factor & Remainder Theorems): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-Nov-P1-Q12",
@@ -1078,7 +750,8 @@
   "msNotes": "Starting the induction at $n=1$ using (b)(ii) is also accepted. The final R1 requires at least four previous marks.",
   "secondarySubtopics": [
    "AHL 1.13",
-   "SL 3.9"
-  ]
+   "AHL 3.9"
+  ],
+  "syllabus": "2021"
  }
 ]

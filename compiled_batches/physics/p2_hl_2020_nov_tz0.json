@@ -1,0 +1,978 @@
+[
+  {
+    "id": "phys-hl-2020-November-P2-TZ0-Q1",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2020,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 1,
+    "pdfFile": "IB Physics HL Paper 2 November 2020.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics HL Paper 2 November 2020 markscheme.pdf",
+    "source": "2020 November P2 TZ0 (HL) · Q1",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 14,
+    "subtopic": "A.2",
+    "archetype": "Newton's Laws & Free-Body Diagrams",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q1_p3_fig1.png"
+    ],
+    "statementLatex": "A company delivers packages to customers using a small unmanned aircraft. Rotating horizontal blades exert a force on the surrounding air. The air above the aircraft is initially stationary.\n\nThe air is propelled vertically downwards with speed $v$. The aircraft hovers motionless above the ground. A package is suspended from the aircraft on a string. The mass of the aircraft is $0.95\\ \\text{kg}$ and the combined mass of the package and string is $0.45\\ \\text{kg}$. The mass of air pushed downwards by the blades in one second is $1.7\\ \\text{kg}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "State the value of the resultant force on the aircraft when hovering."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Outline, by reference to Newton's third law, how the upward lift force on the aircraft is achieved."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 3,
+        "promptLatex": "Determine $v$. State your answer to an appropriate number of significant figures."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 2,
+        "promptLatex": "Calculate the power transferred to the air by the aircraft."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The package and string are now released and fall to the ground. The lift force on the aircraft remains unchanged. Calculate the initial acceleration of the aircraft."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Resultant force in equilibrium",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since the aircraft hovers motionless, it is in translational equilibrium, so the resultant force is zero ($0\\ \\text{N}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Newton's third law action-reaction pair",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The rotating blades exert a **downward** force on the surrounding air.\n- By Newton's third law, the air exerts an equal and opposite (upward) reaction force on the blades.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Equate lift force to total weight",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The upward lift force equals the rate of change of momentum of the air:\n\n$$F_{\\text{lift}} = \\frac{\\Delta m}{\\Delta t} v = 1.7v$$\n\nWhen hovering, the lift force balances the total weight of the aircraft, package, and string:\n\n$$1.7v = (0.95 + 0.45) \\times 9.81$$\n\n$$v = \\frac{1.40 \\times 9.81}{1.7} = 8.08\\ \\text{m s}^{-1} \\approx 8.1\\ \\text{m s}^{-1}$$\n\nExpressed to $2$ significant figures (matching the $2\\ \\text{s.f.}$ data given): $v = 8.1\\ \\text{m s}^{-1}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Rate of kinetic energy transfer to the air",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$P = \\frac{\\Delta E_k}{\\Delta t} = \\frac{1}{2} \\frac{\\Delta m}{\\Delta t} v^2 = \\frac{1}{2} \\times 1.7 \\times 8.1^2 = 56\\ \\text{W}$$\n\nALTERNATIVE: using average air speed $v_{\\text{ave}} = \\dfrac{8.1}{2}$:\n\n$$P = F v_{\\text{ave}} = (0.95 + 0.45) \\times 9.81 \\times \\frac{8.1}{2} = 56\\ \\text{W}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Net upward force and initial acceleration",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Once the package and string are released, the upward lift force still equals $(0.95 + 0.45)g$, while the weight is now $0.95g$. The net upward vertical force is:\n\n$$F_{\\text{net}} = \\text{lift force} - \\text{weight} = 0.45 \\times 9.81 = 4.4\\ \\text{N}$$\n\nDividing by the mass of the aircraft alone gives the initial upward acceleration:\n\n$$a = \\frac{0.45 \\times 9.81}{0.95} = 4.6\\ \\text{m s}^{-2}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $0\\ \\text{N}$; (a)(ii) blades push air downwards and air exerts an equal upward force on the blades; (a)(iii) $8.1\\ \\text{m s}^{-1}$ ($2\\ \\text{s.f.}$); (a)(iv) $56\\ \\text{W}$; (b) $4.6\\ \\text{m s}^{-2}$",
+    "msNotes": "In (a)(ii), the downward direction of the force on the air is required for MP1. In (a)(iii), $8.2\\ \\text{m s}^{-1}$ is allowed if using $g = 10\\ \\text{m s}^{-2}$, and the final answer must be expressed to 2 significant figures only.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 2,
+    "legacySubtopic": "2.2",
+    "legacyArchetype": "Newton's Laws & Free-Body Diagrams",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9095
+  },
+  {
+    "id": "phys-hl-2020-November-P2-TZ0-Q4",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2020,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 4,
+    "pdfFile": "IB Physics HL Paper 2 November 2020.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics HL Paper 2 November 2020 markscheme.pdf",
+    "source": "2020 November P2 TZ0 (HL) · Q4",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 12,
+    "topic": 16,
+    "subtopic": "C.3",
+    "archetype": "Diffraction & Two-Source Interference",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q4_p9_fig1.png",
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q4_p10_fig1.png"
+    ],
+    "statementLatex": "Two loudspeakers, A and B, are driven in phase and with the same amplitude at a frequency of $850\\ \\text{Hz}$. Point P is located $22.5\\ \\text{m}$ from A and $24.3\\ \\text{m}$ from B. The speed of sound is $340\\ \\text{m s}^{-1}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 4,
+        "promptLatex": "Deduce that a minimum intensity of sound is heard at P."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "A microphone moves along the line from P to Q. PQ is normal to the line midway between the loudspeakers.\n\nThe intensity of sound is detected by the microphone. Predict the variation of detected intensity as the microphone moves from P to Q."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "When both loudspeakers are operating, the intensity of sound recorded at Q is $I_0$. Loudspeaker B is now disconnected. Loudspeaker A continues to emit sound with unchanged amplitude and frequency. The intensity of sound recorded at Q changes to $I_{\\text{A}}$.\n\nEstimate $\\dfrac{I_{\\text{A}}}{I_0}$."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "In another experiment, loudspeaker A is stationary and emits sound with a frequency of $850\\ \\text{Hz}$. The microphone is moving directly away from the loudspeaker with a constant speed $v$. The frequency of sound recorded by the microphone is $845\\ \\text{Hz}$.\n\nExplain why the frequency recorded by the microphone is lower than the frequency emitted by the loudspeaker."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate $v$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Wavelength and path difference at P",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "contentLatex": "- Wavelength of the sound:\n\n$$\\lambda = \\frac{v}{f} = \\frac{340}{850} = 0.40\\ \\text{m}$$\n\n- Path difference between waves from A and B at P:\n\n$$\\Delta d = 24.3 - 22.5 = 1.8\\ \\text{m}$$\n\n- Expressing the path difference in wavelengths:\n\n$$\\frac{1.8}{0.40} = 4.5\\lambda \\quad \\left(\\text{or } \\frac{1.8}{0.20} = 9\\text{ half-wavelengths}\\right)$$\n\n- Since the path difference is an odd integer number of half-wavelengths, the waves arrive in antiphase at P and undergo destructive interference (superposition), producing a minimum intensity.\n\nALTERNATIVE: number of wavelengths along path A is $\\dfrac{22.5}{0.40} = 56.25$ and along path B is $\\dfrac{24.3}{0.40} = 60.75$, giving a path difference of $4.5\\lambda$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Variation of intensity from P to Q",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "As the path difference decreases from $4.5\\lambda$ at P to $0$ at the midpoint Q (any two of):\n\n- the microphone detects (equally spaced) alternating maxima and minima;\n- there is a maximum at Q (where path difference is $0$);\n- there are four (additional) maxima between P and Q (at path differences $4\\lambda, 3\\lambda, 2\\lambda, \\lambda$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Intensity ratio when one loudspeaker is disconnected",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- At Q, the waves from A and B interfere constructively, so disconnecting B halves the wave amplitude at Q (from $2A$ to $A$).\n- Since intensity is proportional to amplitude squared ($I \\propto A^2$), the intensity becomes $\\left(\\dfrac{1}{2}\\right)^2$ of its original value:\n\n$$\\frac{I_{\\text{A}}}{I_0} = \\frac{1}{4}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Doppler shift for a receding observer",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Because the microphone moves away from the stationary loudspeaker, the speed of sound relative to the microphone is smaller ($v_{\\text{sound}} - v$).\n- The wavelength of the sound in air is unchanged, so the frequency is lower (equivalently, fewer wavefronts are encountered/recorded by the microphone per unit time).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Apply the Doppler equation for a moving observer",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $f' = f \\left(\\dfrac{c - v}{c}\\right)$:\n\n$$845 = 850 \\times \\frac{340 - v}{340}$$\n\n$$v = 340 \\left(1 - \\frac{845}{850}\\right) = 2.00\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\lambda = 0.40\\ \\text{m}$, path difference $= 1.8\\ \\text{m} = 4.5\\lambda$ (destructive interference); (b) alternating maxima and minima with a maximum at Q and 4 maxima between P and Q; (c) $\\dfrac{1}{4}$; (d)(i) relative wave speed is lower with unchanged wavelength so fewer waves arrive per second; (d)(ii) $2.00\\ \\text{m s}^{-1}$",
+    "msNotes": "In (a), an alternative approach computing the number of wavelengths along path A ($56.25$) and path B ($60.75$) to obtain $4.5\\lambda$ is allowed. Part (b) is marked out of 2 max from the three listed points.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 4,
+    "legacySubtopic": "4.4",
+    "legacyArchetype": "Diffraction & Two-Source Interference",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.8448
+  },
+  {
+    "id": "phys-hl-2020-November-P2-TZ0-Q5",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2020,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 2 November 2020.pdf",
+    "pdfPage": 12,
+    "msFile": "IB Physics HL Paper 2 November 2020 markscheme.pdf",
+    "source": "2020 November P2 TZ0 (HL) · Q5",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 15,
+    "subtopic": "B.5",
+    "archetype": "Potential Dividers & Meters",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q5_p12_fig1.png",
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q5_p13_fig1.png",
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q5_p14_fig1.png"
+    ],
+    "statementLatex": "The graph shows how current $I$ varies with potential difference $V$ across a component X ($I/\\text{mA}$ against $V/\\text{V}$).",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Outline why component X is considered non-ohmic."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "Component X and a cell of negligible internal resistance are placed in a circuit. A variable resistor R is connected in series with component X. The ammeter reads $20\\ \\text{mA}$.\n\nDetermine the resistance of the variable resistor."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the power dissipated in the circuit."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Component X and the cell are now placed in a potential divider circuit.\n\nState the range of current that the ammeter can measure as the slider S of the potential divider is moved from Q to P."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "Slider S of the potential divider is positioned so that the ammeter reads $20\\ \\text{mA}$. Explain, without further calculation, any difference in the power transferred by the potential divider arrangement over the arrangement in (b)."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Non-ohmic I-V characteristic",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The current $I$ is not (directly) proportional to the potential difference $V$ (equivalently, the resistance $R = V/I$ of X is not constant and changes with current or voltage).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Find resistance of the series variable resistor",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "ALTERNATIVE 1:\n\n- From the graph, when $I = 20\\ \\text{mA}$, the potential difference across X is $V_{\\text{X}} = 2.3\\ \\text{V}$.\n- Potential difference across the variable resistor R:\n\n$$V_R = 4.0 - 2.3 = 1.7\\ \\text{V}$$\n\n- Resistance of R:\n\n$$R = \\frac{1.7}{0.020} = 85\\ \\Omega$$\n\nALTERNATIVE 2:\n\n- Total circuit resistance $R_{\\text{total}} = \\dfrac{4.0}{0.020} = 200\\ \\Omega$.\n- Resistance of X at $20\\ \\text{mA}$: $R_{\\text{X}} = \\dfrac{2.3}{0.020} = 115\\ \\Omega$.\n- Resistance of R: $R = 200 - 115 = 85\\ \\Omega$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Total power dissipated in the series circuit",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$P = VI = 4.0 \\times 0.020 = 0.080\\ \\text{W}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Current range from slider Q to P",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At Q, the potential difference across X is $0\\ \\text{V}$ so $I = 0\\ \\text{mA}$. At P, the potential difference across X is $4.0\\ \\text{V}$, and from the graph $I = 60\\ \\text{mA}$. The range is from $0$ to $60\\ \\text{mA}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Compare power transferred in the potential divider",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "ALTERNATIVE 1:\n\n- The current drawn from the cell is greater (than $20\\ \\text{mA}$),\n- because some current must also flow through section SQ of the potentiometer.\n- Since the cell emf is the same ($4.0\\ \\text{V}$), the overall power transferred is greater (than in part (b)).\n\nALTERNATIVE 2:\n\n- The total/overall resistance across the cell decreases,\n- because section SQ and component X are connected in parallel.\n- Therefore the overall power transferred is greater (than in part (b)).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $I$ is not proportional to $V$ (resistance varies); (b)(i) $85\\ \\Omega$; (b)(ii) $0.080\\ \\text{W}$; (c)(i) $0$ to $60\\ \\text{mA}$; (c)(ii) overall power is greater because total current from the cell exceeds $20\\ \\text{mA}$ (current also flows through SQ)",
+    "msNotes": "In (c)(ii), the reverse argument (comparing (b) to (c)) is also allowed.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 5,
+    "legacySubtopic": "5.2",
+    "legacyArchetype": "Potential Dividers & Meters",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9915
+  },
+  {
+    "id": "phys-hl-2020-November-P2-TZ0-Q6",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2020,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 2 November 2020.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics HL Paper 2 November 2020 markscheme.pdf",
+    "source": "2020 November P2 TZ0 (HL) · Q6",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 12,
+    "topic": 18,
+    "subtopic": "E.3",
+    "secondarySubtopics": [
+      "E.4",
+      "A.3"
+    ],
+    "archetype": "Binding Energy & Mass Defect",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q6_p17_fig1.png"
+    ],
+    "statementLatex": "A nuclear fission and radioactive decay investigation considers uranium-235 ($\\text{U-235}$) and its fission product strontium-94 ($\\text{Sr-94}$).",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "One possible fission reaction of uranium-235 ($\\text{U-235}$) is\n\n$${}^{235}_{92}\\text{U} + {}^{1}_{0}\\text{n} \\to {}^{140}_{54}\\text{Xe} + {}^{94}_{38}\\text{Sr} + 2{}^{1}_{0}\\text{n}$$\n\nThe following data are available.\n\n- Mass of one atom of $\\text{U-235} = 235\\ \\text{u}$\n- Binding energy per nucleon for $\\text{U-235} = 7.59\\ \\text{MeV}$\n- Binding energy per nucleon for $\\text{Xe-140} = 8.29\\ \\text{MeV}$\n- Binding energy per nucleon for $\\text{Sr-94} = 8.59\\ \\text{MeV}$\n\nState what is meant by binding energy of a nucleus."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Outline why quantities such as atomic mass and nuclear binding energy are often expressed in non-SI units."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Show that the energy released in the reaction is about $180\\ \\text{MeV}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "A nuclear power station uses $\\text{U-235}$ as fuel. Assume that every fission reaction of $\\text{U-235}$ gives rise to $180\\ \\text{MeV}$ of energy.\n\nEstimate, in $\\text{J kg}^{-1}$, the specific energy of $\\text{U-235}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The power station has a useful power output of $1.2\\ \\text{GW}$ and an efficiency of $36\\%$. Determine the mass of $\\text{U-235}$ that undergoes fission in one day."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "The specific energy of fossil fuel is typically $30\\ \\text{MJ kg}^{-1}$. Suggest, with reference to your answer to (b)(i), **one** advantage of $\\text{U-235}$ compared with fossil fuels in a power station."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "A sample of waste produced by the reactor contains $1.0\\ \\text{kg}$ of strontium-94 ($\\text{Sr-94}$). $\\text{Sr-94}$ is radioactive and undergoes beta-minus ($\\beta^{-}$) decay into a daughter nuclide $\\text{X}$. The reaction for this decay is\n\n$${}^{94}_{38}\\text{Sr} \\to \\text{X} + \\bar{\\nu}_e + e$$\n\nWrite down the proton number of nuclide $\\text{X}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "The graph shows the variation with time of the mass of $\\text{Sr-94}$ remaining in the sample (mass / $\\text{kg}$ against time / $\\text{s}$).\n\nState the half-life of $\\text{Sr-94}$."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Calculate the mass of $\\text{Sr-94}$ remaining in the sample after $10\\ \\text{minutes}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Definition of nuclear binding energy",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The energy required to (completely) separate the nucleons (protons and neutrons) of a nucleus (equivalently, the energy released when a nucleus is formed from its constituent nucleons).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Why non-SI units are used at nuclear scales",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The numerical values in SI units ($\\text{kg}$ and $\\text{J}$) would be very small and inconvenient to work with.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Energy released from total binding energy difference",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\Delta E = (140 \\times 8.29 + 94 \\times 8.59) - 235 \\times 7.59 = 184\\ \\text{MeV} \\approx 180\\ \\text{MeV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Specific energy of U-235",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Convert the energy per fission to joules and the mass of one $\\text{U-235}$ atom to kilograms:\n\n$$E = 180 \\times 10^{6} \\times 1.60 \\times 10^{-19}\\ \\text{J}, \\qquad m = 235 \\times 1.66 \\times 10^{-27}\\ \\text{kg}$$\n\n$$\\text{specific energy} = \\frac{180 \\times 10^{6} \\times 1.60 \\times 10^{-19}}{235 \\times 1.66 \\times 10^{-27}} = 7.4 \\times 10^{13}\\ \\text{J kg}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Mass of U-235 consumed in one day",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Total input energy required in one day ($86400\\ \\text{s}$):\n\n$$E_{\\text{in}} = \\frac{P_{\\text{out}} \\, t}{\\text{efficiency}} = \\frac{1.2 \\times 10^{9} \\times 24 \\times 3600}{0.36} = 2.9 \\times 10^{14}\\ \\text{J}$$\n\n- Mass of $\\text{U-235}$ undergoing fission:\n\n$$m = \\frac{2.9 \\times 10^{14}}{7.4 \\times 10^{13}} = 3.9\\ \\text{kg}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Advantage of higher specific energy",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since the specific energy of $\\text{U-235}$ is much greater than that of fossil fuels, much more energy is produced per kilogram of fuel (equivalently, far less fuel is needed to generate the same amount of energy).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Proton number after beta-minus decay",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "In $\\beta^{-}$ decay, a neutron converts into a proton, increasing the atomic number by $1$: $Z = 38 + 1 = 39$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Read half-life from the decay curve",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From the graph, the mass halves from $1.0\\ \\text{kg}$ to $0.50\\ \\text{kg}$ at $t = 75\\ \\text{s}$, so $t_{1/2} = 75\\ \\text{s}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Mass remaining after 10 minutes",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "ALTERNATIVE 1:\n\n- Number of half-lives in $10\\ \\text{min} = 600\\ \\text{s}$: $n = \\dfrac{600}{75} = 8$.\n- Mass remaining:\n\n$$m = 1.0 \\times \\left(\\frac{1}{2}\\right)^{8} = 3.9 \\times 10^{-3}\\ \\text{kg}$$\n\nALTERNATIVE 2:\n\n- Decay constant: $\\lambda = \\dfrac{\\ln 2}{75} = 9.24 \\times 10^{-3}\\ \\text{s}^{-1}$.\n- Mass remaining: $m = 1.0 \\times e^{-9.24 \\times 10^{-3} \\times 600} = 3.9 \\times 10^{-3}\\ \\text{kg}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) energy required to completely separate nucleons; (a)(ii) SI values are inconveniently small; (a)(iii) $184\\ \\text{MeV}$; (b)(i) $7.4 \\times 10^{13}\\ \\text{J kg}^{-1}$; (b)(ii) $3.9\\ \\text{kg}$; (b)(iii) much less fuel mass needed for the same energy; (c)(i) $39$; (c)(ii) $75\\ \\text{s}$; (c)(iii) $3.9 \\times 10^{-3}\\ \\text{kg}$",
+    "msNotes": "In (a)(i), 'protons AND neutrons' is allowed in place of 'nucleons'. In (c)(i), writing {}^{94}_{39}X is not accepted unless the proton number 39 is explicitly indicated.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 7,
+    "legacySubtopic": "7.2",
+    "legacyArchetype": "Binding Energy, Mass Defect, Fission & Fusion",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-hl-2020-November-P2-TZ0-Q7",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2020,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 2 November 2020.pdf",
+    "pdfPage": 18,
+    "msFile": "IB Physics HL Paper 2 November 2020 markscheme.pdf",
+    "source": "2020 November P2 TZ0 (HL) · Q7",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 7,
+    "topic": 16,
+    "subtopic": "C.1",
+    "archetype": "Simple Harmonic Motion (Quantitative)",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q7_p18_fig1.png",
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q7_p19_fig1.png"
+    ],
+    "statementLatex": "A vertical solid cylinder of uniform cross-sectional area $A$ floats in water. The cylinder is partially submerged. When the cylinder floats at rest, a mark is aligned with the water surface. The cylinder is pushed vertically downwards so that the mark is a distance $x$ below the water surface.\n\nAt time $t = 0$ the cylinder is released. The resultant vertical force $F$ on the cylinder is related to the displacement $x$ of the mark by\n\n$$F = -\\rho A g x$$\n\nwhere $\\rho$ is the density of water.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Outline why the cylinder performs simple harmonic motion when released."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The mass of the cylinder is $118\\ \\text{kg}$ and the cross-sectional area of the cylinder is $2.29 \\times 10^{-1}\\ \\text{m}^{2}$. The density of water is $1.03 \\times 10^{3}\\ \\text{kg m}^{-3}$. Show that the angular frequency of oscillation of the cylinder is about $4.4\\ \\text{rad s}^{-1}$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The cylinder was initially pushed down a distance $x = 0.250\\ \\text{m}$.\n\nDetermine the maximum kinetic energy $E_{k\\max}$ of the cylinder."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Draw, on the axes, the graph to show how the kinetic energy of the cylinder varies with time during **one** period of oscillation $T$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Condition for simple harmonic motion",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since $\\rho$, $A$, and $g$ are constant, the restoring force $F$ (and hence the acceleration $a = F/m$) is directly proportional to the displacement $x$ and directed opposite to it ($F \\propto -x$ or $a \\propto -x$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Determine angular frequency from restoring force",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Equating the magnitude of the SHM restoring force $m\\omega^2 x$ to $\\rho A g x$ gives $\\omega^2 = \\dfrac{\\rho A g}{m}$:\n\n$$\\omega = \\sqrt{\\frac{1.03 \\times 10^{3} \\times 2.29 \\times 10^{-1} \\times 9.81}{118}} = 4.43\\ \\text{rad s}^{-1} \\approx 4.4\\ \\text{rad s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Maximum kinetic energy at equilibrium",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Kinetic energy is maximum at $x = 0$ with amplitude $x_0 = 0.250\\ \\text{m}$:\n\n$$E_{k\\max} = \\frac{1}{2} m \\omega^2 (x_0^2 - 0^2) = \\frac{1}{2} \\times 118 \\times 4.4^2 \\times 0.250^2 = 71.4\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Sketch kinetic energy versus time",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Kinetic energy is never negative ($E_k \\ge 0$).\n- Since the cylinder is released from rest at $t = 0$, the graph starts at $0$, rises smoothly as a $\\sin^2(\\omega t)$ curve to reach $E_{k\\max}$ twice per period (at $T/4$ and $3T/4$), returns to $0$ at $T/2$ and $T$ (two complete peaks in one period $T$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $F \\propto -x$ (or $a \\propto -x$); (b) $4.43\\ \\text{rad s}^{-1}$; (c)(i) $71.4\\ \\text{J}$; (c)(ii) non-negative $\\sin^2$ curve starting at $0$ with two maxima of height $E_{k\\max}$ in period $T$",
+    "msNotes": "In (b), the calculated value of $\\omega$ must be given to at least 3 significant figures ($4.43\\ \\text{rad s}^{-1}$). Using $\\omega = 4.43\\ \\text{rad s}^{-1}$ in (c)(i) gives $72.4\\ \\text{J}$, whereas using $4.4\\ \\text{rad s}^{-1}$ gives $71.4\\ \\text{J}$.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 9,
+    "legacySubtopic": "9.1",
+    "legacyArchetype": "Simple Harmonic Motion (Quantitative)",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9904
+  },
+  {
+    "id": "phys-hl-2020-November-P2-TZ0-Q8",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2020,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 8,
+    "pdfFile": "IB Physics HL Paper 2 November 2020.pdf",
+    "pdfPage": 20,
+    "msFile": "IB Physics HL Paper 2 November 2020 markscheme.pdf",
+    "source": "2020 November P2 TZ0 (HL) · Q8",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 8,
+    "topic": 17,
+    "subtopic": "D.2",
+    "archetype": "Electric Potential & Equipotentials",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q8_p20_fig1.png",
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q8_p20_fig2.png"
+    ],
+    "statementLatex": "The diagram shows the electric field lines of a positively charged conducting sphere of radius $R$ and charge $Q$. Points A and B are located on the same field line.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Explain why the electric potential decreases from A to B."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Draw, on the axes, the variation of electric potential $V$ with distance $r$ from the centre of the sphere."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "A proton is placed at A and released from rest. The magnitude of the work done by the electric field in moving the proton from A to B is $1.7 \\times 10^{-16}\\ \\text{J}$. Point A is at a distance of $5.0 \\times 10^{-2}\\ \\text{m}$ from the centre of the sphere. Point B is at a distance of $1.0 \\times 10^{-1}\\ \\text{m}$ from the centre of the sphere.\n\nCalculate the electric potential difference between points A and B."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine the charge $Q$ of the sphere."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "The concept of potential is also used in the context of gravitational fields. Suggest why scientists developed a common terminology to describe different types of fields."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Why electric potential decreases along field lines",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "ALTERNATIVE 1:\n\n- An external agent must do negative work to move a positive test charge outwards (from A to B) as the field pushes it away.\n- Potential difference is proportional to this work per unit charge, so $V$ decreases from A to B.\n\nALTERNATIVE 2:\n\n- The potential gradient is directed opposite to the electric field, so it points inwards.\n- Because the gradient indicates the direction of increasing $V$, $V$ increases towards the centre and decreases from A to B.\n\nALTERNATIVE 3:\n\n- Outside the sphere $V = \\dfrac{kQ}{r}$, so as $r$ increases $V$ decreases, with $V > 0$ because $Q > 0$.\n\nALTERNATIVE 4:\n\n- The work done per unit charge in bringing a positive charge from infinity to B is less than to A.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Sketch electric potential against distance r",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- For $0 \\le r \\le R$: a horizontal line at a positive, non-zero constant value.\n- For $r > R$: a smooth curve decreasing asymptotically toward $V = 0$ (as $V \\propto 1/r$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Electric potential difference between A and B",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\Delta V = \\frac{W}{q} = \\frac{1.7 \\times 10^{-16}}{1.60 \\times 10^{-19}} = 1.1 \\times 10^{3}\\ \\text{V}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Determine charge Q from potential difference",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $\\Delta V = kQ\\left(\\dfrac{1}{r_{\\text{A}}} - \\dfrac{1}{r_{\\text{B}}}\\right)$:\n\n$$8.99 \\times 10^{9} \\times Q \\times \\left(\\frac{1}{5.0 \\times 10^{-2}} - \\frac{1}{1.0 \\times 10^{-1}}\\right) = 1.1 \\times 10^{3}$$\n\n$$Q = 1.2 \\times 10^{-8}\\ \\text{C}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Purpose of common field terminology",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "To highlight the mathematical and conceptual similarities between different types of fields (such as gravitational and electric fields).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) external work per unit positive charge moving A to B is negative / potential decreases along field lines; (b) constant positive value for $0 \\le r \\le R$, decreasing asymptotically as $1/r$ for $r > R$; (c)(i) $1.1 \\times 10^{3}\\ \\text{V}$; (c)(ii) $1.2 \\times 10^{-8}\\ \\text{C}$; (d) to highlight similarities between different fields",
+    "msNotes": "",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 10,
+    "legacySubtopic": "10.1",
+    "legacyArchetype": "Field Lines, Potential & Equipotentials",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9844
+  },
+  {
+    "id": "phys-hl-2020-November-P2-TZ0-Q9",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2020,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 9,
+    "pdfFile": "IB Physics HL Paper 2 November 2020.pdf",
+    "pdfPage": 22,
+    "msFile": "IB Physics HL Paper 2 November 2020 markscheme.pdf",
+    "source": "2020 November P2 TZ0 (HL) · Q9",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 8,
+    "topic": 17,
+    "subtopic": "D.4",
+    "archetype": "Generators & Induced EMF",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q9_p22_fig1.png",
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q9_p23_fig1.png"
+    ],
+    "statementLatex": "The diagram shows an alternating current generator with a rectangular coil rotating at a constant frequency in a uniform magnetic field.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Explain, by reference to Faraday's law of induction, how an electromotive force (emf) is induced in the coil."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "The graph shows how the generator output voltage $V$ varies with time $t$ (voltage $V/\\text{kV}$ against time $t/\\text{ms}$).\n\nElectrical power produced by the generator is delivered to a consumer some distance away. The average power output of the generator is $8.5 \\times 10^{5}\\ \\text{W}$. Calculate the root mean square (rms) value of the generator output current."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "The voltage output from the generator is stepped up before transmission to the consumer. Estimate the factor by which voltage has to be stepped up in order to reduce power loss in the transmission line by a factor of $2.5 \\times 10^{2}$."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "The frequency of the generator is doubled with no other changes being made. Draw, on the axes, the variation with time of the voltage output of the generator."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Induced emf in a rotating coil",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- There is a magnetic flux (linkage) through the coil (or the coil cuts magnetic field lines).\n- As the coil rotates and its angle with the field varies, this magnetic flux (linkage) changes.\n- By Faraday's law, the induced emf equals (is proportional to) the rate of change of magnetic flux (linkage) with time.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Calculate rms current from peak voltage and power",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- From the graph, peak voltage $V_0 = 25\\ \\text{kV}$, so:\n\n$$V_{\\text{rms}} = \\frac{25 \\times 10^{3}}{\\sqrt{2}} = 17.7 \\times 10^{3}\\ \\text{V}$$\n\n- Using $\\bar{P} = I_{\\text{rms}} V_{\\text{rms}}$:\n\n$$I_{\\text{rms}} = \\frac{8.5 \\times 10^{5}}{17.7 \\times 10^{3}} = 48\\ \\text{A}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Step-up factor for reduced transmission loss",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Power loss in transmission lines is $P_{\\text{loss}} = I^2 R \\propto I^2$, and for fixed transmitted power $I \\propto 1/V$. Reducing $P_{\\text{loss}}$ by a factor of $2.5 \\times 10^2$ requires stepping up the voltage by a factor of:\n\n$$\\sqrt{2.5 \\times 10^{2}} = \\sqrt{250} \\approx 16$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Effect of doubling generator frequency",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Doubling the rotation frequency doubles the rate of change of flux linkage, so the peak emf doubles from $25\\ \\text{kV}$ to $50\\ \\text{kV}$.\n- The period $T$ halves from $20\\ \\text{ms}$ to $10\\ \\text{ms}$, so the sine wave completes at least one full cycle (two cycles in $20\\ \\text{ms}$) starting at $(0, 0)$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) rotating coil changes magnetic flux linkage so Faraday's law induces an emf; (b)(i) $48\\ \\text{A}$; (b)(ii) $16$; (b)(iii) sine wave with peak $50\\ \\text{kV}$ and period $10\\ \\text{ms}$",
+    "msNotes": "In (a), MP2 and MP3 are not awarded if the explanation does not discuss magnetic flux. In (b)(iii), the sketch must show at least one complete cycle.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 11,
+    "legacySubtopic": "11.2",
+    "legacyArchetype": "Generators, Transformers & Rectification",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.8962
+  },
+  {
+    "id": "phys-hl-2020-November-P2-TZ0-Q10",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2020,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 10,
+    "pdfFile": "IB Physics HL Paper 2 November 2020.pdf",
+    "pdfPage": 25,
+    "msFile": "IB Physics HL Paper 2 November 2020 markscheme.pdf",
+    "source": "2020 November P2 TZ0 (HL) · Q10",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 18,
+    "subtopic": "E.1",
+    "archetype": "Rutherford Scattering & Nuclear Radius",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q10_p25_fig1.png",
+      "assets/pages/physics/phys-hl-2020-November-P2-TZ0_Q10_p25_fig2.png"
+    ],
+    "statementLatex": "The de Broglie wavelength $\\lambda$ of a particle accelerated close to the speed of light is approximately\n\n$$\\lambda \\approx \\frac{hc}{E}$$\n\nwhere $E$ is the energy of the particle. A beam of electrons of energy $4.2 \\times 10^{8}\\ \\text{eV}$ is produced in an accelerator.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that the wavelength of an electron in the beam is about $3 \\times 10^{-15}\\ \\text{m}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "The electron beam is used to study the nuclear radius of carbon-12. The beam is directed from the left at a thin sample of carbon-12. A detector is placed at an angle $\\theta$ relative to the direction of the incident beam.\n\nThe graph shows the variation of the intensity of electrons with $\\theta$. There is a minimum of intensity for $\\theta = \\theta_0$.\n\nDiscuss how the results of the experiment provide evidence for matter waves."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The accepted value of the diameter of the carbon-12 nucleus is $4.94 \\times 10^{-15}\\ \\text{m}$. Estimate the angle $\\theta_0$ at which the minimum of the intensity is formed."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Outline why electrons with energy of approximately $10^{7}\\ \\text{eV}$ would be unsuitable for the investigation of nuclear radii."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Experiments with many nuclides suggest that the radius of a nucleus is proportional to $A^{\\frac{1}{3}}$, where $A$ is the number of nucleons in the nucleus. Show that the density of a nucleus remains approximately the same for all nuclei."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate de Broglie wavelength of relativistic electrons",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\lambda = \\frac{hc}{E} = \\frac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^{8}}{1.60 \\times 10^{-19} \\times 4.2 \\times 10^{8}} = 2.96 \\times 10^{-15}\\ \\text{m} \\approx 3.0 \\times 10^{-15}\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Diffraction minimum as evidence for matter waves",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The shape of the intensity-angle graph (showing a minimum and secondary maximum) indicates that the electrons undergo diffraction by the carbon-12 nuclei.\n- Only waves diffract, demonstrating the wave nature of electrons (matter waves).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Estimate first diffraction minimum angle",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $\\sin\\theta_0 \\approx \\dfrac{\\lambda}{D}$ (where $D$ is the nuclear diameter):\n\n$$\\sin\\theta_0 = \\frac{2.96 \\times 10^{-15}}{4.94 \\times 10^{-15}} = 0.599$$\n\n$$\\theta_0 = 37^{\\circ} \\quad (\\text{or } 0.64\\text{--}0.65\\ \\text{rad})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Why 10^7 eV electrons are unsuitable",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- At $E \\approx 10^{7}\\ \\text{eV}$, the de Broglie wavelength ($\\lambda \\approx hc/E \\sim 10^{-13}\\ \\text{m}$) is much larger than the size of a nucleus.\n- Consequently, the electrons would not undergo observable diffraction by the nucleus (no diffraction minimum would be observed).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Show nuclear density is independent of nucleon number",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Since $R \\propto A^{1/3}$, the nuclear volume is proportional to $R^3 \\propto \\left(A^{1/3}\\right)^3 = A$, and the nuclear mass is proportional to $A$.\n- Therefore the density $\\rho = \\dfrac{\\text{mass}}{\\text{volume}}$ is independent of $A$ (approximately constant for all nuclei).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $2.96 \\times 10^{-15}\\ \\text{m}$; (b)(i) electrons diffract, and only waves diffract; (b)(ii) $37^{\\circ}$ (or $0.65\\ \\text{rad}$); (b)(iii) wavelength is much larger than the nucleus so no diffraction pattern is formed; (c) mass $\\propto A$ and volume $\\propto (A^{1/3})^3 = A$, so density is independent of $A$",
+    "msNotes": "In (a), the calculated wavelength must be shown to at least 2 significant figures ($3.0 \\times 10^{-15}\\ \\text{m}$ or $2.96 \\times 10^{-15}\\ \\text{m}$). In (c), both volume $\\propto A$ and mass $\\propto A$ are required for MP1.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 12,
+    "legacySubtopic": "12.2",
+    "legacyArchetype": "Nuclear Radius, Energy Levels & Decay Constant",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.8893
+  }
+]

@@ -1,0 +1,697 @@
+[
+  {
+    "id": "phys-hl-2024-November-P3-TZ0-Q5",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 3 November 2024.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics HL Paper 3 November 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 November P3 TZ0 (HL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 14,
+    "subtopic": "A.5",
+    "archetype": "Time Dilation & Length Contraction",
+    "difficulty": "Easy",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Muons are formed in the Earth's atmosphere $2.5\\ \\text{km}$ above the surface and then travel vertically downwards at a speed of $0.975c$. The mean lifetime of a muon is $2.2\\ \\mu\\text{s}$ when measured in a frame in which the muon is at rest.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate the mean lifetime of the muon for the reference frame of the Earth."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Muons are detected at the Earth's surface.\n\nExplain, with supporting calculations, why this is evidence for time dilation."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate Lorentz factor and dilated lifetime",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$\\gamma = \\frac{1}{\\sqrt{1 - 0.975^2}} = 4.5$$\n\n$$t = \\gamma t_0 = 4.5 \\times 2.2\\ \\mu\\text{s} = 9.9\\ \\mu\\text{s}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Compare Earth-frame travel time or distance with and without time dilation",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "**Method 1 (comparing times):**\n- In the Earth frame, the time of flight is $t_{\\text{flight}} = \\frac{2500}{0.975 \\times 3 \\times 10^8} = 8.5\\ \\mu\\text{s}$.\n- Without time dilation, $8.5\\ \\mu\\text{s} \\gg 2.2\\ \\mu\\text{s}$, so nearly all muons would have decayed before reaching the surface.\n- With time dilation, the dilated mean lifetime $9.9\\ \\mu\\text{s} > 8.5\\ \\mu\\text{s}$, so many muons survive to be detected.\n\nALTERNATIVE (comparing distances):\n- Without time dilation, distance travelled in Earth frame $= 0.975c \\times 2.2 \\times 10^{-6} = 0.64\\ \\text{km}$, so most muons would decay before reaching the surface.\n- With time dilation, distance travelled $= 0.975c \\times 9.9 \\times 10^{-6} = 2.9\\ \\text{km} > 2.5\\ \\text{km}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $9.9\\ \\mu\\text{s}$; (b) Travel time $8.5\\ \\mu\\text{s} \\gg 2.2\\ \\mu\\text{s}$ without dilation, whereas dilated lifetime $9.9\\ \\mu\\text{s} > 8.5\\ \\mu\\text{s}$ allows survival",
+    "msNotes": "",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Relativistic Mechanics",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-hl-2024-November-P3-TZ0-Q6",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 3 November 2024.pdf",
+    "pdfPage": 14,
+    "msFile": "IB Physics HL Paper 3 November 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 November P3 TZ0 (HL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 4,
+    "topic": 13,
+    "subtopic": "Opt A",
+    "archetype": "Relativistic Mechanics",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-November-P3-TZ0_Q6_p14_fig1.png"
+    ],
+    "statementLatex": "The graph in the diagram shows the variation of kinetic energy $E_K$ (vertical axis, in $\\text{MeV}$) with $\\gamma$ (gamma factor, horizontal axis) for a muon.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate the rest energy of the muon."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The muon has the same charge as an electron. Deduce the potential difference required to accelerate a muon from rest to a speed of $0.96c$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Determine rest energy from the graph gradient",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since $E_K = (\\gamma - 1)m_0 c^2$, read a point on the straight line (e.g. at $\\gamma = 4.0$, $E_K = 318\\ \\text{MeV}$, or at $\\gamma = 2.0$, $E_K = 106\\ \\text{MeV}$):\n\n$$m_0 c^2 = \\frac{E_K}{\\gamma - 1} = \\frac{318}{4.0 - 1} = 106\\ \\text{MeV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find gamma at 0.96c and accelerating potential difference",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Calculate the Lorentz factor at $v = 0.96c$:\n\n$$\\gamma = \\frac{1}{\\sqrt{1 - 0.96^2}} = 3.6$$\n\nUsing $eV = E_K = (\\gamma - 1)m_0 c^2$:\n\n$$V = (3.6 - 1) \\times 106\\ \\text{MV} \\approx 270\\ \\text{MV}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $106\\ \\text{MeV}$; (b) $270\\ \\text{MV}$",
+    "msNotes": "In (a), accept a graph reading within $\\pm 5\\ \\text{MeV}$ of the chosen $\\gamma$ value and award MP2 for a consistent final answer. In (b), allow ECF from (a) (note the printed markscheme mislabels part (b) as 'b i').",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Relativistic Mechanics",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9728
+  },
+  {
+    "id": "phys-hl-2024-November-P3-TZ0-Q7",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 3 November 2024.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics HL Paper 3 November 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 November P3 TZ0 (HL) · Q7",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 13,
+    "subtopic": "Opt A",
+    "archetype": "General Relativity",
+    "difficulty": "Hard",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-November-P3-TZ0_Q7_p15_fig1.png"
+    ],
+    "statementLatex": "A distant observer observes a spacecraft that is falling freely towards a black hole.\n\nAccording to an observer in the spacecraft, a light ray enters an observation window of the spacecraft and leaves through a second window directly opposite the first, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Explain the difference between the path of the light ray as described by the distant observer and the path of the light ray as described by the observer in the spacecraft."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "The event horizon is $300\\ \\text{km}$ from the centre of the black hole.\n\nWhen the spacecraft is at $100\\ \\text{km}$ from the event horizon of the black hole it transmits a radio signal to the distant observer. The duration of the radio message according to the observer on the spacecraft is $7.5\\ \\mu\\text{s}$.\n\nCalculate the duration of the radio message as received by the distant observer."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the mass of the black hole."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compare light path in freely falling vs distant frame",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Any three of:\n- the spacecraft observer sees the ray propagating in a straight line, whereas the distant observer sees the ray moving in a curved path;\n- both observers must observe the same physical outcome (the ray passing through both windows);\n- according to the distant observer, the spacecraft is accelerating (or spacetime is curved by the mass of the black hole), so the light path must bend to leave through the opposite window;\n- the freely falling spacecraft observer's frame is (locally) equivalent to an inertial (non-accelerating) frame.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Apply gravitational time dilation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The distance from the centre of the black hole is $r = 300\\ \\text{km} + 100\\ \\text{km} = 400\\ \\text{km}$, with Schwarzschild radius $R_s = 300\\ \\text{km}$:\n\n$$t_{\\text{distant}} = \\frac{\\Delta t_0}{\\sqrt{1 - \\dfrac{R_s}{r}}} = \\frac{7.5}{\\sqrt{1 - \\dfrac{300}{400}}} = 15\\ \\mu\\text{s}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Calculate black hole mass from Schwarzschild radius",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using $R_s = \\dfrac{2GM}{c^2}$:\n\n$$M = \\frac{R_s c^2}{2G} = \\frac{300 \\times 10^3 \\times (3.00 \\times 10^8)^2}{2 \\times 6.67 \\times 10^{-11}} = 2.0 \\times 10^{32}\\ \\text{kg}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Straight line in the locally inertial spacecraft frame vs curved path for the distant observer due to acceleration/curved spacetime; (b)(i) $15\\ \\mu\\text{s}$; (b)(ii) $2.0 \\times 10^{32}\\ \\text{kg}$",
+    "msNotes": "",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "General Relativity",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9912
+  },
+  {
+    "id": "phys-hl-2024-November-P3-TZ0-Q10",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 10,
+    "pdfFile": "IB Physics HL Paper 3 November 2024.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Physics HL Paper 3 November 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 November P3 TZ0 (HL) · Q10",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 13,
+    "subtopic": "Opt B",
+    "archetype": "Fluids & Fluid Dynamics",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-November-P3-TZ0_Q10_p23_fig1.png"
+    ],
+    "statementLatex": "A swimming pool consists of a large tank above ground that is being filled with water. The water flows into the tank through a pipe of radius $0.13\\ \\text{m}$ at a flow speed of $66\\ \\text{mm s}^{-1}$, as shown in the diagram.\n\n- Density of water $= 1000\\ \\text{kg m}^{-3}$\n- Viscosity of water $= 1.1 \\times 10^{-3}\\ \\text{Pa s}$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Identify whether the flow of the water in the pipe is likely to be turbulent."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "There is a small hole in the side of the tank through which water escapes.\n\nThe small hole is $0.80\\ \\text{m}$ above the bottom of the tank and the radius of the small hole is $19\\ \\text{mm}$. The depth of water $d$ does not change once the flow rate **into** the tank is equal to the flow rate **out** of the tank.\n\nDetermine this constant value of $d$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "A block of wood floats on the surface of the water.\n\nOutline, with reference to pressure, the origin of the buoyancy force on the block."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate Reynolds number",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$R = \\frac{vr\\rho}{\\eta} = \\frac{6.6 \\times 10^{-2} \\times 0.13 \\times 1000}{1.1 \\times 10^{-3}} \\approx 7800$$\n\nSince $R > 1000$, the flow is likely to be turbulent.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find efflux speed from continuity",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Equating volume flow rates into the tank and out through the hole:\n\n$$v_{\\text{hole}} = \\frac{\\pi \\times 0.13^2 \\times 6.6 \\times 10^{-2}}{\\pi \\times 0.019^2} = 3.1\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Determine water depth using Bernoulli's equation",
+        "marks": [
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "**Method 1 (water head above the hole):**\n$$h = \\frac{v^2}{2g} = \\frac{3.1^2}{2 \\times 9.81} = 0.49\\ \\text{m}$$\n$$d = 0.49 + 0.80 = 1.3\\ \\text{m}$$\n\nALTERNATIVE (Bernoulli equation):\n$$\\rho g d + p_0 = \\frac{\\rho v^2}{2} + p_0 + \\rho g \\times 0.80 \\implies d = \\frac{3.1^2}{2g} + 0.80 = 1.3\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Pressure difference across top and bottom of block",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Fluid pressure increases with depth, creating a pressure difference between the top and base of the block.\n- Since force equals pressure $\\times$ area, this pressure difference produces a net upwards (buoyancy) force on the block.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Turbulent ($R \\approx 7800 > 1000$); (b) $1.3\\ \\text{m}$; (c) Pressure increases with depth, so greater upward force on base than downward force on top gives net upward force",
+    "msNotes": "In (a), using diameter instead of radius ($R = 15600$) is also accepted. In (b), allow ECF for MP2 and MP3.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Fluids & Fluid Dynamics",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9755
+  },
+  {
+    "id": "phys-hl-2024-November-P3-TZ0-Q11",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 11,
+    "pdfFile": "IB Physics HL Paper 3 November 2024.pdf",
+    "pdfPage": 25,
+    "msFile": "IB Physics HL Paper 3 November 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 November P3 TZ0 (HL) · Q11",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 4,
+    "topic": 16,
+    "subtopic": "C.4",
+    "archetype": "Resonance & Damping",
+    "difficulty": "Easy",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-November-P3-TZ0_Q11_p25_fig1.png"
+    ],
+    "statementLatex": "A person rides a recumbent bicycle that has a suspension unit mounted between the saddle and the bicycle frame, as shown in the diagram. The suspension unit supports the mass of the person and consists of a spring with a damping mechanism.\n\nThe natural frequency of vibration of the suspension unit is $2.6\\ \\text{Hz}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "The suspension unit is damaged so that the spring is undamped. The bicycle travels over bumpy ground with bumps separated by equal distances of $1.2\\ \\text{m}$.\n\nExplain why the ride is uncomfortable when the speed of the bicycle is $3.0\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The suspension unit is repaired so that the spring is damped.\n\nDescribe any changes that the person will notice when riding over the same bumpy ground."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compare driving frequency of bumps with natural frequency",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Calculate the driving frequency (or period) of hitting the bumps:\n\n$$f_{\\text{bump}} = \\frac{v}{d} = \\frac{3.0}{1.2} = 2.5\\ \\text{Hz}\\quad \\left(\\text{period } T_{\\text{bump}} = 0.40\\ \\text{s vs natural period } \\frac{1}{2.6} = 0.38\\ \\text{s}\\right)$$\n\n- Because the bumping frequency ($2.5\\ \\text{Hz}$) is very close to the natural frequency ($2.6\\ \\text{Hz}$), the system oscillates close to resonance and the amplitude of oscillation is very large.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Effects of damping on forced vibrations",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of:\n- smaller (reduced) amplitude of vibration;\n- lower resonant frequency;\n- resonance occurs at a lower bicycle speed;\n- oscillations die out faster.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Bump frequency $2.5\\ \\text{Hz}$ is close to natural frequency $2.6\\ \\text{Hz}$, causing resonance with large amplitude; (b) Reduced oscillation amplitude and oscillations die out faster (lower resonant frequency)",
+    "msNotes": "",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Forced Vibrations & Resonance",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "C.1"
+    ]
+  },
+  {
+    "id": "phys-hl-2024-November-P3-TZ0-Q15",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 15,
+    "pdfFile": "IB Physics HL Paper 3 November 2024.pdf",
+    "pdfPage": 33,
+    "msFile": "IB Physics HL Paper 3 November 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 November P3 TZ0 (HL) · Q15",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Medical Imaging (X-ray, Ultrasound, MRI)",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2024-November-P3-TZ0_Q15_p34_fig1.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Distinguish between mass attenuation coefficient and linear attenuation coefficient as used in X-ray imaging."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Monochromatic X-radiation of photon energy $E$ is used to image a bone fracture in a human leg. The mass attenuation coefficient for the bone is $\\mu_b$ and the mass attenuation coefficient for the muscle around the bone is $\\mu_m$. The graph in the diagram shows the variation of $\\dfrac{\\mu_b}{\\mu_m}$ (vertical axis) with $\\ln(E/\\text{MeV})$ (horizontal axis).\n\nJustify, in $\\text{eV}$, the photon energy that is most suitable for imaging the bone fracture."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compare definitions, units, and density dependence",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two distinguishing points:\n- Units: linear attenuation coefficient has units $\\text{m}^{-1}$, whereas mass attenuation coefficient has units $\\text{m}^2\\text{ kg}^{-1}$.\n- Definition: mass attenuation coefficient equals linear attenuation coefficient divided by density (absorption per unit mass vs absorption per unit length).\n- Phase/density dependence: mass attenuation coefficient is independent of the density/phase of a substance, whereas linear attenuation coefficient depends on the material's density.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Identify peak contrast ratio and convert to photon energy in eV",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "contentLatex": "- Maximum contrast between bone and muscle is obtained when $\\dfrac{\\mu_b}{\\mu_m}$ is greatest.\n- From the graph, the peak occurs at $\\ln(E/\\text{MeV}) = -4.7$ (accepted range $-5.0$ to $-4.4$).\n- Convert from $\\ln(E/\\text{MeV})$ to $E$:\n\n$$E = e^{-4.7}\\ \\text{MeV} = 9.1 \\times 10^{-3}\\ \\text{MeV} = 9100\\ \\text{eV}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Linear ($\\text{m}^{-1}$, per unit length, density-dependent) vs mass ($\\text{m}^2\\text{ kg}^{-1}$, linear divided by density, density-independent); (b) $9100\\ \\text{eV}$ (accepted range $6700\\text{--}12000\\ \\text{eV}$)",
+    "msNotes": "In (a), other valid units of distance or mass (e.g. $\\text{cm}^{-1}$, $\\text{cm}^2\\text{ g}^{-1}$) are accepted. In (b), accept values of $\\ln(E/\\text{MeV})$ between $-5$ and $-4.4$ (giving $6700\\text{--}12000\\ \\text{eV}$) with ECF for MP3 and MP4; do not allow ECF if the y-coordinate is read instead.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Medical Imaging (X-ray, Ultrasound, MRI)",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9927
+  },
+  {
+    "id": "phys-hl-2024-November-P3-TZ0-Q16",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 16,
+    "pdfFile": "IB Physics HL Paper 3 November 2024.pdf",
+    "pdfPage": 35,
+    "msFile": "IB Physics HL Paper 3 November 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 November P3 TZ0 (HL) · Q16",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 4,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Medical Imaging (X-ray, Ultrasound, MRI)",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "In a nuclear magnetic resonance (NMR) scanner, a patient is placed in a magnetic field formed by combining gradient and uniform fields.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Outline why magnetic fields are used."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Outline how the gradient magnetic field allows the location of a signal from the patient to be determined."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Purpose of magnetic fields in NMR",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "To align the spin of protons (or to make the protons precess / allow detection of the Larmor frequency).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Spatial encoding via Larmor frequency",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Any three of:\n- the Larmor (precession) frequency is directly proportional to the magnetic field strength;\n- the resultant field (sum of the uniform and gradient fields) varies with position;\n- when a radio-frequency pulse is emitted, protons at different positions precess/resonate at different frequencies;\n- protons de-excite and emit a radio signal;\n- the frequency (or intensity/phase) of the emitted radio signal identifies the position inside the patient.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) To align proton spins and make them precess at the Larmor frequency; (b) Resultant field depends on position, so Larmor/emitted RF frequency uniquely encodes spatial position",
+    "msNotes": "In (b), 'vibrate' or 'rotate' is accepted in place of 'precess'.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Medical Imaging (X-ray, Ultrasound, MRI)",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9907
+  },
+  {
+    "id": "phys-hl-2024-November-P3-TZ0-Q20",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 20,
+    "pdfFile": "IB Physics HL Paper 3 November 2024.pdf",
+    "pdfPage": 39,
+    "msFile": "IB Physics HL Paper 3 November 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 November P3 TZ0 (HL) · Q20",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Stellar Characteristics, HR Diagram & Evolution",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The Jeans mass $M_J$ of an interstellar gas cloud is equal to $\\dfrac{CRT}{m}$ where:\n- $R$ is the radius of the gas cloud\n- $T$ is the temperature of the gas cloud\n- $m$ is the mass of the particles in the cloud\n- $C$ is a constant that has the value $6.2 \\times 10^{-13}\\ \\text{kg}^2\\text{ m}^{-1}\\text{ K}^{-1}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline the significance of $M_J$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "A spherical gas cloud of radius $7 \\times 10^{15}\\ \\text{m}$ contains particles of mass $3.3 \\times 10^{-27}\\ \\text{kg}$ at a density of $5.0 \\times 10^{-19}\\ \\text{kg m}^{-3}$. The mean temperature of the cloud is $10\\ \\text{K}$.\n\nDetermine the stability of this cloud."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Define Jeans mass criterion",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "It is the minimum mass required for an interstellar gas cloud to collapse gravitationally (when cloud mass $> M_J$) to form a protostar/star.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate Jeans mass and cloud mass, then compare",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "contentLatex": "Calculate the Jeans mass:\n\n$$M_J = \\frac{CRT}{m} = \\frac{6.2 \\times 10^{-13} \\times 7 \\times 10^{15} \\times 10}{3.3 \\times 10^{-27}} = 1.3 \\times 10^{31}\\ \\text{kg}$$\n\nCalculate the mass of the spherical cloud:\n\n$$M_{\\text{cloud}} = \\frac{4}{3}\\pi \\rho R^3 = \\frac{4}{3}\\pi \\times 5.0 \\times 10^{-19} \\times (7 \\times 10^{15})^3 = 7.2 \\times 10^{29}\\ \\text{kg}$$\n\nSince $M_{\\text{cloud}} < M_J$, the cloud is stable and will not collapse to form a star.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Minimum mass for a gas cloud to collapse gravitationally to form a protostar; (b) $M_J = 1.3 \\times 10^{31}\\ \\text{kg} > M_{\\text{cloud}} = 7.2 \\times 10^{29}\\ \\text{kg}$, so the cloud is stable",
+    "msNotes": "In (b), MP4 is awarded for a conclusion consistent with the candidate's calculated masses.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Stellar Characteristics, HR Diagram & Evolution",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.8459
+  },
+  {
+    "id": "phys-hl-2024-November-P3-TZ0-Q21",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 21,
+    "pdfFile": "IB Physics HL Paper 3 November 2024.pdf",
+    "pdfPage": 40,
+    "msFile": "IB Physics HL Paper 3 November 2024 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2024 November P3 TZ0 (HL) · Q21",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 4,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Cosmology & Hubble's Law",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Explain why the cosmological principle suggests that there can be no boundary to the universe."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The Planck Space Observatory revealed temperature fluctuations in the Cosmic Microwave Background (CMB) radiation. Outline **one** consequence of these fluctuations."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Isotropy and homogeneity exclude a boundary",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The cosmological principle states that the universe is homogeneous and isotropic (on large scales).\n- At a boundary, a view looking outward would differ from a view looking inward (violating isotropy), and density would change at the boundary (violating homogeneity).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Structure formation from early temperature/density fluctuations",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The fluctuations enabled the formation of stars and galaxies (large-scale structure).\n- These small temperature variations occurred very early in the universe and corresponded to small variations in matter density (uneven distribution of matter) that grew via gravity.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) A boundary would violate isotropy (view outward vs inward) and homogeneity (density change); (b) Small early temperature/density variations allowed gravitational formation of stars and galaxies",
+    "msNotes": "",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Cosmology & Hubble's Law",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9848
+  }
+]

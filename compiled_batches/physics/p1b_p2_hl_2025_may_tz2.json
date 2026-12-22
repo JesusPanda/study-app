@@ -1,0 +1,611 @@
+[
+  {
+    "id": "phys-hl-2025-May-P2-TZ2-Q2",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2025.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ2 (HL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 15,
+    "subtopic": "B.1",
+    "secondarySubtopics": [
+      "B.3",
+      "B.4"
+    ],
+    "archetype": "Conduction & Black-Body Radiation",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ2_Q2_p5_fig1.png",
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ2_Q2_p7_fig1.png"
+    ],
+    "statementLatex": "Thermal energy can be transferred through solids by conduction.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Describe the mechanism of heat transfer by conduction."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The diagram shows a wall separating the inside of a room from the outside. The temperature of the room is kept constant by a heater.\n\nThe following data are available:\n\n- Thickness of wall $= 0.25\\ \\text{m}$\n- Area of wall $= 18\\ \\text{m}^2$\n- Thermal conductivity of wall $= 1.3\\ \\text{W m}^{-1}\\ \\text{K}^{-1}$\n- Constant room temperature $= 22\\ {}^{\\circ}\\text{C}$\n- Constant outside temperature $= 13\\ {}^{\\circ}\\text{C}$\n\nEstimate the rate at which thermal energy leaves the room through the wall giving the answer with an appropriate unit."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "At night the outside temperature falls below $13\\ {}^{\\circ}\\text{C}$. The heater is turned off at time $t = 0$.\n\nThe graph shows the variation with time $t$ of the temperature $T$ of the room.\n\nOutline why the magnitude of the gradient of the graph decreases."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "The pressure and volume of the air in the room remain constant but the number of molecules has increased. Determine the percentage increase in the number of molecules of air in the room between $t = 0$ and $t = 120\\ \\text{min}$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Discuss how the second law of thermodynamics applies to the situation of the room cooling down."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Microscopic mechanism of thermal conduction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**In solids:**\n\n- Particles/atoms vibrate with greater amplitude at the hotter end, transferring kinetic energy\n- via collisions / interactions between adjacent particles/atoms.\n\n*(Alternative in metallic conductors: free electrons move through the lattice and collide with atoms/ions, transferring kinetic energy.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate rate of conductive heat transfer",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using the conduction equation $\\dfrac{\\Delta Q}{\\Delta t} = k A \\dfrac{\\Delta T}{\\Delta x}$:\n\n$$\\frac{\\Delta Q}{\\Delta t} = 1.3 \\times 18 \\times \\frac{22 - 13}{0.25} = 8.4 \\times 10^{2}\\ \\text{W}$$\n\n*(Equivalent units: $\\text{J s}^{-1}$ or $\\text{kg m}^2\\ \\text{s}^{-3}$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Relate cooling rate to temperature difference",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The magnitude of the gradient is proportional to the rate of thermal energy transfer out of the room, which decreases because the temperature difference between the inside and the outside is decreasing.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Use the ideal gas law at constant pressure and volume",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "From the graph, $T_0 = 22\\ {}^{\\circ}\\text{C} = 295\\ \\text{K}$ at $t = 0$, and $T = 6\\ {}^{\\circ}\\text{C} = 279\\ \\text{K}$ at $t = 120\\ \\text{min}$.\n\nUsing $PV = N k_{\\text{B}} T$ at constant $P$ and $V$, $N_0 = \\dfrac{PV}{k_{\\text{B}} T_0}$ and $N = \\dfrac{PV}{k_{\\text{B}} T}$, so:\n\n$$\\frac{\\Delta N}{N_0} = \\frac{\\frac{PV}{k_{\\text{B}} \\times 279} - \\frac{PV}{k_{\\text{B}} \\times 295}}{\\frac{PV}{k_{\\text{B}} \\times 295}} = \\frac{295 - 279}{279} = \\frac{16}{279} = 0.057 \\text{ (or } 5.7\\%\\text{)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Apply the second law of thermodynamics to cooling",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following points:\n\n- The heat transfer is irreversible / spontaneous / from hot to cold (or: heat is removed from the room, so its entropy decreases).\n- The same heat is deposited outside at a lower temperature, so the outside entropy increase is larger.\n- The entropy change of the Universe / isolated system always increases.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Energy transferred by atomic vibrations/collisions (or free-electron collisions in metals); (b) $8.4 \\times 10^2\\ \\text{W}$; (c)(i) Temperature difference decreases so rate of heat loss decreases; (c)(ii) $5.7\\%$; (d) Heat flows spontaneously from hot to cold; outside entropy increase at lower $T$ exceeds room entropy decrease, so total entropy increases",
+    "msNotes": "In (b), the sign of the rate of heat transfer is ignored in MP1, and W, J s^-1, or kg m^2 s^-3 are accepted for the unit mark. In (c)(ii), only MP1 (1 mark max) is awarded if work is shown in Celsius. In (d), an argument that the entropy of the room may have increased due to the increase in mass is allowed for MP1.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2025-May-P2-TZ2-Q4",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 4,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2025.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ2 (HL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 16,
+    "subtopic": "C.3",
+    "secondarySubtopics": [],
+    "archetype": "Diffraction & Two-Source Interference",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ2_Q4_p11_fig1.png",
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ2_Q4_p12_fig1.png"
+    ],
+    "statementLatex": "Two sources of light produce an interference pattern on a screen.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Explain why the two sources need to be coherent for the interference pattern to be observed."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Light of wavelength $720\\ \\text{nm}$ is incident on two narrow slits that are separated by $0.12\\ \\text{mm}$. An interference pattern is observed on a screen. $\\text{P}_1$ and $\\text{P}_2$ are the points of destructive interference closest to the central maximum $\\text{M}$, as shown in the diagram.\n\nCalculate, in radians, the angular separation $\\varphi$ of $\\text{P}_1$ and $\\text{P}_2$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Suggest how energy conservation is consistent with the fact that the energy at $\\text{P}_1$ and $\\text{P}_2$ is zero."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "A beam of light containing all wavelengths in the range $[550\\ \\text{nm},\\ 650\\ \\text{nm}]$ is incident normally on a diffraction grating. The grating has $580\\ \\text{lines per mm}$. A diffraction pattern is observed on a screen as shown in the diagram.\n\nOutline why the interference at $\\text{M}$ is constructive."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "Determine the largest order of the diffraction pattern in which all the wavelengths in the incident beam are present."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Coherence and stable interference patterns",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following points:\n\n- Light comes from a single source.\n- Waves need to have a constant phase difference (or be in phase).\n- This produces a fixed/stable/clear interference pattern over time (only coherent light produces a stable pattern).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Calculate angular separation between the two central minima",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The fringe spacing is $s = \\dfrac{\\lambda D}{d}$, which is also the distance between the two first minima $\\text{P}_1$ and $\\text{P}_2$ on either side of $\\text{M}$ (each is $\\frac{s}{2}$ from $\\text{M}$). Using the small-angle approximation:\n\n$$\\varphi = \\frac{s}{D} = \\frac{\\lambda}{d} = \\frac{720 \\times 10^{-9}}{0.12 \\times 10^{-3}} = 6.0 \\times 10^{-3}\\ \\text{rad}$$\n\n*(Alternative: $d\\sin(\\varphi/2) = \\lambda/2 \\implies \\varphi = 2\\sin^{-1}\\!\\left(\\dfrac{720 \\times 10^{-9}}{2 \\times 0.12 \\times 10^{-3}}\\right) = 6.0 \\times 10^{-3}\\ \\text{rad}$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Redistribution of energy in interference",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The energy missing at the destructive interference minima $\\text{P}_1$ and $\\text{P}_2$ is redistributed and found at the constructive interference maxima.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Zero path difference at the central maximum",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At $\\text{M}$, the path difference between waves from different slits is zero (the distances from each slit are the same), so the waves arrive in phase.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Find highest diffraction order containing the longest wavelength",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The slit separation is $d = \\dfrac{10^{-3}}{580}\\ \\text{m}$. Considering the largest wavelength $\\lambda_{\\max} = 650\\ \\text{nm}$ at $\\theta = 90^{\\circ}$:\n\n$$d\\sin\\theta = n\\lambda \\implies n = \\frac{10^{-3}}{580} \\times \\frac{\\sin 90^{\\circ}}{650 \\times 10^{-9}} = 2.65$$\n\nTherefore, the largest order in which all wavelengths are present is the second order, $n = 2$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Constant phase difference needed for a stable pattern; (b)(i) $6.0 \\times 10^{-3}\\ \\text{rad}$; (b)(ii) Missing energy is transferred to the maxima; (c) Path difference is zero (waves arrive in phase); (d) $n = 2$",
+    "msNotes": "In (b)(i), answers in degrees (0.34 degrees) are not penalized; an answer of 0.012 or 0.003 rad scores 1 mark; 6.0 x 10^-3 rad without working scores full marks. In (d), 2 marks are awarded if the smallest wavelength is used giving an answer of n = 3.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2025-May-P2-TZ2-Q5",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2025.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ2 (HL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 8,
+    "topic": 18,
+    "subtopic": "E.2",
+    "secondarySubtopics": [],
+    "archetype": "Wave-Particle Duality & Compton Scattering",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ2_Q5_p13_fig1.png"
+    ],
+    "statementLatex": "Both the photoelectric effect and Compton scattering provide evidence for the particle model of light.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline why Compton scattering offers better evidence for the particle nature of light than the photoelectric effect."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "A photon of wavelength $6.40 \\times 10^{-12}\\ \\text{m}$ and energy $0.194\\ \\text{MeV}$ is incident on an electron at rest. The photon scatters at an angle $\\theta$ with wavelength $7.47 \\times 10^{-12}\\ \\text{m}$. The electron recoils, as shown in the diagram.\n\nOutline why the wavelength of the scattered photon is longer than that of the incident photon."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Show that the energy of the scattered photon is about $0.17\\ \\text{MeV}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the kinetic energy of the recoiling electron."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "For an electron, $\\dfrac{h}{m_e c} = 2.43 \\times 10^{-12}\\ \\text{m}$. Determine $\\theta$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compare photon momentum and energy evidence",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Compton scattering provides evidence for both the energy and the **momentum** of a photon (treating the interaction as a particle-like collision between a photon and an electron).\n- The photoelectric effect only provides evidence for the **energy** (quantization) of photons.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Explain wavelength increase using photon energy",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- During the collision, the photon loses energy / transfers energy to the recoiling electron.\n- Since $E = \\dfrac{hc}{\\lambda}$, a lower photon energy implies a longer wavelength.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Calculate scattered photon energy in MeV",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$E = \\frac{hc}{\\lambda} = \\frac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^{8}}{7.47 \\times 10^{-12}} = 2.66 \\times 10^{-14}\\ \\text{J}$$\n\n$$E = \\frac{2.66 \\times 10^{-14}}{1.60 \\times 10^{-13}\\ \\text{J MeV}^{-1}} = 0.166\\ \\text{MeV} \\approx 0.17\\ \\text{MeV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Find electron kinetic energy by energy conservation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$E_{\\text{k}} = 0.194 - 0.166 = 0.028\\ \\text{MeV}$$\n\n*(Accept $0.024\\ \\text{MeV}$ using the rounded $0.17\\ \\text{MeV}$, or $4.5 \\times 10^{-15}\\ \\text{J}$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Use the Compton scattering wavelength shift formula",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$\\lambda' - \\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta)$$\n\n$$7.47 \\times 10^{-12} - 6.40 \\times 10^{-12} = 2.43 \\times 10^{-12}(1 - \\cos\\theta)$$\n\n$$1 - \\cos\\theta = \\frac{1.07}{2.43} = 0.4403 \\implies \\cos\\theta = 0.5597 \\implies \\theta = 56.0^{\\circ}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Compton scattering shows photon momentum as well as energy; (b) Photon transfers energy to electron and $E = hc/\\lambda$; (c)(i) $0.166\\ \\text{MeV}$; (c)(ii) $0.028\\ \\text{MeV}$ (or $0.024\\ \\text{MeV}$); (c)(iii) $56.0^{\\circ}$ (or $0.98\\ \\text{rad}$)",
+    "msNotes": "In (c)(ii), 0.024 MeV from the show-that value 0.17 MeV, ECF from (c)(i), and 4.5 x 10^-15 J are accepted. In (c)(iii), 0.98 rad is accepted, and 56 degrees or 0.98 rad without working scores full marks.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2025-May-P2-TZ2-Q6",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2025.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ2 (HL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 14,
+    "subtopic": "A.5",
+    "secondarySubtopics": [],
+    "archetype": "Spacetime Diagrams",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ2_Q6_p15_fig1.png"
+    ],
+    "statementLatex": "Spacecraft S leaves Earth with speed $0.60c$ on the way to a planet P. As measured by Earth, P is at a distance of $30\\ \\text{ly}$ from Earth. The diagram shows the spacetime axes of Earth $(x, ct)$ and of S $(x', ct')$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "S arrives at P after $50\\ \\text{years}$ according to Earth. Calculate the time at which S arrives at P according to S clocks."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "When S arrives at P, S sends a radio signal back to Earth.\n\nDraw, on the spacetime diagram, the world line of the signal from when it is emitted until it is received on Earth."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "Determine, using the spacetime diagram or otherwise, the time of travel of the signal according to S."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate proper time using the Lorentz factor",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The Lorentz factor is:\n\n$$\\gamma = \\frac{1}{\\sqrt{1 - 0.60^2}} = \\frac{5}{4} = 1.25$$\n\nSince the arrival time on S's clock is the proper time $t'$:\n\n$$t = \\gamma t' \\implies t' = \\frac{4}{5} \\times 50 = 40\\ \\text{yr}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Draw the 45-degree light world line back to Earth",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw a straight line at $45^{\\circ}$ (slope $-1$) starting from the arrival event $(x, ct) = (30\\ \\text{ly},\\ 50\\ \\text{ly})$ and ending on Earth's time axis ($x = 0$) at event $\\text{A} = (0,\\ 80\\ \\text{ly})$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Find the signal travel time in frame S",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "**Alternative (Lorentz transformation):**\n\nFrom the spacetime diagram, the travel time for the signal in Earth's frame is $30\\ \\text{yr}$, so event $\\text{A}$ has time coordinate $t_{\\text{A}} = 50 + 30 = 80\\ \\text{yr}$ at $x_{\\text{A}} = 0$.\n\nUsing the Lorentz transformation for event $\\text{A}$:\n\n$$ct'_{\\text{A}} = \\gamma\\left(ct_{\\text{A}} - \\frac{v}{c} x_{\\text{A}}\\right) = \\frac{5}{4} \\times 80 = 100\\ \\text{ly}$$\n\nSince S arrived at P at $t'_{\\text{E}} = 40\\ \\text{yr}$, the travel time according to S is:\n\n$$\\Delta t' = 100 - 40 = 60\\ \\text{yr}$$\n\n*(Graphical alternative: Draw a line from $\\text{A}$ parallel to the $x'$-axis intersecting the $ct'$-axis at $ct = 125\\ \\text{ly}$, which corresponds to $t' = 100\\ \\text{yr}$ on the $ct'$-scale, giving $100 - 40 = 60\\ \\text{yr}$. Alternatively, in S's frame, Earth moves away at $0.60c$ to $d' = 30/\\gamma = 24\\ \\text{ly}$, so $cT = 0.60cT + 24 \\implies T = 24/(0.40c) = 60\\ \\text{yr}$.)*",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $40\\ \\text{yr}$; (b)(i) $45^{\\circ}$ line from $(30, 50)$ to $(0, 80)$; (b)(ii) $60\\ \\text{yr}$",
+    "msNotes": "In (a), MP1 is awarded if gamma = 1.25 is seen isolated or within an equation, and 40 yr without working scores full marks. In (b)(ii), accept 55 to 65 years for the graphical method (Alternative 1); in Alternative 4, using positive delta-x and negative velocity scores 2 marks.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2025-May-P2-TZ2-Q8",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 8,
+    "pdfFile": "IB Physics HL Paper 2 TZ2 May 2025.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Physics HL Paper 2 TZ2 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ2 (HL) · Q8",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 20,
+    "topic": 17,
+    "subtopic": "D.1",
+    "secondarySubtopics": [
+      "A.2",
+      "A.3",
+      "B.1"
+    ],
+    "archetype": "Gravitational Potential, Escape Speed & Orbital Energy",
+    "difficulty": "Hard",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ2_Q8_p21_fig1.png",
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ2_Q8_p23_fig1.png"
+    ],
+    "statementLatex": "A spacecraft moves through interstellar dust and a satellite orbits Earth through the upper atmosphere.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "A cylindrical spacecraft of cross-sectional area $S$ moves with velocity $v$. The spacecraft enters a region of dust of density $\\rho$. All the dust that comes into contact with the forward cross-sectional area of the spacecraft sticks to the spacecraft increasing its mass, as shown in the diagram.\n\nShow that in time $\\Delta t$ the mass of the spacecraft will increase by an amount $\\rho S v \\Delta t$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Deduce that the spacecraft will experience a drag force $\\rho S v^2$ opposite to its velocity."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "A satellite of mass $m$ is in a circular orbit of radius $r$ around Earth. Earth has mass $M$.\n\nShow that the total energy of the satellite is given by $E_{\\text{T}} = -\\dfrac{GMm}{2r}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 4,
+        "promptLatex": "The satellite experiences a drag force due to the atmosphere of Earth.\n\nWith reference to the results in (a) and (b)(i), state and explain the likely fate of this satellite."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The graph shows the variation with time of the height (in $\\text{km}$) of the International Space Station (ISS) during a $30\\text{-day}$ period.\n\nThe following data are available:\n\n- Mass of Earth $= 5.98 \\times 10^{24}\\ \\text{kg}$\n- Mass of the ISS $= 4.20 \\times 10^{5}\\ \\text{kg}$\n- Radius of the Earth $= 6.38 \\times 10^{6}\\ \\text{m}$\n\nFor the $30\\text{-day}$ period indicated in the graph the loss of total energy of the ISS is $4.5 \\times 10^{9}\\ \\text{J}$.\n\nCalculate the average rate at which the energy of the ISS is being dissipated."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Show, using the average height during the $30\\text{-day}$ period, that the speed of the ISS is about $8 \\times 10^{3}\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Estimate the increase in the temperature of the ISS assuming all the lost energy went into thermal energy of the ISS. Take the specific heat capacity of the ISS to be $500\\ \\text{J kg}^{-1}\\ \\text{K}^{-1}$."
+      },
+      {
+        "label": "(c)(iv)",
+        "marks": 3,
+        "promptLatex": "Estimate, using the answers to (c)(i) and (c)(ii), the average drag force that acted on the ISS."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "At the end of the $30\\text{-day}$ period, rockets are fired to bring the ISS back to its initial height. The energy density of liquid hydrogen rocket fuel is $8.5 \\times 10^{3}\\ \\text{MJ m}^{-3}$.\n\nEstimate the volume of fuel needed."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate mass of dust swept out in time interval",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "In time $\\Delta t$, the spacecraft sweeps out a cylinder of length $v \\Delta t$ and volume $V = S v \\Delta t$, so the mass of dust collected is $\\Delta m = \\rho V = \\rho S v \\Delta t$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Apply impulse-momentum theorem to the dust",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The dust accelerates from rest to velocity $v$ (or the spacecraft loses momentum at the same rate), so the rate of change of momentum of the dust is:\n\n$$\\Delta p = \\Delta m \\cdot v = (\\rho S v \\Delta t) v$$\n\n$$F = \\frac{\\Delta p}{\\Delta t} = \\frac{\\rho S v^2 \\Delta t}{\\Delta t} = \\rho S v^2$$\n\nBy Newton's third law, the spacecraft experiences an equal drag force $\\rho S v^2$ opposite to its velocity.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Sum orbital kinetic and gravitational potential energies",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "For a circular orbit, $\\dfrac{mv^2}{r} = \\dfrac{GMm}{r^2}$, giving $v = \\sqrt{\\dfrac{GM}{r}}$ and $E_{\\text{k}} = \\frac{1}{2}mv^2 = \\dfrac{GMm}{2r}$.\n\nAdding gravitational potential energy $E_{\\text{p}} = -\\dfrac{GMm}{r}$:\n\n$$E_{\\text{T}} = E_{\\text{k}} + E_{\\text{p}} = \\frac{GMm}{2r} - \\frac{GMm}{r} = -\\frac{GMm}{2r}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Trace orbital decay and atmospheric burn-up",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "contentLatex": "- Atmospheric drag reduces the total energy $E_{\\text{T}}$ (making it more negative), so the orbital radius $r$ decreases and the satellite gets closer to Earth's surface.\n- From $v = \\sqrt{\\dfrac{GM}{r}}$, as $r$ decreases the satellite moves faster.\n- From $F_{\\text{drag}} = \\rho S v^2$, the opposing drag force increases rapidly because both speed $v$ and atmospheric density $\\rho$ increase.\n- Eventually the satellite heats up and burns up in the atmosphere / crashes to Earth.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Calculate average power dissipated",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$P = \\frac{\\Delta E}{\\Delta t} = \\frac{-4.5 \\times 10^{9}}{30 \\times 24 \\times 3600} = -1.7 \\times 10^{3}\\ \\text{W}$$\n\n*(Magnitude: $1.7 \\times 10^{3}\\ \\text{W}$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Find orbital speed at average height",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the graph, the height decreases linearly from $418.7\\ \\text{km}$ to $416.2\\ \\text{km}$, giving an average height of $417.5\\ \\text{km}$.\n\n$$v = \\sqrt{\\frac{GM}{R_{\\text{E}} + h}} = \\sqrt{\\frac{6.67 \\times 10^{-11} \\times 5.98 \\times 10^{24}}{(6.38 + 0.4175) \\times 10^{6}}} = 7.7 \\times 10^{3}\\ \\text{m s}^{-1} \\approx 8 \\times 10^{3}\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Estimate temperature rise using specific heat capacity",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$\\Delta T = \\frac{Q}{mc} = \\frac{4.5 \\times 10^{9}}{4.20 \\times 10^{5} \\times 500} = 21\\ \\text{K} \\text{ (or } 21\\ {}^{\\circ}\\text{C}\\text{)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iv)",
+        "title": "Calculate average drag force from power and speed",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Using $P = Fv$:\n\n$$1.7 \\times 10^{3}\\ \\text{W} = F \\times 7.7 \\times 10^{3}\\ \\text{m s}^{-1} \\implies F = 0.22\\ \\text{N}$$\n\n*(Depending on rounding from (c)(i) and (c)(ii), answers between $0.21\\ \\text{N}$ and $0.23\\ \\text{N}$ are obtained.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Estimate rocket fuel volume from energy density",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The energy needed to restore the ISS to its initial height is $4.5 \\times 10^{9}\\ \\text{J}$, and the energy density of the fuel is $8.5 \\times 10^{3}\\ \\text{MJ m}^{-3} = 8.5 \\times 10^{9}\\ \\text{J m}^{-3}$:\n\n$$V = \\frac{E}{E_{\\text{density}}} = \\frac{4.5 \\times 10^{9}}{8.5 \\times 10^{9}} = 0.53\\ \\text{m}^3$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $\\Delta m = \\rho S v \\Delta t$; (a)(ii) $F = \\Delta p/\\Delta t = \\rho S v^2$; (b)(i) $E_{\\text{T}} = -GMm/(2r)$; (b)(ii) Radius decreases, speed and drag increase, satellite burns up/crashes; (c)(i) $1.7 \\times 10^3\\ \\text{W}$; (c)(ii) $7.7 \\times 10^3\\ \\text{m s}^{-1}$; (c)(iii) $21\\ \\text{K}$; (c)(iv) $0.22\\ \\text{N}$; (d) $0.53\\ \\text{m}^3$",
+    "msNotes": "In (a)(ii), solving via F = ma by replacing a with delta-v/delta-t without treating v as constant over delta-t scores 1 mark. In (c)(i), sign is ignored. In (c)(ii), 417.5 +/- 0.3 km is accepted for MP1. In (c)(iii), 21 without working scores full marks. In (c)(iv), ECF from (c)(i) is allowed, sign is ignored, and MP3 varies between 0.21 and 0.23 N depending on values from (c)(i) and (c)(ii). In (d), 0.53 m^3 without working scores full marks.",
+    "syllabus2025Fit": "native"
+  }
+]

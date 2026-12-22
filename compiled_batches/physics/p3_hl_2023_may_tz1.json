@@ -1,0 +1,666 @@
+[
+  {
+    "id": "phys-hl-2023-May-P3-TZ1-Q6",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2023.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P3 TZ1 (HL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 13,
+    "subtopic": "Opt A",
+    "archetype": "Relativistic Mechanics",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A proton is accelerated from rest through a potential difference of $3.40\\ \\text{GV}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Calculate, in $\\text{GeV}\\ c^{-1}$, the momentum of the proton."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Calculate, in terms of $c$, the speed of the proton."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Total energy of the proton",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The proton rest energy is $m_{0}c^{2} = 0.938\\ \\text{GeV}$ and its kinetic energy is $3.40\\ \\text{GeV}$, so:\n\n$$E_{T} = 0.938 + 3.40 = 4.34\\ \\text{GeV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Momentum from energy–momentum relation",
+        "marks": [
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Using $p^{2}c^{2} = E^{2} - m_{0}^{2}c^{4}$:\n\n$$pc = \\sqrt{4.34^{2} - 0.938^{2}} = 4.24\\ \\text{GeV}$$\n\n$$p = 4.24\\ \\text{GeV}\\ c^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Lorentz factor",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\gamma = \\frac{E_{T}}{m_{0}c^{2}} = \\frac{4.34}{0.938} = 4.63$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Speed of the proton",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "From $\\gamma = \\dfrac{1}{\\sqrt{1 - v^{2}/c^{2}}}$:\n\n$$v = c\\sqrt{1 - \\frac{1}{\\gamma^{2}}} = 0.976c$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $4.24\\ \\text{GeV}\\ c^{-1}$; (b) $0.976c$",
+    "msNotes": "(a): If rest mass is omitted in MP1, the answer $3.27\\ \\text{GeV}\\ c^{-1}$ scores [2]. (b): ECF is allowed from (a).",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Relativistic Mechanics",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9818
+  },
+  {
+    "id": "phys-hl-2023-May-P3-TZ1-Q7",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2023.pdf",
+    "pdfPage": 16,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P3 TZ1 (HL) · Q7",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 13,
+    "subtopic": "Opt A",
+    "archetype": "General Relativity",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P3-TZ1_Q7_p16_fig1.png"
+    ],
+    "statementLatex": "A gamma-ray photon of frequency $f_{0}$ is emitted from the top $\\text{T}$ of a tower towards the base $\\text{B}$ of the tower, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Explain, by reference to the equivalence principle, why the frequency of the photon measured at $\\text{B}$ will be larger than $f_{0}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Two identical clocks at $\\text{T}$ and $\\text{B}$ use the period of a light wave to measure time intervals. Explain whether observers at $\\text{T}$ observe the clock at $\\text{B}$ to be running slower or faster."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Equivalence principle and Doppler shift",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- According to the equivalence principle, the tower is equivalent to a frame accelerating away from Earth (upwards) with acceleration $a = g$.\n- An observer at $\\text{B}$ therefore accelerates towards the approaching light source.\n- By the Doppler effect, the observer at $\\text{B}$ must measure a higher frequency than $f_{0}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Gravitational time dilation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The clock at $\\text{B}$ runs **slower** than the clock at $\\text{T}$.\n- The period of the wave at $\\text{B}$ is shorter since its frequency is higher (or: clock $\\text{B}$ is in a stronger gravitational field than $\\text{T}$, or the wave is redshifted when travelling upwards from $\\text{B}$ to $\\text{T}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) equivalent to frame accelerating at $g$, so observer at B approaches source and measures a higher Doppler-shifted frequency; (b) clock at B runs slower",
+    "msNotes": "(a): A correct explanation without reference to the equivalence principle scores [1 max].",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "General Relativity",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9907
+  },
+  {
+    "id": "phys-hl-2023-May-P3-TZ1-Q10",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 10,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2023.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P3 TZ1 (HL) · Q10",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 13,
+    "subtopic": "Opt B",
+    "archetype": "Forced Vibrations & Resonance",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P3-TZ1_Q10_p21_fig1.png",
+      "assets/pages/physics/phys-hl-2023-May-P3-TZ1_Q10_p22_fig1.png"
+    ],
+    "statementLatex": "A sphere floats in water. The sphere is pushed downwards by a small amount and is then released, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Draw and label on diagram B in the diagram the forces acting on the sphere just after it has been released."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "After it is released, the sphere performs damped oscillations. The graph shows the variation with time $t$ of the amplitude of oscillations $A$.\n\nCalculate the $Q$ factor for this system."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The water is replaced by another liquid of higher viscosity. State and explain the effect of this on the $Q$ factor of the system."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Forces on the displaced sphere",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw an upward arrow labelled **force of buoyancy** (upthrust) and a downward arrow labelled **weight**, with the buoyancy force arrow clearly **longer** than the weight arrow.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Calculate Q from consecutive amplitudes",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- From the graph, consecutive peak amplitudes (one period apart, e.g. at $t = 0\\ \\text{s}$ and $t = 1\\ \\text{s}$) are $A_{1} = 2.0\\ \\text{cm}$ and $A_{2} = 1.5\\ \\text{cm}$.\n- Since energy is proportional to $A^{2}$:\n\n$$Q = 2\\pi \\frac{E}{\\Delta E} = 2\\pi \\frac{2.0^{2}}{2.0^{2} - 1.5^{2}} = 14$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Effect of higher viscosity on Q",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- $Q$ will **decrease**.\n- Higher viscosity provides more damping (greater energy dissipated per cycle).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) upward buoyancy force larger than downward weight; (b)(i) $14$; (b)(ii) $Q$ decreases due to greater damping / energy dissipated per cycle",
+    "msNotes": "(a): Award [1] only for both correct labelling and correct relative size; the forces may be drawn starting at any appropriate point on the sphere.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Forced Vibrations & Resonance",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "C.4",
+      "A.2"
+    ]
+  },
+  {
+    "id": "phys-hl-2023-May-P3-TZ1-Q11",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 11,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2023.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P3 TZ1 (HL) · Q11",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 13,
+    "subtopic": "Opt B",
+    "archetype": "Fluids & Fluid Dynamics",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P3-TZ1_Q11_p23_fig1.png"
+    ],
+    "statementLatex": "A siphon consists of a pipe $\\text{AB}$ of constant diameter that is used to empty a large tank of oil. The depth of the oil in the tank is $5.0\\ \\text{m}$ and the outlet $\\text{B}$ of the pipe is $8.0\\ \\text{m}$ below the free surface of the oil in the tank, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show, using Bernoulli's equation, that the speed of the oil as it leaves opening $\\text{B}$ is $12.5\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Suggest why the speed of the oil everywhere in the siphon is the same as that at $\\text{B}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Calculate the maximum height $h$ for which the siphon will work. The density of oil is $915\\ \\text{kg m}^{-3}$ and the atmospheric pressure is $1.01 \\times 10^{5}\\ \\text{Pa}$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Bernoulli's equation along a streamline",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Considering a streamline joining the free surface of the oil in the large tank ($v \\approx 0$, $z = 0$) to outlet $\\text{B}$ ($z = -H = -8.0\\ \\text{m}$):\n\n$$0 + 0 + P_{\\text{atm}} = -\\rho g H + P_{\\text{atm}} + \\frac{1}{2}\\rho v^{2}$$\n\n$$v = \\sqrt{2gH} = \\sqrt{2 \\times 9.81 \\times 8.0} = 12.53\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Equation of continuity",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "By the equation of continuity ($Av = \\text{constant}$), the speed is constant everywhere in the siphon because the pipe diameter (cross-sectional area) is constant.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Maximum height using Bernoulli's equation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Setting the pressure at the highest point of the siphon (height $h$ above the free surface) to zero:\n\n$$P_{\\text{atm}} = \\rho g h + 0 + \\frac{1}{2}\\rho v^{2}$$\n\n$$h = \\frac{P_{\\text{atm}} - \\frac{1}{2}\\rho v^{2}}{\\rho g} = \\frac{1.01 \\times 10^{5} - \\frac{1}{2} \\times 915 \\times 12.5^{2}}{915 \\times 9.81} = 3.29\\ \\text{m}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $v = \\sqrt{2gH} = 12.53\\ \\text{m s}^{-1}$; (b) constant pipe diameter/area (continuity equation); (c) $3.29\\ \\text{m}$",
+    "msNotes": "(a): Using Torricelli's theorem without deriving from Bernoulli's equation scores [1 max]; MP1 must be seen (a bald calculation is not accepted).",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Fluids & Fluid Dynamics",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9936
+  },
+  {
+    "id": "phys-hl-2023-May-P3-TZ1-Q14",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 14,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2023.pdf",
+    "pdfPage": 33,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P3 TZ1 (HL) · Q14",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Medical Imaging (X-ray, Ultrasound, MRI)",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2023-May-P3-TZ1_Q14_p33_fig1.png",
+      "assets/pages/physics/phys-hl-2023-May-P3-TZ1_Q14_p33_fig2.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Describe, in the context of medical diagnosis, how an ultrasound A scan is produced."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "The diagram shows a simplified view of the front of a human eye.\n\nA transducer is placed at the cornea and an ultrasound pulse is emitted.\n\nDraw, on the axes in the diagram, the expected A scan for just the part of the eye shown."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Demonstrate how the A scan in (b)(i) can be used to obtain a value for the thickness of the eye lens."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "In magnetic resonance imaging (MRI), a patient is exposed to a strong external magnetic field and a radio frequency signal (RF) is emitted towards the patient.\n\nExplain the reason for using the RF signal."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Describe the subsequent measurements that can be used to distinguish between different types of tissues."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Principle of an ultrasound A scan",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Pulses of ultrasound are reflected from boundaries between organs/tissues.\n- Depth information is obtained from the elapsed times between transmission and reception of the reflected pulses.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Expected A-scan peaks for the eye",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Draw 4 reflected pulses (corresponding to the front and back surfaces of the cornea and the front and back surfaces of the lens).\n- The reflected pulses are separated in time and have smaller amplitude (shorter height) than the emitted incident pulse (decreasing in amplitude at greater depths).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Calculating lens thickness",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Measure half of the time interval $\\Delta t$ between the last two reflected pulses (the front and back of the eye lens).\n- Multiply $\\dfrac{\\Delta t}{2}$ by the speed of sound $c$ in the eye lens: $d = c \\times \\dfrac{\\Delta t}{2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Purpose of the RF signal in MRI",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The RF signal is at the resonant (Larmor) frequency of the precessing protons.\n- The protons absorb energy from the RF signal and make a transition to the higher-energy (spin-down) state.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Distinguishing tissue types",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Measure the relaxation time taken for the nuclei to return to their original states and/or the intensity of the emitted signal.\n- These relaxation times and signal intensities are different for different types of tissue.\n\nALTERNATIVE: Use a gradient magnetic field to locate the emitted signal; the measured intensity depends on the tissue type.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) ultrasound pulses reflect at boundaries and elapsed times give depths; (b)(i) 4 reflected pulses separated in time and shorter than emitted pulse; (b)(ii) half the time between the last two pulses times speed of sound in lens; (c)(i) resonant Larmor frequency excites protons to higher energy state; (c)(ii) relaxation time / signal intensity differs across tissues",
+    "msNotes": "(b)(i): 3 reflected pulses are also accepted because there may be little reflection from the front of the cornea due to the coupling gel.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Medical Imaging (X-ray, Ultrasound, MRI)",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9933
+  },
+  {
+    "id": "phys-hl-2023-May-P3-TZ1-Q18",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 18,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2023.pdf",
+    "pdfPage": 38,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P3 TZ1 (HL) · Q18",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Cosmology & Hubble's Law",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Light from a distant intergalactic cloud shows a redshift of $1.74$. Show that the size of the universe when the light was emitted, relative to its present size, is $0.365$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Demonstrate that the temperature of the cosmic microwave background (CMB) radiation is proportional to $\\dfrac{1}{R}$ where $R$ is the cosmic scale factor of the universe."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The temperature of the CMB has been measured by studying carbon absorption lines in the intergalactic cloud in (a). The temperature measured is $7.4\\ \\text{K}$.\n\nCalculate the present value of the CMB temperature."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Scale factor ratio from redshift",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using $z = \\dfrac{R}{R_{0}} - 1$:\n\n$$\\frac{R_{0}}{R} = \\frac{1}{1 + z} = \\frac{1}{2.74} = 0.36496 \\approx 0.365$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Wavelength scaling and Wien's law",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Since physical lengths (and photon wavelengths) stretch proportionally to the cosmic scale factor $R$, $\\dfrac{\\lambda}{R} = \\dfrac{\\lambda_{0}}{R_{0}}$ (so $\\lambda \\propto R$).\n- By Wien's displacement law, $\\lambda_{\\text{max}} T = \\text{constant}$, so $T \\propto \\dfrac{1}{\\lambda} \\propto \\dfrac{1}{R}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Present CMB temperature",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since $TR = T_{0}R_{0}$:\n\n$$T = T_{0}\\frac{R_{0}}{R} = 7.4 \\times 0.365 = 2.7\\ \\text{K}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\frac{1}{2.74} = 0.365$; (b)(i) $\\lambda \\propto R$ and $\\lambda T = \\text{const} \\Rightarrow T \\propto \\frac{1}{R}$; (b)(ii) $2.7\\ \\text{K}$",
+    "msNotes": "",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Cosmology & Hubble's Law",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9789
+  },
+  {
+    "id": "phys-hl-2023-May-P3-TZ1-Q19",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 19,
+    "pdfFile": "IB Physics HL Paper 3 TZ1 May 2023.pdf",
+    "pdfPage": 39,
+    "msFile": "IB Physics HL Paper 3 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P3 TZ1 (HL) · Q19",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Stellar Characteristics, HR Diagram & Evolution",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "A spherical nebula has radius $9 \\times 10^{15}\\ \\text{m}$ and contains $10^{10}$ atoms of hydrogen per cubic metre. Show that the mass of the nebula is about $5 \\times 10^{31}\\ \\text{kg}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The Jeans mass $M_{\\text{J}}$, in kg, for a nebula containing hydrogen at a Kelvin temperature $T$ is given by\n\n$$M_{\\text{J}} = 1.8 \\times 10^{33}\\left(\\frac{T}{100}\\right)^{1.5}$$\n\nThe nebula in (a) has a temperature of $50\\ \\text{K}$. Suggest why this nebula will not collapse to form a star."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The temperature of the nebula is decreasing. Estimate the temperature at which the nebula will begin to collapse."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "State **one** condition for the collapsed nebula in (c)(i) to form a star."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "The mass of the Sun is $2 \\times 10^{30}\\ \\text{kg}$ and the Sun will spend $8 \\times 10^{9}\\ \\text{years}$ on the main sequence. The collapsed nebula in (c) also becomes a main sequence star. Estimate the time this star will spend on the main sequence."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Volume and mass of the nebula",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Volume of the spherical nebula:\n\n$$V = \\frac{4\\pi R^{3}}{3} = \\frac{4\\pi (9 \\times 10^{15})^{3}}{3} = 3.05 \\times 10^{48}\\ \\text{m}^{3}$$\n\n- Mass using $m_{\\text{H}} = 1.67 \\times 10^{-27}\\ \\text{kg}$:\n\n$$M = 3.05 \\times 10^{48} \\times 10^{10} \\times 1.67 \\times 10^{-27} = 5.1 \\times 10^{31}\\ \\text{kg}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Comparison with Jeans mass at 50 K",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Jeans mass at $T = 50\\ \\text{K}$:\n\n$$M_{\\text{J}} = 1.8 \\times 10^{33}\\left(\\frac{50}{100}\\right)^{1.5} = 6.4 \\times 10^{32}\\ \\text{kg}$$\n\n- According to the Jeans criterion, collapse starts only when the mass of the nebula is greater than the Jeans mass $M_{\\text{J}}$, which is not the case here ($5.1 \\times 10^{31}\\ \\text{kg} < 6.4 \\times 10^{32}\\ \\text{kg}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Collapse temperature",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Setting $M_{\\text{J}} = M$:\n\n$$1.8 \\times 10^{33}\\left(\\frac{T}{100}\\right)^{1.5} = 5.1 \\times 10^{31}$$\n\n$$T \\approx 9\\ \\text{K}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Condition for star formation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The temperature at the core must be high enough for nuclear fusion (of hydrogen) to take place.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Main-sequence lifetime scaling",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Since $L \\propto M^{3.5}$ and $L \\propto \\dfrac{M}{t}$, we have $M^{3.5} \\propto \\dfrac{M}{t} \\Rightarrow t \\propto M^{-2.5}$:\n\n$$\\frac{t}{t_{\\odot}} = \\left(\\frac{M_{\\odot}}{M}\\right)^{2.5}$$\n\n$$t = \\left(\\frac{2 \\times 10^{30}}{5 \\times 10^{31}}\\right)^{2.5} \\times 8 \\times 10^{9} = 2.6 \\times 10^{6}\\ \\text{years}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $5.1 \\times 10^{31}\\ \\text{kg}$; (b) $M_{\\text{J}} = 6.4 \\times 10^{32}\\ \\text{kg} > M$, so no collapse; (c)(i) $9\\ \\text{K}$; (c)(ii) core temperature high enough for hydrogen fusion; (d) $2.6 \\times 10^{6}\\ \\text{years}$",
+    "msNotes": "(a): Values must be substituted to show working for MP2. (d): Any correct alternative solution or bald answer in the interval $2.2 \\times 10^{6}$ to $2.8 \\times 10^{6}\\ \\text{years}$ scores [3] marks.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Stellar Characteristics, HR Diagram & Evolution",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "E.5"
+    ]
+  }
+]

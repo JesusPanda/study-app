@@ -90,3 +90,13 @@ Text layer drops roots, exponents and inequality signs, so exam pages must be re
 - P3 2026 May TZ1: done (2 q, 55 marks)
 - P3 2026 May TZ2: done (2 q, 55 marks)
 - P3 2026 May TZ3: done (2 q, 55 marks)
+
+## Decisions API pass (2026-12-22)
+All 540 transcribed questions were checked with `gemini-decision-2` (`tools/math_aa_hl/decisions_pass.py`, results in `_decisions.json`)
+and the reviewed results applied once with `tools/math_aa_hl/apply_decisions.py`:
+- 208 questions are the same as an SL question already in the bank. They are archived with their SL id in `_sl_twins.json`; the SL copy shows in HL mode.
+- 332 stay live in `compiled_batches/math-aa/hl_*.json`: 283 HL and 49 tagged SL because SL content is enough.
+- 52 subtopics corrected, mostly codes that followed the IB guide's numbering instead of this app's tree (volumes are AHL 5.16 here, separable DEs AHL 5.17).
+- 11 questions had a maths or notation error fixed against the official PDFs (one of them is now archived).
+
+Do not rerun the `build_*.py` scripts over these batches: they would bring back the duplicates, old tags and old errors.

@@ -2,7 +2,7 @@
  {
   "id": "math-aa-hl-2026-May-P2-TZ3-Q1",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2026 May P2 TZ3 · Q1",
   "sourceType": "past-paper",
   "year": 2026,
@@ -87,313 +87,10 @@
    }
   ],
   "finalAnswerLatex": "(a) $a=-0.767$, $b=130$; (b) $r=-0.996$; (c) $69.7$ s; (d) $p=-1.29$, $q=169$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2026-May-P2-TZ3-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P2 TZ3 · Q2",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 2,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.2",
-  "archetype": "Sine Rule, Cosine Rule & Area",
-  "difficulty": "Easy",
-  "pdfFile": "2026-May-P2-TZ3.pdf",
-  "pdfPage": 5,
-  "msFile": "2026-May-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2026-May-P2-TZ3_p5.png"
-  ],
-  "statementLatex": "A ship is sailing directly towards a vertical cliff of height $h$ metres.\n\nWhen the ship is at point A, the angle of elevation to the top of the cliff is $15^\\circ$. After sailing a further $70$ metres towards the cliff, the ship reaches point B, and the angle of elevation to the top of the cliff is $40^\\circ$.\n\nPoint C is at the base of the cliff, and $\\mathrm{BC}=x$ metres.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find an expression in terms of $h$ and $x$ for (i) $\\tan40^\\circ$; (ii) $\\tan15^\\circ$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Hence, find the value of $x$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Find the value of $h$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Right-angled triangles BC-top and AC-top",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "(i) $\\tan40^\\circ=\\dfrac{h}{x}$ \\quad (ii) $\\tan15^\\circ=\\dfrac{h}{70+x}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Eliminate $h$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$x\\tan40^\\circ=(70+x)\\tan15^\\circ\\Rightarrow x=\\dfrac{70\\tan15^\\circ}{\\tan40^\\circ-\\tan15^\\circ}=32.8397\\ldots\\approx32.8$ m",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Height",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$h=32.8397\\ldots\\times\\tan40^\\circ=27.5558\\ldots\\approx27.6$ m",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $\\tan40^\\circ=\\frac hx$, $\\tan15^\\circ=\\frac h{70+x}$; (b) $x=32.8$ m; (c) $h=27.6$ m",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2026-May-P2-TZ3-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P2 TZ3 · Q3",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 3,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 2,
-  "subtopic": "SL 2.9",
-  "archetype": "Exponential & Logarithmic Functions",
-  "difficulty": "Easy",
-  "pdfFile": "2026-May-P2-TZ3.pdf",
-  "pdfPage": 7,
-  "msFile": "2026-May-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The volume of air inside a balloon, $V$, measured in cubic metres, after $t$ minutes is given by\n\n$$V=5+20\\mathrm e^{-kt},\\quad t\\ge0,$$\n\nwhere $k$ is a positive constant.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Write down the initial volume of air inside the balloon."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "After $4$ minutes, the volume of air inside the balloon is half the initial volume. Find the value of $k$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Find the time at which the volume of air inside the balloon is $8$ cubic metres."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "At $t=0$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$V(0)=5+20=25\\text{ m}^3$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Use $V(4)=12.5$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$12.5=5+20\\mathrm e^{-4k}\\Rightarrow\\mathrm e^{-4k}=\\dfrac{15}{40}\\Rightarrow k=-\\dfrac14\\ln\\dfrac{15}{40}=0.245207\\ldots\\approx0.245$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Solve $V=8$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$8=5+20\\mathrm e^{-0.245207t}\\Rightarrow t=\\dfrac{\\ln(20/3)}{0.245207\\ldots}=7.73680\\ldots\\approx7.74$ minutes",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $25\\text{ m}^3$; (b) $k=0.245$; (c) $t=7.74$ min",
   "msNotes": "",
-  "secondarySubtopics": [
-   "SL 1.7"
-  ]
- },
- {
-  "id": "math-aa-hl-2026-May-P2-TZ3-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P2 TZ3 · Q4",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 4,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.4",
-  "archetype": "Radians, Arcs & Sectors",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P2-TZ3.pdf",
-  "pdfPage": 8,
-  "msFile": "2026-May-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2026-May-P2-TZ3_p8.png"
-  ],
-  "statementLatex": "Two circles have a common centre, O. Points A and B lie on the circumference of the larger circle, which has radius $\\mathrm{OA}=R$. Points C and D lie on [OB] and [OA] respectively, and they also lie on the circumference of the smaller circle. The smaller circle has radius $\\mathrm{OC}=r$ and the acute angle $\\mathrm{D\\hat OC}=\\mathrm{A\\hat OB}=\\theta$ radians.\n\nThe area of the sector OAB is $50\\text{ cm}^2$ and its perimeter is $40$ cm. The area of the sector ODC is $18\\text{ cm}^2$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 5,
-    "promptLatex": "Find the value of $\\theta$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Hence, find the value of $r$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Area and perimeter equations",
-    "marks": [
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\tfrac12R^2\\theta=50$ and $2R+R\\theta=40\\Rightarrow R=\\dfrac{40}{2+\\theta}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Eliminate $R$ and solve",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac12\\left(\\dfrac{40}{\\theta+2}\\right)^2\\theta=50\\Rightarrow\\theta=0.343145\\ldots$ or $11.6568\\ldots$. Since $\\theta$ is acute, $\\theta=0.343$ radians.",
-    "gdcTip": "Graph $y=\\frac12\\left(\\frac{40}{x+2}\\right)^2x-50$ and find the zero in $0<x<\\frac\\pi2$."
-   },
-   {
-    "part": "(b)",
-    "title": "Smaller sector",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\tfrac12r^2(0.343145\\ldots)=18\\Rightarrow r=10.2426\\ldots\\approx10.2$ cm",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $\\theta=0.343$; (b) $r=10.2$ cm",
-  "msNotes": "The second root $\\theta=11.66$ is rejected because the angle is acute."
- },
- {
-  "id": "math-aa-hl-2026-May-P2-TZ3-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P2 TZ3 · Q5",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 5,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.9",
-  "archetype": "Kinematics",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P2-TZ3.pdf",
-  "pdfPage": 9,
-  "msFile": "2026-May-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A particle moves along a straight line with an initial displacement at O. Its velocity, $v\\text{ m s}^{-1}$, at time $t$ seconds is given by\n\n$$v(t)=(3t^2-10t+4)\\mathrm e^{-0.5t}-4\\cos t,\\quad 0\\le t\\le6.$$",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 4,
-    "promptLatex": "Find the maximum displacement of the particle."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Determine the intervals of time when the acceleration of the particle is negative."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Turning points of displacement",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "Displacement has turning points where $v(t)=0$: $t=1.96227\\ldots$ and $t=5.39302\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Displacement from O",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$s(1.96227)=\\displaystyle\\int_0^{1.96227}v\\,\\mathrm dt=-5.30$ (a minimum), while $s(5.39302)=\\displaystyle\\int_0^{5.39302}v\\,\\mathrm dt=4.80592\\ldots$ and $s(6)=4.37$. The maximum displacement is $4.81$ m.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Where $v$ is decreasing",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$a(t)=v'(t)=0$ at $t=0.791904\\ldots$ and $t=3.50201\\ldots$. Acceleration is negative where the velocity graph slopes down: $0\\le t<0.792$ and $3.50<t\\le6$.",
-    "gdcTip": "Graph $v(t)$ on $0\\le t\\le6$ and find the local maximum and minimum."
-   }
-  ],
-  "finalAnswerLatex": "(a) $4.81$ m; (b) $0\\le t<0.792$ and $3.50<t\\le6$",
-  "msNotes": ""
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ3-Q6",
@@ -467,7 +164,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $a=3$; (b) $8\\pi\\approx25.1$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ3-Q7",
@@ -545,7 +243,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $0.6875$; (b) $b=0.6875$, $a=0.0508$, $c=0.262$; (c) $1.21$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ3-Q8",
@@ -620,7 +319,8 @@
    }
   ],
   "finalAnswerLatex": "(b) $\\dfrac{8}{25\\pi\\sqrt5}\\approx0.0456$ cm per minute",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ3-Q9",
@@ -684,12 +384,13 @@
    }
   ],
   "finalAnswerLatex": "(a) $1\\,693\\,440$; (b) $181\\,440$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ3-Q10",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2026 May P2 TZ3 · Q10",
   "sourceType": "past-paper",
   "year": 2026,
@@ -801,7 +502,10 @@
   "secondarySubtopics": [
    "SL 4.8",
    "SL 4.11"
-  ]
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ3-Q11",
@@ -818,8 +522,8 @@
   "marks": 17,
   "calculator": true,
   "topic": 2,
-  "subtopic": "SL 2.8",
-  "archetype": "Rational Functions & Asymptotes",
+  "subtopic": "AHL 2.13",
+  "archetype": "Rational Functions (Higher Degree & Oblique Asymptotes)",
   "difficulty": "Hard",
   "pdfFile": "2026-May-P2-TZ3.pdf",
   "pdfPage": 15,
@@ -940,7 +644,11 @@
   "secondarySubtopics": [
    "SL 5.6",
    "SL 2.11"
-  ]
+  ],
+  "legacySubtopic": "SL 2.8",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.8 (Rational Functions & Asymptotes) to AHL 2.13 (Rational Functions (Higher Degree & Oblique Asymptotes)): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ3-Q12",
@@ -1091,6 +799,7 @@
   "secondarySubtopics": [
    "AHL 5.17",
    "SL 2.2"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

@@ -1,0 +1,696 @@
+[
+  {
+    "id": "phys-sl-2024-May-P2-TZ2-Q1",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 4,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "source": "2024 May P2 TZ2 (SL) · Q1",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 14,
+    "subtopic": "A.2",
+    "secondarySubtopics": [
+      "A.1"
+    ],
+    "archetype": "Newton's Laws & Free-Body Diagrams",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-May-P2-TZ2_Q1_p4_fig1.png",
+      "assets/pages/physics/phys-sl-2024-May-P2-TZ2_Q1_p5_fig1.png"
+    ],
+    "statementLatex": "A ball of mass $2.7\\ \\text{g}$ is released from rest from a height of $28\\ \\text{m}$ above horizontal ground.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that in the absence of air resistance the ball impacts the ground with a speed of about $23\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "An air resistance force $F$ acts on the ball. $F$ can be modeled by $F = kv^2$ where $v$ is the speed and $k$ is a constant.\n\nDetermine the unit of $k$ in terms of fundamental units."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Describe how the ball reaches terminal speed."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "The graph shows the variation with time $t$ of the speed $v$ of the ball from the instant it is released until it impacts the ground.\n\nState the value of the area under the curve."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine $k$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "The ball rebounds from the ground with speed $7.8\\ \\text{m s}^{-1}$. The ball is in contact with the ground for a time $T$. The average **resultant** force on the ball during this time is $1.1\\ \\text{N}$.\n\nDetermine $T$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Free-fall impact speed",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using conservation of energy ($mgh = \\frac{1}{2}mv^2$) or $v^2 = u^2 + 2gh$ with $u = 0$:\n\n$$v = \\sqrt{2gh} = \\sqrt{2 \\times 9.81 \\times 28} = 23.4\\ \\text{m s}^{-1}$$\n\nThis is about $23\\ \\text{m s}^{-1}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Fundamental units of k",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Rearrange $F = kv^2$ as $k = \\dfrac{F}{v^2}$:\n\n$$[k] = \\frac{\\text{N}}{\\text{m}^2\\ \\text{s}^{-2}} = \\frac{\\text{kg m s}^{-2}}{\\text{m}^2\\ \\text{s}^{-2}}$$\n\n$$[k] = \\text{kg m}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Reaching terminal speed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1:**\n\n- The air resistance (drag) force increases as the speed increases (MP1).\n- Eventually the resistance force becomes equal in magnitude to the weight, so the net force (and acceleration) is zero and the speed becomes constant (MP2).\n\n**Alternative 2:**\n\n- The resistance force increases with speed until gravitational potential energy lost is no longer converted into kinetic energy, and is instead converted entirely into thermal energy / work done against the resistive force.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Area under the speed–time graph",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The area under the speed–time curve equals the distance fallen from release to impact, which is $28\\ \\text{m}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Determining k from terminal speed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the graph, the terminal speed is $v = 9.5\\ \\text{m s}^{-1}$, where $kv^2 = mg$ (MP1):\n\n$$k = \\frac{mg}{v^2} = \\frac{2.7 \\times 10^{-3} \\times 9.81}{9.5^2} = 2.9 \\times 10^{-4}\\ \\text{kg m}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Contact time from impulse",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1 (Impulse–momentum):**\n\nFrom the graph, the ball impacts the ground at terminal speed $9.5\\ \\text{m s}^{-1}$ and rebounds at $7.8\\ \\text{m s}^{-1}$:\n\n$$\\Delta p = 2.7 \\times 10^{-3} \\times (7.8 + 9.5) = 0.0467\\ \\text{N s}$$\n\n$$T = \\frac{\\Delta p}{F} = \\frac{0.0467}{1.1} = 0.042\\ \\text{s}$$\n\n**Alternative 2 (Kinematics):**\n\n$$a = \\frac{F}{m} = \\frac{1.1}{2.7 \\times 10^{-3}} = 407\\ \\text{m s}^{-2} \\implies T = \\frac{9.5 + 7.8}{407} = 0.042\\ \\text{s}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $23.4\\ \\text{m s}^{-1}$; (b)(i) $\\text{kg m}^{-1}$; (b)(ii) drag increases with speed until equal to weight so net force is zero; (c)(i) $28\\ \\text{m}$; (c)(ii) $2.9 \\times 10^{-4}\\ \\text{kg m}^{-1}$; (d) $0.042\\ \\text{s}$",
+    "msNotes": "In (a), allow $23.7\\ \\text{m s}^{-1}$ for $g = 10\\ \\text{m s}^{-2}$; answer must be to at least 3 s.f. or show correct substitution. In (b)(i), $\\text{kg m s}^{-2}$ or $\\text{m}^2\\ \\text{s}^{-2}$ earns MP1. In (c)(i), accept $25$ to $31\\ \\text{m}$ for counting squares; a numerical value is required. In (c)(ii), allow $3.0 \\times 10^{-4}$ for $g = 10$, ECF from graph read-off, and ignore units on $k$. In (d), watch for ECF from incorrect value of $v$ in (c)(ii); award [1] for $t = 0.076\\ \\text{s}$ using an impact speed of $23\\ \\text{m s}^{-1}$.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 2,
+    "legacySubtopic": "2.2",
+    "legacyArchetype": "Newton's Laws & Free-Body Diagrams",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2024-May-P2-TZ2-Q2",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "source": "2024 May P2 TZ2 (SL) · Q2",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 15,
+    "subtopic": "B.1",
+    "archetype": "Specific Heat Capacity & Latent Heat",
+    "difficulty": "Easy",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-May-P2-TZ2_Q2_p7_fig1.png"
+    ],
+    "statementLatex": "Crushed ice of mass $35\\ \\text{g}$ at temperature $-10\\ {}^{\\circ}\\text{C}$ is placed in a warm room. The graph shows the variation of the temperature $T$ of the ice with time $t$ (in minutes).\n\nThe specific heat capacity of ice is $2100\\ \\text{J kg}^{-1}\\ \\text{K}^{-1}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Show that the average rate at which thermal energy is being transferred into the ice is about $3\\ \\text{W}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Estimate the specific latent heat of fusion of ice."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Between $4\\ \\text{minutes}$ and $64\\ \\text{minutes}$ solid ice and liquid water coexist at $0\\ {}^{\\circ}\\text{C}$. Compare and contrast, during this time, the internal energy of solid ice to that of an equal mass of liquid water."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Average rate of thermal energy transfer",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the graph, the ice warms from $-10\\ {}^{\\circ}\\text{C}$ to $0\\ {}^{\\circ}\\text{C}$ in $t = 4\\ \\text{min} = 240\\ \\text{s}$.\n\n$$Q = mc\\Delta\\theta = 0.035 \\times 2100 \\times 10 = 735\\ \\text{J}$$\n\n$$\\text{Average power} = \\frac{735}{4 \\times 60} = 3.06 \\approx 3.1\\ \\text{W}$$\n\nThis is about $3\\ \\text{W}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Specific latent heat of fusion",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Melting takes place from $t = 4\\ \\text{min}$ to $t = 64\\ \\text{min}$, a duration of $60\\ \\text{min}$. Using the power from (a)(i):\n\n$$Q = 3.06 \\times 60 \\times 60 = 1.10 \\times 10^{4}\\ \\text{J}$$\n\n$$L = \\frac{Q}{m} = \\frac{1.10 \\times 10^{4}}{0.035} = 3.1 \\times 10^{5}\\ \\text{J kg}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Internal energy of ice vs liquid water at 0 °C",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The internal energy of the liquid water is greater than that of the solid ice (MP1).\n- The average random kinetic energy of the molecules is the same (same temperature), whereas the intermolecular potential energy of the liquid water is greater (MP2).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $3.1\\ \\text{W}$; (a)(ii) $3.1 \\times 10^{5}\\ \\text{J kg}^{-1}$; (b) liquid water has greater internal energy because intermolecular PE is greater while random molecular KE is the same",
+    "msNotes": "In (a)(i), MP1 can be awarded for a correct substitution or value ($735\\ \\text{J}$). In (a)(ii), allow $3.1 \\times 10^{5}\\ \\text{J kg}^{-1}$ or $3.2 \\times 10^{5}\\ \\text{J kg}^{-1}$, and watch for ECF from (a)(i) (using $P = 3\\ \\text{W}$ gives $3.1 \\times 10^{5}\\ \\text{J kg}^{-1}$).",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 3,
+    "legacySubtopic": "3.1",
+    "legacyArchetype": "Specific Heat Capacity & Latent Heat",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9917
+  },
+  {
+    "id": "phys-sl-2024-May-P2-TZ2-Q3",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 3,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "source": "2024 May P2 TZ2 (SL) · Q3",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 16,
+    "subtopic": "C.4",
+    "archetype": "Standing Waves in Strings & Pipes",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-May-P2-TZ2_Q3_p9_fig1.png",
+      "assets/pages/physics/phys-sl-2024-May-P2-TZ2_Q3_p10_fig1.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline what is meant by a travelling wave."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "A loudspeaker emits sound of frequency $210\\ \\text{Hz}$ into a pipe with one open and one closed end. The diagram shows a representation of the standing wave established in the pipe.\n\nThe length of the pipe is $1.20\\ \\text{m}$.\n\nOutline how the standing wave is formed in the pipe."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Determine the wavelength of the wave."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Calculate the speed of sound in the pipe stating the answer to an appropriate number of significant figures."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "The solid line represents the standing wave at time $t$ and the dotted line represents the standing wave at an instant later. The dot is the **equilibrium** position of a particle P in the pipe. The up arrow indicates displacements to the right and the down arrow displacements to the left.\n\nOn the diagram, draw a dot to indicate the approximate position of P at time $t$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "On the diagram, draw an arrow to indicate the velocity of P at time $t$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "The frequency of sound is reduced to $140\\ \\text{Hz}$. Explain why a standing wave will not be formed in the pipe."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Definition of a travelling wave",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following points (2 marks maximum):\n\n- The transfer / propagation of energy (or momentum / information) (MP1).\n- Through oscillations / vibrations of a medium or fields (MP2).\n- Positions of maximum and minimum amplitude (or crests and troughs) travel through a medium.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Formation of a standing wave in the pipe",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The incoming sound wave is reflected from the closed end of the pipe (MP1).\n- The reflected and incoming waves superpose / interfere (MP2).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Wavelength from the pipe harmonic",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The diagram shows the third harmonic ($L = \\frac{3}{4}\\lambda$):\n\n$$\\lambda = \\frac{4L}{3} = \\frac{4 \\times 1.20}{3} = 1.6\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Speed of sound in the pipe",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $c = f\\lambda$:\n\n$$c = 1.60 \\times 210 = 336\\ \\text{m s}^{-1} \\quad (\\text{or } 340\\ \\text{m s}^{-1})$$\n\nStating the answer to 2 or 3 significant figures earns the second mark.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Position of particle P at time t",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At P's horizontal position, the solid curve is below the axis (a downward displacement on the graph, which represents a displacement to the left). Draw a dot horizontally to the left of the equilibrium dot on the same vertical level.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Velocity direction of particle P at time t",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "An instant later (dotted curve), the displacement at P's position becomes even more negative (further left). Therefore P is moving to the left; draw a horizontal arrow pointing to the left.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Why 140 Hz does not resonate",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- A pipe with one open and one closed end can only support standing waves with frequencies that are odd multiples of the first harmonic frequency (MP1).\n- From (b), the standing wave shown is the third harmonic ($210\\ \\text{Hz}$), so the first harmonic is $f_1 = \\frac{210}{3} = 70\\ \\text{Hz}$. Since $140\\ \\text{Hz} = 2f_1$ is an even multiple (or would correspond to $\\lambda = 2.40\\ \\text{m} = 2L$, which cannot satisfy a node at the closed end and an antinode at the open end), a standing wave will not form (MP2).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) propagation of energy via oscillations with travelling crests/troughs; (b)(i) incoming wave reflects at closed end and superposes with incident wave; (b)(ii) $1.6\\ \\text{m}$; (b)(iii) $336\\ \\text{m s}^{-1}$ (or $340\\ \\text{m s}^{-1}$); (c)(i) dot to the left of equilibrium on the same level; (c)(ii) horizontal arrow to the left; (d) pipe only supports odd multiples of $f_1 = 70\\ \\text{Hz}$, and $140\\ \\text{Hz}$ is an even multiple",
+    "msNotes": "In (b)(iii), allow ECF from an incorrect wavelength in (b)(ii), and award the s.f. mark for any answer to 2 or 3 s.f. In (c)(i), accept any distance to the left on the same horizontal level; in (c)(ii), accept any left-pointing arrow inside the tube.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 4,
+    "legacySubtopic": "4.5",
+    "legacyArchetype": "Standing Waves in Strings & Pipes",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9603
+  },
+  {
+    "id": "phys-sl-2024-May-P2-TZ2-Q4",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 4,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "source": "2024 May P2 TZ2 (SL) · Q4",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 15,
+    "subtopic": "B.5",
+    "archetype": "EMF, Internal Resistance & Cells",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-May-P2-TZ2_Q4_p13_fig1.png",
+      "assets/pages/physics/phys-sl-2024-May-P2-TZ2_Q4_p13_fig2.png",
+      "assets/pages/physics/phys-sl-2024-May-P2-TZ2_Q4_p14_fig1.png",
+      "assets/pages/physics/phys-sl-2024-May-P2-TZ2_Q4_p16_fig1.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "The diagram shows a junction in a circuit.\n\nThe currents in the three wires are related by $I_1 = I_2 + I_3$.\n\nState the fundamental law of Physics from which this relation is derived."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "A cell of emf $1.50\\ \\text{V}$ and internal resistance $r$ is connected to a resistor of resistance $5.00\\ \\Omega$ and an ideal voltmeter $\\text{V}$.\n\nThe reading of the voltmeter is $1.20\\ \\text{V}$.\n\nDetermine the internal resistance $r$ of the cell."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "A second $5.00\\ \\Omega$ resistor is connected in parallel to the first resistor.\n\nState and explain the change, if any, in the voltmeter reading without further calculation."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "A proton moves on a circular path in a region of uniform magnetic field of magnetic flux density $B$ that is directed into the plane of the page.\n\nOn the diagram, draw an arrow to indicate the velocity of the proton at the position shown."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "Show that the frequency of revolution of the proton is given by $f = \\dfrac{eB}{2\\pi m_{\\text{p}}}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Fundamental law for junction rule",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Conservation of (electric) charge.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Determining internal resistance r",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1:** The potential difference across $r$ is $1.50 - 1.20 = 0.300\\ \\text{V}$, and the current in the external resistor is:\n\n$$I = \\frac{1.20}{5.00} = 0.240\\ \\text{A}$$\n\nUsing $V = E - Ir$:\n\n$$r = \\frac{E - V}{I} = \\frac{0.300}{0.240} = 1.25\\ \\Omega$$\n\n**Alternative 2:** With $I = \\dfrac{E}{R + r}$ and $V = E - \\dfrac{Er}{R + r}$, solving gives $r = 1.25\\ \\Omega$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Effect on voltmeter reading",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The voltmeter reading $V$ decreases (MP1).\n- Adding a resistor in parallel reduces the total resistance so the current increases, which increases the potential difference $Ir$ across the internal resistance $r$ (MP2).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Velocity direction of the proton",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using the right-hand rule for a positive charge moving in a magnetic field into the page with centripetal force towards the centre (to the right), the velocity at the leftmost point of the circle is directed vertically downwards. Draw a vertically downward arrow starting from the proton.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Cyclotron frequency of the proton",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The magnetic force provides the centripetal force (MP1):\n\n$$evB = \\frac{m_{\\text{p}}v^2}{R} \\implies \\frac{v}{R} = \\frac{eB}{m_{\\text{p}}}$$\n\nRelate frequency $f$ to speed $v$ and radius $R$ (MP2):\n\n$$f = \\frac{1}{T} = \\frac{v}{2\\pi R}$$\n\nSubstituting $\\dfrac{v}{R} = \\dfrac{eB}{m_{\\text{p}}}$ gives (MP3):\n\n$$f = \\frac{eB}{2\\pi m_{\\text{p}}}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) conservation of electric charge; (b)(i) $1.25\\ \\Omega$; (b)(ii) $V$ decreases because current increases so pd across $r$ increases; (c)(i) vertically downward arrow from the proton; (c)(ii) $f = \\dfrac{eB}{2\\pi m_{\\text{p}}}$",
+    "msNotes": "In (a), do not accept 'Kirchhoff's law' alone, and award [0] if conservation of charge is listed alongside other fundamental laws such as conservation of energy. In (b)(ii), do not award marks from a calculation. In (c)(i), if more than one arrow is drawn, the velocity must be clearly labelled. In (c)(ii), both $q$ and $e$ are acceptable.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 5,
+    "legacySubtopic": "5.3",
+    "legacyArchetype": "EMF, Internal Resistance & Cells",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.8828
+  },
+  {
+    "id": "phys-sl-2024-May-P2-TZ2-Q5",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "source": "2024 May P2 TZ2 (SL) · Q5",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 14,
+    "subtopic": "A.2",
+    "archetype": "Circular Motion & Centripetal Force",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-May-P2-TZ2_Q5_p17_fig1.png"
+    ],
+    "statementLatex": "A probe of mass $m$ has landed on the equator of a rotating asteroid of mass $M$ and radius $R$.\n\nThe asteroid rotates with angular speed $\\omega$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "By drawing a free-body diagram for the probe, show that the normal force, $N$, on the probe from the asteroid is given by $N = m\\left(\\dfrac{GM}{R^2} - \\omega^2 R\\right)$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Another probe orbits the Sun.\n\nThe distance between the probe and the Sun is $4$ times the distance between the Earth and the Sun. Show that the intensity of the solar radiation at the surface of the probe is $85\\ \\text{W m}^{-2}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Estimate the equilibrium temperature of the probe assuming it behaves as a black body."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Free-body diagram and normal force",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- On the probe diagram, draw a longer arrow pointing left (towards the asteroid's centre) labelled $\\dfrac{GMm}{R^2}$ (or $mg$ / weight / $W$ / $F_g$ / gravitational force) and a shorter arrow pointing right (away from the surface) labelled $N$ (MP1).\n- The net inward force provides the centripetal force (MP2):\n\n$$\\frac{GMm}{R^2} - N = m\\omega^2 R \\implies N = m\\left(\\frac{GM}{R^2} - \\omega^2 R\\right)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Solar intensity via inverse-square law",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The solar constant at the Earth's orbital distance $d$ is $1360\\ \\text{W m}^{-2}$ (MP1).\n\nSince intensity is proportional to $d^{-2}$, at distance $4d$:\n\n$$I = \\frac{P}{4\\pi(4d)^2} = \\frac{1360}{4^2} = 85.0\\ \\text{W m}^{-2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Equilibrium temperature of the probe",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Equating absorbed and emitted intensities for a black body ($\\sigma T^4 = I$):\n\n$$\\sigma T^4 = 85 \\implies T = \\sqrt[4]{\\frac{85}{5.67 \\times 10^{-8}}}$$\n\n$$T = 196.7 \\approx 2.0 \\times 10^{2}\\ \\text{K}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) inward gravitational force longer than outward normal force $N$, giving $\\dfrac{GMm}{R^2} - N = m\\omega^2 R$; (b)(i) $85.0\\ \\text{W m}^{-2}$; (b)(ii) $2.0 \\times 10^{2}\\ \\text{K}$ (or $140\\ \\text{K}$ with $\\frac{1}{4}$ spherical averaging factor)",
+    "msNotes": "In (a), the $N$ arrow must be shorter than the weight arrow; award [0] if extra forces or incorrect arrow lengths are drawn, and do not accept 'gravity' as a label. For MP2, the algebra must follow from a diagram with correct length arrows. In (b)(i), allow ECF for MP2 from an incorrect solar constant. In (b)(ii), also award [2] for $140\\ \\text{K}$ if a factor of $\\frac{1}{4}$ is included for a spherical probe.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 6,
+    "legacySubtopic": "6.1",
+    "legacyArchetype": "Circular Motion & Centripetal Force",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.6927
+  },
+  {
+    "id": "phys-sl-2024-May-P2-TZ2-Q6",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 6,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2024.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2024 markscheme.pdf",
+    "source": "2024 May P2 TZ2 (SL) · Q6",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 8,
+    "topic": 7,
+    "subtopic": "7.3",
+    "secondarySubtopics": [
+      "E.3"
+    ],
+    "archetype": "Particle Physics, Quarks & Feynman Diagrams",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Quarks are elementary particles.\n\nState what is meant by an elementary particle."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "List the fundamental forces that act on quarks."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "The lambda baryon ($\\Lambda^0$) has quark content $\\text{uds}$. It decays according to the reaction $\\Lambda^0 \\rightarrow p + \\pi^-$. The quark content of the pion is $\\bar{\\text{u}}\\text{d}$.\n\nState and explain which fundamental interaction is responsible for this decay."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "By reference to the concept of binding energy, explain why the combined mass of the nucleons of a nucleus is greater than the mass of the nucleus."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The following binding energies per nucleon are available:\n\n- $\\text{Th}$: $7.645074\\ \\text{MeV}$\n- $\\text{Ra}$: $7.679917\\ \\text{MeV}$\n- $\\text{He}$: $7.073915\\ \\text{MeV}$\n\nDetermine the energy released in the decay ${}^{228}_{90}\\text{Th} \\rightarrow {}^{224}_{88}\\text{Ra} + {}^{4}_{2}\\text{He}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Definition of an elementary particle",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "A particle with no internal structure (no constituents or component particles).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Fundamental forces acting on quarks",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Electromagnetic, weak (nuclear), strong (nuclear) (and gravitational).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Interaction responsible for Λ⁰ decay",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The **weak** interaction (MP1).\n- The decay violates strangeness conservation (the strange quark changes into an up/down quark), and only the weak interaction can change quark flavour / violate strangeness (MP2).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Mass defect and binding energy",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- By mass–energy equivalence ($E = \\Delta m\\,c^2$) (MP1),\n- energy is released when nucleons combine to form a nucleus so the nucleus has less mass than the separated nucleons (or energy must be supplied to completely separate the nucleons, so the separated nucleons have more mass than the nucleus) (MP2).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Energy released in alpha decay",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Subtract the total binding energy of the parent nucleus from the total binding energy of the daughter products:\n\n$$Q = 224 \\times 7.679917 + 4 \\times 7.073915 - 228 \\times 7.645074$$\n\n$$Q = 1720.301408 + 28.295660 - 1743.076872 = 5.520\\ \\text{MeV}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) a particle without internal structure or constituents; (a)(ii) electromagnetic, weak, strong (and gravitational); (a)(iii) weak interaction because strangeness is not conserved; (b)(i) energy is released on forming the nucleus so its mass is smaller via $E = \\Delta m\\,c^2$; (b)(ii) $5.520\\ \\text{MeV}$",
+    "msNotes": "In (a)(ii), allow 'electroweak' for electromagnetic and weak. In (a)(iii), allow comments stating that strangeness has changed in the interaction. In (b)(ii), allow $8.8 \\times 10^{-13}\\ \\text{J}$, and award [1 max] if the answer is given as negative.",
+    "hasDiagram": false,
+    "options": [],
+    "legacyTopic": 7,
+    "legacySubtopic": "7.3",
+    "legacyArchetype": "Particle Physics, Quarks & Feynman Diagrams",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.95
+  }
+]

@@ -1,0 +1,857 @@
+[
+  {
+    "id": "phys-hl-2025-May-P2-TZ3-Q1",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 1,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (HL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 14,
+    "subtopic": "A.2",
+    "secondarySubtopics": [
+      "A.3",
+      "A.4"
+    ],
+    "archetype": "Friction, Equilibrium & Inclined Planes",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q1_p4_fig1.png"
+    ],
+    "statementLatex": "A box of mass $1.2\\ \\text{kg}$ is lying at rest on a surface. The coefficient of static friction between the box and the surface is $0.36$ and the coefficient of dynamic friction between the box and the surface is $0.28$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Outline why the coefficients of friction have no units."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Show that the minimum force needed to accelerate the box is about $4\\ \\text{N}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "A force of $14.0\\ \\text{N}$ acts on the box for $0.35\\ \\text{m}$ as shown in the diagram. The force is then removed and the box continues to move. The box comes to rest after a further displacement $d$.\n\nDetermine $d$."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "The box is now standing up. The height of the box is $15.0\\ \\text{cm}$ and its base is $6.0\\ \\text{cm}$. A person pushes the box with an increasing force $F$ at the top until the box tips about the corner V without sliding, as shown in the diagram.\n\nDetermine $F$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "Outline why the box does not slide."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Coefficient of friction as a ratio of two forces",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "It is a ratio between two forces ($\\mu = \\dfrac{F_{\\text{f}}}{N}$), so the units ($\text{N}$) cancel out.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate maximum static friction force",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The box begins to accelerate when the applied force overcomes the maximum static friction force:\n\n$$F = \\mu_{\\text{s}} N = \\mu_{\\text{s}} m g = 0.36 \\times 1.2 \\times 9.8 = 4.2\\ \\text{N} \\approx 4\\ \\text{N}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Use work-energy theorem (or kinematics) with dynamic friction",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "**Method 1 (Work–energy):**\n\n- Dynamic friction force: $F_{\\text{f}} = \\mu_{\\text{d}} m g = 0.28 \\times 1.2 \\times 9.8 = 3.29\\ \\text{N}$.\n- Net work done over the first $0.35\\ \\text{m}$: $W = (14.0 - 3.29) \\times 0.35 = 3.75\\ \\text{J}$.\n- This kinetic energy is dissipated by friction over displacement $d$: $d = \\dfrac{3.75}{3.29} = 1.14\\ \\text{m}$.\n\n*(Method 2 (Kinematics): $a = \\dfrac{14.0 - 3.29}{1.2} = 8.92\\ \\text{m s}^{-2}$, $v = \\sqrt{2(8.92)(0.35)} = 2.50\\ \\text{m s}^{-1}$, and $d = \\dfrac{2.50^2}{2 \\times 0.28 \\times 9.8} = 1.14\\ \\text{m}$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Balance moments about corner V at tipping",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "At the point of tipping about V, the torque of $F$ balances the torque of the box's weight (acting at the centre, $0.030\\ \\text{m}$ from V):\n\n$$\\tau_F = F \\times 0.150, \\qquad \\tau_W = 1.2 \\times 9.8 \\times 0.030$$\n\n$$F \\times 0.150 = 1.2 \\times 9.8 \\times 0.030 \\implies F = 2.4\\ \\text{N}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Compare tipping force with maximum static friction",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The box does not slide because the maximum static friction force ($4.2\\ \\text{N}$) is greater than the tipping force $F$ ($2.4\\ \\text{N}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Ratio of two forces so units cancel; (b) $4.2\\ \\text{N}$; (c) $1.14\\ \\text{m}$; (d)(i) $2.4\\ \\text{N}$; (d)(ii) Maximum static friction ($4.2\\ \\text{N}$) exceeds $F$ ($2.4\\ \\text{N}$)",
+    "msNotes": "In (b), full substitution or answer to 2+ sig figs is required for MP2. In (c), ECF from MP1 is allowed, and marks are awarded from one method only. In (d)(ii), an explicit comparison between F and friction is required.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2025-May-P2-TZ3-Q2",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 2,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (HL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 14,
+    "subtopic": "A.5",
+    "secondarySubtopics": [],
+    "archetype": "Spacetime Diagrams",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q2_p5_fig1.png"
+    ],
+    "statementLatex": "The spacetime diagram shows the $(x, ct)$ axes for an observer on the ground. The $ct'$ axis for a passenger on a train moving relative to the observer and world lines for the back (B) and front (F) of the moving train are also shown. The observer on the ground and the passenger are opposite each other at the origin of the spacetime diagram.\n\nThe train is travelling at $0.5c$.\n\nEvent E is the lighting of a match by the passenger in the train, with coordinates $x = 2\\ \\text{m}$ and $ct = 4\\ \\text{m}$. The light from the match reaches two mirrors at the back and front of the train.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Draw, on the graph, the $x'$ axis for the passenger on the train."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Draw, on the graph, the path of the light emitted from the match to show the events where the light strikes both mirrors. Label the events $\\text{T}_{\\text{B}}$ and $\\text{T}_{\\text{F}}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Explain, with reference to $\\text{T}_{\\text{B}}$ and $\\text{T}_{\\text{F}}$, which person concludes that the light reached both mirrors simultaneously."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "State the length of the train for the observer on the ground."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Draw the x' axis symmetric to ct'",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw a straight line through the origin $(0, 0)$ with gradient $\\dfrac{v}{c} = 0.5$ (passing through $(10, 5)$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Draw light world lines from E at +/- 45 degrees",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From event $\\text{E} = (2,\\ 4)$, draw two light rays with gradients $-1$ (to the left, intersecting world line B at $\\text{T}_{\\text{B}}$) and $+1$ (to the right, intersecting world line F at $\\text{T}_{\\text{F}}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Determine simultaneity from the x' axis orientation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The events are simultaneous for **the passenger** on the train.\n- Because the line joining $\\text{T}_{\\text{B}}$ and $\\text{T}_{\\text{F}}$ is parallel to the $x'$ axis, meaning both events have the same $ct'$ time coordinate in the train's frame (whereas they have different $ct$ coordinates in the ground frame).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Read train length along the x axis",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At $ct = 0$, the world lines B and F cross the $x$ axis at $x = -3\\ \\text{m}$ and $x = +3\\ \\text{m}$, so the length of the train for the ground observer is $6\\ \\text{m}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Line through origin with slope $0.5$; (b) Lines of slope $\\pm 1$ from E meeting B and F at $\\text{T}_{\\text{B}}, \\text{T}_{\\text{F}}$; (c) Simultaneous for the passenger (line $\\text{T}_{\\text{B}}\\text{T}_{\\text{F}}$ is parallel to $x'$); (d) $6\\ \\text{m}$",
+    "msNotes": "In (c), an equivalent explanation based on the events being non-simultaneous for the ground observer is accepted.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2025-May-P2-TZ3-Q3",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 3,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (HL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 15,
+    "subtopic": "B.4",
+    "secondarySubtopics": [
+      "B.3"
+    ],
+    "archetype": "First Law, Entropy & Heat Engines",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q3_p7_fig1.png"
+    ],
+    "statementLatex": "The pressure–volume diagram shows a 3-stage cyclic process of $0.20\\ \\text{moles}$ of an ideal gas in a closed container (pressure $/ 10^5\\ \\text{Pa}$ against volume $/ \\text{m}^3$). $\\text{A–B}$ is an isothermal process. $\\text{C–A}$ is an adiabatic process.\n\nThe following data are available:\n\n- Pressure at $\\text{A} = 2.0 \\times 10^{6}\\ \\text{Pa}$\n- Volume at $\\text{A} = 1.0 \\times 10^{-3}\\ \\text{m}^3$\n- Pressure at $\\text{B} = 2.0 \\times 10^{5}\\ \\text{Pa}$\n- Volume at $\\text{B} = 1.0 \\times 10^{-2}\\ \\text{m}^3$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show that the temperature at C is about $260\\ \\text{K}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Determine the work done by the gas in $\\text{C–A}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Outline why this cycle can be used for a heat engine."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Use adiabatic relation and ideal gas law to find temperature at C",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "For the adiabatic process $\\text{C–A}$ ($P V^{5/3} = \\text{constant}$) with $V_{\\text{C}} = V_{\\text{B}} = 1.0 \\times 10^{-2}\\ \\text{m}^3$:\n\n$$P_{\\text{C}} = \\frac{P_{\\text{A}} V_{\\text{A}}^{5/3}}{V_{\\text{C}}^{5/3}} = \\frac{(2.0 \\times 10^{6})(1.0 \\times 10^{-3})^{5/3}}{(1.0 \\times 10^{-2})^{5/3}} = 43\\,089\\ \\text{Pa}$$\n\nUsing the ideal gas law $P_{\\text{C}} V_{\\text{C}} = n R T_{\\text{C}}$:\n\n$$T_{\\text{C}} = \\frac{43\\,089 \\times 1.0 \\times 10^{-2}}{0.20 \\times 8.31} = 259\\ \\text{K} \\approx 260\\ \\text{K}$$\n\n*(Alternative: Find $T_{\\text{A}} = T_{\\text{B}} = \\dfrac{P_{\\text{B}} V_{\\text{B}}}{nR} = 1200\\ \\text{K}$, then $T_{\\text{C}} = \\dfrac{P_{\\text{C}}}{P_{\\text{B}}} T_{\\text{B}} = \\dfrac{4.31 \\times 10^{4}}{2.0 \\times 10^{5}} \\times 1200 = 258\\ \\text{K}$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find adiabatic work from internal energy change",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since $\\text{C–A}$ is adiabatic ($Q = 0$), by the first law of thermodynamics $W = -\\Delta U = -\\frac{3}{2} n R \\Delta T$:\n\n$$W = -\\frac{3}{2}(0.20)(8.31)(1200 - 259) = -2350\\ \\text{J}$$\n\n*(The work done **by** the gas is $-2350\\ \\text{J}$, since the gas is compressed.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Positive net work done by the gas per cycle",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The work done by the gas during the isothermal expansion $\\text{A–B}$ is greater than the work done on the gas during the adiabatic compression $\\text{C–A}$, so the net work done by the gas over the cycle is positive (clockwise loop on the $P–V$ diagram).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $259\\ \\text{K}$ (or $258\\ \\text{K}$); (b) $-2350\\ \\text{J}$; (c) Net work done by the gas per cycle is positive",
+    "msNotes": "In (a), full substitution or an answer to 3 or more significant figures must be shown.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2025-May-P2-TZ3-Q4",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 4,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (HL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 16,
+    "subtopic": "C.5",
+    "secondarySubtopics": [
+      "C.2"
+    ],
+    "archetype": "Doppler Effect",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q4_p9_fig1.png",
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q4_p9_fig2.png",
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q4_p11_fig1.png"
+    ],
+    "statementLatex": "Sound waves and light waves share wave properties but differ in their physical nature and propagation.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Identify **two** differences between sound waves in air and light waves."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Graph 1 shows the variation of particle displacement $d$ with position $x$ for a travelling sound wave.\n\nGraph 2 shows the variation of particle displacement $d$ with time $t$ for the same travelling sound wave.\n\nState the wavelength and the period of the sound wave."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the speed of the sound wave."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The Doppler effect applies to both sound and light waves.\n\nExplain the Doppler effect."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "A car is moving at constant velocity $v$ between two sources of sound as shown in the diagram. The sources emit sound at $440\\ \\text{Hz}$ and at $540\\ \\text{Hz}$. The driver hears both sounds at the same frequency. The speed of sound is $340\\ \\text{m s}^{-1}$.\n\nDetermine $v$."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "The spectrum of light received from a galaxy shows a peak at a wavelength of $659.0\\ \\text{nm}$. The peak corresponds to an atomic transition in the hydrogen atom that emits a wavelength of $656.1\\ \\text{nm}$ when observed in a laboratory on Earth.\n\nCalculate the velocity of the galaxy with respect to Earth."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "State two differences between sound and light waves",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following:\n\n- Sound waves are longitudinal, whereas light waves are transverse.\n- Sound waves cannot travel through a vacuum (require a medium), whereas light waves can travel through a vacuum.\n- Sound waves propagate via pressure/density variations, whereas light waves propagate via oscillating electric and magnetic fields.\n- The speed of sound depends on the reference frame, whereas the speed of light in vacuum is the same in all inertial reference frames (or speed of sound is much slower than speed of light).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Read wavelength from Graph 1 and period from Graph 2",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- From Graph 1 (5 wavelengths span $3.4\\ \\text{m}$): wavelength $\\lambda = 0.68\\ \\text{m}$.\n- From Graph 2: period $T = 0.002\\ \\text{s}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Calculate wave speed from wavelength and period",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$v = \\frac{\\lambda}{T} = \\frac{0.68}{0.002} = 340\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Mechanism of the Doppler effect",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- There is an apparent change in the observed frequency / wavelength / pitch of a wave\n- caused by compression or stretching of wavefronts due to relative motion between source and observer (so wavefronts are met more or less frequently).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Equate Doppler-shifted frequencies heard by the driver",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The car approaches source A ($440\\ \\text{Hz}$) and recedes from source B ($540\\ \\text{Hz}$):\n\n$$440 \\cdot \\frac{340 + v}{340} = 540 \\cdot \\frac{340 - v}{340}$$\n\n$$440(340 + v) = 540(340 - v) \\implies 980 v = 100 \\times 340 \\implies v = 34.7\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Calculate recession velocity from redshift",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $\\dfrac{v}{c} = \\dfrac{\\Delta \\lambda}{\\lambda_0}$:\n\n$$\\frac{v}{c} = \\frac{659.0 - 656.1}{656.1} = 0.00442$$\n\n$$v = 0.00442 \\times 3.00 \\times 10^{8} = 1.33 \\times 10^{6}\\ \\text{m s}^{-1}\\ \\text{(away from Earth)}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) Longitudinal vs transverse, requires medium vs travels in vacuum (any two); (b)(i) $\\lambda = 0.68\\ \\text{m}$, $T = 0.002\\ \\text{s}$; (b)(ii) $340\\ \\text{m s}^{-1}$; (c)(i) Apparent frequency/wavelength shift due to relative motion; (c)(ii) $34.7\\ \\text{m s}^{-1}$; (c)(iii) $1.33 \\times 10^6\\ \\text{m s}^{-1}$ (or $0.00442c$)",
+    "msNotes": "In (b)(i), 0.67-0.70 m is accepted for wavelength. In (b)(ii), ECF from (b)(i) and values in the range 335-350 m/s are accepted.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2025-May-P2-TZ3-Q5",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 14,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (HL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 14,
+    "topic": 18,
+    "subtopic": "E.1",
+    "secondarySubtopics": [
+      "E.3",
+      "A.2"
+    ],
+    "archetype": "Rutherford Scattering & Nuclear Radius",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Nuclear decay and alpha-particle scattering experiments reveal the mass, energy and size of atomic nuclei.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "A stationary isotope of ${}_{88}\\text{Ra}$ (Radium) decays into $\\text{Rn}$ (Radon) and an alpha particle.\n\nIdentify the proton number of $\\text{Rn}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "The following data are available:\n\n- Atomic mass of $\\text{Ra} = 226.02540\\ \\text{u}$\n- Atomic mass of $\\text{Rn} = 222.01757\\ \\text{u}$\n- Mass of $\\alpha = 4.00260\\ \\text{u}$\n\nShow that the energy released in this decay is about $5\\ \\text{MeV}$."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "Show that about $98\\%$ of the energy released is carried by the alpha particle."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "In an experiment performed by Geiger, Marsden and Rutherford to investigate the atomic structure, alpha particles were directed into a thin metal foil.\n\nDescribe **two** observations of this experiment."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Outline how the experiment was interpreted."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 3,
+        "promptLatex": "In this experiment, ${}^{197}_{79}\\text{Au}$ (gold) foil was used.\n\nCalculate the distance of closest approach for alpha particles of $4.8\\ \\text{MeV}$ in head-on scattering."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 2,
+        "promptLatex": "Calculate $\\dfrac{\\text{radius of }{}^{197}_{79}\\text{Au nucleus}}{\\text{radius of }{}^{27}_{13}\\text{Al (aluminium) nucleus}}$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Conserve charge (proton number) in alpha decay",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "An alpha particle has proton number $2$, so $Z_{\\text{Rn}} = 88 - 2 = 86$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Calculate mass defect and energy released",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$\\Delta m = 226.02540 - 222.01757 - 4.00260 = 0.00523\\ \\text{u}$$\n\n$$E = \\Delta m \\times 931.5 = 0.00523 \\times 931.5 = 4.87\\ \\text{MeV} \\approx 5\\ \\text{MeV}$$\n\n*(Alternative: $(226.02540)(931.5) - (222.01757 + 4.00260)(931.5) = 210542.66 - 210537.79 = 4.87\\ \\text{MeV}$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Share kinetic energy by conservation of momentum",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since the radium nucleus is initially stationary, momentum conservation gives $p_{\\alpha} = p_{\\text{Rn}}$.\n\nUsing $E_{\\text{k}} = \\dfrac{p^2}{2m}$, the kinetic energy ratio is $\\dfrac{E_{\\text{k},\\alpha}}{E_{\\text{k,Rn}}} = \\dfrac{m_{\\text{Rn}}}{m_{\\alpha}} = \\dfrac{222}{4}$, so:\n\n$$\\frac{E_{\\text{k},\\alpha}}{E_{\\text{total}}} = \\frac{222}{222 + 4} = \\frac{222}{226} = 0.982 \\approx 98\\%$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Observations of Geiger-Marsden-Rutherford scattering",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following:\n\n- Most alpha particles passed straight through the foil undeflected.\n- Some alpha particles were scattered/deviated through small/large angles.\n- A very few alpha particles bounced back (scattered through angles greater than $90^{\\circ}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Nuclear model interpretation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- A small, dense **nucleus** was postulated (most of the atom is empty space).\n- The nucleus is **positively charged** (to repel the positively charged alpha particles).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Equate initial kinetic energy to electrostatic potential energy",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Alpha particle energy: $E = 4.8 \\times 10^{6} \\times 1.60 \\times 10^{-19} = 7.68 \\times 10^{-13}\\ \\text{J}$.\n- Charges: $q_{\\text{Au}} = 79 \\times 1.60 \\times 10^{-19} = 1.264 \\times 10^{-17}\\ \\text{C}$ and $q_{\\alpha} = 2 \\times 1.60 \\times 10^{-19} = 3.20 \\times 10^{-19}\\ \\text{C}$.\n- At closest approach $d$, $E = \\dfrac{k q_{\\text{Au}} q_{\\alpha}}{d}$:\n\n$$d = \\frac{8.99 \\times 10^{9} \\times 1.264 \\times 10^{-17} \\times 3.20 \\times 10^{-19}}{7.68 \\times 10^{-13}} = 4.7 \\times 10^{-14}\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Use nuclear radius scaling with nucleon number",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $R = R_0 A^{1/3}$:\n\n$$\\frac{R_{\\text{Au}}}{R_{\\text{Al}}} = \\frac{A_{\\text{Au}}^{1/3}}{A_{\\text{Al}}^{1/3}} = \\frac{197^{1/3}}{27^{1/3}} = 1.9$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $86$; (a)(ii) $4.87\\ \\text{MeV}$; (a)(iii) $222/226 = 0.982$; (b)(i) Most pass undeflected, a few bounce back; (b)(ii) Small, dense, positively charged nucleus; (b)(iii) $4.7 \\times 10^{-14}\\ \\text{m}$; (b)(iv) $1.9$",
+    "msNotes": "In (a)(ii), full substitution or an answer to at least 2 significant figures must be shown.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2025-May-P2-TZ3-Q6",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (HL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 18,
+    "subtopic": "E.2",
+    "secondarySubtopics": [],
+    "archetype": "Photoelectric Effect & Photons",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q6_p17_fig1.png",
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q6_p17_fig2.png"
+    ],
+    "statementLatex": "An electric circuit is used to investigate the photoelectric effect.\n\nA beam of light from a laser of variable wavelength $\\lambda$ and constant intensity $I$ is used to illuminate a curved metallic electrode $\\text{E}$. Another electrode, $\\text{C}$, is near $\\text{E}$. Both electrodes are in vacuum. For each $\\lambda$ tuned in the laser, the voltage across $\\text{CE}$ is raised. The minimum voltage $V_{\\text{s}}$ that shows no current in the ammeter is recorded.\n\nThe graph shows the variation of $V_{\\text{s}}$ with $\\lambda$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show that the work function of the metal used in $\\text{C}$ is about $2.5\\ \\text{eV}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Calculate $V_{\\text{s}}$ when $\\lambda$ is $4.0 \\times 10^{-7}\\ \\text{m}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The laser is now replaced by a monochromatic laser of red light and variable intensity.\n\nAlthough the intensity of the laser is increased significantly, no current is read in the ammeter.\n\nExplain how this observation is consistent with the particle nature of light."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Read threshold wavelength from graph and compute work function",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the graph, $V_{\\text{s}} = 0$ at the threshold wavelength $\\lambda_0 = 5.0 \\times 10^{-7}\\ \\text{m}$.\n\n$$\\Phi = \\frac{hc}{\\lambda_0} = \\frac{1.24 \\times 10^{-6}\\ \\text{eV m}}{5.0 \\times 10^{-7}\\ \\text{m}} = 2.48\\ \\text{eV} \\approx 2.5\\ \\text{eV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Apply Einstein's photoelectric equation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The incident photon energy in $\\text{eV}$ is:\n\n$$E = \\frac{hc}{\\lambda} = \\frac{1.24 \\times 10^{-6}}{4.0 \\times 10^{-7}} = 3.1\\ \\text{eV}$$\n\nTherefore, the stopping voltage is $V_{\\text{s}} = \\dfrac{E - \\Phi}{e} = 3.1 - 2.5 = 0.6\\ \\text{V}$.\n\n*(Alternative in SI units: $\\dfrac{(6.63 \\times 10^{-34})(3.00 \\times 10^{8})}{4.0 \\times 10^{-7}} - 4.0 \\times 10^{-19} = 9.73 \\times 10^{-20}\\ \\text{J}$, giving $V_{\\text{s}} = \\dfrac{9.73 \\times 10^{-20}}{1.60 \\times 10^{-19}} = 0.6\\ \\text{V}$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Photon energy depends on frequency/wavelength, not intensity",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following points:\n\n- In the particle model, photons have energy $E = hf = hc/\\lambda$ related to frequency/wavelength.\n- Increasing the intensity increases the number of photons per second, not the energy of each individual photon.\n- One photon must have sufficient energy ($\\ge \\Phi$) to release an electron (if light were purely a wave, higher intensity would eventually supply enough energy to eject electrons).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $2.48\\ \\text{eV}$ from $\\lambda_0 = 5.0 \\times 10^{-7}\\ \\text{m}$; (b) $0.6\\ \\text{V}$; (c) Photon energy depends on frequency/wavelength, not intensity, so red photons lack sufficient energy to eject electrons",
+    "msNotes": "In (a), full substitution or an answer to 3 or more significant figures is required for MP2.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2025-May-P2-TZ3-Q8",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 8,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 27,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (HL) · Q8",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 20,
+    "topic": 17,
+    "subtopic": "D.4",
+    "secondarySubtopics": [
+      "D.2",
+      "D.3"
+    ],
+    "archetype": "Faraday's & Lenz's Laws",
+    "difficulty": "Hard",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q8_p27_fig1.png",
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q8_p28_fig1.png",
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q8_p29_fig1.png",
+      "assets/pages/physics/phys-hl-2025-May-P2-TZ3_Q8_p31_fig1.png"
+    ],
+    "statementLatex": "A rod, R, lies perpendicular to a uniform magnetic field $B$ of strength $0.50\\ \\text{T}$ directed into the plane of the page. R is connected to a circuit and the electric current $I_{\\text{R}}$ is $2.0\\ \\text{A}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Calculate the magnitude of the force per unit length on R."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Identify on the diagram the direction of the force on R."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "$B$ is removed and a wire Z, carrying a current $I_{\\text{Z}}$, is placed parallel to R, as shown in the diagram.\n\nShow that the magnetic field strength $B_{\\text{R}}$ due to R at a point on Z is\n\n$$B_{\\text{R}} = \\frac{\\mu_0}{2\\pi}\\frac{I_{\\text{R}}}{r}$$\n\nwhere $r$ is the distance between R and Z."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Derive the units of $\\mu_0$ in SI fundamental units."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "A small coil of wire of radius $2.0\\ \\text{cm}$ and $20$ turns is now located with its centre $10.0\\ \\text{cm}$ from R. The current in R is kept constant at $2.0\\ \\text{A}$.\n\nExplain why there is no current induced in the coil."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "The current in R increases at a constant rate from $2.0\\ \\text{A}$ to $10.0\\ \\text{A}$ in $0.5\\ \\text{seconds}$.\n\nCalculate the emf induced in the coil."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Deduce the direction of the current induced in (c)(ii)."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "The coil is made to rotate such that an emf is induced. The graph shows the variation with time of the emf induced in the coil.\n\nThe frequency of rotation is doubled. Draw on the graph the variation with time of the new emf induced."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 3,
+        "promptLatex": "An electron is moving at constant velocity $v = 9.0 \\times 10^{5}\\ \\text{m s}^{-1}$ parallel to a rod T, at a perpendicular distance $d$. T is connected to a cell via a switch. When the switch is closed the electron's path curves with initial radius $r$. The magnetic field strength at the position of the electron at $d$ is $4.0 \\times 10^{-6}\\ \\text{T}$.\n\nCalculate the initial radius of the electron's path."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain the subsequent change in the radius of the electron's path."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate magnetic force per unit length",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$\\frac{F}{L} = B I_{\\text{R}} = 0.50 \\times 2.0 = 1.0\\ \\text{N m}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Apply right-hand palm / Fleming's left-hand rule",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw an arrow perpendicular to rod R pointing **upwards and to the left** (normal to R in the plane of the page, away from the lower-right side).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Combine force per unit length between parallel wires with F/L = B I",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The magnetic force per unit length between the parallel current-carrying wires is:\n\n$$\\frac{F}{L} = \\frac{\\mu_0}{2\\pi}\\frac{I_{\\text{R}} I_{\\text{Z}}}{r} \\quad \\text{and} \\quad \\frac{F}{L} = B_{\\text{R}} I_{\\text{Z}}$$\n\nEquating the two expressions and cancelling $I_{\\text{Z}}$ gives $B_{\\text{R}} = \\dfrac{\\mu_0}{2\\pi}\\dfrac{I_{\\text{R}}}{r}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Express units of vacuum permeability in SI base units",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From $\\mu_0 = \\dfrac{2\\pi r}{I_{\\text{R}} I_{\\text{Z}}} \\dfrac{F}{L}$, the units of $\\mu_0$ are $\\dfrac{\\text{m} \\cdot \\text{N m}^{-1}}{\\text{A}^2} = \\dfrac{\\text{N}}{\\text{A}^2} = \\text{kg m s}^{-2}\\ \\text{A}^{-2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Constant current gives zero rate of change of flux",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Because the current $I_{\\text{R}}$ is constant, the magnetic field produced by the wire is constant.\n- Therefore, the magnetic flux through the coil is constant (no change in flux, so no induced emf/current).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Apply Faraday's law to the changing magnetic flux",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "At distance $r = 0.10\\ \\text{m}$, the change in magnetic field is:\n\n$$\\Delta B = \\frac{\\mu_0}{2\\pi}\\frac{10.0 - 2.0}{0.10} = 2.0 \\times 10^{-5} - 4.0 \\times 10^{-6} = 1.6 \\times 10^{-5}\\ \\text{T}$$\n\nThe change in flux through one turn of area $A = \\pi(0.020)^2$ is:\n\n$$\\Delta \\Phi = A \\Delta B = \\pi (0.020)^2 (1.6 \\times 10^{-5}) = 2.01 \\times 10^{-8}\\ \\text{Wb}$$\n\nWith $N = 20$ turns and $\\Delta t = 0.5\\ \\text{s}$:\n\n$$\\mathcal{E} = N\\frac{\\Delta \\Phi}{\\Delta t} = \\frac{20 \\times 2.01 \\times 10^{-8}}{0.5} = 8.0 \\times 10^{-7}\\ \\text{V}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Apply Lenz's law and right-hand grip rule",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- By the right-hand grip rule, the magnetic field from rod R at the coil (below R) is directed **into the page** and is increasing.\n- By Lenz's law, the induced current creates a magnetic field **out of the page** to oppose this increase, so the induced current is **anticlockwise (counterclockwise)**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Double frequency halves period and doubles peak emf",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since $\\mathcal{E}_0 = N B A \\omega = 2\\pi f N B A$, doubling the frequency $f$:\n\n- halves the period (one full sine cycle in $1$ large square / $5$ small squares instead of $2$ large squares),\n- and doubles the amplitude ($4$ small squares instead of $2$ small squares).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Equate magnetic force to centripetal force",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "$$qvB = \\frac{mv^2}{r} \\implies r = \\frac{mv}{qB}$$\n\n$$r = \\frac{(9.11 \\times 10^{-31})(9.0 \\times 10^{5})}{(1.60 \\times 10^{-19})(4.0 \\times 10^{-6})} = 1.28\\ \\text{m} \\approx 1.3\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Relate radius to decreasing field strength further from the wire",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- As the electron curves away from the wire, the magnetic field strength $B$ (and hence the magnetic force) decreases.\n- Since $r = \\dfrac{mv}{qB}$ with constant speed $v$, the radius of the path **increases**.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $1.0\\ \\text{N m}^{-1}$; (a)(ii) Perpendicular to R, upwards-left; (b)(i) Equate $F/L$; (b)(ii) $\\text{kg m s}^{-2}\\ \\text{A}^{-2}$; (c)(i) Constant $B$ gives constant flux; (c)(ii) $8.0 \\times 10^{-7}\\ \\text{V}$; (c)(iii) Anticlockwise; (d) Sine wave with half period and double amplitude; (e)(i) $1.3\\ \\text{m}$ ($1.28\\ \\text{m}$); (e)(ii) $B$ decreases away from the wire so $r$ increases",
+    "msNotes": "In (b)(i), subscripts must be shown on both I and B for full marks (max 1 mark with incomplete subscripts). In (b)(ii), fractional units kg m / (s^2 A^2) are accepted.",
+    "syllabus2025Fit": "native"
+  }
+]

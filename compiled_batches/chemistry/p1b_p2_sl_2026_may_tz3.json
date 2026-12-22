@@ -1,0 +1,960 @@
+[
+  {
+    "id": "chem-sl-2026-May-P1B-TZ3-Q1",
+    "subtopic": "R2.2",
+    "secondarySubtopics": [
+      "S1.4",
+      "S1.5"
+    ],
+    "archetype": "Collision Theory, Rate Graphs & Maxwell-Boltzmann Curves",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ3_Q1_p3_fig1.png",
+      "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ3_Q1_p4_fig1.png",
+      "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ3_Q1_p6_fig1.png"
+    ],
+    "statementLatex": "A student studied the reaction of hydrochloric acid, $\\text{HCl}$, with solid calcium carbonate, $\\text{CaCO}_3$, using two different methods, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Write an equation, including state symbols, for the reaction."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Deduce the feature of the reaction that allows the rate to be measured with both methods."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "The experimental design required calcium carbonate, $\\text{CaCO}_3$, to be in excess.\n\nCalculate the minimum mass of $\\text{CaCO}_3$, in $\\text{g}$, required when $50.0\\ \\text{cm}^3$ of $0.15\\ \\text{mol dm}^{-3}\\ \\text{HCl}$ are used. Use section 7 of the data booklet."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Using method 1, the student placed the flask with the aqueous $\\text{HCl}$ on the balance and zeroed the balance before adding $0.500\\ \\text{g}$ of $\\text{CaCO}_3$. The mass was recorded every $20\\ \\text{seconds}$ until the end of the reaction.\n\nThe student plotted the results of the average of three trials with uncertainties obtaining the graph shown in the diagram.\n\nDetermine the initial rate of reaction, showing your working on the graph."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The student repeated the experiment using method 2.\n\nCalculate the volume of gas collected in the measuring cylinder when the reaction goes to completion at $T = 20\\ {}^\\circ\\text{C}$ and $P = 1.00 \\times 10^5\\ \\text{Pa}$. Use section 1 of the data booklet and your answer to part (a)(iii).\n\nIf you did not get an answer in part (a)(iii), use $0.250\\ \\text{g}$, although this is not the correct answer."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Using method 2, the student transferred the aqueous $\\text{HCl}$ solution to the flask, added the $\\text{CaCO}_3$ powder, and immediately sealed the flask. The time taken to collect each $10\\ \\text{cm}^3$ of gas was recorded until no further gas was collected. The experiment was repeated three times and raw data was plotted in the graph shown in the diagram.\n\nSuggest, with a reason, which method is more precise. Consider the data in part (b) and part (c)(ii)."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 1,
+        "promptLatex": "State the type of error responsible for the lower precision in the selected method in part (c)(ii), indicating a possible reason for this error."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Balanced chemical equation with state symbols",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**MP1:** Write the balanced chemical equation for the reaction of calcium carbonate with hydrochloric acid:\n\n$$\\text{CaCO}_3\\text{(s)} + 2\\text{HCl(aq)} \\rightarrow \\text{CaCl}_2\\text{(aq)} + \\text{H}_2\\text{O(l)} + \\text{CO}_2\\text{(g)}$$\n\n*(Alternative: ionic equation $\\text{CaCO}_3\\text{(s)} + 2\\text{H}^+\\text{(aq)} \\rightarrow \\text{Ca}^{2+}\\text{(aq)} + \\text{H}_2\\text{O(l)} + \\text{CO}_2\\text{(g)}$.)*\n\n**MP2:** Include the correct state symbols for all reactants and products.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Observable property measured in both methods",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Both methods rely on the **release (or formation) of $\\text{CO}_2$ gas**.\n\nIn Method 1, the escaping gas causes a measurable loss of mass from the open flask; in Method 2, the released gas is collected by water displacement to measure its volume.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Stoichiometric calculation of minimum mass of CaCO3",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**MP1:** Convert the volume of $\\text{HCl(aq)}$ to $\\text{dm}^3$ and calculate the amount of $\\text{HCl}$:\n\n$$n(\\text{HCl}) = 0.0500\\ \\text{dm}^3 \\times 0.15\\ \\text{mol dm}^{-3} = 7.5 \\times 10^{-3}\\ \\text{mol}$$\n\n**MP2:** From the $1:2$ mole ratio between $\\text{CaCO}_3$ and $\\text{HCl}$, calculate the minimum moles and mass of $\\text{CaCO}_3$ (using $M(\\text{CaCO}_3) = 100.09\\ \\text{g mol}^{-1}$ from section 7 of the data booklet):\n\n$$m(\\text{CaCO}_3) = 7.5 \\times 10^{-3}\\ \\text{mol} \\times 0.5 \\times 100.09\\ \\text{g mol}^{-1} = 0.38\\ \\text{g}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Initial rate of reaction from the mass-time graph",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**MP1:** Draw a straight **tangent line** to the curve on the graph at $t = 0\\ \\text{s}$ (passing through $(0, 0.500)$).\n\n**MP2:** Calculate the magnitude of the gradient of the tangent:\n\n$$\\text{rate} = \\left|\\frac{\\Delta m}{\\Delta t}\\right| \\approx 5 \\times 10^{-3}\\ \\text{g s}^{-1}$$\n\n*(Values in the range $4.5 \\times 10^{-3}$ to $5.8 \\times 10^{-3}\\ \\text{g s}^{-1}$ are accepted; the rate must be expressed as a positive value with units.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Ideal gas calculation for the volume of CO2 collected",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**MP1:** Convert the temperature to kelvin:\n\n$$T = 20 + 273 = 293\\ \\text{K} \\quad (\\text{or } 293.15\\ \\text{K})$$\n\n**MP2:** Since $\\text{CaCO}_3$ is in excess ($0.500\\ \\text{g} > 0.38\\ \\text{g}$), $\\text{HCl}$ is the limiting reactant. From (a)(iii), the amount of $\\text{CO}_2$ produced equals the reacted moles of $\\text{CaCO}_3$: $n(\\text{CO}_2) = 3.75 \\times 10^{-3}\\ \\text{mol}$. Using $PV = nRT$ with $R = 8.31\\ \\text{J K}^{-1}\\ \\text{mol}^{-1}$ from section 1 of the data booklet:\n\n$$V = \\frac{nRT}{P} = \\frac{3.75 \\times 10^{-3} \\times 8.31 \\times 293}{100\\ \\text{kPa}} = 0.091\\ \\text{dm}^3$$\n\n**Alternative in $\\text{m}^3$:**\n\n$$V = \\frac{3.75 \\times 10^{-3} \\times 8.31 \\times 293}{1.00 \\times 10^5\\ \\text{Pa}} = 9.1 \\times 10^{-5}\\ \\text{m}^3 \\quad (91\\ \\text{cm}^3)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Comparison of precision between Method 1 and Method 2",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Method 1 is more precise** because the uncertainty of the averaged values is low (indicated by the small error bars on the graph in part (b)), whereas the raw data from the three repeats in Method 2 (part (c)(ii)) is inconsistent and not reproducible.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Error type and cause of lower precision in Method 2",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Random error** is responsible for the lower precision.\n\nA possible reason is any one of the following:\n- Uncertainty in volume measurement using the measuring cylinder\n- Froth, bubbles, or air trapped in the measuring cylinder\n- Loss of $\\text{CO}_2$ gas when inserting the stopper (or by dissolving in water)\n- Reaction time delay when inserting the stopper\n- Loss of solution through fizzing",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** $\\text{CaCO}_3\\text{(s)} + 2\\text{HCl(aq)} \\rightarrow \\text{CaCl}_2\\text{(aq)} + \\text{H}_2\\text{O(l)} + \\text{CO}_2\\text{(g)}$; **(a)(ii)** Release of $\\text{CO}_2$ gas; **(a)(iii)** $0.38\\ \\text{g}$; **(b)** $5 \\times 10^{-3}\\ \\text{g s}^{-1}$ (tangent drawn at $t = 0\\ \\text{s}$); **(c)(i)** $0.091\\ \\text{dm}^3$ ($9.1 \\times 10^{-5}\\ \\text{m}^3$ or $91\\ \\text{cm}^3$); **(c)(ii)** Method 1 is more precise because the uncertainty (error bars) is low, whereas Method 2 repeats are inconsistent; **(c)(iii)** Random error, e.g., loss of gas when inserting the stopper / uncertainty of measuring cylinder reading / froth or air trapped in measuring cylinder / reaction time when inserting stopper / loss of solution through fizzing.",
+    "msNotes": "In (a)(i), accept the ionic equation; do not accept $\\text{H}_2\\text{CO}_3$ as a product for MP1. In (a)(ii), accept formation instead of release, and accept loss of mass AND release of $\\text{CO}_2$/gas. In (a)(iii), award [2] for correct final answer. In (b), do not award MP1 for a line that only joins two data points; accept values from $4.5 \\times 10^{-3}$ to $5.8 \\times 10^{-3}\\ \\text{g s}^{-1}$ for MP2; do not award MP2 for a negative rate; accept correct answer in other units (e.g. $1.14 \\times 10^{-4}\\ \\text{mol s}^{-1}$) if units are stated. In (c)(i), accept $0.091\\text{--}0.093\\ \\text{dm}^3$, $9.1\\text{--}9.3 \\times 10^{-5}\\ \\text{m}^3$, or $91\\text{--}93\\ \\text{cm}^3$; do not award MP2 if the calculated volume is inconsistent with the stated units; award [1 max] for $0.085\\ \\text{dm}^3$ (volume at STP); award [2] for $0.061\\ \\text{dm}^3$ if $0.250\\ \\text{g}$ is used ($n(\\text{CaCO}_3) = 0.250 / 100.09 = 2.50 \\times 10^{-3}\\ \\text{mol}$). In (c)(ii), accept Method 2 less precise AND raw data is inconsistent / not reproducible, or reference to small error bars in Method 1. In (c)(iii), the markscheme ignores any reference to error type and does not accept gas leaks from the system other than while putting the stopper on.",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1B",
+    "tz": "TZ3",
+    "qnum": 1,
+    "pdfFile": "IB Chemistry SL Paper 1B TZ3 May 2026.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Chemistry SL Paper 1B TZ3 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P1B TZ3 (SL) · Q1",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "A",
+    "topic": 27,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 11,
+    "questionType": "data",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-sl-2026-May-P1B-TZ3-Q2",
+    "subtopic": "R3.2",
+    "secondarySubtopics": [
+      "S2.2",
+      "S1.4"
+    ],
+    "archetype": "Oxidation States, Redox Equations & Organic Oxidation/Reduction",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ3_Q2_p7_fig1.png",
+      "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ3_Q2_p7_fig2.png",
+      "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ3_Q2_p8_fig1.png"
+    ],
+    "statementLatex": "The carotenoid content of fresh tomato juice was studied using colorimetry. The structure of one of the carotenoids in a tomato, $\\beta$-carotene, is shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "To separate the carotenoids, the filtered tomato juice was placed in a separating funnel with hexane, $\\text{C}_6\\text{H}_{14}$. After swirling the contents, the two immiscible solutions were collected in separate flasks, as shown in the diagram.\n\nPredict, in terms of intermolecular forces, in which solution the carotenoids will be found."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "An absorption spectrum was used to select the wavelength at which the samples were to be analysed.\n\nDescribe the contents of the required solutions.\n\n- Reference solution:\n- Blank:"
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The obtained absorption spectrum is shown in the diagram.\n\nSuggest, with a reason, the most suitable wavelength for the determination of $\\beta$-carotene."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "The quantitative determination of the carotenoids required the construction of a calibration curve. Suggest **two** requirements for a reliable calibration curve."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Tomatoes also contain ascorbic acid, $\\text{C}_6\\text{H}_8\\text{O}_6$.\n\nThe student determined the content of ascorbic acid by titration with iodine, $\\text{I}_2$. This method is based on the following redox reaction:\n\n$$\\text{C}_6\\text{H}_8\\text{O}_6\\text{(aq)} + \\text{I}_2\\text{(aq)} \\rightarrow \\text{C}_6\\text{H}_6\\text{O}_6\\text{(aq)} + 2\\text{I}^-\\text{(aq)} + 2\\text{H}^+\\text{(aq)}$$\n\nDeduce which species acts as an oxidizing agent writing a half-equation to justify your conclusion."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Starch is added towards the end of the titration.\n\nExplain, with a reason, the use of starch in this titration."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 1,
+        "promptLatex": "For the titration, $10.000\\ \\text{g}$ ($\\pm 0.010\\%$) of tomato juice were placed in a conical flask and diluted with $50\\ \\text{cm}^3$ of water. The titration was performed using a standardized $0.500\\ \\text{mol dm}^{-3}$ ($\\pm 0.30\\%$) solution of iodine, $\\text{I}_2\\text{(aq)}$, and a $25.00\\ \\text{cm}^3$ burette ($\\pm 0.05\\ \\text{cm}^3$). The average volume of titrant was $1.20\\ \\text{cm}^3$.\n\nCalculate the percentage uncertainty of the volume of the titrant showing your working."
+      },
+      {
+        "label": "(c)(iv)",
+        "marks": 1,
+        "promptLatex": "Suggest **one** change in the method to reduce the major source of uncertainty."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Experimental results could be compared to those in a database. Suggest **two** factors that must be considered when comparing **these** experimental results to data from a given source."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Solvent extraction and intermolecular forces",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The carotenoids will be found in the **hexane** ($\\text{C}_6\\text{H}_{14}$) layer because both $\\beta$-carotene (a non-polar hydrocarbon) and hexane have only **London (dispersion) forces** (LDF), whereas $\\beta$-carotene cannot form hydrogen bonds with water in the juice layer.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Contents of reference solution and blank",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Reference solution:** a known concentration of ($\\beta$-)carotene dissolved in hexane ($\\text{C}_6\\text{H}_{14}$). (**MP1**)\n- **Blank:** pure solvent, i.e., hexane ($\\text{C}_6\\text{H}_{14}$). (**MP2**)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Optimal wavelength from the absorption spectrum",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Wavelength:** approximately $450\\ \\text{nm}$ (accept any value in the range $430\\text{--}470\\ \\text{nm}$). (**MP1**)\n- **Reason:** this corresponds to **maximum absorbance**, which gives **maximum sensitivity**. (**MP2**)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Requirements for a reliable calibration curve",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any **two** of the following requirements:\n\n- Use a (minimum of) five different concentrations.\n- The range of concentrations must include the expected sample concentration.\n- The data must be precise (with strong linear correlation, e.g., $R^2 > 0.99$ / close to $1$).\n- Concordant values should be obtained across replicate samples.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Identifying the oxidizing agent with a half-equation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Iodine, $\\text{I}_2\\text{(aq)}$, acts as the **oxidizing agent** because it gains electrons (is reduced from oxidation state $0$ to $-1$):\n\n$$\\text{I}_2\\text{(aq)} + 2\\text{e}^- \\rightarrow 2\\text{I}^-\\text{(aq)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Role of starch in the iodine titration",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Starch acts as an **indicator** (making the end point clearer / easier to detect). (**MP1**)\n- Once all the ascorbic acid has reacted, the excess iodine reacts with starch to form a **blue-black starch–iodine complex** (producing a sharp colour change at the end point). (**MP2**)",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Calculating the percentage uncertainty of the titrant volume",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Reading a burette requires two measurements (initial and final), each with an uncertainty of $\\pm 0.05\\ \\text{cm}^3$, giving a total absolute uncertainty of $2 \\times 0.05\\ \\text{cm}^3 = \\pm 0.10\\ \\text{cm}^3$:\n\n$$\\%\\ \\text{uncertainty} = \\frac{0.10}{1.20} \\times 100 = 8.3\\%$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iv)",
+        "title": "Reducing the major source of uncertainty",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any **one** of the following changes (to increase the titre volume or lower the burette's absolute uncertainty):\n\n- Use a **less concentrated** titrant / iodine ($\\text{I}_2$) solution.\n- **Increase the sample size** (mass of tomato juice).\n- Use a **burette with a lower uncertainty** (higher precision).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Factors when comparing experimental results to a database",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any **two** of the following factors:\n\n- Units of the reported results\n- Reliability of the database / source\n- Analytical method used\n- Uncertainty / accuracy of the results\n- Variety of tomatoes / juice\n- Ripeness of the tomatoes\n- Growing conditions of the tomatoes",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Hexane ($\\text{C}_6\\text{H}_{14}$) layer, as both solute and solvent have only London dispersion forces (and $\\beta$-carotene cannot form hydrogen bonds). **(b)(i)** Reference: known concentration of $\\beta$-carotene in hexane; Blank: hexane. **(b)(ii)** $\\approx 450\\ \\text{nm}$ for maximum absorbance / sensitivity. **(b)(iii)** Any two: at least $5$ concentrations; range includes sample concentration; precise data ($R^2 > 0.99$); concordant replicates. **(c)(i)** $\\text{I}_2\\text{(aq)} + 2\\text{e}^- \\rightarrow 2\\text{I}^-\\text{(aq)}$ ($\\text{I}_2$ is the oxidizing agent). **(c)(ii)** Indicator; forms a blue-black complex with excess $\\text{I}_2$ once all ascorbic acid has reacted. **(c)(iii)** $8.3\\%$. **(c)(iv)** Use less concentrated $\\text{I}_2$, increase sample size, or use a burette with lower uncertainty. **(d)** Any two of units, database reliability, analytical method, uncertainty/accuracy, tomato variety, ripeness, or growing conditions.",
+    "msNotes": "2(a): Accept C6H14 or upper layer for hexane. 2(b)(i): Award ECF from 2(a) for Reference solution: carotene AND water, Blank: water; do not award M2 for hexane if ECF is applied. 2(b)(ii): Accept any value in the range 430-470 nm for M1. 2(b)(iii): Apply List Principle; accept strong correlation / R^2 > 0.99 / close to 1. 2(c)(i): Do not award mark for oxidizing agent without the half-equation. 2(c)(ii): Accept makes the end point easier to detect / clearer or colour changes at end point for M1. 2(c)(iv): Apply List Principle; do not accept 'smaller burette' without reference to precision or uncertainty. 2(d): Apply List Principle.",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1B",
+    "tz": "TZ3",
+    "qnum": 2,
+    "pdfFile": "IB Chemistry SL Paper 1B TZ3 May 2026.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Chemistry SL Paper 1B TZ3 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P1B TZ3 (SL) · Q2",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "A",
+    "topic": 28,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 14,
+    "questionType": "data",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-sl-2026-May-P2-TZ3-Q1",
+    "subtopic": "S1.3",
+    "secondarySubtopics": [
+      "S2.1",
+      "S1.4"
+    ],
+    "archetype": "Electron Configurations, Sublevels & Ionization Energy Trends",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Binary ionic compounds contain metals and non-metals.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 3,
+        "promptLatex": "Explain, using electron configurations, how ions are formed by lithium and chlorine and how these ions form a compound.\n\n$$\\text{Li(s)} + \\frac{1}{2}\\text{Cl}_2\\text{(g)} \\rightarrow \\text{LiCl(s)}$$"
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain why the element chromium, $\\text{Cr}$, is an exception to the Aufbau principle using electron configurations."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "Lithium also forms compounds with polyatomic ions.\n\n$35.0\\ \\text{cm}^3$ of a $0.550\\ \\text{mol dm}^{-3}$ lithium hydroxide, $\\text{LiOH}$, solution is mixed with $35.0\\ \\text{cm}^3$ of $0.250\\ \\text{mol dm}^{-3}$ of an iron(III) nitrate, $\\text{Fe(NO}_3)_3$, solution.\n\nDetermine the limiting reactant and mass of iron(III) hydroxide, $\\text{Fe(OH)}_3$, produced showing your working. Use sections 1 and 7 of the data booklet.\n\n$$3\\text{LiOH(aq)} + \\text{Fe(NO}_3)_3\\text{(aq)} \\rightarrow \\text{Fe(OH)}_3\\text{(s)} + 3\\text{LiNO}_3\\text{(aq)}$$"
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the percentage yield of iron(III) hydroxide from part (b)(i) if $0.542\\ \\text{g}$ of the product was collected.\n\nIf you did not obtain an answer in part (b)(i), use $0.763\\ \\text{g}$, although this is not the correct answer."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Electron configurations, ion formation, and ionic bonding",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "**M1:** State the ground-state electron configurations of the neutral atoms:\n- $\\text{Li}$: $1\\text{s}^2 2\\text{s}^1$\n- $\\text{Cl}$: $1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^5$\n\n**M2:** Describe the electron transfer and resulting ions (or their configurations):\n- $\\text{Li}$ loses $1\\text{e}^-$ **and** $\\text{Cl}$ gains $1\\text{e}^-$ (forming $\\text{Li}^+$ and $\\text{Cl}^-$, with configurations $1\\text{s}^2$ and $1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^6$, respectively).\n\n**M3:** Explain compound formation:\n- The (oppositely charged) $\\text{Li}^+$ and $\\text{Cl}^-$ ions are electrostatically attracted to each other to form the ionic lattice.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Observed electron configuration of chromium and stability",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** State the observed electron configuration of $\\text{Cr}$:\n$$[\\text{Ar}]4\\text{s}^1 3\\text{d}^5$$\n\n**M2:** Explain the energetic reason for the exception:\n- Promoting one $4\\text{s}$ electron to the $3\\text{d}$ sublevel gives a more stable configuration (or a half-occupied $3\\text{d}$ sublevel / half-filled $\\text{d}$-orbitals is more stable due to minimized electron-electron repulsion).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Moles of reactants and limiting reactant",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** Convert volumes to $\\text{dm}^3$ ($35.0\\ \\text{cm}^3 = 0.0350\\ \\text{dm}^3$) and calculate moles of each reactant:\n$$n(\\text{LiOH}) = 0.0350\\ \\text{dm}^3 \\times 0.550\\ \\text{mol dm}^{-3} = 0.0193\\ \\text{mol LiOH}$$\n$$n(\\text{Fe(NO}_3)_3) = 0.0350\\ \\text{dm}^3 \\times 0.250\\ \\text{mol dm}^{-3} = 0.00875\\ \\text{mol Fe(NO}_3)_3$$\n\n**M2:** Compare against the $3:1$ stoichiometric ratio in the balanced equation:\n- $0.00875\\ \\text{mol Fe(NO}_3)_3$ would require $3 \\times 0.00875 = 0.0263\\ \\text{mol LiOH}$, which is greater than the $0.0193\\ \\text{mol}$ available (alternatively, $\\frac{0.0193}{3} = 0.00643\\ \\text{mol Fe(NO}_3)_3$ is needed, which is less than $0.00875\\ \\text{mol}$).\n- Hence, $\\text{LiOH}$ is the limiting reactant.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Mass of iron(III) hydroxide produced",
+        "marks": [
+          "M3"
+        ],
+        "contentLatex": "**M3:** Use the $3:1$ mole ratio between $\\text{LiOH}$ and $\\text{Fe(OH)}_3$ and the molar mass $M(\\text{Fe(OH)}_3) = 55.85 + 3(16.00 + 1.01) = 106.88\\ \\text{g mol}^{-1}$:\n$$n(\\text{Fe(OH)}_3) = \\frac{0.0193\\ \\text{mol}}{3}$$\n$$m(\\text{Fe(OH)}_3) = \\frac{0.0193\\ \\text{mol}}{3} \\times 106.88\\ \\text{g mol}^{-1} = 0.688\\ \\text{g Fe(OH)}_3$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Percentage yield calculation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**M1:** Divide the experimental mass collected by the theoretical mass from part (b)(i) and multiply by $100\\%$:\n$$\\text{Percentage yield} = \\frac{0.542\\ \\text{g}}{0.688\\ \\text{g}} \\times 100\\% = 78.8\\%$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** $\\text{Li}$ ($1\\text{s}^2 2\\text{s}^1$) loses $1\\text{e}^-$ to form $\\text{Li}^+$ ($1\\text{s}^2$) and $\\text{Cl}$ ($1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^5$) gains $1\\text{e}^-$ to form $\\text{Cl}^-$ ($1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^6$); oppositely charged ions are electrostatically attracted.\n\n**(a)(ii)** $[\\text{Ar}]4\\text{s}^1 3\\text{d}^5$; promoting a $4\\text{s}$ electron to the $3\\text{d}$ level gives a more stable half-occupied $\\text{d}$-sublevel.\n\n**(b)(i)** Limiting reactant: $\\text{LiOH}$; mass of $\\text{Fe(OH)}_3 = 0.688\\ \\text{g}$.\n\n**(b)(ii)** $78.8\\%$.",
+    "msNotes": "- **(a)(i):** Accept condensed electron configurations (e.g., $[\\text{He}]2\\text{s}^1$ and $[\\text{Ne}]3\\text{s}^2 3\\text{p}^5$).\n- **(a)(ii):** Accept full electron configuration ($1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^6 4\\text{s}^1 3\\text{d}^5$) OR orbital diagram for M1.\n- **(b)(i):** Award [3] for correct final answer with working. Do not award M2 without justification (comparison using the $3:1$ ratio).\n- **(b)(ii):** If the fallback value $0.763\\ \\text{g}$ is used, the answer is $71.0\\%$.",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 1,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Chemistry SL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P2 TZ3 (SL) · Q1",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 23,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 9,
+    "questionType": "short",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-sl-2026-May-P2-TZ3-Q2",
+    "subtopic": "R2.3",
+    "secondarySubtopics": [
+      "R1.2",
+      "S2.2",
+      "S1.5",
+      "R2.2"
+    ],
+    "archetype": "Dynamic Equilibrium, Le Chatelier's Principle & Reaction Quotient Q",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2026-May-P2-TZ3_Q2_p8_fig1.png"
+    ],
+    "statementLatex": "Nitrogen dioxide is a covalently bonded compound.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Nitrogen monoxide reacts with monatomic oxygen in the atmosphere.\n\nDetermine the enthalpy change, $\\Delta H^\\ominus$, in $\\text{kJ mol}^{-1}$, for the reaction:\n\n$$\\text{NO(g)} + \\text{O(g)} \\rightarrow \\text{NO}_2\\text{(g)}$$\n\ngiven these reactions and enthalpy values:\n\n| Reaction | $\\Delta H^\\ominus / \\text{kJ mol}^{-1}$ |\n| --- | --- |\n| $2\\text{O}_3\\text{(g)} \\rightarrow 3\\text{O}_2\\text{(g)}$ | $-285.4$ |\n| $\\text{O}_2\\text{(g)} \\rightarrow 2\\text{O(g)}$ | $+498.0$ |\n| $\\text{NO(g)} + \\text{O}_3\\text{(g)} \\rightarrow \\text{NO}_2\\text{(g)} + \\text{O}_2\\text{(g)}$ | $-199.9$ |"
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Suggest the value of the bond angle and molecular geometry of ozone based on the Lewis formula:\n\n$$:\\ddot{\\text{O}}=\\ddot{\\text{O}}-\\underset{\\cdot\\cdot}{\\ddot{\\text{O}}}:$$\n\nBond angle: ...\n\nMolecular geometry: ..."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Calculate the volume, in $\\text{dm}^3$, of $1.75\\ \\text{mol}$ of ozone gas at $75.0\\ {}^\\circ\\text{C}$ and $115\\ \\text{kPa}$.\n\nUse sections 1 and 2 of the data booklet."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 1,
+        "promptLatex": "Explain **one** limitation of the ideal gas model."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The decomposition of nitrogen dioxide, $\\text{NO}_2$, is an equilibrium reaction.\n\n$$2\\text{NO}_2\\text{(g)} \\rightleftharpoons 2\\text{NO(g)} + \\text{O}_2\\text{(g)}$$\n\nState the equilibrium constant expression, $K$, for the reaction."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain, with a reason, how increasing the pressure at constant volume and temperature will affect the equilibrium position and the value of the equilibrium constant, $K$.\n\nEquilibrium position: ...\n\nValue of equilibrium constant: ..."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Explain why increasing the temperature will increase the rate of the reaction."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 1,
+        "promptLatex": "Consider the Maxwell–Boltzmann energy distribution curve at temperature $T_1$ shown in the diagram.\n\nSketch a curve on the graph at a higher temperature and label it $T_2$."
+      },
+      {
+        "label": "(b)(v)",
+        "marks": 1,
+        "promptLatex": "State the effect of an increase in temperature from $T_1$ to $T_2$ on the activation energy, $E_\\text{a}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Manipulate the given thermochemical equations",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Reverse and halve the first and second equations to eliminate $\\text{O}_3\\text{(g)}$ and $\\text{O}_2\\text{(g)}$ and obtain $1\\ \\text{mol}$ of $\\text{O(g)}$ as a reactant:\n\n- $\\frac{3}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{O}_3\\text{(g)}$: $\\Delta H_1^\\ominus = \\frac{+285.4}{2} = +142.7\\ \\text{kJ mol}^{-1}$\n- $\\text{O(g)} \\rightarrow \\frac{1}{2}\\text{O}_2\\text{(g)}$: $\\Delta H_2^\\ominus = \\frac{-498.0}{2} = -249.0\\ \\text{kJ mol}^{-1}$\n- $\\text{NO(g)} + \\text{O}_3\\text{(g)} \\rightarrow \\text{NO}_2\\text{(g)} + \\text{O}_2\\text{(g)}$: $\\Delta H_3^\\ominus = -199.9\\ \\text{kJ mol}^{-1}$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(i)",
+        "title": "Sum the enthalpy changes using Hess's Law",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Sum the three equations to obtain $\\text{NO(g)} + \\text{O(g)} \\rightarrow \\text{NO}_2\\text{(g)}$:\n\n$$\\Delta H^\\ominus = +142.7 + (-249.0) + (-199.9) = -306.2\\ \\text{kJ mol}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Deduce bond angle and molecular geometry",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "The central oxygen atom has 3 electron domains (one double bond, one single bond, and one lone pair), giving a trigonal planar electron-domain geometry. Because the lone pair exerts greater repulsion than the bonding pairs, the bond angle is compressed slightly below $120^\\circ$:\n\n- **Bond angle:** $110^\\circ \\le \\text{bond angle} < 120^\\circ$ (for example, $117^\\circ$; actual value is $116.8^\\circ$)\n- **Molecular geometry:** bent / V-shaped / angular",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Apply the ideal gas equation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Convert temperature to kelvin: $T = 75.0 + 273 = 348\\ \\text{K}$ (or $348.15\\ \\text{K}$). Using $PV = nRT$ with $R = 8.31\\ \\text{J K}^{-1}\\text{mol}^{-1}$ and $P = 115\\ \\text{kPa}$ (which directly gives $V$ in $\\text{dm}^3$):\n\n$$V = \\frac{nRT}{P} = \\frac{1.75\\ \\text{mol} \\times 8.31\\ \\text{J K}^{-1}\\text{mol}^{-1} \\times 348\\ \\text{K}}{115\\ \\text{kPa}} = 44.0\\ \\text{dm}^3$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "State a limitation of the ideal gas model",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Any **one** of the following:\n\n- (Gases under) high pressures, where the molecular volume cannot be ignored (compared to the container volume).\n- (Gases) with strong intermolecular forces (IMFs) / at low temperature / at high pressure, where molecular attractions (IMFs) cannot be ignored.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Write the equilibrium constant expression",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "For $2\\text{NO}_2\\text{(g)} \\rightleftharpoons 2\\text{NO(g)} + \\text{O}_2\\text{(g)}$:\n\n$$K = \\frac{[\\text{NO}]^2[\\text{O}_2]}{[\\text{NO}_2]^2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Predict and explain the effect on equilibrium position and K",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **Equilibrium position:** Shifts to the left (towards the reactants) because there are fewer moles of gas on the reactant side ($2\\ \\text{mol}$ of gas vs. $3\\ \\text{mol}$ of gas on the product side).\n- **Value of equilibrium constant:** Remains the same, because $K$ only changes with temperature.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Explain the effect of temperature on reaction rate",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- More particles will possess the necessary activation energy (more particles/collisions have $E \\ge E_\\text{a}$).\n- There are more (successful) collisions per unit time (the frequency of successful collisions increases / a greater proportion of collisions are successful per unit time).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Sketch the Maxwell–Boltzmann curve at higher temperature",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Sketch the $T_2$ curve starting at the origin $(0, 0)$ and remaining asymptotic to the horizontal kinetic energy axis, with its maximum (peak) **lower** and shifted **to the right** of the $T_1$ maximum (so the curve is higher than $T_1$ at energies above $E_\\text{a}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(v)",
+        "title": "State the effect of temperature on activation energy",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "No effect ($E_\\text{a}$ is independent of temperature).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** $-306.2\\ \\text{kJ mol}^{-1}$  |  **(a)(ii)** $110^\\circ \\le \\text{angle} < 120^\\circ$, bent / V-shaped / angular  |  **(a)(iii)** $44.0\\ \\text{dm}^3$  |  **(a)(iv)** At high pressure molecular volume cannot be ignored (or at low $T$/high $P$ IMFs cannot be ignored)  |  **(b)(i)** $K = \\frac{[\\text{NO}]^2[\\text{O}_2]}{[\\text{NO}_2]^2}$  |  **(b)(ii)** Shifts left (fewer moles of gas); $K$ unchanged (depends only on $T$)  |  **(b)(iii)** More particles with $E \\ge E_\\text{a}$ and higher frequency of successful collisions  |  **(b)(iv)** $T_2$ curve starts at origin, peak lower and to the right, asymptotic to $x$-axis  |  **(b)(v)** No effect",
+    "msNotes": "(a)(i) Award [2] for the final correct answer. (a)(ii) Accept any bond angle value in the range 110°–119° (actual value is 116.8°). (b)(ii) Award [1 max] for correct effects without explanations.",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 2,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Chemistry SL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P2 TZ3 (SL) · Q2",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 27,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 13,
+    "questionType": "extended",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-sl-2026-May-P2-TZ3-Q3",
+    "subtopic": "S2.3",
+    "secondarySubtopics": [
+      "S1.2",
+      "S3.1",
+      "R3.2"
+    ],
+    "archetype": "Metallic Bonding, Alloys & Transition Metal Properties",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2026-May-P2-TZ3_Q3_p12_fig1.png"
+    ],
+    "statementLatex": "Iridium is a transition metal.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Iridium has two stable abundant isotopes with an average atomic mass of $192.22\\ \\text{amu}$.\n\n| Isotope | Atomic mass | Percent abundance |\n| :--- | :---: | :---: |\n| Ir-191 | 190.96 | |\n| Ir-193 | 192.96 | |\n\nDetermine the percent abundance of the isotopes showing your work."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "State the number of subatomic particles in $^{193}\\text{Ir}^{4+}$.\n\n| Subatomic particles | Number |\n| :--- | :---: |\n| Protons | |\n| Neutrons | |\n| Electrons | |"
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Sodium and aluminium are metals of the same period.\n\nOutline why the strength of the metallic bond increases from sodium, $\\text{Na}$, to aluminium, $\\text{Al}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Write an equation for the reaction of sodium, $\\text{Na}$, with water, including state symbols."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Outline why the electronegativity of sodium, $\\text{Na}$, is greater than that of caesium, $\\text{Cs}$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Outline **one** reason why alloys are often harder than pure metals."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "State **one** additional property, other than hardness, that could be modified by forming an alloy."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "Metals can be used to design voltaic cells.\n\n$$\\text{Sn(s)} + \\text{Pb}^{2+}\\text{(aq)} \\rightarrow \\text{Sn}^{2+}\\text{(aq)} + \\text{Pb(s)}$$\n\nAnnotate the diagram with the appropriate electrodes, electrolyte solutions, and direction of electron flow."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 3,
+        "promptLatex": "The redox reactions in some voltaic cells can be reversed.\n\nExplain the process of recharging the voltaic cell in part (d)(i)."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Set up weighted average equation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Let $x$ be the fractional abundance of $\\text{Ir-191}$, so $(1 - x)$ is the fractional abundance of $\\text{Ir-193}$:\n\n$$190.96x + 192.96(1 - x) = 192.22$$\n\n(Alternatively, using percentages: $\\frac{190.96x + 192.96(100 - x)}{100} = 192.22$.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(i)",
+        "title": "Solve for percent abundances",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Solving for $x$:\n\n$$-2.00x = 192.22 - 192.96 = -0.74 \\implies x = 0.37$$\n\nConverting to percentages gives **Ir-191: $37\\%$** and **Ir-193: $63\\%$**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Determine protons, neutrons, and electrons",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "From the Periodic Table, iridium has atomic number $Z = 77$. For $^{193}\\text{Ir}^{4+}$:\n- **Protons:** $77$\n- **Neutrons:** $193 - 77 = 116$\n- **Electrons:** $77 - 4 = 73$\n\n| Subatomic Particle | Number |\n| :--- | :---: |\n| Protons | 77 |\n| Neutrons | 116 |\n| Electrons | 73 |",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Compare metallic bonding in Na and Al",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Metallic bond strength increases from $\\text{Na}$ to $\\text{Al}$ because (any two of):\n- aluminium has a smaller (ionic) radius\n- aluminium has more delocalized electrons ($3$ per atom vs $1$ per atom)\n- aluminium has a greater (ionic) charge ($\\text{Al}^{3+}$ vs $\\text{Na}^+$)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Identify products and state symbols",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Sodium reacts with liquid water to produce aqueous sodium hydroxide and hydrogen gas:\n\n$$\\text{Na(s)} + \\text{H}_2\\text{O(l)} \\rightarrow \\text{H}_2\\text{(g)} + \\text{NaOH(aq)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Balance the chemical equation",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Balance hydrogen, sodium, and oxygen atoms:\n\n$$2\\text{Na(s)} + 2\\text{H}_2\\text{O(l)} \\rightarrow \\text{H}_2\\text{(g)} + 2\\text{NaOH(aq)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Compare electronegativity of Na and Cs",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "$\\text{Na}$ has fewer occupied energy levels / a lower shielding effect (than $\\text{Cs}$), OR $\\text{Na}$ has valence electrons closer to the nucleus (than $\\text{Cs}$), so the bonding electrons experience a stronger attraction to the nucleus.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Explain increased hardness of alloys",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Alloys contain ions/atoms of different radii/sizes (added to the metal) that disrupt the regular lattice structure, so the layers cannot slide over each other easily.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "State an additional property modified in alloys",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Any one of:\n- resistance to corrosion\n- melting point\n- density\n- electrical conductivity\n- magnetic behaviour",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Label electrodes and electrolyte solutions",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "In $\\text{Sn(s)} + \\text{Pb}^{2+}\\text{(aq)} \\rightarrow \\text{Sn}^{2+}\\text{(aq)} + \\text{Pb(s)}$, $\\text{Sn}$ is oxidized at the anode and $\\text{Pb}^{2+}$ is reduced at the cathode:\n- **Anode (left electrode):** $\\text{Sn}$\n- **Anode electrolyte (left beaker):** $\\text{Sn}^{2+}$\n- **Cathode (right electrode):** $\\text{Pb}$\n- **Cathode electrolyte (right beaker):** $\\text{Pb}^{2+}$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Indicate direction of electron flow",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Draw an arrow above the external circuit (above the voltmeter) pointing from the **anode ($\\text{Sn}$, left) to the cathode ($\\text{Pb}$, right)**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Connect an external power supply",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Replace the voltmeter with an external battery / power supply.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Reverse the direction of electron flow",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Force / change / reverse the direction of electron flow / current (so electrons flow from the $\\text{Pb}$ electrode toward the $\\text{Sn}$ electrode).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Regenerate the original reactants",
+        "marks": [
+          "M3"
+        ],
+        "contentLatex": "This reverses the redox reaction ($\\text{Sn}^{2+}\\text{(aq)} + \\text{Pb(s)} \\rightarrow \\text{Sn(s)} + \\text{Pb}^{2+}\\text{(aq)}$), which rebuilds/increases the mass of $\\text{Sn}$ at the original anode OR regenerates/increases the concentration of $\\text{Pb}^{2+}$ ions.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** $\\text{Ir-191}: 37\\%$, $\\text{Ir-193}: 63\\%$ | **(a)(ii)** Protons: $77$, Neutrons: $116$, Electrons: $73$ | **(b)(i)** $\\text{Al}$ has a smaller ionic radius, greater ionic charge, and more delocalized electrons | **(b)(ii)** $2\\text{Na(s)} + 2\\text{H}_2\\text{O(l)} \\rightarrow \\text{H}_2\\text{(g)} + 2\\text{NaOH(aq)}$ | **(b)(iii)** $\\text{Na}$ has fewer occupied energy levels / lower shielding / valence electrons closer to nucleus | **(c)(i)** Atoms/ions of different sizes disrupt the lattice so layers cannot slide easily | **(c)(ii)** e.g. resistance to corrosion (or melting point, density, electrical conductivity, magnetic behaviour) | **(d)(i)** Left: $\\text{Sn}$ in $\\text{Sn}^{2+}$; Right: $\\text{Pb}$ in $\\text{Pb}^{2+}$; arrow from $\\text{Sn}$ (anode) to $\\text{Pb}$ (cathode) in external circuit | **(d)(ii)** Replace voltmeter with external power supply, reverse electron flow, regenerating $\\text{Sn}$ mass and $\\text{Pb}^{2+}$ ions.",
+    "msNotes": "(a)(i) Award [2] for correct final answer; award [1 max] for 0.37 and 0.63. (a)(ii) All 3 subatomic particle counts must be correct for [1]. (b)(i) Accept 'Al has more valence electrons' for M2. (b)(iii) Accept 'Na has a smaller (atomic) radius'. (c)(ii) Accept 'wear resistance' or 'boiling point'; ignore malleability, ductility, strength, toughness, lustre, or colour. (d)(i) Do not accept electron-flow arrow drawn through the salt bridge. (d)(ii) Accept diagrams for M1 and M2.",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 3,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Chemistry SL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P2 TZ3 (SL) · Q3",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 24,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 15,
+    "questionType": "extended",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-sl-2026-May-P2-TZ3-Q4",
+    "subtopic": "S3.2",
+    "secondarySubtopics": [
+      "R3.4",
+      "R1.2",
+      "R3.2",
+      "S2.2"
+    ],
+    "archetype": "Functional Groups, IUPAC Nomenclature & Structural/Stereoisomerism",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2026-May-P2-TZ3_Q4_p14_fig2.png",
+      "assets/pages/chemistry/chem-sl-2026-May-P2-TZ3_Q4_p14_fig3.png"
+    ],
+    "statementLatex": "Organic compounds can be produced by a variety of reactions.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Reactions of halogenoalkanes with hydroxide ions are an example of nucleophilic substitution.\n\nDeduce the equation, showing the movement of electrons, for the reaction of 1-bromobutane with sodium hydroxide using curly arrows."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "Butane undergoes combustion:\n\n$$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_3\\text{(g)} + 6\\tfrac{1}{2}\\text{O}_2\\text{(g)} \\rightarrow 4\\text{CO}_2\\text{(g)} + 5\\text{H}_2\\text{O(g)}$$\n\nCalculate the enthalpy change of reaction, $\\Delta H$, in $\\text{kJ mol}^{-1}$, for the combustion of butane.\n\nUse section 12 of the data booklet."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "State the oxidation state for **carbon-1** in butane and carbon in carbon dioxide.\n\n| Compound | Oxidation state |\n| :--- | :--- |\n| $\\mathbf{C}\\text{H}_3\\text{CH}_2\\text{CH}_2\\text{CH}_3$ | |\n| $\\text{CO}_2$ | |"
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The compounds shown in the diagram (propanone and prop-2-en-1-ol) have the same molar mass.\n\nExplain, with reasons, why prop-2-en-1-ol has a higher boiling point than propanone."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "Methane, $\\text{CH}_4$, reacts with chlorine, $\\text{Cl}_2$, to produce chloromethane, $\\text{CH}_3\\text{Cl}$.\n\nDeduce the initiation and **two** propagation steps for the mechanism of this reaction."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Nucleophilic substitution curly-arrow equation",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Show the electron-pair movement and products for the nucleophilic substitution of 1-bromobutane by $\\text{OH}^-$:\n\n- **Curly arrow 1 (MP1):** Draw a curly arrow starting from a lone pair (or negative charge) on the oxygen atom of $\\text{OH}^-$ pointing to the carbon atom attached to $\\text{Br}$ in $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{Br}$.\n- **Curly arrow 2 (MP2):** Draw a curly arrow starting from the $\\text{C}-\\text{Br}$ covalent bond pointing to the bromine atom.\n- **Products (MP3):** Write the products as butan-1-ol and bromide ion:\n\n$$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{Br} + \\text{OH}^- \\rightarrow \\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH} + \\text{Br}^-$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Sum of bond enthalpies of bonds broken and formed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Use average bond enthalpies from section 12 of the data booklet:\n\n- **Bonds broken (MP1):** $3\\ \\text{C}-\\text{C} + 10\\ \\text{C}-\\text{H} + 6.5\\ \\text{O}=\\text{O}$\n\n$$\\Sigma(\\text{bonds broken}) = (3 \\times 346) + (10 \\times 414) + (6.5 \\times 498) = 1038 + 4140 + 3237 = 8415\\ \\text{kJ mol}^{-1}$$\n\n- **Bonds formed (MP2):** $8\\ \\text{C}=\\text{O} + 10\\ \\text{O}-\\text{H}$\n\n$$\\Sigma(\\text{bonds formed}) = (8 \\times 804) + (10 \\times 463) = 6432 + 4630 = 11062\\ \\text{kJ mol}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Enthalpy change of combustion",
+        "marks": [
+          "MP3"
+        ],
+        "contentLatex": "Subtract the total energy released in bond formation from the total energy required for bond breaking:\n\n$$\\Delta H = \\Sigma(\\text{bonds broken}) - \\Sigma(\\text{bonds formed}) = 8415\\ \\text{kJ mol}^{-1} - 11062\\ \\text{kJ mol}^{-1} = -2647\\ \\text{kJ mol}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Oxidation states of carbon",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Carbon-1 in $\\mathbf{C}\\text{H}_3\\text{CH}_2\\text{CH}_2\\text{CH}_3$ (MP1):** Carbon is bonded to three hydrogen atoms (each $+1$) and one carbon atom ($0$ difference in electronegativity), giving an oxidation state of **$-3$**.\n- **Carbon in $\\text{CO}_2$ (MP2):** Each oxygen atom has an oxidation state of $-2$, so for a neutral molecule $x + 2(-2) = 0$, giving carbon an oxidation state of **$+4$**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Comparison of intermolecular forces",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Type of intermolecular forces (MP1):** Prop-2-en-1-ol has **hydrogen bonding** between its molecules (due to the $-\\text{OH}$ group), whereas propanone has **dipole–dipole forces** between its molecules (and cannot form hydrogen bonds with itself).\n- **Relative strength (MP2):** Hydrogen bonds are **stronger** intermolecular forces than dipole–dipole forces, so more energy is required to overcome them, resulting in a higher boiling point for prop-2-en-1-ol.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Free-radical substitution initiation and propagation",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- **Initiation (MP1):** Homolytic fission of $\\text{Cl}_2$ under UV light:\n\n$$\\text{Cl}_2\\ (+\\ hf/\\text{UV}) \\rightarrow 2\\text{Cl}\\bullet$$\n\n- **Propagation step 1 (MP2):**\n\n$$\\text{CH}_4 + \\text{Cl}\\bullet \\rightarrow \\bullet\\text{CH}_3 + \\text{HCl}$$\n\n- **Propagation step 2 (MP3):**\n\n$$\\bullet\\text{CH}_3 + \\text{Cl}_2 \\rightarrow \\text{CH}_3\\text{Cl} + \\text{Cl}\\bullet$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Curly arrow from lone pair/charge on $\\text{OH}^-$ to C-1, curly arrow from $\\text{C}-\\text{Br}$ bond to $\\text{Br}$, forming $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH} + \\text{Br}^-$; **(b)(i)** $-2647\\ \\text{kJ mol}^{-1}$; **(b)(ii)** $-3$ for C-1 in butane, $+4$ for C in $\\text{CO}_2$; **(c)** Prop-2-en-1-ol has hydrogen bonding between molecules whereas propanone has dipole–dipole forces, and hydrogen bonds are stronger; **(d)** Initiation: $\\text{Cl}_2 \\rightarrow 2\\text{Cl}\\bullet$; Propagation: $\\text{CH}_4 + \\text{Cl}\\bullet \\rightarrow \\bullet\\text{CH}_3 + \\text{HCl}$ and $\\bullet\\text{CH}_3 + \\text{Cl}_2 \\rightarrow \\text{CH}_3\\text{Cl} + \\text{Cl}\\bullet$.",
+    "msNotes": "(a) Accept more detailed mechanism (SN1 or SN2) if drawn, although not required. Penalize missing charges only once. Do not award M3 if incorrect isomer. (b)(i) Award [3] for correct final answer. Award [2 max] for final answer of +2647 kJ mol^-1. (b)(ii) Do not accept III or 3- for -3. Accept IV for +4, but do not accept 4+ or 4. (d) Penalize missing radicals once. Do not penalize location of radical dot on species. Do not accept hydrogen radical.",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 4,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Chemistry SL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P2 TZ3 (SL) · Q4",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 25,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 13,
+    "questionType": "extended",
+    "syllabus2025Fit": "native"
+  }
+]

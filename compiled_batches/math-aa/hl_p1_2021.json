@@ -1,59 +1,8 @@
 [
  {
-  "id": "math-aa-hl-2021-Nov-P1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 Nov P1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 1,
-  "section": "A",
-  "marks": 4,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.10",
-  "archetype": "Indefinite Integration & Substitution",
-  "difficulty": "Easy",
-  "pdfFile": "2021-Nov-P1.pdf",
-  "pdfPage": 4,
-  "msFile": "2021-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Given that $\\dfrac{dy}{dx}=\\cos\\!\\left(x-\\dfrac\\pi4\\right)$ and $y=2$ when $x=\\dfrac{3\\pi}4$, find $y$ in terms of $x$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Integrate",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$$y=\\sin\\!\\left(x-\\frac\\pi4\\right)+c$$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Use the initial condition",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$2=\\sin\\frac\\pi2+c\\Rightarrow c=1$, so $$y=\\sin\\!\\left(x-\\frac\\pi4\\right)+1$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$y=\\sin\\!\\left(x-\\dfrac\\pi4\\right)+1$",
-  "msNotes": "Method 2 (definite integral from $x=\\frac{3\\pi}{4}$) is also accepted."
- },
- {
   "id": "math-aa-hl-2021-Nov-P1-Q2",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2021 Nov P1 · Q2",
   "sourceType": "past-paper",
   "year": 2021,
@@ -152,12 +101,15 @@
   "msNotes": "In (c), A1 for the correct shape: two branches in the correct quadrants with asymptotic behaviour.",
   "secondarySubtopics": [
    "SL 2.5"
-  ]
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-Nov-P1-Q3",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2021 Nov P1 · Q3",
   "sourceType": "past-paper",
   "year": 2021,
@@ -212,266 +164,15 @@
    }
   ],
   "finalAnswerLatex": "$x=\\dfrac12$",
-  "msNotes": "The method marks can be earned in any order."
- },
- {
-  "id": "math-aa-hl-2021-Nov-P1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 Nov P1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 4,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 4,
-  "subtopic": "SL 4.11",
-  "archetype": "Conditional Probability & Independence",
-  "difficulty": "Medium",
-  "pdfFile": "2021-Nov-P1.pdf",
-  "pdfPage": 8,
-  "msFile": "2021-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Box 1 contains $5$ red balls and $2$ white balls. Box 2 contains $4$ red balls and $3$ white balls.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "A box is chosen at random and a ball is drawn. Find the probability that the ball is red."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Let $A$ be the event that \\\"box 1 is chosen\\\" and let $R$ be the event that \\\"a red ball is drawn\\\". Determine whether events $A$ and $R$ are independent."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Total probability",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$$\\mathrm P(R)=\\tfrac12\\cdot\\tfrac57+\\tfrac12\\cdot\\tfrac47=\\tfrac9{14}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Compare $\\mathrm P(A\\cap R)$ with $\\mathrm P(A)\\mathrm P(R)$",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(A\\cap R)=\\frac12\\cdot\\frac57=\\frac5{14}$, whereas $\\mathrm P(A)\\mathrm P(R)=\\frac12\\cdot\\frac9{14}=\\frac9{28}$. These differ, so $A$ and $R$ are **not independent** (equivalently $\\mathrm P(R\\mid A)=\\frac57\\ne\\frac9{14}=\\mathrm P(R)$).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $\\dfrac9{14}$ &nbsp; (b) not independent",
-  "msNotes": "Both the conclusion and the reasoning are required for the A2 in (b); do not split the marks.",
-  "secondarySubtopics": [
-   "SL 4.6"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-Nov-P1-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 Nov P1 · Q5",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 5,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.4",
-  "archetype": "Tangents & Normals",
-  "difficulty": "Medium",
-  "pdfFile": "2021-Nov-P1.pdf",
-  "pdfPage": 9,
-  "msFile": "2021-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The function $f$ is defined for all $x\\in\\mathbb{R}$. The line with equation $y=6x-1$ is the tangent to the graph of $f$ at $x=4$. The function $g$ is defined for all $x\\in\\mathbb{R}$ where $g(x)=x^2-3x$ and $h(x)=f(g(x))$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Write down the value of $f'(4)$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Find $f(4)$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Find $h(4)$."
-   },
-   {
-    "label": "(d)",
-    "marks": 3,
-    "promptLatex": "Hence find the equation of the tangent to the graph of $h$ at $x=4$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Gradient of the tangent",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$f'(4)=6$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "The tangent passes through the point on $f$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$f(4)=6(4)-1=23$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Composite",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$g(4)=16-12=4$, so $h(4)=f(g(4))=f(4)=23$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Chain rule",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$h'(x)=g'(x)\\,f'(g(x))$, so $h'(4)=(2\\cdot4-3)f'(4)=5\\times6=30$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Tangent",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$$y-23=30(x-4)\\ \\Rightarrow\\ y=30x-97$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $6$ &nbsp; (b) $23$ &nbsp; (c) $23$ &nbsp; (d) $y=30x-97$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 5.6",
-   "SL 2.5"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-Nov-P1-Q6",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 Nov P1 · Q6",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 6,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 3,
-  "subtopic": "SL 3.8",
-  "archetype": "Solving Trigonometric Equations",
-  "difficulty": "Medium",
-  "pdfFile": "2021-Nov-P1.pdf",
-  "pdfPage": 10,
-  "msFile": "2021-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Show that $2x-3-\\dfrac6{x-1}=\\dfrac{2x^2-5x-3}{x-1}$, $x\\in\\mathbb{R}$, $x\\ne1$."
-   },
-   {
-    "label": "(b)",
-    "marks": 5,
-    "promptLatex": "Hence or otherwise, solve the equation $2\\sin2\\theta-3-\\dfrac6{\\sin2\\theta-1}=0$ for $0\\le\\theta\\le\\pi$, $\\theta\\ne\\dfrac\\pi4$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Common denominator",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$2x-3-\\frac6{x-1}=\\frac{(2x-3)(x-1)-6}{x-1}=\\frac{2x^2-5x+3-6}{x-1}=\\frac{2x^2-5x-3}{x-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Apply part (a) with $x=\\sin2\\theta$",
-    "marks": [
-     "(M1)"
-    ],
-    "contentLatex": "$$\\frac{2\\sin^22\\theta-5\\sin2\\theta-3}{\\sin2\\theta-1}=0\\ \\Rightarrow\\ 2\\sin^22\\theta-5\\sin2\\theta-3=0$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Factorise",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$(2\\sin2\\theta+1)(\\sin2\\theta-3)=0\\Rightarrow\\sin2\\theta=-\\frac12$ (since $\\sin2\\theta=3$ is impossible).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve for $\\theta$",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "With $0\\le2\\theta\\le2\\pi$: $2\\theta=\\frac{7\\pi}6$ or $\\frac{11\\pi}6$, so $$\\theta=\\frac{7\\pi}{12},\\ \\frac{11\\pi}{12}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $\\theta=\\dfrac{7\\pi}{12},\\ \\dfrac{11\\pi}{12}$",
-  "msNotes": "Award A0 for the final mark if additional answers are given; answers must be in radians.",
-  "secondarySubtopics": [
-   "SL 2.7"
-  ]
+  "msNotes": "The method marks can be earned in any order.",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-Nov-P1-Q7",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2021 Nov P1 · Q7",
   "sourceType": "past-paper",
   "year": 2021,
@@ -539,7 +240,10 @@
    }
   ],
   "finalAnswerLatex": "(a) $p<0$ or $p>\\frac34$ &nbsp; (b) $a=-2$",
-  "msNotes": "Condone 'or' replaced with 'and', a comma, or no separator in (a)."
+  "msNotes": "Condone 'or' replaced with 'and', a comma, or no separator in (a).",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-Nov-P1-Q8",
@@ -612,7 +316,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 5.15"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-Nov-P1-Q9",
@@ -693,123 +398,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $a=-\\frac13$, $b=\\frac16$ &nbsp; (b) $|x|<1$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2021-Nov-P1-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 Nov P1 · Q10",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 10,
-  "section": "B",
-  "marks": 16,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.9",
-  "archetype": "Kinematics",
-  "difficulty": "Medium",
-  "pdfFile": "2021-Nov-P1.pdf",
-  "pdfPage": 14,
-  "msFile": "2021-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A particle $\\mathrm P$ moves along the $x$-axis. The velocity of $\\mathrm P$ is $v\\ \\text{m s}^{-1}$ at time $t$ seconds, where $v(t)=4+4t-3t^2$ for $0\\le t\\le3$. When $t=0$, $\\mathrm P$ is at the origin $\\mathrm O$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 7,
-    "promptLatex": "(i) Find the value of $t$ when $\\mathrm P$ reaches its maximum velocity. (ii) Show that the distance of $\\mathrm P$ from $\\mathrm O$ at this time is $\\dfrac{88}{27}$ metres."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Sketch a graph of $v$ against $t$, clearly showing any points of intersection with the axes."
-   },
-   {
-    "label": "(c)",
-    "marks": 5,
-    "promptLatex": "Find the total distance travelled by $\\mathrm P$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Vertex of the velocity parabola",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{dv}{dt}=4-6t=0\\Rightarrow t=\\dfrac23\\ \\text{s}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Integrate velocity",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$$s=\\int v\\,dt=4t+2t^2-t^3\\ (+c),\\quad s(0)=0\\Rightarrow c=0$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Evaluate at $t=\\frac23$",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$s\\!\\left(\\tfrac23\\right)=\\tfrac83+\\tfrac89-\\tfrac8{27}=\\tfrac{72+24-8}{27}=\\tfrac{88}{27}\\ \\text{m}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Sketch $v=4+4t-3t^2=(2-t)(2+3t)$",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "A concave-down parabola on $0\\le t\\le3$ starting at $(0,4)$, crossing the $t$-axis at $t=2$, with vertex at $t=\\frac23$ (where $v=\\frac{16}3$) and ending at $t=3$ (below the axis).",
-    "gdcTip": "Plot $y=4+4x-3x^2$ with window $0\\le x\\le3$ to check the shape."
-   },
-   {
-    "part": "(c)",
-    "title": "Split at the sign change $t=2$",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$$\\int_0^2v\\,dt=\\Big[4t+2t^2-t^3\\Big]_0^2=8,\\qquad\\int_2^3v\\,dt=\\Big[4t+2t^2-t^3\\Big]_2^3=3-8=-5$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Add the magnitudes",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$\\text{total distance}=8+|-5|=13\\ \\text{m}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $t=\\frac23$ s; $s=\\frac{88}{27}$ m &nbsp; (c) $13$ m",
-  "msNotes": "In (b), the last two A marks require a concave-down parabola; the 3 must be clearly indicated on the $t$-axis.",
-  "secondarySubtopics": [
-   "SL 5.5",
-   "SL 2.6"
-  ]
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-Nov-P1-Q11",
@@ -938,7 +528,8 @@
   "secondarySubtopics": [
    "AHL 1.15",
    "AHL 5.13"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-Nov-P1-Q12",
@@ -1086,6 +677,7 @@
   "msNotes": "Other methods for (e) multiply numerator and denominator by the conjugate and rewrite in Cartesian form; the final A mark does not depend on a correct imaginary part.",
   "secondarySubtopics": [
    "AHL 1.13"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

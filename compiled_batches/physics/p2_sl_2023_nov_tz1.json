@@ -1,0 +1,554 @@
+[
+  {
+    "id": "phys-sl-2023-November-P2-TZ1-Q1",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 November 2023.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 2 TZ1 November 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 November P2 TZ1 (SL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 12,
+    "topic": 17,
+    "subtopic": "D.1",
+    "archetype": "Gravitational Force, Field Strength & Orbits",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-November-P2-TZ1_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-sl-2023-November-P2-TZ1_Q1_p6_fig1.png"
+    ],
+    "statementLatex": "A space probe of mass $95\\ \\text{kg}$ is designed to land on the surface of an asteroid. The gravitational field strength $g$ of the asteroid at its surface is $2.7 \\times 10^{-3}\\ \\text{m s}^{-2}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "The radius $r$ of the asteroid is $230\\ \\text{km}$. Calculate the mass of the asteroid."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The probe is carried to the asteroid on board a spacecraft, as shown in the first diagram.\n\nCalculate the weight of the probe when close to the surface of the asteroid."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 3,
+        "promptLatex": "As the probe approaches the surface of the asteroid, a rocket engine is fired to slow its descent. Explain how the engine changes the speed of the probe."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 4,
+        "promptLatex": "A constant force of $12.0\\ \\text{N}$ is exerted by the rocket engine. Determine the time for which the rocket must fire to reduce the speed of the probe from $0.64\\ \\text{m s}^{-1}$ to zero. State your answer to an appropriate number of significant figures."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "As the probe lands, a small stone resting on a rock on the asteroid's surface is projected horizontally from the top of the rock, as shown in the second diagram. The horizontal speed of the stone is $34\\ \\text{m s}^{-1}$ from a height of $1.9\\ \\text{m}$ above the surface of the asteroid.\n\nEstimate the horizontal distance from the stone's point of projection along the line AB at which the stone lands. Ignore the curvature of the asteroid."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "Using $g = \\dfrac{GM}{r^2}$ with $r = 2.3 \\times 10^5\\ \\text{m}$:\n$$M = \\frac{gr^2}{G} = \\frac{2.7 \\times 10^{-3} \\times (2.3 \\times 10^5)^2}{6.67 \\times 10^{-11}} = 2.1 \\times 10^{18}\\ \\text{kg}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "$W = mg = 95 \\times 2.7 \\times 10^{-3} = 0.257\\ \\text{N} \\approx 0.26\\ \\text{N}$ (accept $0.25\\text{–}0.26\\ \\text{N}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (c)(i)",
+        "contentLatex": "**Alternative 1 (Net force):**\n- The engine exerts an upward (opposing) force on the probe.\n- This upward force is greater than the downward weight, giving an upward resultant (net) force.\n- By Newton's second law, this produces an upward acceleration (deceleration), reducing the probe's downward speed.\n\n**Alternative 2 (Newton's third law):**\n- The engine exerts a downward force on the exhaust gas molecules.\n- By Newton's third law, an equal and opposite upward force acts on the probe.\n- By Newton's second law, this net upward force reduces the probe's speed.\n\n**Alternative 3 (Momentum conservation):**\n- The engine imparts downward momentum to the exhaust gas molecules.\n- By conservation of momentum, the probe experiences an equal and opposite upward change in momentum, reducing its speed.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "title": "Part (c)(ii)",
+        "contentLatex": "**Alternative 1 (Impulse–momentum):**\n- Net upward force on the probe: $F_{\\text{net}} = 12.0 - 0.26 = 11.74\\ \\text{N}$.\n- Required change in momentum: $\\Delta p = m \\Delta v = 95 \\times 0.64 = 60.8\\ \\text{N s}$.\n- Time: $t = \\dfrac{\\Delta p}{F_{\\text{net}}} = \\dfrac{60.8}{11.74} = 5.2\\ \\text{s}$, quoted to $2$ significant figures.\n\n**Alternative 2 (Kinematics):**\n- Net force $F_{\\text{net}} = 11.74\\ \\text{N}$, so deceleration $a = \\dfrac{11.74}{95} = 0.124\\ \\text{m s}^{-2}$.\n- Time: $t = \\dfrac{0.64}{0.124} = 5.2\\ \\text{s}$ ($2$ s.f.).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (d)",
+        "contentLatex": "- Time to fall $1.9\\ \\text{m}$ vertically under $g = 2.7 \\times 10^{-3}\\ \\text{m s}^{-2}$:\n$$t = \\sqrt{\\frac{2h}{g}} = \\sqrt{\\frac{2 \\times 1.9}{2.7 \\times 10^{-3}}} = 37.5\\ \\text{s}$$\n- Horizontal distance travelled: $x = v_x t = 34 \\times 37.5 = 1275\\ \\text{m} \\approx 1300\\ \\text{m}$ ($1.3\\ \\text{km}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $2.1 \\times 10^{18}\\ \\text{kg}$; (b) $0.26\\ \\text{N}$; (c)(i) upward thrust exceeds weight, giving net upward force and deceleration; (c)(ii) $5.2\\ \\text{s}$; (d) $1300\\ \\text{m}$ ($1.3\\ \\text{km}$)",
+    "msNotes": "(c)(i) Marks may only be awarded from one alternative; MP3 requires reduction in speed (not just change in speed). (c)(ii) Allow ECF from (b); MP4 is for quoting any calculated answer to 2 s.f. (accept $5.2$ to $5.3\\ \\text{s}$). (d) Award [2] for bald correct answer; allow $1275\\ \\text{m}$ or $1.3\\ \\text{km}$; max [1] if $g = 9.81$ is used (gives $21\\ \\text{m}$).",
+    "legacyTopic": 6,
+    "legacySubtopic": "6.2",
+    "legacyArchetype": "Gravitational Force, Field Strength & Orbits",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.7858
+  },
+  {
+    "id": "phys-sl-2023-November-P2-TZ1-Q2",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 November 2023.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 2 TZ1 November 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 November P2 TZ1 (SL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 16,
+    "subtopic": "C.3",
+    "archetype": "Reflection, Refraction & Snell's Law",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-November-P2-TZ1_Q2_p7_fig1.png"
+    ],
+    "statementLatex": "Monochromatic light enters the base of a plastic beaker that contains water with an oil layer floating on it. A student draws a diagram to show the directions the light takes as it passes through the layers. The student's diagram has one error at position A and one error at position B. The refractive indices of the materials are shown on the diagram.\n\nThe light is refracted at an angle of $32^{\\circ}$ when it enters the plastic layer as shown.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Identify, with a reason, the **error** in the student's diagram for light crossing the plastic–water interface (position A)."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Identify, with a reason, the **error** in the student's diagram for light at the water–oil interface (position B)."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Calculate the angle of incidence at the air–plastic interface."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Calculate the critical angle for the plastic–water interface."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "The student hypothesizes that the partially-reflected ray of light from the bottom surface of the plastic is polarized.\n\nOutline what is meant by polarization."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain how the hypothesis can be tested experimentally."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)(i)",
+        "contentLatex": "- **Error:** The angle of refraction in water should be greater than the angle of incidence in plastic (the ray should refract **away from** the normal, rather than towards it).\n- **Reason:** The ray travels from a higher refractive index / optically denser / slower medium (plastic, $n = 1.60$) to a lower refractive index / optically less dense / faster medium (water, $n = 1.33$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)(ii)",
+        "contentLatex": "- **Error:** Total internal reflection is shown, whereas there should be a transmitted (refracted) ray entering the oil (total internal reflection is not possible here).\n- **Reason:** The ray travels from a lower refractive index / optically less dense / faster medium (water, $n = 1.33$) to a higher refractive index / optically denser / slower medium (oil, $n = 1.47$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "Using Snell's law ($n_{\\text{air}} \\sin i = n_{\\text{plastic}} \\sin r$):\n$$\\frac{\\sin i}{\\sin 32^{\\circ}} = \\frac{1.60}{1.00} \\implies i = \\sin^{-1}(1.60 \\times \\sin 32^{\\circ}) = 58^{\\circ}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)",
+        "contentLatex": "At the critical angle $c$ for plastic ($1.60$) to water ($1.33$), the angle of refraction is $90^{\\circ}$:\n$$\\sin c = \\frac{1.33}{1.60} = 0.831 \\implies c = \\sin^{-1}(0.831) = 56^{\\circ}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (d)(i)",
+        "contentLatex": "Oscillations (of the electric field vector of a transverse wave) are restricted to one plane (the same plane).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (d)(ii)",
+        "contentLatex": "- Place a polarizing filter (analyzer) in the path of the partially-reflected ray and **rotate** it (change its alignment).\n- Observe whether the **transmitted intensity changes** (if polarized, the intensity varies between a maximum and a minimum/zero).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) ray should bend away from normal since $n_{\\text{plastic}} > n_{\\text{water}}$; (a)(ii) TIR cannot occur / transmitted ray into oil since $n_{\\text{water}} < n_{\\text{oil}}$; (b) $58^{\\circ}$; (c) $56^{\\circ}$; (d)(i) oscillations of electric field vector in one plane; (d)(ii) rotate a polarizing filter in the reflected beam and observe intensity changes",
+    "msNotes": "(a)(i) Do not allow $n_1$ unless the medium is identified. (b) Accept $1.0\\ \\text{rad}$ (unit required). (c) Accept $0.98\\ \\text{rad}$ (unit required). (d)(i) Do not allow 'oscillations in one direction'.",
+    "legacyTopic": 4,
+    "legacySubtopic": "4.4",
+    "legacyArchetype": "Reflection, Refraction & Snell's Law",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.7902
+  },
+  {
+    "id": "phys-sl-2023-November-P2-TZ1-Q3",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 3,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 November 2023.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics SL Paper 2 TZ1 November 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 November P2 TZ1 (SL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 15,
+    "subtopic": "B.5",
+    "archetype": "Resistance, Resistivity & Circuits",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-November-P2-TZ1_Q3_p11_fig1.png"
+    ],
+    "statementLatex": "An engineer designs an electric heater to melt ice from the rear window of a car. The heater consists of a single thin metal wire made from a high-resistance alloy. The horizontal parts of the wire are $0.60\\ \\text{m}$ long and are separated by a vertical distance of $0.030\\ \\text{m}$, as shown in the diagram. The heater is designed for a $12\\ \\text{V}$ supply and for an output power of $150\\ \\text{W}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Calculate the resistance of the heater when it is at its working temperature."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "The total length of the metal wire is $5.0\\ \\text{m}$. Calculate the radius of the wire.\n\nResistivity of the high-resistance alloy $= 1.5 \\times 10^{-6}\\ \\Omega\\text{ m}$"
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "The heater is used to clear a layer of ice from the window over an area indicated by the dotted line on the diagram. The water that has melted immediately flows away from the heater. Determine the minimum time required to melt the ice.\n\n- Thickness of ice layer $= 0.50\\ \\text{mm}$\n- Initial temperature of ice $= 0\\ {}^{\\circ}\\text{C}$\n- Density of ice $= 900\\ \\text{kg m}^{-3}$\n- Specific latent heat of fusion of ice $= 0.336\\ \\text{MJ kg}^{-1}$"
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The battery of the car was almost discharged before turning on the heater. Discuss how this is likely to affect your answer to (b)."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Outline **two** reasons why it is important for scientists to research effective solutions for energy storage using battery technology."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (a)(i)",
+        "contentLatex": "Using $P = \\dfrac{V^2}{R}$, the resistance is $R = \\dfrac{12^2}{150} = 0.96\\ \\Omega$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (a)(ii)",
+        "contentLatex": "- Using $\\rho = \\dfrac{RA}{l}$, the cross-sectional area is $A = \\dfrac{\\rho l}{R} = \\dfrac{1.5 \\times 10^{-6} \\times 5.0}{0.96} = 7.8 \\times 10^{-6}\\ \\text{m}^2$.\n- Since $A = \\pi r^2$, the radius is:\n$$r = \\sqrt{\\frac{7.8 \\times 10^{-6}}{\\pi}} = 1.6 \\times 10^{-3}\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "- From the diagram, there are $7$ vertical intervals of $0.030\\ \\text{m}$, giving height $7 \\times 0.030 = 0.21\\ \\text{m}$ and width $0.60\\ \\text{m}$.\n- Mass of ice: $m = \\rho V = 900 \\times 0.60 \\times 0.21 \\times (0.50 \\times 10^{-3}) = 0.0567\\ \\text{kg}$.\n- Energy required to melt the ice at $0\\ {}^{\\circ}\\text{C}$: $Q = mL = 0.0567 \\times (0.336 \\times 10^6) = 1.91 \\times 10^4\\ \\text{J}$.\n- Minimum time: $t = \\dfrac{Q}{P} = \\dfrac{1.91 \\times 10^4}{150} = 127\\ \\text{s} \\approx 130\\ \\text{s}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)",
+        "contentLatex": "**Alternative 1:** The emf of an almost-discharged battery is lower than its nominal $12\\ \\text{V}$, so current and power decrease, resulting in a **longer time**.\n\n**Alternative 2:** The internal resistance of an almost-discharged battery is higher, so current (and terminal p.d./power) decreases, resulting in a **longer time**.\n\n**Alternative 3:** The output power of the battery/heater is lower, so energy is supplied at a slower rate, resulting in a **longer time**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (d)",
+        "contentLatex": "Any two specific reasons from:\n- **Enabling renewables / portable energy:** Allows intermittent energy from renewable sources (solar, wind) to be stored for later use, or enables easy transportation of energy.\n- **Cost reduction:** Making electric vehicles and grid storage more affordable.\n- **Improved storage capacity/lifetime:** Extending the range of electric vehicles or increasing battery lifespan before disposal.\n- **Specific environmental impact:** Reducing the environmental impact of mining materials such as lithium.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $0.96\\ \\Omega$; (a)(ii) $1.6 \\times 10^{-3}\\ \\text{m}$; (b) $130\\ \\text{s}$; (c) longer time because lower emf / higher internal resistance reduces power; (d) e.g. storing intermittent renewable energy for later use; increasing EV range / reducing lithium mining impact",
+    "msNotes": "(a)(ii) ECF from (a)(i). (b) ECF from MP1 and MP2. (c) MP1 and MP2 must come from the same alternative. (d) Do not allow vague statements such as 'more environmentally friendly', 'more sustainable', 'to reduce pollution', or 'to reduce the use of fossil fuels'.",
+    "legacyTopic": 5,
+    "legacySubtopic": "5.2",
+    "legacyArchetype": "Resistance, Resistivity & Circuits",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9214
+  },
+  {
+    "id": "phys-sl-2023-November-P2-TZ1-Q4",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 4,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 November 2023.pdf",
+    "pdfPage": 14,
+    "msFile": "IB Physics SL Paper 2 TZ1 November 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 November P2 TZ1 (SL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 18,
+    "subtopic": "E.1",
+    "archetype": "Atomic Energy Levels & Spectra",
+    "difficulty": "Easy",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The table shows some of the energy levels for a hydrogen atom.\n\n| State | Level | Energy / $\\text{eV}$ |\n| :--- | :---: | :---: |\n| Excited states | $n = 3$ | $-1.51$ |\n| Excited states | $n = 2$ | $-3.40$ |\n| Ground state | $n = 1$ | $-13.6$ |",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Explain how electromagnetic radiation is emitted from a hydrogen atom in an excited state."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "When radiation of wavelength $6.6 \\times 10^{-7}\\ \\text{m}$ is incident on cold hydrogen gas some of it is absorbed by the gas. Determine the initial and final states of the hydrogen atom that are involved in this absorption."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "- An electron (or the atom) transitions to a lower energy state (loses discrete energy).\n- It emits a photon with energy equal to the difference between the two energy levels ($hf = \\Delta E$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "- Energy of an absorbed photon:\n$$E = \\frac{hc}{\\lambda} = \\frac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^8}{6.6 \\times 10^{-7}} = 3.01 \\times 10^{-19}\\ \\text{J}$$\n- Converting to electronvolts: $E = \\dfrac{3.01 \\times 10^{-19}}{1.60 \\times 10^{-19}} = 1.88\\ \\text{eV}$ (or $1.89\\ \\text{eV}$).\n- Comparing with level differences: $E_3 - E_2 = -1.51 - (-3.40) = 1.89\\ \\text{eV}$, so the transition is from **$n = 2$ (initial) to $n = 3$ (final)**.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) electron moves to a lower energy state by emitting a photon; (b) initial state $n = 2$, final state $n = 3$",
+    "msNotes": "(b) A bald statement of $1.88$ or $1.89\\ \\text{eV}$ scores MP1 and MP2; 'use of' requires substitution, not just quoting the formula.",
+    "legacyTopic": 7,
+    "legacySubtopic": "7.1",
+    "legacyArchetype": "Atomic Energy Levels & Spectra",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9881
+  },
+  {
+    "id": "phys-sl-2023-November-P2-TZ1-Q5",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 5,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 November 2023.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics SL Paper 2 TZ1 November 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 November P2 TZ1 (SL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 15,
+    "subtopic": "B.1",
+    "archetype": "Conduction & Black-Body Radiation",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Ceres is a dwarf planet in the asteroid belt. The following data are available:\n- Mean distance of Ceres from the Sun $= 4.4 \\times 10^{11}\\ \\text{m}$\n- Mean power output of the Sun $= 3.8 \\times 10^{26}\\ \\text{W}$",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 3,
+        "promptLatex": "Determine the mean temperature of Ceres assuming that it acts as a black-body radiator."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Ceres has a solid rocky core covered with solid ice. The mean temperature is higher than your answer in (a)(i) because radioactive nuclei in the centre of Ceres are decaying. Outline how the energy from the radioactive decay reaches the surface."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "At the mean temperature of Ceres water undergoes a phase change directly from solid to gas.\n\nCompare the molecular conditions of the solid phase and the gas phase at the same temperature."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "About $160\\ \\text{mol}$ of water are released from the surface of Ceres every second. The maximum surface temperature of Ceres is $-38\\ {}^{\\circ}\\text{C}$. The pressure of the gas immediately after release is $8.9\\ \\text{Pa}$. Determine the volume of water vapour released every second from the surface of Ceres. Assume that the conditions are maintained when the gas is released."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (a)(i)",
+        "contentLatex": "- Solar intensity at Ceres's orbit: $I = \\dfrac{P_{\\text{Sun}}}{4\\pi d^2} = \\dfrac{3.8 \\times 10^{26}}{4\\pi (4.4 \\times 10^{11})^2} = 156\\ \\text{W m}^{-2}$.\n- Averaged over the full spherical surface area ($4\\pi R^2$) vs cross-sectional absorbing area ($\\pi R^2$), the average incident intensity is $\\bar{I} = \\dfrac{156}{4} = 39\\ \\text{W m}^{-2}$.\n- Equating absorbed and radiated black-body intensity ($\\sigma T^4 = 39\\ \\text{W m}^{-2}$):\n$$T = \\left(\\frac{39}{5.67 \\times 10^{-8}}\\right)^{1/4} = 162\\ \\text{K} \\approx 160\\ \\text{K}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)(ii)",
+        "contentLatex": "- The kinetic energy of the radioactive decay products is transferred/converted into thermal (internal) energy in the core.\n- This thermal energy is transferred outwards to the surface primarily by **conduction** through the solid rock and ice.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (b)(i)",
+        "contentLatex": "Any three of the following comparisons:\n- Gas molecules have negligible/much weaker intermolecular forces (bonds) than solid molecules.\n- Gas molecules have much larger intermolecular separations than solid molecules.\n- Gas molecules move freely throughout space, whereas solid molecules vibrate about fixed positions.\n- Because they are at the same temperature, molecules in both phases have the **same average kinetic energy**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (b)(ii)",
+        "contentLatex": "- Convert temperature to kelvin: $T = -38 + 273 = 235\\ \\text{K}$.\n- Using the ideal gas law $pV = nRT$ for $n = 160\\ \\text{mol}$ per second:\n$$V = \\frac{nRT}{p} = \\frac{160 \\times 8.31 \\times 235}{8.9} = 3.5 \\times 10^4\\ \\text{m}^3$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $160\\ \\text{K}$; (a)(ii) kinetic energy of decay products converts to thermal energy, transferred primarily by conduction; (b)(i) gas has weaker intermolecular forces, larger spacing and free motion, with the same average KE; (b)(ii) $3.5 \\times 10^4\\ \\text{m}^3$",
+    "msNotes": "(a)(i) Allow ECF from MP1 and MP2. (b)(i) Accept reverse arguments phrased for solids. (b)(ii) Award [3] for bald correct answer; award [2] for $5.7 \\times 10^3\\ \\text{m}^3$ from using $T$ in Celsius.",
+    "secondarySubtopics": [
+      "B.2",
+      "B.3"
+    ],
+    "legacyTopic": 8,
+    "legacySubtopic": "8.2",
+    "legacyArchetype": "Black-Body Radiation, Albedo & Greenhouse Effect",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  }
+]

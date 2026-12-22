@@ -1,94 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2025-May-P1-TZ2-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P1 TZ2 · Q1",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ2",
-  "qnum": 1,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 2,
-  "subtopic": "SL 2.8",
-  "archetype": "Rational Functions & Asymptotes",
-  "difficulty": "Easy",
-  "pdfFile": "2025-May-P1-TZ2.pdf",
-  "pdfPage": 3,
-  "msFile": "2025-May-P1-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-May-P1-TZ2_p3.png"
-  ],
-  "statementLatex": "The function $f$ is defined by $f(x)=\\dfrac{3x-2}{2x+1}$ for $x\\in\\mathbb{R}$, $x\\ne-\\frac12$. The diagram shows part of the graph of $y=f(x)$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Write down the value of $f(0)$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Write down the equation of the horizontal asymptote."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "The function $g$ is defined by $g(x)=-f(x)$ for $x\\ge0$. Find the range of $g$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Substitute",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$f(0)=-2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Ratio of leading coefficients",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$y=\\frac32$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Reflect in the $x$-axis",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$g(0)=2$, and $g(x)\\to-\\frac32$ as $x\\to\\infty$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Range",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$-\\frac32<y\\le2$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $-2$ &nbsp; (b) $y=\\frac32$ &nbsp; (c) $-\\frac32<g(x)\\le2$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 2.11"
-  ]
- },
- {
   "id": "math-aa-hl-2025-May-P1-TZ2-Q2",
   "subject": "math-aa",
   "level": "HL",
@@ -103,8 +14,8 @@
   "marks": 5,
   "calculator": false,
   "topic": 3,
-  "subtopic": "AHL 3.14",
-  "archetype": "Vector Equation of a Line",
+  "subtopic": "AHL 3.15",
+  "archetype": "Coincident, Parallel, Intersecting & Skew Lines",
   "difficulty": "Easy",
   "pdfFile": "2025-May-P1-TZ2.pdf",
   "pdfPage": 5,
@@ -157,105 +68,19 @@
    }
   ],
   "finalAnswerLatex": "(b) $(5,4,2)$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2025-May-P1-TZ2-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P1 TZ2 · Q3",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ2",
-  "qnum": 3,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 3,
-  "subtopic": "SL 3.5",
-  "archetype": "Unit Circle & Exact Trig Values",
-  "difficulty": "Medium",
-  "pdfFile": "2025-May-P1-TZ2.pdf",
-  "pdfPage": 6,
-  "msFile": "2025-May-P1-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-May-P1-TZ2_p6.png"
-  ],
-  "statementLatex": "The diagram shows a non-right angled triangle ABC with $\\mathrm{AB}=5$, $\\mathrm{BC}=6\\sqrt2$, $\\mathrm{A\\hat CB}=\\theta$ and $\\mathrm{B\\hat AC}=2\\theta$, where $0<\\theta<\\frac\\pi2$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Using the sine rule, show that $\\cos\\theta=\\dfrac{3\\sqrt2}5$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Hence, find $\\sin\\theta$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Point D is located on [AC] such that the area of triangle BCD is $2\\sqrt{14}$. Find DC."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Sine rule",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\dfrac{\\sin\\theta}5=\\dfrac{\\sin2\\theta}{6\\sqrt2}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Double angle",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$6\\sqrt2\\sin\\theta=10\\sin\\theta\\cos\\theta\\Rightarrow\\cos\\theta=\\dfrac{6\\sqrt2}{10}=\\dfrac{3\\sqrt2}5$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Pythagorean identity",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\sin^2\\theta=1-\\frac{18}{25}=\\frac7{25}\\Rightarrow\\sin\\theta=\\dfrac{\\sqrt7}5$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Area of BCD",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\frac12\\cdot6\\sqrt2\\cdot\\mathrm{DC}\\cdot\\frac{\\sqrt7}5=2\\sqrt{14}\\Rightarrow\\mathrm{DC}=\\dfrac{10}3$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $\\frac{\\sqrt7}5$ &nbsp; (c) $\\frac{10}3$",
   "msNotes": "",
+  "legacySubtopic": "AHL 3.14",
+  "legacyTopic": 3,
+  "remapNote": "Moved from AHL 3.14 (Vector Equation of a Line) to AHL 3.15 (Coincident, Parallel, Intersecting & Skew Lines): that is what most marks assess.",
   "secondarySubtopics": [
-   "SL 3.6",
-   "SL 3.2"
-  ]
+   "AHL 3.14"
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P1-TZ2-Q4",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2025 May P1 TZ2 · Q4",
   "sourceType": "past-paper",
   "year": 2025,
@@ -267,8 +92,8 @@
   "marks": 7,
   "calculator": false,
   "topic": 4,
-  "subtopic": "SL 4.6",
-  "archetype": "Venn & Tree Diagrams",
+  "subtopic": "SL 4.11",
+  "archetype": "Conditional Probability & Independence",
   "difficulty": "Medium",
   "pdfFile": "2025-May-P1-TZ2.pdf",
   "pdfPage": 7,
@@ -331,173 +156,15 @@
    }
   ],
   "finalAnswerLatex": "(a) $\\frac13$ &nbsp; (b) $\\frac9{16}$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2025-May-P1-TZ2-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P1 TZ2 · Q5",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ2",
-  "qnum": 5,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 2,
-  "subtopic": "SL 2.7",
-  "archetype": "Quadratic Equations, Inequalities & Discriminant",
-  "difficulty": "Medium",
-  "pdfFile": "2025-May-P1-TZ2.pdf",
-  "pdfPage": 8,
-  "msFile": "2025-May-P1-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The quadratic equation $x^2+kx+15-k=0$ has two distinct real roots.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 5,
-    "promptLatex": "Find the possible values of $k$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the possible values of $k$ in the case where the two distinct real roots are both positive or both negative."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Discriminant positive",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$k^2-4(15-k)>0\\Rightarrow k^2+4k-60>0$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Critical values",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$(k+10)(k-6)=0\\Rightarrow k=-10,\\ 6$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Solve",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$k<-10$ or $k>6$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Same sign needs positive product of roots",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$15-k>0\\Rightarrow k<15$, so $k<-10$ or $6<k<15$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $k<-10$ or $k>6$ &nbsp; (b) $k<-10$ or $6<k<15$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2025-May-P1-TZ2-Q6",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P1 TZ2 · Q6",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ2",
-  "qnum": 6,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.8",
-  "archetype": "Extrema, Optimization & Inflection",
-  "difficulty": "Hard",
-  "pdfFile": "2025-May-P1-TZ2.pdf",
-  "pdfPage": 9,
-  "msFile": "2025-May-P1-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the function $f(x)=\\sqrt{x^2\\ln x+4-x^2}$, where $x\\in\\mathbb{R}$, $x>0$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Show that the distance, $l$, between the origin and any point on the graph of $f$ is given by $l=\\sqrt{x^2\\ln x+4}$."
-   },
-   {
-    "label": "(b)",
-    "marks": 6,
-    "promptLatex": "Hence, find the $x$-coordinate of the point on the graph of $f$ which is closest to the origin."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Distance formula",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$l^2=x^2+\\left(x^2\\ln x+4-x^2\\right)=x^2\\ln x+4$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Set $\\frac{dl}{dx}=0$",
-    "marks": [
-     "(M1)"
-    ],
-    "contentLatex": "$\\dfrac{dl}{dx}=\\frac12\\left(x^2\\ln x+4\\right)^{-\\frac12}\\cdot\\dfrac{d}{dx}\\left(x^2\\ln x+4\\right)$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Chain and product rules",
-    "marks": [
-     "(M1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{d}{dx}\\left(x^2\\ln x+4\\right)=x^2\\cdot\\frac1x+2x\\ln x=x+2x\\ln x$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$x(1+2\\ln x)=0\\Rightarrow\\ln x=-\\frac12\\Rightarrow x=e^{-\\frac12}=\\dfrac1{\\sqrt e}$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$x=e^{-\\frac12}$",
   "msNotes": "",
+  "legacySubtopic": "SL 4.6",
+  "legacyTopic": 4,
+  "remapNote": "Moved from SL 4.6 (Venn & Tree Diagrams) to SL 4.11 (Conditional Probability & Independence): that is what most marks assess. From an HL paper, but every part needs only SL content.",
   "secondarySubtopics": [
-   "SL 5.6"
-  ]
+   "SL 4.6"
+  ],
+  "legacyLevel": "HL",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P1-TZ2-Q7",
@@ -557,7 +224,8 @@
    }
   ],
   "finalAnswerLatex": "$p=2$, $q=-6$",
-  "msNotes": "Alternatively use $f(-1)=0$ and $f'(-1)=0$."
+  "msNotes": "Alternatively use $f(-1)=0$ and $f'(-1)=0$.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P1-TZ2-Q8",
@@ -649,7 +317,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 3.10"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P1-TZ2-Q9",
@@ -719,141 +388,8 @@
    }
   ],
   "finalAnswerLatex": "Proof by contradiction",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2025-May-P1-TZ2-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P1 TZ2 · Q10",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ2",
-  "qnum": 10,
-  "section": "B",
-  "marks": 17,
-  "calculator": false,
-  "topic": 2,
-  "subtopic": "SL 2.5",
-  "archetype": "Composite & Inverse Functions",
-  "difficulty": "Medium",
-  "pdfFile": "2025-May-P1-TZ2.pdf",
-  "pdfPage": 13,
-  "msFile": "2025-May-P1-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-May-P1-TZ2_p13.png"
-  ],
-  "statementLatex": "The function $f$ is defined by $f(x)=4^x$, where $x\\in\\mathbb{R}$. The function $g$ is defined by $g(x)=1+\\log_2x$, where $x\\in\\mathbb{R}^+$. The function $h$ is defined by $h(x)=\\dfrac{4x^2}{2x+1}$, $x\\ne-\\frac12$. Let $R$ be the region enclosed by the graph of $h$ and the $x$-axis, between the lines $x=1$ and $x=3$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find $f^{-1}(8)$. Express your answer in the form $\\frac pq$ where $p,q\\in\\mathbb{Z}$."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "(i) Find an expression for $g^{-1}(x)$. (ii) Describe a sequence of transformations that transforms the graph of $y=g^{-1}(x)$ to the graph of $y=f(x)$."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Show that $(f\\circ g)(x)=4x^2$."
-   },
-   {
-    "label": "(d)",
-    "marks": 7,
-    "promptLatex": "(i) Show that $2x-1+\\dfrac1{2x+1}=\\dfrac{4x^2}{2x+1}$. (ii) Hence or otherwise, find the area of $R$, giving your answer in the form $p+q\\ln r$, where $p,q,r\\in\\mathbb{Q}^+$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Solve $4^x=8$",
-    "marks": [
-     "(A1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$2^{2x}=2^3\\Rightarrow f^{-1}(8)=\\frac32$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Interchange $x$ and $y$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$x=1+\\log_2y\\Rightarrow g^{-1}(x)=2^{x-1}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Transformations",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "Translate $1$ unit left (giving $2^x$), then stretch horizontally with scale factor $\\frac12$ (giving $2^{2x}=4^x$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Composite",
-    "marks": [
-     "M1",
-     "(A1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$f(1+\\log_2x)=4\\cdot4^{\\log_2x}=4\\cdot2^{2\\log_2x}=4\\cdot2^{\\log_2x^2}=4x^2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Common denominator",
-    "marks": [
-     "(A1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$\\dfrac{(2x-1)(2x+1)+1}{2x+1}=\\dfrac{4x^2-1+1}{2x+1}=\\dfrac{4x^2}{2x+1}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Integrate",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$\\displaystyle\\int_1^3\\left(2x-1+\\frac1{2x+1}\\right)dx=\\left[x^2-x+\\tfrac12\\ln(2x+1)\\right]_1^3$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Substitute limits",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\left(6+\\frac12\\ln7\\right)-\\left(0+\\frac12\\ln3\\right)=6+\\frac12\\ln\\frac73$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $\\frac32$ &nbsp; (b)(i) $2^{x-1}$ &nbsp; (d)(ii) $6+\\frac12\\ln\\frac73$",
   "msNotes": "",
-  "secondarySubtopics": [
-   "SL 1.5",
-   "SL 2.11",
-   "SL 5.11"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P1-TZ2-Q11",
@@ -996,7 +532,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $1+\\frac52x-\\frac{25}8x^2+\\frac{125}{16}x^3$ &nbsp; (b) $1+(p-q)x+(q^2-pq)x^2$ &nbsp; (d)(i) $\\frac{23}{21}$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P1-TZ2-Q12",
@@ -1156,6 +693,7 @@
    "AHL 1.12",
    "AHL 1.13",
    "AHL 2.12"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

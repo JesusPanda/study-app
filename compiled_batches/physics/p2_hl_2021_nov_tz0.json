@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "phys-hl-2021-November-P2-TZ0-Q2",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 2,
+    "pdfFile": "IB Physics HL Paper 2 November 2021.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics HL Paper 2 November 2021 markscheme.pdf",
+    "source": "2021 November P2 TZ0 (HL) · Q2",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 12,
+    "topic": 16,
+    "subtopic": "C.4",
+    "secondarySubtopics": [
+      "C.1",
+      "C.3"
+    ],
+    "archetype": "Standing Waves in Strings & Pipes",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q2_p7_fig1.png",
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q2_p8_fig1.png",
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q2_p10_fig1.png"
+    ],
+    "statementLatex": "A longitudinal wave travels in a medium with speed $340\\ \\text{m s}^{-1}$. The graph shows the variation with time $t$ of the displacement $x$ of a particle $\\text{P}$ in the medium ($x / \\mu\\text{m}$ against $t / \\text{ms}$). Positive displacements on the graph correspond to displacements to the right for particle $\\text{P}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate the wavelength of the wave."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Determine, for particle $\\text{P}$, the magnitude and direction of the acceleration at $t = 2.0\\ \\text{ms}$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Another wave travels in the medium. The graph shows the variation with time $t$ of the displacement of each wave at the position of $\\text{P}$ ($x / \\mu\\text{m}$ against $t / \\text{ms}$).\n\nState the phase difference between the two waves."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Identify a time at which the displacement of $\\text{P}$ is zero."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 1,
+        "promptLatex": "Estimate the amplitude of the resultant wave."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "A standing sound wave is established in a tube that is closed at one end and open at the other end. The period of the wave is $T$. The diagram represents the standing wave at $t = 0$ and at $t = \\dfrac{T}{8}$. The wavelength of the wave is $1.20\\ \\text{m}$. Positive displacements mean displacements to the right.\n\nCalculate the length of the tube."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "A particle in the tube has its equilibrium position at the open end of the tube. State and explain the direction of the velocity of this particle at time $t = \\dfrac{T}{8}$."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 1,
+        "promptLatex": "Draw on the diagram the standing wave at time $t = \\dfrac{T}{4}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Read period and calculate wavelength",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the graph, the period is $T = 4.0\\ \\text{ms} = 4.0 \\times 10^{-3}\\ \\text{s}$ (so $f = 250\\ \\text{Hz}$).\n\n$$\\lambda = vT = 340 \\times 4.0 \\times 10^{-3} = 1.36\\ \\text{m} \\approx 1.4\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Acceleration of particle P at t = 2.0 ms",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Angular frequency:\n\n$$\\omega = \\frac{2\\pi}{T} = \\frac{2\\pi}{4.0 \\times 10^{-3}} = 1.57 \\times 10^{3}\\ \\text{rad s}^{-1}$$\n\n- At $t = 2.0\\ \\text{ms}$, the displacement is $x = -6.0\\ \\mu\\text{m}$ (negative extreme, amplitude $x_0 = 6.0 \\times 10^{-6}\\ \\text{m}$), so the magnitude of acceleration is:\n\n$$a = \\omega^2 x_0 = (1.57 \\times 10^{3})^2 \\times 6.0 \\times 10^{-6} = 14.8\\ \\text{m s}^{-2} \\approx 15\\ \\text{m s}^{-2}$$\n\n- Direction: opposite to the displacement (which is negative/left), so the acceleration is **to the right**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Phase difference between the two waves",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "One wave is shifted by $1.0\\ \\text{ms} = \\dfrac{T}{4}$ relative to the other, so the phase difference is $\\dfrac{\\pi}{2}\\ \\text{rad}$ ($90^{\\circ}$), or equivalently $\\dfrac{3\\pi}{2}\\ \\text{rad}$ ($270^{\\circ}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Time when resultant displacement is zero",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "By superposition, $x_{\\text{total}} = x_1 + x_2 = 0$ when the two displacements are equal and opposite, which occurs at $t = 1.5\\ \\text{ms}$ (where $x_1 = -4.2\\ \\mu\\text{m}$ and $x_2 = +4.2\\ \\mu\\text{m}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Amplitude of resultant wave",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At $t = 0.5\\ \\text{ms}$ (and $t = 2.5\\ \\text{ms}$), both waves have displacement $\\approx 4.0\\ \\mu\\text{m}$ (or $\\dfrac{6.0}{\\sqrt{2}} = 4.24\\ \\mu\\text{m}$), giving a resultant amplitude of $8.0\\ \\mu\\text{m}$ (or $8.5\\ \\mu\\text{m}$ from $\\sqrt{6^2 + 6^2} = 8.49\\ \\mu\\text{m}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Length of the closed-open tube",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The diagram shows one node at the closed left end, one node inside the tube, and an antinode at the open right end, which corresponds to $\\dfrac{3}{4}$ of a wavelength:\n\n$$L = \\frac{3}{4}\\lambda = \\frac{3}{4} \\times 1.20 = 0.90\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Velocity direction at the open end at t = T/8",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- From $t = 0$ to $t = T/8$, the displacement at the open end moves from its maximum negative value toward zero (getting less negative, so $\\Delta x > 0$).\n- Therefore the particle's velocity is **to the right**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Standing wave profile at t = T/4",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At $t = \\dfrac{T}{4}$, every particle passes simultaneously through its equilibrium position, so draw a **horizontal straight line** along the equilibrium axis ($x = 0$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $1.4\\ \\text{m}$ ($1.36\\ \\text{m}$); (b) $15\\ \\text{m s}^{-2}$ ($14.8\\ \\text{m s}^{-2}$) to the right; (c)(i) $\\pm\\dfrac{\\pi}{2}$ ($90^{\\circ}$) or $\\dfrac{3\\pi}{2}$ ($270^{\\circ}$); (c)(ii) $1.5\\ \\text{ms}$; (c)(iii) $8.0\\ \\mu\\text{m}$ (or $8.5\\ \\mu\\text{m}$); (d)(i) $0.90\\ \\text{m}$; (d)(ii) to the right (displacement is becoming less negative); (d)(iii) horizontal line along the equilibrium position",
+    "msNotes": "In (c)(iii), $8.0\\ \\mu\\text{m}$ comes from reading the graph intersection ($4.0 + 4.0$) and $8.5\\ \\mu\\text{m}$ comes from the analytical trigonometric sum ($8.49\\ \\mu\\text{m}$).",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 4,
+    "legacySubtopic": "4.2",
+    "legacyArchetype": "Wave Properties & Wave Equation",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-hl-2021-November-P2-TZ0-Q3",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 3,
+    "pdfFile": "IB Physics HL Paper 2 November 2021.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics HL Paper 2 November 2021 markscheme.pdf",
+    "source": "2021 November P2 TZ0 (HL) · Q3",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 17,
+    "subtopic": "D.2",
+    "archetype": "Charge, Coulomb's Law & Electric Fields",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q3_p12_fig1.png",
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q3_p14_fig1.png",
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q3_p14_fig2.png"
+    ],
+    "statementLatex": "Two equal positive fixed point charges $Q = +44\\ \\mu\\text{C}$ and point $\\text{P}$ are at the vertices of an equilateral triangle of side $0.48\\ \\text{m}$, with point $\\text{P}$ at the top vertex above the midpoint of the horizontal base connecting the two charges $Q$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Show that the magnitude of the resultant electric field at $\\text{P}$ is $3\\ \\text{MN C}^{-1}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "State the direction of the resultant electric field at $\\text{P}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Point $\\text{P}$ is now moved closer to the charges.\n\nA point charge $q = -2.0\\ \\mu\\text{C}$ and mass $0.25\\ \\text{kg}$ is placed at $\\text{P}$. When $x$ is small compared to $d$, the magnitude of the net force on $q$ is $F \\approx 115x$.\n\nExplain why $q$ will perform simple harmonic oscillations when it is released."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the period of oscillations of $q$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "An uncharged parallel plate capacitor $\\text{C}$ is connected to a cell of emf $12\\ \\text{V}$, a resistor $\\text{R}$ and another resistor of resistance $20\\ \\text{M}\\Omega$.\n\nAt $t = 0$, the switch is connected to $\\text{X}$. On the axes, draw a sketch graph to show the variation with time of the voltage $V_{\\text{R}}$ across $\\text{R}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "The switch is then connected to $\\text{Y}$ and $\\text{C}$ discharges through the $20\\ \\text{M}\\Omega$ resistor. The voltage $V_{\\text{C}}$ drops to $50\\%$ of its initial value in $5.0\\ \\text{s}$. Determine the capacitance of $\\text{C}$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Vector sum of electric fields at P",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Magnitude of the electric field at $\\text{P}$ from one charge $Q$:\n\n$$E_1 = \\frac{kQ}{r^2} = \\frac{8.99 \\times 10^{9} \\times 44 \\times 10^{-6}}{0.48^2} = 1.717 \\times 10^{6}\\ \\text{N C}^{-1}$$\n\n- By symmetry of the equilateral triangle ($60^{\\circ}$ interior angles, so $30^{\\circ}$ from the vertical), the horizontal components cancel and the vertical components add:\n\n$$E_{\\text{net}} = 2 \\times 1.717 \\times 10^{6} \\times \\cos 30^{\\circ} = 2.97 \\times 10^{6}\\ \\text{N C}^{-1} \\approx 3\\ \\text{MN C}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Direction of the resultant electric field",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Directed vertically upwards (in the plane of the page, away from the midpoint between the two positive charges).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Condition for SHM of negative charge q",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Since $F \\approx 115x$, the restoring force on $q$ is directly proportional to the displacement $x$.\n- Because $q$ is negative and the electric field points away from the midpoint, the attractive force is opposite to the displacement (directed back towards the equilibrium midpoint $x = 0$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Period of oscillation from F = m*omega^2*x",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From $a = \\dfrac{F}{m} = \\omega^2 x$:\n\n$$\\omega^2 = \\frac{115}{0.25} = 460\\ \\text{s}^{-2} \\implies \\omega = 21.45\\ \\text{rad s}^{-1}$$\n\n$$T = \\frac{2\\pi}{\\omega} = \\frac{2\\pi}{21.45} = 0.29\\ \\text{s}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Sketch resistor voltage during charging",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- At $t = 0$, the uncharged capacitor has $V_C = 0$, so the full cell voltage appears across $\\text{R}$: the curve starts at $V_{\\text{R}} = 12\\ \\text{V}$.\n- As the capacitor charges, the current decreases exponentially, so $V_{\\text{R}} = 12 e^{-t/RC}$ decays exponentially (concave up), approaching $0\\ \\text{V}$ asymptotically.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Determine capacitance from half-time of discharge",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $V_C = V_0 e^{-t/(RC)}$ with $V_C / V_0 = \\dfrac{1}{2}$, $t = 5.0\\ \\text{s}$, and $R = 20 \\times 10^{6}\\ \\Omega$:\n\n$$\\frac{1}{2} = e^{-5.0 / (20 \\times 10^{6} C)}$$\n\n$$C = \\frac{5.0}{20 \\times 10^{6} \\ln 2} = 3.6 \\times 10^{-7}\\ \\text{F}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $2.97 \\times 10^{6}\\ \\text{N C}^{-1} \\approx 3\\ \\text{MN C}^{-1}$; (a)(ii) vertically upwards; (b)(i) restoring force is proportional to $x$ and directed towards equilibrium; (b)(ii) $0.29\\ \\text{s}$; (c)(i) exponential decay starting from $12\\ \\text{V}$; (c)(ii) $3.6 \\times 10^{-7}\\ \\text{F}$",
+    "msNotes": "In (c)(i), candidates are not penalized if the exponential curve does not touch the time axis.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 5,
+    "legacySubtopic": "5.1",
+    "legacyArchetype": "Charge, Coulomb's Law & Electric Fields",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.7659
+  },
+  {
+    "id": "phys-hl-2021-November-P2-TZ0-Q4",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 4,
+    "pdfFile": "IB Physics HL Paper 2 November 2021.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics HL Paper 2 November 2021 markscheme.pdf",
+    "source": "2021 November P2 TZ0 (HL) · Q4",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 19,
+    "topic": 18,
+    "subtopic": "E.3",
+    "archetype": "Binding Energy & Mass Defect",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q4_p15_fig1.png"
+    ],
+    "statementLatex": "A nuclear physics question examines nuclear binding energy, alpha decay of plutonium-238, radioisotope power generation on a spacecraft, and the photoelectric effect.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "State what is meant by the binding energy of a nucleus."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Draw, on the axes, a graph to show the variation with nucleon number $A$ of the binding energy per nucleon, $\\dfrac{\\text{BE}}{A}$. Numbers are not required on the vertical axis."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Identify, with a cross, on the graph in (a)(ii), the region of greatest stability."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 1,
+        "promptLatex": "Some unstable nuclei have many more neutrons than protons. Suggest the likely decay for these nuclei."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "Plutonium-238 ($\\text{Pu}$) decays by alpha ($\\alpha$) decay into uranium ($\\text{U}$).\n\nThe following data are available for binding energies per nucleon:\n\n- plutonium: $7.568\\ \\text{MeV}$\n- uranium: $7.600\\ \\text{MeV}$\n- alpha particle: $7.074\\ \\text{MeV}$\n\nShow that the energy released in this decay is about $6\\ \\text{MeV}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The plutonium nucleus is at rest when it decays.\n\nCalculate the ratio $\\dfrac{\\text{kinetic energy of alpha particle}}{\\text{kinetic energy of uranium}}$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 3,
+        "promptLatex": "The energy in (b)(i) can be transferred into electrical energy to run the instruments of a spacecraft. A spacecraft carries $33\\ \\text{kg}$ of pure plutonium-238 at launch. The decay constant of plutonium is $2.50 \\times 10^{-10}\\ \\text{s}^{-1}$.\n\nEstimate the power, in $\\text{kW}$, that is available from the plutonium at launch."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "The spacecraft will take $7.2\\ \\text{years}$ ($2.3 \\times 10^{8}\\ \\text{s}$) to reach a planet in the solar system. Estimate the power available to the spacecraft when it gets to the planet."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "Solar radiation falls onto a metallic surface carried by the spacecraft causing the emission of photoelectrons. The radiation has passed through a filter so it is monochromatic. The spacecraft is moving away from the Sun. State and explain what happens to\n\nthe kinetic energy of an emitted photoelectron."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "the rate at which charge leaves the metallic surface."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Definition of binding energy",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The energy needed to (completely) separate the nucleons (protons and neutrons) of a nucleus (or the energy released when a nucleus is assembled from its constituent nucleons).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Sketch binding energy per nucleon curve",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Curve rises steeply at small $A$ to reach a maximum peak between $A = 50$ and $A = 100$ (around $A \\approx 56$–$62$).\n- After the peak, the curve decreases gradually and smoothly up to $A = 250$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Region of greatest stability",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Mark the cross at the peak (maximum) of the drawn curve (around $A \\approx 56$–$62$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Likely decay for neutron-rich nuclei",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Beta-minus ($\\beta^{-}$) decay (converting a neutron into a proton).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Energy released in alpha decay of Pu-238",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- The decay produces uranium-$234$ ($A = 234$) and an alpha particle ($A = 4$).\n- Energy released equals total binding energy of products minus that of reactant:\n\n$$\\Delta E = (234 \\times 7.600 + 4 \\times 7.074) - (238 \\times 7.568) = 5.51\\ \\text{MeV} \\approx 6\\ \\text{MeV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Ratio of kinetic energies from momentum conservation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since the plutonium nucleus is initially at rest, the alpha particle and uranium nucleus recoil with equal and opposite momenta ($p_{\\alpha} = p_{\\text{U}} = p$), so $E_k = \\dfrac{p^2}{2m}$:\n\n$$\\frac{E_{k,\\alpha}}{E_{k,\\text{U}}} = \\frac{p^2 / (2m_{\\alpha})}{p^2 / (2m_{\\text{U}})} = \\frac{m_{\\text{U}}}{m_{\\alpha}} = \\frac{234}{4} = 58.5 \\quad \\left(\\text{or } \\frac{117}{2}\\right)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Initial thermal power from Pu-238",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Number of $^{238}\\text{Pu}$ nuclei in $33\\ \\text{kg}$:\n\n$$N_0 = \\frac{33 \\times 10^{3}}{238} \\times 6.02 \\times 10^{23} = 8.347 \\times 10^{25}$$\n\n- Initial activity:\n\n$$A_0 = \\lambda N_0 = 2.50 \\times 10^{-10} \\times 8.347 \\times 10^{25} = 2.087 \\times 10^{16}\\ \\text{Bq}$$\n\n- Power available at launch (using $5.51\\ \\text{MeV}$ per decay):\n\n$$P_0 = 2.087 \\times 10^{16} \\times 5.51 \\times 10^{6} \\times 1.60 \\times 10^{-19} = 18.4\\ \\text{kW} \\approx 18\\ \\text{kW}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Power available after 7.2 years",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $P = P_0 e^{-\\lambda t}$ with $t = 2.3 \\times 10^{8}\\ \\text{s}$:\n\n$$P = 18 \\times e^{-2.50 \\times 10^{-10} \\times 2.3 \\times 10^{8}} = 17.0\\ \\text{kW}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Photoelectron kinetic energy as spacecraft recedes",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Stays the same** (neglecting relativistic Doppler shift at spacecraft speeds),\n- because the maximum kinetic energy of emitted photoelectrons depends only on the frequency (or wavelength) of the incident monochromatic radiation (and the metal's work function).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Photocurrent as distance from Sun increases",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Decreases**,\n- because as the spacecraft moves further from the Sun, the radiation intensity falls (inverse-square law) so the number of photons incident per second decreases.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) energy required to separate nucleons; (a)(ii) rises to peak between $A = 50$ and $100$ then falls gently; (a)(iii) cross at peak; (a)(iv) $\\beta^{-}$ decay; (b)(i) $5.51\\ \\text{MeV}$; (b)(ii) $58.5$; (c)(i) $18\\ \\text{kW}$; (c)(ii) $17.0\\ \\text{kW}$; (d)(i) stays the same (depends on light frequency); (d)(ii) decreases (fewer incident photons per second)",
+    "msNotes": "In (c)(i), using $6\\ \\text{MeV}$ gives $20\\ \\text{kW}$ (and $18.8\\ \\text{kW}$ in (c)(ii)), both allowed; $17.4\\ \\text{kW}$ from unrounded $P_0$ in (c)(ii) is also allowed. In (d)(i), answers arguing that kinetic energy decreases due to the Doppler effect score MP2 only (not MP1).",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 7,
+    "legacySubtopic": "7.2",
+    "legacyArchetype": "Binding Energy, Mass Defect, Fission & Fusion",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9272
+  },
+  {
+    "id": "phys-hl-2021-November-P2-TZ0-Q5",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 2 November 2021.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Physics HL Paper 2 November 2021 markscheme.pdf",
+    "source": "2021 November P2 TZ0 (HL) · Q5",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 17,
+    "subtopic": "D.4",
+    "archetype": "Faraday's & Lenz's Laws",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q5_p19_fig1.png",
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q5_p19_fig2.png",
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q5_p20_fig1.png"
+    ],
+    "statementLatex": "A square loop of side $5.0\\ \\text{cm}$ enters a region of uniform magnetic field at $t = 0$. The loop exits the region of magnetic field at $t = 3.5\\ \\text{s}$. The magnetic field strength is $0.94\\ \\text{T}$ and is directed into the plane of the paper. The magnetic field extends over a length $65\\ \\text{cm}$. The speed of the loop is constant.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that the speed of the loop is $20\\ \\text{cm s}^{-1}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Sketch graphs, on the axes, to show the variation with time of\n\nthe magnetic flux linkage $\\Phi$ in the loop ($\\Phi / \\text{Wb}$ against $t / \\text{s}$)."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "the magnitude of the emf induced in the loop ($\\text{emf} / \\text{V}$ against $t / \\text{s}$)."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "There are $85$ turns of wire in the loop. Calculate the maximum induced emf in the loop."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "The resistance of the loop is $2.4\\ \\Omega$. Calculate the magnitude of the magnetic force on the loop as it enters the region of magnetic field."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "Show that the energy dissipated in the loop from $t = 0$ to $t = 3.5\\ \\text{s}$ is $0.13\\ \\text{J}$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "The mass of the wire is $18\\ \\text{g}$. The specific heat capacity of copper is $385\\ \\text{J kg}^{-1}\\ \\text{K}^{-1}$. Estimate the increase in temperature of the wire."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Total distance travelled and speed",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From entering at $t = 0$ to completely exiting at $t = 3.5\\ \\text{s}$, the loop travels $65 + 5.0 = 70\\ \\text{cm}$:\n\n$$v = \\frac{70}{3.5} = 20\\ \\text{cm s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Sketch magnetic flux linkage versus time",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The loop takes $\\dfrac{5.0}{20} = 0.25\\ \\text{s}$ to enter and $0.25\\ \\text{s}$ to exit, so draw a trapezoid: rising linearly from $0$ at $t = 0$ to a constant plateau at $t = 0.25\\ \\text{s}$, staying constant until $t = 3.25\\ \\text{s}$, then decreasing linearly back to $0$ at $t = 3.50\\ \\text{s}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Sketch magnitude of induced emf versus time",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since $|\\varepsilon| = \\left|\\dfrac{\\Delta \\Phi}{\\Delta t}\\right|$, draw two equal positive rectangular pulses: constant non-zero height from $t = 0$ to $0.25\\ \\text{s}$, zero from $0.25\\ \\text{s}$ to $3.25\\ \\text{s}$, and the same constant non-zero height from $t = 3.25\\ \\text{s}$ to $3.50\\ \\text{s}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Maximum induced emf in the 85-turn coil",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "ALTERNATIVE 1:\n\n- Maximum flux linkage:\n\n$$\\Phi_{\\max} = N B A = 85 \\times 0.94 \\times (5.0 \\times 10^{-2})^2 = 0.1998\\ \\text{Wb} \\approx 0.20\\ \\text{Wb}$$\n\n- Induced emf during entry ($\\Delta t = 0.25\\ \\text{s}$):\n\n$$\\varepsilon = \\frac{0.20}{0.25} = 0.80\\ \\text{V}$$\n\nALTERNATIVE 2:\n\n- Induced emf per turn: $B v L = 0.94 \\times 0.20 \\times 0.050 = 0.0094\\ \\text{V}$.\n- Total emf: $\\varepsilon = 85 \\times 0.0094 = 0.80\\ \\text{V}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Magnetic retarding force during entry",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Induced current: $I = \\dfrac{\\varepsilon}{R} = \\dfrac{0.80}{2.4} = 0.333\\ \\text{A}$.\n- Magnetic force on the leading edge of $85$ wires:\n\n$$F = N B I L = 85 \\times 0.94 \\times 0.333 \\times 0.050 = 1.3\\ \\text{N}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Total energy dissipated during entry and exit",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Current flows only while entering ($0.25\\ \\text{s}$) and exiting ($0.25\\ \\text{s}$), for a total duration of $t = 0.50\\ \\text{s}$.\n- Energy dissipated:\n\n$$E = F v t = 1.3 \\times 0.20 \\times 0.50 = 0.13\\ \\text{J} \\quad (\\text{or } E = V I t = 0.80 \\times 0.333 \\times 0.50 = 0.13\\ \\text{J})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Temperature rise of the copper wire",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $E = m c \\Delta T$ with $m = 0.018\\ \\text{kg}$:\n\n$$\\Delta T = \\frac{0.13}{0.018 \\times 385} = 1.9 \\times 10^{-2}\\ \\text{K}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $70 / 3.5 = 20\\ \\text{cm s}^{-1}$; (b)(i) trapezoid from $0$ to $0.25\\ \\text{s}$, flat to $3.25\\ \\text{s}$, down to $0$ at $3.50\\ \\text{s}$; (b)(ii) two equal pulses on $[0, 0.25\\ \\text{s}]$ and $[3.25, 3.50\\ \\text{s}]$; (c)(i) $0.80\\ \\text{V}$; (c)(ii) $1.3\\ \\text{N}$; (d)(i) $0.13\\ \\text{J}$; (d)(ii) $1.9 \\times 10^{-2}\\ \\text{K}$",
+    "msNotes": "In (b)(ii), vertical lines on the pulses are not necessary to score, and ECF from (b)(i) is allowed. In (d)(i), justification for using $t = 0.50\\ \\text{s}$ (entry plus exit) is required.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 11,
+    "legacySubtopic": "11.1",
+    "legacyArchetype": "Faraday's & Lenz's Laws",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9742
+  },
+  {
+    "id": "phys-hl-2021-November-P2-TZ0-Q6",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 6,
+    "pdfFile": "IB Physics HL Paper 2 November 2021.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Physics HL Paper 2 November 2021 markscheme.pdf",
+    "source": "2021 November P2 TZ0 (HL) · Q6",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 14,
+    "topic": 15,
+    "subtopic": "B.2",
+    "secondarySubtopics": [
+      "D.1",
+      "B.3"
+    ],
+    "archetype": "Greenhouse Effect, Albedo & Energy Balance",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Titan is a moon of Saturn. The Titan-Sun distance is $9.3$ times greater than the Earth-Sun distance.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Show that the intensity of the solar radiation at the location of Titan is $16\\ \\text{W m}^{-2}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "Titan has an atmosphere of nitrogen. The albedo of the atmosphere is $0.22$. The surface of Titan may be assumed to be a black body. Explain why the **average** intensity of solar radiation **absorbed** by the whole surface of Titan is $3.1\\ \\text{W m}^{-2}$."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Show that the equilibrium surface temperature of Titan is about $90\\ \\text{K}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The mass of Titan is $0.025$ times the mass of the Earth and its radius is $0.404$ times the radius of the Earth. The escape speed from Earth is $11.2\\ \\text{km s}^{-1}$. Show that the escape speed from Titan is $2.8\\ \\text{km s}^{-1}$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The orbital radius of Titan around Saturn is $R$ and the period of revolution is $T$.\n\nShow that $T^2 = \\dfrac{4\\pi^2 R^3}{GM}$ where $M$ is the mass of Saturn."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "The orbital radius of Titan around Saturn is $1.2 \\times 10^{9}\\ \\text{m}$ and the orbital period is $15.9\\ \\text{days}$. Estimate the mass of Saturn."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "The molar mass of nitrogen is $28\\ \\text{g mol}^{-1}$.\n\nShow that the mass of a nitrogen molecule is $4.7 \\times 10^{-26}\\ \\text{kg}$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "Estimate the root mean square speed of nitrogen molecules in the Titan atmosphere. Assume an atmosphere temperature of $90\\ \\text{K}$."
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "Discuss, by reference to the answer in (b), whether it is likely that Titan will lose its atmosphere of nitrogen."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Solar intensity at Titan using inverse-square law",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using the solar constant at Earth $S_0 = 1360\\ \\text{W m}^{-2}$:\n\n$$I = \\frac{1360}{9.3^2} = 15.7\\ \\text{W m}^{-2} \\approx 16\\ \\text{W m}^{-2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Average absorbed intensity over Titan's surface",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- The cross-sectional area exposed to sunlight ($\\pi r^2$) is $\\dfrac{1}{4}$ of Titan's total spherical surface area ($4\\pi r^2$).\n- With albedo $\\alpha = 0.22$, the fraction absorbed is $(1 - 0.22) = 0.78$.\n- Average absorbed intensity:\n\n$$I_{\\text{abs}} = 0.78 \\times 0.25 \\times 15.7 = 3.07\\ \\text{W m}^{-2} \\approx 3.1\\ \\text{W m}^{-2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Equilibrium temperature from Stefan-Boltzmann law",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Equating emitted black-body intensity $\\sigma T^4$ to absorbed intensity $3.07\\ \\text{W m}^{-2}$:\n\n$$T = \\left(\\frac{3.07}{5.67 \\times 10^{-8}}\\right)^{1/4} = 86\\ \\text{K} \\approx 90\\ \\text{K}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Escape speed scaling with M and R",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since $v_{\\text{esc}} = \\sqrt{\\dfrac{2GM}{R}}$:\n\n$$v_{\\text{Titan}} = \\sqrt{\\frac{0.025}{0.404}} \\times 11.2 = 2.79\\ \\text{km s}^{-1} \\approx 2.8\\ \\text{km s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Derive Kepler's third law for circular orbit",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Equating gravitational force to centripetal force (with $v = \\dfrac{2\\pi R}{T}$):\n\n$$\\frac{GMm}{R^2} = \\frac{mv^2}{R} = m\\left(\\frac{2\\pi}{T}\\right)^2 R$$\n\n- Rearranging gives:\n\n$$T^2 = \\frac{4\\pi^2 R^3}{GM}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Estimate mass of Saturn",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Period in seconds: $T = 15.9 \\times 24 \\times 3600 = 1.374 \\times 10^{6}\\ \\text{s}$.\n- Solving for $M$:\n\n$$M = \\frac{4\\pi^2 R^3}{G T^2} = \\frac{4\\pi^2 (1.2 \\times 10^{9})^3}{6.67 \\times 10^{-11} \\times (15.9 \\times 24 \\times 3600)^2} = 5.4 \\times 10^{26}\\ \\text{kg}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Mass of one nitrogen molecule",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$m = \\frac{M_{\\text{molar}}}{N_A} = \\frac{28 \\times 10^{-3}}{6.02 \\times 10^{23}} = 4.65 \\times 10^{-26}\\ \\text{kg} \\approx 4.7 \\times 10^{-26}\\ \\text{kg}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Root mean square speed of nitrogen molecules",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $\\dfrac{1}{2} m v_{\\text{rms}}^2 = \\dfrac{3}{2} k_B T \\implies v_{\\text{rms}} = \\sqrt{\\dfrac{3 k_B T}{m}}$:\n\n$$v_{\\text{rms}} = \\sqrt{\\frac{3 \\times 1.38 \\times 10^{-23} \\times 90}{4.651 \\times 10^{-26}}} = 283\\ \\text{m s}^{-1} \\approx 300\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Retention of Titan's nitrogen atmosphere",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "No, it is unlikely that Titan will lose its nitrogen atmosphere because the molecular speeds ($\\sim 283\\ \\text{m s}^{-1}$) are much smaller than the escape speed ($2.8\\ \\text{km s}^{-1} = 2800\\ \\text{m s}^{-1}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $15.7\\ \\text{W m}^{-2} \\approx 16\\ \\text{W m}^{-2}$; (a)(ii) $3.07\\ \\text{W m}^{-2} \\approx 3.1\\ \\text{W m}^{-2}$; (a)(iii) $86\\ \\text{K} \\approx 90\\ \\text{K}$; (b) $2.79\\ \\text{km s}^{-1}$; (c)(i) $T^2 = \\dfrac{4\\pi^2 R^3}{GM}$; (c)(ii) $5.4 \\times 10^{26}\\ \\text{kg}$; (d)(i) $4.65 \\times 10^{-26}\\ \\text{kg}$; (d)(ii) $283\\ \\text{m s}^{-1}$ ($300\\ \\text{m s}^{-1}$); (e) no, molecular speeds are much less than escape speed",
+    "msNotes": "In (a)(i), using $1400\\ \\text{W m}^{-2}$ for the solar constant is allowed. In (a)(ii), $3.06$ from rounding or $3.12\\ \\text{W m}^{-2}$ from using $16\\ \\text{W m}^{-2}$ is allowed. In (d)(ii), $282\\ \\text{m s}^{-1}$ from using the rounded mass $4.7 \\times 10^{-26}\\ \\text{kg}$ is allowed.",
+    "hasDiagram": false,
+    "options": [],
+    "legacyTopic": 8,
+    "legacySubtopic": "8.2",
+    "legacyArchetype": "Black-Body Radiation, Albedo & Greenhouse Effect",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-hl-2021-November-P2-TZ0-Q7",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 2 November 2021.pdf",
+    "pdfPage": 28,
+    "msFile": "IB Physics HL Paper 2 November 2021 markscheme.pdf",
+    "source": "2021 November P2 TZ0 (HL) · Q7",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 17,
+    "subtopic": "D.2",
+    "archetype": "Electric Potential & Equipotentials",
+    "difficulty": "Easy",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q7_p28_fig1.png"
+    ],
+    "statementLatex": "A conducting sphere has radius $48\\ \\text{cm}$. The electric potential on the surface of the sphere is $3.4 \\times 10^{5}\\ \\text{V}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that the charge on the surface of the sphere is $+18\\ \\mu\\text{C}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The sphere is connected by a long conducting wire to a second conducting sphere of radius $24\\ \\text{cm}$. The second sphere is initially uncharged.\n\nDescribe, in terms of electron flow, how the smaller sphere becomes charged."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "Predict the charge on each sphere."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Charge from surface electric potential",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using $V = \\dfrac{kQ}{R}$:\n\n$$Q = \\frac{VR}{k} = \\frac{3.4 \\times 10^{5} \\times 0.48}{8.99 \\times 10^{9}} = 18.2\\ \\mu\\text{C} \\approx +18\\ \\mu\\text{C}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Electron flow between connected spheres",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Electrons leave the smaller sphere and flow along the wire onto the positively charged larger sphere (until both spheres reach the same electric potential), leaving the smaller sphere positively charged.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Equate potentials and conserve total charge",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- In electrostatic equilibrium, both spheres share the same potential $V_1 = V_2$:\n\n$$\\frac{k q_1}{48} = \\frac{k q_2}{24} \\implies q_1 = 2q_2$$\n\n- Conservation of charge gives $q_1 + q_2 = 18\\ \\mu\\text{C}$.\n- Solving simultaneously gives $q_1 = 12\\ \\mu\\text{C}$ (larger sphere) and $q_2 = 6.0\\ \\mu\\text{C}$ (smaller sphere).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $+18.2\\ \\mu\\text{C}$; (b)(i) electrons flow from the smaller sphere to the larger sphere; (b)(ii) $12\\ \\mu\\text{C}$ on the $48\\ \\text{cm}$ sphere and $6.0\\ \\mu\\text{C}$ on the $24\\ \\text{cm}$ sphere",
+    "msNotes": "",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 10,
+    "legacySubtopic": "10.1",
+    "legacyArchetype": "Field Lines, Potential & Equipotentials",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9879
+  },
+  {
+    "id": "phys-hl-2021-November-P2-TZ0-Q8",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ0",
+    "qnum": 8,
+    "pdfFile": "IB Physics HL Paper 2 November 2021.pdf",
+    "pdfPage": 29,
+    "msFile": "IB Physics HL Paper 2 November 2021 markscheme.pdf",
+    "source": "2021 November P2 TZ0 (HL) · Q8",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 16,
+    "subtopic": "C.5",
+    "archetype": "Doppler Effect",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q8_p29_fig1.png",
+      "assets/pages/physics/phys-hl-2021-November-P2-TZ0_Q8_p30_fig1.png"
+    ],
+    "statementLatex": "A sound wave is reflected from an oscillating plate, and a multi-slit diffraction pattern is examined.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "State what is meant by the Doppler effect."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "A plate performs simple harmonic oscillations with a frequency of $39\\ \\text{Hz}$ and an amplitude of $8.0\\ \\text{cm}$.\n\nShow that the maximum speed of the oscillating plate is about $20\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Sound of frequency $2400\\ \\text{Hz}$ is emitted from a stationary source towards the oscillating plate in (b). The speed of sound is $340\\ \\text{m s}^{-1}$.\n\nDetermine the maximum frequency of the sound that is received back at the source after reflection at the plate."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "The graph shows the variation with diffraction angle of the intensity of light after it has passed through four parallel slits.\n\nThe number of slits is increased but their separation and width stay the same. All slits are illuminated. State what will happen to\n\nthe angular position of the primary maxima"
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "the width of the primary maxima"
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 1,
+        "promptLatex": "the intensity of the secondary maxima."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Definition of the Doppler effect",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The change in the observed frequency (of a wave) when there is relative motion between the source and the observer.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Maximum speed of SHM plate",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$v_{\\max} = 2\\pi f A = 2\\pi \\times 39 \\times 0.080 = 19.6\\ \\text{m s}^{-1} \\approx 20\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Double Doppler shift on reflection",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The maximum reflected frequency occurs when the plate is moving towards the source at $u = 19.6\\ \\text{m s}^{-1}$:\n\n- Frequency received (and re-emitted) by the approaching plate (moving observer):\n\n$$f' = 2400 \\times \\frac{340 + 19.6}{340} = 2538\\ \\text{Hz}$$\n\n- Frequency received back at the stationary source from the approaching plate (moving source):\n\n$$f_{\\text{obs}} = 2538 \\times \\frac{340}{340 - 19.6} = 2694\\ \\text{Hz} \\approx 2700\\ \\text{Hz}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Angular position of primary maxima",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Stays the same** (since $d\\sin\\theta = n\\lambda$ depends only on slit separation $d$ and wavelength $\\lambda$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Width of primary maxima",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Decreases** (primary maxima become narrower/sharper as $N$ increases).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Intensity of secondary maxima",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Decreases** (relative to the primary maxima, the secondary maxima become negligible as $N$ increases).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) change in observed frequency due to relative motion between source and observer; (b) $19.6\\ \\text{m s}^{-1}$; (c) $2694\\ \\text{Hz} \\approx 2700\\ \\text{Hz}$; (d)(i) stays the same; (d)(ii) decreases; (d)(iii) decreases",
+    "msNotes": "In (a), MP1 is not awarded if the answer refers to a change in wavelength instead of frequency. In (c), 1 mark is awarded if the Doppler shift is only applied once.",
+    "hasDiagram": true,
+    "options": [],
+    "legacyTopic": 9,
+    "legacySubtopic": "9.5",
+    "legacyArchetype": "Doppler Effect",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.8655
+  }
+]

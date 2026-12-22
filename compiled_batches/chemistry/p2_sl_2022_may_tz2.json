@@ -1,0 +1,673 @@
+[
+  {
+    "id": "chem-sl-2022-May-P2-TZ2-Q1",
+    "subtopic": "S1.5",
+    "archetype": "Ideal Gas Equation (PV = nRT) & Gas Law Calculations",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Lithium reacts with water to form an alkaline solution.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Determine the coefficients that balance the equation for the reaction of lithium with water.\n\n$$\\text{... Li(s)} + \\text{... H}_2\\text{O(l)} \\rightarrow \\text{... LiOH(aq)} + \\text{... H}_2\\text{(g)}$$"
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "A $0.200\\ \\text{g}$ piece of lithium was placed in $500.0\\ \\text{cm}^3$ of water.\n\nCalculate the molar concentration of the resulting solution of lithium hydroxide."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the volume of hydrogen gas produced, in $\\text{cm}^3$, if the temperature was $22.5\\ {}^\\circ\\text{C}$ and the pressure was $103\\ \\text{kPa}$. Use sections 1 and 2 of the data booklet."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Suggest a reason why the volume of hydrogen gas collected was smaller than predicted."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "The reaction of lithium with water is a redox reaction. Identify the oxidizing agent in the reaction giving a reason."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Describe two observations that indicate the reaction of lithium with water is exothermic."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Balance the chemical equation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Balance the atoms on both sides of the equation:\n\n$$2\\text{Li(s)} + 2\\text{H}_2\\text{O(l)} \\rightarrow 2\\text{LiOH(aq)} + \\text{H}_2\\text{(g)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Calculate amount of lithium in moles",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using $M(\\text{Li}) = 6.94\\ \\text{g mol}^{-1}$ from the periodic table:\n\n$$n(\\text{Li}) = \\frac{0.200\\ \\text{g}}{6.94\\ \\text{g mol}^{-1}} = 0.0288\\ \\text{mol}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Calculate molar concentration of LiOH",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "From the balanced equation, $n(\\text{LiOH}) = n(\\text{Li}) = 0.0288\\ \\text{mol}$, and $V = 500.0\\ \\text{cm}^3 = 0.5000\\ \\text{dm}^3$:\n\n$$[\\text{LiOH}] = \\frac{0.0288\\ \\text{mol}}{0.5000\\ \\text{dm}^3} = 0.0576\\ \\text{mol dm}^{-3}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Substitute into the ideal gas equation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Determine the amount of $\\text{H}_2$ formed ($1:2$ molar ratio with $\\text{Li}$) and convert temperature to kelvin:\n\n$$n(\\text{H}_2) = \\frac{1}{2} \\times 0.0288\\ \\text{mol} = 0.0144\\ \\text{mol}$$\n\n$$T = 22.5 + 273 = 295.5\\ \\text{K}$$\n\nUsing $R = 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1}$ in $PV = nRT$ (with $P$ in $\\text{kPa}$ giving $V$ in $\\text{dm}^3$, multiplied by $10^3$ to convert to $\\text{cm}^3$):\n\n$$V = \\frac{nRT}{P} = \\left(\\frac{0.0144\\ \\text{mol} \\times 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1} \\times (22.5 + 273)\\ \\text{K}}{103\\ \\text{kPa}}\\right) \\times 10^3$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Evaluate the volume of hydrogen gas",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$V = 343\\ \\text{cm}^3$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Account for smaller collected gas volume",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any one valid reason:\n- The lithium was impure or (partially) oxidized.\n- Some hydrogen gas leaked or ignited.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Identify the oxidizing agent and justify",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$\\text{H}_2\\text{O}$ is the oxidizing agent **and** hydrogen gains electrons (to form $\\text{H}_2$).\n\n**OR**\n\n$\\text{H}_2\\text{O}$ is the oxidizing agent **and** the oxidation state of $\\text{H}$ changes from $+1$ to $0$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "State two exothermic observations",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following observations:\n- Temperature of the water increases.\n- Lithium melts.\n- A pop sound is heard.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** $2\\text{Li(s)} + 2\\text{H}_2\\text{O(l)} \\rightarrow 2\\text{LiOH(aq)} + \\text{H}_2\\text{(g)}$\n**(b)(i)** $0.0576\\ \\text{mol dm}^{-3}$\n**(b)(ii)** $343\\ \\text{cm}^3$\n**(b)(iii)** Lithium was impure/(partially) oxidized (or gas leaked/ignited)\n**(c)** $\\text{H}_2\\text{O}$; hydrogen gains electrons (oxidation state of $\\text{H}$ changes from $+1$ to $0$)\n**(d)** Temperature of the water increases; lithium melts (or pop sound is heard)",
+    "msNotes": "**(b)(i)** Award [2] for correct final answer.\n**(b)(ii)** Award [2] for correct final answer. Accept answers in the range $334 - 344\\ \\text{cm}^3$. Award [1 max] for $0.343\\ (\\text{cm}^3/\\text{dm}^3/\\text{m}^3)$. Award [1 max] for $26.1\\ \\text{cm}^3$ obtained by using $22.5\\ \\text{K}$. Award [1 max] for $687\\ \\text{cm}^3$ obtained by using $0.0288\\ \\text{mol}$.\n**(b)(iii)** Accept \"gas dissolved\".\n**(c)** Accept \"$\\text{H}_2\\text{O}$ AND $\\text{H}/\\text{H}_2\\text{O}$ is reduced\".\n**(d)** Accept \"lithium/hydrogen catches fire\". Do not accept \"smoke is observed\".",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2022.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Chemistry SL Paper 2 TZ2 May 2022 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2022 May P2 TZ2 (SL) · Q1",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 23,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 9,
+    "questionType": "short",
+    "legacyTopic": 1,
+    "legacySubtopic": "1.3",
+    "legacyArchetype": "Gas Laws & Molar Volume of Gases",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.685
+  },
+  {
+    "id": "chem-sl-2022-May-P2-TZ2-Q2",
+    "subtopic": "S1.3",
+    "archetype": "Emission Spectra, Hydrogen Series & Convergence Limits",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Electrons are arranged in energy levels around the nucleus of an atom.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Explain why the first ionization energy of calcium is greater than that of potassium."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "An energy level diagram represents possible electron energy levels in a hydrogen atom as horizontal lines labelled $n = 1, 2, 3, 4, 5, 6$, and $n = \\infty$, with the spacing between levels decreasing as $n$ increases.\n\nAll models have limitations. Suggest **two** limitations to this model of the electron energy levels."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Draw an arrow, labelled **X**, to represent the electron transition for the ionization of a hydrogen atom in the ground state."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Draw an arrow, labelled **Z**, to represent the lowest energy electron transition in the visible spectrum."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compare nuclear charge and shielding/atomic radius",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Calcium ($Z = 20$) has a greater nuclear charge than potassium ($Z = 19$):\n\n- **MP1:** Increasing number of protons / greater nuclear charge / greater effective nuclear charge ($Z_{\\text{eff}}$).\n- **MP2:** (Atomic) radius/size decreases **OR** both have the same number of energy levels **OR** similar shielding (by inner electrons), so the outer electron in calcium experiences a stronger electrostatic attraction to the nucleus and requires more energy to remove.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Identify limitations of the Bohr-type energy level model",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any **two** of the following limitations (2 max):\n\n- Does not represent sub-levels / orbitals.\n- Only applies to atoms with one electron / hydrogen.\n- Does not explain why only certain energy levels are allowed.\n- The atom is considered to be isolated.\n- Does not take into account interactions between atoms/molecules or external fields.\n- Does not consider the number of electrons that each energy level can fit.\n- Does not consider the probability of finding an electron at different positions (or wording to that effect).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Transition for ionization from the ground state",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Ionization of a ground-state hydrogen atom removes the electron from $n = 1$ completely from the atom ($n = \\infty$):\n\n- Draw an **upward** vertical arrow labelled **X** starting at $n = 1$ and extending to $n = \\infty$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Lowest energy visible transition",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Transitions in the visible region of the hydrogen spectrum (Balmer series) occur between $n = 2$ and higher energy levels. The smallest energy gap to or from $n = 2$ is between $n = 3$ and $n = 2$:\n\n- Draw a **downward** (or **upward**) vertical arrow labelled **Z** between $n = 3$ and $n = 2$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Calcium has more protons / higher nuclear charge ($Z_{\\text{eff}}$) with the same number of shells / similar shielding (and smaller atomic radius).\n\n**(b)(i)** Any two valid limitations, such as: does not show sub-levels/orbitals; only applies to one-electron species/hydrogen.\n\n**(b)(ii)** Upward arrow **X** from $n = 1$ to $n = \\infty$.\n\n**(b)(iii)** Arrow **Z** (downward or upward) between $n = 3$ and $n = 2$.",
+    "msNotes": "Part (b)(i): Do not accept \"does not represent distance (from nucleus)\". OWTTE (or words to that effect) is accepted for the electron probability point. Part (b)(iii): Either a downward arrow ($n = 3 \\rightarrow n = 2$, emission) or an upward arrow ($n = 2 \\rightarrow n = 3$, absorption) is accepted, provided it is clearly labelled Z.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2022.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Chemistry SL Paper 2 TZ2 May 2022 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2022 May P2 TZ2 (SL) · Q2",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 23,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 6,
+    "questionType": "short",
+    "legacyTopic": 2,
+    "legacySubtopic": "2.2",
+    "legacyArchetype": "Emission Spectra & Electron Transitions",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.8988
+  },
+  {
+    "id": "chem-sl-2022-May-P2-TZ2-Q3",
+    "subtopic": "R2.2",
+    "secondarySubtopics": [
+      "S2.2",
+      "R2.3"
+    ],
+    "archetype": "Collision Theory, Rate Graphs & Maxwell-Boltzmann Curves",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2022-May-P2-TZ2_Q3_p7_fig1.png"
+    ],
+    "statementLatex": "Sulfur trioxide is produced from sulfur dioxide.\n\n$$2\\text{SO}_2\\text{(g)} + \\text{O}_2\\text{(g)} \\rightleftharpoons 2\\text{SO}_3\\text{(g)} \\qquad \\Delta H = -196\\ \\text{kJ mol}^{-1}$$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline, giving a reason, the effect of a catalyst on a reaction."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "The reaction between sulfur dioxide and oxygen can be carried out at different temperatures.\n\nOn the axes in the diagram, sketch Maxwell–Boltzmann energy distribution curves for the reacting species at two temperatures $T_1$ and $T_2$, where $T_2 > T_1$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain the effect of increasing temperature on the yield of $\\text{SO}_3$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "State the product formed from the reaction of $\\text{SO}_3$ with water."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "State the meaning of a strong Brønsted–Lowry acid."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "Nitric acid, $\\text{HNO}_3$, is another strong Brønsted–Lowry acid. Its conjugate base is the nitrate ion, $\\text{NO}_3^-$.\n\nDraw the Lewis structure of $\\text{NO}_3^-$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain the electron domain geometry of $\\text{NO}_3^-$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Effect of a catalyst on reaction rate",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** A catalyst **increases the rate** of reaction **and lowers the activation energy** ($E_a$).\n\n**M2:** It **provides an alternative pathway** (with lower $E_a$), so a **larger fraction of molecules have energy greater than or equal to the (lower) $E_a$**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Maxwell–Boltzmann distribution curves at T1 and T2",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "**M1:** Label both axes correctly: horizontal ($x$) axis as **Kinetic energy** and vertical ($y$) axis as **Fraction of particles** (or number of particles).\n\n**M2:** Draw the peak (most probable energy) of the **$T_2$ curve lower and to the right** of the $T_1$ curve.\n\n**M3:** Ensure **both curves start at the origin** $(0, 0)$, have the characteristic asymmetric Maxwell–Boltzmann shape approaching the $x$-axis asymptotically without touching it, and that the **$T_2$ curve finishes above the $T_1$ curve** at high kinetic energy.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Effect of temperature on equilibrium yield",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** The yield of $\\text{SO}_3$ **decreases** because the **equilibrium shifts to the left** (favours the reverse reaction).\n\n**M2:** The forward reaction is **exothermic** ($\\Delta H$ is negative, $\\Delta H = -196\\ \\text{kJ mol}^{-1}$), so increasing temperature favours the endothermic reverse reaction.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Reaction of sulfur trioxide with water",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**M1:** **Sulfuric acid** / $\\text{H}_2\\text{SO}_4$:\n\n$$\\text{SO}_3\\text{(g)} + \\text{H}_2\\text{O(l)} \\rightarrow \\text{H}_2\\text{SO}_4\\text{(aq)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Definition of a strong Brønsted–Lowry acid",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** **Fully ionizes** (or fully dissociates) in aqueous solution.\n\n**M2:** Acts as a **proton ($\\text{H}^+$) donor**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Lewis structure of the nitrate ion",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**M1:** Total valence electrons $= 5 + 3(6) + 1 = 24$. Draw a central nitrogen atom bonded to three oxygen atoms with **one $\\text{N}=\\text{O}$ double bond** (2 lone pairs on this $\\text{O}$) and **two $\\text{N}-\\text{O}$ single bonds** (3 lone pairs on each of these two $\\text{O}$ atoms), and **no lone pairs on $\\text{N}$**, enclosed in square brackets with a $-$ charge:\n\n$$\\left[\\ :\\ddot{\\text{O}}=\\overset{\\displaystyle\\underset{\\vert}{\\text{N}}}{}-\\underset{\\cdot\\cdot}{\\ddot{\\text{O}}}: \\right]^- \\quad \\text{(one } \\text{N}=\\text{O} \\text{ and two } \\text{N}-\\text{O} \\text{ bonds around central } \\text{N})$$\n\n*(Note: The second single-bonded $\\text{O}$ atom with 3 lone pairs is attached to the central $\\text{N}$ atom; alternatively, one single bond may be shown as a coordinate/dative arrow $\\text{N} \\rightarrow \\text{O}$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Electron domain geometry of the nitrate ion",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** The central nitrogen atom has **three electron domains** (one double bond and two single bonds, with no lone pairs) which **repel each other to be as far apart as possible**.\n\n**M2:** This gives a **trigonal planar** electron domain geometry (with all bond angles equal to $120{}^\\circ$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Increases rate and lowers $E_a$; provides an alternative pathway (or greater fraction of molecules with $E \\ge E_a$).\n\n**(b)(i)** Axes: Kinetic energy ($x$) vs. Fraction of particles ($y$); both curves start at origin; $T_2$ peak is lower and further right than $T_1$, and $T_2$ finishes above $T_1$.\n\n**(b)(ii)** Yield decreases and equilibrium shifts left because the forward reaction is exothermic ($\\Delta H < 0$).\n\n**(c)(i)** Sulfuric acid ($\\text{H}_2\\text{SO}_4$).\n\n**(c)(ii)** A proton ($\\text{H}^+$) donor that fully ionizes/dissociates.\n\n**(d)(i)** Lewis structure of $\\text{NO}_3^-$ with central $\\text{N}$ having one $\\text{N}=\\text{O}$ bond (2 lone pairs on $\\text{O}$) and two $\\text{N}-\\text{O}$ single bonds (3 lone pairs on each $\\text{O}$), in square brackets with a $-$ charge.\n\n**(d)(ii)** Three electron domains repel to be as far apart as possible, giving a trigonal planar geometry ($120{}^\\circ$).",
+    "msNotes": "3(a): Accept description of how catalyst lowers E_a for M2 (e.g., reactants adsorb on surface of catalyst, reactant bonds weaken when adsorbed, helps favorable orientation of molecules). 3(b)(i): Accept 'probability (density) / number of particles / N / fraction' on y-axis; accept 'kinetic E / KE / E_k' on x-axis, but NOT just 'Energy / E'. 3(c)(i): Accept 'disulfuric acid / H2S2O7'. 3(d)(i): Do NOT accept the delocalised structure. Accept any combination of dots, crosses and lines; coordinate/dative bond may be represented by an arrow.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 3,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2022.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Chemistry SL Paper 2 TZ2 May 2022 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2022 May P2 TZ2 (SL) · Q3",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 27,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 13,
+    "questionType": "extended",
+    "legacyTopic": 7,
+    "legacySubtopic": "7.1",
+    "legacyArchetype": "Dynamic Equilibrium & Le Chatelier's Principle",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "chem-sl-2022-May-P2-TZ2-Q4",
+    "subtopic": "S3.2",
+    "secondarySubtopics": [
+      "R3.4",
+      "S2.2"
+    ],
+    "archetype": "Functional Groups, IUPAC Nomenclature & Structural/Stereoisomerism",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Carbon forms many compounds.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "$\\text{C}_{60}$ and diamond are allotropes of carbon.\n\nOutline **one** difference between the bonding of carbon atoms in $\\text{C}_{60}$ and diamond."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain why $\\text{C}_{60}$ and diamond sublime at different temperatures and pressures."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "State two features showing that propane and butane are members of the same homologous series."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Suggest the fragment causing peak **R** in the mass spectrum of butane.\n\n*(Note: The mass spectrum diagram was removed from the official examination paper for copyright reasons.)*"
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Describe a test and the expected result to indicate the presence of carbon–carbon double bonds.\n\nTest:\n\nResult:"
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "But-2-ene reacts with hydrogen bromide.\n\nDraw the full structural formula of but-2-ene."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "Write the equation for the reaction between but-2-ene and hydrogen bromide."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 1,
+        "promptLatex": "State the type of reaction."
+      },
+      {
+        "label": "(d)(iv)",
+        "marks": 2,
+        "promptLatex": "Suggest **two** differences in the $^1\\text{H}$ NMR of but-2-ene and the organic product from (d)(ii)."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 3,
+        "promptLatex": "Chlorine reacts with methane.\n\n$$\\text{CH}_4\\text{(g)} + \\text{Cl}_2\\text{(g)} \\rightarrow \\text{CH}_3\\text{Cl(g)} + \\text{HCl(g)}$$\n\nCalculate the enthalpy change of the reaction, $\\Delta H$, using section 11 of the data booklet."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 2,
+        "promptLatex": "Draw and label an enthalpy level diagram for this reaction (with Enthalpy on the vertical axis and Progress of reaction on the horizontal axis)."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Bonding Difference Between C60 and Diamond",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "State one valid bonding contrast between $\\text{C}_{60}$ fullerene and diamond:\n\n- $\\text{C}_{60}$ fullerene: each carbon is bonded to 3 C atoms **AND** diamond: each carbon is bonded to 4 C atoms.\n- **OR** $\\text{C}_{60}$ fullerene: has delocalized electrons / resonance **AND** diamond: has no delocalized electrons / no resonance.\n- **OR** $\\text{C}_{60}$ fullerene: has single and double bonds **AND** diamond: has only single bonds.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Structure, Intermolecular Forces, and Sublimation",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **M1:** Diamond has a giant/network covalent structure **AND** sublimes at a higher temperature (because strong covalent bonds throughout the lattice require a large amount of energy to break).\n- **M2:** $\\text{C}_{60}$ has a molecular structure with weak London dispersion / intermolecular forces between molecules (which require much less energy to overcome, so it sublimes at a lower temperature).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Features of a Homologous Series",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "State any two features of propane ($\\text{C}_3\\text{H}_8$) and butane ($\\text{C}_4\\text{H}_{10}$) belonging to the alkane homologous series:\n\n- **M1:** Both share the same general formula, $\\text{C}_n\\text{H}_{2n+2}$.\n- **M2:** Adjacent members differ by a $\\text{CH}_2$ (common structural) unit.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Mass Spectrum Fragment R",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Identify the positively charged fragment ion causing peak **R** (corresponding to loss of a methyl radical, $\\cdot\\text{CH}_3$, from the molecular ion $\\text{C}_4\\text{H}_{10}^+$ at $m/z = 58$ to give $m/z = 43$):\n\n$$^+\\text{C}_3\\text{H}_7$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Chemical Test for Carbon–Carbon Double Bonds",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Alternative 1 (Bromine water):**\n- **Test (M1):** Add bromine water / $\\text{Br}_2\\text{(aq)}$.\n- **Result (M2):** Changes from orange/brown/yellow to colourless (decolourised).\n\n**Alternative 2 (Acidified potassium manganate(VII)):**\n- **Test (M1):** Add (acidified) $\\text{KMnO}_4$.\n- **Result (M2):** Changes from purple to colourless/decolourised/brown.\n\n**Alternative 3 (Iodine):**\n- **Test (M1):** Add iodine / $\\text{I}_2$.\n- **Result (M2):** Changes from brown to colourless/decolourised.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Full Structural Formula of But-2-ene",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Draw the full structural formula of but-2-ene showing all atoms and every covalent bond (including all $\\text{C}-\\text{H}$, $\\text{C}-\\text{C}$, and $\\text{C}=\\text{C}$ bonds):\n\n\"`text\n      H   H\n      |   |\n  H - C = C - H\n  |           |\nH-C-H       H-C-H\n  |           |\n  H           H\n\"`\n\n(Ensure the central $\\text{C}=\\text{C}$ double bond is flanked by two $-\\text{CH}_3$ groups and two $-\\text{H}$ atoms, with every $\\text{C}-\\text{H}$ bond explicitly shown.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Reaction Equation with Hydrogen Bromide",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Write the balanced chemical equation for the reaction of but-2-ene with $\\text{HBr}$:\n\n$$\\text{CH}_3\\text{CH}=\\text{CHCH}_3\\text{(g)} + \\text{HBr(g)} \\rightarrow \\text{CH}_3\\text{CH}_2\\text{CHBrCH}_3\\text{(l)}$$\n\n(Or using molecular formulas: $\\text{C}_4\\text{H}_8\\text{(g)} + \\text{HBr(g)} \\rightarrow \\text{C}_4\\text{H}_9\\text{Br(l)}$.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Type of Reaction",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Identify the reaction mechanism/type:\n\nElectrophilic addition (or addition / $\\text{E}_{\\text{A}}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iv)",
+        "title": "Differences in 1H NMR Spectra",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Compare the $^1\\text{H}$ NMR spectra of symmetrical but-2-ene ($\\text{CH}_3\\text{CH}=\\text{CHCH}_3$) and 2-bromobutane ($\\text{CH}_3\\text{CH}_2\\text{CHBrCH}_3$).\n\n**Alternative 1 (Any two of the following):**\n- **Number of signals:** but-2-ene has 2 signals **AND** the product has 4 signals.\n- **Integration / area ratio:** but-2-ene has an area ratio of $3:1$ (or $6:2$) **AND** the product has an area ratio of $3:3:2:1$.\n- **Chemical shift ($\\text{C}-\\text{Br}$ proton):** the product has a signal at $3.5\\text{--}4.4\\ \\text{ppm}$ (and but-2-ene does not).\n- **Chemical shift (alkene proton):** but-2-ene has a signal at $4.5\\text{--}6.0\\ \\text{ppm}$ (and the product does not).\n\n**Alternative 2 (Splitting patterns):**\n- **M1:** but-2-ene has a doublet **AND** a quartet/multiplet (4 peaks).\n- **M2:** the product has a doublet **AND** a triplet **AND** a quintet/multiplet (5 peaks) **AND** a sextet/multiplet (6 peaks).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Enthalpy Change Using Bond Enthalpies",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "Using section 11 of the IB Data Booklet ($E(\\text{C}-\\text{H}) = 414\\ \\text{kJ mol}^{-1}$, $E(\\text{Cl}-\\text{Cl}) = 242\\ \\text{kJ mol}^{-1}$, $E(\\text{C}-\\text{Cl}) = 324\\ \\text{kJ mol}^{-1}$, $E(\\text{H}-\\text{Cl}) = 431\\ \\text{kJ mol}^{-1}$):\n\n- **M1 (Bonds broken):** Only one $\\text{C}-\\text{H}$ bond and one $\\text{Cl}-\\text{Cl}$ bond need to be broken (or break all reactant bonds: $4\\text{C}-\\text{H} + \\text{Cl}-\\text{Cl}$):\n$$\\text{Bond breaking} = 414 + 242 = 656\\ \\text{kJ}\\quad (\\text{or } 4 \\times 414 + 242 = 1898\\ \\text{kJ})$$\n\n- **M2 (Bonds formed):** One $\\text{C}-\\text{Cl}$ bond and one $\\text{H}-\\text{Cl}$ bond are formed (or form all product bonds: $3\\text{C}-\\text{H} + \\text{C}-\\text{Cl} + \\text{H}-\\text{Cl}$):\n$$\\text{Bond forming} = 324 + 431 = 755\\ \\text{kJ}\\quad (\\text{or } 3 \\times 414 + 324 + 431 = 1997\\ \\text{kJ})$$\n\n- **M3 (Enthalpy change):**\n$$\\Delta H = \\text{bond breaking} - \\text{bond forming} = 656\\ \\text{kJ} - 755\\ \\text{kJ} = -99\\ \\text{kJ}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Enthalpy Level Diagram",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Sketch an exothermic enthalpy level diagram on the given axes:\n\n- **M1:** Draw the reactants ($\\text{CH}_4\\text{(g)} + \\text{Cl}_2\\text{(g)}$) at a **higher** enthalpy level than the products ($\\text{CH}_3\\text{Cl(g)} + \\text{HCl(g)}$).\n- **M2:** Draw a downward arrow from the reactants level to the products level labelled $\\Delta H$ / $-99\\ \\text{kJ}$ **OR** draw an energy profile curve with an upward arrow from the reactants level to the top of the curve labelled activation energy / $E_{\\text{a}}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** $\\text{C}_{60}$: each C bonded to 3 C (or delocalized / single and double bonds) **AND** diamond: each C bonded to 4 C (or not delocalized / single bonds only) | **(a)(ii)** Diamond has a giant covalent structure and sublimes at a higher temperature; $\\text{C}_{60}$ is molecular with London dispersion/intermolecular forces | **(b)(i)** Same general formula ($\\text{C}_n\\text{H}_{2n+2}$) and differ by $\\text{CH}_2$ | **(b)(ii)** $^+\\text{C}_3\\text{H}_7$ | **(c)** Add $\\text{Br}_2\\text{(aq)}$; orange/brown/yellow to colourless/decolourised | **(d)(i)** Full structural formula of but-2-ene with all $\\text{C}-\\text{H}$ and $\\text{C}=\\text{C}$ bonds shown | **(d)(ii)** $\\text{CH}_3\\text{CH}=\\text{CHCH}_3\\text{(g)} + \\text{HBr(g)} \\rightarrow \\text{CH}_3\\text{CH}_2\\text{CHBrCH}_3\\text{(l)}$ | **(d)(iii)** Electrophilic addition | **(d)(iv)** Any two valid $^1\\text{H}$ NMR differences (e.g. 2 vs 4 signals; area ratio $3:1$ vs $3:3:2:1$) | **(e)(i)** $\\Delta H = -99\\ \\text{kJ}$ | **(e)(ii)** Exothermic diagram with reactants above products and $\\Delta H = -99\\ \\text{kJ}$ (or $E_{\\text{a}}$) labelled.",
+    "msNotes": "4(a)(i): Accept sp2 vs sp3 hybridization; trigonal planar (108–120 degrees) vs tetrahedral (109.5/109 degrees); shorter/stronger/higher bond order in fullerene. 4(a)(ii): Accept diamond has strong covalent bonds requiring more energy to break than intermolecular forces for M1. 4(b)(i): Accept similar chemical properties and gradation in physical properties. 4(c): Do not accept \"clear\" for M2 in Alternative 1; accept \"colour change\" for M2 in Alternative 2. 4(d)(i): Accept condensed methyl groups on the double bond (H3C-CH=CH-CH3 drawn with C=C and H atoms). 4(d)(iii): Do not accept nucleophilic or free radical addition. 4(d)(iv): Accept product has signal at 1.3–1.4 ppm and but-2-ene does not. 4(e)(i): Award [3] for correct final answer; award [2 max] for +99 kJ. 4(e)(ii): Accept a double-headed arrow between reactants and products labelled as Delta H for M2.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 4,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2022.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Chemistry SL Paper 2 TZ2 May 2022 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2022 May P2 TZ2 (SL) · Q4",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 25,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 18,
+    "questionType": "extended",
+    "legacyTopic": 10,
+    "legacySubtopic": "10.1",
+    "legacyArchetype": "Homologous Series, Functional Groups & IUPAC Naming",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "chem-sl-2022-May-P2-TZ2-Q5",
+    "subtopic": "R3.2",
+    "archetype": "Voltaic Cells, Standard Electrode Potentials & Electrolysis",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Molten zinc chloride undergoes electrolysis in an electrolytic cell at $450\\ {}^\\circ\\text{C}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Deduce the half-equations for the reaction at each electrode.\n\nCathode (negative electrode):\n\nAnode (positive electrode):"
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Deduce the overall cell reaction including state symbols. Use section 7 of the data booklet."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Half-equations at the cathode and anode",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "In an electrolytic cell, cations move to the negative electrode (cathode) to undergo reduction, and anions move to the positive electrode (anode) to undergo oxidation.\n\n- **Cathode (negative electrode) [MP1]:**\n$$\\text{Zn}^{2+} + 2\\text{e}^- \\rightarrow \\text{Zn(l)}$$\n\n- **Anode (positive electrode) [MP2]:**\n$$2\\text{Cl}^- \\rightarrow \\text{Cl}_2\\text{(g)} + 2\\text{e}^-$$\n*(OR $\\text{Cl}^- \\rightarrow \\frac{1}{2}\\text{Cl}_2\\text{(g)} + \\text{e}^-$)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Overall cell reaction and state symbols",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Combine the two half-equations so that electrons cancel out, and determine the states at $450\\ {}^\\circ\\text{C}$ using Section 7 of the data booklet (melting point of zinc is $419.5\\ {}^\\circ\\text{C}$, so zinc is molten/liquid at $450\\ {}^\\circ\\text{C}$, while chlorine is a gas and molten $\\text{ZnCl}_2$ is liquid):\n\n$$\\text{ZnCl}_2\\text{(l)} \\rightarrow \\text{Zn(l)} + \\text{Cl}_2\\text{(g)}$$\n\n- **Balanced equation [MP1]:** $\\text{ZnCl}_2 \\rightarrow \\text{Zn} + \\text{Cl}_2$ (or ionic equation $\\text{Zn}^{2+}\\text{(l)} + 2\\text{Cl}^-\\text{(l)} \\rightarrow \\text{Zn(l)} + \\text{Cl}_2\\text{(g)}$).\n- **Correct state symbols [MP2]:** $\\text{(l)}$ for $\\text{ZnCl}_2$, $\\text{(l)}$ for $\\text{Zn}$, and $\\text{(g)}$ for $\\text{Cl}_2$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Cathode: $\\text{Zn}^{2+} + 2\\text{e}^- \\rightarrow \\text{Zn(l)}$; Anode: $2\\text{Cl}^- \\rightarrow \\text{Cl}_2\\text{(g)} + 2\\text{e}^-$ (or $\\text{Cl}^- \\rightarrow \\frac{1}{2}\\text{Cl}_2\\text{(g)} + \\text{e}^-$)  \n**(b)** $\\text{ZnCl}_2\\text{(l)} \\rightarrow \\text{Zn(l)} + \\text{Cl}_2\\text{(g)}$",
+    "msNotes": "For (b), accept ionic equation.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2022.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Chemistry SL Paper 2 TZ2 May 2022 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2022 May P2 TZ2 (SL) · Q5",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 28,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 4,
+    "questionType": "short",
+    "legacyTopic": 9,
+    "legacySubtopic": "9.2",
+    "legacyArchetype": "Voltaic Cells & Electrolytic Cells of Molten Salts",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9925
+  }
+]

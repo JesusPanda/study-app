@@ -28,11 +28,12 @@ window.IBfolioScopes = (() => {
     return window.IBFOLIO_SUBJECT_MAP?.get(subjectId) || null;
   }
 
-  function getAllSubtopics(subject, level) {
+  function getAllSubtopics(subject, level, includeLegacy = true) {
     if (!subject) return [];
     const includeHL = level === 'hl';
     const list = [];
     for (const topic of subject.topics) {
+      if (!includeLegacy && topic.legacy) continue;
       if (!includeHL && topic.level === 'HL') continue;
       for (const sub of topic.subtopics) {
         if (!includeHL && sub.level === 'HL') continue;
@@ -75,14 +76,26 @@ window.IBfolioScopes = (() => {
     }
   }
 
+  function earlierRulesFor(subjectId) {
+    if (subjectId === 'physics') return window.IBfolioPhysicsMatches || null;
+    if (subjectId === 'chemistry') return window.IBfolioChemistryMatches || null;
+    if (subjectId === 'biology') return window.IBfolioBiologyMatches || null;
+    return null;
+  }
+
   function normalizeSpec(input) {
     const subjectId = String(input?.subject || 'math-aa');
     const subject = getSubject(subjectId);
     if (!subject) return null;
     const level = input?.level === 'hl' ? 'hl' : 'sl';
     const name = String(input?.name || 'Custom Study Scope').trim().slice(0, 60) || 'Custom Study Scope';
-    const validSubs = new Set(getAllSubtopics(subject, level));
+    const validSubs = new Set(getAllSubtopics(subject, level, true));
     const subtopics = [...new Set((input?.subtopics || []).filter(c => validSubs.has(c)))];
+    const hasEra = Boolean(subject.hasSyllabusToggle);
+    const eras = subject.syllabusEras;
+    const validEras = eras ? [eras.current, eras.legacy] : ['2025', '2016'];
+    const era = hasEra && validEras.includes(input?.era) ? input.era : '';
+    const includeRetired = hasEra && input?.includeRetired === true;
     const paper = String(input?.paper || '').slice(0, 16);
     const section = String(input?.section || '').slice(0, 8);
     const difficulty = ['Easy', 'Medium', 'Hard'].includes(input?.difficulty) ? input.difficulty : '';
@@ -94,6 +107,9 @@ window.IBfolioScopes = (() => {
       level,
       name,
       subtopics,
+      era,
+      includeRetired,
+      includeEarlier: hasEra && input?.includeEarlier === true,
       paper,
       section,
       difficulty,
@@ -115,6 +131,9 @@ window.IBfolioScopes = (() => {
     };
     const bits = packSubtopics(subject, spec.subtopics);
     if (bits) payload.b = bits;
+    if (spec.era) payload.era = spec.era;
+    if (spec.includeRetired) payload.ret = true;
+    if (spec.includeEarlier) payload.earlier = true;
     if (spec.paper) payload.p = spec.paper;
     if (spec.section) payload.sec = spec.section;
     if (spec.difficulty) payload.d = spec.difficulty;
@@ -146,6 +165,9 @@ window.IBfolioScopes = (() => {
         level: payload.l,
         name: payload.n,
         subtopics,
+        era: payload.era,
+        includeRetired: payload.ret,
+        includeEarlier: payload.earlier,
         paper: payload.p,
         section: payload.sec,
         difficulty: payload.d,
@@ -176,9 +198,27 @@ window.IBfolioScopes = (() => {
     return `${base}#/${encodeURIComponent(resolved.subject)}/${resolved.level}?scope=${encodeURIComponent(token)}`;
   }
 
+  function matchesEarlier(spec, problem) {
+    const rules = earlierRulesFor(spec.subject);
+    if (!spec.includeEarlier || !rules || problem.syllabus !== '2016') return false;
+    return spec.subtopics.some(code => {
+      const rule = rules[code];
+      // Multi-part questions can also cover a directly equivalent secondary topic.
+      return rule?.subtopics?.some(old=>old===problem.subtopic || problem.secondarySubtopics?.includes(old)) ||
+        rule?.archetypes?.includes(problem.archetype) || rule?.questions?.includes(problem.id);
+    });
+  }
+
   function matchesProblem(spec, problem) {
     if (!spec || !problem) return false;
-    if (spec.subtopics.length && !spec.subtopics.includes(problem.subtopic)) return false;
+    const isRetired = problem.syllabus2025Fit === 'retired';
+    const matchesSub = !spec.subtopics.length
+      || spec.subtopics.includes(problem.subtopic)
+      || (problem.legacySubtopic && spec.subtopics.includes(problem.legacySubtopic))
+      || matchesEarlier(spec, problem);
+    if (!matchesSub) return false;
+    if (isRetired && !spec.includeRetired && !(spec.subtopics.length && spec.subtopics.includes(problem.subtopic))) return false;
+    if (spec.era && problem.syllabus && problem.syllabus !== spec.era) return false;
     if (spec.paper && problem.paper !== spec.paper) return false;
     if (spec.section && problem.section !== spec.section) return false;
     if (spec.difficulty && problem.difficulty !== spec.difficulty) return false;
@@ -192,11 +232,18 @@ window.IBfolioScopes = (() => {
   function summarize(spec) {
     if (!spec) return '';
     const bits = [];
+    const eras = getSubject(spec.subject)?.syllabusEras;
     if (spec.subtopics.length) {
       bits.push(`${spec.subtopics.length} subtopic${spec.subtopics.length === 1 ? '' : 's'}`);
     } else {
       bits.push('All topics');
     }
+    if (spec.era && eras) {
+      if (spec.era === eras.current) bits.push(`${eras.currentLabel} only`);
+      else if (spec.era === eras.legacy) bits.push(`${eras.legacyLabel} only`);
+    } else if (spec.era === '2025') bits.push('2025+ only');
+    else if (spec.era === '2016') bits.push('Pre-2025 only');
+    if (spec.includeRetired) bits.push('Incl. retired');
     if (spec.paper) bits.push(spec.paper);
     if (spec.section) bits.push(`Sec ${spec.section}`);
     if (spec.difficulty) bits.push(spec.difficulty);

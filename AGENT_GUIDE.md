@@ -13,6 +13,7 @@ compiled_batches/
 ├── physics/              # Physics SL & HL batches (Pre-2025 Topics 1–12 + Options)
 ├── chemistry/            # Chemistry SL & HL batches (Pre-2025 Topics 1–21 + Options)
 ├── biology/              # Biology SL & HL batches (Pre-2025 Topics 1–11 + Options)
+├── ess/                  # Environmental Systems and Societies SL & HL (first assessment 2026)
 ├── economics/            # Economics SL & HL batches (Units 1–4)
 └── business-management/  # Business Management SL & HL batches (Units 1–5)
 
@@ -28,12 +29,13 @@ assets/pages/<subject-id>/ # Cropped diagram PNGs for that subject
   - `compiled_batches/physics/hl_p2_2022_2024.json`
   - `compiled_batches/math-aa/hl_p3_2021_2025.json`
   - `compiled_batches/economics/sl_hl_p2_2022_2024.json`
-- Prefix every new question `id` with its subject slug so IDs are **globally unique** across all 7 subjects:
+- Prefix every new question `id` with its subject slug so IDs are **globally unique** across all 8 subjects:
   - `math-aa-hl-<year>-<session>-<paper>-<tz>-Q<n>`
   - `math-ai-<level>-<year>-<session>-<paper>-<tz>-Q<n>`
   - `phys-<level>-<year>-<session>-<paper>-<tz>-Q<n>`
   - `chem-<level>-<year>-<session>-<paper>-<tz>-Q<n>`
   - `bio-<level>-<year>-<session>-<paper>-<tz>-Q<n>`
+  - `ess-<level>-<year>-<session>-<paper>-<tz>-Q<n>`
   - `econ-<level>-<year>-<session>-<paper>-<tz>-Q<n>`
   - `bm-<level>-<year>-<session>-<paper>-<tz>-Q<n>`
 - For IB Questionbank items, use `<prefix>-QB-<code_safe_id>`.
@@ -49,6 +51,7 @@ IBfolio renders **HL mode** as **SL Core + HL Extensions on top**:
 
 - **Math AA / Math AI:** `paper` (`P1`, `P2`, `P3`), `calculator` (`true`/`false`), `section` (`A`/`B` for Math AA), `gdcTip` in steps where helpful.
 - **Physics / Chemistry / Biology:** `paper` (`P1`, `P2`, `P3`), `questionType` (`mcq`, `short`, `data`, `extended`), `options` array (`A`–`D`) + `correctOption` for Paper 1 MCQs, `section` (`A`/`B`), `subtopic` (`1.1`–`12.2` / `21.1` / `Opt A`–`Opt D`).
+- **ESS** uses `case-study` for P1 (no section), `short` or `data` for P2 section A and `essay` for P2 section B. Tag HL-only content in shared topics and lenses `HL.a`–`HL.c` as `HL`.
 - **Economics:** `paper` (`P1`, `P2`, `P3`), `questionType` (`essay`, `data`, `policy`), `subtopic` (`1.1`–`4.10`).
 - **Business Management:** `paper` (`P1`, `P2`, `P3`), `section` (`A`/`B`), `questionType` (`case-study`, `quantitative`, `extended`), `subtopic` (`1.1`–`5.9`).
 
@@ -60,7 +63,7 @@ After adding or updating JSON batches in `compiled_batches/<subject-id>/`:
 # Compile and validate a single subject (and refresh landing page catalog counts)
 python build_bundle.py --subject physics
 
-# Or compile and validate all 7 subjects at once
+# Or compile and validate all 8 subjects at once
 python build_bundle.py
 ```
 

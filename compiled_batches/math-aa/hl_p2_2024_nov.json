@@ -1,415 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2024-Nov-P2-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 Nov P2 · Q1",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 1,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 2,
-  "subtopic": "SL 2.3",
-  "archetype": "Graphs of Functions",
-  "difficulty": "Easy",
-  "pdfFile": "2024-Nov-P2.pdf",
-  "pdfPage": 3,
-  "msFile": "2024-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2024-Nov-P2_p3.png"
-  ],
-  "statementLatex": "Consider the function $f(x)=11\\sqrt{x}-2x-11$, where $0\\le x\\le20$.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "Find the value of $f(0)$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Find the value of $f(20)$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the two roots of $f(x)=0$."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Sketch the graph of $y=f(x)$ on the grid shown."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Substitute $x=0$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$f(0)=-11$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Substitute $x=20$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$f(20)=11\\sqrt{20}-51=22\\sqrt5-51=-1.80650\\ldots\\approx-1.81$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Roots",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$x=1.72622\\ldots\\approx1.73$ and $x=17.5237\\ldots\\approx17.5$",
-    "gdcTip": "Graph $f$ and use the zero tool twice."
-   },
-   {
-    "part": "(c)",
-    "title": "Key features of the sketch",
-    "marks": [
-     "A1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "An inverted-U shaped curve from $(0,-11)$ to $(20,-1.81)$, crossing the $x$-axis at $x\\approx1.73$ and $x\\approx17.5$, with a maximum at approximately $(7.56,\\,4.13)$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) $-11$; (a)(ii) $-1.81$; (b) $x=1.73$, $x=17.5$; (c) sketch: maximum near $(7.56,4.13)$, endpoints $(0,-11)$ and $(20,-1.81)$",
-  "msNotes": "The two shape marks in (c) need the approximate shape to be correct: left endpoint with $-12<y<-10$, right endpoint at $x=20$ with $-2<y<-1$, and the maximum in $6.5<x<8.5$, $3.5<y<5$.",
-  "secondarySubtopics": [
-   "SL 2.4"
-  ]
- },
- {
-  "id": "math-aa-hl-2024-Nov-P2-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 Nov P2 · Q2",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 2,
-  "section": "A",
-  "marks": 4,
-  "calculator": true,
-  "topic": 1,
-  "subtopic": "SL 1.9",
-  "archetype": "Binomial Theorem",
-  "difficulty": "Easy",
-  "pdfFile": "2024-Nov-P2.pdf",
-  "pdfPage": 5,
-  "msFile": "2024-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the expansion of $(2x-5)^9$.",
-  "parts": [
-   {
-    "label": "",
-    "marks": 4,
-    "promptLatex": "Find the coefficient of $x^6$ in the expansion of $(2x-5)^9$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "",
-    "title": "General term",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "The $x^6$ term is $\\binom{9}{6}(2x)^6(-5)^3=84\\times64x^6\\times(-125)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Coefficient",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$-672\\,000$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$-672\\,000$",
-  "msNotes": "Keep the negative sign of $(-5)^3$."
- },
- {
-  "id": "math-aa-hl-2024-Nov-P2-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 Nov P2 · Q3",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 3,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.7",
-  "archetype": "Discrete Random Variables",
-  "difficulty": "Easy",
-  "pdfFile": "2024-Nov-P2.pdf",
-  "pdfPage": 6,
-  "msFile": "2024-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A discrete random variable, $X$, has the following probability distribution:\n\n$$\\mathrm P(X=x)=\\frac{kx}{20}\\quad\\text{for }x\\in\\{3,5,8,11\\}.$$",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the value of $k$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find $\\mathrm E(X)$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Probabilities sum to $1$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{3k+5k+8k+11k}{20}=1\\Rightarrow\\dfrac{27k}{20}=1\\Rightarrow k=\\dfrac{20}{27}\\approx0.741$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Probabilities",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\mathrm P(X=x)=\\dfrac{x}{27}$: $\\dfrac{3}{27},\\dfrac{5}{27},\\dfrac{8}{27},\\dfrac{11}{27}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Expected value",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm E(X)=\\dfrac{9+25+64+121}{27}=\\dfrac{219}{27}=\\dfrac{73}{9}\\approx8.11$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $k=\\frac{20}{27}\\approx0.741$; (b) $\\mathrm E(X)=\\frac{73}{9}\\approx8.11$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2024-Nov-P2-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 Nov P2 · Q4",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 4,
-  "section": "A",
-  "marks": 8,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.3",
-  "archetype": "Applications of Trigonometry",
-  "difficulty": "Medium",
-  "pdfFile": "2024-Nov-P2.pdf",
-  "pdfPage": 7,
-  "msFile": "2024-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2024-Nov-P2_p7.png",
-   "assets/pages/math-aa/2024-Nov-P2_p8.png"
-  ],
-  "statementLatex": "The first diagram shows the cross section of the roof of a house (diagram not to scale). The cross section is symmetrical about the vertical line through points $\\mathrm A$ and $\\mathrm E$.\n\nThe gradient of $[\\mathrm{BA}]$ is $\\dfrac{7}{12}$.\n\nA builder requires the lengths of the sides $[\\mathrm{BA}]$ and $[\\mathrm{CE}]$. The builder has the following measurements, shown in the second diagram:\n\n$\\mathrm A\\hat{\\mathrm B}\\mathrm C=\\mathrm B\\hat{\\mathrm C}\\mathrm E=90^\\circ$, $\\mathrm{DC}=50$ cm, $\\mathrm{BC}=30$ cm, and $\\mathrm{DF}=700$ cm.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find the size of $\\mathrm B\\hat{\\mathrm A}\\mathrm E$, expressing your answer in degrees."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 3,
-    "promptLatex": "Find $\\mathrm{CE}$."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "Find $\\mathrm{BA}$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Right-angled trigonometry",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\mathrm{AE}$ is vertical and $[\\mathrm{BA}]$ rises $7$ for every $12$ across, so $\\tan\\mathrm B\\hat{\\mathrm A}\\mathrm E=\\dfrac{12}{7}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Angle",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm B\\hat{\\mathrm A}\\mathrm E=59.7435\\ldots^\\circ\\approx59.7^\\circ$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Find $\\mathrm{DE}$",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "The horizontal distance from $\\mathrm D$ to the line of symmetry is $350$ cm, and $[\\mathrm{DE}]$ is parallel to $[\\mathrm{BA}]$, so $\\sin59.7435\\ldots^\\circ=\\dfrac{350}{\\mathrm{DE}}$, giving $\\mathrm{DE}=405.196\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Add $\\mathrm{CD}$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm{CE}=405.196\\ldots+50=455.196\\ldots\\approx455$ cm",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Extra length at the apex",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "At the apex, $\\mathrm{BA}$ extends beyond the perpendicular from $\\mathrm E$ by $x$, where $\\tan59.7435\\ldots^\\circ=\\dfrac{30}{x}$, i.e. $\\dfrac{12}{7}=\\dfrac{30}{x}$, so $x=17.5$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Length of $\\mathrm{BA}$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm{BA}=455.196\\ldots+17.5=472.696\\ldots\\approx473$ cm",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $59.7^\\circ$; (b)(i) $455$ cm; (b)(ii) $473$ cm",
-  "msNotes": "$\\mathrm{DE}$ can also be found from $\\mathrm{EG}=\\frac{7}{12}\\times350$ and Pythagoras, where $\\mathrm G$ is the midpoint of $[\\mathrm{DF}]$.",
-  "secondarySubtopics": [
-   "SL 3.2"
-  ]
- },
- {
-  "id": "math-aa-hl-2024-Nov-P2-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 Nov P2 · Q5",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 5,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 2,
-  "subtopic": "SL 2.7",
-  "archetype": "Quadratic Equations, Inequalities & Discriminant",
-  "difficulty": "Medium",
-  "pdfFile": "2024-Nov-P2.pdf",
-  "pdfPage": 9,
-  "msFile": "2024-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the function $h(x)=\\log_{10}\\!\\left(4x^2-rx+r-1\\right)$, where $x\\in\\mathbb R$.",
-  "parts": [
-   {
-    "label": "",
-    "marks": 5,
-    "promptLatex": "Find the possible values of $r$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "",
-    "title": "Argument must be positive",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "For $h$ to be defined for all real $x$, we need $4x^2-rx+r-1>0$ for all $x$.",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Discriminant",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\Delta=r^2-16(r-1)=r^2-16r+16$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Critical values",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$r^2-16r+16=0\\Rightarrow r=8\\pm4\\sqrt3$, i.e. $1.07179\\ldots$ and $14.9282\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Negative discriminant",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\Delta<0\\Rightarrow 8-4\\sqrt3<r<8+4\\sqrt3$, i.e. $1.07<r<14.9$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$8-4\\sqrt3<r<8+4\\sqrt3$ ($1.07<r<14.9$)",
-  "msNotes": "$1.08\\le r\\le14.9$ is also accepted.",
-  "secondarySubtopics": [
-   "SL 1.5"
-  ]
- },
- {
   "id": "math-aa-hl-2024-Nov-P2-Q6",
   "subject": "math-aa",
   "level": "HL",
@@ -505,7 +95,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "SL 4.7"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-Nov-P2-Q7",
@@ -587,7 +178,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $1260$; (b) $30\\,240$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-Nov-P2-Q8",
@@ -667,7 +259,8 @@
    }
   ],
   "finalAnswerLatex": "(a) proof; (b) $z=3+\\mathrm i$",
-  "msNotes": "Check: $w=\\frac{10+10\\mathrm i}{3+\\mathrm i}=4+2\\mathrm i$, and $|w|=2\\sqrt5$."
+  "msNotes": "Check: $w=\\frac{10+10\\mathrm i}{3+\\mathrm i}=4+2\\mathrm i$, and $|w|=2\\sqrt5$.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-Nov-P2-Q9",
@@ -751,196 +344,8 @@
   "msNotes": "In (a), $c\\ne1$ may also be stated (the ratio $0$ case).",
   "secondarySubtopics": [
    "SL 1.5"
-  ]
- },
- {
-  "id": "math-aa-hl-2024-Nov-P2-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 Nov P2 · Q10",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 10,
-  "section": "B",
-  "marks": 15,
-  "calculator": true,
-  "topic": 2,
-  "subtopic": "SL 2.9",
-  "archetype": "Exponential & Logarithmic Functions",
-  "difficulty": "Medium",
-  "pdfFile": "2024-Nov-P2.pdf",
-  "pdfPage": 15,
-  "msFile": "2024-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The following table shows the population of Canada $t$ years after the year $2000$.\n\n| $t$ (years after 2000) | $0$ | $5$ | $10$ | $15$ | $20$ |\n|---|---|---|---|---|---|\n| $p$ (population in millions) | $30.7$ | $32.2$ | $34.0$ | $35.7$ | $37.9$ |\n\nA student uses linear regression to model the population of Canada using these data. The student model is $p=at+b$.\n\nThe student uses this model to predict the population of Canada in the year $2030$, where $t=30$, and calculates a population of approximately $41.3$ million people.\n\nA data scientist, Benoit, uses additional information to develop an exponential model for Canada's future population. In this model, $B(t)=33.5(1.005)^t$ represents the millions of people in Canada $t$ years after the year $2000$, where $25\\le t\\le100$.\n\nAnother data scientist, Cecilia, develops a third model for the Canadian population. In this model, $C(t)=\\dfrac{62}{1+\\mathrm e^{-0.02t}}$ represents the millions of people in Canada $t$ years after the year $2000$, where $25\\le t\\le100$.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Write down the value of $a$ and the value of $b$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Interpret, in context, the value of $a$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Comment on the reliability of the student's prediction."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 2,
-    "promptLatex": "Use Benoit's model to predict the population of Canada in the year $2100$."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "Interpret, in context, the value $1.005$ in Benoit's model."
-   },
-   {
-    "label": "(d)",
-    "marks": 1,
-    "promptLatex": "Use Cecilia's model to predict the population of Canada in the year $2100$."
-   },
-   {
-    "label": "(e)",
-    "marks": 3,
-    "promptLatex": "Determine the year in which the difference between the predictions from Benoit's model and Cecilia's model is greatest."
-   },
-   {
-    "label": "(f)(i)",
-    "marks": 1,
-    "promptLatex": "Find the value of $B'(75)$."
-   },
-   {
-    "label": "(f)(ii)",
-    "marks": 1,
-    "promptLatex": "Find the value of $C'(75)$."
-   },
-   {
-    "label": "(g)",
-    "marks": 2,
-    "promptLatex": "Compare and interpret, in context, the values of $B'(75)$ and $C'(75)$."
-   }
   ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Linear regression",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$a=0.358$, $b=30.52\\approx30.5$",
-    "gdcTip": "Use linear regression on the lists of $t$ and $p$."
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Interpret the gradient",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "$a$ is the (average) rate of increase of the population: about $0.358$ million people per year.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Extrapolation",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "Unreliable: $2030$ ($t=30$) is outside the range of the data, so this is extrapolation.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Evaluate $B(100)$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$B(100)=33.5(1.005)^{100}=55.1633\\ldots\\approx55.2$ million",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Growth factor",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "The population grows by $0.5\\%$ per year.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Evaluate $C(100)$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$C(100)=\\dfrac{62}{1+\\mathrm e^{-2}}=54.6094\\ldots\\approx54.6$ million",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Maximise the difference",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "Consider $C(t)-B(t)$ on $25\\le t\\le100$; its maximum is at $t=58.6283\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Year",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "In the year $2058$ (accept $2059$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(i)",
-    "title": "Derivative of $B$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$B'(75)=0.242876\\ldots\\approx0.243$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(ii)",
-    "title": "Derivative of $C$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$C'(75)=0.184941\\ldots\\approx0.185$",
-    "gdcTip": "Use the numerical derivative at $t=75$."
-   },
-   {
-    "part": "(g)",
-    "title": "Compare",
-    "marks": [
-     "A1",
-     "R1"
-    ],
-    "contentLatex": "$B'(75)>C'(75)$: in $2075$, the population in Benoit's model is increasing at a faster rate (about $0.243$ million per year) than in Cecilia's model (about $0.185$ million per year).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $a=0.358$, $b=30.5$; rate of increase in millions per year; (b) unreliable (extrapolation); (c) $55.2$ million; $0.5\\%$ annual growth; (d) $54.6$ million; (e) $2058$; (f) $0.243$, $0.185$; (g) Benoit's population grows faster in $2075$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.4",
-   "SL 5.1"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-Nov-P2-Q11",
@@ -1078,7 +483,8 @@
   "secondarySubtopics": [
    "AHL 3.17",
    "AHL 3.13"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-Nov-P2-Q12",
@@ -1094,9 +500,9 @@
   "section": "B",
   "marks": 21,
   "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.6",
-  "archetype": "Chain, Product & Quotient Rules",
+  "topic": 2,
+  "subtopic": "AHL 2.13",
+  "archetype": "Rational Functions (Higher Degree & Oblique Asymptotes)",
   "difficulty": "Hard",
   "pdfFile": "2024-Nov-P2.pdf",
   "pdfPage": 18,
@@ -1269,7 +675,12 @@
   "secondarySubtopics": [
    "SL 5.7",
    "SL 2.8",
-   "SL 2.7"
-  ]
+   "SL 2.7",
+   "SL 5.6"
+  ],
+  "legacySubtopic": "SL 5.6",
+  "legacyTopic": 5,
+  "remapNote": "Moved from SL 5.6 (Chain, Product & Quotient Rules) to AHL 2.13 (Rational Functions (Higher Degree & Oblique Asymptotes)): that is what most marks assess.",
+  "syllabus": "2021"
  }
 ]

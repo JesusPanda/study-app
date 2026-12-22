@@ -1,0 +1,1756 @@
+[
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q3",
+    "subtopic": "Opt A",
+    "archetype": "Nanotechnology, Superconductors & X-Ray Diffraction",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2024-May-P3-TZ2_Q3_p9_fig1.png"
+    ],
+    "statementLatex": "Nitinol, $\\text{NiTi}$, is a shape memory alloy composed of $50\\%$ nickel atoms and $50\\%$ titanium atoms.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "State **two** differences between alloys and composites."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Nitinol has a body-centred cubic (BCC) lattice.\n\nSketch a BCC unit cell on the diagram identifying the BCC coordination number."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "X-ray diffraction measurements of nitinol using a wavelength, $\\lambda$, of $0.1789\\ \\text{nm}$ produced a primary diffraction peak at an angle of $17.25{}^\\circ$.\n\nCalculate the lattice spacing distance, $d$, in $\\text{nm}$, in the crystal, using section 1 of the data booklet."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Nitinol has a density of $6.45\\ \\text{g cm}^{-3}$. Determine the average relative molar mass, $M_{\\text{r}}$, of nitinol, $\\text{NiTi}$."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 2,
+        "promptLatex": "Titanium, unlike nitinol, exhibits the Meissner effect at very low temperatures.\n\nExplain the Meissner effect."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Titanium is highly reactive and the production of pure nitinol is difficult. One method of producing high-grade nitinol is by plasma arc melting.\n\nOutline the nature of the plasma state."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "The plasma torch used is similar to that used in inductively coupled plasma (ICP).\n\nIdentify a gas used to produce the plasma."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Explain the significance of this plasma in the production of pure nitinol."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "Chemical vapour deposition (CVD) can be used to produce nitinol or graphene.\n\nOutline the production of graphene nanotubes using CVD.\n\nSource of carbon:\n\nConditions:"
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "Nickel and its compounds can be used as a homogenous or heterogeneous catalyst.\n\nState **one** advantage and **one** disadvantage of a homogenous metal catalyst.\n\nAdvantage:\n\nDisadvantage:"
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compare alloys and composites",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "State two valid differences between alloys and composites:\n\n- **Composition:** At least one metal is present in an alloy, **AND** composites may or may not contain metals.\n- **Phases/homogeneity:** Alloys are homogeneous (or heterogeneous mixtures), **AND** composites are heterogeneous / composed of two phases.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Sketch BCC unit cell and state coordination number",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **Sketch:** Draw 8 atoms at the corners of the cube shown in the diagram and 1 atom at the centre of the cube.\n- **Coordination number:** $8$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Calculate lattice spacing using Bragg's equation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Using the Bragg equation from section 1 of the data booklet ($n\\lambda = 2d\\sin\\theta$ with $n = 1$ for a primary diffraction peak):\n\n$$d = \\frac{\\lambda}{2\\sin\\theta} = \\frac{0.1789\\ \\text{nm}}{2 \\times \\sin 17.25{}^\\circ} = 0.3016\\ \\text{nm}$$",
+        "gdcTip": "Ensure your GDC is set to **Degree** mode before computing $\\sin(17.25{}^\\circ)$."
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Calculate unit cell volume and average relative molar mass",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Convert the lattice spacing $d = 0.3016\\ \\text{nm} = 0.3016 \\times 10^{-7}\\ \\text{cm}$ to find the volume of the cubic unit cell:\n\n$$\\text{Volume} = (0.3016 \\times 10^{-7}\\ \\text{cm})^3 = 2.743 \\times 10^{-23}\\ \\text{cm}^3$$\n\nSince a BCC unit cell contains $2$ atoms in total ($8 \\times \\frac{1}{8} + 1 = 2$):\n\n$$M_{\\text{r}} = \\frac{2.743 \\times 10^{-23}\\ \\text{cm}^3 \\times 6.45\\ \\text{g cm}^{-3} \\times 6.02 \\times 10^{23}\\ \\text{mol}^{-1}}{2} = 53.25\\ \\text{g mol}^{-1}$$\n\n*(Alternative method:)* Taking the average of the relative atomic masses of $\\text{Ti}$ and $\\text{Ni}$:\n\n$$M_{\\text{r}} = \\frac{M_{\\text{r}}(\\text{Ti}) + M_{\\text{r}}(\\text{Ni})}{2} = \\frac{47.87 + 58.69}{2} = 53.28\\ \\text{g mol}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Explain the Meissner effect",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- Creation of a mirror image / opposing magnetic field to an external magnetic field (below the critical temperature, $T_{\\text{c}}$, of the superconductor).\n- Expulsion of the magnetic field from the interior of the superconductor (below the critical temperature, $T_{\\text{c}}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Outline the nature of the plasma state",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Plasma consists of electrons **AND** positive ions (in the gaseous state).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Identify a plasma gas",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Helium ($\\text{He}$) **OR** neon ($\\text{Ne}$) **OR** argon ($\\text{Ar}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Explain the significance of plasma in nitinol production",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Any **two** of the following:\n\n- Uses an inert / non-reactive gas.\n- (Highly reactive) titanium will not oxidize or react.\n- Produces a very high temperature to melt titanium and nickel.\n- Produces a (more) corrosion-resistant alloy / less pitting / less contamination.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Outline CVD production of graphene nanotubes",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "- **Source of carbon:** A hydrocarbon or carbon-containing gas/compound.\n- **Conditions (any two of):**\n  - Mixed with an inert gas.\n  - Heat / high temperature / vaporize the compound.\n  - Use a (transition metal) catalyst.\n  - The hydrocarbon/carbon compound decomposes to form carbon (nanotubes).\n  - Nanotubes form on the catalyst surface.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "State one advantage and one disadvantage of a homogeneous catalyst",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **Advantage (any one of):**\n  - Highly selective / specific.\n  - (Requires) milder conditions / lower concentration.\n  - Not surface area dependent / no need to be finely divided.\n  - Offers a broader range of reactions.\n- **Disadvantage (any one of):**\n  - Difficult to be separated/distilled/recovered **OR** contributes to more environmental waste.\n  - Poor thermal stability.\n  - (Often) limited to liquid/aqueous conditions only **OR** not as effective with gases.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Alloys contain at least one metal whereas composites may or may not contain metals; alloys are homogeneous (or heterogeneous mixtures) whereas composites are heterogeneous/two-phase.\n\n**(b)(i)** BCC unit cell sketch (8 corner atoms + 1 body-centred atom); coordination number: $8$.\n\n**(b)(ii)** $d = 0.3016\\ \\text{nm}$.\n\n**(b)(iii)** $M_{\\text{r}} = 53.25\\ \\text{g mol}^{-1}$ (accept $52.4\\text{ to }53.5\\ \\text{g mol}^{-1}$, or $53.28\\ \\text{g mol}^{-1}$ from averaging atomic masses).\n\n**(b)(iv)** Creation of an opposing/mirror-image magnetic field and expulsion of the magnetic field from the superconductor below its critical temperature.\n\n**(c)(i)** Electrons and positive ions (in the gaseous state).\n\n**(c)(ii)** $\\text{He}$, $\\text{Ne}$, or $\\text{Ar}$.\n\n**(c)(iii)** Any two: inert/non-reactive gas; prevents titanium from oxidizing/reacting; produces high temperature to melt $\\text{Ti}$/$\\text{Ni}$; less contamination/pitting or greater corrosion resistance.\n\n**(d)** Source: hydrocarbon/carbon-containing gas; Conditions (any two): inert carrier gas, high temperature/heat/vaporization, transition metal catalyst, decomposition to form carbon nanotubes on catalyst surface.\n\n**(e)** Advantage (e.g., highly selective/milder conditions); Disadvantage (e.g., difficult to separate/recover or poor thermal stability).",
+    "msNotes": "- **(a):** Apply List Principle. Accept \"composites do not contain metals\" for M1.\n- **(b)(i):** Accept sketch with corner atoms contained within the cell. Size of atoms does not have to be the same.\n- **(b)(iii):** Award [2] for correct final answer. Accept range $52.4$ to $53.5\\ \\text{g mol}^{-1}$, and accept $\\frac{M_{\\text{r}}(\\text{Ti}) + M_{\\text{r}}(\\text{Ni})}{2} = \\frac{47.87 + 58.69}{2} = 53.28\\ \\text{g mol}^{-1}$.\n- **(c)(i):** Accept \"gaseous atoms, (many of) which have lost their electrons\". Do not accept \"gaseous ions\" alone.\n- **(c)(ii):** Accept \"nitrogen/$\\text{N}_2$\".\n- **(d):** Accept \"ethanol\" or specific hydrocarbons for M1. Accept \"$\\text{N}_2$\", \"$\\text{H}_2$\", \"$\\text{NH}_3$\" or specific inert gases for M2. Accept a temperature or range within $600\\text{--}800\\ {}^\\circ\\text{C}$ for heat/high temperature. Accept specific transition metals such as $\\text{Ni}$, $\\text{Co}$, or $\\text{Fe}$ for the catalyst.\n- **(e):** Apply List Principle. Do not accept the converse of the stated advantage as the disadvantage.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 3,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q3",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 18,
+    "questionType": "extended",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Nanotechnology, Superconductors & X-Ray Diffraction",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9444
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q4",
+    "subtopic": "Opt A",
+    "archetype": "Catalysts, Liquid Crystals & Polymers",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2024-May-P3-TZ2_Q4_p14_fig1.png"
+    ],
+    "statementLatex": "Polystyrene is a thermoplastic polymer.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "One method of producing the monomer, styrene, is by oxidation of ethylbenzene.\n\n$$\\text{C}_6\\text{H}_5\\text{CH}_2\\text{CH}_3\\text{(l)} + \\frac{1}{2}\\text{O}_2\\text{(g)} \\rightleftharpoons \\text{C}_6\\text{H}_5\\text{C}_2\\text{H}_3\\text{(l)} + \\text{H}_2\\text{O(l)}$$\n\nCalculate the percent atom economy for the production of the monomer by this route. Use sections 1 and 6 of the data booklet."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Kevlar®, a thermoplastic polymer, is a lyotropic liquid crystal.\n\nOutline what is meant by lyotropic liquid crystal.\n\nLiquid crystal:\n\nLyotropic:"
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Explain the strength of Kevlar® and its solubility in concentrated sulfuric acid."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "An IR spectrum of a recyclable plastic is given in the diagram.\n\nDeduce the bonds in the polymer responsible for the peaks at A and B and the Resin Identification Code (RIC), using sections 26 and 30 of the data booklet.\n\nBond causing peak A:\n\nBond causing peak B:\n\nRIC:"
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate Percent Atom Economy",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using section 1 of the data booklet, $\\%\\text{ atom economy} = \\frac{\\text{molar mass of desired product}}{\\text{total molar mass of reactants}} \\times 100$.\n\nUsing atomic masses from section 6:\n$$M(\\text{C}_6\\text{H}_5\\text{C}_2\\text{H}_3) = 8(12.01) + 8(1.01) = 104.16\\ \\text{g mol}^{-1}$$\n$$M(\\text{reactants}) = 8(12.01) + 10(1.01) + 16.00 = 122.18\\ \\text{g mol}^{-1}$$\n\n$$\\text{Percent atom economy} = \\frac{12.01 \\times 8 + 1.01 \\times 8}{12.01 \\times 8 + 1.01 \\times 10 + 16.00} \\times 100 = 85.25\\%$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Define Liquid Crystal and Lyotropic",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Liquid crystal:** fluids with properties that depend on molecular orientation relative to a fixed axis.\n\n**Lyotropic:** solutions that show a liquid-crystal state at certain concentrations (or within specific concentration ranges).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Explain Strength and Solubility of Kevlar®",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Strength:** due to (strong) intermolecular forces / hydrogen bonds (between polymer chains).\n\n**Solubility in concentrated sulfuric acid:** the intermolecular forces / hydrogen bonds can be broken (as $\\text{O}$ atoms are protonated) **OR** hydrolysis / breaking of the amide linkage occurs.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Identify Bonds from IR Spectrum and RIC",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using section 26 of the data booklet:\n- Peak A near $2900\\text{–}3000\\ \\text{cm}^{-1}$ corresponds to a **$\\text{C–H}$** bond.\n- Peak B near $600\\text{–}800\\ \\text{cm}^{-1}$ corresponds to a **$\\text{C–Cl}$** bond.\n\nSince the polymer contains $\\text{C–H}$ and $\\text{C–Cl}$ bonds, it is poly(vinyl chloride) (PVC). Using section 30 of the data booklet, its Resin Identification Code (**RIC**) is **$3$**.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** $85.25\\%$  \n**(b)** Liquid crystal: fluids with properties that depend on molecular orientation relative to a fixed axis; Lyotropic: solutions showing a liquid-crystal state at certain concentrations/concentration ranges  \n**(c)** Strength from strong intermolecular forces/hydrogen bonds between chains; dissolves as hydrogen bonds are broken (due to protonation of $\\text{O}$ atoms) or by hydrolysis of amide linkages  \n**(d)** Bond causing peak A: $\\text{C–H}$; Bond causing peak B: $\\text{C–Cl}$; RIC: $3$",
+    "msNotes": "In (a), brackets around the working and percentage sign in the markscheme indicate the final value $85.25$ alone is sufficient for the mark. In (d), both the peak A bond ($\\text{C–H}$) and peak B bond ($\\text{C–Cl}$) must be stated correctly to earn the first mark.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 4,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 12,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q4",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 7,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Catalysts, Liquid Crystals & Polymers",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.7937
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q5",
+    "subtopic": "Opt A",
+    "archetype": "Environmental Impact: Heavy Metals, Plastics & Chelation",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Heavy metals have many uses, but they can also produce toxic effects.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Discuss the causes of toxic effects of heavy metals."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Describe **one** method of removing heavy metals."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Causes of heavy metal toxicity",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "Any three of the following mechanisms (1 mark each, up to 3 marks):\n- Heavy metal ions can form coordination bonds or complexes with biological ligands.\n- They can exhibit variable oxidation states and participate in harmful redox reactions.\n- They act as catalysts or initiators (of free-radical reactions).\n- They bind with, inhibit, or compete with the active sites of enzymes.\n- They change the shape of enzyme active sites.\n- They replace essential metal ions in biological systems (such as $\\text{Ca}^{2+}$).\n- They undergo bioaccumulation (acting as xenobiotics) and interfere with cellular activity.\n- They disrupt the endocrine system.\n- They denature proteins.",
+        "gdcTip": ""
+      },
+      {
+        "part": "(b)",
+        "title": "Methods for removing heavy metals",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Describe **one** of the following four alternative methods:\n\n**Alternative 1 (Chelation):**\n- **M1:** Chelation.\n- **M2:** Binding the heavy metal ion with a polydentate ligand (such as $\\text{EDTA}^{4-}$) to form a soluble complex (which is then excreted).\n\n**Alternative 2 (Adsorption):**\n- **M1:** Adsorption.\n- **M2:** Use of a solid surface with a high surface area (such as activated charcoal) to bind the heavy metal ions.\n\n**Alternative 3 (Precipitation):**\n- **M1:** Precipitation.\n- **M2:** Reacting the heavy metal ions with an anion (such as $\\text{OH}^-$ or $\\text{S}^{2-}$) to form a salt of low solubility (so the solid precipitates out).\n\n**Alternative 4 (Ion exchange):**\n- **M1:** Ion exchange system.\n- **M2:** Replacing the toxic heavy metal ions with less toxic or less harmful ions (of the same charge, such as $\\text{Na}^+$ or $\\text{H}^+$ on a resin).",
+        "gdcTip": ""
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Any three of: form coordination bonds/complexes with ligands; variable oxidation states/redox reactions; act as catalysts/initiators of radical reactions; bind with/inhibit/compete with enzyme active sites; change the shape of active sites; replace essential ions (e.g., $\\text{Ca}^{2+}$); bioaccumulation/xenobiotics interfering with cellular activity; disrupt the endocrine system; denature proteins.\n\n**(b)** Any **one** method: **chelation** (binding with a polydentate ligand for excretion), **adsorption** (using a solid surface such as charcoal), **precipitation** (reacting with an anion to form a low-solubility salt), or **ion exchange** (replacing toxic ions with less harmful ions of the same charge).",
+    "msNotes": "For (a), award up to 3 marks maximum for any three distinct points from the list. For (b), apply the List Principle if more than one method is given; accept any appropriate specific example (e.g., EDTA, activated charcoal, sulfide/hydroxide precipitation, or a named ion-exchange resin) for M2 across all four alternatives.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q5",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 5,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Environmental Impact: Heavy Metals, Plastics & Chelation",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9611
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q6",
+    "subtopic": "Opt B",
+    "archetype": "Proteins, Enzymes & Amino Acid Electrophoresis/Buffers",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2024-May-P3-TZ2_Q6_p17_fig1.png"
+    ],
+    "statementLatex": "Amino acids combine to form proteins.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Identify the bond responsible for the primary structure of proteins."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Identify the type of metabolic process that occurs during synthesis of proteins."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "Outline how DNA determines the primary structure of proteins."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 4,
+        "promptLatex": "Some proteins act as enzymes, which catalyse biological reactions.\n\nRefer to the graph of reaction rate against substrate concentration in the diagram.\n\nExplain the shape of the graph at points X and Y."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Show on the graph how a value for the Michaelis constant, $K_m$, can be determined."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Outline the significance of the value of $K_m$."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 2,
+        "promptLatex": "Explain the effect of a competitive inhibitor on the maximum rate, $V_{\\max}$, of an enzyme–substrate reaction."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Identify the primary structure bond",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "The bond responsible for the primary structure of proteins is the **amide** (or **peptide**) bond, $-\\text{C(O)}-\\text{NH}-$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Identify the metabolic process",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Protein synthesis is an **anabolic** process (**anabolism**), which builds larger polypeptide molecules from amino acid monomers (via condensation reactions).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Explain how DNA encodes primary structure",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **M1:** DNA uses a **triplet code / codon / sequence of three bases**.\n- **M2:** Each triplet provides the **instruction / code for a specific amino acid** (or there are **$64$ different combinations for $20$ amino acids**), determining the exact amino acid sequence.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Explain the graph at points X and Y",
+        "marks": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "contentLatex": "**Point X:**\n- **M1:** The reaction rate increases as substrate concentration increases (or rate is proportional to $[\\text{S}]$).\n- **M2:** The frequency of successful collisions between enzyme and substrate increases (or $[\\text{E}] > [\\text{S}]$ / many active sites are available or free / free active sites are in excess).\n\n**Point Y:**\n- **M3:** All active sites are occupied (by substrate).\n- **M4:** The rate of substrate entering equals the rate of product leaving (the active site) (or the rate depends only on how long the substrate remains attached to the active site).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Determine Km on the graph",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "- Draw a horizontal line from $\\frac{V_{\\max}}{2}$ (halfway between $0$ and $V_{\\max}$ on the vertical axis, above point X) to intersect the curve, and label $\\frac{V_{\\max}}{2}$ (or $\\frac{1}{2}V_{\\max}$) on the vertical axis.\n- Draw a vertical line straight down from this intersection point on the curve to the horizontal axis and label the corresponding substrate concentration as $K_m$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Significance of Km",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "$K_m$ is an **inverse measure of the affinity of an enzyme for its substrate** (or is inversely proportional to enzyme activity):\n- A **high** $K_m$ indicates low affinity (a higher substrate concentration is needed for enzyme saturation).\n- A **low** $K_m$ indicates high affinity (the reaction is fast at low substrate concentration).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Effect of a competitive inhibitor on Vmax",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **M1:** $V_{\\max}$ is **unchanged**.\n- **M2:** At high substrate concentration, the **substrate outcompetes the inhibitor** for the active site (so a higher substrate concentration is needed to reach $V_{\\max}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** Peptide (amide) bond\n**(a)(ii)** Anabolism / anabolic (condensation)\n**(a)(iii)** Triplet code / sequence of three bases; each codes for a specific amino acid ($64$ combinations for $20$ amino acids)\n**(b)(i)** Point X: rate increases with $[\\text{S}]$ due to higher collision frequency / free active sites in excess. Point Y: all active sites occupied; rate of substrate entering equals rate of product leaving\n**(b)(ii)** Horizontal line at $\\frac{1}{2}V_{\\max}$ to the curve and vertical line down to $K_m$ on the horizontal axis (both labelled)\n**(b)(iii)** Inverse measure of enzyme–substrate affinity (low $K_m$ = high affinity)\n**(b)(iv)** $V_{\\max}$ is unchanged because high $[\\text{S}]$ outcompetes the inhibitor",
+    "msNotes": "Part (a)(i): Accept \"C(O)-NH\". Do not accept \"covalent\" or \"C-N\". Part (b)(i): Accept \"maximum rate not yet reached\" for M1; accept \"reaction has reached maximum rate\" for M4. Do not accept just \"enzymes are available\", \"enzymes are in excess\", or \"enzymes are occupied\" without reference to active sites for M2 or M3. Part (b)(ii): Vmax/2 must be close to the half-way point over X (rulers permitted), and both Vmax/2 and Km must be clearly labelled. Part (b)(iii): Idea of inverse relationship must be conveyed; accept answers phrased in terms of high Km (low affinity / less stable ES complex / lower enzyme activity) or low Km (high affinity / stable ES complex / greater enzyme activity). Do not accept \"at 1/2 Vmax substrate concentration equal to Vmax\" or \"Km can be used to determine Vmax\". Part (b)(iv): Accept a suitable labelled diagram.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 6,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 16,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q6",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 12,
+    "questionType": "extended",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Proteins, Enzymes & Amino Acid Electrophoresis/Buffers",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9915
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q7",
+    "subtopic": "Opt B",
+    "archetype": "Lipids, Carbohydrates & Vitamins",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Eicosadienoic acid, $M_\\text{r} = 308.56$, is a fatty acid found in human milk.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Eicosadienoic acid has an iodine number of $164.5$. Determine the number of $\\text{C}=\\text{C}$ double bonds in each molecule of eicosadienoic acid, showing your working."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Eicosanoic acid is a saturated fatty acid with the same number of carbon atoms as eicosadienoic acid. Explain why eicosadienoic acid has a lower melting point than eicosanoic acid."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "*Trans*-fats can be formed during food processing. Outline **two** disadvantages of *trans*-fats in the human diet."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Eicosadienoic acid may undergo rancidity. Identify **two** conditions that favour the rancidity reaction."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "State the name of **one** class of organic compound produced by the rancidity reaction."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Ascorbic acid (vitamin C) may be added to foods to prevent rancidity. Predict, giving **one** reason, whether ascorbic acid is soluble in oil. Use section 35 of the data booklet."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Determine moles of fatty acid and iodine (or mass of iodine per mole of acid)",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**Alternative 1 (moles per $100\\ \\text{g}$ of acid):**\n$$n(\\text{acid}) = \\frac{100\\ \\text{g}}{308.56\\ \\text{g mol}^{-1}} = 0.324\\ \\text{mol}$$\n$$n(\\text{I}_2) = \\frac{164.5\\ \\text{g}}{2 \\times 126.90\\ \\text{g mol}^{-1}} = 0.648\\ \\text{mol}$$\n\n**Alternative 2 (mass of $\\text{I}_2$ per mole of acid):**\n$$m(\\text{I}_2) = \\frac{164.5\\ \\text{g} \\times 308.56\\ \\text{g mol}^{-1}}{100\\ \\text{g}} = 507.7\\ \\text{g}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(i)",
+        "title": "Calculate the number of C=C double bonds",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "**Alternative 1:**\n$$\\text{Number of } \\text{C}=\\text{C} \\text{ bonds} = \\frac{0.648\\ \\text{mol}}{0.324\\ \\text{mol}} = 2$$\n\n**Alternative 2:**\n$$\\text{Number of } \\text{C}=\\text{C} \\text{ bonds} = \\frac{507.7\\ \\text{g mol}^{-1}}{253.8\\ \\text{g mol}^{-1}} = 2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Compare chain packing of eicosadienoic acid and eicosanoic acid",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Eicosadienoic acid has kinks in its hydrocarbon chain (from *cis* $\\text{C}=\\text{C}$ double bonds), so the chains pack less closely together than those of saturated eicosanoic acid.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Relate packing to intermolecular forces",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "This leads to weaker London (dispersion / instantaneous dipole–induced dipole) forces between eicosadienoic acid molecules, so less energy is needed to separate them.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Outline two disadvantages of trans-fats",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Any **two** of the following:\n- Increased risk of coronary heart disease, stroke, or atherosclerosis.\n- Increased risk of type 2 diabetes.\n- Increased risk of obesity.\n- Difficult to metabolize/excrete (or accumulate in fatty tissue).\n- Increase levels of LDL cholesterol.\n- Decrease levels of HDL cholesterol.\n- Low-quality energy source.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Identify two conditions favouring rancidity",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Any **two** of the following:\n- Sunlight / UV light\n- Heat / high temperature\n- Oxygen ($\\text{O}_2$, from air)\n- Enzymes\n- Bacteria\n- Acid\n- Moisture\n- Metal ion catalysts",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "State a class of organic compound produced",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Any **one** of: aldehyde, ketone, or alcohol.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Predict oil solubility and justify from structure",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Ascorbic acid is **insoluble** in oil because it contains many hydroxyl ($-\\text{OH}$) groups (or is a polar molecule / contains polar groups), so it cannot form strong interactions with non-polar oil molecules.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** $2$ $\\text{C}=\\text{C}$ double bonds; **(a)(ii)** kinks in chain / chains pack less closely together, leading to weaker London dispersion forces; **(b)** any two valid health/metabolic disadvantages (e.g., increased risk of coronary heart disease and increased LDL cholesterol); **(c)(i)** any two favouring conditions (e.g., heat and oxygen/$\\text{O}_2$); **(c)(ii)** aldehyde (or ketone or alcohol); **(d)** insoluble in oil due to many hydroxyl ($-\\text{OH}$) / polar groups.",
+    "msNotes": "**(a)(i)** Do not award M1 or M2 without correct work. **(a)(ii)** For M1, accept \"eicosadienoic acid has lower surface area/electron density\", but do not accept \"unsaturated\" or \"contains $\\text{C}=\\text{C}$ bonds\" alone (given in the stem and previous part), and do not accept arguments based on size/molar mass/molecular mass alone. For M2, accept \"weaker intermolecular/van der Waals'/vdW forces\". **(b)** Apply List Principle. **(c)(i)** Apply List Principle; accept answers related to both oxidative and hydrolytic rancidity. **(c)(ii)** Apply List Principle; accept \"carbonyl\"; accept \"hydroxyl\" but not \"hydroxide\". **(d)** Apply List Principle; accept \"no/not soluble\" for insoluble and \"alcohol\" for $\\text{OH}$ groups; do not accept \"hydroxide\" or \"react(s) with water\".",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 7,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 18,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q7",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 10,
+    "questionType": "extended",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Lipids, Carbohydrates & Vitamins",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9849
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q8",
+    "subtopic": "Opt B",
+    "archetype": "Nucleic Acids, Biological Pigments & Stereochemistry in Biomolecules",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Retinol (vitamin A) plays an important role in human vision. Its structure is similar to that of carotene.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Explain why retinol is coloured, using section 35 of the data booklet."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Suggest why carotene increases the efficiency of photosynthesis."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identify the conjugated system",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "According to section 35 of the data booklet, retinol contains a **highly conjugated system** (many alternating single and double bonds, giving many delocalized electrons).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Relate conjugation to visible light absorption",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "This extended conjugation causes the (strong) **absorption of some/specific wavelengths (or colours) of visible light**, leaving the remaining wavelengths to be observed as colour.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Explain complementary light absorption",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Carotene **absorbs (wavelengths of visible) light not absorbed by chlorophyll** (such as shorter-wavelength, higher-energy light), enabling more of the visible spectrum to be used in photosynthesis.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Retinol has a highly conjugated system (many alternating single and double bonds / many delocalized electrons), resulting in the (strong) absorption of specific wavelengths/colours of visible light.  \n**(b)** Carotene absorbs wavelengths of visible light not absorbed by chlorophyll.",
+    "msNotes": "In **(a)**, award 1 mark for any of 'highly conjugated system', 'many alternating single and double bonds', or 'many delocalized electrons', and 1 mark for '(strong) absorption of some/specific wavelengths/colours/visible light'. In **(b)**, accept 'absorbs shorter wavelengths/higher energy light (than chlorophyll)'.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 8,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 20,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q8",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 3,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Nucleic Acids, Biological Pigments & Stereochemistry in Biomolecules",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9814
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q9",
+    "subtopic": "Opt B",
+    "archetype": "Lipids, Carbohydrates & Vitamins",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "statementLatex": "Monosaccharides and polysaccharides have different properties and functions that are related to their structures.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Identify the monomer in cellulose."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Glucose or starch can be mixed with active ingredients to produce tablets such as aspirin. The carbohydrate molecules break away to release the drug.\n\nSuggest why a drug made with starch is released more slowly in the stomach than one made with glucose."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identify the monomer of cellulose",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Cellulose is a polysaccharide formed by the condensation polymerization of $\\beta$-glucose (beta-glucose) monomers linked by $\\beta$-1,4-glycosidic bonds.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Compare solubility and digestion of glucose and starch",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Glucose is a small monosaccharide that is water soluble, so it dissolves rapidly in the stomach to release the drug.\n\n**OR**\n\nStarch is a polysaccharide that is less water soluble and must first be digested (hydrolyzed) into smaller molecules before the drug can be released.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** $\\beta$-glucose (beta-glucose)\n\n**(b)** Glucose is water soluble **OR** starch is less water soluble / must be digested (hydrolyzed) first.",
+    "msNotes": "(a) Do not accept \"glucose\" or \"$\\alpha$-glucose\".\n(b) Accept \"broken down\" or \"break down\" instead of \"digested\" or \"hydrolyzed\" for starch.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 9,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q9",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 2,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Lipids, Carbohydrates & Vitamins",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9902
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q11",
+    "subtopic": "Opt C",
+    "archetype": "Nuclear Fusion, Fission & Binding Energy",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Nuclear fission is an important source of energy.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Outline why only heavy nuclei are capable of spontaneous fission reactions."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Write the equation for the spontaneous fission of $^{254}\\text{Cf}$ into the two smaller nuclei, $^{118}\\text{Pd}$ and $^{132}\\text{Te}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "$^{254}\\text{Cf}$ has a relative atomic mass of $254.087323$.\n\nCalculate the mass defect, in $\\text{kg}$, of $^{254}\\text{Cf}$, using section 4 of the data booklet.\n\n$1\\ \\text{amu} = 1.660540 \\times 10^{-27}\\ \\text{kg}$"
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Determine the binding energy, in $\\text{kJ}$ per nucleon, of a $^{254}\\text{Cf}$ nucleus. Use your answer to (b)(ii), $E = mc^2$ and section 2 of the data booklet.\n\n(If you have no answer to (b)(ii), use $5.00 \\times 10^{-27}\\ \\text{kg}$, although this is not the correct answer.)"
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Explain the storage and disposal of spent fuel rods from nuclear reactors, which are classified as high-level nuclear waste."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Fusion reactions can run on abundant cheap fuel and produce minimum radioactive waste. Suggest **one** reason why, despite these advantages, energy is provided from fission rather than fusion reactors."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Why only heavy nuclei undergo spontaneous fission",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Smaller nuclei cannot increase their binding energy (per nucleon) by splitting/fission (or heavy nuclei require less energy to overcome the nuclear forces of attraction).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Spontaneous fission equation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Balance mass numbers ($254 = 118 + 132 + 4(1)$) and atomic numbers ($98 = 46 + 52 + 4(0)$):\n\n$$^{254}\\text{Cf} \\rightarrow {}^{118}\\text{Pd} + {}^{132}\\text{Te} + 4\\text{n}$$\n\n(Or with atomic numbers included: ${}^{254}_{98}\\text{Cf} \\rightarrow {}^{118}_{46}\\text{Pd} + {}^{132}_{52}\\text{Te} + 4{}^{1}_{0}\\text{n}$.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Mass of the nucleus",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Convert the mass of $^{254}\\text{Cf}$ to $\\text{kg}$:\n\n$$m(^{254}\\text{Cf}) = 254.087323 \\times 1.660540 \\times 10^{-27}\\ \\text{kg} = 4.219222 \\times 10^{-25}\\ \\text{kg}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Total mass of nucleons",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Using section 4 of the data booklet ($m_p = 1.672622 \\times 10^{-27}\\ \\text{kg}$, $m_n = 1.674927 \\times 10^{-27}\\ \\text{kg}$), a $^{254}_{98}\\text{Cf}$ nucleus contains $98$ protons and $254 - 98 = 156$ neutrons:\n\n$$m_{\\text{protons}} = 98 \\times 1.672622 \\times 10^{-27}\\ \\text{kg} = 1.639170 \\times 10^{-25}\\ \\text{kg}$$\n\n$$m_{\\text{neutrons}} = 156 \\times 1.674927 \\times 10^{-27}\\ \\text{kg} = 2.612886 \\times 10^{-25}\\ \\text{kg}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Calculate mass defect",
+        "marks": [
+          "M3"
+        ],
+        "contentLatex": "Subtract the actual mass of the nucleus from the total mass of the individual nucleons:\n\n$$\\Delta m = (1.639170 \\times 10^{-25} + 2.612886 \\times 10^{-25} - 4.219222 \\times 10^{-25})\\ \\text{kg} = 3.2834 \\times 10^{-27}\\ \\text{kg}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Binding energy per nucleon",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Using $c = 3.00 \\times 10^{8}\\ \\text{m s}^{-1}$ from section 2 of the data booklet and dividing by $1000$ to convert $\\text{J}$ to $\\text{kJ}$ and by $254$ nucleons:\n\n$$\\text{binding energy} = \\frac{\\Delta m \\times c^2}{\\text{nucleons} \\times 1000} = \\frac{3.2834 \\times 10^{-27}\\ \\text{kg} \\times (3.00 \\times 10^8\\ \\text{m s}^{-1})^2}{254 \\times 1000} = 1.16 \\times 10^{-15}\\ \\text{kJ nucleon}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Storage and disposal of high-level waste",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "- **M1:** Stored in cooling ponds/water (or allowed time to cool down).\n- **M2:** Encased in cement, glass (vitrification), or steel.\n- **M3:** Buried/disposed (deep) underground in stable geological locations.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Reason fission is used instead of fusion",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Any one of the following:\n- (Very) high temperature is needed (for fusion).\n- Lack of material capable of withstanding the high heat (for fusion).\n- High (electric) cost to heat the chamber (for fusion).\n- Technology is available for (controlling) fission (but not yet for fusion).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Smaller nuclei cannot increase binding energy by splitting/fission (or require less energy to overcome nuclear forces of attraction).\n\n**(b)(i)** $^{254}\\text{Cf} \\rightarrow {}^{118}\\text{Pd} + {}^{132}\\text{Te} + 4\\text{n}$\n\n**(b)(ii)** $3.2834 \\times 10^{-27}\\ \\text{kg}$\n\n**(b)(iii)** $1.16 \\times 10^{-15}\\ \\text{kJ nucleon}^{-1}$\n\n**(c)** Stored in cooling ponds/water (to allow cooling time); encased in cement/glass/steel; buried deep underground in stable geological locations.\n\n**(d)** Very high temperature needed / lack of materials to withstand high heat / high electrical cost to heat chamber / technology available for controlling fission but not fusion.",
+    "msNotes": "- **(a):** Do **not** accept answers only in terms of instability of heavy nuclei.\n- **(b)(i):** Penalize incorrect atomic numbers. Do **not** accept equations induced by neutrons or other particles.\n- **(b)(ii):** Award [3] for correct final answer. Accept answers in the range $3.25 \\times 10^{-27}$ to $3.30 \\times 10^{-27}\\ \\text{kg}$.\n- **(b)(iii):** Accept range of $1.06 \\times 10^{-15}$ to $1.26 \\times 10^{-15}\\ \\text{kJ nucleon}^{-1}$. If $5.00 \\times 10^{-27}\\ \\text{kg}$ is used, the answer is $1.77 \\times 10^{-15}\\ \\text{kJ nucleon}^{-1}$.\n- **(c):** Reference to store/time is needed for scoring M1. Do **not** accept \"iron\" for \"steel\" for M2.\n- **(d):** Do **not** accept generic answers about fusion reactions being dangerous or exploding.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 11,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 22,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q11",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 10,
+    "questionType": "extended",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Nuclear Fusion, Fission & Binding Energy",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9886
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q12",
+    "subtopic": "Opt C",
+    "archetype": "Solar Energy, Biofuels & Dye-Sensitized Solar Cells",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Energy from the sun can interact with molecules in various ways.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Describe global dimming and its causes."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Identify the feature of chlorophyll that allows it to absorb sunlight."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Write the summary equation for photosynthesis."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Dye-sensitized solar cells (DSSCs) mimic the way plants use sunlight.\n\nExplain how the dye in a Grätzel DSSC converts sunlight into electrical energy."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain the role of the electrolyte solution containing iodide ions, $\\text{I}^-$, and triiodide ions, $\\text{I}_3^-$, in the DSSC."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Define global dimming",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Global dimming is a reduction in the (sun's) energy or light reaching the Earth's surface.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "State causes of global dimming",
+        "marks": [
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Award **[2 max]** for any two of the following causes:\n- Pollutants, aerosols, or particulate matter create (nucleation sites for) cloud (formation).\n- (Some) pollutants, aerosols, or particles absorb sunlight/light.\n- (Some) clouds, pollutants, aerosols, or particles reflect sunlight/light.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Identify light-absorbing structural feature of chlorophyll",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Chlorophyll contains **highly conjugated systems** (accept: **many alternating single and double bonds** OR **many delocalized electrons**).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Write the balanced equation for photosynthesis",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$6\\text{CO}_2\\text{(g)} + 6\\text{H}_2\\text{O(l)} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6\\text{(aq)} + 6\\text{O}_2\\text{(g)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Explain photon absorption and electron transfer in the DSSC",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Award **[2 max]** for any two of the following points:\n- A photon / (sun)light is absorbed by the dye / (transition) metal complex (OR the dye / (transition) metal complex is excited by a photon / (sun)light).\n- The dye is oxidized by releasing electrons into the $\\text{TiO}_2$ (nanoparticle layer) (OR electrons move to the conduction band OR electrons are transferred to the semiconductor/$\\text{TiO}_2$).\n- The oxidized dye is reduced back to its original state by the electrolyte / iodide ions, $\\text{I}^-$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Explain reduction of triiodide at the cathode",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Triiodide ions, $\\text{I}_3^-$, are reduced to produce iodide ions, $\\text{I}^-$, (at the cathode):\n$$\\text{I}_3^- + 2\\text{e}^- \\rightarrow 3\\text{I}^-$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Explain regeneration of the dye by iodide ions",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "Iodide ions, $\\text{I}^-$, reduce the oxidized dye (act as a reducing agent) **and** are oxidized to produce triiodide ions, $\\text{I}_3^-$:\n$$\\text{dye}^+ + \\text{e}^- \\rightarrow \\text{dye} \\quad \\text{AND} \\quad 3\\text{I}^- \\rightarrow \\text{I}_3^- + 2\\text{e}^-$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Reduction in sunlight/solar energy reaching Earth's surface; caused by pollutants/aerosols/particles acting as cloud nucleation sites, absorbing sunlight, or reflecting sunlight (along with clouds).\n\n**(b)(i)** Highly conjugated system / many alternating single and double bonds / many delocalized electrons.\n\n**(b)(ii)** $6\\text{CO}_2\\text{(g)} + 6\\text{H}_2\\text{O(l)} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6\\text{(aq)} + 6\\text{O}_2\\text{(g)}$\n\n**(c)(i)** Dye absorbs photons/sunlight and becomes excited; excited dye is oxidized by injecting electrons into the $\\text{TiO}_2$ semiconductor conduction band; dye is subsequently reduced by $\\text{I}^-$ in the electrolyte (any two).\n\n**(c)(ii)** $\\text{I}_3^- + 2\\text{e}^- \\rightarrow 3\\text{I}^-$ at the cathode; $\\text{I}^-$ reduces the oxidized dye back to $\\text{dye}$ while being oxidized back to $\\text{I}_3^-$ ($\\text{dye}^+ + \\text{e}^- \\rightarrow \\text{dye}$ and $3\\text{I}^- \\rightarrow \\text{I}_3^- + 2\\text{e}^-$).",
+    "msNotes": "In **(c)(i)**, do not accept $\\text{Ti}_2$ or $\\text{O}_2$ in place of $\\text{TiO}_2$. In **(c)(ii)**, the second mark requires both the reduction of the dye by $\\text{I}^-$ and the oxidation of $\\text{I}^-$ to $\\text{I}_3^-$ (either in words or balanced half-equations).",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 12,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q12",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 9,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Solar Energy, Biofuels & Dye-Sensitized Solar Cells",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9807
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q13",
+    "subtopic": "R1.3",
+    "archetype": "Fuel Cells & Primary/Secondary Cells",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Batteries and fuels provide portable sources of energy.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Suggest, with a reason, if specific energy or energy density is a better measure of a fuel's usefulness as an everyday portable energy source."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Ethylbenzene, $\\text{C}_6\\text{H}_5\\text{CH}_2\\text{CH}_3$, is an aromatic compound that is used to increase the octane rating in petrol (gasoline). It has a specific energy of $4.135 \\times 10^7\\ \\text{J kg}^{-1}$.\n\nCalculate the enthalpy of combustion of ethylbenzene, in $\\text{kJ mol}^{-1}$, using section 6 of the data booklet."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "Distillation of crude oil does not yield enough aromatic compounds for addition to petrol. Explain how aromatic compounds are formed from alkanes."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Lithium ion and lead acid are both types of rechargeable batteries.\n\nOutline the mass and voltage advantages of a lithium-ion battery, using sections 6 and 24 of the data booklet."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Graphite and a lithium cobalt oxide complex, $\\text{LiCoO}_2\\text{(s)}$, are the electrodes used in a lithium-ion cell.\n\nDeduce the half-equations for the reactions occurring at each electrode during the charging of a lithium-ion cell.\n\nGraphite:\n\n$\\text{LiCoO}_2\\text{(s)}$:"
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 1,
+        "promptLatex": "State **one** disadvantage of the lithium-ion battery."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Compare specific energy and energy density for portable use",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Energy density** is the better measure because a higher energy density requires less storage space.\n\n*(Alternative valid reasons: gases with high specific energy require extra weight for compression equipment; a small volume is easier to transport or carry; high specific energy with low energy density technologies are cost prohibitive.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Determine the molar mass of ethylbenzene",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using section 6 of the data booklet for $\\text{C}_8\\text{H}_{10}$:\n\n$$M_r(\\text{C}_6\\text{H}_5\\text{CH}_2\\text{CH}_3) = (8 \\times 12.01) + (10 \\times 1.01) = 106.18\\ \\text{g mol}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Convert specific energy to enthalpy of combustion",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "Since combustion is exothermic, $\\Delta H_c$ is negative:\n\n$$\\Delta H_c = \\frac{-4.135 \\times 10^7\\ \\text{J kg}^{-1}}{1000\\ \\text{g kg}^{-1}} \\times \\frac{106.18\\ \\text{g mol}^{-1}}{1000\\ \\text{J kJ}^{-1}} = -4391\\ \\text{kJ mol}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Explain the formation of aromatic compounds from alkanes",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- **M1:** The alkanes are passed over (or use) a metal/platinum catalyst (with aluminium oxide).\n- **M2:** The alkane dehydrogenates (loses hydrogen / is oxidized).\n- **M3:** The chain reforms / cyclizes to form the aromatic ring.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Outline the mass and voltage advantages of lithium-ion batteries",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Mass advantage (M1):** Using section 6, $1\\ \\text{mol}$ (of atoms) has a mass of only $7\\ \\text{g}$ for $\\text{Li}$ compared to $207\\ \\text{g}$ for $\\text{Pb}$ (lower mass of $\\text{Li}$ for the same number of atoms oxidized / lower mass of $\\text{Li}$ per number of electrons transferred).\n- **Voltage advantage (M2):** Using section 24, the oxidation potential of $\\text{Li(s)}$ is $+3.04\\ \\text{V}$ compared to $+0.13\\ \\text{V}$ for $\\text{Pb(s)}$, giving a higher voltage per cell for $\\text{Li}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Deduce the charging half-equations",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Graphite (M1):**\n\n$$\\text{Li}^+ + \\text{e}^- \\rightarrow \\text{Li(s)} \\quad \\text{OR} \\quad 6\\text{C(s, graphite)} + \\text{Li}^+ + \\text{e}^- \\rightarrow \\text{LiC}_6\\text{(s)}$$\n\n- **$\\text{LiCoO}_2\\text{(s)}$ (M2):**\n\n$$\\text{LiCoO}_2\\text{(s)} \\rightarrow \\text{Li}^+ + \\text{CoO}_2\\text{(s)} + \\text{e}^-$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "State one disadvantage of lithium-ion batteries",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any **one** of:\n- Sensitive to high temperature\n- Can overheat / explode / catch fire\n- Damaged if overcharged (so require circuit protection)\n- Ruined if completely discharged\n- High cost\n- Ageing / loss of battery capacity / limited number of charge/discharge cycles",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Energy density; requires less storage space.\n\n**(b)(i)** $-4391\\ \\text{kJ mol}^{-1}$\n\n**(b)(ii)** Catalytic reforming over a metal/platinum catalyst (with aluminium oxide), involving dehydrogenation (loss of hydrogen / oxidation) and cyclization.\n\n**(c)(i)** Mass: $1\\ \\text{mol}$ of $\\text{Li}$ is $7\\ \\text{g}$ vs $207\\ \\text{g}$ for $\\text{Pb}$ (lower mass per mole of atoms/electrons). Voltage: oxidation potential of $\\text{Li(s)}$ is $+3.04\\ \\text{V}$ vs $+0.13\\ \\text{V}$ for $\\text{Pb(s)}$ (higher cell voltage).\n\n**(c)(ii)** Graphite: $6\\text{C(s, graphite)} + \\text{Li}^+ + \\text{e}^- \\rightarrow \\text{LiC}_6\\text{(s)}$ (or $\\text{Li}^+ + \\text{e}^- \\rightarrow \\text{Li(s)}$); $\\text{LiCoO}_2\\text{(s)}$: $\\text{LiCoO}_2\\text{(s)} \\rightarrow \\text{Li}^+ + \\text{CoO}_2\\text{(s)} + \\text{e}^-$.\n\n**(c)(iii)** Sensitive to high temperature / can overheat or catch fire / high cost / limited cycle life.",
+    "msNotes": "13(b)(i): Award [2] for correct final answer. Award [1 max] for missing negative sign in answer. Award [2] for $-4380\\ \\text{kJ mol}^{-1}$ for M2 when $106\\ \\text{g mol}^{-1}$ is used for M1.\n13(b)(ii): Award M1 and M3 for \"catalytic reforming\". Correct structures/equations can be accepted for any mark.\n13(c)(i): Accept \"higher charge density for Li\" for M2.\n13(c)(ii): Award [1 max] for reversed half-equations given at the correct electrodes.\n13(c)(iii): Apply List Principle.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 13,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 25,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q13",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 26,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 11,
+    "questionType": "extended",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Global Warming, Electrochemistry, Batteries & Fuel Cells",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "R3.2",
+      "R1.1"
+    ]
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q14",
+    "subtopic": "Opt D",
+    "archetype": "Pharmaceutical Products, Drug Action & Aspirin/Penicillin",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2024-May-P3-TZ2_Q14_p27_fig1.png"
+    ],
+    "statementLatex": "Antibiotics and antivirals are important in the fight against disease.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Describe how penicillin acts against bacteria."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Draw a circle around the section of the penicillin structure shown in the diagram that is primarily responsible for its activity."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Explain, with reference to its structure, why this section of penicillin is reactive."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Oseltamivir (Tamiflu) and zanamivir (Relenza) are antiviral drugs. Their structures are given in section 37 of the data booklet.\n\nDeduce the name of **one** functional group that is in both structures and the name of **one** functional group that is present only in zanamivir."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Action of penicillin on bacteria",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** Penicillin (irreversibly) binds/bonds to the enzyme transpeptidase (or inhibits the enzyme/transpeptidase in bacteria that produces cell walls / prevents cross-linking of bacterial cell walls).\n\n**M2:** As a result, the cells absorb water **and** burst (or the cell cannot reproduce).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Identifying the active beta-lactam ring",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Draw a circle around the four-membered $\\beta$-lactam ring in the penicillin structure shown in the diagram.\n\nThe circle must include the $3\\ \\text{C}$ atoms and the $1\\ \\text{N}$ atom of the four-membered ring (either enclosing just the four-membered ring or also including its attached carbonyl oxygen atom, $=\\text{O}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Reactivity of the beta-lactam ring",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Any **one** of the following:\n- The four-membered ring is (sterically) strained / breaks up / opens easily.\n- The amide/amido group (in the ring) is (highly) reactive.\n- The bond angles in the ring are approximately $90{}^\\circ$ instead of the normal $109.5{}^\\circ$ / $109{}^\\circ$ / $120{}^\\circ$.\n- The bond angles are less than $109.5{}^\\circ$ / $109{}^\\circ$ / $120{}^\\circ$ (less than tetrahedral / trigonal planar / triangular planar angles).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Comparing functional groups in oseltamivir and zanamivir",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1 (Functional group in both structures — any one of):**\n- amido (also accept amide / carboxamide)\n- ether\n- carbonyl\n- alkenyl / alkene\n- amino / amine\n\n**M2 (Functional group in zanamivir only — any one of):**\n- hydroxyl (also accept alcohol, but not hydroxide)\n- carboxyl\n- imine\n- guanidino",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** (Irreversibly) binds to / inhibits transpeptidase (preventing cross-linking of bacterial cell walls); cells absorb water and burst (or cannot reproduce).\n\n**(b)(i)** Circle drawn around the four-membered $\\beta$-lactam ring containing the $3\\ \\text{C}$ atoms and $1\\ \\text{N}$ atom.\n\n**(b)(ii)** The ring is strained with bond angles of $90{}^\\circ$, which are smaller than the normal $109.5{}^\\circ$ / $120{}^\\circ$ angles (making the ring/amide group reactive and prone to ring-opening).\n\n**(c)** **In both:** amido (or ether / carbonyl / alkene / amine); **Zanamivir only:** hydroxyl (or carboxyl / imine / guanidino).",
+    "msNotes": "Part (a): Award [1 max] for 'interferes with cell wall production'. Accept 'reacts with' for 'bonds to' for M1. Do not accept 'cell membrane' for 'cell wall' for M1. Accept 'cells burst due to osmotic pressure' and 'bacteria' for 'cells' for M2. Part (b)(ii): Mark can also be scored in part (a). Part (c): Apply List Principle. Accept 'amide/carboxamide', 'alkenyl/alkene', or 'amino/amine' for M1. Accept 'hydroxyl/alcohol' (but not 'hydroxide'), 'imine', or 'guanidino' for M2.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 14,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 27,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q14",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 6,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Pharmaceutical Products, Drug Action & Aspirin/Penicillin",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9877
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q15",
+    "subtopic": "Opt D",
+    "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "statementLatex": "Aspirin and codeine are used as pain relievers.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Describe how a strong analgesic, such as codeine, works."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain why long-term codeine usage is addictive."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "People can develop tolerance to codeine. Outline the meaning of tolerance."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "State **one** use of aspirin other than for pain relief."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Suggest **one** reason why consuming alcohol with aspirin may be harmful."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Action of strong analgesics",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**MP1:** (Temporarily) binds to or blocks opioid/pain receptors in the brain/CNS.\n\n**MP2:** Prevents the transmission of pain impulses in the brain/CNS (without depressing the CNS).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Mechanism of opiate addiction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of the following points for **2 marks** max:\n- Releases dopamine/endorphins (that the person craves) **OR** gives a feeling of pleasure/euphoria (that the person craves).\n- Alters the structure of brain cells **OR** alters the way the brain works (so that it only works normally when the opiates are present).\n- (Once addicted) withdrawal symptoms occur without continual use.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Definition of drug tolerance",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The body's response to the drug is reduced (when the drug is used repeatedly) **OR** more of the drug needs to be taken to achieve the original/same effect.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Other therapeutic uses of aspirin",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any **one** of the following:\n- Anticoagulant / reduces blood clotting / blood thinner\n- Prevents cardiovascular disease / stroke / CVA\n- Reduces fever / antipyretic\n- Anti-inflammatory",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Harmful interaction of aspirin and alcohol",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any **one** of the following:\n- (Increased) risk of stomach bleeding/ulcers\n- (Increased) risk of duodenal bleeding/ulcers",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** (Temporarily) binds to/blocks opioid/pain receptors in the brain/CNS and prevents transmission of pain impulses in the brain/CNS (without depressing the CNS).\n\n**(a)(ii)** Any two of: releases dopamine/endorphins or causes a feeling of pleasure/euphoria (that is craved); alters brain cell structure or the way the brain works (requiring opiates to function normally); withdrawal symptoms occur without continual use.\n\n**(b)** The body's response to the drug is reduced (with repeated use) / more of the drug is needed to achieve the same effect.\n\n**(c)** Anticoagulant (reduces blood clotting / prevents cardiovascular disease or stroke) / antipyretic (reduces fever) / anti-inflammatory.\n\n**(d)** (Increased) risk of stomach or duodenal bleeding/ulcers.",
+    "msNotes": "**(a)(i):** Reference must be made to the brain/CNS once only for both marks.\n\n**(a)(ii):** 2 marks max.\n\n**(b):** Accept \"body adapts/gets used to the continuous presence of drug\".\n\n**(c):** Apply List Principle. Accept \"prevents/reduces risk of heart attack\" OR \"prevent heart disease\" OR \"may reduce colon/colorectal cancer\".\n\n**(d):** Apply List Principle. Accept \"(increased) risk of liver damage\". Do not accept \"synergistic effect\" alone.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 15,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 28,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q15",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 7,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9964
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q17",
+    "subtopic": "Opt D",
+    "archetype": "Taxol, Nuclear Medicine & Drug Detection/Spectroscopy",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "statementLatex": "Many medical procedures involve the use of radioisotopes.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Justify why protective clothing and instruments used in nuclear medicine may be classified as low-level waste."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Suggest **one** suitable disposal method for this low-level waste."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Classification as low-level waste",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Protective clothing and instruments used in nuclear medicine have **low activity/radioactivity** (emit weak ionizing radiation) **AND** contain radioisotopes with a **short half-life** (exist for a short period of time).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Disposal method for low-level waste",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Store the waste in a **sealed/shielded container** **AND** keep it there **until the material has decayed/becomes inactive**, **AND** then dispose of it (with normal waste)/in landfill/by incineration.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Low activity/radioactivity **AND** short half-life.\n\n**(b)** Store in a sealed/shielded container until the material has decayed/becomes inactive, then dispose of it (with normal waste)/in landfill/by incineration.",
+    "msNotes": "Part (a): Accept \"emits weak ionizing radiation\" for \"low activity/radioactivity\". Accept \"exists for a short period of time\" for \"short half-life\".\nPart (b): Apply List Principle (if more than one method is given and one is incorrect, no mark is awarded).",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 17,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 30,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q17",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 2,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Taxol, Nuclear Medicine & Drug Detection/Spectroscopy",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.993
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q18",
+    "subtopic": "Opt D",
+    "archetype": "Taxol, Nuclear Medicine & Drug Detection/Spectroscopy",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2024-May-P3-TZ2_Q18_p30_fig1.png"
+    ],
+    "statementLatex": "The optically active chiral auxiliary used to produce Taxol is *trans*-2-phenylcyclohexanol.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Draw circles around the chiral carbon centres on the diagram of *trans*-2-phenylcyclohexanol."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Describe how the use of *trans*-2-phenylcyclohexanol forms only the desired enantiomer of Taxol."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identify the chiral carbon centres",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "A chiral carbon centre is bonded to four different atoms or groups of atoms. In *trans*-2-phenylcyclohexanol (shown in the diagram), both chiral centres are located on the cyclohexane ring:\n- The carbon attached to the $-\\text{OH}$ group ($\\text{C}1$), which is bonded to $-\\text{OH}$, $-\\text{H}$, and two non-equivalent ring pathways.\n- The adjacent ring carbon attached to the phenyl ring ($\\text{C}2$), which is bonded to $-\\text{C}_6\\text{H}_5$, $-\\text{H}$, and two non-equivalent ring pathways.\n\nDraw circles around both of these ring carbons on the diagram.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Role of the chiral auxiliary in stereoselective synthesis",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "State any two of the following points:\n- The chiral auxiliary (*trans*-2-phenylcyclohexanol) is attached to a (non-optically active / non-chiral) substrate.\n- The configuration of the new chiral centre is determined by the existing chiral centres (it creates the stereochemical condition necessary to follow a certain pathway / stereochemical induction).\n- The chiral auxiliary is removed after the reaction is complete.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Circles drawn around both the cyclohexane carbon bonded to the $-\\text{OH}$ group and the adjacent cyclohexane carbon bonded to the phenyl ring.\n**(b)** The chiral auxiliary attaches to a non-chiral substrate, directs the stereochemical pathway (stereochemical induction) to determine the configuration of the new chiral centre, and is removed once the reaction is complete.",
+    "msNotes": "**(a):** Both circles are needed for the mark.\n**(b):** Award up to [2 max] for any two of the three points; accept \"stereochemical induction\" for the second marking point.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 18,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 30,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q18",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 3,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Taxol, Nuclear Medicine & Drug Detection/Spectroscopy",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9671
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q19",
+    "subtopic": "Opt D",
+    "archetype": "Taxol, Nuclear Medicine & Drug Detection/Spectroscopy",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Radium-223 has a half-life of $11.4\\ \\text{days}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Write an equation for the alpha decay of radium-223."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Determine the percentage of radium-223 remaining after $30\\ \\text{days}$, using section 1 of the data booklet."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Targeted Alpha Therapy (TAT) uses alpha emitters to treat dispersed cancers.\n\nExplain why alpha radiation is suitable for this purpose."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Alpha decay nuclear equation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "In alpha decay, the nucleus emits an alpha particle (${}^4_2\\text{He}$), decreasing the mass number by $4$ and the atomic number by $2$ (from $\\text{Ra}$, $Z = 88$, to $\\text{Rn}$, $Z = 86$):\n\n$${}^{223}_{88}\\text{Ra} \\rightarrow {}^{219}_{86}\\text{Rn} + {}^4_2\\text{He}$$\n\n(Also accepted without atomic numbers: ${}^{223}\\text{Ra} \\rightarrow {}^{219}\\text{Rn} + {}^4\\text{He}$, or using $\\alpha$ for ${}^4_2\\text{He}$.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate fraction remaining",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Using the radioactive decay formulas from section 1 of the data booklet:\n\n$$\\lambda = \\frac{\\ln 2}{t_{1/2}} = \\frac{\\ln 2}{11.4\\ \\text{days}} = 0.0608\\ \\text{days}^{-1}$$\n\nSubstitute $\\lambda$ and $t = 30\\ \\text{days}$ into the decay equation:\n\n$$\\frac{N}{N_0} = e^{-\\lambda t} = e^{-0.0608 \\times 30} = 0.161$$\n\n**Alternative method:**\n\n$$\\frac{N}{N_0} = 0.5^{\\frac{30}{11.4}} = 0.161$$",
+        "gdcTip": "Store the unrounded value of $\\lambda = \\ln(2)/11.4$ on your calculator before evaluating $e^{-\\lambda \\times 30}$ to avoid intermediate rounding errors."
+      },
+      {
+        "part": "(b)",
+        "title": "Convert to percentage",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Convert the remaining fraction to a percentage:\n\n$$0.161 \\times 100\\% \\approx 16\\%$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Suitability of alpha radiation for TAT",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Any **two** of the following points:\n\n- **High ionizing power / cellular damage:** Alpha particles are highly ionizing (more damaging than other radiation types / very damaging to cancer cells).\n- **Short range / low penetrating power:** Alpha emissions have a short range (low penetrating power), so they cause little damage to surrounding healthy tissues.\n- **Targeted delivery to dispersed sites:** The alpha emitter is carried to, selectively absorbed by, or delivered directly to cancer cells (by an antibody, carrier drug, or protein), allowing several sites in the body to be targeted at the same time.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** ${}^{223}_{88}\\text{Ra} \\rightarrow {}^{219}_{86}\\text{Rn} + {}^4_2\\text{He}$\n\n**(b)** $16\\%$\n\n**(c)** Any two of: highly ionizing (very damaging to cancer cells); short range / low penetrating power (causes little damage to surrounding tissues); delivered directly to cancer cells via a carrier so multiple sites in the body can be targeted simultaneously.",
+    "msNotes": "For (a), accept \"alpha\" symbol for ${}^4_2\\text{He}$, and penalize incorrect atomic numbers if included. For (b), award [2] for the correct final answer ($16\\%$). For (c), maximum [2] marks; accept \"high ionizing power (of alpha particles)\" for M1 and \"low penetrating power (of alpha particles)\" for M2.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 19,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 31,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q19",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 5,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Taxol, Nuclear Medicine & Drug Detection/Spectroscopy",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9813
+  },
+  {
+    "id": "chem-hl-2024-May-P3-TZ2-Q20",
+    "subtopic": "S3.2",
+    "archetype": "Spectroscopic Identification (MS, IR, 1H NMR & IHD)",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2024-May-P3-TZ2_Q20_p32_fig1.png"
+    ],
+    "statementLatex": "A redox breathalyser involves oxidizing ethanol in the breath to ethanal or ethanoic acid.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Identify **one** absorption range in the IR spectrum of ethanoic acid that is not in the IR spectrum of ethanol. Use section 26 of the data booklet."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Deduce, giving a reason, whether the $^1\\text{H}$ NMR spectrum shown in the diagram is of ethanol or ethanoic acid. Use section 27 of the data booklet."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Predict, giving a reason, the splitting pattern of the signal produced by the hydrogen atoms in the methyl group of ethanal."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identifying a characteristic IR absorption of ethanoic acid",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Ethanoic acid ($\\text{CH}_3\\text{COOH}$) contains a carboxylic acid group, whereas ethanol ($\\text{CH}_3\\text{CH}_2\\text{OH}$) is an alcohol. Using section 26 of the data booklet, an absorption range present in ethanoic acid but absent in ethanol is either:\n\n- $1700\\text{–}1750\\ \\text{cm}^{-1}$ ($\\text{C=O}$ in carboxylic acid)\n\n**OR**\n\n- $2500\\text{–}3000\\ \\text{cm}^{-1}$ ($\\text{O–H}$ in carboxylic acid)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Deducing the compound from the 1H NMR spectrum",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "The spectrum is of **ethanol** ($\\text{CH}_3\\text{CH}_2\\text{OH}$), for **any one** of the following reasons (with reference to section 27 of the data booklet):\n\n- There are three signals (three hydrogen environments).\n- The spectrum shows splitting (or the characteristic triplet–quartet pattern of an ethyl group).\n- There is a signal at $\\sim 1.3\\ \\text{ppm}$ ($0.9\\text{–}1.0\\ \\text{ppm}$) for $\\text{CH}_3$.\n- There is a signal at $\\sim 2.6\\ \\text{ppm}$ ($1.0\\text{–}6.0\\ \\text{ppm}$) for $\\text{R–O–H}$.\n- There is a signal at $\\sim 3.7\\ \\text{ppm}$ ($3.3\\text{–}3.7\\ \\text{ppm}$) for $-\\text{CH}_2\\text{–O–R}$.\n- There is no signal at $9.0\\text{–}13.0\\ \\text{ppm}$ for $\\text{RCOO–H}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Predicting the splitting pattern of the methyl signal in ethanal",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "In ethanal ($\\text{CH}_3\\text{CHO}$), the signal produced by the methyl hydrogen atoms is a **doublet**, because the methyl group is adjacent to a carbon atom bonded to one hydrogen atom ($-\\text{CHO}$, giving $n + 1 = 1 + 1 = 2$ peaks).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** $1700\\text{–}1750\\ \\text{cm}^{-1}$ ($\\text{C=O}$ in carboxylic acid) **or** $2500\\text{–}3000\\ \\text{cm}^{-1}$ ($\\text{O–H}$ in carboxylic acid); **(b)(i)** **Ethanol**, e.g., three signals/environments (or characteristic triplet–quartet splitting pattern / signals at $\\sim 1.3$, $\\sim 2.6$, and $\\sim 3.7\\ \\text{ppm}$ / no $\\text{RCOO–H}$ signal at $9.0\\text{–}13.0\\ \\text{ppm}$); **(b)(ii)** **Doublet**, because the methyl group is adjacent to a carbon atom with one hydrogen atom.",
+    "msNotes": "For (a), Apply List Principle (giving more than one answer where one is incorrect loses the mark); bond descriptions in parentheses are clarifying details. For (b)(i), both 'ethanol' and one valid reason are required for the 1 mark. For (b)(ii), for Spanish students only due to a translation error, accept (one) signal between 2.2 and 2.7 ppm because the H atoms in the methyl group in ethanal are next to a C=O.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 20,
+    "pdfFile": "IB Chemistry HL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 32,
+    "msFile": "IB Chemistry HL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ2 (HL) · Q20",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 25,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 3,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Taxol, Nuclear Medicine & Drug Detection/Spectroscopy",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9264
+  }
+]

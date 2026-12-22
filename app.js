@@ -87,6 +87,7 @@
     atom:'M13 12a1 1 0 1 1-2 0 1 1 0 1 1 2 0M3 3C10-3 27 16 21 21S-3 9 3 3M3 21C-3 15 15-3 21 3S9 27 3 21',
     flask:'M8 3h8M10 3v6L3 19q-1 2 2 2h14q3 0 2-2L14 9V3M7 14q2-2 5 0t5 0',
     dna:'M2 14c9 0 8 8 8 8M14 2c0 8 8 8 8 8M2 21C5 6 19 19 22 3M5 15l4 4M15 5l4 4M9 12l3 3M12 9l3 3',
+    sprout:'M12 17v-6c0-5 4-8 10-8 0 6-4 9-10 9M12 15C6 15 2 12 2 6c6 0 10 3 10 9M2 20q2.5-2 5 0t5 0 5 0 5 0',
     globe:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-9 10 0 20 9-10 0-20',
     briefcase:'M2 7h20v13H2zM8 7V4h8v3M2 11q10 5 20 0M12 12v4',
     focus:'M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
@@ -146,23 +147,30 @@
 
   const subjects = window.IBfolioSubjects, codec = window.IBfolioScopes;
   const catalog = window.IBFOLIO_CATALOG.subjects;
-  const defaults = () => ({paper:'', section:'', year:'', difficulty:'', questionType:'', levelFilter:'',
-    sourceType:'', sort:'new', query:'', topic:0, sub:'', archetype:''});
+  const defaults = () => ({paper:[], section:[], year:[], difficulty:[], questionType:[], levelFilter:[],
+    sort:'new', query:'', topic:0, sub:'', archetype:''});
+  const eraConfig = () => subject?.syllabusEras || {current:'2025',legacy:'2016',currentLabel:'2025+',legacyLabel:'Pre-2025',title:'2025 Syllabus'};
+  const eraCode = () => {
+    if (!subject?.hasSyllabusToggle || activeScope || era === 'all') return 'all';
+    const e = eraConfig();
+    return era === 'current' ? e.current : era === 'legacy' ? e.legacy : era;
+  };
   function filterOptions(forLevel, includeYear = false) {
-    const options = {paper:[['','All papers'], ...subjects.papersFor(subject,forLevel).map(p=>[p.code,p.label])]};
+    const activeEra = eraCode();
+    const options = {paper:[['','All papers'], ...subjects.papersFor(subject,forLevel,activeEra).map(p=>[p.code,p.label])]};
     if (subject.sections.length) options.section = [['','All sections'], ...subject.sections];
     if (subject.questionTypes?.length) options.questionType = [['','All question types'], ...subject.questionTypes];
     if (includeYear) {
-      const years = [...new Set(problems.map(p=>p.sourceType==='questionbank'?'QB':String(p.year||'')).filter(Boolean))];
+      const years = [...new Set(problems.filter(matchesEra).map(p=>String(p.year||'')).filter(Boolean))];
       options.year = [['','All years'], ...years.sort((a,b)=>(+b||0)-(+a||0)).map(y=>[y,y])];
     }
     options.difficulty = [['','All difficulties'], ...['Easy','Medium','Hard'].map(x=>[x,x])];
-    options.sourceType = [['','All sources'],['past-paper','Past Papers'],['questionbank','Questionbank']];
-    if (forLevel==='hl') options.levelFilter = [['','All (SL + HL)'],['sl','SL only'],['hl','HL only']];
+    if (forLevel==='hl') options.levelFilter = [['','All (SL + HL)'],['sl','SL'],['hl','HL']];
     return options;
   }
   const filterLabels = {paper:'Paper',section:'Section',difficulty:'Difficulty',year:'Year',
-    sourceType:'Source',questionType:'Question type',levelFilter:'Level'};
+    questionType:'Question type',levelFilter:'Level',era:'Exam era'};
+  const sourceLabel = `<span class="source-label" title="Source: Past papers">${icon('file')}Past papers</span>`;
   const sortOptions = [['new','Newest first'],['topic','Topic order'],['asc','Marks ↑'],['desc','Marks ↓']];
   // Progress belongs to the browser profile and stays independent of the current bank.
   const guestProgress = (() => {
@@ -289,13 +297,22 @@
   }
   const flags = {saved:new Set(), done:new Set()};
   const progressId = p => p.progressId || p.id;
-  let data, subject, level, problems = [], byId = new Map(), syllabus = [];
+  let data, subject, level, problems = [], byId = new Map(), syllabus = [], legacySyllabus = [];
   let mode = 'bank', scope = 'full', filters = defaults(), activeScope = null, savedScopes = [];
+  let era = 'all', showRetired = false;
   let routeVersion = 0, ready = false;
   const course = () => `${subject.shortName} ${level.toUpperCase()}`;
   const subjectScopes = () => savedScopes.filter(x=>x.spec.subject === subject.id);
   const scopeLink = ({spec,token}) => '#/'+spec.subject+'/'+spec.level+'?scope='+encodeURIComponent(token);
   const hlBadge = item => item.level==='HL' ? '<span class="hl-badge">HL</span>' : '';
+  const topicLabel = t => t.numbered===false ? escape(t.name) : `${t.topic}. ${escape(t.name)} ${hlBadge(t)}`;
+  function topicColor(topicNum) {
+    const idx = syllabus.findIndex(t => t.topic === topicNum);
+    if (idx >= 0) return (idx % 7) + 1;
+    const legIdx = legacySyllabus.findIndex(t => t.topic === topicNum);
+    if (legIdx >= 0) return (legIdx % 7) + 1;
+    return ((Math.abs(Number(topicNum) || 1) - 1) % 7) + 1;
+  }
   const eligible = (p,l) => l === 'hl' || p.level !== 'HL';
   let page = 1, expanded = 0, practice = null, mock = null, building = true;
   const pageSize = 12;
@@ -306,12 +323,20 @@
   const newest = (a,b) => (Number(b.year)||0) - (Number(a.year)||0) ||
     Number(/^nov/i.test(b.session)) - Number(/^nov/i.test(a.session)) || a.qnum - b.qnum ||
     progressId(a).localeCompare(progressId(b),'en',{numeric:true});
+  function matchesEra(p) {
+    if (!subject?.hasSyllabusToggle || activeScope) return true;
+    const code = eraCode();
+    const e = eraConfig();
+    if (p.syllabus2025Fit === 'retired') return showRetired && code !== e.current;
+    if (code === e.current && p.syllabus !== e.current) return false;
+    if (code === e.legacy && p.syllabus !== e.legacy) return false;
+    return true;
+  }
   function matches(p) {
     const f = filters;
-    if (!matchesScope(p)) return false;
-    if (f.levelFilter && p.level !== f.levelFilter.toUpperCase()) return false;
-    if (f.year && f.year !== (p.sourceType === 'questionbank' ? 'QB' : String(p.year))) return false;
-    if (['paper','section','questionType','difficulty','sourceType'].some(k => f[k] && f[k] !== p[k])) return false;
+    if (!matchesScope(p) || !matchesEra(p)) return false;
+    if (f.levelFilter.length && !f.levelFilter.includes(p.level.toLowerCase())) return false;
+    if (['paper','section','questionType','difficulty','year'].some(k => f[k].length && !f[k].includes(String(p[k])))) return false;
     return !f.query.trim() || p.search.includes(f.query.toLowerCase().trim());
   }
   function matchesScope(p) {
@@ -326,11 +351,20 @@
   }
 
   function switcher() {
+    const e = eraConfig();
     $('#switcher').innerHTML = `<label class="select">${icon(subject.icon)}<select id="subject-switcher" aria-label="Switch subject">
       ${join(subjects.all(),s=>`<option value="${s.id}" ${subject===s?'selected':''}>${escape(s.shortName)}</option>`)}
       </select>${icon('down')}</label>
       <div class="levels" role="group" aria-label="Study level">${join(['sl','hl'],l=>
-        `<a href="#/${subject.id}/${l}" ${l===level?'aria-current="page"':''}>${l.toUpperCase()}</a>`)}</div>`;
+        `<a href="#/${subject.id}/${l}" ${l===level?'aria-current="page"':''}>${l.toUpperCase()}</a>`)}</div>
+      ${subject.hasSyllabusToggle ? `<div class="era-toggle" role="group" aria-label="Exam syllabus era">
+        ${join([
+          ['all','All years',`All exams organized under the ${e.title}`],
+          ['current',e.currentLabel,`${e.currentLabel} syllabus exams only`],
+          ['legacy',e.legacyLabel,`${e.legacyLabel} exams categorized under the ${e.title}`],
+        ],([v,lbl,tip])=>
+          `<button type="button" data-action="era" data-value="${v}" aria-pressed="${era===v}" title="${escape(tip)}">${escape(lbl)}</button>`)}
+      </div>` : ''}`;
   }
   function scopeRow(id,symbol,name,detail='') {
     return `<button class="scope" data-action="scope" data-value="${escape(id)}" aria-pressed="${id === scope}">
@@ -349,22 +383,33 @@
     const pool = problems.filter(p => matches(p) && (!filters.archetype || p.archetype === filters.archetype));
     const numbers = new Map();
     for (const p of pool) for (const k of [p.topic,p.subtopic]) numbers.set(k,(numbers.get(k)||0)+1);
-    const options = [...new Set(problems.filter(p=>matchesScope(p)&&inScope(p)).map(p=>p.archetype))].sort((a,b)=>a.localeCompare(b));
+    const options = [...new Set(problems.filter(p=>matchesScope(p)&&matchesEra(p)&&inScope(p)).map(p=>p.archetype))].sort((a,b)=>a.localeCompare(b));
+    const retiredCount = subject.hasSyllabusToggle && !activeScope ? problems.filter(p=>p.syllabus2025Fit==='retired').length : 0;
+    const topicRow = topic => {
+      const {topic:t,name,subtopics} = topic;
+      const color = topicColor(t);
+      const label = topic.numbered===false ? escape(name) : `${t}. ${escape(name)}`;
+      return `<button class="topic ${filters.topic === t ? 'active' : ''}" data-action="topic" data-value="${t}" aria-expanded="${expanded === t}">
+        <span class="number t${color}">${icon('layers')}</span><span>${label} ${hlBadge(topic)}</span>
+        <span class="num">${numbers.get(t)||0}</span>${icon(expanded === t ? 'down' : 'right')}</button>
+      ${expanded === t ? `<div class="subs">${join(subtopics, sub =>
+        `<button data-action="sub" data-value="${escape(sub.code)}" aria-pressed="${filters.sub === sub.code}"><span>${escape(sub.code)} ${escape(sub.name)} ${hlBadge(sub)}</span><span class="num">${numbers.get(sub.code)||0}</span></button>`)}</div>` : ''}`;
+    };
+    const retiredTopics = showRetired && era !== 'current' ? legacySyllabus.filter(t => (numbers.get(t.topic) || 0) > 0) : [];
+    const e = eraConfig();
     el.innerHTML = `<section><h2>Study scope</h2>${scopeRow('full','layers','Full '+course())}
       ${join(subjectScopes(),savedRow)}
       ${button('create-scope','Create study scope','plus','scope create')}
       ${scopeRow('saved','save','Bookmarked / Review')}${scopeRow('done','done','Completed')}
-      </section><section><h2>Syllabus</h2>${join(syllabus, topic => {
-        const {topic:t,name,subtopics} = topic;
-        return `<button class="topic ${filters.topic === t ? 'active' : ''}" data-action="topic" data-value="${t}" aria-expanded="${expanded === t}">
-          <span class="number t${t}">${t}</span><span>${escape(name)} ${hlBadge(topic)}</span><span class="num">${numbers.get(t)||0}</span>${icon(expanded === t ? 'down' : 'right')}</button>
-        ${expanded === t ? `<div class="subs">${join(subtopics, sub =>
-          `<button data-action="sub" data-value="${escape(sub.code)}" aria-pressed="${filters.sub === sub.code}"><span>${escape(sub.code)} ${escape(sub.name)} ${hlBadge(sub)}</span><span class="num">${numbers.get(sub.code)||0}</span></button>`)}</div>` : ''}`;
-      })}
+      </section><section><h2>${subject.hasSyllabusToggle ? escape(e.title) : 'Syllabus'}</h2>${join(syllabus, topicRow)}
+      ${retiredCount && era !== 'current' ? `<button type="button" class="retired-toggle" data-action="toggle-retired" aria-pressed="${showRetired}">
+        <span>${showRetired ? 'Hide' : 'Show'} retired ${escape(e.legacy)}-only topics</span><span class="num">${retiredCount}</span></button>` : ''}
+      ${retiredTopics.length ? `<div class="retired-heading">Retired (${escape(e.legacy)}-only)</div>${join(retiredTopics, topicRow)}` : ''}
       </section><section><h2>Exercise archetype</h2>
       ${select('archetype','Exercise archetype',[['','All archetypes'], ...options.map(v=>[v,v])],filters.archetype)}</section>`;
     el.scrollTop = scroll;
-    const total = problems.length, done = flags.done.size;
+    const activeTotal = problems.filter(p => p.syllabus2025Fit !== 'retired').length;
+    const total = activeTotal || problems.length, done = flags.done.size;
     const percent = total ? Math.round(done/total*100) : 0;
     $('#progress').innerHTML = `<div><strong>${icon('bars')}Overall progress</strong><b>${percent}%</b></div>
       <progress value="${done}" max="${total||1}"></progress>${done} of ${total} completed
@@ -372,12 +417,59 @@
     renderMath(el);
   }
 
+  function sectionless(papers) {
+    return papers.length > 0 && papers.every(code=>subject.papers.find(p=>p.code===code)?.hasSections===false);
+  }
+  function multiFilter(key, options) {
+    const id = 'choices-'+key;
+    return `<div class="select multi">
+      <button type="button" data-filter="${key}" aria-expanded="false" aria-controls="${id}" ${options.length===1?'disabled':''}>
+        <span></span>${icon('down')}</button>
+      <div id="${id}" class="filter-options" role="group" aria-label="${filterLabels[key]}" hidden>
+        ${join(options,([value,label])=>`<label><input type="checkbox" value="${escape(value)}"><span>${escape(label)}</span></label>`)}
+      </div></div>`;
+  }
+  function filterSummary(key, selected, full) {
+    if (!selected.length) return full;
+    if (selected.length===1) return full.split(' (')[0];
+    switch (key) {
+      case 'paper': return selected.length>3 ? selected.length+' papers' : selected.join(', ');
+      case 'section': return 'Sections '+selected.join(', ');
+      case 'questionType': return selected.length+' types';
+      case 'year': return selected.length>3 ? selected.length+' years' : full;
+      case 'difficulty': return selected.length===3 ? 'All difficulties' : full;
+      default: return full;
+    }
+  }
+  function syncMulti(button) {
+    const key = button.dataset.filter;
+    if (key==='section') {
+      button.disabled = sectionless(filters.paper);
+      if (button.disabled) filters.section = [];
+    }
+    const selected = filters[key];
+    const boxes = [...button.nextElementSibling.querySelectorAll('input')];
+    for (const box of boxes) box.checked = box.value ? selected.includes(box.value) : !selected.length;
+    const full = boxes.filter(box=>box.checked).map(box=>box.parentElement.textContent).join(', ');
+    button.querySelector('span').textContent = filterSummary(key,selected,full);
+    button.title = full;
+    button.setAttribute('aria-label',filterLabels[key]+': '+full);
+    button.classList.toggle('filtered',!!selected.length);
+  }
+  function closeMulti(outside) {
+    const open = $('.multi button[aria-expanded=true]');
+    if (!open || open.parentElement.contains(outside)) return;
+    open.setAttribute('aria-expanded','false');
+    open.nextElementSibling.hidden = true;
+    if (!outside) open.focus();
+  }
   function filterBar() {
     $('#filters').innerHTML = `<div class="filter-bar panel">
       <div class="search-row"><label class="search">${icon('search')}<input type="search" id="query" aria-label="Search questions" placeholder="Search questions, topics or keywords…" value="${escape(filters.query)}"></label>
       ${select('sort','Sort',sortOptions,filters.sort,'sort')}</div>
       <div class="select-row">${join(Object.entries(filterOptions(level,true)),
-        ([k,options])=>select(k,filterLabels[k],options,filters[k]))}</div></div>`;
+        ([k,options])=>multiFilter(k,options))}${sourceLabel}</div></div>`;
+    $$('.multi button').forEach(syncMulti);
   }
   function printMenu() {
     return `<details class="print-menu"><summary class="btn primary">${icon('print')}<span>Export / Print Full PDF</span><span class="compact">PDF</span> ${icon('down')}</summary>
@@ -480,8 +572,25 @@
       ${join(heights,(h,i)=>point(i*55+26,-h-28,4.5))}
     </g>`;
   }
+  function watershedArt() {
+    return `<g stroke-width="2">
+      <g transform="translate(343 62)" stroke="var(--wave-end,var(--highlight))">
+        <circle r="26" fill="currentColor" fill-opacity=".09"/>
+        ${series(24,i=>`<path transform="rotate(${i*15})" d="M0 -33v-7"/>`)}
+      </g>
+      <path d="M296 86l23-17 40 28 32-19 64 43H296Z" fill="var(--hero)"/>
+      <path d="M52 121 148 54l44 32 64-61 106 96Z" fill="var(--hero)"/>
+      <path d="m120 74 25-2 8 9 10-7 19 5m33-15 24-5 12 10 15-17 24 4"/>
+      <path d="M226 121q75-51 191 0ZM80 121q58-53 164-12l36 12Z" fill="var(--hero)"/>
+      <path d="M44 121h424"/>
+      <g stroke-width="1.25" opacity=".8">
+        ${series(7,i=>`<path d="M${65+i*17} ${130+i*8}H${i<2?207:192}M${i<3?311:343} ${130+i*8}H${449-i*15}"/>`)}
+      </g>
+      <path d="M253 121c84 12-91 19 7 36s-29 28-29 28h53s92-18 1-31 79-19-22-33Z" fill="currentColor" fill-opacity=".12"/>
+    </g>`;
+  }
   const courseDrawings = {'math-ai':regressionArt,physics:atomicArt,chemistry:moleculeArt,
-    biology:helixArt,economics:marketArt,'business-management':growthArt};
+    biology:helixArt,ess:watershedArt,economics:marketArt,'business-management':growthArt};
   function courseArt(s,home=false) {
     const draw=courseDrawings[s.id];
     if (!draw) return home ? folioArt() : landscape();
@@ -536,7 +645,7 @@
   }
 
   function tag(p) {
-    return `<span class="pill t${p.topic}">${escape(p.subtopic)} · ${math(p.subtopicName)}</span>`;
+    return `<span class="pill t${topicColor(p.topic)}">${escape(p.subtopic)} · ${math(p.subtopicName)}</span>`;
   }
   function toggle(p, key, symbol, label) {
     const active = flags[key].has(p.id);
@@ -605,6 +714,18 @@
         ${shown === n && p.msNotes ? `<div class="notes"><b>${data.meta?.sample ? 'Sample' : 'Official'} Markscheme Notes</b><div class="prose">${prose(p.msNotes)}</div></div>` : ''}
       </div>` : ''}`;
   }
+  function eraBadge(p) {
+    if (!subject?.hasSyllabusToggle) return '';
+    const e = eraConfig();
+    if (p.syllabus2025Fit === 'retired') {
+      return `<span class="pill era-retired" title="Topic removed from the ${escape(e.title)}">Retired · ${escape(e.legacy)}</span>`;
+    }
+    if (p.syllabus === e.legacy) {
+      const orig = p.legacySubtopic && p.legacySubtopic !== p.subtopic ? ` · orig. ${escape(p.legacySubtopic)}` : '';
+      return `<span class="pill era-legacy" title="${escape(e.legacyLabel)} exam${orig ? ` (original ${escape(e.legacy)} subtopic ${escape(p.legacySubtopic)})` : ''}">${escape(e.legacyLabel)}${orig}</span>`;
+    }
+    return '';
+  }
   function card(p, index) {
     return `<article class="question panel" data-id="${escape(p.id)}">
       <div class="card-top">
@@ -614,7 +735,7 @@
           <b>[${count(p.marks,'mark')}]</b></div>
         <div class="tools">${toggle(p,'saved','save','Bookmark')}${toggle(p,'done','done','Mark done')}</div>
       </div>
-      <div class="tags">${hlBadge(p)}${tag(p)}<span class="pill pattern">${math(p.archetype)}</span></div>
+      <div class="tags">${hlBadge(p)}${tag(p)}<span class="pill pattern">${math(p.archetype)}</span>${eraBadge(p)}</div>
       ${prompt(p)}<div class="solution">${solution(p)}</div></article>`;
   }
   function guide(list) {
@@ -628,13 +749,12 @@
   }
   function pattern(group) {
     const first = group[0];
-    const years = group.filter(p=>p.sourceType === 'past-paper').map(p=>Number(p.year)).filter(Boolean);
+    const years = group.map(p=>Number(p.year)).filter(Boolean);
     const paperCounts = subjects.papersFor(subject,level).map(p=>[p.code,group.filter(q=>q.paper===p.code).length]);
     const min = Math.min(...years), max = Math.max(...years);
     const span = years.length ? `${count(years.length,'appearance')} ${min === max ? 'in '+min : 'across '+min+'–'+max}` : '';
-    const qb = group.length - years.length;
     return `<details class="panel group"><summary><div>${tag(first)}<h3>${math(first.archetype)}</h3>
-      <p>${[span,qb ? qb + ' from questionbank' : ''].filter(Boolean).join(' · ')}</p></div>
+      <p>${span}</p></div>
       <div class="metrics">${join(paperCounts,([code,n])=>`<span><b>${n}</b>Paper ${escape(code.slice(1))}</span>`)}<span><b>${(sum(group)/group.length).toFixed(1)}</b>Avg marks</span></div>${icon('down')}</summary>
       ${join(group,p=>button('practice',`<b>${escape(p.source)}</b><span>${escape(p.paper)} · ${escape(p.difficulty)} · ${count(p.marks,'mark')}</span>${icon('right')}`,'','example',p.id))}</details>`;
   }
@@ -685,16 +805,24 @@
       ${button('browse','Exit scope','','btn link')}</div>` : '';
   }
   function skeleton() {
-    const options = syllabus.some(t=>t.short==='Options');
+    const extras = syllabus.filter(t=>t.short==='Options' || t.numbered===false);
     const onlyHL = level==='hl' && problems.length;
     return `<section class="panel empty syllabus-empty">${icon(subject.icon)}
       <h3>${escape(course())} · ${onlyHL?'HL questions are pending':'Syllabus ready'}</h3>
       <p>${onlyHL?'The SL core is available now. ':'Explore the syllabus and save a study scope while the first questions are being prepared. '}
-        ${count(syllabus.length-Number(options),'topic')}${options?' + options':''} · ${escape(subject.dataBooklet || 'No data booklet')}</p>
+        ${count(syllabus.length-extras.length,'topic')}${join(extras,t=>' + '+escape(t.short))} · ${escape(subject.dataBooklet || 'No data booklet')}</p>
       <div>${join(subjects.papersFor(subject,level),p=>`<div><b>${escape(p.shortLabel)}</b>
         <span>${p[level+'Marks']} marks · ${p[level+'Minutes']} min</span></div>`)}</div>
       ${onlyHL?button('browse','Browse SL core','library','btn soft'):button('create-scope','Create study scope','plus','btn soft')}
       <p>Contributors can add question batches in <code>compiled_batches/${subject.id}/</code>.</p></section>`;
+  }
+  function emptyResults() {
+    const hlOnly = (filters.levelFilter.length===1 && filters.levelFilter[0]==='hl') || activeScope?.spec.levelFilter==='hl';
+    if (!problems.length || (hlOnly && !problems.some(p=>p.level==='HL'))) return skeleton();
+    let hint = 'Try a different scope or clear the current filters.';
+    if (flags[scope]?.size===0) hint = 'Use the bookmark or check icon on a question to add it here.';
+    if (activeScope?.spec.sourceType==='questionbank') hint = 'This scope only includes Questionbank items. Only past papers are currently available.';
+    return `<div class="panel empty">${icon('search')}<h3>No matching questions</h3><p>${hint}</p>${button('browse','Browse full syllabus','','btn soft')}</div>`;
   }
   function results() {
     scopeBanner();
@@ -709,12 +837,10 @@
       const pages = Math.ceil(items.length/pageSize);
       page = Math.max(1, Math.min(page,pages));
       const start = (page-1)*pageSize;
-      const active = [filters.sub || (filters.topic ? 'Topic '+filters.topic : ''),filters.archetype].filter(Boolean).join(' · ');
+      const active = [filters.sub || syllabus.find(t=>t.topic===filters.topic)?.short,filters.archetype].filter(Boolean).join(' · ');
       el.innerHTML = `<div class="results-bar"><span role="status"><strong>${count(list.length)}</strong> <span>·</span> ${mode === 'guide' ? count(items.length,'archetype') : count(sum(list),'mark')}${active ? ' · '+math(active) : ''}</span>
         <button data-action="reset" class="btn link" aria-label="Reset filters">${icon('reset')}<span>Reset filters</span><span class="compact">Reset</span></button>${mode === 'bank' && list.length ? `<button class="btn focus-trigger" data-action="focus" title="Focus mode" aria-label="Focus mode">${icon('focus')}<span>Focus</span></button>${printMenu()}` : ''}</div>
-        ${items.length ? join(items.slice(start,start+pageSize),(item,i) => mode === 'guide' ? pattern(item) : card(item,i+start)) :
-          !problems.length || ((filters.levelFilter==='hl'||activeScope?.spec.levelFilter==='hl') && !problems.some(p=>p.level==='HL')) ?
-          skeleton() : `<div class="panel empty">${icon('search')}<h3>No matching questions</h3><p>${flags[scope]?.size === 0 ? 'Use the bookmark or check icon on a question to add it here.' : 'Try a different scope or clear the current filters.'}</p>${button('browse','Browse full syllabus','','btn soft')}</div>`}
+        ${items.length ? join(items.slice(start,start+pageSize),(item,i) => mode === 'guide' ? pattern(item) : card(item,i+start)) : emptyResults()}
         ${pages>1 ? `<div class="pagination">${page>1 ? button('page','Previous','back','btn',page-1) : ''} Page ${page} of ${pages} ${page<pages ? button('page','Next','right','btn',page+1) : ''}</div>` : ''}`;
     }
     renderMath(el);
@@ -732,8 +858,9 @@
     return {target:p[l+'Marks'],minutes:p[l+'Minutes']};
   }
   function builder() {
-    const papers = subjects.papersFor(subject,level);
-    const pool = problems.filter(matchesScope);
+    const activeEra = eraCode();
+    const papers = subjects.papersFor(subject,level,activeEra);
+    const pool = problems.filter(p => matchesScope(p) && matchesEra(p));
     presets = papers.map(p=>({
       title:'Full Paper '+p.code.slice(1),desc:course()+' · '+p.badge,...paperSpec(p),
       pool:pool.filter(q=>q.paper===p.code)
@@ -753,7 +880,7 @@
       <div class="preset-grid featured">${join(presets.slice(0,papers.length),presetTile)}</div>
       ${saved.length ? `<h2 class="section-title">Study scope mocks</h2><div class="preset-grid">${join(presets.slice(papers.length),(p,i)=>presetTile(p,papers.length+i))}</div>` : ''}
       <section class="builder panel"><h3>Custom Mock Builder</h3>
-        <fieldset><legend>Select topics</legend>${join(syllabus,t=>`<label class="choice"><input type="checkbox" value="${t.topic}" ${custom.topics.has(t.topic)?'checked':''}>${t.topic}. ${escape(t.name)} ${hlBadge(t)}</label>`)}</fieldset>
+        <fieldset><legend>Select topics</legend>${join(syllabus,t=>`<label class="choice"><input type="checkbox" value="${t.topic}" ${custom.topics.has(t.topic)?'checked':''}>${topicLabel(t)}</label>`)}</fieldset>
         <div class="custom-row"><div>Paper${select('customPaper','Mock paper',filterOptions(level).paper,custom.paper)}</div>
         <div>Target marks${select('customMarks','Target marks',marks.map(m=>[m,m]),custom.marks)}</div>
         ${button('generate','Generate Fresh Mock','shuffle','btn primary')}</div><div id="builder-error" role="alert"></div></section>
@@ -1044,14 +1171,16 @@
   let editing;
   function openEditor(entry) {
     editing = entry;
-    const spec = entry?.spec || {level,name:''};
+    const hasEra = Boolean(subject.hasSyllabusToggle);
+    const e = eraConfig();
+    const spec = entry?.spec || {level,name:'',era:hasEra && era!=='all' ? eraCode() : ''};
     editor.innerHTML = `<form id="scope-form">
       <div class="scope-head"><h2 id="scope-title">${entry?'Edit':'Create'} study scope</h2>
       <button type="button" class="icon-btn" data-action="cancel-scope" aria-label="Close dialog">${icon('x')}</button></div>
       <div class="scope-fields">
         <div class="scope-basics"><label>Scope name<input id="scope-name" required autofocus maxlength="60" placeholder="Mock Exam — Topics 1 &amp; 2" value="${escape(spec.name)}"></label>
           <div>Level${select('scopeLevel','Scope level',[['sl','SL'],['hl','HL']],spec.level)}</div></div>
-        <div class="picker-heading"><strong>${escape(subject.shortName)} syllabus</strong>
+        <div class="picker-heading"><strong>${escape(subject.shortName)} ${hasEra ? escape(e.title.toLowerCase()) : 'syllabus'}</strong>
           ${button('select-all','Select all','','btn link')}${button('clear-all','Clear all','','btn link')}</div>
         <div id="scope-tree"></div>
         <h3>Optional filters</h3><div id="scope-filters"></div>
@@ -1065,23 +1194,31 @@
           <button class="btn primary" type="submit" value="study">Save &amp; Study</button>
         </div>
       </div></form>`;
-    drawPicker(spec);
+    // A saved empty list means all topics. Clear all in the live picker means none.
+    drawPicker({...spec,subtopics:spec.subtopics?.length ? spec.subtopics : undefined});
     editor.showModal();
   }
   function drawPicker(spec) {
     const selected = spec.subtopics && new Set(spec.subtopics);
-    $('#scope-tree').innerHTML = join(subjects.topicsFor(subject,spec.level),topic=>
+    const topics = subjects.topicsFor(subject,spec.level,false);
+    const rows = list => join(list,topic=>
       `<div class="picker-topic"><div><input type="checkbox" class="parent-check" aria-label="All of ${escape(topic.name)}">
-        <button type="button" data-action="expand-scope" aria-expanded="false">${topic.topic}. ${escape(topic.name)} ${hlBadge(topic)}${icon('down')}</button></div>
+        <button type="button" data-action="expand-scope" aria-expanded="false">${topicLabel(topic)}${icon('down')}</button></div>
         <div class="picker-subs" hidden>${join(topic.subtopics,sub=>`<label><input type="checkbox" value="${escape(sub.code)}"
           ${!selected || selected.has(sub.code)?'checked':''}><span>${escape(sub.code)} ${escape(sub.name)} ${hlBadge(sub)}</span></label>`)}</div></div>`);
-    $('#scope-filters').innerHTML = join(Object.entries(filterOptions(spec.level)),([key,options])=>
-      select(key,filterLabels[key],options,spec[key]));
+    $('#scope-tree').innerHTML = rows(topics);
+    const opts = filterOptions(spec.level);
+    if (subject.hasSyllabusToggle) {
+      const e = eraConfig();
+      opts.era = [['','All years'],[e.current,`${e.currentLabel} exams only`],[e.legacy,`${e.legacyLabel} exams only`]];
+    }
+    $('#scope-filters').innerHTML = join(Object.entries(opts),([key,options])=>
+      select(key,filterLabels[key],options,spec[key] || '')) + sourceLabel;
     updatePicker();
     renderMath($('#scope-tree'));
   }
   function pickerSpec() {
-    const spec = {name:$('#scope-name').value.trim(),subject:subject.id,
+    const spec = {name:$('#scope-name').value.trim(),subject:subject.id,sourceType:'past-paper',
       level:$('#scope-dialog [data-filter=scopeLevel]').value};
     for (const el of $$('#scope-filters select')) spec[el.dataset.filter]=el.value;
     const boxes = $$('.picker-subs input');
@@ -1090,6 +1227,11 @@
     return spec;
   }
   function updatePicker() {
+    const section = $('#scope-filters [data-filter=section]');
+    if (section) {
+      section.disabled = sectionless([$('#scope-filters [data-filter=paper]').value]);
+      if (section.disabled) section.value = '';
+    }
     for (const el of $$('.picker-topic')) {
       const parent = el.querySelector('.parent-check');
       const n = el.querySelectorAll('.picker-subs input:checked').length;
@@ -1099,8 +1241,8 @@
     const spec = pickerSpec();
     const empty = spec.subtopics?.length===0;
     const normalized = codec.normalizeSpec(spec);
-    const total = empty?0:data.problems.filter(p=>eligible(p,spec.level)&&codec.matchesProblem(normalized,p)).length;
-    $('#scope-count').textContent = count(total);
+    const matches = empty ? [] : data.problems.filter(p=>eligible(p,spec.level)&&codec.matchesProblem(normalized,p));
+    $('#scope-count').textContent = count(matches.length);
     $('#scope-error').textContent = empty?'Select at least one subtopic.':'';
     $$('#scope-form [type=submit]').forEach(btn=>btn.disabled=empty);
   }
@@ -1121,8 +1263,20 @@
     navigateScope({spec,token});
   });
   let openedGroups = [];
+  document.addEventListener('focusin',event=>closeMulti(event.target));
   document.addEventListener('click', event=>{
     if (!event.target.closest('.print-menu')) $('.print-menu')?.removeAttribute('open');
+    closeMulti(event.target);
+    const trigger = event.target.closest('.multi button');
+    if (trigger) {
+      const choices = trigger.nextElementSibling;
+      if (!choices.hidden) return closeMulti();
+      const rect = trigger.getBoundingClientRect();
+      choices.classList.toggle('align-end',rect.left+rect.width/2 > innerWidth/2);
+      choices.hidden = false;
+      trigger.setAttribute('aria-expanded','true');
+      return;
+    }
     if (event.target === $('#viewer')) $('#viewer').close();
     const btn = event.target.closest('[data-action]');
     if (!btn) return;
@@ -1177,6 +1331,21 @@
       case 'sidebar':
         document.body.classList.toggle(isMobile()?'open':'collapsed');
         break;
+      case 'era':
+        if (!['all','current','legacy'].includes(v) || v === era) break;
+        era = v;
+        if (era === 'current') showRetired = false;
+        try { localStorage.setItem('mathfolio.era', era); } catch {}
+        filters.paper = []; filters.year = [];
+        if (legacySyllabus.some(t => t.topic === filters.topic)) { filters.topic = 0; filters.sub = ''; expanded = 0; }
+        switcher();
+        refresh(); break;
+      case 'toggle-retired':
+        showRetired = !showRetired;
+        if (!showRetired && legacySyllabus.some(t => t.topic === filters.topic)) {
+          filters.topic = 0; filters.sub = ''; expanded = 0;
+        }
+        refresh(); break;
       case 'mode':
         if (!ready) break;
         mode = v; practice = null; page = 1; render(); top(); break;
@@ -1242,7 +1411,7 @@
       case 'generate': {
         const paper = subject.papers.find(p=>p.code===custom.paper);
         startMock({title:'Custom '+course()+' Mock',target:custom.marks,minutes:minutesFor(custom.marks,paper),
-          pool:problems.filter(p=>matchesScope(p) && custom.topics.has(p.topic) && (!paper || p.paper===custom.paper))});
+          pool:problems.filter(p=>matchesScope(p) && matchesEra(p) && custom.topics.has(p.topic) && (!paper || p.paper===custom.paper))});
         break;
       }
       case 'builder': case 'resume':
@@ -1267,6 +1436,7 @@
       return;
     }
     if (e.key==='Escape' && !$('#backups')?.open) {
+      closeMulti();
       closeSidebar();
       $('.print-menu')?.removeAttribute('open');
     }
@@ -1284,6 +1454,17 @@
     if (el.matches('.builder input')) {
       if (el.checked) custom.topics.add(+el.value);
       else custom.topics.delete(+el.value);
+    }
+    if (el.matches('.filter-options input')) {
+      const group = el.closest('.filter-options');
+      const button = group.previousElementSibling;
+      const key = button.dataset.filter;
+      filters[key] = el.value ? [...group.querySelectorAll('input:checked')].map(box=>box.value).filter(Boolean) : [];
+      syncMulti(button);
+      const section = $('#filters [data-filter=section]');
+      if (key==='paper' && section) syncMulti(section);
+      page=1; results();
+      return;
     }
     const key = el.dataset.filter;
     if (!key) return;
@@ -1334,13 +1515,13 @@
     const key = s.id+'/'+courseLevel;
     if (hero.dataset.course===key) return;
     const stats = catalog[s.id];
-    const live = courseLevel==='hl' ? stats.totalProblems : stats.slCount;
+    const live = courseLevel==='hl' ? stats.pastPaperCount : stats.pastPaperSlCount;
     hero.dataset.course=key;
     hero.dataset.accent=s.accent;
     hero.dataset.level=courseLevel;
     hero.innerHTML = `${courseArt(s,true)}
       <div><h1>IB Diploma practice</h1>
-      <p>Practise with real IB past papers and questionbank exercises. Plan your revision across seven subjects at SL and HL.</p>
+      <p>Practise with real IB past papers. Plan your revision across ${subjects.all().length} subjects at SL and HL.</p>
       <a class="btn" href="#/${key}">Open ${escape(s.shortName)} ${courseLevel.toUpperCase()} ${icon('right')}</a>
       <span>${live ? count(live)+' live' : 'Syllabus ready'}</span></div>`;
   }
@@ -1358,10 +1539,14 @@
     if (!$('#catalog')) return;
     const query = $('#subject-search').value.toLowerCase().trim();
     const groups = new Map();
-    for (const s of subjects.all()) {
-      if (![s.name,s.shortName,s.code,s.group,s.id].join(' ').toLowerCase().includes(query)) continue;
-      if (!groups.has(s.group)) groups.set(s.group,[]);
-      groups.get(s.group).push(s);
+    // An exact course code takes priority over substrings such as the "ess" in Business.
+    const exact = subjects.all().find(s=>s.code.toLowerCase()===query);
+    for (const s of exact ? [exact] : subjects.all()) {
+      const primary = [s.name,s.shortName,s.code,s.group,s.id].join(' ').toLowerCase().includes(query);
+      const group = primary ? s.group : s.alsoIn;
+      if (!primary && !group?.toLowerCase().includes(query)) continue;
+      if (!groups.has(group)) groups.set(group,[]);
+      groups.get(group).push(s);
     }
     $('#my-scopes').innerHTML = savedScopes.length ? `<h2>My study scopes</h2>
       <div class="saved-grid">${join(savedScopes,entry=>{
@@ -1376,7 +1561,8 @@
       '<p role="status">No subjects found. Try a subject name or group number.</p>';
   }
   function subjectCard(s) {
-    const {slCount,hlOnlyCount,totalProblems} = catalog[s.id];
+    const {pastPaperSlCount:slCount,pastPaperCount:totalProblems} = catalog[s.id];
+    const hlOnlyCount = totalProblems - slCount;
     const status = totalProblems ? [slCount && slCount+' SL',hlOnlyCount && hlOnlyCount+' HL'].filter(Boolean).join(' + ')+' questions' : 'Skeleton ready · Awaiting batches';
     const tagline = s.tagline.replace('(Topics','(Pre-2025 Topics');
     // Before the first visit only the catalog is loaded. Legacy Math AA IDs are unprefixed.
@@ -1384,7 +1570,7 @@
     let done = 0;
     if (totalProblems && progress.size('done')) {
       done = loaded ? loaded.problems.filter(p=>progress.has('done',progressId(p))).length :
-        progress.backup().done.filter(id=>s.id==='math-aa' ? /^(?:\d{4}-|QB-|math-aa-)/i.test(id) :
+        progress.backup().done.filter(id=>s.id==='math-aa' ? /^(?:\d{4}-|math-aa-)/i.test(id) :
           id.startsWith(({physics:'phys',chemistry:'chem',biology:'bio',economics:'econ','business-management':'bm'}[s.id]||s.id)+'-')).length;
     }
     return `<section class="panel subject-card" data-subject="${s.id}" data-accent="${s.accent}">
@@ -1422,11 +1608,12 @@
       raw = await response.json();
     }
     if (Array.isArray(raw)) raw={problems:raw};
-    const bank = {meta:raw.meta, problems:raw.problems.map(p=>{
+    const bank = {meta:raw.meta, problems:raw.problems.filter(p=>p.sourceType==='past-paper').map(p=>{
       const parts = p.parts || [];
       return {...p,parts,steps:p.steps||[],section:p.section||'',level:p.level==='HL'?'HL':'SL',
         archetype:p.archetype || p.subtopicName || p.subtopic || 'Other',
-        search:[p.id,p.source,p.topicName,p.subtopic,p.subtopicName,p.archetype,p.statementLatex,p.questionType,
+        search:[p.id,p.source,p.topicName,p.subtopic,p.subtopicName,p.legacySubtopic,p.legacyArchetype,
+          ...(p.secondarySubtopics||[]),p.archetype,p.statementLatex,p.questionType,
           ...parts.map(part=>part.promptLatex),...(p.options||[]).map(o=>o.textLatex??o)].join(' ').toLowerCase()};
     })};
     banks.set(s.id,bank);
@@ -1438,7 +1625,14 @@
     document.documentElement.dataset.level=level;
     problems=data.problems.filter(p=>eligible(p,level));
     byId=new Map(problems.map(p=>[p.id,p]));
-    syllabus=subjects.topicsFor(subject,level);
+    syllabus=subjects.topicsFor(subject,level,false);
+    legacySyllabus=subjects.topicsFor(subject,level,true).filter(t=>t.legacy);
+    if (subject.hasSyllabusToggle) {
+      let savedEra = 'all';
+      try { savedEra = localStorage.getItem('mathfolio.era') || 'all'; } catch {}
+      era = ['all','current','legacy'].includes(savedEra) ? savedEra : 'all';
+    } else era = 'all';
+    showRetired = false;
     activeScope=entry;
     scope=entry?'shared':'full';
     filters=defaults();
@@ -1446,7 +1640,7 @@
     practice=mock=focusRun=null;building=true;
     drawers.clear();
     flags.saved.clear(); flags.done.clear();
-    const firstPaper=subjects.papersFor(subject,level)[0];
+    const firstPaper=subjects.papersFor(subject,level,eraCode())[0] || subjects.papersFor(subject,level)[0];
     custom={topics:new Set(syllabus.map(t=>t.topic)),paper:entry?.spec.paper||'',marks:firstPaper[level+'Marks']};
     switcher();
     ready=true;

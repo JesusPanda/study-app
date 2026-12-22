@@ -58,7 +58,7 @@
    {
     "label": "(e)",
     "marks": 7,
-    "promptLatex": "Consider $g(x)=\\sin x+\\cos x$. Find $f(x)$ such that $f(x)$ and $g(x)$ satisfy the above two equations over the domain $0<x<\\pi$. Give your answer in the form $f(x)=\\mathrm e^{\\frac x2}h(x)$, where $h(x)$ is a function to be determined."
+    "promptLatex": "Consider $g(x)=\\sin x+\\cos x$. Find $f(x)$ such that $f(x)$ and $g(x)$ satisfy the above two equations over the domain $0<x<\\pi$. Give your answer in the form $f(x)=\\sqrt{\\mathrm e^xh(x)}$, where $h(x)$ is a function to be determined."
    }
   ],
   "steps": [
@@ -163,17 +163,18 @@
      "M1",
      "A1"
     ],
-    "contentLatex": "$f(x)=\\mathrm e^{\\frac x2}\\mathrm e^{-\\frac12\\ln(\\sin x)}=\\mathrm e^{\\frac x2}(\\sin x)^{-\\frac12}=\\dfrac{\\mathrm e^{\\frac x2}}{\\sqrt{\\sin x}}$, so $h(x)=\\dfrac1{\\sqrt{\\sin x}}$.",
+    "contentLatex": "$f(x)=\\mathrm e^{\\frac x2}\\mathrm e^{-\\frac12\\ln(\\sin x)}=\\mathrm e^{\\frac x2}(\\sin x)^{-\\frac12}=\\sqrt{\\dfrac{\\mathrm e^x}{\\sin x}}=\\sqrt{\\mathrm e^x\\operatorname{cosec}x}$, so $h(x)=\\operatorname{cosec}x=\\dfrac1{\\sin x}$.",
     "gdcTip": null
    }
   ],
-  "finalAnswerLatex": "(a) $f'(x)=\\frac2{(2-x)^3}$; (d) $f(x)=\\mathrm e^{\\frac12x^2+x}$; (e) $f(x)=\\mathrm e^{\\frac x2}\\cdot\\frac1{\\sqrt{\\sin x}}$",
+  "finalAnswerLatex": "(a) $f'(x)=\\frac2{(2-x)^3}$; (d) $f(x)=\\mathrm e^{\\frac12x^2+x}$; (e) $f(x)=\\sqrt{\\mathrm e^x\\operatorname{cosec}x}$, so $h(x)=\\operatorname{cosec}x$",
   "msNotes": "In (c), the second A1 requires the constant of integration to be handled correctly.",
   "secondarySubtopics": [
    "SL 5.10",
    "AHL 5.17",
    "SL 2.9"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-May-P3-TZ2-Q2",
@@ -382,6 +383,7 @@
    "SL 2.7",
    "AHL 1.10",
    "SL 4.9"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

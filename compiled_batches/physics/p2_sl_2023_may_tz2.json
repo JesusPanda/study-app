@@ -1,0 +1,542 @@
+[
+  {
+    "id": "phys-sl-2023-May-P2-TZ2-Q1",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2023.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ2 (SL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 15,
+    "topic": 14,
+    "subtopic": "A.1",
+    "archetype": "Motion Graphs (s-t, v-t, a-t)",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ2_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ2_Q1_p3_fig2.png",
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ2_Q1_p5_fig1.png"
+    ],
+    "statementLatex": "A toy rocket is made from a plastic bottle that contains some water. Air is pumped into the vertical bottle until the pressure inside forces water and air out of the bottle. The bottle then travels vertically upwards, as shown in the first diagram.\n\nThe air–water mixture is called the propellant. The variation with time (in $\\text{s}$) of the vertical velocity (in $\\text{m s}^{-1}$) of the bottle is shown in the second graph.\n\nThe bottle reaches its highest point at time $T_1$ on the graph and returns to the ground at time $T_2$. The bottle then bounces. The motion of the bottle after the bounce is shown as a dashed line.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Estimate, using the graph, the maximum height of the bottle."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Estimate the acceleration of the bottle when it is at its maximum height."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The bottle bounces when it returns to the ground.\n\nCalculate the fraction of the kinetic energy of the bottle that remains after the bounce."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "The mass of the bottle is $27\\ \\text{g}$ and it is in contact with the ground for $85\\ \\text{ms}$.\n\nDetermine the average force exerted by the ground on the bottle. Give your answer to an appropriate number of significant figures."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "After a second bounce, the bottle rotates about its centre of mass, as shown in the third diagram. The bottle rotates at $0.35$ revolutions per second. Its total length is $0.28\\ \\text{m}$, and the centre of mass of the bottle is halfway between the base and the top of the bottle. Assume that the velocity of the centre of mass is zero.\n\nCalculate the linear speed of the top of the bottle."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "The maximum height reached by the bottle is greater with an air–water mixture than with only high-pressure air in the bottle. Assume that the speed at which the propellant leaves the bottle is the same in both cases.\n\nExplain why the bottle reaches a greater maximum height with an air–water mixture."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "**Alternative 1 (Counting grid squares):**\n- Each grid square corresponds to $\\Delta t = 0.1\\ \\text{s}$ by $\\Delta v = 1\\ \\text{m s}^{-1}$, so area per square $= 0.1\\ \\text{m}$.\n- Counting squares under the $v$–$t$ graph from $t = 0$ to $T_1 = 1.2\\ \\text{s}$ gives about $72$ squares, so maximum height $\\approx 7.2\\ \\text{m}$ (range $6.4$–$7.4\\ \\text{m}$).\n\n**Alternative 2 (Triangle area):**\n- Treating the region from $t = 0$ to $T_1 = 1.2\\ \\text{s}$ with peak velocity $12\\ \\text{m s}^{-1}$ as a triangle:\n$$h \\approx \\frac{1}{2} \\times 1.2 \\times 12 = 7.2\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "- Acceleration is the gradient of the $v$–$t$ line passing through $t = T_1 = 1.2\\ \\text{s}$ (e.g. from $(0.18,\\ 12)$ to $(1.2,\\ 0)$ or $(1.2,\\ 0)$ to $(2.45,\\ -10.2)$).\n- Gradient $\\approx -9.8\\ \\text{m s}^{-2}$ (accept magnitude $9.6$–$10.0\\ \\text{m s}^{-2}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)(i)",
+        "contentLatex": "- From the graph, speed just before bounce $v_{\\text{initial}} = 10\\ \\text{m s}^{-1}$ (at $T_2$) and speed just after bounce $v_{\\text{final}} = 4.5\\ \\text{m s}^{-1}$.\n- Fraction of kinetic energy remaining:\n$$\\frac{E_{k,\\text{final}}}{E_{k,\\text{initial}}} = \\left(\\frac{v_{\\text{final}}}{v_{\\text{initial}}}\\right)^2 = \\left(\\frac{4.5}{10}\\right)^2 = 0.20\\ (20\\% \\text{ or } \\tfrac{1}{5})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (c)(ii)",
+        "contentLatex": "- Net upward impulse equals change in momentum: $\\Delta p = m(v_{\\text{final}} - (-v_{\\text{initial}})) = 0.027 \\times (4.5 + 10) = 0.3915\\ \\text{N s}$.\n- Net upward force: $F_{\\text{net}} = \\dfrac{\\Delta p}{\\Delta t} = \\dfrac{0.3915}{85 \\times 10^{-3}} = 4.61\\ \\text{N}$.\n- Since $F_{\\text{net}} = F_{\\text{ground}} - mg$ with $mg = 0.027 \\times 9.81 = 0.265\\ \\text{N} \\approx 0.3\\ \\text{N}$, the average force exerted by the ground is:\n$$F_{\\text{ground}} = 4.61 + 0.265 = 4.9\\ \\text{N}$$\nquoted to $2$ significant figures.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (d)",
+        "contentLatex": "**Alternative 1:**\n- Angular speed: $\\omega = 2\\pi f = 2\\pi(0.35) = 2.20\\ \\text{rad s}^{-1}$.\n- Radius from centre of mass to top: $r = \\dfrac{0.28}{2} = 0.14\\ \\text{m}$, so:\n$$v = r\\omega = 0.14 \\times 2.20 = 0.31\\ \\text{m s}^{-1}$$\n\n**Alternative 2:**\n- Period $T = \\dfrac{1}{0.35} = 2.86\\ \\text{s}$; $v = \\dfrac{2\\pi r}{T} = \\dfrac{2\\pi(0.14)}{2.86} = 0.31\\ \\text{m s}^{-1}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (e)",
+        "contentLatex": "- Water is much denser than air, so a larger mass of propellant leaves the bottle per second (or total mass ejected is larger).\n- At the same exhaust speed, the rate of change of momentum of the propellant (and hence the upward thrust force/impulse on the bottle) is greater.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $7.2\\ \\text{m}$; (b) $-9.8\\ \\text{m s}^{-2}$; (c)(i) $0.20$ ($20\\%$); (c)(ii) $4.9\\ \\text{N}$; (d) $0.31\\ \\text{m s}^{-1}$; (e) larger mass of propellant per second gives greater momentum change and thrust",
+    "msNotes": "(a) Accept $6.4$–$7.4\\ \\text{m}$. (b) Accept $9.6$–$10.0\\ \\text{m s}^{-2}$ (sign optional). (c)(i) and (c)(ii) Accept $\\pm 0.5\\ \\text{m s}^{-1}$ on velocity read-offs from the graph; MP3 in (c)(ii) is for quoting any calculated answer to 2 s.f. (d) Award [3] for bald correct answer. (e) Allow opposite argument for air only.",
+    "legacyTopic": 2,
+    "legacySubtopic": "2.1",
+    "legacyArchetype": "Motion Graphs (s-t, v-t, a-t)",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.7213
+  },
+  {
+    "id": "phys-sl-2023-May-P2-TZ2-Q2",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2023.pdf",
+    "pdfPage": 6,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ2 (SL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 7,
+    "topic": 15,
+    "subtopic": "B.3",
+    "archetype": "Ideal Gas Law & Kinetic Theory",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ2_Q2_p6_fig1.png"
+    ],
+    "statementLatex": "Pressure $p$, volume $V$ and temperature $T$ are measured for a fixed mass of gas. $T$ is measured in degrees Celsius.\n\nThe graph shows the variation of $pV$ with $T$ (in ${}^{\\circ}\\text{C}$). The mass of a molecule of the gas is $4.7 \\times 10^{-26}\\ \\text{kg}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State the unit for $pV$ in fundamental SI units."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Deduce, using the graph, whether the gas acts as an ideal gas."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Calculate, in $\\text{g}$, the mass of the gas."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "$[pV] = \\text{Pa m}^3 = (\\text{N m}^{-2})\\text{m}^3 = \\text{N m} = \\text{J} = \\text{kg m}^2\\text{ s}^{-2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "**Alternative 1 (Intercept at absolute zero):**\n- The graph of $pV$ against $T$ is a straight line (linear), as expected for an ideal gas ($pV = nR(T_{\\text{C}} + 273)$).\n- For an ideal gas, $pV = 0$ when $T = -273\\ {}^{\\circ}\\text{C}$.\n- Reading points $(0,\\ 4.10 \\times 10^2)$ and $(60,\\ 5.00 \\times 10^2)$ gives gradient $m = \\dfrac{90}{60} = 1.50\\ \\text{J K}^{-1}$, so $0 = 1.50 T + 410 \\implies T = -273\\ {}^{\\circ}\\text{C}$; hence the gas acts as an ideal gas.\n\n**Alternative 2 (Constant $pV/T_{\\text{K}}$):**\n- At $0\\ {}^{\\circ}\\text{C}$ ($273\\ \\text{K}$): $\\dfrac{pV}{T} = \\dfrac{410}{273} = 1.50\\ \\text{J K}^{-1}$; at $60\\ {}^{\\circ}\\text{C}$ ($333\\ \\text{K}$): $\\dfrac{500}{333} = 1.50\\ \\text{J K}^{-1}$ (or at $100\\ {}^{\\circ}\\text{C} = 373\\ \\text{K}$: $\\dfrac{560}{373} = 1.50\\ \\text{J K}^{-1}$).\n- Since $\\dfrac{pV}{T} = nR$ is constant, the gas behaves as an ideal gas.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (c)",
+        "contentLatex": "- Using $N = \\dfrac{pV}{k_B T}$ (for example at $60\\ {}^{\\circ}\\text{C} = 333\\ \\text{K}$ where $pV = 500\\ \\text{J}$):\n$$N = \\frac{500}{1.38 \\times 10^{-23} \\times 333} = 1.09 \\times 10^{23}\\ \\text{molecules}$$\n- Total mass of the gas:\n$$M = N \\times m_{\\text{molecule}} = 1.09 \\times 10^{23} \\times 4.7 \\times 10^{-26} = 5.1 \\times 10^{-3}\\ \\text{kg} = 5.1\\ \\text{g}$$\n(Equivalently, $n = \\dfrac{1.50}{8.31} = 0.1805\\ \\text{mol}$, $M = n N_A m_{\\text{molecule}} = 5.1\\ \\text{g}$.)",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $\\text{kg m}^2\\text{ s}^{-2}$; (b) yes, it is linear and extrapolates to $pV = 0$ at $-273\\ {}^{\\circ}\\text{C}$ ($pV/T = 1.50\\ \\text{J K}^{-1}$ is constant); (c) $5.1\\ \\text{g}$",
+    "msNotes": "",
+    "legacyTopic": 3,
+    "legacySubtopic": "3.2",
+    "legacyArchetype": "Ideal Gas Law & Kinetic Theory",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9814
+  },
+  {
+    "id": "phys-sl-2023-May-P2-TZ2-Q3",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 3,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2023.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ2 (SL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 16,
+    "subtopic": "C.3",
+    "archetype": "Diffraction & Two-Source Interference",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ2_Q3_p7_fig1.png"
+    ],
+    "statementLatex": "Blue light of wavelength $\\lambda$ is incident on a double slit, as shown in the diagram. Light from the double slit falls on a screen. A student measures the distance between nine successive fringes on the screen to be $15\\ \\text{cm}$.\n\nThe separation of the double slit is $60\\ \\mu\\text{m}$; the double slit is $2.5\\ \\text{m}$ from the screen.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Explain the pattern seen on the screen."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Calculate, in $\\text{nm}$, $\\lambda$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The student changes the light source to one that emits two colours:\n- blue light of wavelength $\\lambda$, and\n- red light of wavelength $1.5\\lambda$.\n\nPredict the pattern that the student will see on the screen."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "- Coherent light waves from the two slits overlap and **superpose (interfere)** on the screen, forming alternating bright and dark fringes.\n- A **bright fringe** occurs where waves from the two slits arrive **in phase** (constructive interference, path difference $= n\\lambda$).\n- A **dark fringe** occurs where waves from the two slits arrive **$180^{\\circ}$ ($\\pi\\ \\text{rad}$) out of phase** (destructive interference, path difference $= (n + \\tfrac{1}{2})\\lambda$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "- Nine successive fringes have $8$ fringe spacings between them, so fringe spacing $s = \\dfrac{0.15}{8} = 0.01875\\ \\text{m}$ ($0.0188\\ \\text{m}$).\n- Using $s = \\dfrac{\\lambda D}{d}$:\n$$\\lambda = \\frac{ds}{D} = \\frac{60 \\times 10^{-6} \\times 0.01875}{2.5} = 4.5 \\times 10^{-7}\\ \\text{m} = 450\\ \\text{nm}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (c)",
+        "contentLatex": "- The blue fringe pattern remains unchanged.\n- Since $s \\propto \\lambda$, the red fringes are farther apart than the blue fringes by a factor of $1.5$.\n- At regular positions where bright blue and bright red fringes coincide (such as the central maximum, every $3$rd blue fringe with every $2$nd red fringe), the fringes appear purple/magenta.\n\n*(Any 3 marking points, max 3 marks.)*",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) interference of waves from the two slits: bright fringes where in phase, dark fringes where $180^{\\circ}$ out of phase; (b) $450\\ \\text{nm}$; (c) blue fringes unchanged, red fringes $1.5\\times$ farther apart, coinciding fringes appear purple",
+    "msNotes": "",
+    "legacyTopic": 4,
+    "legacySubtopic": "4.4",
+    "legacyArchetype": "Diffraction & Two-Source Interference",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9894
+  },
+  {
+    "id": "phys-sl-2023-May-P2-TZ2-Q4",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 4,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2023.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ2 (SL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 12,
+    "topic": 15,
+    "subtopic": "B.5",
+    "archetype": "Resistance, Resistivity & Circuits",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ2_Q4_p9_fig1.png",
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ2_Q4_p10_fig1.png",
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ2_Q4_p12_fig1.png"
+    ],
+    "statementLatex": "An electrically heated pad is designed to keep a pet warm. The pad is heated using a resistor that is placed inside the pad. The dimensions of the resistor (vertical strip length $25\\ \\text{cm}$, horizontal spacing $5\\ \\text{cm}$) are shown in the first diagram. The resistor has a resistance of $4.2\\ \\Omega$ and a total length of $1.25\\ \\text{m}$, with cross-sectional area $9.6 \\times 10^{-6}\\ \\text{m}^2$.\n\nWhen there is a current in the resistor, the temperature in the pad changes from a room temperature of $20\\ {}^{\\circ}\\text{C}$ to its operating temperature at $35\\ {}^{\\circ}\\text{C}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "The designers state that the energy transferred by the resistor every second is $15\\ \\text{J}$.\n\nCalculate the current in the resistor."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "The designers wish to make the resistor from carbon fibre. The second graph shows the variation with temperature (in $\\text{K}$) of the resistivity (in $10^{-5}\\ \\Omega\\text{ m}$) of carbon fibre.\n\nThe resistor has a cross-sectional area of $9.6 \\times 10^{-6}\\ \\text{m}^2$.\n\nShow that a resistor made from carbon fibre will be suitable for the pad."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The power supply to the pad has a negligible internal resistance.\n\nState and explain the variation in current in the resistor as the temperature of the pad increases."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "When there is a current in the resistor, magnetic forces act between the resistor strips.\n\nFor the part of the resistor labelled RS, outline the magnetic force acting on it due to the current in PQ."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "For the part of the resistor labelled RS, state and explain the net magnetic force acting on it due to the currents in PQ and TU."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "The design of the pad encloses the resistor in a material that traps air. The design also places the resistor close to the top surface of the pad, as shown in the third diagram.\n\nExplain, with reference to thermal energy transfer, why the pad is designed in this way."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "Power $P = I^2 R = 15\\ \\text{W}$, so $I = \\sqrt{\\dfrac{P}{R}} = \\sqrt{\\dfrac{15}{4.2}} = 1.9\\ \\text{A}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (b)(i)",
+        "contentLatex": "At the operating temperature $T = 35 + 273 = 308\\ \\text{K}$ (or $20\\ {}^{\\circ}\\text{C} = 293\\ \\text{K}$), the graph gives resistivity $\\rho \\approx 2.8\\text{–}3.0 \\times 10^{-5}\\ \\Omega\\text{ m}$ (accept $2.8\\text{–}3.2 \\times 10^{-5}\\ \\Omega\\text{ m}$):\n\n- **Alternative 1 (Length):** $l = \\dfrac{RA}{\\rho} = \\dfrac{4.2 \\times 9.6 \\times 10^{-6}}{3.0 \\times 10^{-5}} = 1.34\\ \\text{m}$ (range $1.3$–$1.4\\ \\text{m}$, matching $1.25\\ \\text{m}$).\n- **Alternative 2 (Resistance):** $R = \\dfrac{\\rho l}{A} = \\dfrac{3.0 \\times 10^{-5} \\times 1.25}{9.6 \\times 10^{-6}} = 3.9\\ \\Omega$ (range $3.6$–$4.2\\ \\Omega$, matching $4.2\\ \\Omega$).\n- **Alternative 3 (Area):** $A = \\dfrac{\\rho l}{R} = 8.3\\text{–}9.5 \\times 10^{-6}\\ \\text{m}^2$ (matching $9.6 \\times 10^{-6}\\ \\text{m}^2$).\n- **Alternative 4 (Resistivity):** $\\rho = \\dfrac{RA}{l} = \\dfrac{4.2 \\times 9.6 \\times 10^{-6}}{1.25} = 3.2 \\times 10^{-5}\\ \\Omega\\text{ m}$, corresponding to $260$–$280\\ \\text{K}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)(ii)",
+        "contentLatex": "- As temperature increases, the resistivity of carbon fibre decreases, so the **resistance decreases**.\n- Because internal resistance is negligible, the potential difference across the resistor stays constant, so by $I = V/R$ the **current increases**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (c)(i)",
+        "contentLatex": "Currents in PQ and RS flow in opposite directions, so the magnetic force on RS due to PQ is **repulsive** (away from PQ / to the right).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)(ii)",
+        "contentLatex": "- Currents in PQ and TU are both in the same direction (opposite to RS), producing equal and opposite magnetic fields at RS (or two equal repulsive forces in opposite directions).\n- Therefore the **net magnetic force on RS is zero**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (d)",
+        "contentLatex": "- Air is a poor thermal conductor (a good thermal insulator), reducing heat loss by conduction.\n- Trapping the air prevents air movement, reducing heat loss by convection.\n- Placing the resistor close to the top surface (thinner layer on top than underneath) gives a greater rate of thermal energy transfer upward to the pet than downward to the surroundings.\n\n*(Any 3 marking points, max 3 marks.)*",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $1.9\\ \\text{A}$; (b)(i) $R \\approx 3.6$–$4.2\\ \\Omega$ (or $l \\approx 1.3$–$1.4\\ \\text{m}$), matching design; (b)(ii) resistance decreases so current increases; (c)(i) repulsive (to the right, away from PQ); (c)(ii) zero net force due to equal opposite repulsive forces from PQ and TU; (d) trapped air is a poor conductor and stops convection, while thin top layer transfers heat preferentially to the pet",
+    "msNotes": "(d) Accept 'air is a good insulator'.",
+    "legacyTopic": 5,
+    "legacySubtopic": "5.2",
+    "legacyArchetype": "Resistance, Resistivity & Circuits",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.8295
+  },
+  {
+    "id": "phys-sl-2023-May-P2-TZ2-Q5",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Physics SL Paper 2 TZ2 May 2023.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics SL Paper 2 TZ2 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ2 (SL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 7,
+    "topic": 18,
+    "subtopic": "E.3",
+    "archetype": "Radioactive Decay & Half-Life",
+    "difficulty": "Easy",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The magnesium nuclide $^{27}_{12}\\text{Mg}$ decays by beta-minus ($\\beta^-$) decay to form a nuclide of aluminium ($\\text{Al}$).",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Write down the equation for this decay."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Describe this decay in terms of the hadrons and quarks involved."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The aluminium nuclide is stable.\n\nState and explain the properties of the strong nuclear force and of the electromagnetic force that allow stable nuclei to exist."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "Conserving nucleon number ($27$) and proton number ($12 = 13 - 1$), and including the electron antineutrino:\n$$^{27}_{12}\\text{Mg} \\rightarrow {}^{27}_{13}\\text{Al} + {}^{0}_{-1}\\beta + \\bar{\\nu}_e$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "- In terms of hadrons: a **neutron** turns into a **proton** ($n \\rightarrow p$).\n- In terms of quarks: a **down quark** ($d$) turns into an **up quark** ($u$) ($d \\rightarrow u$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (c)",
+        "contentLatex": "- The strong nuclear force is **short range**, whereas the electromagnetic force is **long range**.\n- The strong nuclear force is **attractive** between nucleons (protons and neutrons) at typical nuclear separations.\n- The electromagnetic force is **repulsive** between protons.\n- Overall, within the nucleus the attractive strong nuclear force dominates over (balances) the electrostatic repulsion between protons.\n\n*(Any 3 marking points, max 3 marks.)*",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $^{27}_{12}\\text{Mg} \\rightarrow {}^{27}_{13}\\text{Al} + {}^{0}_{-1}\\beta + \\bar{\\nu}_e$; (b) neutron $\\rightarrow$ proton ($d$ quark $\\rightarrow u$ quark); (c) short-range attractive strong force between nucleons dominates over long-range repulsive electromagnetic force between protons",
+    "msNotes": "(a) Accept any valid symbol for the electron ($e$, $e^-$ with or without numbers, $\\beta^-$ without numbers); electron antineutrino must be specified for MP2.",
+    "legacyTopic": 7,
+    "legacySubtopic": "7.3",
+    "legacyArchetype": "Particle Physics, Quarks & Feynman Diagrams",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95
+  }
+]

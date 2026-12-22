@@ -1,0 +1,1351 @@
+[
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q1",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q1",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 1,
+    "section": "A",
+    "questionType": "data",
+    "marks": 11,
+    "calculator": true,
+    "topic": 19,
+    "subtopic": "T.1",
+    "archetype": "Measurements, Uncertainties & Experimental Data Analysis",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-November-P3-TZ1_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-sl-2023-November-P3-TZ1_Q1_p3_fig2.png",
+      "assets/pages/physics/phys-sl-2023-November-P3-TZ1_Q1_p5_fig1.png"
+    ],
+    "statementLatex": "A thermometer and an electrical heater are inserted into small holes in a solid aluminium block.\n\nThe heater is turned on at time $t = 0$. The first graph shows the variation of the temperature $\\theta / {}^{\\circ}\\text{C}$ (vertical axis) of the block with time $t / \\text{min}$ (horizontal axis).",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "On the graph, draw the line of best-fit for the data."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Estimate the initial temperature of the block."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Suggest why the temperature of the block approaches a constant value."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "When the temperature has reached a constant value the heater is turned off. The second graph shows the variation of the temperature $\\theta / {}^{\\circ}\\text{C}$ (vertical axis) of the block with time $t / \\text{min}$ (horizontal axis).\n\nShow that the **initial** rate of change of the temperature of the block is approximately $-4.0\\ \\text{K min}^{-1}$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "The power of the heater is $52\\ \\text{W}$. The mass of the block is $0.85\\ \\text{kg}$. Determine the specific heat capacity of aluminium."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 2,
+        "promptLatex": "The percentage uncertainty in the rate of change in (c) is $4\\%$. The percentage uncertainty in the power of the heater is $3\\%$ and that in the mass of the block is $1\\%$.\n\nEstimate the absolute uncertainty in the specific heat capacity of aluminium."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 1,
+        "promptLatex": "Write down the value of the specific heat capacity of aluminium, its uncertainty and its unit. Give your answer to an appropriate number of significant figures."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Draw smooth curve of best fit",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Draw a single smooth curve passing through all the error bars (starting at $t = 0.5\\ \\text{min}$ or extrapolated back to $t = 0$)."
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Estimate initial temperature from y-intercept",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Extrapolating the smooth curve back to $t = 0$ gives an initial temperature of $17 \\pm 1.5\\ {}^{\\circ}\\text{C}$."
+      },
+      {
+        "part": "(b)",
+        "title": "Explain steady-state temperature",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- The block loses/radiates thermal energy to the surroundings (heat losses).\n- The temperature levels off when the rate of thermal energy loss equals the power supplied by the heater."
+      },
+      {
+        "part": "(c)",
+        "title": "Calculate initial cooling rate from tangent at t = 0",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Draw a tangent to the cooling curve at $t = 0$ (or use the initial linear-like region up to $t = 0.75\\ \\text{min}$, e.g. from $(0.0, 30.0)$ to $(0.5, 28.0)$).\n- Calculate the slope:\n\n$$\\frac{\\Delta \\theta}{\\Delta t} = \\frac{28.0 - 30.0}{0.5 - 0.0} = -4.0\\ \\text{K min}^{-1}$$"
+      },
+      {
+        "part": "(d)",
+        "title": "Determine specific heat capacity of aluminium",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "At the steady-state temperature just before turning off the heater, the heat-loss rate equals the heater power $P = 52\\ \\text{W}$. Converting the initial cooling rate to $\\text{K s}^{-1}$ gives $\\frac{4.0}{60}\\ \\text{K s}^{-1}$:\n\n$$52 = 0.85 \\times c \\times \\frac{4.0}{60}$$\n\n$$c = \\frac{52 \\times 60}{0.85 \\times 4.0} = 917.6 \\approx 920\\ \\text{J kg}^{-1}\\text{K}^{-1}$$"
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Estimate absolute uncertainty in c",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Sum the percentage uncertainties:\n\n$$\\%\\Delta c = 4\\% + 3\\% + 1\\% = 8\\%$$\n\n- Calculate the absolute uncertainty:\n\n$$\\Delta c = 917.6 \\times 0.08 = 73\\ \\text{J kg}^{-1}\\text{K}^{-1}$$"
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "State c with rounded uncertainty and units",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Rounding the uncertainty to 1 significant figure ($70$) and matching precision:\n\n$$c = (9.2 \\pm 0.7) \\times 10^2\\ \\text{J kg}^{-1}\\text{K}^{-1}$$"
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) smooth curve through all error bars; (a)(ii) $17 \\pm 1.5\\ {}^{\\circ}\\text{C}$; (b) heat loss rate equals heater power; (c) $-4.0\\ \\text{K min}^{-1}$; (d) $920\\ \\text{J kg}^{-1}\\text{K}^{-1}$; (e)(i) $73\\ \\text{J kg}^{-1}\\text{K}^{-1}$; (e)(ii) $(9.2 \\pm 0.7) \\times 10^2\\ \\text{J kg}^{-1}\\text{K}^{-1}$",
+    "msNotes": "In (b) do not accept 'thermal equilibrium' unless explained as a balance between energy input and energy loss. In (c) sign is ignored, and using two points beyond $0.75\\ \\text{min}$ scores max 1 mark. In (d)-(e) ECF applies; in (e)(ii) $c$ to 1-2 s.f. with 1 s.f. uncertainty or 3 s.f. with 2 s.f. uncertainty is accepted.",
+    "secondarySubtopics": [
+      "B.1"
+    ],
+    "legacyTopic": 1,
+    "legacySubtopic": "1.2",
+    "legacyArchetype": "Experimental Data Analysis & Graphing",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "tools",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q2",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q2",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 2,
+    "section": "A",
+    "questionType": "data",
+    "marks": 4,
+    "calculator": true,
+    "topic": 18,
+    "subtopic": "E.3",
+    "archetype": "Radioactive Decay & Half-Life",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 8,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-November-P3-TZ1_Q2_p8_fig1.png"
+    ],
+    "statementLatex": "The graph shows the variation with time $t / \\text{s}$ (horizontal axis) of the activity $A / \\text{Bq}$ (vertical axis) of a sample of protactinium-234.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Suggest why the activity approaches a non-zero constant value."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Estimate the half-life of protactinium-234 explaining your work."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Reason for non-zero asymptotic activity",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "There is background radiation present (or another long-lived radioactive isotope in the sample, or a systematic offset in the count-rate meter)."
+      },
+      {
+        "part": "(b)",
+        "title": "Estimate half-life subtracting background",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- From the horizontal asymptote at large $t$, the background activity is $2\\ \\text{Bq}$.\n- Subtracting background: at $t = 0$, $A_{\\text{sample}} = 32 - 2 = 30\\ \\text{Bq}$. Half of this corrected activity is $15\\ \\text{Bq}$, corresponding to a total measured activity of $15 + 2 = 17\\ \\text{Bq}$.\n- Reading from the graph at $A = 17\\ \\text{Bq}$ gives $t_{1/2} = 70\\ \\text{s}$ (accepted range $65\\text{--}75\\ \\text{s}$)."
+      }
+    ],
+    "finalAnswerLatex": "(a) Background radiation (or systematic offset / long-lived isotope); (b) $70\\ \\text{s}$ ($65\\text{--}75\\ \\text{s}$)",
+    "msNotes": "In (b) failing to subtract background gives max 2 marks if a half-life in 65-85 s is calculated; MP2 is awarded for any valid use of one or more half-lives.",
+    "legacyTopic": 1,
+    "legacySubtopic": "1.2",
+    "legacyArchetype": "Experimental Data Analysis & Graphing",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.8603
+  },
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q3",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q3",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 3,
+    "section": "B",
+    "questionType": "short",
+    "marks": 6,
+    "calculator": true,
+    "topic": 14,
+    "subtopic": "A.5",
+    "archetype": "Time Dilation & Length Contraction",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Two muons are moving parallel to each other with the same velocity relative to the ground.\n\nIn the frame of reference in which the muons are at rest, the force between them is a repulsive electric force.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Explain, for the frame of reference of the ground, why there is an additional magnetic force between the muons."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain, for the frame of reference of the ground, whether the electric or the magnetic force has the greater magnitude."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "In muon decay experiments, muons produced high in the Earth's atmosphere move towards the ground at speeds close to the speed of light. Detectors on the ground record the arrival of muons. Outline how these experiments provide support for time dilation."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Origin of magnetic force in ground frame",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "In the ground frame each moving muon is a moving charge (electric current) and therefore creates a magnetic field at the position of the other muon."
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Compare electric and magnetic forces",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- The net force between the muons must remain repulsive in all inertial frames of reference.\n- Since the magnetic force between like charges moving parallel in the same direction is attractive, the repulsive **electric force** must have the greater magnitude."
+      },
+      {
+        "part": "(b)",
+        "title": "Atmospheric muons as evidence for time dilation",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Any three of:\n- Muons are unstable and decay quickly (short proper lifetime / half-life).\n- Without relativistic time dilation, very few muons would survive the journey to reach the ground.\n- Experiments detect far more muons arriving at the ground than classical expectations predict.\n- Therefore the lifetime/half-life of the muons is increased in the Earth's frame, confirming time dilation."
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) Moving muon produces a magnetic field at the other muon; (a)(ii) electric force is greater since net force must be repulsive in all frames; (b) short proper lifetime would leave few survivors without relativity, yet many reach ground showing dilated lifetime",
+    "msNotes": "In (a)(ii) MP2 requires MP1. In (b) maximum 3 marks from the four points; 'lifetime' or 'half-life' are both accepted.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Reference Frames & Lorentz Transformations",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "D.3",
+      "D.2"
+    ]
+  },
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q4",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q4",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 4,
+    "section": "B",
+    "questionType": "short",
+    "marks": 3,
+    "calculator": true,
+    "topic": 14,
+    "subtopic": "A.5",
+    "archetype": "Galilean & Lorentz Transformations",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 10,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-November-P3-TZ1_Q4_p10_fig1.png"
+    ],
+    "statementLatex": "The diagram shows two clocks, $\\text{A}$ and $\\text{B}$, that have been synchronized. Clock $\\text{A}$ is at the origin and clock $\\text{B}$ is a distance $d$ away in the same inertial reference frame.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Suggest a way by which the clocks were synchronized."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Procedure to synchronize clocks A and B",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "**Method 1 (signal from origin A):**\n- Set clock $\\text{B}$ (at distance $d$) ahead to read $\\frac{d}{c}$.\n- Emit a light signal from the origin when clock $\\text{A}$ reads $0$.\n- Start clock $\\text{B}$ when the light signal arrives at $\\text{B}$.\n\n**Alternative 2 (signal from midpoint):**\n- Set both clocks $\\text{A}$ and $\\text{B}$ to read $0$.\n- Emit a light signal from the midpoint between the two clocks.\n- Start each clock when the light signal arrives at it.\n\n**Alternative 3 (slow clock transport):**\n- Synchronize both clocks to read $0$ at the same location.\n- Move clock $\\text{B}$ to distance $d$\n- at a very slow (negligible) speed so time dilation is negligible."
+      }
+    ],
+    "finalAnswerLatex": "Start B (preset to $d/c$) when light from A ($t=0$) arrives; or start both from $0$ on a midpoint flash; or sync together and transport B slowly",
+    "msNotes": "",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Reference Frames & Lorentz Transformations",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q5",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q5",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 5,
+    "section": "B",
+    "questionType": "extended",
+    "marks": 11,
+    "calculator": true,
+    "topic": 14,
+    "subtopic": "A.5",
+    "archetype": "Spacetime Diagrams",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-November-P3-TZ1_Q5_p12_fig1.png",
+      "assets/pages/physics/phys-sl-2023-November-P3-TZ1_Q5_p13_fig1.png",
+      "assets/pages/physics/phys-sl-2023-November-P3-TZ1_Q5_p13_fig2.png"
+    ],
+    "statementLatex": "A spacecraft leaves Earth with speed $0.800c$, relative to Earth, on its way to a planet that is $12.0$ light years away according to Earth measurements.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Calculate the time of arrival of the spacecraft at the planet according to the Earth."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the time of arrival of the spacecraft at the planet according to the spacecraft."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "On its way to the planet the spacecraft moves past a cargo ship returning to Earth. The proper length of the cargo ship is $992\\ \\text{m}$ and its speed is $0.600c$ relative to Earth.\n\nState what is meant by proper length."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Show that the speed of the cargo ship relative to the spacecraft is $0.946c$."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Calculate the length of the cargo ship according to the spacecraft."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "As the spacecraft approaches the cargo ship a light signal is emitted from the front of the cargo ship ($\\text{F}$) towards the back ($\\text{B}$).\n\nThis situation is represented in the spacetime diagram that shows the rest frame of the cargo ship. $\\text{F}$ and $\\text{B}$ represent the front and back of the cargo ship when the light signal is emitted. The scale on the axes is the same.\n\nConstruct lines on the spacetime diagram to show the arrival of the light signal at the back of the cargo ship. Label this event using the letter $\\text{A}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine the time it takes the signal to arrive at the back of the cargo ship according to the spacecraft."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Arrival time in Earth frame",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$t = \\frac{12.0\\ \\text{ly}}{0.800c} = 15.0\\ \\text{yrs}$$"
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Proper time in spacecraft frame",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$\\gamma = \\frac{1}{\\sqrt{1 - 0.800^2}} = \\frac{5}{3}$$\n\n$$t' = \\frac{t}{\\gamma} = \\frac{15.0}{5/3} = 9.00\\ \\text{yrs}$$"
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Define proper length",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "The length of an object measured in the object's rest frame (by an observer at rest relative to the object)."
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Relativistic relative speed of cargo ship",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$u' = \\frac{-0.600c - 0.800c}{1 + \\frac{0.800c \\times 0.600c}{c^2}} = -0.946c$$ (speed $0.946c$)."
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Length-contracted cargo ship in spacecraft frame",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$\\gamma = \\frac{1}{\\sqrt{1 - 0.946^2}} = 3.08$$\n\n$$L = \\frac{992}{3.08} = 322\\ \\text{m}$$"
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Locate signal arrival event A on spacetime diagram",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Draw the light-signal worldline at $45^{\\circ}$ upwards and to the right from $\\text{F}$.\n- Draw the vertical worldline of the back of the cargo ship straight upwards from $\\text{B}$ (parallel to the $ct$ axis), and label their intersection $\\text{A}$."
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Signal transit time in spacecraft frame",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "In the cargo ship's rest frame, emission is at $(x = 0, t = 0)$ (taking origin at F) and arrival at B is at $(\\Delta x = 992\\ \\text{m}, \\Delta t = \\frac{992}{c})$. Applying the Lorentz time transformation to the spacecraft frame (moving at $v = -0.946c$ relative to the cargo ship, so $-v = +0.946c$):\n\n$$\\Delta t' = \\gamma\\left(\\Delta t + \\frac{v\\Delta x}{c^2}\\right) = 3.08 \\times \\left(\\frac{992}{c} + \\frac{0.946 \\times 992}{c}\\right) = 1.98 \\times 10^{-5}\\ \\text{s}$$"
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $15.0\\ \\text{yrs}$; (a)(ii) $9.00\\ \\text{yrs}$; (b)(i) length in object's rest frame; (b)(ii) $0.946c$; (b)(iii) $322\\ \\text{m}$; (c)(i) intersection $\\text{A}$ of $45^{\\circ}$ line from $\\text{F}$ and vertical line from $\\text{B}$; (c)(ii) $1.98 \\times 10^{-5}\\ \\text{s}$",
+    "msNotes": "ECF applies from MP1 to MP2 in (a)(ii) and (b)(iii). In (b)(ii) positive signs in the numerator are accepted.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Spacetime Diagrams",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q6",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q6",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 6,
+    "section": "B",
+    "questionType": "short",
+    "marks": 9,
+    "calculator": true,
+    "topic": 14,
+    "subtopic": "A.4",
+    "archetype": "Torque, Moment of Inertia & Angular Momentum",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-November-P3-TZ1_Q6_p15_fig1.png",
+      "assets/pages/physics/phys-sl-2023-November-P3-TZ1_Q6_p18_fig1.png"
+    ],
+    "statementLatex": "A net torque acts on a horizontal disk of mass $0.20\\ \\text{kg}$ and radius $0.40\\ \\text{m}$ that is initially at rest. The disk begins to rotate. The graph shows the variation with time $t / \\text{s}$ (horizontal axis) of the angular speed $\\omega / \\text{rad s}^{-1}$ (vertical axis) of the disk.\n\nThe moment of inertia of a disk of mass $M$ and radius $R$ about a vertical axis through its centre is $\\frac{1}{2}MR^2$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that the angular acceleration of the disk is about $6\\ \\text{rad s}^{-2}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Calculate the torque that acts on the disk while it accelerates."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 3,
+        "promptLatex": "While the disk is rotating at its final constant angular speed, a small object of mass $0.10\\ \\text{kg}$ falls on the disk and sticks to the edge of the disk.\n\nCalculate the new angular speed of the disk."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "Determine the fraction of the total energy of the disk that was lost."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Angular acceleration from omega-t graph",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "From the graph, $\\omega$ increases linearly from $0$ to $12.5\\ \\text{rad s}^{-1}$ in $2.0\\ \\text{s}$:\n\n$$\\alpha = \\frac{12.5}{2.0} = 6.25\\ \\text{rad s}^{-2} \\approx 6\\ \\text{rad s}^{-2}$$"
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate accelerating torque",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "**Method 1:**\n\n$$I = \\frac{1}{2}MR^2 = \\frac{1}{2} \\times 0.20 \\times 0.40^2 = 0.016\\ \\text{kg m}^2$$\n\n$$\\Gamma = I\\alpha = 0.016 \\times 6.25 = 0.10\\ \\text{N m}$$\n\n**Alternative 2:**\n\n$\\Delta L = I\\omega = 0.20\\ \\text{J s}$, so $\\Gamma = \\frac{\\Delta L}{\\Delta t} = \\frac{0.20}{2.0} = 0.10\\ \\text{N m}$."
+      },
+      {
+        "part": "(c)(i)",
+        "title": "New angular speed by angular momentum conservation",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Initial angular momentum of the disk: $L_{\\text{i}} = 0.016 \\times 12.5 = 0.20\\ \\text{J s}$.\n- Moment of inertia of the added object at the edge: $I_{\\text{obj}} = 0.10 \\times 0.40^2 = 0.016\\ \\text{kg m}^2$.\n- By conservation of angular momentum:\n\n$$0.20 = \\left(\\frac{1}{2} \\times 0.20 \\times 0.40^2 + 0.10 \\times 0.40^2\\right)\\omega' = 0.032\\omega'$$\n\n$$\\omega' = 6.25\\ \\text{rad s}^{-1}$$"
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Fraction of rotational kinetic energy lost",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Initial kinetic energy: $E_{\\text{i}} = \\frac{1}{2}I_{\\text{disk}}\\omega^2 = \\frac{1}{4}(0.20)(0.40)^2(12.5)^2 = 1.25\\ \\text{J}$.\n- Final kinetic energy: $E_{\\text{f}} = \\frac{1}{2}(I_{\\text{disk}} + I_{\\text{obj}})(\\omega')^2 = \\frac{1}{2}(0.032)(6.25)^2 = 0.625\\ \\text{J}$.\n- Fraction lost:\n\n$$\\frac{1.25 - 0.625}{1.25} = 0.50\\ (50\\%)$$"
+      }
+    ],
+    "finalAnswerLatex": "(a) $6.25\\ \\text{rad s}^{-2}$; (b) $0.10\\ \\text{N m}$ ($0.096\\ \\text{N m}$ using $6$); (c)(i) $6.25\\ \\text{rad s}^{-1}$; (c)(ii) $0.50$ ($50\\%$)",
+    "msNotes": "In (b) using $\\alpha = 6\\ \\text{rad s}^{-2}$ gives $0.096\\ \\text{N m}$, and ECF applies from MP1. ECF also applies from (b) to (c)(i) and from (c)(i) to (c)(ii).",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Rigid Body Mechanics & Rotational Dynamics",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9877
+  },
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q7",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q7",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 7,
+    "section": "B",
+    "questionType": "extended",
+    "marks": 11,
+    "calculator": true,
+    "topic": 15,
+    "subtopic": "B.4",
+    "archetype": "First Law, Entropy & Heat Engines",
+    "difficulty": "Hard",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A monatomic ideal gas is trapped in a cylinder by a piston. The following data are available.\n- Initial pressure of gas $= 1.00 \\times 10^5\\ \\text{Pa}$\n- Initial temperature $= 712\\ \\text{K}$\n- Quantity of gas $= 6.00 \\times 10^{-4}\\ \\text{mol}$\n\nThe gas undergoes an adiabatic expansion to a volume of $8.00 \\times 10^{-5}\\ \\text{m}^3$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 3,
+        "promptLatex": "Determine the pressure of the gas after the adiabatic expansion."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "Determine the work done by the gas during the expansion."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "The gas then undergoes an isobaric compression until its volume is equal to the initial volume.\n\nCalculate the energy removed in this isobaric compression."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "The gas returns to its original state in an isovolumetric change. The energy supplied during this change is $3.9\\ \\text{J}$. Calculate the efficiency of this cycle."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Outline why it is important that engines are designed with high efficiency even though all engines obey the first law of thermodynamics."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Pressure after adiabatic expansion",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Find initial volume from the ideal gas law:\n\n$$V_1 = \\frac{nRT_1}{p_1} = \\frac{6.00 \\times 10^{-4} \\times 8.31 \\times 712}{1.00 \\times 10^5} = 3.55 \\times 10^{-5}\\ \\text{m}^3$$\n\n- Apply the adiabatic relation $p_1 V_1^{5/3} = p_2 V_2^{5/3}$:\n\n$$p_2 = \\frac{1.00 \\times 10^5 \\times (3.55 \\times 10^{-5})^{\\frac{5}{3}}}{(8.00 \\times 10^{-5})^{\\frac{5}{3}}} = 25800\\ \\text{Pa}$$"
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Work done during adiabatic expansion",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Find final temperature $T_2$:\n\n$$T_2 = \\frac{p_2 V_2}{nR} = \\frac{25800 \\times 8.00 \\times 10^{-5}}{6.00 \\times 10^{-4} \\times 8.31} = 414\\ \\text{K}$$\n\n- Since the process is adiabatic ($Q = 0$), the first law gives $W = -\\Delta U$:\n\n$$W = -\\frac{3}{2}nR\\Delta T = -\\frac{3}{2} \\times 6.00 \\times 10^{-4} \\times 8.31 \\times (414 - 712) = 2.23\\ \\text{J}$$"
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Thermal energy removed during isobaric compression",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "**Method 1:** For a monatomic ideal gas at constant pressure, $Q = p\\Delta V + \\frac{3}{2}p\\Delta V = \\frac{5}{2}p\\Delta V$:\n\n$$Q = \\frac{5}{2} \\times 25800 \\times (3.55 - 8.00) \\times 10^{-5} = -2.87\\ \\text{J}$$\n\n**Alternative 2:** $T_3 = \\frac{25800 \\times 3.55 \\times 10^{-5}}{6.00 \\times 10^{-4} \\times 8.31} = 184\\ \\text{K}$, so $Q = W + \\Delta U = 25800(3.55 - 8.00)\\times 10^{-5} + \\frac{3}{2}(6.00\\times 10^{-4})(8.31)(184 - 414) = -2.87\\ \\text{J}$."
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Calculate thermal efficiency of cycle",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$\\text{efficiency} = \\frac{Q_{\\text{in}} - |Q_{\\text{out}}|}{Q_{\\text{in}}} = \\frac{3.9 - 2.87}{3.9} = 0.26\\ (26\\%)$$"
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Importance of high engine efficiency",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "So that minimum thermal energy is wasted/ejected to the surroundings (or useful work output is as close as possible to energy input, or to conserve fuel resources / reduce environmental impact)."
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $25800\\ \\text{Pa}$; (a)(ii) $2.23\\ \\text{J}$; (b)(i) $2.87\\ \\text{J}$ removed ($-2.87\\ \\text{J}$); (b)(ii) $0.26$ ($26\\%$); (b)(iii) minimizes wasted energy / conserves resources",
+    "msNotes": "Bald correct answers earn full marks in (a)(i), (a)(ii) and (b)(i), with signs ignored in (a)(ii) and (b)(i). ECF applies from (a)(i)-(ii) to (b)(i) and from (b)(i) to (b)(ii).",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Thermodynamics & Heat Engines",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "B.3"
+    ]
+  },
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q8",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q8",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 8,
+    "section": "B",
+    "questionType": "short",
+    "marks": 4,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Lenses, Mirrors & Optical Instruments",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 22,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-November-P3-TZ1_Q8_p22_fig1.png"
+    ],
+    "statementLatex": "The diagram shows an object in front of a spherical converging mirror with a focal point $\\text{F}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Construct a ray diagram to show the formation of the image."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The mirror is now moved a large distance to the right. Outline the effect of this on the magnification of the image."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Construct ray diagram for converging mirror",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Draw a first ray from the top of the object parallel to the principal axis, reflecting off the mirror through $\\text{F}$.\n- Draw a second ray from the top of the object through $\\text{F}$ (or to the mirror vertex), reflecting parallel to the principal axis; mark the inverted real image where the two reflected rays intersect (just to the left of $\\text{F}$)."
+      },
+      {
+        "part": "(b)",
+        "title": "Effect of very large object distance on magnification",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- As the mirror moves far away, light rays arrive from near infinity so the image forms close to $\\text{F}$ ($v \\rightarrow f$).\n- Since $m = -\\frac{v}{u} \\approx -\\frac{f}{u}$ and $u \\gg f$, the magnification tends to $0$ (image becomes tiny)."
+      }
+    ],
+    "finalAnswerLatex": "(a) Two reflected rays intersecting to form an inverted real image just outside $\\text{F}$; (b) image approaches $\\text{F}$ and magnification $f/u$ tends to $0$",
+    "msNotes": "In (b), stating only that the magnification/image gets smaller scores max 1 mark.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Lenses, Mirrors & Optical Instruments",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9933
+  },
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q9",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q9",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 9,
+    "section": "B",
+    "questionType": "short",
+    "marks": 5,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Telescopes & Astronomical Imaging",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-November-P3-TZ1_Q9_p23_fig1.png"
+    ],
+    "statementLatex": "The single-dish radio telescope at Arecibo had a fixed spherical mirror $\\text{M}$ of diameter of $0.3\\ \\text{km}$ made up of a large number of flat aluminium panels. The antenna was movable.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Explain why a large number of flat panels were used to construct the fixed spherical mirror $\\text{M}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The telescope was mounted on the ground and could not be steered. Explain how, for one position of the Earth, the radio telescope could gather information from different parts of the sky."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Scientists prefer to mount optical telescopes away from the Earth's surface.\n\nOutline **two** advantages of placing an optical telescope in space."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Reason for segmented flat panels",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "It is too difficult to manufacture a single continuous curved mirror of $0.3\\ \\text{km}$ diameter; many small flat panels can approximate a curved spherical surface, and the reflector surface does not need to be optically smooth because radio wavelengths are long."
+      },
+      {
+        "part": "(b)",
+        "title": "Scanning different sky regions with movable antenna",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Radio waves from distant sources in different directions are focused by the spherical mirror at different positions above the mirror.\n- The movable antenna is repositioned to each focal position to collect the signal from that part of the sky."
+      },
+      {
+        "part": "(c)",
+        "title": "Advantages of space-based optical telescopes",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Any two of:\n- Avoids absorption of certain wavelengths by the atmosphere.\n- Avoids atmospheric blurring caused by varying refractive index / atmospheric turbulence and convection currents.\n- Avoids light pollution.\n- Can operate continuously (day and night, without cloud cover)."
+      }
+    ],
+    "finalAnswerLatex": "(a) Long radio wavelengths allow many small flat panels to approximate the large curved dish; (b) different sky directions focus at different points where the movable antenna is placed; (c) no atmospheric absorption/turbulence blurring/light pollution, or day-and-night operation",
+    "msNotes": "In (c) maximum 2 marks from the listed points.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Telescopes & Astronomical Imaging",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9902
+  },
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q10",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q10",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 10,
+    "section": "B",
+    "questionType": "short",
+    "marks": 5,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Lenses, Mirrors & Optical Instruments",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 25,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A compound optical microscope has an objective lens with a focal length of $10.0\\ \\text{mm}$ and an eyepiece lens with a focal length of $50.0\\ \\text{mm}$. An object is placed $10.6\\ \\text{mm}$ from the objective lens. The final image is formed at a distance of $250\\ \\text{mm}$ from the eyepiece lens.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Calculate the distance of the intermediate image from the objective lens."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the angular magnification of the microscope."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Determine the distance between the two lenses."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate intermediate image distance",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$\\frac{1}{v_{\\text{o}}} = \\frac{1}{f_{\\text{o}}} - \\frac{1}{u_{\\text{o}}} = \\frac{1}{10.0} - \\frac{1}{10.6} \\implies v_{\\text{o}} = 177\\ \\text{mm}$$"
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Calculate total angular magnification",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$m_{\\text{o}} = -\\frac{v_{\\text{o}}}{u_{\\text{o}}} = -\\frac{177}{10.6} = -16.7$$\n\n$$m_{\\text{e}} = 1 + \\frac{D}{f_{\\text{e}}} = 1 + \\frac{250}{50.0} = 6.00$$\n\n$$M = |m_{\\text{o}} \\times m_{\\text{e}}| = 16.7 \\times 6.00 = 100$$"
+      },
+      {
+        "part": "(b)",
+        "title": "Determine separation between objective and eyepiece",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "For the virtual final image at $v_{\\text{e}} = -250\\ \\text{mm}$:\n\n$$\\frac{1}{u_{\\text{e}}} = \\frac{1}{f_{\\text{e}}} - \\frac{1}{v_{\\text{e}}} = \\frac{1}{50.0} - \\frac{1}{-250} \\implies u_{\\text{e}} = 41.7\\ \\text{mm}$$\n\n$$d = v_{\\text{o}} + u_{\\text{e}} = 177 + 41.7 = 218\\ \\text{mm}\\ (\\text{or } 219\\ \\text{mm})$$"
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $177\\ \\text{mm}$; (a)(ii) $100$ (or $-100$); (b) $218\\ \\text{mm}$ (or $219\\ \\text{mm}$)",
+    "msNotes": "In (a)(ii) a bald correct answer gets 2 marks, and ECF applies from (a)(i) and MP1. In (b) $219\\ \\text{mm}$ is accepted and ECF applies from (a) and MP1.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Lenses, Mirrors & Optical Instruments",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9949
+  },
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q11",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q11",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 11,
+    "section": "B",
+    "questionType": "short",
+    "marks": 6,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Fibre Optics",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 26,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A step-index fibre has core refractive index of $1.47$ and a cladding refractive index of $1.45$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Calculate the critical angle at the core-cladding boundary."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "The attenuation of the fibre is $-5.0\\ \\text{dB}$. A signal of $12\\ \\text{mW}$ is sent into the fibre.\n\nCalculate the output power from the fibre."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Explain, with reference to material dispersion, the advantage of using monochromatic radiation in a fibre."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate critical angle",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$\\theta_{\\text{c}} = \\arcsin\\left(\\frac{1.45}{1.47}\\right) = 80.5^{\\circ}$$"
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Calculate output power from dB attenuation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$-5.0 = 10\\log_{10}\\left(\\frac{I}{I_0}\\right) \\implies \\frac{I}{I_0} = 10^{-0.5}$$\n\n$$P_{\\text{out}} = 12\\ \\text{mW} \\times 10^{-0.5} = 3.8\\ \\text{mW}\\ (0.0038\\ \\text{W})$$"
+      },
+      {
+        "part": "(b)",
+        "title": "Advantage of monochromatic light against material dispersion",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Any three of:\n- Monochromatic radiation consists of only a single wavelength (or frequency).\n- Material dispersion means that waves of different wavelengths experience different refractive indices and travel at different speeds in the core.\n- Different wavelengths would therefore arrive at the end of the fibre at different times.\n- This would cause pulse broadening and degradation/distortion/garbling of the signal, so monochromatic radiation produces a clearer signal."
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $80.5^{\\circ}$; (a)(ii) $3.8\\ \\text{mW}$ ($0.0038\\ \\text{W}$); (b) single wavelength avoids different speeds/arrival times and prevents signal distortion",
+    "msNotes": "In (a)(ii) a bald correct answer scores 2 marks. In (b) maximum 3 marks from the four points.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Fibre Optics",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9906
+  },
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q12",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q12",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 12,
+    "section": "B",
+    "questionType": "extended",
+    "marks": 13,
+    "calculator": true,
+    "topic": 18,
+    "subtopic": "E.5",
+    "archetype": "Fusion, Stellar Evolution & HR Diagram",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 28,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The parallax angle of the star Vega is $0.131\\ \\text{arc seconds}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Describe what is meant by parallax angle."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Show that the distance to Vega is $25$ light years."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "The following information is available for the stars Vega and $\\beta\\ \\text{Ori}$.\n\n| | Distance / ly | Luminosity | Temperature / K |\n| :--- | :---: | :---: | :---: |\n| **Vega** | $25$ | $54\\ L_{\\odot}$ | $9600$ |\n| **$\\beta$ Ori** | $780$ | $40\\,000\\ L_{\\odot}$ | $11\\,000$ |\n\n$L_{\\odot}$ is the luminosity of our Sun.\n\nDetermine whether Vega or $\\beta\\ \\text{Ori}$ appears brighter from Earth."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "Calculate the ratio $\\frac{\\text{radius of } \\beta\\text{ Ori}}{\\text{radius of Vega}}$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Vega is a main sequence star. Show that the mass of Vega is about three solar masses."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Discuss whether $\\beta\\ \\text{Ori}$ is a main sequence star."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Describe the most likely final stage in the evolution of Vega."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Define parallax angle",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "The angle subtended by $1\\ \\text{AU}$ (Earth-Sun distance) at the star, or half the angle between the star and Earth measured six months apart."
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Calculate distance to Vega in light years",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$d = \\frac{1}{p}\\ \\text{pc} = \\frac{1}{0.131} \\times 3.26 = 24.9\\ \\text{ly} \\approx 25\\ \\text{ly}$$"
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Compare apparent brightnesses of Vega and beta Ori",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Using $b = \\frac{L}{4\\pi d^2}$:\n\n$$\\frac{b_{\\text{V}}}{b_{\\beta}} = \\frac{L_{\\text{V}}}{L_{\\beta}}\\left(\\frac{d_{\\beta}}{d_{\\text{V}}}\\right)^2 = \\frac{54}{40\\,000}\\left(\\frac{780}{25}\\right)^2 = 1.3$$\n\n*(Or compute each brightness in terms of $L_{\\odot}\\ \\text{ly}^{-2}$: $b_{\\text{V}} \\propto \\frac{54}{25^2} = 0.0864$ and $b_{\\beta} \\propto \\frac{40\\,000}{780^2} = 0.0657$.)*\n\nSince $\\frac{b_{\\text{V}}}{b_{\\beta}} = 1.3 > 1$, **Vega** appears brighter from Earth."
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Calculate ratio of stellar radii",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "gdcTip": null,
+        "contentLatex": "From $L = 4\\pi R^2 \\sigma T^4$:\n\n$$\\frac{L_{\\beta}}{L_{\\text{V}}} = \\frac{40\\,000}{54} = \\left(\\frac{R_{\\beta}}{R_{\\text{V}}}\\right)^2 \\left(\\frac{11\\,000}{9600}\\right)^4$$\n\n$$\\frac{R_{\\beta}}{R_{\\text{V}}} = \\sqrt{\\frac{40\\,000}{54}\\left(\\frac{9600}{11\\,000}\\right)^4} = 21$$"
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Estimate mass of Vega from mass-luminosity relation",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "For a main-sequence star, $\\frac{L}{L_{\\odot}} = \\left(\\frac{M}{M_{\\odot}}\\right)^{3.5}$:\n\n$$\\frac{M_{\\text{V}}}{M_{\\odot}} = 54^{\\frac{1}{3.5}} = 3.1 \\approx 3$$"
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Determine whether beta Ori is on the main sequence",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- The luminosity of $\\beta\\ \\text{Ori}$ ($40\\,000\\ L_{\\odot}$) is far higher than Vega's **and** its surface temperature ($11\\,000\\ \\text{K}$) is comparable to Vega's ($9600\\ \\text{K}$) (or its main-sequence mass would be $40\\,000^{1/3.5} = 20.6\\ M_{\\odot}$, which corresponds to a much hotter O/B main-sequence star, whereas $R_{\\beta} = 21 R_{\\text{V}}$).\n- Therefore $\\beta\\ \\text{Ori}$ **cannot** be a main-sequence star (it is a supergiant)."
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Final evolutionary stage of Vega",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Any two of:\n- Vega is a relatively low-mass star whose remnant will be below the Chandrasekhar limit (after passing through the red giant phase and planetary nebula).\n- It will evolve to become a **white dwarf**.\n- A white dwarf is a very small, dense, hot, dead, low-luminosity star."
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) angle subtended by $1\\ \\text{AU}$ at the star; (a)(ii) $24.9\\ \\text{ly}$ ($\\approx 25\\ \\text{ly}$); (b)(i) Vega ($b_{\\text{V}}/b_{\\beta} = 1.3$); (b)(ii) $21$; (c)(i) $3.1\\ M_{\\odot}$; (c)(ii) not main sequence (luminosity far too high for its temperature); (c)(iii) white dwarf",
+    "msNotes": "In (b)(i) a bald correct answer scores 0. In (c)(ii) MP2 requires MP1, and both the high luminosity AND comparable temperature (or main-sequence mass $20.6\\ M_{\\odot}$) must be stated for full marks.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Stellar Characteristics, HR Diagram & Evolution",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "B.1"
+    ]
+  },
+  {
+    "id": "phys-sl-2023-November-P3-TZ1-Q13",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2023 November P3 TZ1 (SL) · Q13",
+    "sourceType": "past-paper",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 13,
+    "section": "B",
+    "questionType": "short",
+    "marks": 7,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Cosmology & Hubble's Law",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 31,
+    "msFile": "IB Physics SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "State what is meant by the cosmic microwave background (CMB) radiation."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The present temperature of the CMB is approximately $2.8\\ \\text{K}$. Calculate the peak wavelength of the CMB."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The cosmic scale factor $R$ of the universe at the time of the emission of the CMB was $1100$ times smaller than its present value.\n\nState what is meant by the cosmic scale factor of the universe."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain how it may be deduced that at the time of the emission of the CMB the temperature of the universe was $1100$ times higher than the present temperature."
+      }
+    ],
+    "options": [],
+    "correctOption": null,
+    "gdcTip": null,
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Define cosmic microwave background radiation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Any two of:\n- Black-body radiation\n- filling the entire universe\n- (highly) isotropic\n- that originated when radiation decoupled from matter in the early universe (radiation from the Big Bang)."
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate peak wavelength via Wien's law",
+        "marks": [
+          "MP1"
+        ],
+        "gdcTip": null,
+        "contentLatex": "$$\\lambda_{\\max} = \\frac{2.90 \\times 10^{-3}}{2.8} = 1.0 \\times 10^{-3}\\ \\text{m}$$"
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Define cosmic scale factor R",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "Any two of:\n- A measure of the relative size of the universe.\n- A parameter that describes the expansion of the universe.\n- A scale factor at a given time\n- that compares physical distances at one time to those at another time."
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Relate past CMB temperature to scale factor",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "gdcTip": null,
+        "contentLatex": "- Since $\\lambda \\propto R$, the wavelength of the CMB photons has stretched by a factor of $1100$ (so the peak wavelength at emission was $1100$ times smaller).\n- By Wien's law ($T \\propto \\frac{1}{\\lambda_{\\max}}$), the temperature at emission must therefore have been $1100$ times higher."
+      }
+    ],
+    "finalAnswerLatex": "(a) Isotropic black-body radiation filling the universe from the early universe/Big Bang; (b) $1.0 \\times 10^{-3}\\ \\text{m}$; (c)(i) parameter comparing physical distances / size of universe across cosmic time; (c)(ii) $\\lambda \\propto R$ and $T \\propto 1/\\lambda_{\\max}$, so $T$ was $1100$ times higher",
+    "msNotes": "In (a) and (c)(i) maximum 2 marks from the listed points.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Cosmology & Hubble's Law",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9769
+  }
+]

@@ -1,367 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2022-Nov-P2-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P2 · Q1",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 1,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.4",
-  "archetype": "Correlation & Regression (y on x)",
-  "difficulty": "Easy",
-  "pdfFile": "2022-Nov-P2.pdf",
-  "pdfPage": 3,
-  "msFile": "2022-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The following table shows the Mathematics test scores ($x$) and the Science test scores ($y$) for a group of eight students.\n\n| Mathematics scores ($x$) | $64$ | $68$ | $72$ | $75$ | $80$ | $82$ | $85$ | $86$ |\n|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|\n| Science scores ($y$) | $67$ | $72$ | $77$ | $76$ | $84$ | $83$ | $89$ | $91$ |\n\nThe regression line of $y$ on $x$ for this data can be written in the form $y=ax+b$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the value of $a$ and the value of $b$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Write down the value of Pearson's product-moment correlation coefficient, $r$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Use the equation of your regression line to predict the Science test score for a student who has a score of $78$ on the Mathematics test. Express your answer to the nearest integer."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Linear regression",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$a=1.01206\\ldots\\approx1.01$ and $b=2.45230\\ldots\\approx2.45$",
-    "gdcTip": "Make sure $x$ is the Mathematics list. Swapping the lists gives the $x$-on-$y$ line, which is wrong here."
-   },
-   {
-    "part": "(b)",
-    "title": "Correlation",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$r=0.981$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Predict",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$y=1.01206\\ldots(78)+2.45230\\ldots=81.39\\ldots\\approx81$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $a=1.01,\\ b=2.45$; (b) $0.981$; (c) $81$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2022-Nov-P2-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P2 · Q2",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 2,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.11",
-  "archetype": "Areas Under & Between Curves",
-  "difficulty": "Easy",
-  "pdfFile": "2022-Nov-P2.pdf",
-  "pdfPage": 4,
-  "msFile": "2022-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2022-Nov-P2_p4.png"
-  ],
-  "statementLatex": "The function $f$ is defined as $f(x)=\\ln(x\\mathrm e^x+1)-x^4$, for $0\\le x\\le2$. The graph of $f$ is shown in the diagram.\n\nThe graph of $f$ has a local maximum at point $\\mathrm A$. The graph intersects the $x$-axis at the origin and at point $\\mathrm B$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the coordinates of $\\mathrm A$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Find the $x$-coordinate of $\\mathrm B$."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Find the total area enclosed by the graph of $f$, the $x$-axis and the line $x=2$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Local maximum",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm A(0.709,\\,0.640)$",
-    "gdcTip": "Graph $f$ on $0\\le x\\le2$ and use the maximum function."
-   },
-   {
-    "part": "(b)",
-    "title": "Root",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$x=1.10$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Total area",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\displaystyle\\int_0^2|f(x)|\\,\\mathrm dx=4.61$",
-    "gdcTip": "Integrate $|f|$, or split the integral at $x=1.0988\\ldots$ and add the absolute values."
-   }
-  ],
-  "finalAnswerLatex": "(a) $(0.709,\\,0.640)$; (b) $1.10$; (c) $4.61$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 5.8"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-Nov-P2-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P2 · Q3",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 3,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 1,
-  "subtopic": "SL 1.3",
-  "archetype": "Geometric Sequences & Series",
-  "difficulty": "Easy",
-  "pdfFile": "2022-Nov-P2.pdf",
-  "pdfPage": 5,
-  "msFile": "2022-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A geometric sequence has a first term of $50$ and a fourth term of $86.4$. The sum of the first $n$ terms of the sequence is $S_n$.\n\nFind the smallest value of $n$ such that $S_n>33\\,500$.",
-  "parts": [
-   {
-    "label": "",
-    "marks": 5,
-    "promptLatex": "Find the smallest value of $n$ such that $S_n>33\\,500$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "",
-    "title": "Common ratio",
-    "marks": [
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "$50r^3=86.4$, so $r=\\sqrt[3]{1.728}=1.2$.",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Set up the inequality",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\dfrac{50(1.2^n-1)}{0.2}>33\\,500$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Solve",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$n>26.9$, so the smallest value is $n=27$ (check: $S_{26}=28\\,368.8$, $S_{27}=34\\,092.6$).",
-    "gdcTip": "Use a table of $S_n$ or the solver."
-   }
-  ],
-  "finalAnswerLatex": "$n=27$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2022-Nov-P2-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P2 · Q4",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 4,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 2,
-  "subtopic": "SL 2.9",
-  "archetype": "Exponential & Logarithmic Functions",
-  "difficulty": "Medium",
-  "pdfFile": "2022-Nov-P2.pdf",
-  "pdfPage": 6,
-  "msFile": "2022-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The population of a town $t$ years after 1 January 2014 can be modelled by the function $P(t)=15\\,000\\mathrm e^{kt}$, where $k<0$ and $t\\ge0$.\n\nIt is known that between 1 January 2014 and 1 January 2022 the population decreased by $11\\%$.\n\nUse this model to estimate the population of this town on 1 January 2041.",
-  "parts": [
-   {
-    "label": "",
-    "marks": 7,
-    "promptLatex": "Estimate the population on 1 January 2041."
-   }
-  ],
-  "steps": [
-   {
-    "part": "",
-    "title": "Use the $11\\%$ decrease",
-    "marks": [
-     "(A1)",
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "$P(0)=15\\,000$. After $8$ years the population is $15\\,000\\times0.89=13\\,350$.",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Find $k$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$13\\,350=15\\,000\\mathrm e^{8k}$, so $k=\\dfrac{\\ln0.89}{8}=-0.014566\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Predict at $t=27$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$P(27)=15\\,000\\mathrm e^{27k}=10\\,122.3\\ldots\\approx10\\,100$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "About $10\\,100$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 1.5"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-Nov-P2-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P2 · Q5",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 5,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 1,
-  "subtopic": "SL 1.9",
-  "archetype": "Binomial Theorem",
-  "difficulty": "Medium",
-  "pdfFile": "2022-Nov-P2.pdf",
-  "pdfPage": 7,
-  "msFile": "2022-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the expansion of $\\dfrac{(ax+1)^9}{21x^2}$, where $a\\neq0$. The coefficient of the term in $x^4$ is $\\dfrac87a^5$.\n\nFind the value of $a$.",
-  "parts": [
-   {
-    "label": "",
-    "marks": 6,
-    "promptLatex": "Find the value of $a$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "",
-    "title": "Term needed",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "Dividing by $x^2$ means we need the $x^6$ term of $(ax+1)^9$: $\\binom96(ax)^6=84a^6x^6$.",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Coefficient of $x^4$",
-    "marks": [
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\dfrac{84a^6}{21}=4a^6$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Solve",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$4a^6=\\dfrac87a^5$, so $a=\\dfrac27\\approx0.286$ (since $a\\neq0$).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$a=\\frac27$",
-  "msNotes": ""
- },
- {
   "id": "math-aa-hl-2022-Nov-P2-Q6",
   "subject": "math-aa",
   "level": "HL",
@@ -444,7 +82,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 5.15"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-Nov-P2-Q7",
@@ -511,7 +150,8 @@
   "msNotes": "Geometrically, $\\boldsymbol v$ approaches $\\boldsymbol i$, and the angle between $\\boldsymbol i$ and $\\boldsymbol i+\\boldsymbol j$ is $45^\\circ$.",
   "secondarySubtopics": [
    "SL 3.5"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-Nov-P2-Q8",
@@ -588,7 +228,8 @@
    }
   ],
   "finalAnswerLatex": "$0.0261\\text{ cm s}^{-1}$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-Nov-P2-Q9",
@@ -683,127 +324,8 @@
   "msNotes": "The maximum area occurs when $\\mathrm{ABCD}$ is cyclic ($\\alpha+\\beta=\\pi$). By Brahmagupta's formula this gives $\\sqrt{(10-2)(10-4)(10-6)(10-8)}=\\sqrt{384}=19.6$.",
   "secondarySubtopics": [
    "SL 5.8"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-Nov-P2-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P2 · Q10",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ0",
-  "qnum": 10,
-  "section": "B",
-  "marks": 16,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.9",
-  "archetype": "Normal & Inverse Normal",
-  "difficulty": "Medium",
-  "pdfFile": "2022-Nov-P2.pdf",
-  "pdfPage": 12,
-  "msFile": "2022-Nov-P2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The time worked, $T$, in hours per week by employees of a large company is normally distributed with a mean of $42$ and standard deviation $10.7$.\n\nIt is known that $\\mathrm P(a\\le T\\le b)=0.904$ and that $\\mathrm P(T>b)=2\\,\\mathrm P(T<a)$, where $a$ and $b$ are numbers of hours worked per week. An employee who works fewer than $a$ hours per week is considered to be a part-time employee.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the probability that an employee selected at random works more than $40$ hours per week."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "A group of four employees is selected at random. Each employee is asked in turn whether they work more than $40$ hours per week. Find the probability that the fourth employee is the only one in the group who works more than $40$ hours per week."
-   },
-   {
-    "label": "(c)",
-    "marks": 7,
-    "promptLatex": "A large group of employees work more than $40$ hours per week. (i) An employee is selected at random from this large group. Find the probability that this employee works less than $55$ hours per week. (ii) Ten employees are selected at random from this large group. Find the probability that exactly five of them work less than $55$ hours per week."
-   },
-   {
-    "label": "(d)",
-    "marks": 4,
-    "promptLatex": "Find the maximum time, in hours per week, that an employee can work and still be considered part-time."
-   }
   ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Normal probability",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(T>40)=0.574136\\ldots\\approx0.574$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "First three no, fourth yes",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$(1-0.574136\\ldots)^3\\times0.574136\\ldots=0.0443$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "(i) Conditional probability",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(T<55\\mid T>40)=\\dfrac{\\mathrm P(40<T<55)}{\\mathrm P(T>40)}=\\dfrac{0.461944\\ldots}{0.574136\\ldots}=0.805$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "(ii) Binomial",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$X\\sim\\mathrm B(10,\\,0.804590\\ldots)$, so $\\mathrm P(X=5)=0.0242$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Set up the tails",
-    "marks": [
-     "(M1)",
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "Let $\\mathrm P(T<a)=x$. Then $x+0.904+2x=1$, so $x=0.032$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Inverse normal",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$a=\\text{invNorm}(0.032,\\,42,\\,10.7)=22.2$ hours",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $0.574$; (b) $0.0443$; (c)(i) $0.805$, (ii) $0.0242$; (d) $22.2$ h",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.8",
-   "SL 4.11"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-Nov-P2-Q11",
@@ -915,7 +437,8 @@
    "AHL 5.16",
    "SL 5.4",
    "SL 2.5"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-Nov-P2-Q12",
@@ -1082,6 +605,7 @@
    "AHL 3.14",
    "AHL 3.17",
    "AHL 3.16"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

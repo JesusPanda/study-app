@@ -22,7 +22,7 @@ const validScopeKey = key => typeof key === 'string' && /^scope\.[A-Za-z0-9._-]{
 function validEdit(edit) {
   if (!edit || typeof edit.key !== 'string') return false;
   const validVal = edit.key==='lastCourse'
-    ? typeof edit.value==='string' && /^(math-aa|math-ai|physics|chemistry|biology|economics|business-management)\/(sl|hl)$/.test(edit.value)
+    ? typeof edit.value==='string' && /^(math-aa|math-ai|physics|chemistry|biology|ess|economics|business-management)\/(sl|hl)$/.test(edit.value)
     : validScopeKey(edit.key)
     ? (edit.value === false || (typeof edit.value === 'string' && edit.value.length > 0 && edit.value.length <= 512))
     : (validFlagKey(edit.key) && typeof edit.value === 'boolean');

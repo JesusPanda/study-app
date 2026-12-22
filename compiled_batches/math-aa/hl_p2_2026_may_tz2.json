@@ -1,357 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2026-May-P2-TZ2-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P2 TZ2 · Q1",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 1,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.3",
-  "archetype": "Mean, Variance & Standard Deviation",
-  "difficulty": "Easy",
-  "pdfFile": "2026-May-P2-TZ2.pdf",
-  "pdfPage": 3,
-  "msFile": "2026-May-P2-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2026-May-P2-TZ2_p4.png"
-  ],
-  "statementLatex": "The following table shows the number of books read by a group of students at a certain school in a month.\n\n| Books read | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ |\n|---|---|---|---|---|---|---|---|---|\n| Frequency | $3$ | $8$ | $12$ | $15$ | $10$ | $7$ | $4$ | $1$ |",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Write down the mode."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "Find the mean."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Find the median."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 1,
-    "promptLatex": "Find the standard deviation."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Draw a box and whisker diagram that represents the number of books read on the scale shown."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Highest frequency",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "Mode $=3$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Mean",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{183}{60}=3.05$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Median",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "The $30$th and $31$st values are both $3$, so the median is $3$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Standard deviation",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\sigma=1.63732\\ldots\\approx1.64$",
-    "gdcTip": "Use one-variable statistics with the frequency list."
-   },
-   {
-    "part": "(c)",
-    "title": "Five-number summary",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "Minimum $0$, $Q_1=2$, median $3$, $Q_3=4$, maximum $7$: draw the box from $2$ to $4$ with the median line at $3$, and whiskers to $0$ and $7$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $3$; (b) mean $3.05$, median $3$, s.d. $1.64$; (c) box plot $0,2,3,4,7$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.2"
-  ]
- },
- {
-  "id": "math-aa-hl-2026-May-P2-TZ2-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P2 TZ2 · Q2",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 2,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.8",
-  "archetype": "Extrema, Optimization & Inflection",
-  "difficulty": "Easy",
-  "pdfFile": "2026-May-P2-TZ2.pdf",
-  "pdfPage": 5,
-  "msFile": "2026-May-P2-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A closed cylindrical container has base radius $r$ cm and height $h$ cm. The container has a volume of $500\\text{ cm}^3$.\n\nLet the total external surface area of the cylinder be $A\\text{ cm}^2$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Show that $h=\\dfrac{500}{\\pi r^2}$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Show that $A=2\\pi r^2+\\dfrac{1000}{r}$."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 2,
-    "promptLatex": "By using a graph, or otherwise, find the minimum value of $A$."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "Write down the corresponding value of $r$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Volume",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\pi r^2h=500\\Rightarrow h=\\dfrac{500}{\\pi r^2}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Surface area",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$A=2\\pi r^2+2\\pi rh=2\\pi r^2+2\\pi r\\cdot\\dfrac{500}{\\pi r^2}=2\\pi r^2+\\dfrac{1000}{r}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Minimum",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$A'(r)=4\\pi r-\\dfrac{1000}{r^2}=0\\Rightarrow r^3=\\dfrac{250}{\\pi}$, giving $A_{\\min}=348.734\\ldots\\approx349\\text{ cm}^2$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Radius",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$r=4.30127\\ldots\\approx4.30$ cm",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(c)(i) $349\\text{ cm}^2$; (c)(ii) $r=4.30$ cm",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.1"
-  ]
- },
- {
-  "id": "math-aa-hl-2026-May-P2-TZ2-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P2 TZ2 · Q3",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 3,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.9",
-  "archetype": "Kinematics",
-  "difficulty": "Easy",
-  "pdfFile": "2026-May-P2-TZ2.pdf",
-  "pdfPage": 6,
-  "msFile": "2026-May-P2-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The velocity, $v\\text{ m s}^{-1}$, of a particle at time $t$ seconds is given by $v=10\\left(\\dfrac{t^2}{5}-\\mathrm e^{-0.2t}\\right)$ for $t\\ge0$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Find the initial velocity of the particle."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the distance travelled by the particle in the first five seconds."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Find the time when the acceleration of the particle is $19.3\\text{ m s}^{-2}$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "At $t=0$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$v(0)=-10\\text{ m s}^{-1}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Integrate the speed",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\displaystyle\\int_0^5|v(t)|\\,\\mathrm dt=74.2121\\ldots\\approx74.2$ m",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Acceleration",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{\\mathrm dv}{\\mathrm dt}=10\\left(\\dfrac{2t}{5}+0.2\\mathrm e^{-0.2t}\\right)=19.3\\Rightarrow t=4.62680\\ldots\\approx4.63$ s",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $-10\\text{ m s}^{-1}$; (b) $74.2$ m; (c) $4.63$ s",
-  "msNotes": "The velocity changes sign, so integrate $|v|$ for distance."
- },
- {
-  "id": "math-aa-hl-2026-May-P2-TZ2-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P2 TZ2 · Q4",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 4,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.8",
-  "archetype": "Binomial Distribution",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P2-TZ2.pdf",
-  "pdfPage": 7,
-  "msFile": "2026-May-P2-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider a binomial random variable, $X$, such that $X\\sim\\mathrm B(15,\\,p)$, where $p\\ne0$.\n\nThe mean of the distribution is three times as large as the standard deviation.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find $p$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find $\\mathrm P(X=9\\mid X>6)$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Equation",
-    "marks": [
-     "(A1)",
-     "(M1)"
-    ],
-    "contentLatex": "$15p=3\\sqrt{15p(1-p)}\\Rightarrow225p^2=135p(1-p)\\Rightarrow225p=135-135p$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Solve",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$p=\\dfrac{135}{360}=\\dfrac38=0.375$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Conditional probability",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{\\mathrm P(X=9)}{\\mathrm P(X\\ge7)}=\\dfrac{0.0437487\\ldots}{0.314775\\ldots}=0.138984\\ldots\\approx0.139$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $p=\\frac38$; (b) $0.139$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.6"
-  ]
- },
- {
   "id": "math-aa-hl-2026-May-P2-TZ2-Q5",
   "subject": "math-aa",
   "level": "HL",
@@ -415,7 +63,8 @@
    }
   ],
   "finalAnswerLatex": "$92.2$ cubic units",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ2-Q6",
@@ -486,7 +135,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $a=\\pi$; (b) $0.322$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ2-Q7",
@@ -574,7 +224,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 3.18"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ2-Q8",
@@ -675,7 +326,8 @@
   "secondarySubtopics": [
    "SL 2.2",
    "SL 5.7"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ2-Q9",
@@ -769,139 +421,8 @@
   "secondarySubtopics": [
    "AHL 3.9",
    "AHL 1.11"
-  ]
- },
- {
-  "id": "math-aa-hl-2026-May-P2-TZ2-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P2 TZ2 · Q10",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 10,
-  "section": "B",
-  "marks": 15,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.9",
-  "archetype": "Normal & Inverse Normal",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P2-TZ2.pdf",
-  "pdfPage": 14,
-  "msFile": "2026-May-P2-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The weights of red potatoes are normally distributed with mean $173$ grams and standard deviation $21$ grams.\n\nThe weights of purple potatoes are normally distributed with mean $\\mu$ grams and standard deviation $\\sigma$ grams. The probability that a purple potato weighs less than $170$ grams is $0.62102$. The probability that a purple potato weighs between $170$ grams and $180$ grams is $0.23799$.\n\nJoli has one bag of red potatoes and one bag of purple potatoes. Joli randomly selects one potato from each bag.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Find the probability that a randomly selected red potato weighs less than $180$ grams."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Find the probability that a randomly selected red potato weighs between $180$ grams and $200$ grams."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 3,
-    "promptLatex": "Find the probability that a randomly selected red potato weighs between $180$ grams and $200$ grams given it weighs more than $180$ grams."
-   },
-   {
-    "label": "(b)",
-    "marks": 6,
-    "promptLatex": "Find the mean, $\\mu$, and standard deviation, $\\sigma$, of purple potatoes."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Find the probability that at least one of these potatoes weighs more than $180$ grams."
-   }
   ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Normal probability",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(X<180)=0.630558\\ldots\\approx0.631$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Interval",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(180<X<200)=0.270169\\ldots\\approx0.270$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Conditional",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{0.270169\\ldots}{1-0.630558\\ldots}=0.731293\\ldots\\approx0.731$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Cumulative probabilities",
-    "marks": [
-     "(A1)",
-     "(M1)"
-    ],
-    "contentLatex": "$\\mathrm P(Y<180)=0.62102+0.23799=0.85901$; inverse normal gives $z=0.308160\\ldots$ and $z=1.07588\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Two equations",
-    "marks": [
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\dfrac{170-\\mu}{\\sigma}=0.308160\\ldots$ and $\\dfrac{180-\\mu}{\\sigma}=1.07588\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\sigma=13.0255\\ldots\\approx13.0$ g, $\\mu=165.986\\ldots\\approx166$ g",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Complement",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$1-0.630558\\ldots\\times0.85901=0.458343\\ldots\\approx0.458$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $0.631$, $0.270$, $0.731$; (b) $\\mu=166$ g, $\\sigma=13.0$ g; (c) $0.458$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.6",
-   "SL 4.5"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ2-Q11",
@@ -1076,7 +597,8 @@
    "AHL 3.14",
    "AHL 3.16",
    "AHL 3.15"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P2-TZ2-Q12",
@@ -1092,9 +614,9 @@
   "section": "B",
   "marks": 19,
   "calculator": true,
-  "topic": 2,
-  "subtopic": "SL 2.11",
-  "archetype": "Transformations of Graphs",
+  "topic": 3,
+  "subtopic": "AHL 3.9",
+  "archetype": "Reciprocal & Inverse Trigonometric Functions",
   "difficulty": "Hard",
   "pdfFile": "2026-May-P2-TZ2.pdf",
   "pdfPage": 17,
@@ -1241,9 +763,13 @@
   "finalAnswerLatex": "(a) asymptotes $y=-\\frac{\\pi}{2}$, $y=\\frac{3\\pi}{2}$; (b)(ii) $\\left(1,\\frac{\\pi}{2}\\right)$; (c)(i) $f^{-1}(x)=\\tan\\frac{2x-\\pi}{4}+1$, $-\\frac{\\pi}{2}<x<\\frac{3\\pi}{2}$; (c)(ii) $(4.09,4.09)$; (d) $y=0.4x+2.59$; (e)(i) $(-9.93,-1.39)$; (e)(ii) $19.9$",
   "msNotes": "In (b)(i), the vertical translation is $\\frac{\\pi}{4}$ units if it is done before the stretch.",
   "secondarySubtopics": [
-   "AHL 3.9",
    "SL 2.5",
-   "SL 5.11"
-  ]
+   "SL 5.11",
+   "SL 2.11"
+  ],
+  "legacySubtopic": "SL 2.11",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.11 (Transformations of Graphs) to AHL 3.9 (Reciprocal & Inverse Trigonometric Functions): that is what most marks assess.",
+  "syllabus": "2021"
  }
 ]

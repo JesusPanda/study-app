@@ -1,397 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2024-May-P1-TZ1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 May P1 TZ1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 1,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 4,
-  "subtopic": "SL 4.3",
-  "archetype": "Mean, Variance & Standard Deviation",
-  "difficulty": "Easy",
-  "pdfFile": "2024-May-P1-TZ1.pdf",
-  "pdfPage": 3,
-  "msFile": "2024-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Claire rolls a six-sided die $16$ times. The scores $1,2,3,4,5,6$ occur with frequencies $p,q,4,2,0,3$ respectively. It is given that the mean score is $3$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 5,
-    "promptLatex": "Find the value of $p$ and the value of $q$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Each of Claire's scores is multiplied by $10$ in order to determine the final score for a game she is playing. Write down the mean final score."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Sum of frequencies",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$p+q+4+2+0+3=16\\Rightarrow p+q=7$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Mean",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{p+2q+12+8+18}{16}=3\\Rightarrow p+2q=10$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Solve",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$q=3$, $p=4$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Scaling",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$30$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $p=4$, $q=3$ &nbsp; (b) $30$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2024-May-P1-TZ1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 May P1 TZ1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 2,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.5",
-  "archetype": "Intro to Exponents & Logarithms",
-  "difficulty": "Easy",
-  "pdfFile": "2024-May-P1-TZ1.pdf",
-  "pdfPage": 4,
-  "msFile": "2024-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "It is given that $\\log_{10}a=\\frac13$, where $a>0$. Find the value of",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "$\\log_{10}\\left(\\dfrac1a\\right)$;"
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "$\\log_{1000}a$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Log of a reciprocal",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\log_{10}\\frac1a=-\\log_{10}a=-\\frac13$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Change of base",
-    "marks": [
-     "(A1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\log_{1000}a=\\dfrac{\\log_{10}a}{\\log_{10}1000}=\\dfrac{1/3}3=\\dfrac19$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $-\\frac13$ &nbsp; (b) $\\frac19$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 1.7"
-  ]
- },
- {
-  "id": "math-aa-hl-2024-May-P1-TZ1-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 May P1 TZ1 · Q3",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 3,
-  "section": "A",
-  "marks": 8,
-  "calculator": false,
-  "topic": 3,
-  "subtopic": "SL 3.4",
-  "archetype": "Radians, Arcs & Sectors",
-  "difficulty": "Medium",
-  "pdfFile": "2024-May-P1-TZ1.pdf",
-  "pdfPage": 5,
-  "msFile": "2024-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2024-May-P1-TZ1_p5.png"
-  ],
-  "statementLatex": "Points A and B lie on the circumference of a circle of radius $r$ cm with centre O. The sector OAB is shown in the diagram; angle $\\mathrm A\\hat{\\mathrm O}\\mathrm B=\\theta$, measured in radians. The perimeter of the sector is $10$ cm and the area of the sector is $6.25\\ \\text{cm}^2$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 4,
-    "promptLatex": "Show that $4r^2-20r+25=0$."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Hence, or otherwise, find the value of $r$ and the value of $\\theta$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Two equations",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$2r+r\\theta=10$ and $\\frac12r^2\\theta=6.25$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Eliminate $\\theta$",
-    "marks": [
-     "M1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$r\\theta=10-2r\\Rightarrow\\frac12r(10-2r)=6.25\\Rightarrow5r-r^2=6.25\\Rightarrow4r^2-20r+25=0$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$(2r-5)^2=0\\Rightarrow r=\\frac52$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Find $\\theta$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\theta=\\dfrac{10-5}{5/2}=2$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $r=\\frac52$, $\\theta=2$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 2.7"
-  ]
- },
- {
-  "id": "math-aa-hl-2024-May-P1-TZ1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 May P1 TZ1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 4,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.11",
-  "archetype": "Areas Under & Between Curves",
-  "difficulty": "Medium",
-  "pdfFile": "2024-May-P1-TZ1.pdf",
-  "pdfPage": 6,
-  "msFile": "2024-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2024-May-P1-TZ1_p6.png"
-  ],
-  "statementLatex": "Consider the functions $f(x)=\\cos x$ and $g(x)=\\sin2x$, where $0\\le x\\le\\pi$. The graph of $f$ intersects the graph of $g$ at the point A, the point $\\mathrm B\\left(\\frac\\pi2,0\\right)$ and the point C. The shaded region R is enclosed by the graphs of $f$ and $g$ between B and C.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find the $x$-coordinate of point A and the $x$-coordinate of point C."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Find the area of R."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Equate",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\cos x=2\\sin x\\cos x$; away from $\\cos x=0$, $\\sin x=\\frac12$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Solutions",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "A: $x=\\frac\\pi6$; C: $x=\\frac{5\\pi}6$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Integrate $f-g$ (with $f\\ge g$ on the interval)",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\displaystyle\\int_{\\pi/2}^{5\\pi/6}(\\cos x-\\sin2x)\\,dx=\\left[\\sin x+\\tfrac12\\cos2x\\right]_{\\pi/2}^{5\\pi/6}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Evaluate",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$\\left(\\frac12+\\frac14\\right)-\\left(1-\\frac12\\right)=\\frac14$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $\\frac\\pi6$, $\\frac{5\\pi}6$ &nbsp; (b) $\\frac14$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.8"
-  ]
- },
- {
-  "id": "math-aa-hl-2024-May-P1-TZ1-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 May P1 TZ1 · Q5",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 5,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.3",
-  "archetype": "Geometric Sequences & Series",
-  "difficulty": "Medium",
-  "pdfFile": "2024-May-P1-TZ1.pdf",
-  "pdfPage": 7,
-  "msFile": "2024-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider a geometric sequence with first term $1$ and common ratio $10$. $S_n$ is the sum of the first $n$ terms of the sequence.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Find an expression for $S_n$ in the form $\\dfrac{a^n-1}b$, where $a,b\\in\\mathbb{Z}^+$."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Hence, show that $S_1+S_2+S_3+\\dots+S_n=\\dfrac{10(10^n-1)-9n}{81}$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Geometric sum",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$S_n=\\dfrac{10^n-1}9$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Write the sum",
-    "marks": [
-     "(A1)",
-     "M1"
-    ],
-    "contentLatex": "$\\displaystyle\\sum_{i=1}^n\\frac{10^i-1}9=\\frac19\\left(\\sum_{i=1}^n10^i-n\\right)$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Geometric series of powers of $10$",
-    "marks": [
-     "A1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$\\displaystyle\\sum_{i=1}^n10^i=\\frac{10(10^n-1)}9$, so the total is $\\dfrac19\\left(\\dfrac{10(10^n-1)}9-n\\right)=\\dfrac{10(10^n-1)-9n}{81}$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $\\dfrac{10^n-1}9$",
-  "msNotes": "A proof by induction is also accepted for (b)."
- },
- {
   "id": "math-aa-hl-2024-May-P1-TZ1-Q6",
   "subject": "math-aa",
   "level": "HL",
@@ -406,8 +14,8 @@
   "marks": 6,
   "calculator": false,
   "topic": 5,
-  "subtopic": "SL 5.11",
-  "archetype": "Areas Under & Between Curves",
+  "subtopic": "AHL 5.16",
+  "archetype": "Volumes of Revolution",
   "difficulty": "Medium",
   "pdfFile": "2024-May-P1-TZ1.pdf",
   "pdfPage": 8,
@@ -455,9 +63,12 @@
   "finalAnswerLatex": "Shown.",
   "msNotes": "",
   "secondarySubtopics": [
-   "AHL 5.17",
-   "AHL 5.16"
-  ]
+   "AHL 5.17"
+  ],
+  "legacySubtopic": "SL 5.11",
+  "legacyTopic": 5,
+  "remapNote": "Moved from SL 5.11 (Areas Under & Between Curves) to AHL 5.16 (Volumes of Revolution): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-May-P1-TZ1-Q7",
@@ -538,7 +149,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "SL 1.9"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-May-P1-TZ1-Q8",
@@ -611,7 +223,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $x^2-\\frac{x^6}6$; $x^4-\\frac{x^8}3$ &nbsp; (b) $4x^3-\\frac{8x^7}3$",
-  "msNotes": "In (b), $2x\\sin(2x^2)$ expanded directly is also valid."
+  "msNotes": "In (b), $2x\\sin(2x^2)$ expanded directly is also valid.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-May-P1-TZ1-Q9",
@@ -702,7 +315,8 @@
   "secondarySubtopics": [
    "SL 2.10",
    "SL 5.5"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-May-P1-TZ1-Q10",
@@ -842,7 +456,8 @@
    "SL 2.6",
    "AHL 2.12",
    "SL 2.4"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-May-P1-TZ1-Q11",
@@ -983,7 +598,8 @@
    "AHL 1.11",
    "AHL 5.16",
    "AHL 5.13"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-May-P1-TZ1-Q12",
@@ -1044,7 +660,7 @@
    {
     "label": "(g)",
     "marks": 3,
-    "promptLatex": "It is given that $u,v,w,u',v'$ and $w'$ are all solutions of $z^n=\\alpha$ for some $\\alpha\\in\\mathbb{R}$, where $n\\in\\mathbb{Z}^+$. Find the smallest positive value of $n$."
+    "promptLatex": "It is given that $u,v,w,u',v'$ and $w'$ are all solutions of $z^n=\\alpha$ for some $\\alpha\\in\\mathbb{C}$, where $n\\in\\mathbb{N}$. Find the smallest positive value of $n$."
    }
   ],
   "steps": [
@@ -1130,7 +746,7 @@
     "marks": [
      "A1"
     ],
-    "contentLatex": "$\\dfrac{360^\\circ}n\\mid15^\\circ\\Rightarrow n$ is a multiple of $24$; $n=24$ works since $(-2)^{24}$ is real. So $n=24$.",
+    "contentLatex": "$\\dfrac{360^\\circ}n\\mid15^\\circ\\Rightarrow n$ is a multiple of $24$; $n=24$ works, as all six numbers then have the same $n$th power. So $n=24$.",
     "gdcTip": null
    }
   ],
@@ -1139,6 +755,7 @@
   "secondarySubtopics": [
    "AHL 1.13",
    "AHL 1.12"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

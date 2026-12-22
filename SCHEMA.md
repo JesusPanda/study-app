@@ -1,6 +1,6 @@
 # IBfolio Multi-Subject Study Platform — Shared Data Contract (`SCHEMA.md`)
 
-IBfolio unifies **7 IB Diploma subjects** (each supporting **SL** base + **HL** extensions layered on top) under a single Cloudflare Pages deployment (`mathfolio-k7x4m9.pages.dev`).
+IBfolio unifies **8 IB Diploma subjects** (each supporting **SL** base + **HL** extensions layered on top) under a single Cloudflare Pages deployment (`mathfolio-k7x4m9.pages.dev`).
 
 ## Compiled Outputs
 
@@ -20,13 +20,16 @@ Running `python build_bundle.py` (or `python build_bundle.py --subject <id>`) me
 | `physics` | Physics (Pre-2025 Numbered) | Topics 1–8 Core + 9–12 AHL + Options A–D | P1 (MCQ · No Calc), P2 (Structured), P3 (Practical & Option) |
 | `chemistry` | Chemistry (Pre-2025 Numbered) | Topics 1–11 Core + 12–21 AHL + Options A–D | P1 (MCQ · No Calc), P2 (Structured), P3 (Practical & Option) |
 | `biology` | Biology (Pre-2025 Numbered) | Topics 1–6 Core + 7–11 AHL + Options A–D | P1 (MCQ), P2 (Data & Extended), P3 (Practical & Option) |
+| `ess` | Environmental Systems and Societies (first assessment 2026) | Topics 1–8, plus HL lenses (`HL.a`–`HL.c`) | P1 (Case Study), P2 (Short Answer, Data & Structured Essays) |
 | `economics` | Economics (2022 Syllabus) | Units 1–4 (`1.1`–`4.10`, HL subtopics marked) | P1 (Essay), P2 (Data Response), P3 (HL Policy & Quant) |
 | `business-management` | Business Management | Units 1–5 (`1.1`–`5.9`, HL subtopics marked) | P1 (Case Study), P2 (Structured & Quant), P3 (HL Social Enterprise) |
+
+For ESS, the compiler uses 9 as an internal key for the unnumbered HL lenses group. Use `HL.a` for law, `HL.b` for economics and `HL.c` for ethics. Tag HL extensions within topics 2–8 with `"level": "HL"` and their usual numeric subtopic code.
 
 ## Preserving Progress & Custom Study Scopes Across Releases
 
 - Keep the existing Cloudflare Pages hostname (`mathfolio-k7x4m9.pages.dev`) and preserve every published `id` globally across all subjects. Never recycle IDs.
-- Existing Math AA SL IDs (`2025-May-P2-1-Q4`, `QB-...`) remain untouched. **All newly compiled questions for Math AA HL and the other 6 subjects MUST prefix their ID with a short subject/level tag** (e.g., `phys-2023-May-P2-TZ1-Q4`, `chem-hl-2022-Nov-P1-Q12`, `bio-2021-May-P2-TZ2-Q3`, `econ-2023-May-P3-Q1`, `bm-2024-May-P2-Q2`, `math-ai-2024-May-P1-TZ1-Q5`, `math-aa-hl-2024-May-P3-TZ1-Q1`).
+- Existing Math AA SL IDs (`2025-May-P2-1-Q4`, `QB-...`) remain untouched. **All newly compiled questions for Math AA HL and the other subjects MUST prefix their ID with a short subject/level tag** (e.g., `phys-2023-May-P2-TZ1-Q4`, `chem-hl-2022-Nov-P1-Q12`, `bio-2021-May-P2-TZ2-Q3`, `econ-2023-May-P3-Q1`, `bm-2024-May-P2-Q2`, `math-ai-2024-May-P1-TZ1-Q5`, `math-aa-hl-2024-May-P3-TZ1-Q1`).
 - IDs and `progressId` values must be globally unique across ALL subjects and match `^[A-Za-z0-9._-]{1,128}$`.
 - Browser storage preserves legacy `mathfolio.saved` / `mathfolio.done`, individual marks `mathfolio.progress.v1.<saved|done>.<progressId>`, and compact custom study scopes `mathfolio.progress.v1.scope.<scopeId>`.
 - Custom study scopes encode into compact URL-safe tokens (`s1.<base64url>`, ≤ 512 chars) via `scopes.js`. Only that compact link token is synced to Cloudflare D1 (`scope.<scopeId>`), and the same token can be shared as a URL (`#/<subject>/<level>?scope=<token>`) between any accounts.

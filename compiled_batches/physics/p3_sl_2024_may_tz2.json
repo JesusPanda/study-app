@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q1",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q1",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 1,
+    "section": "A",
+    "questionType": "data",
+    "marks": 7,
+    "calculator": true,
+    "topic": 19,
+    "subtopic": "T.1",
+    "archetype": "Measurements, Uncertainties & Experimental Data Analysis",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-May-P3-TZ2_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-sl-2024-May-P3-TZ2_Q1_p3_fig2.png",
+      "assets/pages/physics/phys-sl-2024-May-P3-TZ2_Q1_p3_fig3.png",
+      "assets/pages/physics/phys-sl-2024-May-P3-TZ2_Q1_p6_fig1.png"
+    ],
+    "statementLatex": "A student performs an experiment with a rod that is free to oscillate in a horizontal plane. Two identical small spheres, each of mass $m$, are placed at equal distances from the centre of the rod. The student records values of the period of oscillation of the rod $T$ in seconds for different values of the distance of separation of the spheres $d$, in metres.\n\nThe student plots the variation with $d$ of $T$, keeping $m$ constant, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Explain why $m$ was kept constant."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "The student proposes the hypothesis that $T$ is directly proportional to $d$.\n\nOutline whether the graph supports this model."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "State **one** other feature of the experiment that the student should keep constant."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The student proposes a new hypothesis such that\n\n$$T^2 = Amd^2 + B$$\n\nwhere $A$ and $B$ are constants.\n\nAfter analysing the data for spheres of individual mass $40.0\\ \\text{g}$, the student proposes that\n\n$$T^2 = 3.4d^2 + 1.5.$$\n\nCalculate $A$. State your answer with its fundamental SI unit."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The student goes on to investigate the relationship proposed in (b) between $T$ and $m$, keeping $d$ constant.\n\nSketch the graph expected for this experiment on the axes provided in the diagram."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Controlled variable",
+        "contentLatex": "$m$ is a controlled variable because variation of $m$ affects $T$; only one independent variable ($d$) should be changed at a time so the relationship between $d$ and $T$ can be determined under constant conditions.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Test direct proportionality",
+        "contentLatex": "No, the graph does not support direct proportionality because the best-fit line does not pass through the origin (it has a non-zero $T$-intercept).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Other controlled feature",
+        "contentLatex": "Keep constant the amplitude / angle of release (using a small angle), the number of oscillations timed, a measurable feature of the cable (e.g. length or diameter) or rod, the position of the cable at the rod's midpoint, or the shape of the masses.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate A and its fundamental SI unit",
+        "contentLatex": "- Comparing $T^2 = Amd^2 + B$ with $T^2 = 3.4d^2 + 1.5$ gives $Am = 3.4\\ \\text{s}^2\\ \\text{m}^{-2}$, with $m = 40.0\\ \\text{g} = 0.0400\\ \\text{kg}$:\n$$A = \\frac{3.4}{0.0400} = 85$$\n- Fundamental SI unit: $\\dfrac{\\text{s}^2}{\\text{kg}\\ \\text{m}^2} = \\text{s}^2\\ \\text{kg}^{-1}\\ \\text{m}^{-2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Sketch T versus m",
+        "contentLatex": "- From $T = \\sqrt{Ad^2 m + B}$ with $A, d, B > 0$, the graph starts at a positive $T$-intercept ($\\sqrt{B} > 0$) when $m = 0$.\n- $T$ increases with $m$ as a concave-down curve (gradient decreasing as $m$ increases, $\\propto \\sqrt{m + \\text{const}}$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $m$ is a controlled variable affecting $T$; (a)(ii) no, line does not pass through the origin; (a)(iii) amplitude/angle of release or cable length; (b) $85\\ \\text{s}^2\\ \\text{kg}^{-1}\\ \\text{m}^{-2}$; (c) concave-down increasing curve starting from positive $T$-intercept",
+    "msNotes": "In (a)(iii), do not accept 'same cable/rod/spheres' without specifying a measurable feature, and do not accept environmental factors such as temperature. In (b), an answer of $0.085$ without converting grams to kilograms scores 1 mark max (unit ignored). In (c), award MP1 for the correct shape of graph and MP2 for a non-zero intercept on the $T$ axis.",
+    "legacyTopic": 1,
+    "legacySubtopic": "1.2",
+    "legacyArchetype": "Experimental Data Analysis & Graphing",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "tools",
+    "remapConfidence": 0.9253
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q2",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q2",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 2,
+    "section": "A",
+    "questionType": "data",
+    "marks": 8,
+    "calculator": true,
+    "topic": 19,
+    "subtopic": "T.1",
+    "secondarySubtopics": [
+      "B.1"
+    ],
+    "archetype": "Measurements, Uncertainties & Experimental Data Analysis",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "In a series of trials to determine the specific latent heat of fusion of water $L_{\\text{water}}$, crushed ice is added to an insulated container of negligible mass that contains water. The equilibrium temperature of the water is determined when all the ice has melted.\n\nThe following data are available:\n\n- Mass of water $m_{\\text{water}} = 0.095\\ \\text{kg}$\n- Mass of ice $m_{\\text{ice}} = 0.025\\ \\text{kg}$\n- Specific heat capacity of water $c_{\\text{water}} = 4200\\ \\text{J kg}^{-1}\\ \\text{K}^{-1}$\n- Initial temperature of ice $= 0.0\\ {}^{\\circ}\\text{C}$\n- Initial temperature of water $= 45.0\\ {}^{\\circ}\\text{C}$\n- Average final equilibrium temperature of water $= (20 \\pm 1)\\ {}^{\\circ}\\text{C}$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Suggest why some values of the experiment are stated without uncertainties in their measurements."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Calculate the percentage uncertainty in the temperature change of the water, $\\Delta T_{\\text{water}}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The thermal energy exchanged is represented by the equation:\n\n$$m_{\\text{water}} c_{\\text{water}} \\Delta T_{\\text{water}} = m_{\\text{ice}} (L_{\\text{water}} + c_{\\text{water}} \\Delta T_{\\text{ice}}).$$\n\nShow that the value of $L_{\\text{water}}$ for this experiment is $3.2 \\times 10^5\\ \\text{J kg}^{-1}$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "The propagated percentage uncertainty in $L_{\\text{water}}$ is $6.4\\%$.\n\nCalculate its absolute uncertainty. State the value with an appropriate number of significant figures."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "Discuss the effect of ignoring the mass of the container on the final calculated value of $L_{\\text{water}}$."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Why some uncertainties are omitted",
+        "contentLatex": "Their uncertainties are small/negligible compared to the temperature uncertainty, those variables can be measured very precisely, or $c_{\\text{water}}$ is a known/constant value.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Percentage uncertainty in temperature change",
+        "contentLatex": "$\\Delta T_{\\text{water}} = 45.0 - 20 = 25\\ {}^{\\circ}\\text{C}$ with absolute uncertainty $\\pm 1\\ {}^{\\circ}\\text{C}$:\n\n$$\\%\\ \\text{uncertainty} = \\frac{1}{25} \\times 100\\% = 4\\%$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate specific latent heat of fusion",
+        "contentLatex": "- Substitute $\\Delta T_{\\text{water}} = 25\\ \\text{K}$ and $\\Delta T_{\\text{ice}} = 20\\ \\text{K}$:\n$$0.095 \\times 4200 \\times 25 = 0.025 (L_{\\text{water}} + 4200 \\times 20)$$\n- Solve for $L_{\\text{water}}$:\n$$L_{\\text{water}} = \\frac{0.095 \\times 4200 \\times 25}{0.025} - 4200 \\times 20 = 315\\,000\\ \\text{J kg}^{-1} \\approx 3.2 \\times 10^5\\ \\text{J kg}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate absolute uncertainty",
+        "contentLatex": "- $\\Delta L_{\\text{water}} = 0.064 \\times 3.2 \\times 10^5 = 20\\,480\\ \\text{J kg}^{-1}$ (or $0.064 \\times 3.15 \\times 10^5 = 20\\,160\\ \\text{J kg}^{-1}$).\n- Rounding to 1 significant figure (matching the $10^4$ decimal place of $3.2 \\times 10^5$): $2 \\times 10^4\\ \\text{J kg}^{-1}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Effect of ignoring container mass",
+        "contentLatex": "- The container also cools down and transfers thermal energy to the ice, adding an extra positive term on the left-hand side of the energy balance equation.\n- Ignoring this thermal energy makes the calculated left-hand side smaller than the actual energy transferred, so the calculated value of $L_{\\text{water}}$ is underestimated (lower than the true value).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) uncertainties are negligible or values are known constants; (b) $4\\%$; (c) $3.15 \\times 10^5\\ \\text{J kg}^{-1}$; (d) $2 \\times 10^4\\ \\text{J kg}^{-1}$; (e) extra energy from container is ignored, underestimating $L_{\\text{water}}$",
+    "msNotes": "In (c), because the answer $3.2 \\times 10^5$ is given, candidates must show a complete substitution or an unrounded value ($315\\,000$). In (d), both $2 \\times 10^4$ (or $20\\,000$) and $2.0 \\times 10^4$ are accepted. In (e), award [1 max] if the container is assumed to take thermal energy (at room temperature) regardless of the conclusion; do not award MP2 without a reason; award [1] if the conclusion is inconsistent with a correct MP1.",
+    "legacyTopic": 1,
+    "legacySubtopic": "1.2",
+    "legacyArchetype": "Uncertainty Propagation & Error Bars",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "tools",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q3",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q3",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 3,
+    "section": "B",
+    "questionType": "short",
+    "marks": 6,
+    "calculator": true,
+    "topic": 14,
+    "subtopic": "A.5",
+    "archetype": "Galilean & Lorentz Transformations",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "An electron is moving towards a laboratory on Earth, where there is an observer X and a magnetic field. The observer X and the magnetic field are at rest with respect to the laboratory. The path of the electron is deflected by the interaction with the magnetic field.\n\nA second observer Y moves at the same velocity as the electron.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Explain why observer Y is at rest in the reference frame of the electron."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Outline how observer Y accounts for the deflection of the electron."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The electron approaches observer X at a speed of $1.80 \\times 10^8\\ \\text{m s}^{-1}$. A second electron is approaching observer X from the same direction at a speed of $1.50 \\times 10^8\\ \\text{m s}^{-1}$.\n\nCalculate, in terms of $c$, the approaching speed of the second electron as measured by observer Y."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "State **one** example of the paradigm shift resulting from the Lorentz transformations."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Zero relative velocity",
+        "contentLatex": "There is no relative velocity (or change in relative position) between observer Y and the electron because both move at the same velocity.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Account for deflection in Y's frame",
+        "contentLatex": "- In observer Y's frame, the electron is stationary, so there can be no magnetic force on it.\n- The magnetic field of the laboratory is moving towards Y (changing magnetic field), which transforms into / creates an electric field that exerts an electric force on the electron, causing the deflection.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Relativistic relative speed",
+        "contentLatex": "With $u = 1.50 \\times 10^8\\ \\text{m s}^{-1} = 0.50c$ and $v = 1.80 \\times 10^8\\ \\text{m s}^{-1} = 0.60c$:\n\n$$u' = \\frac{1.80 \\times 10^8 - 1.50 \\times 10^8}{1 - \\dfrac{(1.80 \\times 10^8)(1.50 \\times 10^8)}{(3.00 \\times 10^8)^2}} = \\frac{0.60c - 0.50c}{1 - (0.60)(0.50)} = \\frac{0.10c}{0.70} = 0.14c$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Paradigm shift from Lorentz transformations",
+        "contentLatex": "Time and length are no longer absolute (they depend on the frame of reference), the speed of light in vacuum is constant / independent of the source velocity, or relative velocity between objects cannot exceed $c$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) zero relative velocity between Y and electron; (b) stationary electron experiences an electric force from the transformed moving/changing magnetic field; (c)(i) $0.14c$; (c)(ii) space and time are relative (not absolute)",
+    "msNotes": "In (c)(i), the sign of the velocity is ignored for MP2, and ECF does not apply from MP1 to MP2.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Reference Frames & Lorentz Transformations",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "D.3"
+    ]
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q4",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q4",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 4,
+    "section": "B",
+    "questionType": "short",
+    "marks": 6,
+    "calculator": true,
+    "topic": 14,
+    "subtopic": "A.5",
+    "archetype": "Galilean & Lorentz Transformations",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 10,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A spaceship travels from Earth to the orbit of Mars, at a constant velocity of $0.4c$. The distance travelled by the spaceship is $2.0 \\times 10^8\\ \\text{km}$, as determined by an observer on Earth.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate, in $\\text{km}$, the distance travelled as measured by an observer in the spaceship."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "While the spaceship is travelling, a radio signal is sent from Earth to the spaceship when it is at $3.0 \\times 10^6\\ \\text{km}$, as measured from Earth.\n\nShow that, according to an Earth observer, the time taken for the signal to reach the spaceship is about $17\\ \\text{s}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine, according to an observer in the spaceship, the time taken for the signal to reach the spaceship."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Length contraction",
+        "contentLatex": "- $\\gamma = \\dfrac{1}{\\sqrt{1 - 0.4^2}} = 1.09$.\n- $d = \\dfrac{d_0}{\\gamma} = \\dfrac{2.0 \\times 10^8}{1.09} = 1.8 \\times 10^8\\ \\text{km}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Time for radio signal in Earth frame",
+        "contentLatex": "- In Earth's frame, $c\\Delta t = d + v\\Delta t$, so $\\Delta t = \\dfrac{d}{c - v}$:\n$$\\Delta t = \\frac{3.0 \\times 10^9\\ \\text{m}}{0.6 \\times 3.0 \\times 10^8\\ \\text{m s}^{-1}} = 16.7\\ \\text{s} \\approx 17\\ \\text{s}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Time for radio signal in spaceship frame",
+        "contentLatex": "Apply the Lorentz time transformation with $\\Delta x = c\\Delta t$:\n\n$$\\Delta t' = \\gamma\\left(\\Delta t - \\frac{v\\Delta x}{c^2}\\right) = 1.09\\left(16.7 - \\frac{0.4c \\times c \\times 16.7}{c^2}\\right) = 1.09 \\times 0.6 \\times 16.7 = 11\\ \\text{s}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $1.8 \\times 10^8\\ \\text{km}$; (b)(i) $16.7\\ \\text{s} \\approx 17\\ \\text{s}$; (b)(ii) $11\\ \\text{s}$",
+    "msNotes": "In (a), ECF is allowed for MP2. In (b)(i), since $17\\ \\text{s}$ is given, candidates must show a complete substitution or $16.7\\ \\text{s}$.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Reference Frames & Lorentz Transformations",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q5",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q5",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 5,
+    "section": "B",
+    "questionType": "short",
+    "marks": 8,
+    "calculator": true,
+    "topic": 14,
+    "subtopic": "A.5",
+    "archetype": "Spacetime Diagrams",
+    "difficulty": "Hard",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-May-P3-TZ2_Q5_p11_fig1.png"
+    ],
+    "statementLatex": "Four events, A, B, C and D are plotted on the spacetime diagram. The $ct$-$x$ axes are drawn in the reference frame of observer P. Observer Q is moving with respect to P. The $ct'$ axis for observer Q and the path of a beam of light $L$ are shown. The scale on both axes is the same.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Determine the speed of observer Q with respect to observer P."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Draw and label the $x'$ axis for observer Q."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "List the events that occur simultaneously, according to observer P."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Identify, by annotating the diagram, which event occurs first according to Q."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Explain, using the diagram, why light from events A and D is received simultaneously by observer Q."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Speed of observer Q",
+        "contentLatex": "Using the inverse of the gradient of the $ct'$ axis (which passes through $(3, 5)$ in major grid units):\n\n$$v = \\frac{\\Delta x}{\\Delta(ct)}c = \\frac{3}{5}c = 0.6c$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Draw the x' axis",
+        "contentLatex": "Draw a straight line through the origin symmetric with the $ct'$ axis across the light line $L$, i.e. with gradient $v/c = 0.6$ (passing through events B and D), and label it $x'$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Simultaneous events for P",
+        "contentLatex": "Events simultaneous for P lie on a horizontal line of constant $ct$: **A and D**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Earliest event for Q",
+        "contentLatex": "- Draw lines parallel to the $x'$ axis from the events to intersect the $ct'$ axis.\n- **Event C** lies below the $x'$ axis ($ct' < 0$, while B and D lie on $ct' = 0$ and A has $ct' > 0$), so **C** occurs first according to Q.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Simultaneous reception of light from A and D by Q",
+        "contentLatex": "- Light travels along lines at $45^{\\circ}$ (parallel to $L$ and its reflection): draw a line of gradient $+1$ from A towards the $ct'$ axis and a line of gradient $-1$ from D towards the $ct'$ axis.\n- Both light rays intersect the $ct'$ axis (the worldline of observer Q) at the exact same spacetime point $(3, 5)$ in major grid units, so Q receives both signals at the same time.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $0.6c$; (a)(ii) line through origin with gradient $0.6$ labelled $x'$; (b) A and D; (c) C; (d) $45^{\\circ}$ light rays from A and D meet the $ct'$ axis at the same point",
+    "msNotes": "In (a)(i), award [2] for a bald correct answer. In (c), accept answer C without working for MP2.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Spacetime Diagrams",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q6",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q6",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 6,
+    "section": "B",
+    "questionType": "extended",
+    "marks": 10,
+    "calculator": true,
+    "topic": 14,
+    "subtopic": "A.4",
+    "archetype": "Torque, Moment of Inertia & Angular Momentum",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-May-P3-TZ2_Q6_p13_fig1.png",
+      "assets/pages/physics/phys-sl-2024-May-P3-TZ2_Q6_p14_fig1.png"
+    ],
+    "statementLatex": "A uniform cylinder, of mass $M$ and length $L$, has a moment of inertia of $\\dfrac{1}{12}ML^2$ when rotated about an axis through its centre.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Outline what is meant by moment of inertia."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "State the condition for rotational equilibrium."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Two identical cylinders, each of mass $M$ and length $L$, are connected end to end.\n\nShow that the moment of inertia when these cylinders are rotated about their combined centre is $\\dfrac{2}{3}ML^2$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "A two-blade propeller can be modelled using the two-cylinder arrangement in (a)(iii).\n\nThe following data for the two-blade propeller are available:\n\n- Length of each blade: $0.60\\ \\text{m}$\n- Mass of each blade: $2.2\\ \\text{kg}$\n\nShow that the moment of inertia of the two-blade propeller is about $0.5\\ \\text{kg m}^2$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The two-blade propeller is initially at rest. When a constant torque of $140\\ \\text{N m}$ acts on the two-blade propeller it reaches an angular speed of $750\\ \\text{rad s}^{-1}$. Ignore any frictional torque.\n\nCalculate the time taken for the two-blade propeller to reach the angular speed of $750\\ \\text{rad s}^{-1}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the number of revolutions of the two-blade propeller to reach the angular speed of $750\\ \\text{rad s}^{-1}$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "The propeller is brought to rest in $5.0\\ \\text{s}$. Determine the average value of the external torque applied."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Define moment of inertia",
+        "contentLatex": "Moment of inertia is $I = \\sum m r^2$ (where $r$ is the perpendicular distance of each mass element from the axis of rotation), representing resistance to change in rotational motion (the rotational analogue of mass, or ratio of applied torque to angular acceleration).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Condition for rotational equilibrium",
+        "contentLatex": "The net (resultant) torque / moment acting on the body is zero.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Derive combined moment of inertia",
+        "contentLatex": "Two cylinders end to form a single uniform cylinder of total mass $2M$ and total length $2L$ rotated about its centre:\n\n$$I = \\frac{1}{12}(2M)(2L)^2 = \\frac{8}{12}ML^2 = \\frac{2}{3}ML^2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Calculate propeller moment of inertia",
+        "contentLatex": "$$I = \\frac{2}{3} \\times 2.2 \\times 0.60^2 = 0.528\\ \\text{kg m}^2 \\approx 0.53\\ \\text{kg m}^2 \\approx 0.5\\ \\text{kg m}^2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate time to reach 750 rad s^-1",
+        "contentLatex": "- Angular acceleration (using $I = 0.53\\ \\text{kg m}^2$): $\\alpha = \\dfrac{\\tau}{I} = \\dfrac{140}{0.53} = 264\\ \\text{rad s}^{-2}$.\n- Time taken: $t = \\dfrac{\\omega}{\\alpha} = \\dfrac{750}{264} = 2.8\\ \\text{s}$ (or $2.7\\ \\text{s}$ if $I = 0.50\\ \\text{kg m}^2$ is used).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate number of revolutions",
+        "contentLatex": "- Angular displacement: $\\theta = \\dfrac{\\omega^2}{2\\alpha} = \\dfrac{750^2}{2 \\times 264} = 1065\\ \\text{rad}$ (or $\\theta = \\dfrac{\\omega}{2}t = \\dfrac{750}{2} \\times 2.8 = 1050\\ \\text{rad}$).\n- Number of revolutions: $n = \\dfrac{1065}{2\\pi} = 170$ (or $167$ using $1050\\ \\text{rad}$; $160$ if $t = 2.7\\ \\text{s}$ is used).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate stopping torque",
+        "contentLatex": "**Alternative 1 (Angular acceleration):**\n\n$$\\alpha = \\frac{750}{5} = 150\\ \\text{rad s}^{-2} \\implies \\tau = I\\alpha = 0.53 \\times 150 = 80\\ \\text{N m}$$\n\n**Alternative 2 (Rate of change of angular momentum):**\n\n$$L = I\\omega = 0.53 \\times 750 = 398\\ \\text{kg m}^2\\ \\text{s}^{-1} \\implies \\tau = \\frac{\\Delta L}{\\Delta t} = \\frac{398}{5} = 80\\ \\text{N m}$$\n\n*(Using $I = 0.528\\ \\text{kg m}^2$ gives $79\\ \\text{N m}$; using $I = 0.5\\ \\text{kg m}^2$ gives $75\\ \\text{N m}$.)*",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $I = \\sum mr^2$, resistance to change in rotation; (a)(ii) net torque is zero; (a)(iii) $\\frac{2}{3}ML^2$; (b) $0.53\\ \\text{kg m}^2$; (c)(i) $2.8\\ \\text{s}$; (c)(ii) $170$ revolutions; (d) $80\\ \\text{N m}$",
+    "msNotes": "In (a)(i), 'resistance to rotation' without 'change in' is not accepted. In (b), full substitution or $0.53\\ \\text{kg m}^2$ is required since $0.5\\ \\text{kg m}^2$ is given. In (c)(i), allow ECF from MP1 and award [2] for a bald correct answer. In (c)(ii), allow ECF from MP1 and (c)(i); slight rounding differences (e.g. from $2.7\\ \\text{s}$) are accepted. In (d), ignore the sign of the final answer and follow rounding from earlier parts.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Rigid Body Mechanics & Rotational Dynamics",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q7",
+    "subject": "physics",
+    "level": "HL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q7",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 7,
+    "section": "B",
+    "questionType": "extended",
+    "marks": 10,
+    "calculator": true,
+    "topic": 15,
+    "subtopic": "B.4",
+    "archetype": "First Law, Entropy & Heat Engines",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-May-P3-TZ2_Q7_p17_fig1.png"
+    ],
+    "statementLatex": "A closed system contains $0.0070\\ \\text{mol}$ of an ideal monatomic gas. The gas undergoes a cycle of four steps, represented in the diagram, consisting of two isobaric and two adiabatic processes.\n\nInitially, at A, the gas is at a pressure of $120\\ \\text{kPa}$ and a temperature of $200\\ \\text{K}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Show that the volume of the system at A is about $1.0 \\times 10^{-4}\\ \\text{m}^3$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The gas undergoes an isobaric process from A to B reaching a volume of $1.3 \\times 10^{-4}\\ \\text{m}^3$.\n\nShow that the temperature of the gas at B is about $270\\ \\text{K}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The gas now undergoes an adiabatic compression from B to C. For this compression, the ratio of the pressures is\n\n$$\\frac{\\text{Pressure at C}}{\\text{Pressure at B}} = 5.0.$$\n\nDetermine the volume of the gas at C."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 4,
+        "promptLatex": "Identify the nature of the thermal energy transferred, $Q$, the change in internal energy of the gas, $\\Delta U$, and the work done, $W$, for each step of the cycle. Insert, in the table below, \"+\" to identify a positive value, \"-\" to identify a negative value or \"0\" when the quantity does not change. Three values are given.\n\n| Step | Change in $Q$ | Change in $U$ | $W$ |\n| :--- | :---: | :---: | :---: |\n| A-B | | | + |\n| B-C | 0 | | |\n| C-D | | | |\n| D-A | | - | |"
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "Deduce, without performing any calculation, that during the cycle ABCDA there is a net output of thermal energy."
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "Discuss, in terms of entropy changes, the impact of this cycle on the surroundings."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Calculate volume at A",
+        "contentLatex": "$$V_A = \\frac{nRT_A}{P_A} = \\frac{0.0070 \\times 8.31 \\times 200}{120\\,000} = 9.7 \\times 10^{-5}\\ \\text{m}^3 \\approx 1.0 \\times 10^{-4}\\ \\text{m}^3$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Calculate temperature at B",
+        "contentLatex": "Using the ideal gas law at constant pressure:\n\n$$T_B = \\frac{120 \\times 10^3 \\times 1.3 \\times 10^{-4}}{0.0070 \\times 8.31} = 268\\ \\text{K} \\approx 270\\ \\text{K} \\quad \\left(\\text{or } \\frac{1.3 \\times 10^{-4}}{9.7 \\times 10^{-5}} \\times 200 = 268\\ \\text{K}\\right)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate volume at C",
+        "contentLatex": "- For adiabatic compression of a monatomic gas, $P V^{5/3} = \\text{constant}$:\n$$P_B V_B^{5/3} = P_C V_C^{5/3} \\Rightarrow V_C = V_B \\left(\\frac{P_B}{P_C}\\right)^{3/5} = 1.3 \\times 10^{-4} \\left(\\frac{1}{5.0}\\right)^{3/5} = 4.9 \\times 10^{-5}\\ \\text{m}^3$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "title": "Sign table for Q, delta U, and W",
+        "contentLatex": "One mark per completed row:\n\n| Step | Change in $Q$ | Change in $U$ | $W$ |\n| :--- | :---: | :---: | :---: |\n| A-B | + | + | + |\n| B-C | 0 | + | - |\n| C-D | - | - | - |\n| D-A | 0 | - | + |",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Deduce net thermal energy output",
+        "contentLatex": "The cycle is traversed anticlockwise (more negative work is done during C-D and B-C than positive work during D-A and A-B), so the net work $W_{\\text{net}} < 0$. Since $\\Delta U_{\\text{cycle}} = 0$, the first law $Q_{\\text{net}} = W_{\\text{net}} < 0$, meaning there is a net output of thermal energy.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Entropy impact on surroundings",
+        "contentLatex": "For a complete cycle the entropy change of the gas is zero, while the net thermal energy released into the surroundings increases the entropy of the surroundings ($\\Delta S_{\\text{surroundings}} > 0$, increasing total entropy of the universe).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $9.7 \\times 10^{-5}\\ \\text{m}^3$; (b) $268\\ \\text{K}$; (c) $4.9 \\times 10^{-5}\\ \\text{m}^3$; (d)(i) A-B: $+,+,+$; B-C: $0,+,-$; C-D: $-,-,-$; D-A: $0,-,+$; (d)(ii) anticlockwise cycle gives $W_{\\text{net}} < 0$ and $\\Delta U = 0$, so $Q_{\\text{net}} < 0$; (e) entropy of surroundings increases",
+    "msNotes": "In (a) and (b), complete substitution or an extra significant figure is required since the approximate values are given ($260\\ \\text{K}$ accepted if $1 \\times 10^{-4}$ used in (b)). In (c), $4.95 \\times 10^{-5}$ or $5 \\times 10^{-5}\\ \\text{m}^3$ is also accepted.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Thermodynamics & Heat Engines",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "B.3"
+    ]
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q8",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q8",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 8,
+    "section": "B",
+    "questionType": "extended",
+    "marks": 11,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Lenses, Mirrors & Optical Instruments",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-May-P3-TZ2_Q8_p19_fig1.png",
+      "assets/pages/physics/phys-sl-2024-May-P3-TZ2_Q8_p20_fig1.png",
+      "assets/pages/physics/phys-sl-2024-May-P3-TZ2_Q8_p21_fig1.png"
+    ],
+    "statementLatex": "In one arrangement an image that is half the height of a real object is produced by a lens of focal length $f$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Deduce, by calculation and in terms of $f$, the position of the object when a **converging lens** is used."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Draw a ray diagram to show the arrangement described in (a)(i)."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "A **diverging lens** of focal length $5.0\\ \\text{cm}$ is now used to produce an image that is half the height of the object.\n\nState the nature of all images formed by a diverging lens."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Show that the position of the object is at the focus of the lens."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Construct a scaled ray diagram to show the situation described in (b)(ii)."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "A converging lens and a diverging lens are combined to form a virtual image of a distant object. The focal point of the converging lens and the focal point of the diverging lens coincide. The diagram shows two rays from the distant object and the formation of the intermediate image $I'$ by the converging lens. Construct two other rays to show that the final image is upright (erect)."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Object position for converging lens",
+        "contentLatex": "- For a diminished real image from a converging lens, the image is inverted, so $M = \\dfrac{h_i}{h_o} = -\\dfrac{v}{u} = -\\dfrac{1}{2}$, giving $v = \\dfrac{u}{2}$.\n- Substitute into the thin lens equation:\n$$\\frac{1}{f} = \\frac{1}{u} + \\frac{1}{v} = \\frac{1}{u} + \\frac{2}{u} = \\frac{3}{u} \\Rightarrow u = 3f$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Ray diagram for converging lens",
+        "contentLatex": "- Place an upright object beyond $2f$ (at $u = 3f$).\n- Draw two standard rays (one parallel to the principal axis refracting through the far focal point $f$, and one undeflected through the centre of the lens) to locate the smaller, inverted real image between $f$ and $2f$ (at $v = 1.5f$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Nature of images from diverging lens",
+        "contentLatex": "Virtual, upright (erect), and diminished (and always on the same side of the lens as the object).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Object at focal point of diverging lens",
+        "contentLatex": "- Since the image is upright and half the height, $M = +\\dfrac{1}{2} = -\\dfrac{v}{u} \\Rightarrow v = -\\dfrac{u}{2}$.\n- Using the thin lens equation with focal length $-f$ (where $f = 5.0\\ \\text{cm}$):\n$$\\frac{1}{-5.0} = \\frac{1}{u} + \\frac{1}{-u/2} = -\\frac{1}{u} \\Rightarrow u = 5.0\\ \\text{cm}$$\nThus the object is located at the focal point of the lens.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Scaled ray diagram for diverging lens",
+        "contentLatex": "- Draw the upright object at the left focal point $f$ on the grid.\n- Draw a ray from the top of the object parallel to the axis diverging as if from the left focal point $f$ (dashed backward extension), and a ray passing undeflected through the optical centre; the intersection forms an upright virtual image halfway between the object and the lens ($v = -2.5\\ \\text{cm}$, half height).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Construction rays for combined lenses",
+        "contentLatex": "- Draw any two of the following construction rays and backward extensions:\n  1. A new ray aimed towards the tip of the intermediate image $I'$ passing undeflected through the centre of the diverging lens (and extended back).\n  2. The existing ray entering parallel to the principal axis (and directed towards the coincident focal point) diverging from the diverging lens parallel to the principal axis and extended backwards.\n  3. A new ray aimed at $I'$ parallel to the principal axis, diverging away from the left focus of the diverging lens and extended backwards.\n- The backward extensions intersect above the principal axis within the central square (about halfway between the lenses, not taller than $1$ square), forming an upright (erect) virtual final image.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $u = 3f$; (a)(ii) ray diagram with object at $3f$ and inverted diminished image at $1.5f$; (b)(i) virtual, erect, diminished; (b)(ii) $u = 5.0\\ \\text{cm}$ (at $f$); (b)(iii) scaled ray diagram with object at $f$ and upright half-height image at $-f/2$; (c) backward extensions intersect above axis",
+    "msNotes": "In (b)(i), 0 marks are awarded if multiple features are listed and any one is wrong. In (b)(ii), the answer $u = f$ ($5.0\\ \\text{cm}$) is given, so working is checked carefully ($u = 5$ scores MP2 only if MP1 is scored).",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Lenses, Mirrors & Optical Instruments",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9948
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q9",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q9",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 9,
+    "section": "B",
+    "questionType": "short",
+    "marks": 5,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Telescopes & Astronomical Imaging",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 22,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "This question is about astronomical telescopes.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "The focal length of the objective lens of a refracting telescope is $1.1\\ \\text{m}$. The telescope is used to observe the Moon. The image observed subtends an angle of $0.34\\ \\text{rad}$.\n\nThe following data are available:\n\n- Distance to the Moon: $380\\,000\\ \\text{km}$\n- Diameter of the Moon: $3500\\ \\text{km}$\n\nCalculate, in $\\text{mm}$, the focal length of the eye piece."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Large optical telescopes are usually reflecting telescopes.\n\nState **one** example of how large reflecting telescopes have led to scientific discoveries."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Outline why chromatic aberration is less significant in reflecting telescopes than in refracting telescopes."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Distinguish between the paths of the light rays in Newtonian mounting and Cassegrain mounting telescopes."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate eyepiece focal length",
+        "contentLatex": "- Angular magnification: $M = \\dfrac{\\theta_{\\text{image}}}{\\theta_{\\text{Moon}}} = \\dfrac{0.34}{3500 / 380\\,000} = 37$.\n- Using $M = \\dfrac{f_o}{f_e}$ with $f_o = 1100\\ \\text{mm}$:\n$$f_e = \\frac{1100}{37} = 30\\ \\text{mm}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Scientific discoveries with large reflecting telescopes",
+        "contentLatex": "Large reflecting telescopes (such as Hubble or James Webb) have detected faint/distant celestial objects not visible to the naked eye and allowed spectral/radiation analysis to determine their distance, luminosity, temperature, velocity, or structure.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Why chromatic aberration is reduced",
+        "contentLatex": "In a reflecting telescope the objective is a mirror (reflection causes no dispersion/chromatic aberration, unlike refraction through the objective lens in a refracting telescope), so chromatic aberration can only occur at the eyepiece.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Newtonian vs Cassegrain ray paths",
+        "contentLatex": "In a Cassegrain mounting, rays from the concave primary mirror are reflected back along the mirror axis by a convex secondary mirror to exit through a hole in the primary mirror; in a Newtonian mounting, a flat secondary mirror angled at $45^{\\circ}$ reflects the rays sideways out of the tube to the eyepiece.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $30\\ \\text{mm}$; (b)(i) detecting distant objects / spectroscopy for temperature or redshift; (b)(ii) mirrors do not disperse light; (b)(iii) Cassegrain reflects axially via a convex mirror through the primary mirror, whereas Newtonian reflects sideways via a $45^{\\circ}$ flat mirror",
+    "msNotes": "In (a), ECF is allowed for MP2. In (b)(iii), a sketch illustrating either telescope is accepted.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Telescopes & Astronomical Imaging",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9939
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q10",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q10",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 10,
+    "section": "B",
+    "questionType": "short",
+    "marks": 4,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt C",
+    "archetype": "Fibre Optics",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 24,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "This question is about dispersion in an optical fibre.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Outline how dispersion affects the transmission of light in an optic fibre."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "The glass in a $10\\ \\text{km}$ optic fibre has a refractive index that varies between $1.45298$ to $1.45264$. A pulse of duration $1.0\\ \\text{ns}$ is transmitted through this optic fibre. Determine the minimum received pulse duration."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Effect of dispersion in optical fibres",
+        "contentLatex": "Because refractive index and wave speed vary with wavelength (chromatic dispersion), different wavelengths/colours arrive at different times, causing pulse broadening (or changing critical angle and increasing refractive losses).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Determine minimum received pulse duration",
+        "contentLatex": "- Transit time $t = \\dfrac{d}{c/n} = \\dfrac{nd}{c}$.\n- Time spread across the refractive index range ($d = 10\\,000\\ \\text{m}$):\n$$\\Delta t = \\frac{10\\,000(1.45298 - 1.45264)}{3.00 \\times 10^8} = 4.84327 \\times 10^{-5} - 4.84213 \\times 10^{-5} = 1.13 \\times 10^{-8}\\ \\text{s} \\approx 11\\ \\text{ns}$$\n- Minimum received pulse duration $= 11\\ \\text{ns} + 1.0\\ \\text{ns} = 12\\ \\text{ns}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) different wavelengths travel at different speeds and arrive at different times (pulse broadening); (b) $12\\ \\text{ns}$",
+    "msNotes": "",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Fibre Optics",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9898
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q11",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q11",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 11,
+    "section": "B",
+    "questionType": "short",
+    "marks": 4,
+    "calculator": true,
+    "topic": 18,
+    "subtopic": "E.1",
+    "archetype": "Atomic Energy Levels & Spectra",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 25,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Over $60$ elements, apart from hydrogen, have been identified in the composition of the Sun.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Explain how elements present in the Sun are identified."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The temperature of the surface of the Sun is $5780\\ \\text{K}$. Calculate, in $\\text{nm}$, $\\lambda_{\\max}$ for the spectrum of the Sun."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Planets and comets orbit the Sun. Distinguish, with reference to their orbits, between planets and comets."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Identify elements from solar spectrum",
+        "contentLatex": "- Analyse the absorption spectrum / spectral lines of sunlight.\n- Each element has a unique, specific set of spectral lines (wavelengths / atomic energy transitions), which can be matched against known laboratory spectra.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Calculate peak wavelength",
+        "contentLatex": "Using Wien's displacement law $\\lambda_{\\max} T = 2.90 \\times 10^{-3}\\ \\text{m K}$:\n\n$$\\lambda_{\\max} = \\frac{2.90 \\times 10^{-3}}{5780} = 5.02 \\times 10^{-7}\\ \\text{m} = 502\\ \\text{nm}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Compare orbits of planets and comets",
+        "contentLatex": "Most planetary orbits are nearly circular (only slightly elliptical), whereas comet orbits are much more / highly elliptical.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) match characteristic absorption spectral lines/wavelengths to specific elements; (b) $502\\ \\text{nm}$; (c) planets have nearly circular orbits whereas comets have highly elliptical orbits",
+    "msNotes": "In (b), $501\\ \\text{nm}$ and $500\\ \\text{nm}$ are accepted, and $5.02 \\times 10^{-7}$ scores if the unit $\\text{m}$ is stated.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Stellar Quantities & Parallax",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "B.1",
+      "D.1"
+    ]
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q12",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q12",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 12,
+    "section": "B",
+    "questionType": "extended",
+    "marks": 11,
+    "calculator": true,
+    "topic": 18,
+    "subtopic": "E.5",
+    "archetype": "Fusion, Stellar Evolution & HR Diagram",
+    "difficulty": "Medium",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 26,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2024-May-P3-TZ2_Q12_p27_fig1.png"
+    ],
+    "statementLatex": "Alpha Centauri A and B form the closest binary star system to the Earth. This binary star system is the third brightest stellar object in the night sky.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Arcturus is the fourth brightest star in the night sky. Its apparent brightness is slightly greater than that of the star Alpha Centauri A.\n\nOutline why the binary star system Alpha Centauri appears brighter than Arcturus."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Alpha Centauri A is a main sequence star.\n\nThe following data are available:\n\n- Parallax angle of Alpha Centauri A $= 0.76\\ \\text{arcsec}$\n- Luminosity of Alpha Centauri A $= 5.7 \\times 10^{26}\\ \\text{W}$\n- Luminosity of the Sun $L_{\\odot} = 3.8 \\times 10^{26}\\ \\text{W}$\n\nShow that the distance from Alpha Centauri A to our solar system is about $4 \\times 10^{16}\\ \\text{m}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the apparent brightness of Alpha Centauri A."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Show that the mass of Alpha Centauri A is $1.1 M_{\\odot}$, where $M_{\\odot}$ is the mass of the Sun."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "On the Hertzsprung-Russell (HR) diagram shown in the diagram,\n\nplot, with an X, the position of Alpha Centauri A;"
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "draw the most likely future evolutionary path of Alpha Centauri A, labelling the two main regions of this path."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Explain how a cepheid variable star can be used for the measurement of very large astronomical distances."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Why Alpha Centauri system appears brighter",
+        "contentLatex": "Alpha Centauri B adds to the combined luminosity / apparent brightness of the binary star system, making the combined system brighter than Arcturus.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Calculate distance from parallax angle",
+        "contentLatex": "- Distance in parsecs: $d = \\dfrac{1}{p} = \\dfrac{1}{0.76} = 1.32\\ \\text{pc}$.\n- Convert to metres: $d = \\dfrac{3.26 \\times 9.46 \\times 10^{15}}{0.76} = 4.1 \\times 10^{16}\\ \\text{m} \\approx 4 \\times 10^{16}\\ \\text{m}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Calculate apparent brightness",
+        "contentLatex": "$$b = \\frac{L}{4\\pi d^2} = \\frac{5.7 \\times 10^{26}}{4\\pi (4.1 \\times 10^{16})^2} = 2.7 \\times 10^{-8}\\ \\text{W m}^{-2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Find mass using mass-luminosity relation",
+        "contentLatex": "Using $\\dfrac{L}{L_{\\odot}} = \\left(\\dfrac{M}{M_{\\odot}}\\right)^{3.5}$:\n\n$$M = \\left(\\frac{5.7}{3.8}\\right)^{1/3.5} M_{\\odot} = 1.12 M_{\\odot} \\approx 1.1 M_{\\odot}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Plot Alpha Centauri A on HR diagram",
+        "contentLatex": "Plot an X on the main sequence slightly above and to the left of the Sun (at $L/L_{\\odot} = 1.5$, slightly hotter than the Sun).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Draw future evolutionary path",
+        "contentLatex": "- Draw a path/loop from Alpha Centauri A up and right to the **red giants** region, and then sweeping left and down to the **white dwarfs** region.\n- Label both the **red giants** (upper right) and **white dwarfs** (lower left) regions.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Cepheid variables as standard candles",
+        "contentLatex": "- A Cepheid variable's luminosity varies periodically, and its average luminosity $L$ can be determined from its pulsation period.\n- Measuring its apparent brightness $b$ allows distance $d$ to be calculated using $b = \\dfrac{L}{4\\pi d^2}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) combined brightness with Alpha Centauri B; (b)(i) $4.1 \\times 10^{16}\\ \\text{m}$; (b)(ii) $2.7 \\times 10^{-8}\\ \\text{W m}^{-2}$; (b)(iii) $1.12 M_{\\odot}$; (c)(i) X slightly above and left of Sun on main sequence; (c)(ii) path via red giants to white dwarfs; (d) period gives $L$, then $b = L/(4\\pi d^2)$ gives $d$",
+    "msNotes": "In (b)(i) and (b)(iii), full substitution or an extra significant figure is required because approximate answers are given. In (b)(ii), using $d = 4 \\times 10^{16}\\ \\text{m}$ is accepted (note the printed markscheme omitted the power $-2$ on $\\text{W/m}$). In (c)(i), any position from the Sun up to the second star to its left is accepted. In (d), accept $T = f(L)$.",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Stellar Characteristics, HR Diagram & Evolution",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q13",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q13",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 13,
+    "section": "B",
+    "questionType": "short",
+    "marks": 3,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Cosmology & Hubble's Law",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 28,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Cosmic microwave background (CMB) radiation was discovered more than $50$ years ago.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State **one** characteristic of CMB radiation."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Outline the significance of CMB radiation in relation to the Big Bang model."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Characteristic of CMB radiation",
+        "contentLatex": "It is isotropic/uniform/homogeneous (appears to come from all directions, with tiny temperature fluctuations), has a black-body spectrum corresponding to a temperature of $2.76\\ \\text{K}$ (about $3\\ \\text{K}$), and peaks in the microwave region (wavelength $\\approx 2\\ \\text{mm}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Significance for Big Bang model",
+        "contentLatex": "- The Big Bang model predicted the existence of CMB radiation, so its discovery provides strong evidence supporting the Big Bang model.\n- It originated when the early universe was hot and small; as the universe expanded and cooled, the wavelength increased (redshifted) and its temperature dropped to $2.76\\ \\text{K}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) isotropic $2.76\\ \\text{K}$ black-body radiation; (b) predicted by Big Bang model, leftover radiation cooled and redshifted by cosmic expansion",
+    "msNotes": "",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Cosmology & Hubble's Law",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "phys-sl-2024-May-P3-TZ2-Q14",
+    "subject": "physics",
+    "level": "SL",
+    "syllabus": "2016",
+    "source": "2024 May P3 TZ2 (SL) · Q14",
+    "sourceType": "past-paper",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 14,
+    "section": "B",
+    "questionType": "short",
+    "marks": 2,
+    "calculator": true,
+    "topic": 13,
+    "subtopic": "Opt D",
+    "archetype": "Cosmology & Hubble's Law",
+    "difficulty": "Easy",
+    "pdfFile": "IB Physics SL Paper 3 TZ2 May 2024.pdf",
+    "pdfPage": 28,
+    "msFile": "IB Physics SL Paper 3 TZ2 May 2024 markscheme.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Quasars are bright celestial objects which show very large red-shifts.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show that the light from a quasar with a red-shift of $7.5$ was emitted when the universe was about $12\\%$ of its current size."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Relate cosmological redshift to scale factor",
+        "contentLatex": "- Using the cosmic scale factor relation $\\dfrac{R}{R_0} = z + 1$ (where $R$ is current size and $R_0$ is size at emission):\n$$\\frac{R}{R_0} = 7.5 + 1 = 8.5$$\n- Therefore:\n$$R_0 = \\frac{1}{8.5} R = 0.118 R = 11.8\\%\\ R \\approx 12\\%\\ R$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $R_0/R = 1/(z+1) = 1/8.5 = 0.118 \\approx 12\\%$",
+    "msNotes": "A reverse argument starting from $12\\%$ to obtain $z = 7.33$ is accepted. Since $12\\%$ is given, candidates must show a complete substitution or an extra significant figure ($0.118$ or $11.8\\%$).",
+    "legacyTopic": 13,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Cosmology & Hubble's Law",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.95
+  }
+]

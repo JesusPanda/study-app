@@ -1,410 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2025-May-P2-TZ1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P2 TZ1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 1,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.4",
-  "archetype": "Radians, Arcs & Sectors",
-  "difficulty": "Easy",
-  "pdfFile": "2025-May-P2-TZ1.pdf",
-  "pdfPage": 3,
-  "msFile": "2025-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-May-P2-TZ1_p3.png"
-  ],
-  "statementLatex": "The points $\\mathrm A$ and $\\mathrm B$ lie on a circle, with centre $\\mathrm O$ and radius $19.5$ cm, such that $\\mathrm B\\hat{\\mathrm O}\\mathrm A=210^\\circ$.\n\nA piece of paper is cut into the shape of the sector $\\mathrm{BOA}$. A hollow cone with no base is constructed from the sector by joining the points $\\mathrm A$ and $\\mathrm B$. The sector forms the curved surface of the cone. This is shown in the diagrams.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find the area of the sector $\\mathrm{BOA}$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find the radius of the cone."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Convert to radians",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$210^\\circ=\\dfrac{7\\pi}{6}=3.66519\\ldots$ radians",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Sector area",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\text{area}=\\tfrac12(19.5)^2\\left(\\dfrac{7\\pi}{6}\\right)=\\dfrac{3549\\pi}{16}=696.844\\ldots\\approx697\\text{ cm}^2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Arc length",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\text{arc}=19.5\\times\\dfrac{7\\pi}{6}=\\dfrac{91\\pi}{4}=71.4712\\ldots$ cm",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Arc becomes the base circumference",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$2\\pi r=\\dfrac{91\\pi}{4}\\Rightarrow r=\\dfrac{91}{8}=11.375\\approx11.4$ cm",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $697\\text{ cm}^2$; (b) $11.4$ cm",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.1"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-May-P2-TZ1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P2 TZ1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 2,
-  "section": "A",
-  "marks": 4,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.7",
-  "archetype": "Sinusoidal Modelling",
-  "difficulty": "Easy",
-  "pdfFile": "2025-May-P2-TZ1.pdf",
-  "pdfPage": 5,
-  "msFile": "2025-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the function $f(x)=a\\tan(2x)+b$, where $x\\ne\\dfrac{(2n+1)\\pi}{4}$, $n\\in\\mathbb Z$ and $a,b\\in\\mathbb R$.\n\nThe graph of $y=f(x)$ passes through the points $\\left(\\dfrac{\\pi}{12},\\,5\\right)$ and $\\left(\\dfrac{\\pi}{3},\\,7\\right)$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Write down the period of $f$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find the value of $a$ and the value of $b$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Period of $\\tan(2x)$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{\\pi}{2}\\approx1.57$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Two equations",
-    "marks": [
-     "(M1)"
-    ],
-    "contentLatex": "$a\\tan\\dfrac{\\pi}{6}+b=5$ and $a\\tan\\dfrac{2\\pi}{3}+b=7$, i.e. $\\dfrac{a}{\\sqrt3}+b=5$ and $-\\sqrt3a+b=7$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "Subtracting: $a\\left(\\dfrac{1}{\\sqrt3}+\\sqrt3\\right)=-2\\Rightarrow a=-\\dfrac{\\sqrt3}{2}\\approx-0.866$, and then $b=\\dfrac{11}{2}=5.5$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $\\frac{\\pi}{2}$; (b) $a=-\\frac{\\sqrt3}{2}\\approx-0.866$, $b=5.5$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.5"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-May-P2-TZ1-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P2 TZ1 · Q3",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 3,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.5",
-  "archetype": "Intro to Integration & Definite Integrals",
-  "difficulty": "Medium",
-  "pdfFile": "2025-May-P2-TZ1.pdf",
-  "pdfPage": 6,
-  "msFile": "2025-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A population, $P$, has a rate of change modelled by $\\dfrac{\\mathrm dP}{\\mathrm dt}=-104\\,000\\,\\mathrm e^{-0.0145t}$, where $t$ is the time measured in years since the **start** of $2022$.\n\nAt the start of $2022$, the population was $6.78\\times10^6$.",
-  "parts": [
-   {
-    "label": "",
-    "marks": 6,
-    "promptLatex": "Based on this model, find the predicted population at the start of $2026$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "",
-    "title": "Set up the change in population",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "The start of $2026$ is $t=4$. Change $=\\displaystyle\\int_0^4-104\\,000\\,\\mathrm e^{-0.0145t}\\,\\mathrm dt$.",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Evaluate",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$=-404\\,165.8\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Add the initial population",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$P(4)=6.78\\times10^6-404\\,165.8\\ldots=6\\,375\\,834\\ldots\\approx6.38\\times10^6$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$6.38\\times10^6$ ($6\\,380\\,000$)",
-  "msNotes": "The rate is negative, so the population decreases.",
-  "secondarySubtopics": [
-   "SL 2.9"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-May-P2-TZ1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P2 TZ1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 4,
-  "section": "A",
-  "marks": 8,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.4",
-  "archetype": "Correlation & Regression (y on x)",
-  "difficulty": "Medium",
-  "pdfFile": "2025-May-P2-TZ1.pdf",
-  "pdfPage": 7,
-  "msFile": "2025-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "In a study, measurements for arm span, $A$ cm, and foot length, $F$ cm, are taken from a large group of adults.\n\nFor this group, the regression line of $F$ on $A$ is found to be $F=0.335A-32.6$, and the regression line of $A$ on $F$ is found to be $A=2.89F+99.3$. Each regression line passes through the mean point.\n\nThe heights, $H$ cm, of adults in the group can be modelled by a normal distribution with mean $163$ cm and standard deviation $\\sigma$ cm. It is found that $88\\%$ of the group have a height between $153$ cm and $173$ cm.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "By using an appropriate regression line, find an estimate of the arm span for an adult with a foot length of $19.8$ cm."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "For this group of adults, find the mean arm span and the mean foot length."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Find the value of $\\sigma$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Use $A$ on $F$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$A=2.89(19.8)+99.3=156.522\\approx157$ cm",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Lines meet at the mean point",
-    "marks": [
-     "(M1)"
-    ],
-    "contentLatex": "Solve $A=2.89F+99.3$ and $F=0.335A-32.6$ simultaneously.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Means",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$\\bar A=159.686\\ldots\\approx160$ cm and $\\bar F=20.8948\\ldots\\approx20.9$ cm",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Symmetric interval",
-    "marks": [
-     "(M1)"
-    ],
-    "contentLatex": "The interval is symmetric about $163$, so $\\mathrm P(H<153)=0.06$ (equivalently $\\mathrm P(H<173)=0.94$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Standardise",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{173-163}{\\sigma}=1.55477\\ldots\\Rightarrow\\sigma=6.43181\\ldots\\approx6.43$ cm",
-    "gdcTip": "Use the inverse normal: $z=\\Phi^{-1}(0.94)$."
-   }
-  ],
-  "finalAnswerLatex": "(a) $157$ cm; (b) mean arm span $160$ cm, mean foot length $20.9$ cm; (c) $\\sigma=6.43$",
-  "msNotes": "In (a), using the $F$ on $A$ line to predict $A$ is not appropriate.",
-  "secondarySubtopics": [
-   "SL 4.10",
-   "SL 4.9"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-May-P2-TZ1-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P2 TZ1 · Q5",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 5,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.4",
-  "archetype": "Tangents & Normals",
-  "difficulty": "Medium",
-  "pdfFile": "2025-May-P2-TZ1.pdf",
-  "pdfPage": 8,
-  "msFile": "2025-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-May-P2-TZ1_p8.png"
-  ],
-  "statementLatex": "Consider the function $h(x)=15\\cos\\left(\\dfrac{\\pi x}{50}\\right)+15$, where $0\\le x\\le50$.\n\nThe tangent, $T_k$, to the curve $y=h(x)$ at the point $(k,\\,h(k))$ is shown on the diagram.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find the gradient of $T_k$ in terms of $k$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Consider the case where the angle between $T_k$ and the $x$-axis is $\\dfrac{\\pi}{8}$ radians. Find the possible values of $k$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Differentiate",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$h'(x)=-15\\sin\\left(\\dfrac{\\pi x}{50}\\right)\\cdot\\dfrac{\\pi}{50}$, so the gradient of $T_k$ is $h'(k)=-\\dfrac{3\\pi}{10}\\sin\\left(\\dfrac{\\pi k}{50}\\right)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Gradient from the angle",
-    "marks": [
-     "(M1)",
-     "(M1)"
-    ],
-    "contentLatex": "The tangent slopes downwards, so its gradient is $-\\tan\\dfrac{\\pi}{8}=-0.414213\\ldots$. Solve $-\\dfrac{3\\pi}{10}\\sin\\left(\\dfrac{\\pi k}{50}\\right)=-\\tan\\dfrac{\\pi}{8}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solutions",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$k=7.24211\\ldots\\approx7.24$ or $k=42.7578\\ldots\\approx42.8$",
-    "gdcTip": "Graph $h'(x)$ and $y=-\\tan(\\pi/8)$ and find both intersections."
-   }
-  ],
-  "finalAnswerLatex": "(a) $-\\frac{3\\pi}{10}\\sin\\left(\\frac{\\pi k}{50}\\right)$; (b) $k=7.24$ or $k=42.8$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.7",
-   "SL 5.6"
-  ]
- },
- {
   "id": "math-aa-hl-2025-May-P2-TZ1-Q6",
   "subject": "math-aa",
   "level": "HL",
@@ -505,7 +100,8 @@
   "secondarySubtopics": [
    "SL 2.2",
    "SL 3.6"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P2-TZ1-Q7",
@@ -522,8 +118,8 @@
   "marks": 5,
   "calculator": true,
   "topic": 3,
-  "subtopic": "AHL 3.13",
-  "archetype": "Scalar (Dot) Product & Angles",
+  "subtopic": "AHL 3.14",
+  "archetype": "Vector Equation of a Line",
   "difficulty": "Medium",
   "pdfFile": "2025-May-P2-TZ1.pdf",
   "pdfPage": 10,
@@ -579,7 +175,11 @@
   "msNotes": "",
   "secondarySubtopics": [
    "SL 3.2"
-  ]
+  ],
+  "legacySubtopic": "AHL 3.13",
+  "legacyTopic": 3,
+  "remapNote": "Moved from AHL 3.13 (Scalar (Dot) Product & Angles) to AHL 3.14 (Vector Equation of a Line): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P2-TZ1-Q8",
@@ -668,7 +268,8 @@
   "msNotes": "In (b), $r=2\\cos1$ exactly.",
   "secondarySubtopics": [
    "SL 3.7"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P2-TZ1-Q9",
@@ -755,164 +356,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $1.26$; (b)(i) overestimate (curve concave down); (b)(ii) the gradient at $(1,0)$ is positive, so it follows the upper branch",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2025-May-P2-TZ1-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P2 TZ1 · Q10",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 10,
-  "section": "B",
-  "marks": 16,
-  "calculator": true,
-  "topic": 1,
-  "subtopic": "SL 1.2",
-  "archetype": "Arithmetic Sequences & Series",
-  "difficulty": "Medium",
-  "pdfFile": "2025-May-P2-TZ1.pdf",
-  "pdfPage": 13,
-  "msFile": "2025-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-May-P2-TZ1_p13.png",
-   "assets/pages/math-aa/2025-May-P2-TZ1_p14.png"
-  ],
-  "statementLatex": "Rectangular playing cards are stacked in the shape of a pyramid with $n$ rows, where $n\\ge1$. Some cards are placed horizontally and some cards are stacked at an angle of $60^\\circ$ to the horizontal.\n\nThe first diagram represents pyramid stacks for $n=1$, $n=2$ and $n=3$. Let $t_n$ represent the number of cards used to create a pyramid stack with $n$ rows.\n\nThere are $52$ cards in a full pack of playing cards.\n\nThe long edge of each playing card measures $88$ mm, as illustrated in the second diagram.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Write down $t_3$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find $t_4$."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Show that $t_n=\\dfrac{n(3n+1)}{2}$."
-   },
-   {
-    "label": "(d)",
-    "marks": 3,
-    "promptLatex": "A complete pyramid stack is created using playing cards taken from $14$ full packs. Find the maximum number of rows in this stack."
-   },
-   {
-    "label": "(e)",
-    "marks": 2,
-    "promptLatex": "A complete pyramid stack is created using playing cards taken from full packs with no cards left over. Find the minimum number of rows in this stack."
-   },
-   {
-    "label": "(f)",
-    "marks": 5,
-    "promptLatex": "Find the minimum number of cards needed to create a complete pyramid stack with a vertical height of more than $2$ metres. The thickness of the cards may be ignored."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Count",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$t_3=15$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Add a new bottom row",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "The rows use $2,5,8,11,\\ldots$ cards, so $t_4=15+11=26$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Arithmetic series",
-    "marks": [
-     "(M1)",
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$t_n=2+5+8+\\cdots$ with $u_1=2$, $d=3$: $t_n=\\dfrac n2\\left(2(2)+3(n-1)\\right)=\\dfrac{n(3n+1)}{2}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Inequality",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\dfrac{n(3n+1)}{2}\\le14\\times52=728\\Rightarrow n\\le21.8642\\ldots$ (check: $t_{21}=672$, $t_{22}=737$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Maximum rows",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$21$ rows",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Multiples of $52$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "Listing $t_n$: $2,7,15,26,40,57,77,100,126,155,187,222,260,\\ldots$; the first multiple of $52$ is $t_{13}=260=5\\times52$. So the minimum is $13$ rows.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Height of one row",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "Each row is an equilateral triangle of side $88$ mm, with height $88\\sin60^\\circ=44\\sqrt3=76.2102\\ldots$ mm.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Number of rows",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$44\\sqrt3\\,n>2000\\Rightarrow n>26.2431\\ldots$, so $27$ rows are needed.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Cards",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$t_{27}=\\dfrac{27\\times82}{2}=1107$ cards",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $15$; (b) $26$; (c) shown; (d) $21$ rows; (e) $13$ rows; (f) $1107$ cards",
   "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.2",
-   "SL 1.6"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P2-TZ1-Q11",
@@ -1089,7 +534,8 @@
   "secondarySubtopics": [
    "SL 4.7",
    "SL 4.11"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P2-TZ1-Q12",
@@ -1292,6 +738,7 @@
    "SL 2.5",
    "SL 5.11",
    "SL 2.2"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

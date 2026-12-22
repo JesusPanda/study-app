@@ -1,398 +1,8 @@
 [
  {
-  "id": "math-aa-hl-2024-May-P2-TZ1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 May P2 TZ1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 1,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 1,
-  "subtopic": "SL 1.4",
-  "archetype": "Financial Applications",
-  "difficulty": "Easy",
-  "pdfFile": "2024-May-P2-TZ1.pdf",
-  "pdfPage": 3,
-  "msFile": "2024-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Darren buys a car for $\\$35\\,000$. The value of the car decreases by $15\\%$ in the first year. After the first year, the value of the car decreases by $11\\%$ in each subsequent year.\n\nWhen Darren has owned the car for $n$ complete years, the value of the car is less than $10\\%$ of its original value.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the value of the car at the end of the first year."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the value of Darren's car $10$ years after he buys it, giving your answer to the nearest dollar."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Find the least value of $n$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "$85\\%$ remains",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$0.85\\times35\\,000=\\$29\\,750$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Nine more years at $89\\%$",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$29\\,750\\times0.89^9=\\$10\\,423$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Inequality",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$29\\,750\\times0.89^{n-1}<3500$ gives $n>19.36$, so $n=20$ (check: $n=19$ gives $3651.80$, $n=20$ gives $3250.10$).",
-    "gdcTip": "Use a table of values of $29750\\times0.89^{x-1}$."
-   }
-  ],
-  "finalAnswerLatex": "(a) $\\$29\\,750$; (b) $\\$10\\,423$; (c) $20$",
-  "msNotes": "After the first year, the exponent is $n-1$, not $n$.",
-  "secondarySubtopics": [
-   "SL 1.3"
-  ]
- },
- {
-  "id": "math-aa-hl-2024-May-P2-TZ1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 May P2 TZ1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 2,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.1",
-  "archetype": "3D Geometry & Solids",
-  "difficulty": "Easy",
-  "pdfFile": "2024-May-P2-TZ1.pdf",
-  "pdfPage": 4,
-  "msFile": "2024-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2024-May-P2-TZ1_p4.png"
-  ],
-  "statementLatex": "A monument is in the shape of a right cone with a vertical height of $20$ metres. Oliver stands $5$ metres from the base of the monument. His eye level is $1.8$ metres above the ground and the angle of elevation from Oliver's eye level to the vertex of the cone is $58^\\circ$, as shown in the diagram.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find the radius of the base of the cone."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the volume of the monument."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Right-angled triangle from the eye",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "The vertical rise is $20-1.8=18.2$ m, and the horizontal distance is $r+5$. So $\\tan58^\\circ=\\dfrac{18.2}{r+5}$, giving $r+5=11.3726\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Radius",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$r=6.37$ m",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Cone volume",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$V=\\tfrac13\\pi(6.3726\\ldots)^2(20)=851\\text{ m}^3$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $6.37$ m; (b) $851\\text{ m}^3$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.3"
-  ]
- },
- {
-  "id": "math-aa-hl-2024-May-P2-TZ1-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 May P2 TZ1 · Q3",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 3,
-  "section": "A",
-  "marks": 4,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.12",
-  "archetype": "Standardization & Unknown Parameters",
-  "difficulty": "Easy",
-  "pdfFile": "2024-May-P2-TZ1.pdf",
-  "pdfPage": 5,
-  "msFile": "2024-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The random variable $X$ is normally distributed with mean $10$ and standard deviation $2$.\n\nThe probability that $X$ is more than $k$ standard deviations above the mean is $0.1$, where $k\\in\\mathbb R$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the probability that $X$ is more than $1.5$ standard deviations above the mean."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the value of $k$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "$X>13$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(X>13)=\\mathrm P(Z>1.5)=0.0668$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Inverse normal",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(Z>k)=0.1$, so $k=\\Phi^{-1}(0.9)=1.28$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $0.0668$; (b) $1.28$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.9"
-  ]
- },
- {
-  "id": "math-aa-hl-2024-May-P2-TZ1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 May P2 TZ1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 4,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.9",
-  "archetype": "Kinematics",
-  "difficulty": "Easy",
-  "pdfFile": "2024-May-P2-TZ1.pdf",
-  "pdfPage": 6,
-  "msFile": "2024-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2024-May-P2-TZ1_p6.png"
-  ],
-  "statementLatex": "A particle moves in a straight line such that it passes through a fixed point $\\mathrm O$ at time $t=0$, where $t$ is the time in seconds after passing $\\mathrm O$. For $0\\le t\\le10$ its velocity, $v$ metres per second, is given by $v=2\\sin(0.5t)+0.3t-2$. The graph of $v$ is shown in the diagram. The displacement of the particle is measured in metres from $\\mathrm O$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the smallest value of $t$ when the particle changes direction."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the range of values of $t$ for which the displacement of the particle is increasing."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Find the displacement of the particle relative to $\\mathrm O$ when $t=10$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "First zero of $v$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$t=1.69$ s",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "$v>0$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$1.69<t<6.12$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Integrate $v$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$s(10)=\\displaystyle\\int_0^{10}v\\,\\mathrm dt=-2.13$ m",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $1.69$; (b) $1.69<t<6.12$; (c) $-2.13$ m",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2024-May-P2-TZ1-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 May P2 TZ1 · Q5",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 5,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.10",
-  "archetype": "Regression Line (x on y)",
-  "difficulty": "Medium",
-  "pdfFile": "2024-May-P2-TZ1.pdf",
-  "pdfPage": 7,
-  "msFile": "2024-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A class is given two tests, Test A and Test B. Each test is scored out of a total of $100$ marks. The scores of the students are shown in the following table.\n\n| Student | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|\n| Test A | 52 | 71 | 100 | 93 | 81 | 80 | 88 | 100 | 70 | 61 |\n| Test B | 58 | 80 | 92 | 98 | 90 | 82 | 100 | 100 | 65 | 74 |\n\nLet $x$ be the score on Test A and $y$ be the score on Test B. The teacher finds that the equation of the regression line of $y$ on $x$ for these scores is $y=0.822x+18.4$.\n\nGiovanni was absent for Test A and Paulo was absent for Test B. The teacher uses the regression line of $y$ on $x$ to estimate the missing scores.\n\nPaulo scored $10$ on Test A. The teacher estimated his score on Test B to be $27$ using $y=0.822(10)+18.4\\approx27$.\n\nGiovanni scored $90$ on Test B. The teacher estimated his score on Test A to be $87$ using $90=0.822x+18.4$, so $x=\\dfrac{90-18.4}{0.822}\\approx87$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the value of Pearson's product-moment correlation coefficient, $r$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Give a reason why this method is not appropriate for Paulo."
-   },
-   {
-    "label": "(c)",
-    "marks": 4,
-    "promptLatex": "(i) Give a reason why this method is not appropriate for Giovanni. (ii) Use an appropriate method to show that the estimated Test A score for Giovanni is $86$ to the nearest integer."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Correlation",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$r=0.901$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Extrapolation",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "$x=10$ lies far outside the data range ($52$ to $100$), so this is unreliable extrapolation.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "(i) Wrong regression line",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "To predict $x$ from $y$, you must use the regression line of $x$ on $y$, not rearrange the $y$-on-$x$ line.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "(ii) $x$ on $y$",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$x=0.987124\\ldots y-3.21970\\ldots$. Substituting $y=90$ gives $x=85.62\\ldots\\approx86$.",
-    "gdcTip": "Run linear regression with Test B as the independent list and Test A as the dependent list."
-   }
-  ],
-  "finalAnswerLatex": "(a) $0.901$; (c)(ii) $86$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.4"
-  ]
- },
- {
   "id": "math-aa-hl-2024-May-P2-TZ1-Q6",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2024 May P2 TZ1 · Q6",
   "sourceType": "past-paper",
   "year": 2024,
@@ -464,7 +74,10 @@
    }
   ],
   "finalAnswerLatex": "(a) $0.0419$; (b) $0.0746$; (c) $0.0268$",
-  "msNotes": ""
+  "msNotes": "",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-May-P2-TZ1-Q7",
@@ -543,7 +156,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 5.15"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-May-P2-TZ1-Q8",
@@ -615,7 +229,8 @@
    }
   ],
   "finalAnswerLatex": "(b) $m=1.03$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-May-P2-TZ1-Q9",
@@ -706,142 +321,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $645\\,120$; (b) $518\\,400$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2024-May-P2-TZ1-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 May P2 TZ1 · Q10",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 10,
-  "section": "B",
-  "marks": 16,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.7",
-  "archetype": "Sinusoidal Modelling",
-  "difficulty": "Medium",
-  "pdfFile": "2024-May-P2-TZ1.pdf",
-  "pdfPage": 13,
-  "msFile": "2024-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2024-May-P2-TZ1_p13.png"
-  ],
-  "statementLatex": "Sule Skerry and Rockall are small islands in the Atlantic Ocean, in the same time zone. On a given day, the height of water in metres at Sule Skerry is modelled by the function $H(t)=1.63\\sin\\big(0.513(t-8.20)\\big)+2.13$, where $t$ is the number of hours after midnight. The graph shows the height of the water for $15$ hours, starting at midnight.\n\nAt low tide the height of the water is $0.50$ m. At high tide the height of the water is $3.76$ m. All heights are given correct to two decimal places.\n\nOn the same day, the height of water at the second island, Rockall, is modelled by $h(t)=a\\sin\\big(b(t-c)\\big)+d$, where $t$ is the number of hours after midnight and $a,b,c,d>0$. The first low tide occurs at 02:41 when the height of the water is $0.40$ m. The first high tide occurs at 09:02 when the height of the water is $2.74$ m.\n\nWhen $t=T$, the height of the water at Sule Skerry is the same as the height of the water at Rockall for the first time.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "The length of time between the first low tide and the first high tide is $6$ hours and $m$ minutes. Find the value of $m$ to the nearest integer."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Between two consecutive high tides, determine the length of time, in hours, for which the height of the water is less than $1$ metre."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Find the rate of change of the height of the water when $t=13$, giving your answer in metres per hour."
-   },
-   {
-    "label": "(d)",
-    "marks": 7,
-    "promptLatex": "Find the values of $a$, $b$, $c$ and $d$."
-   },
-   {
-    "label": "(e)",
-    "marks": 2,
-    "promptLatex": "Find the value of $T$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Times of low and high tide",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "The first low tide is at $t=5.13801\\ldots$ and the first high tide at $t=11.2619\\ldots$. The difference is $6.12396\\ldots$ h, and $0.12396\\times60=7.44$, so $m=7$.",
-    "gdcTip": "Use the minimum and maximum functions on the graph of $H$."
-   },
-   {
-    "part": "(b)",
-    "title": "Solve $H=1$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$t=3.56919\\ldots$ and $t=6.70684\\ldots$, so the time is $3.14$ hours.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Derivative",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$H'(13)=-0.651$ m per hour",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Amplitude and axis",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$a=\\dfrac{2.74-0.40}{2}=1.17$ and $d=\\dfrac{2.74+0.40}{2}=1.57$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Period",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "Low to high is $6$ h $21$ min $=6.35$ h, so the period is $12.7$ h and $b=\\dfrac{2\\pi}{12.7}=0.495$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Phase",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "The curve crosses its principal axis going up halfway between low and high tide: $c=\\tfrac12\\left(2\\tfrac{41}{60}+9\\tfrac{2}{60}\\right)=5.86$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Intersection",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$H(t)=h(t)$ first at $T=4.16$.",
-    "gdcTip": "Graph both models and find the first intersection."
-   }
-  ],
-  "finalAnswerLatex": "(a) $7$; (b) $3.14$ h; (c) $-0.651$ m/h; (d) $a=1.17,\\ b=0.495,\\ c=5.86,\\ d=1.57$; (e) $4.16$",
   "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.8",
-   "SL 5.3"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-May-P2-TZ1-Q11",
@@ -990,7 +471,8 @@
   "secondarySubtopics": [
    "SL 5.4",
    "SL 2.10"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-May-P2-TZ1-Q12",
@@ -1134,6 +616,7 @@
   "secondarySubtopics": [
    "AHL 3.13",
    "AHL 3.12"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

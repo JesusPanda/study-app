@@ -214,7 +214,8 @@
    "AHL 1.15",
    "SL 1.7",
    "SL 1.2"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-Nov-P3-Q2",
@@ -240,7 +241,7 @@
   "msAvailable": true,
   "hasDiagram": false,
   "diagramImages": [],
-  "statementLatex": "**A polynomial is said to be palindromic if the sequence of its coefficients remains the same in reverse. This question asks you to investigate some properties and solutions of palindromic polynomial equations.**\n\nIn parts (a) and (b), consider quadratic equations of the form $ax^2+bx+a=0$, where $a\\ne0$. The sequence of coefficients, $\\{a,b,a\\}$, remains the same in reverse. For example:\n\n| Palindromic quadratic equation | Sequence of coefficients |\n|---|---|\n| $2x^2-5x+2=0$ | $\\{2,-5,2\\}$ |\n| $x^2+4x+1=0$ | $\\{1,4,1\\}$ |\n| $x^2+1=0$ | $\\{1,0,1\\}$ |\n\nThe quadratic equation $2x^2-5x+2=0$ has roots $2$ and $\\dfrac12$. These roots form a \\\"reciprocal pair\\\", since one root is the reciprocal of the other.\n\nLet $p(x)=ax^2+bx+a$, where $a\\ne0$.\n\nIn parts (d) and (e), you may assume the result that a polynomial, $p(x)$, of degree $n$ is palindromic if and only if $p(x)=x^np\\left(\\dfrac1x\\right)$.\n\nLet $f(x)=p(x)q(x)$, where $p$ and $q$ are palindromic polynomials of degree $n$ and $m$ respectively.\n\nConsider the palindromic polynomial $f(x)=x^4+2x^3-x^2+2x+1$, which can be expressed in the form $f(x)=(x^2+ux+1)(x^2+vx+1)$, where $u,v\\in\\mathbb R$ and $u<v$.",
+  "statementLatex": "**A polynomial is said to be palindromic if the sequence of its coefficients remains the same in reverse. This question asks you to investigate some properties and solutions of palindromic polynomial equations.**\n\nIn parts (a) and (b), consider quadratic equations of the form $ax^2+bx+a=0$, where $a\\ne0$. The sequence of coefficients, $\\{a,b,a\\}$, remains the same in reverse. For example:\n\n| Palindromic quadratic equation | Sequence of coefficients |\n|---|---|\n| $2x^2-5x+2=0$ | $\\{2,-5,2\\}$ |\n| $x^2+4x+1=0$ | $\\{1,4,1\\}$ |\n| $x^2+1=0$ | $\\{1,0,1\\}$ |\n\nThe quadratic equation $2x^2-5x+2=0$ has roots $2$ and $\\dfrac12$. These roots form a \"reciprocal pair\", since one root is the reciprocal of the other.\n\nLet $p(x)=ax^2+bx+a$, where $a\\ne0$.\n\nIn parts (d) and (e), you may assume the result that a polynomial, $p(x)$, of degree $n$ is palindromic if and only if $p(x)=x^np\\left(\\dfrac1x\\right)$.\n\nLet $f(x)=p(x)q(x)$, where $p$ and $q$ are palindromic polynomials of degree $n$ and $m$ respectively.\n\nConsider the palindromic polynomial $f(x)=x^4+2x^3-x^2+2x+1$, which can be expressed in the form $f(x)=(x^2+ux+1)(x^2+vx+1)$, where $u,v\\in\\mathbb Z$ and $u<v$.",
   "parts": [
    {
     "label": "(a)(i)",
@@ -404,6 +405,7 @@
    "AHL 1.15",
    "SL 2.7",
    "AHL 1.14"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

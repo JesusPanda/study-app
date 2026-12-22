@@ -1,0 +1,864 @@
+[
+  {
+    "id": "phys-hl-2026-May-P2-TZ3-Q2",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 2,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ3 (HL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 5,
+    "topic": 14,
+    "subtopic": "A.3",
+    "secondarySubtopics": [
+      "A.2"
+    ],
+    "archetype": "Work, Energy Conservation & Power",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ3_Q2_p5_fig1.png",
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ3_Q2_p6_fig1.png"
+    ],
+    "statementLatex": "A small ball of mass $0.20\\ \\text{kg}$ is attached to a string of length $0.80\\ \\text{m}$ that is initially horizontal (see the diagram). The other end of the string is fixed at S. The ball is released from rest. Air resistance is negligible.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "At the instant the string is vertical, show that the speed of the ball is about $4\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "At the instant the string is vertical, calculate the tension in the string."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Just as the string becomes vertical, the ball in (a) collides with and sticks to an identical ball (see the diagram). The centre of mass of the two balls is raised to a maximum height $h$.\n\nDetermine $h$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Speed at lowest point by conservation of energy",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\frac{1}{2}mv^2 = mgL \\implies v = \\sqrt{2gL} = \\sqrt{2 \\times 9.8 \\times 0.80} = 3.96\\ \\text{m s}^{-1}\\ (\\approx 4\\ \\text{m s}^{-1})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Tension in the vertical string",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "At the bottom of the circular path, the net upward force provides the centripetal force:\n\n$$T - mg = \\frac{mv^2}{L}$$\n\n$$T = 0.20 \\times 9.8 + 0.20 \\times \\frac{3.96^2}{0.80} = 5.88\\ \\text{N} \\approx 5.9\\ \\text{N}$$\n\n**Alternative:** Since $v^2 = 2gL$, $T = mg + 2mg = 3mg = 3 \\times 0.20 \\times 9.8 = 5.88\\ \\text{N} \\approx 5.9\\ \\text{N}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Maximum height after inelastic collision",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "By conservation of linear momentum during the collision:\n\n$$mv = (2m)u \\implies u = \\frac{v}{2} \\approx 2\\ \\text{m s}^{-1}$$\n\nBy conservation of mechanical energy after the collision:\n\n$$h = \\frac{u^2}{2g} = \\frac{2^2}{2 \\times 9.8} = 0.20\\ \\text{m}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $3.96\\ \\text{m s}^{-1}$; (a)(ii) $5.9\\ \\text{N}$; (b) $0.20\\ \\text{m}$",
+    "msNotes": "In (a)(i), allow use of g = 10 m s^-2; full substitution or an answer to at least 3 significant figures must be shown.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2026-May-P2-TZ3-Q3",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 3,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ3 (HL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 8,
+    "topic": 15,
+    "subtopic": "B.4",
+    "secondarySubtopics": [
+      "B.1"
+    ],
+    "archetype": "First Law, Entropy & Heat Engines",
+    "difficulty": "Medium",
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A mass of $0.25\\ \\text{kg}$ of ice at $-32\\ {}^{\\circ}\\text{C}$ is placed in water at $0\\ {}^{\\circ}\\text{C}$. When thermal equilibrium is reached the temperature is $0\\ {}^{\\circ}\\text{C}$. The only transfers of thermal energy are between the ice and the water.\n\nThe following data are available:\n- Specific heat capacity of ice $= 2100\\ \\text{J kg}^{-1}\\text{ K}^{-1}$\n- Specific latent heat of fusion of ice $= 334\\ \\text{kJ kg}^{-1}$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Show that when thermal equilibrium is reached about $50\\ \\text{g}$ of water have turned into ice."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "A student states that the internal energy of the $50\\ \\text{g}$ of water in (a) does not change when this mass turns into ice because the temperature is constant at $0\\ {}^{\\circ}\\text{C}$. Discuss this statement."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the decrease in the entropy of the water."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Outline how the result in (b)(ii) is consistent with the second law of thermodynamics."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Mass of water frozen while warming the ice",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Thermal energy transferred to the ice from the water to warm the ice from $-32\\ {}^{\\circ}\\text{C}$ to $0\\ {}^{\\circ}\\text{C}$:\n\n$$Q = mc\\Delta T = 0.25 \\times 2100 \\times 32 = 1.680 \\times 10^{4}\\ \\text{J}$$\n\nMass of water at $0\\ {}^{\\circ}\\text{C}$ that freezes on losing this energy:\n\n$$m_{\\text{water}} = \\frac{Q}{L_{\\text{f}}} = \\frac{1.680 \\times 10^{4}}{334 \\times 10^{3}} = 0.0503\\ \\text{kg}\\ (\\approx 50\\ \\text{g})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Discuss internal energy during freezing",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Internal energy consists of the sum of the **random/average kinetic energy** of the molecules and their **intermolecular potential energy**.\n- The kinetic energy stays the same because the temperature remains constant at $0\\ {}^{\\circ}\\text{C}$.\n- However, the potential energy **decreases** (changes) because latent heat of fusion is removed as bonds form, so the internal energy **decreases** (the student is incorrect).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Decrease in entropy of the freezing water",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At $T = 0\\ {}^{\\circ}\\text{C} = 273\\ \\text{K}$:\n\n$$\\Delta S = -\\frac{Q}{T} = -\\frac{1.680 \\times 10^{4}}{273} = -61.54\\ \\text{J K}^{-1} \\approx -62\\ \\text{J K}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Consistency with the second law of thermodynamics",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The entropy of the ice has **increased** (as it absorbed thermal energy while warming from $-32\\ {}^{\\circ}\\text{C}$ to $0\\ {}^{\\circ}\\text{C}$).\n- This increase in entropy of the ice is **greater than** the magnitude of the entropy decrease of the water, so total entropy of the isolated system increases.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.0503\\ \\text{kg} \\approx 50\\ \\text{g}$; (b)(i) random KE is constant at $0\\ {}^{\\circ}\\text{C}$ but intermolecular PE decreases, so internal energy decreases; (b)(ii) $62\\ \\text{J K}^{-1}$ decrease; (b)(iii) entropy of the ice increases by more than the water's entropy decreases",
+    "msNotes": "In (a), full substitution or 3+ sf is required; backwards working using 50 g only earns MP1. In (b)(i), MP1 requires 'random' or 'average' kinetic energy. In (b)(ii), allow ECF from (a) for Q and do not penalize missing minus sign.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2026-May-P2-TZ3-Q4",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 4,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ3 (HL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 5,
+    "topic": 14,
+    "subtopic": "A.5",
+    "archetype": "Spacetime Diagrams",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ3_Q4_p9_fig1.png"
+    ],
+    "statementLatex": "A rocket R moves past a space station S. The diagram shows the space–time axes of the reference frames of R and of S.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Determine the speed of R relative to S."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Event $\\text{E}_1$ is the emission of a photon from the rocket when the rocket is $4.0\\ \\text{ly}$ from S according to S. Event $\\text{E}_2$ is the arrival of the photon at S.\n\nDraw the world line of the photon from $\\text{E}_1$ to $\\text{E}_2$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the space–time interval between $\\text{E}_1$ and $\\text{E}_2$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Calculate the time of event $\\text{E}_2$ measured in R."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Relative speed from the $ct'$ axis gradient",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The $ct'$ axis passes through $(x, ct) = (4.0, 5.0)\\ \\text{ly}$ (and $(8.0, 10.0)\\ \\text{ly}$), so:\n\n$$\\frac{v}{c} = \\frac{x}{ct} = \\frac{4.0}{5.0} = 0.8 \\implies v = 0.8c\\ (\\text{or } 2.4 \\times 10^{8}\\ \\text{m s}^{-1})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "World line of the photon from $\\text{E}_1$ to $\\text{E}_2$",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "At $x = 4.0\\ \\text{ly}$, the rocket's worldline ($ct'$ axis) is at $ct = 5.0\\ \\text{ly}$, so $\\text{E}_1 = (4.0,\\ 5.0)\\ \\text{ly}$. The photon travels back to S ($x = 0$) at speed $c$, so its worldline is a **straight line at $-45^{\\circ}$ (slope $-1$) from $(4.0,\\ 5.0)$ to $(0,\\ 9.0)$**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Space–time interval between $\\text{E}_1$ and $\\text{E}_2$",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since $\\text{E}_1$ and $\\text{E}_2$ are connected by a light signal ($c\\Delta t = |\\Delta x| = 4.0\\ \\text{ly}$):\n\n$$(\\Delta s)^2 = (c\\Delta t)^2 - (\\Delta x)^2 = 4.0^2 - 4.0^2 = 0$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Time of $\\text{E}_2$ in frame R",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1 (Lorentz transformation):**\n\nEvent $\\text{E}_2$ has coordinates $(x_2, ct_2) = (0,\\ 9.0\\ \\text{ly})$ in S. With $v = 0.8c$, the Lorentz factor is $\\gamma = \\dfrac{1}{\\sqrt{1 - 0.8^2}} = \\dfrac{5}{3} = 1.67$.\n\n$$ct'_2 = \\gamma\\left(ct_2 - \\frac{v}{c}x_2\\right) = \\frac{5}{3}(9.0 - 0) = 15\\ \\text{ly} \\implies t'_2 = 15\\ \\text{yr}$$\n\n*(Alternative 2: By similar triangles on the spacetime diagram, $ct = \\frac{9}{5}\\ \\text{ly}$ corresponds to $ct' = 3\\ \\text{ly}$, so $ct = 9\\ \\text{ly}$ corresponds to $ct' = \\frac{3 \\times 9}{9/5} = 15\\ \\text{ly}$. Alternative 3: In R, the photon time of flight is $cT = 0.80cT + \\frac{4}{5/3} \\implies T = 12\\ \\text{yr}$; emitted at $3.0\\ \\text{yr}$, arrival is $3.0 + 12 = 15\\ \\text{yr}$.)*",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.8c$; (b)(i) straight line of slope $-1$ from $(4,\\ 5)$ to $(0,\\ 9)$; (b)(ii) $0$; (c) $15\\ \\text{years}$",
+    "msNotes": "In (a), allow 8/10 c, 4/5 c, or 2.4 x 10^8 m s^-1. In (c), accept answers in ly or yr.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2026-May-P2-TZ3-Q5",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 5,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 12,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ3 (HL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "short",
+    "marks": 4,
+    "topic": 16,
+    "subtopic": "C.3",
+    "archetype": "Single-Slit Diffraction & Gratings",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ3_Q5_p12_fig1.png"
+    ],
+    "statementLatex": "A diffraction grating has $400\\ \\text{lines per mm}$. Light, consisting of all wavelengths from $4.00 \\times 10^{-7}\\ \\text{m}$ to $7.00 \\times 10^{-7}\\ \\text{m}$, is incident on the grating. The **second-order** maximum is shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate the angular width $\\phi$ of the second-order maximum."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Determine the largest order for which all wavelengths of the incident light are present."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Angular width of the second-order spectrum",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The slit spacing is:\n\n$$d = \\frac{1}{400 \\times 10^{3}} = 2.5 \\times 10^{-6}\\ \\text{m}$$\n\nUsing $n\\lambda = d\\sin\\theta$ with $n = 2$:\n\n$$\\phi = \\theta_{\\max} - \\theta_{\\min} = \\sin^{-1}\\left(\\frac{2 \\times 7.00 \\times 10^{-7}}{2.5 \\times 10^{-6}}\\right) - \\sin^{-1}\\left(\\frac{2 \\times 4.00 \\times 10^{-7}}{2.5 \\times 10^{-6}}\\right) = 34.06^{\\circ} - 18.66^{\\circ} = 15.4^{\\circ}\\ (\\text{or } 0.269\\ \\text{rad})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Highest order containing all wavelengths",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The limiting wavelength is the longest wavelength, $\\lambda = 7.00 \\times 10^{-7}\\ \\text{m}$, at $\\theta = 90^{\\circ}$ ($\\sin\\theta = 1$):\n\n$$n_{\\max} = \\frac{d}{\\lambda} = \\frac{2.5 \\times 10^{-6}}{7.00 \\times 10^{-7}} = 3.57$$\n\nSince $n$ must be an integer, the largest order containing all wavelengths is **$3$ (third-order)**.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $15.4^{\\circ}$ ($0.269\\ \\text{rad}$); (b) $3$ (third-order)",
+    "msNotes": "In (a), 0.269 rad is also accepted. In (b), candidates must state 3 or third-order (do not award MP2 for 3.57).",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2026-May-P2-TZ3-Q7",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 7,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ3 (HL) · Q7",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 18,
+    "subtopic": "E.1",
+    "archetype": "Rutherford Scattering & Nuclear Radius",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ3_Q7_p15_fig1.png"
+    ],
+    "statementLatex": "An alpha particle has kinetic energy $E_{\\text{K}} = 5.0\\ \\text{MeV}$ when far from a nucleus. The alpha particle is directed towards the centre of the nucleus. The distance of closest approach is $d = 1.61 \\times 10^{-14}\\ \\text{m}$ (see the diagram).",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate the proton number of the nucleus."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "The nucleon number of the nucleus is $58$.\n\nShow that $d \\approx 3.5R$ where $R$ is the radius of the nucleus."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "State and explain whether $d$ will change when the nucleus is replaced by one of its isotopes."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Suggest why deviations from Rutherford scattering are expected as the kinetic energy of the alpha particle increases."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Deviations will appear when $d \\approx R$. Estimate the initial kinetic energy of the alpha particle for which this happens."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Proton number $Z$ from closest approach",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Convert the initial kinetic energy to joules:\n\n$$E_{\\text{K}} = 5.0 \\times 10^{6} \\times 1.60 \\times 10^{-19} = 8.0 \\times 10^{-13}\\ \\text{J}$$\n\nAt closest approach, $E_{\\text{K}} = \\dfrac{k(2e)(Ze)}{d}$:\n\n$$Z = \\frac{E_{\\text{K}} d}{2ke^2} = \\frac{5.0 \\times 10^{6} \\times 1.60 \\times 10^{-19} \\times 1.61 \\times 10^{-14}}{2 \\times 8.99 \\times 10^{9} \\times (1.60 \\times 10^{-19})^2} = 27.98 \\approx 28$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Compare closest approach $d$ with nuclear radius $R$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $R = R_0 A^{1/3}$ with $R_0 = 1.2 \\times 10^{-15}\\ \\text{m}$:\n\n$$R = (1.2 \\times 10^{-15})(58^{1/3}) = 4.65 \\times 10^{-15}\\ \\text{m}$$\n\n$$\\frac{d}{R} = \\frac{1.61 \\times 10^{-14}}{(1.2 \\times 10^{-15})(58^{1/3})} = 3.47 \\approx 3.5$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Effect of replacing the nucleus with an isotope",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **$d$ will not change.**\n- Isotopes of the same element have the same proton number $Z$ (the same nuclear charge $Ze$), and the distance of closest approach $d$ depends on $Z$ rather than neutron/nucleon number.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Cause of deviations from Rutherford scattering at higher energy",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- As the kinetic energy increases, the distance of closest approach decreases.\n- The alpha particle comes within the range of the **strong nuclear force**, whereas Rutherford scattering assumes only the electric force is acting.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Estimate alpha kinetic energy for $d \\approx R$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since $E \\propto \\dfrac{1}{d}$ (or using $E_{\\text{k}} = k\\dfrac{q_1 q_2}{r}$) and at $E_{\\text{k}} = 5.0\\ \\text{MeV}$ we had $d \\approx 3.5R$, reducing $d$ to $R$ gives:\n\n$$E = 3.5 \\times 5.0\\ \\text{MeV} = 17.5\\ \\text{MeV} \\quad \\text{(or } 2.8 \\times 10^{-12}\\ \\text{J)}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $28$; (b)(i) $d/R = 3.47 \\approx 3.5$; (b)(ii) unchanged because isotopes have the same charge/proton number; (c)(i) smaller $d$ brings alpha within range of strong nuclear force; (c)(ii) $17.5\\ \\text{MeV}$ (or $2.8 \\times 10^{-12}\\ \\text{J}$)",
+    "msNotes": "In (a), do not accept 27.98 (Z must be a whole number). In (b)(i), substitution of R_0 = 1.2 x 10^-15 m must be seen for MP1, full substitution or 3+ sf for MP2, and backwards working using 3.5 is not allowed. In (c)(ii), allow ECF for proton number from (a) if used to calculate nuclear charge.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2026-May-P2-TZ3-Q8",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 8,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ3 (HL) · Q8",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "extended",
+    "marks": 20,
+    "topic": 16,
+    "subtopic": "C.3",
+    "secondarySubtopics": [
+      "A.2",
+      "A.3",
+      "C.1"
+    ],
+    "archetype": "Diffraction & Two-Source Interference",
+    "difficulty": "Hard",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ3_Q8_p17_fig1.png",
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ3_Q8_p19_fig1.png",
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ3_Q8_p20_fig1.png"
+    ],
+    "statementLatex": "An elastic rope behaves as a spring that obeys Hooke's law with a spring constant $k$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State what is meant by Hooke's law."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "A ball of mass $4.0\\ \\text{kg}$ is attached to an elastic rope of an unstretched length of $2.2\\ \\text{m}$. The other end of the rope is fixed at S. The ball is released from rest at S and falls vertically. The first diagram shows the position of the ball at three different times. Air resistance is negligible.\n\nThe ball falls freely to A before the rope begins to stretch. Calculate the speed of the ball at A."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "At B the rope has reached its maximum extension of $0.58\\ \\text{m}$. Show that $k$ for the rope is about $650\\ \\text{N m}^{-1}$."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "State and explain whether the ball is in equilibrium at position B."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 3,
+        "promptLatex": "The time to fall from A to B is $0.13\\ \\text{s}$. Estimate the average force exerted on the ball by the rope."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Two identical wedges are attached to two identical vertical springs. The wedges touch a water surface at $\\text{S}_1$ and $\\text{S}_2$. As the wedges oscillate, they create travelling waves on the water surface. The wedges oscillate in phase with the same amplitude. P is a point on the surface of the water (see the second diagram).\n\nThe mass of each wedge is $0.200\\ \\text{kg}$ and the spring constant is $504\\ \\text{N m}^{-1}$. Damping is negligible.\n\nShow that the frequency of oscillations is about $8\\ \\text{Hz}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "The speed of the water waves is $1.6\\ \\text{m s}^{-1}$. Show that the wavelength of the water waves is $0.20\\ \\text{m}$."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "P is $1.8\\ \\text{m}$ from $\\text{S}_1$ and $1.4\\ \\text{m}$ from $\\text{S}_2$. Explain why the amplitude of oscillations at P will be maximum."
+      },
+      {
+        "label": "(c)(iv)",
+        "marks": 2,
+        "promptLatex": "The third diagram shows, at an instant of time, another point Q on the water surface and wavefronts that were emitted by $\\text{S}_1$ and $\\text{S}_2$.\n\nState and explain what will be observed at Q."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "The frequency of oscillation of the two wedges is increased. Determine the next frequency above $8\\ \\text{Hz}$ for which the amplitude at P is again a maximum."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Statement of Hooke's law",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The restoring/elastic force is directly proportional to the extension (or compression / displacement from equilibrium) ($F = kx$, provided the elastic limit is not exceeded).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Speed of the ball at A after free fall",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$v^2 = 2gL \\implies v = \\sqrt{2 \\times 9.8 \\times 2.2} = 6.57\\ \\text{m s}^{-1}\\ (\\approx 6.6\\ \\text{m s}^{-1})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Spring constant $k$ from energy conservation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Method 1 (Conservation of energy from S to B):**\n\n$$\\frac{1}{2}kx^2 = mg(L + x)$$\n\n$$k = \\frac{2 \\times 4.0 \\times 9.8 \\times (2.2 + 0.58)}{0.58^2} = 648\\ \\text{N m}^{-1}\\ (\\approx 650\\ \\text{N m}^{-1})$$\n\n**Alternative (from A to B):**\n\n$$\\frac{1}{2}kx^2 = mgx + \\frac{1}{2}mv^2 \\implies k = \\frac{2 \\times 4.0 \\times 9.8 \\times 0.58 + 4.0 \\times 6.567^2}{0.58^2} = 648\\ \\text{N m}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Whether the ball is in equilibrium at B",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **No**, the ball is not in equilibrium at B.\n- The net force is non-zero (the upward tension force $kx \\approx 376\\ \\text{N}$ is greater than the downward weight $mg \\approx 39.2\\ \\text{N}$, so the ball is accelerating upwards).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Average force exerted by the rope from A to B",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Between A and B, the ball slows from $6.57\\ \\text{m s}^{-1}$ to $0$, so the change in momentum (or average acceleration) is:\n\n$$\\Delta p = 4.0 \\times 6.57 = 26.28\\ \\text{kg m s}^{-1}$$\n\n$$F_{\\text{net}} = \\frac{\\Delta p}{\\Delta t} = \\frac{26.28}{0.13} = 202.2\\ \\text{N}\\ \\text{(upwards)}$$\n\nSince $F_{\\text{net}} = F_{\\text{rope}} - mg$:\n\n$$F_{\\text{rope}} = F_{\\text{net}} + mg = 202.2 + 39.2 = 241.4\\ \\text{N}\\ (\\approx 240\\ \\text{N})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Oscillation frequency of each spring-mass wedge",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $T = 2\\pi\\sqrt{\\dfrac{m}{k}}$:\n\n$$f = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}} = \\frac{1}{2\\pi}\\sqrt{\\frac{504}{0.200}} = 7.99\\ \\text{Hz}\\ (\\approx 8\\ \\text{Hz})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Wavelength of the water waves",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\lambda = \\frac{v}{f} = \\frac{1.6}{8.0} = 0.20\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Maximum amplitude at P from path difference",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The path difference is $1.8 - 1.4 = 0.40\\ \\text{m} = 2\\lambda$ (a whole number of wavelengths; both path lengths $9\\lambda$ and $7\\lambda$ are integer multiples of $\\lambda$).\n- Therefore the waves arrive **in phase** at P, producing constructive interference (maximum amplitude).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iv)",
+        "title": "Observation at point Q from wavefront diagram",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- A **maximum / peak / constructive interference (double amplitude)** will be observed at Q.\n- Counting wavefronts from the two sources, Q lies midway between the $6$th and $7$th crests from $\\text{S}_1$ ($6.5\\lambda$) and midway between the $5$th and $6$th crests from $\\text{S}_2$ ($5.5\\lambda$), so the path difference is $6.5\\lambda - 5.5\\lambda = \\lambda$ (waves arrive trough-to-trough / in phase).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Next frequency for maximum amplitude at P",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The path difference at P is fixed at $0.40\\ \\text{m}$. Currently $0.40\\ \\text{m} = 2\\lambda$. As frequency increases, $\\lambda$ decreases, so the next constructive interference occurs for $n = 3$ ($0.40\\ \\text{m} = 3\\lambda'$):\n\n$$\\lambda' = \\frac{0.40}{3} = 0.133\\ \\text{m}$$\n\n$$f' = \\frac{v}{\\lambda'} = \\frac{1.6}{0.40/3} = 12\\ \\text{Hz}\\ (\\text{or } 12.3\\ \\text{Hz if } 0.13\\ \\text{m is used})$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $F \\propto x$; (b)(i) $6.6\\ \\text{m s}^{-1}$; (b)(ii) $648\\ \\text{N m}^{-1}$; (b)(iii) No, net upward force is non-zero; (b)(iv) $241\\ \\text{N}$; (c)(i) $7.99\\ \\text{Hz}$; (c)(ii) $0.20\\ \\text{m}$; (c)(iii) path difference is $2\\lambda$, waves arrive in phase; (c)(iv) constructive interference / maximum (path difference $= \\lambda$); (d) $12\\ \\text{Hz}$",
+    "msNotes": "In (a), do not accept 'linear' for proportional; accept F = kx with variables defined. In (b)(ii) and (c)(i), full substitution or 3+ sf is required. In (b)(iii), award [1 max] for 'yes' only if candidate specifies that forces are balanced. In (c)(ii), equation and full substitution must be seen. In (c)(iii), do not award MP2 if MP1 is missing.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-hl-2026-May-P2-TZ3-Q9",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 9,
+    "pdfFile": "IB Physics HL Paper 2 TZ3 May 2026.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Physics HL Paper 2 TZ3 May 2026 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2026 May P2 TZ3 (HL) · Q9",
+    "section": "B",
+    "calculator": true,
+    "options": [],
+    "questionType": "extended",
+    "marks": 20,
+    "topic": 18,
+    "subtopic": "E.5",
+    "secondarySubtopics": [
+      "D.1",
+      "E.3"
+    ],
+    "archetype": "Fusion, Stellar Evolution & HR Diagram",
+    "difficulty": "Hard",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ3_Q9_p21_fig1.png",
+      "assets/pages/physics/phys-hl-2026-May-P2-TZ3_Q9_p22_fig1.png"
+    ],
+    "statementLatex": "The escape speed from the surface of a planet with no atmosphere is $1.20 \\times 10^{3}\\ \\text{m s}^{-1}$.\n\nA projectile is launched from the surface of this planet with speed $1.40 \\times 10^{3}\\ \\text{m s}^{-1}$ (see the first diagram).",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "State what is meant by escape speed."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "Determine the speed of the projectile at a very large distance from the planet."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "The speed of the projectile decreases from $1.10 \\times 10^{3}\\ \\text{m s}^{-1}$ at P to $1.05 \\times 10^{3}\\ \\text{m s}^{-1}$ at Q (see the second diagram).\n\nThe distance PQ is $2.15 \\times 10^{4}\\ \\text{m}$.\n\nDetermine the average gravitational field strength between P and Q."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "A celestial body has a mass of $40$ solar masses. The solar mass is $2.0 \\times 10^{30}\\ \\text{kg}$.\n\nThe radius of this body is $1.15 \\times 10^{5}\\ \\text{m}$. Show that the escape speed at the surface of this body is about $3 \\times 10^{8}\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Outline the significance of the result in (b)(i)."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "State the main element produced in fusion reactions in main sequence stars."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Describe how main sequence stars maintain equilibrium."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "The mass of star Lambda Cephei ($\\lambda$ Cephei) is $50$ solar masses. One nuclear fusion reaction taking place in $\\lambda$ Cephei is\n\n$$^{16}_{8}\\text{O} + {}^{16}_{8}\\text{O} \\rightarrow {}^{28}_{14}\\text{Si} + {}^{4}_{2}\\text{He}$$\n\nThe following data are available for atomic masses:\n- $^{16}_{8}\\text{O} = 15.9949\\ u$\n- $^{28}_{14}\\text{Si} = 27.9769\\ u$\n- $^{4}_{2}\\text{He} = 4.0026\\ u$\n\nCalculate, in $\\text{MeV}$, the energy released in this reaction."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain why this reaction can only happen in very massive stars."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 1,
+        "promptLatex": "Suggest why nuclear fusion reactions will **not** produce any elements heavier than iron."
+      },
+      {
+        "label": "(d)(iv)",
+        "marks": 2,
+        "promptLatex": "Outline the likely evolution of $\\lambda$ Cephei."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Definition of escape speed",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The **minimum** speed (in a gravitational field) needed for an object to reach infinity / escape the gravitational field of the planet.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Speed at a very large distance",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "By conservation of mechanical energy between the surface ($r = R$) and infinity ($r \\to \\infty$, $E_{\\text{p}} = 0$):\n\n$$\\frac{1}{2}m(1.40 \\times 10^{3})^2 - \\frac{GMm}{R} = \\frac{1}{2}mv^2 - 0$$\n\nSince $v_{\\text{esc}}^2 = \\dfrac{2GM}{R} = (1.20 \\times 10^{3})^2$:\n\n$$v^2 = (1.40 \\times 10^{3})^2 - (1.20 \\times 10^{3})^2 = 5.20 \\times 10^{5} \\implies v = 7.21 \\times 10^{2}\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Average gravitational field strength between P and Q",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $g = \\dfrac{\\Delta V}{\\Delta r}$ with $\\Delta V = \\dfrac{\\Delta E_{\\text{k}}}{m} = \\dfrac{1}{2}(v_{\\text{P}}^2 - v_{\\text{Q}}^2)$ (or energy conservation $\\dfrac{1}{2}mv_{\\text{P}}^2 - \\dfrac{1}{2}mv_{\\text{Q}}^2 = mg\\Delta r$):\n\n$$g = \\frac{(1.10 \\times 10^{3})^2 - (1.05 \\times 10^{3})^2}{2 \\times 2.15 \\times 10^{4}} = 2.50\\ \\text{N kg}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Escape speed from the 40-solar-mass body",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$v_{\\text{esc}} = \\sqrt{\\frac{2GM}{R}} = \\sqrt{\\frac{2 \\times 6.67 \\times 10^{-11} \\times (40 \\times 2.0 \\times 10^{30})}{1.15 \\times 10^{5}}} = 3.04 \\times 10^{8}\\ \\text{m s}^{-1}\\ (\\approx 3 \\times 10^{8}\\ \\text{m s}^{-1})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Significance of $v_{\\text{esc}} \\ge c$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The escape speed is equal to or greater than the speed of light $c$.\n- Light (or any material object) cannot escape from this body, so the object is a **black hole**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Main fusion product in main-sequence stars",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Helium**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Hydrostatic equilibrium in main-sequence stars",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The (inward) **gravitational pressure** (or gravitational force)\n- is balanced by the (outward) **radiation and thermal gas pressure**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Energy released in oxygen–oxygen fusion",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Mass defect:\n\n$$\\Delta m = 2(15.9949) - 27.9769 - 4.0026 = 0.0103\\ u$$\n\nEnergy released:\n\n$$Q = 0.0103 \\times 931.5 = 9.6\\ \\text{MeV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Why oxygen fusion only occurs in very massive stars",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- High-$Z$ nuclei (oxygen, $Z = 8$) experience a large **Coulomb/electrostatic repulsion** barrier.\n- Overcoming this barrier requires extremely **high core temperatures** that are only reached in very massive stars.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Why fusion stops at iron",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Iron is at the peak of the binding energy per nucleon curve (highest binding energy per nucleon), so fusion of elements heavier than iron would **absorb energy** rather than release it.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iv)",
+        "title": "Evolutionary fate of $\\lambda$ Cephei ($50\\ M_{\\odot}$)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- It is / will become a **supergiant** and then explode in a **supernova**.\n- Its remnant will collapse into a **neutron star or black hole**.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) minimum speed to reach infinity; (a)(ii) $7.21 \\times 10^{2}\\ \\text{m s}^{-1}$; (a)(iii) $2.50\\ \\text{N kg}^{-1}$; (b)(i) $3.04 \\times 10^{8}\\ \\text{m s}^{-1}$; (b)(ii) $v_{\\text{esc}} \\ge c$, so light cannot escape (black hole); (c)(i) helium; (c)(ii) inward gravitational pressure balanced by outward radiation/thermal pressure; (d)(i) $9.6\\ \\text{MeV}$; (d)(ii) high-$Z$ repulsion needs extreme core temperatures; (d)(iii) iron has peak BE/nucleon so heavier fusion absorbs energy; (d)(iv) supergiant $\\to$ supernova $\\to$ neutron star/black hole",
+    "msNotes": "In (a)(i), 'minimum' (or equivalent) is essential; do not allow 'escape from orbit'. In (b)(i), full substitution or 3+ sf required for MP2. In (c)(ii), accept forces instead of pressures.",
+    "syllabus2025Fit": "native"
+  }
+]

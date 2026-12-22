@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile IBfolio problem batches across all 7 IB subjects into data/<subject>/bundle.js,
+"""Compile IBfolio problem batches across all IB subjects into data/<subject>/bundle.js,
 data/<subject>/all_problems.json, data/catalog.js, data/catalog.json, subjects.js,
 and backwards-compatible data/bundle.js + data/all_problems.json (Math AA)."""
 import argparse
@@ -80,7 +80,7 @@ def load_subjects():
 def sync_subjects_js(subjects):
     """Keep subjects.js in sync with data/subjects.json."""
     js = "\n".join([
-        "// Auto-synced from data/subjects.json (single source of truth for all 7 IBfolio subjects).",
+        "// Auto-synced from data/subjects.json (single source of truth for all IBfolio subjects).",
         "// Works identically over HTTP(S) and file://.",
         "window.IBFOLIO_BUNDLES = window.IBFOLIO_BUNDLES || {};",
         "window.IBFOLIO_SUBJECTS = " + json.dumps(subjects, ensure_ascii=False) + ";",
@@ -88,16 +88,16 @@ def sync_subjects_js(subjects):
         "window.IBfolioSubjects = {",
         "  all: () => window.IBFOLIO_SUBJECTS,",
         "  get: id => window.IBFOLIO_SUBJECT_MAP.get(id) || null,",
-        "  papersFor(subject, level) {",
+        "  papersFor(subject, level, era = 'all') {",
         "    if (!subject) return [];",
         "    const hl = level === 'hl';",
-        "    return subject.papers.filter(p => hl || !p.hlOnly);",
+        "    return subject.papers.filter(p => (hl || !p.hlOnly) && (era === 'all' || !p.era || p.era === era));",
         "  },",
-        "  topicsFor(subject, level) {",
+        "  topicsFor(subject, level, includeLegacy = false) {",
         "    if (!subject) return [];",
         "    const hl = level === 'hl';",
         "    return subject.topics",
-        "      .filter(t => hl || t.level !== 'HL')",
+        "      .filter(t => (includeLegacy || !t.legacy) && (hl || t.level !== 'HL'))",
         "      .map(t => ({ ...t, subtopics: t.subtopics.filter(sub => hl || sub.level !== 'HL') }))",
         "      .filter(t => t.subtopics.length > 0);",
         "  },",
@@ -195,7 +195,7 @@ def build_subtopic_lookup(subject):
                 "topic": tnum,
                 "level": s.get("level", t.get("level", "SL")),
             }
-            m = re.search(r"(\d+\.\d+)", code)
+            m = re.match(r"^(?:(?:SL|AHL)\s+)?(\d+\.\d+)$", code)
             if m:
                 num_to_code[m.group(1)] = code
             if code.lower().startswith("opt "):
@@ -222,10 +222,28 @@ def normalize_subtopic(raw_code, raw_topic, sub_meta, num_to_code, first_sub_by_
 
 
 def sub_sort_key(code):
-    m = re.search(r"(\d+)\.(\d+)", str(code))
+    s = str(code)
+    # 2025 Tools & Experimental Skills sort after Themes / Structure & Reactivity
+    m = re.fullmatch(r"T\.(\d+)", s)
     if m:
-        return (int(m.group(1)), int(m.group(2)), str(code))
-    return (99, 99, str(code))
+        return (190, int(m.group(1)), s)
+    # Chemistry 2025 syllabus codes: S1.1-S3.2 then R1.1-R3.4 after numbered topics and options
+    m = re.fullmatch(r"([SR])(\d+)\.(\d+)", s)
+    if m:
+        base = 110 if m.group(1) == "S" else 120
+        return (base + int(m.group(2)), int(m.group(3)), s)
+    # Biology 2025 syllabus codes: A1.1-D4.3 after numbered topics and options
+    m = re.fullmatch(r"([A-D])(\d+)\.(\d+)", s)
+    if m:
+        return (130 + (ord(m.group(1)) - ord("A")) * 10 + int(m.group(2)), int(m.group(3)), s)
+    m = re.search(r"(\d+)\.(\d+)", s)
+    if m:
+        return (int(m.group(1)), int(m.group(2)), s)
+    # Lettered themes from newer syllabi (e.g. Physics 2025 "A.1"–"E.5") sort after numbered topics and options
+    m = re.fullmatch(r"([A-Z])\.(\d+)", s)
+    if m:
+        return (100 + ord(m.group(1)) - ord("A"), int(m.group(2)), s)
+    return (99, 99, s)
 
 
 def collect_batch_files(subject_id):
@@ -354,7 +372,9 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
             p["marks"] = int(p.get("marks") or (1 if p.get("questionType") == "mcq" else 6))
             p["paper"] = paper_code
             p["calculator"] = bool(p.get("calculator", paper_def.get("calculator", True)))
-            if subject.get("hasSections"):
+            if paper_def.get("hasSections") is False:
+                p["section"] = ""
+            elif subject.get("hasSections"):
                 raw_sec = str(p.get("section", "")).upper()
                 if raw_sec in ("A", "B", "C"):
                     p["section"] = raw_sec
@@ -414,13 +434,15 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
             "problemIds": [x["id"] for x in items],
         })
 
-    # Generate subject-appropriate mock presets (no Monday P2 hardcoding)
+    # Generate subject-appropriate mock presets using active (non-retired) problems
+    active_problems = [p for p in problems if p.get("syllabus2025Fit") != "retired"]
+    retired_count = len(problems) - len(active_problems)
     mock_presets = []
     for paper in subject["papers"]:
         pcode = paper["code"]
         if not paper.get("hlOnly") and paper.get("slMarks"):
             m = pick_mock(
-                problems,
+                active_problems,
                 f"Full {subject['shortName']} SL — {paper['label']}",
                 f"Authentic SL {paper['label']} spanning all SL topics.",
                 paper["slMarks"],
@@ -433,7 +455,7 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
                 mock_presets.append(m)
         if paper.get("hlMarks"):
             m = pick_mock(
-                problems,
+                active_problems,
                 f"Full {subject['shortName']} HL — {paper['label']}",
                 f"Full HL {paper['label']} combining SL core and HL extensions.",
                 paper["hlMarks"],
@@ -446,9 +468,11 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
                 mock_presets.append(m)
 
     for t in subject["topics"]:
+        if t.get("legacy"):
+            continue
         tnum = t["topic"]
         m = pick_mock(
-            problems,
+            active_problems,
             f"{t['short']} Mock — {t['name']}",
             f"Focused topic practice across {t['name']}.",
             36,
@@ -460,22 +484,24 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
             m["topic"] = tnum
             mock_presets.append(m)
 
-    sl_count = sum(1 for p in problems if p["level"] != "HL")
-    hl_only_count = sum(1 for p in problems if p["level"] == "HL")
-    paper_counts = {paper["code"]: sum(1 for p in problems if p["paper"] == paper["code"]) for paper in subject["papers"]}
+    sl_count = sum(1 for p in active_problems if p["level"] != "HL")
+    hl_only_count = sum(1 for p in active_problems if p["level"] == "HL")
+    paper_counts = {paper["code"]: sum(1 for p in active_problems if p["paper"] == paper["code"]) for paper in subject["papers"]}
 
     bundle = {
         "meta": {
             "subject": sid,
             "title": f"IB {subject['name']} — Questionbank & Mock Platform",
-            "totalProblems": len(problems),
+            "totalProblems": len(active_problems),
+            "allProblemsCount": len(problems),
+            "retiredCount": retired_count,
             "slCount": sl_count,
             "hlOnlyCount": hl_only_count,
-            "pastPaperCount": sum(1 for p in problems if p["sourceType"] == "past-paper"),
-            "questionbankCount": sum(1 for p in problems if p["sourceType"] == "questionbank"),
+            "pastPaperCount": sum(1 for p in active_problems if p["sourceType"] == "past-paper"),
+            "questionbankCount": sum(1 for p in active_problems if p["sourceType"] == "questionbank"),
             "paperCounts": paper_counts,
-            "missingMsCount": sum(1 for p in problems if not p["msAvailable"]),
-            "topicCounts": {str(k): v for k, v in Counter(p["topic"] for p in problems).items()},
+            "missingMsCount": sum(1 for p in active_problems if not p["msAvailable"]),
+            "topicCounts": {str(k): v for k, v in Counter(p["topic"] for p in active_problems).items()},
             "batchesLoaded": [label for label, _ in batch_files],
         },
         "topics": subject["topics"],
@@ -507,10 +533,12 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
             f.write(";\nwindow.IB_MATH_PLATFORM_DATA = window.IBFOLIO_BUNDLES['math-aa'];\n")
 
     summary = {
-        "totalProblems": len(problems),
+        "totalProblems": len(active_problems),
+        "retiredCount": retired_count,
         "slCount": sl_count,
         "hlOnlyCount": hl_only_count,
         "pastPaperCount": bundle["meta"]["pastPaperCount"],
+        "pastPaperSlCount": sum(1 for p in active_problems if p["sourceType"] == "past-paper" and p["level"] != "HL"),
         "questionbankCount": bundle["meta"]["questionbankCount"],
         "paperCounts": paper_counts,
         "topicCounts": bundle["meta"]["topicCounts"],

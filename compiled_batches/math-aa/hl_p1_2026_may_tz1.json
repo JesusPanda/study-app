@@ -1,394 +1,8 @@
 [
  {
-  "id": "math-aa-hl-2026-May-P1-TZ1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 1,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 2,
-  "subtopic": "SL 2.6",
-  "archetype": "Quadratic Functions",
-  "difficulty": "Easy",
-  "pdfFile": "2026-May-P1-TZ1.pdf",
-  "pdfPage": 3,
-  "msFile": "2026-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the function $f(x)=3(x-2)(x-q)$, where $x\\in\\mathbb{R}$ and $q$ is a real constant. The axis of symmetry of the graph of $f$ has equation $x=4$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Show that $q=6$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the coordinates of the vertex of the graph of $f$."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "Hence, write down the range of $f$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Axis lies midway between the roots",
-    "marks": [
-     "(A1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "Roots $2$ and $q$: $\\frac12(2+q)=4\\Rightarrow q=6$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Evaluate $f(4)$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$f(4)=3(2)(-2)=-12$, vertex $(4,-12)$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Range",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$f(x)\\ge-12$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $(4,-12)$ &nbsp; (c) $f(x)\\ge-12$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2026-May-P1-TZ1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 2,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.9",
-  "archetype": "Kinematics",
-  "difficulty": "Easy",
-  "pdfFile": "2026-May-P1-TZ1.pdf",
-  "pdfPage": 4,
-  "msFile": "2026-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A particle $P$ is travelling along a straight line, with displacement measured relative to a point O on the line. The velocity, $v\\ \\mathrm{m\\,s^{-1}}$, of the particle at time $t$ seconds is given by $v=\\dfrac1{t+1}+e^{-t}$, where $t\\ge0$. Initially the particle is at O.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find $\\displaystyle\\int\\left(\\frac1{t+1}+e^{-t}\\right)dt$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find an expression for the displacement, $s$ metres, in terms of $t$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Integrate",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$\\ln(t+1)-e^{-t}+c$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Definite integral from $0$",
-    "marks": [
-     "(M1)",
-     "M1"
-    ],
-    "contentLatex": "$s=\\left[\\ln(u+1)-e^{-u}\\right]_0^t=\\ln(t+1)-e^{-t}-(0-1)$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Simplify",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$s=\\ln(t+1)-e^{-t}+1$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $s=\\ln(t+1)-e^{-t}+1$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 5.5"
-  ]
- },
- {
-  "id": "math-aa-hl-2026-May-P1-TZ1-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ1 · Q3",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 3,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.3",
-  "archetype": "Geometric Sequences & Series",
-  "difficulty": "Easy",
-  "pdfFile": "2026-May-P1-TZ1.pdf",
-  "pdfPage": 5,
-  "msFile": "2026-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider a geometric sequence, $u_n$, with common ratio $r$, where each term in the sequence is positive. It is given that $u_6=1.6\\times10^5$ and $u_8=6.4\\times10^5$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find the value of $r$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find the value of $u_1$, giving your answer in the form $a\\times10^k$, where $1\\le a<10$ and $k\\in\\mathbb{Z}$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Ratio of two terms apart",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$r^2=\\dfrac{6.4\\times10^5}{1.6\\times10^5}=4\\Rightarrow r=2$ (terms positive)",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Work back",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$u_1\\cdot2^5=1.6\\times10^5\\Rightarrow u_1=5000=5\\times10^3$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $r=2$ &nbsp; (b) $5\\times10^3$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 1.1"
-  ]
- },
- {
-  "id": "math-aa-hl-2026-May-P1-TZ1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 4,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.7",
-  "archetype": "Laws of Exponents & Logarithms",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P1-TZ1.pdf",
-  "pdfPage": 6,
-  "msFile": "2026-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 4,
-    "promptLatex": "Show that $\\log_{25}(81x^2)=\\log_59+\\log_5x$ for $x>0$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Hence, solve the equation $\\log_5\\sqrt[3]x=\\log_{25}(81x^2)-\\log_54$, where $x>0$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Change of base and power rule",
-    "marks": [
-     "M1",
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$\\log_{25}(81x^2)=\\dfrac{\\log_5(9x)^2}{\\log_525}=\\dfrac{2\\log_5(9x)}2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Product rule",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$=\\log_5(9x)=\\log_59+\\log_5x$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Combine",
-    "marks": [
-     "(M1)"
-    ],
-    "contentLatex": "$\\log_5x^{\\frac13}=\\log_5\\dfrac{9x}4$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$x^{\\frac13}=\\dfrac{9x}4\\Rightarrow x^{\\frac23}=\\dfrac49\\Rightarrow x=\\dfrac8{27}$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $x=\\frac8{27}$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2026-May-P1-TZ1-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ1 · Q5",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 5,
-  "section": "A",
-  "marks": 9,
-  "calculator": false,
-  "topic": 4,
-  "subtopic": "SL 4.6",
-  "archetype": "Venn & Tree Diagrams",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P1-TZ1.pdf",
-  "pdfPage": 8,
-  "msFile": "2026-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider two events, $A$ and $B$. It is given that $\\mathrm P(A\\cap B')=\\dfrac{5+x}{24}$, $\\mathrm P(A\\cap B)=\\dfrac{7-x}{12}$ and $\\mathrm P(A'\\cap B)=\\dfrac16$, where $0\\le x\\le7$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Show that $\\mathrm P(A)=\\dfrac{19-x}{24}$."
-   },
-   {
-    "label": "(b)",
-    "marks": 6,
-    "promptLatex": "It is given that $A$ and $B$ are independent. Find the possible values of $x$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Venn diagram",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$\\mathrm P(A)=\\dfrac{5+x}{24}+\\dfrac{2(7-x)}{24}=\\dfrac{19-x}{24}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "$\\mathrm P(B)$",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\mathrm P(B)=\\dfrac{7-x}{12}+\\dfrac16=\\dfrac{9-x}{12}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Independence",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{7-x}{12}=\\dfrac{19-x}{24}\\cdot\\dfrac{9-x}{12}\\Rightarrow168-24x=x^2-28x+171\\Rightarrow x^2-4x+3=0$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$x=1$ or $x=3$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $x=1,\\ 3$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 2.7"
-  ]
- },
- {
   "id": "math-aa-hl-2026-May-P1-TZ1-Q6",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2026 May P1 TZ1 · Q6",
   "sourceType": "past-paper",
   "year": 2026,
@@ -445,12 +59,15 @@
    }
   ],
   "finalAnswerLatex": "$r=\\sqrt{60}$",
-  "msNotes": ""
+  "msNotes": "",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ1-Q7",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2026 May P1 TZ1 · Q7",
   "sourceType": "past-paper",
   "year": 2026,
@@ -509,7 +126,10 @@
    }
   ],
   "finalAnswerLatex": "(a) $0.48$ &nbsp; (b) $0.75$",
-  "msNotes": ""
+  "msNotes": "",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ1-Q8",
@@ -587,7 +207,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 1.14"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ1-Q9",
@@ -679,132 +300,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 3.13"
-  ]
- },
- {
-  "id": "math-aa-hl-2026-May-P1-TZ1-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ1 · Q10",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 10,
-  "section": "B",
-  "marks": 15,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.7",
-  "archetype": "Second Derivative & Curve Behaviour",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P1-TZ1.pdf",
-  "pdfPage": 14,
-  "msFile": "2026-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the function $f(x)=ax^3+bx^2+cx+d$, where $x\\in\\mathbb{R}$ and where $a,b,c$ and $d$ are real constants. The graph of $f$ has a point of inflexion at $(-2,\\,-2c+d+24)$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 6,
-    "promptLatex": "Show that $a=\\frac32$ and $b=9$."
-   },
-   {
-    "label": "(b)",
-    "marks": 7,
-    "promptLatex": "It is given that the tangents to the graph of $f$ at $x=-3$ and $x=k$ are horizontal. (i) Show that $c=\\frac{27}2$. (ii) Find the value of $k$. (iii) State whether $f$ has a local maximum or a local minimum at $x=k$, justifying your answer."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "The graph of $f$ intersects the $y$-axis at the point P. Show that the tangent to the graph of $f$ at $x=-3$ passes through P."
-   }
   ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "$f''(-2)=0$",
-    "marks": [
-     "(A1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$f''(x)=6ax+2b\\Rightarrow-12a+2b=0$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Point on the curve",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$-8a+4b-2c+d=-2c+d+24\\Rightarrow-2a+b=6$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Solve",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$b=6a\\Rightarrow4a=6\\Rightarrow a=\\frac32$, $b=9$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "$f'(-3)=0$",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$f'(x)=\\frac92x^2+18x+c$: $\\frac{81}2-54+c=0\\Rightarrow c=\\frac{27}2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Other root of $f'$",
-    "marks": [
-     "(A1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\frac92k^2+18k+\\frac{27}2=0\\Rightarrow k^2+4k+3=0\\Rightarrow k=-1$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Second derivative test",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$f''(-1)=-9+18=9>0$, so a local minimum",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Horizontal tangent at $x=-3$",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$f(-3)=-\\frac{81}2+81-\\frac{81}2+d=d$, so the tangent is $y=d$, which passes through $\\mathrm P(0,d)$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b)(ii) $k=-1$ &nbsp; (iii) local minimum",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 5.6",
-   "SL 5.4"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ1-Q11",
@@ -964,7 +461,8 @@
    "AHL 3.9",
    "SL 3.8",
    "SL 5.6"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ1-Q12",
@@ -981,8 +479,8 @@
   "marks": 18,
   "calculator": false,
   "topic": 5,
-  "subtopic": "AHL 5.18",
-  "archetype": "Homogeneous & Integrating Factor DEs",
+  "subtopic": "AHL 5.17",
+  "archetype": "First-Order Differential Equations & Euler's Method",
   "difficulty": "Hard",
   "pdfFile": "2026-May-P1-TZ1.pdf",
   "pdfPage": 16,
@@ -1102,6 +600,10 @@
   "secondarySubtopics": [
    "AHL 1.11",
    "AHL 5.15"
-  ]
+  ],
+  "legacySubtopic": "AHL 5.18",
+  "legacyTopic": 5,
+  "remapNote": "Moved from AHL 5.18 (Homogeneous & Integrating Factor DEs) to AHL 5.17 (First-Order Differential Equations & Euler's Method): that is what most marks assess.",
+  "syllabus": "2021"
  }
 ]

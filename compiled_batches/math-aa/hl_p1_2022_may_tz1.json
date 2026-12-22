@@ -2,7 +2,7 @@
  {
   "id": "math-aa-hl-2022-May-P1-TZ1-Q1",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2022 May P1 TZ1 · Q1",
   "sourceType": "past-paper",
   "year": 2022,
@@ -57,321 +57,15 @@
    }
   ],
   "finalAnswerLatex": "$4$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2022-May-P1-TZ1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P1 TZ1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 2,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 4,
-  "subtopic": "SL 4.4",
-  "archetype": "Correlation & Regression (y on x)",
-  "difficulty": "Easy",
-  "pdfFile": "2022-May-P1-TZ1.pdf",
-  "pdfPage": 4,
-  "msFile": "2022-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2022-May-P1-TZ1_p4.png"
-  ],
-  "statementLatex": "A survey at a swimming pool is given to one adult in each family. The age of the adult, $a$ years old, and of their eldest child, $c$ years old, are recorded. The ages of the eldest child are summarized in the box and whisker diagram (minimum $2$, $Q_1=6$, median $7$, $Q_3=10$, maximum $18$).",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find the largest value of $c$ that would not be considered an outlier."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "The regression line of $a$ on $c$ is $a=\\frac74c+20$. The regression line of $c$ on $a$ is $c=\\frac12a-9$. (i) One of the adults surveyed is $42$ years old. Estimate the age of their eldest child. (ii) Find the mean age of all the adults surveyed."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Upper fence",
-    "marks": [
-     "(A1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm{IQR}=10-6=4$; $Q_3+1.5\\times\\mathrm{IQR}=10+6=16$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Use the line of $c$ on $a$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$c=\\frac12(42)-9=12$ years old",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Both regression lines pass through $(\\bar c,\\bar a)$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$a=\\frac74\\left(\\frac a2-9\\right)+20\\Rightarrow\\frac a8=\\frac{17}4\\Rightarrow\\bar a=34$ years old",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $16$ &nbsp; (b)(i) $12$ &nbsp; (ii) $34$",
   "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.3"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-May-P1-TZ1-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P1 TZ1 · Q3",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 3,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 3,
-  "subtopic": "SL 3.8",
-  "archetype": "Solving Trigonometric Equations",
-  "difficulty": "Medium",
-  "pdfFile": "2022-May-P1-TZ1.pdf",
-  "pdfPage": 5,
-  "msFile": "2022-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the functions $f(x)=\\sqrt3\\sin x+\\cos x$ where $0\\le x\\le\\pi$ and $g(x)=2x$ where $x\\in\\mathbb{R}$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find $(f\\circ g)(x)$."
-   },
-   {
-    "label": "(b)",
-    "marks": 5,
-    "promptLatex": "Solve the equation $(f\\circ g)(x)=2\\cos2x$ where $0\\le x\\le\\pi$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Compose",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$(f\\circ g)(x)=f(2x)=\\sqrt3\\sin2x+\\cos2x$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Rearrange",
-    "marks": [
-     "M1",
-     "(A1)"
-    ],
-    "contentLatex": "$\\sqrt3\\sin2x=\\cos2x\\Rightarrow\\tan2x=\\dfrac1{\\sqrt3}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Reference angle",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\arctan\\frac1{\\sqrt3}=\\frac\\pi6$, so $2x=\\frac\\pi6,\\frac{7\\pi}6$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solutions",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$$x=\\frac\\pi{12},\\ \\frac{7\\pi}{12}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $\\sqrt3\\sin2x+\\cos2x$ &nbsp; (b) $x=\\dfrac\\pi{12},\\dfrac{7\\pi}{12}$",
-  "msNotes": "Final A1 not awarded if extra solutions are given; A1A0 for answers in degrees.",
-  "secondarySubtopics": [
-   "SL 2.5"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-May-P1-TZ1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P1 TZ1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 4,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.6",
-  "archetype": "Chain, Product & Quotient Rules",
-  "difficulty": "Medium",
-  "pdfFile": "2022-May-P1-TZ1.pdf",
-  "pdfPage": 6,
-  "msFile": "2022-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the curve with equation $y=(2x-1)e^{kx}$, where $x\\in\\mathbb{R}$ and $k\\in\\mathbb{Q}$. The tangent to the curve at the point where $x=1$ is parallel to the line $y=5e^kx$. Find the value of $k$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Product rule",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{dy}{dx}=(2x-1)ke^{kx}+2e^{kx}$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Gradient at $x=1$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{dy}{dx}\\Big|_{x=1}=ke^k+2e^k$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Parallel lines have equal gradient",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$ke^k+2e^k=5e^k\\Rightarrow k=3$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$k=3$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 5.4"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-May-P1-TZ1-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P1 TZ1 · Q5",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 5,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 3,
-  "subtopic": "SL 3.7",
-  "archetype": "Sinusoidal Modelling",
-  "difficulty": "Medium",
-  "pdfFile": "2022-May-P1-TZ1.pdf",
-  "pdfPage": 7,
-  "msFile": "2022-May-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider $f(x)=4\\sin x+2.5$ and $g(x)=4\\sin\\left(x-\\dfrac{3\\pi}2\\right)+2.5+q$, where $x\\in\\mathbb{R}$ and $q>0$. The graph of $g$ is obtained by two transformations of the graph of $f$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Describe these two transformations."
-   },
-   {
-    "label": "(b)",
-    "marks": 5,
-    "promptLatex": "The $y$-intercept of the graph of $g$ is at $(0,r)$. Given that $g(x)\\ge7$, find the smallest value of $r$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Transformations",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "Horizontal translation by $\\frac{3\\pi}2$ to the right and vertical translation by $q$ upwards, i.e. translation by $\\begin{pmatrix}\\frac{3\\pi}2\\\\q\\end{pmatrix}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Minimum of $g$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "The minimum of $4\\sin\\left(x-\\frac{3\\pi}2\\right)$ is $-4$, so $-4+2.5+q\\ge7\\Rightarrow q\\ge8.5$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "$y$-intercept",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$r=g(0)=4\\sin\\left(-\\frac{3\\pi}2\\right)+2.5+q=4+2.5+q$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Smallest value",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$r=4+2.5+8.5=15$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $15$",
-  "msNotes": "Do not accept 'move' for translation. Alternatively note $g(x)=4\\cos x+2.5+q$, whose $y$-intercept is a maximum: $r=2(4)+7=15$.",
-  "secondarySubtopics": [
-   "SL 2.11"
-  ]
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-May-P1-TZ1-Q6",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2022 May P1 TZ1 · Q6",
   "sourceType": "past-paper",
   "year": 2022,
@@ -426,7 +120,10 @@
    }
   ],
   "finalAnswerLatex": "$n=4k$, $k\\in\\mathbb{Z}^+$",
-  "msNotes": "Do not accept a finite list $n=4,8,12$ without indicating the pattern continues."
+  "msNotes": "Do not accept a finite list $n=4,8,12$ without indicating the pattern continues.",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-May-P1-TZ1-Q7",
@@ -519,7 +216,8 @@
   "msNotes": "A substitution such as $u=4-3x^2$ may be used in (b).",
   "secondarySubtopics": [
    "AHL 5.16"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-May-P1-TZ1-Q8",
@@ -536,8 +234,8 @@
   "marks": 6,
   "calculator": false,
   "topic": 1,
-  "subtopic": "SL 1.6",
-  "archetype": "Simple Deductive Proof",
+  "subtopic": "AHL 1.15",
+  "archetype": "Proof by Induction & Contradiction",
   "difficulty": "Medium",
   "pdfFile": "2022-May-P1-TZ1.pdf",
   "pdfPage": 10,
@@ -590,9 +288,10 @@
   ],
   "finalAnswerLatex": "Proof by contradiction.",
   "msNotes": "Maximum M1A0A0(A0)R1R1 if identical or consecutive odd numbers are used for $a$ and $b$.",
-  "secondarySubtopics": [
-   "AHL 1.15"
-  ]
+  "legacySubtopic": "SL 1.6",
+  "legacyTopic": 1,
+  "remapNote": "Moved from SL 1.6 (Simple Deductive Proof) to AHL 1.15 (Proof by Induction & Contradiction): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-May-P1-TZ1-Q9",
@@ -609,8 +308,8 @@
   "marks": 6,
   "calculator": false,
   "topic": 1,
-  "subtopic": "AHL 1.13",
-  "archetype": "Polar & Euler Forms of Complex Numbers",
+  "subtopic": "AHL 1.12",
+  "archetype": "Complex Numbers (Cartesian Form)",
   "difficulty": "Medium",
   "pdfFile": "2022-May-P1-TZ1.pdf",
   "pdfPage": 11,
@@ -666,13 +365,17 @@
   "finalAnswerLatex": "(a) $(1+b^2)-i\\,b(1+b^2)$ &nbsp; (b) $b=-1$",
   "msNotes": "",
   "secondarySubtopics": [
-   "AHL 1.12"
-  ]
+   "AHL 1.13"
+  ],
+  "legacySubtopic": "AHL 1.13",
+  "legacyTopic": 1,
+  "remapNote": "Moved from AHL 1.13 (Polar & Euler Forms of Complex Numbers) to AHL 1.12 (Complex Numbers (Cartesian Form)): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-May-P1-TZ1-Q10",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2022 May P1 TZ1 · Q10",
   "sourceType": "past-paper",
   "year": 2022,
@@ -807,7 +510,10 @@
    "SL 1.2",
    "SL 1.3",
    "SL 1.7"
-  ]
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-May-P1-TZ1-Q11",
@@ -824,8 +530,8 @@
   "marks": 15,
   "calculator": false,
   "topic": 3,
-  "subtopic": "AHL 3.17",
-  "archetype": "Vector, Parametric & Cartesian Equations of Planes",
+  "subtopic": "AHL 3.18",
+  "archetype": "Intersections of Lines & Planes",
   "difficulty": "Hard",
   "pdfFile": "2022-May-P1-TZ1.pdf",
   "pdfPage": 12,
@@ -936,9 +642,13 @@
   "finalAnswerLatex": "(b)(ii) $\\boldsymbol r=(1,-2,0)+\\lambda(1,5,3)$ &nbsp; (c) $\\dfrac{\\sqrt{94}}2$",
   "msNotes": "Any multiple of the direction vector is accepted. The final R1 in (a) needs at least the initial M1.",
   "secondarySubtopics": [
-   "AHL 3.18",
-   "AHL 3.16"
-  ]
+   "AHL 3.16",
+   "AHL 3.17"
+  ],
+  "legacySubtopic": "AHL 3.17",
+  "legacyTopic": 3,
+  "remapNote": "Moved from AHL 3.17 (Vector, Parametric & Cartesian Equations of Planes) to AHL 3.18 (Intersections of Lines & Planes): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-May-P1-TZ1-Q12",
@@ -1109,6 +819,7 @@
   "msNotes": "In (e), l'Hôpital's rule applied three times is also accepted.",
   "secondarySubtopics": [
    "AHL 5.13"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

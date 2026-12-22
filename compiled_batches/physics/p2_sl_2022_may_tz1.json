@@ -1,0 +1,556 @@
+[
+  {
+    "id": "phys-sl-2022-May-P2-TZ1-Q1",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 May 2022.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 2 TZ1 May 2022 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2022 May P2 TZ1 (SL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 15,
+    "topic": 14,
+    "subtopic": "A.2",
+    "archetype": "Friction, Equilibrium & Inclined Planes",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2022-May-P2-TZ1_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-sl-2022-May-P2-TZ1_Q1_p6_fig1.png"
+    ],
+    "statementLatex": "A student uses a load to pull a box up a ramp inclined at $30^{\\circ}$. A string of constant length and negligible mass connects the box to the load that falls vertically. The string passes over a pulley that runs on a frictionless axle. Friction acts between the base of the box and the ramp. Air resistance is negligible.\n\nThe load has a mass of $3.5\\ \\text{kg}$ and is initially $0.95\\ \\text{m}$ above the floor. The mass of the box is $1.5\\ \\text{kg}$.\n\nThe load is released and accelerates downwards.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline **two** differences between the momentum of the box and the momentum of the load at the same instant."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The vertical acceleration of the load downwards is $2.4\\ \\text{m s}^{-2}$.\n\nCalculate the tension in the string."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Show that the speed of the load when it hits the floor is about $2.1\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "The radius of the pulley is $2.5\\ \\text{cm}$. Calculate the angular speed of rotation of the pulley as the load hits the floor. State your answer to an appropriate number of significant figures."
+      },
+      {
+        "label": "(d)",
+        "marks": 4,
+        "promptLatex": "After the load has hit the floor, the box travels a further $0.35\\ \\text{m}$ along the ramp before coming to rest. Determine the average frictional force between the box and the surface of the ramp."
+      },
+      {
+        "label": "(e)",
+        "marks": 3,
+        "promptLatex": "The student then makes the ramp horizontal and applies a constant horizontal force to the box. The force is just large enough to start the box moving. The force continues to be applied after the box begins to move. The diagram shows the box on the horizontal surface with the constant force acting towards the pulley.\n\nExplain, with reference to the frictional force acting, why the box accelerates once it has started to move."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "- The directions of motion differ (the box moves up the ramp, the load moves vertically downwards), so the momenta are in different directions.\n- The magnitudes differ: $p = mv$ and the masses are different ($1.5\\ \\text{kg}$ and $3.5\\ \\text{kg}$) even though the speeds are the same.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "For the load, $ma = mg - T$, so $T = m(g-a) = 3.5(9.81 - 2.4) = 26\\ \\text{N}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)(i)",
+        "contentLatex": "Use $v^2 = u^2 + 2as$ with $u = 0$: $v = \\sqrt{2 \\times 2.4 \\times 0.95} = 2.14\\ \\text{m s}^{-1}$, which is about $2.1\\ \\text{m s}^{-1}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)(ii)",
+        "contentLatex": "The pulley rim moves at the string speed, so $\\omega = \\dfrac{v}{r} = \\dfrac{2.1}{0.025} = 84\\ \\text{rad s}^{-1}$, quoted to 2 significant figures (the data are given to 2 s.f.).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "title": "Part (d)",
+        "contentLatex": "**Alternative 1:** $v^2 = u^2 + 2as$ gives $0 = 2.1^2 - 2a(0.35)$, so $a = 6.3\\ \\text{m s}^{-2}$ (or $x = \\tfrac12(u+v)t$ gives $t = 0.33\\ \\text{s}$).\n\n- Net force $F_{net} = ma = 1.5 \\times 6.3 = 9.45\\ \\text{N}$.\n- Weight component down the ramp $= 1.5 \\times 9.8 \\times \\sin 30^{\\circ} = 7.4\\ \\text{N}$.\n- Friction $=$ net force $-$ weight component $= 9.45 - 7.4 = 2.1\\ \\text{N}$.\n\n**Alternative 2:** kinetic energy lost equals work done by the net force: $\\tfrac12 \\times 1.5 \\times (2.1)^2 = F_{net} \\times 0.35$, giving $F_{net} = 9.45\\ \\text{N}$; then subtract $7.4\\ \\text{N}$ to get $2.1\\ \\text{N}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (e)",
+        "contentLatex": "- The coefficient of static friction is greater than the coefficient of kinetic friction ($\\mu_s > \\mu_k$).\n- So the frictional force once moving (kinetic) is smaller than the maximum static friction that the applied force just matched.\n- There is now a net (unbalanced) forward force, so by $F = ma$ the box accelerates.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) different directions; different magnitudes ($mv$ with different $m$); (b) $26\\ \\text{N}$; (c)(i) $2.14\\ \\text{m s}^{-1}$; (c)(ii) $84\\ \\text{rad s}^{-1}$; (d) $2.1\\ \\text{N}$; (e) kinetic friction is less than static friction, giving a net forward force",
+    "msNotes": "(b) Accept $27\\ \\text{N}$ from $g = 10\\ \\text{m s}^{-2}$. (c)(i) must see substituted values or $v$ to at least 3 s.f. (c)(ii) must be quoted to 2 s.f. (d) Accept $1.95\\ \\text{N}$ from $g = 10\\ \\text{m s}^{-2}$ and $2.42\\ \\text{N}$ from $u = 2.14\\ \\text{m s}^{-1}$.",
+    "legacyTopic": 2,
+    "legacySubtopic": "2.2",
+    "legacyArchetype": "Friction, Equilibrium & Inclined Planes",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9023
+  },
+  {
+    "id": "phys-sl-2022-May-P2-TZ1-Q2",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 May 2022.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 2 TZ1 May 2022 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2022 May P2 TZ1 (SL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 12,
+    "topic": 15,
+    "subtopic": "B.1",
+    "archetype": "Specific Heat Capacity & Latent Heat",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2022-May-P2-TZ1_Q2_p7_fig1.png",
+      "assets/pages/physics/phys-sl-2022-May-P2-TZ1_Q2_p8_fig1.png"
+    ],
+    "statementLatex": "Cold milk enters a small sterilizing unit and flows over an electrical heating element, as shown in the diagram.\n\nThe temperature of the milk is raised from $11\\ {}^{\\circ}\\text{C}$ to $84\\ {}^{\\circ}\\text{C}$. A mass of $55\\ \\text{g}$ of milk enters the sterilizing unit every second.\n\nSpecific heat capacity of milk $= 3.9\\ \\text{kJ kg}^{-1}\\text{K}^{-1}$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Estimate the power input to the heating element. State an appropriate unit for your answer."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Outline whether your answer to (a) is likely to overestimate or underestimate the power input."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Discuss, with reference to the molecules in the liquid, the difference between milk at $11\\ {}^{\\circ}\\text{C}$ and milk at $84\\ {}^{\\circ}\\text{C}$."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "The milk flows out through an insulated metal pipe. The pipe is at a temperature of $84\\ {}^{\\circ}\\text{C}$. A small section of the insulation has been removed from around the pipe (second diagram: the gap in the insulation is $0.56\\ \\text{m}$ long).\n\nState how energy is transferred from the inside of the metal pipe to the outside of the metal pipe."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 3,
+        "promptLatex": "The missing section of insulation is $0.56\\ \\text{m}$ long and the external radius of the pipe is $0.067\\ \\text{m}$. The emissivity of the pipe surface is $0.40$. Determine the energy lost every second from the pipe surface. Ignore any absorption of radiation by the pipe surface."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 2,
+        "promptLatex": "Describe **one** other method by which significant amounts of energy can be transferred from the pipe to the surroundings."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "Energy needed per second $= m c \\Delta T = 0.055 \\times 3900 \\times 73 \\approx 1.6 \\times 10^{4}\\ \\text{J}$ each second, so the power is $16\\ \\text{kW}$ (or $16000\\ \\text{W}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "- It is an underestimate (more power is required).\n- Some energy is transferred as thermal energy to the surroundings (or to the electrical components) rather than to the milk.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)",
+        "contentLatex": "- The temperature is higher, so the internal energy and the average kinetic energy of the molecules is higher (temperature is proportional to average KE).\n- Therefore the average speed of the molecules is higher (also acceptable: more frequent collisions, greater spacing, greater average collision force, weaker intermolecular forces, bonds breaking and reforming faster, molecules vibrating faster).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (d)(i)",
+        "contentLatex": "By conduction through the metal.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (d)(ii)",
+        "contentLatex": "- Use $P = e\\sigma A T^{4}$ with $T = 84 + 273 = 357\\ \\text{K}$.\n- Surface area of the exposed pipe $A = 2\\pi r \\ell = 2\\pi \\times 0.067 \\times 0.56 = 0.236\\ \\text{m}^{2}$.\n- $P = 0.40 \\times 5.67\\times10^{-8} \\times 0.236 \\times 357^{4} \\approx 87\\ \\text{W}$, so $87\\ \\text{J}$ is lost every second.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (d)(iii)",
+        "contentLatex": "- Convection is likely to be a significant loss.\n- Air next to the hot pipe becomes less dense, rises and is replaced by cooler air from elsewhere.\n- Alternatively: conduction of thermal energy from the pipe to the air.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $16\\ \\text{kW}$; (b) underestimate; (c) higher average KE and speed of molecules at $84\\ {}^{\\circ}\\text{C}$; (d)(i) conduction; (d)(ii) $87\\ \\text{W}$ (about $87\\ \\text{J}$ per second); (d)(iii) convection",
+    "msNotes": "(a) MP1 is for substitution into $mc\\Delta T$ regardless of power of ten. Allow any correct unit of power (such as $\\text{J s}^{-1}$ or $\\text{kJ s}^{-1}$) if paired with the correct power of ten. (b) Do not allow the general terms 'energy' or 'power' for MP2. (d)(ii) Allow $85$ to $89\\ \\text{W}$ for MP3; ECF allowed.",
+    "legacyTopic": 3,
+    "legacySubtopic": "3.1",
+    "legacyArchetype": "Specific Heat Capacity & Latent Heat",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9815
+  },
+  {
+    "id": "phys-sl-2022-May-P2-TZ1-Q3",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 3,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 May 2022.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 2 TZ1 May 2022 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2022 May P2 TZ1 (SL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 7,
+    "topic": 16,
+    "subtopic": "C.3",
+    "archetype": "Diffraction & Two-Source Interference",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2022-May-P2-TZ1_Q3_p9_fig1.png",
+      "assets/pages/physics/phys-sl-2022-May-P2-TZ1_Q3_p9_fig2.png"
+    ],
+    "statementLatex": "Two loudspeakers A and B are initially equidistant from a microphone M. The frequency and intensity emitted by A and B are the same. A and B emit sound in phase. A is fixed in position.\n\nB is moved slowly away from M along the line MP. The graph shows the variation with distance travelled by B of the received intensity at M.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Explain why the received intensity varies between maximum and minimum values."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "State and explain the wavelength of the sound measured at M."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "B is placed at the first minimum. The frequency is then changed until the received intensity is again at a maximum.\n\nShow that the lowest frequency at which the intensity maximum can occur is about $3\\ \\text{kHz}$.\n\nSpeed of sound $= 340\\ \\text{m s}^{-1}$"
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "- Moving B creates a path difference between BM and AM.\n- The sound waves from A and B interfere (superpose) at M.\n- Maximum intensity when the waves arrive in phase (path difference $= n\\lambda$); minimum when they arrive $180^{\\circ}$ ($\\pi$) out of phase (path difference $= (n+\\tfrac12)\\lambda$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "- Wavelength $= 26\\ \\text{cm}$ (peak to peak on the graph).\n- The peak-to-peak distance is the extra path difference, which is one wavelength (the distance B moves to be back in phase with A).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)",
+        "contentLatex": "- At the first minimum the path difference is $\\lambda/2 = 13\\ \\text{cm}$ (half of the $26\\ \\text{cm}$ wavelength).\n- For the lowest frequency with a maximum at this fixed path difference, it must equal one wavelength, so the new wavelength is $13\\ \\text{cm}$.\n- $f = \\dfrac{c}{\\lambda} = \\dfrac{340}{0.13} = 2.6\\ \\text{kHz} \\approx 3\\ \\text{kHz}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) path difference from moving B gives interference, maxima in phase and minima out of phase; (b) $26\\ \\text{cm}$; (c) $2.6\\ \\text{kHz}$",
+    "msNotes": "(b) Allow $25$ to $27\\ \\text{cm}$ for MP1. (c) Allow half the wavelength from (b) or from the graph.",
+    "legacyTopic": 4,
+    "legacySubtopic": "4.4",
+    "legacyArchetype": "Diffraction & Two-Source Interference",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9725
+  },
+  {
+    "id": "phys-sl-2022-May-P2-TZ1-Q4",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 4,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 May 2022.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics SL Paper 2 TZ1 May 2022 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2022 May P2 TZ1 (SL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 10,
+    "topic": 15,
+    "subtopic": "B.5",
+    "archetype": "Potential Dividers & Meters",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2022-May-P2-TZ1_Q4_p11_fig1.png"
+    ],
+    "statementLatex": "A power supply is connected to three resistors P, Q and R of fixed value and to an ideal voltmeter. A variable resistor S, formed from a solid cylinder of conducting putty, is also connected in the circuit. Conducting putty is a material that can be moulded so that the resistance of S can be changed by re-shaping it.\n\nIn the circuit shown, P ($40\\ \\Omega$) is in series with R ($60\\ \\Omega$) along the top branch, and Q ($16\\ \\Omega$) is in series with S along the bottom branch; the two branches are in parallel across the supply. The voltmeter is connected between the junction of P and R and the junction of Q and S.\n\nThe resistance values of P, Q and R are $40\\ \\Omega$, $16\\ \\Omega$ and $60\\ \\Omega$ respectively. The emf of the power supply is $6.0\\ \\text{V}$ and its internal resistance is negligible.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate the potential difference across P."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "The voltmeter reads zero. Determine the resistance of S."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 3,
+        "promptLatex": "All the putty is reshaped into a solid cylinder that is four times longer than the original length.\n\nDeduce the resistance of this new cylinder when it has been reshaped."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Outline, without calculation, the change in the total power dissipated in Q and the new cylinder after it has been reshaped."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "**Alternative 1:** potential divider, $V_P = 6.0 \\times \\dfrac{40}{40+60} = 2.4\\ \\text{V}$.\n\n**Alternative 2:** current $= \\dfrac{6}{60+40} = 0.06\\ \\text{A}$, so $V_P = 40 \\times 0.06 = 2.4\\ \\text{V}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "**Alternative 1:** the voltmeter reads zero, so the pd across Q is $2.4\\ \\text{V}$ and $I = 2.4/16 = 0.15\\ \\text{A}$; the pd across S is $6.0 - 2.4 = 3.6\\ \\text{V}$; $R_S = \\dfrac{3.6}{0.15} = 24\\ \\Omega$.\n\n**Alternative 2:** the potentials at the two junctions are equal (balanced bridge), so $\\dfrac{S}{Q} = \\dfrac{R}{P}$, giving $S = \\dfrac{16 \\times 60}{40} = 24\\ \\Omega$.\n\n**Alternative 3:** $I = \\dfrac{40 \\times 0.06}{16} = 0.15\\ \\text{A}$; $6.0 = (16 + S)(0.15)$ gives $S = 24\\ \\Omega$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (c)(i)",
+        "contentLatex": "- Length $\\times 4$ gives resistance $\\times 4$ if the area were unchanged ($R = \\rho L/A$).\n- The volume of putty is constant, so the new cross-sectional area is $A/4$, which multiplies the resistance by a further 4.\n- New resistance $= 16 \\times 24 = 384\\ \\Omega$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)(ii)",
+        "contentLatex": "- The total power in Q and the cylinder has decreased.\n- The resistance of the branch has increased (the same supply pd), so the current decreases ($P = V^{2}/R$, or $P = I^{2}R$ with smaller $I$).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $2.4\\ \\text{V}$; (b) $24\\ \\Omega$; (c)(i) $384\\ \\Omega$; (c)(ii) total power decreases",
+    "msNotes": "(b) ECF allowed for MP3 from an incorrect MP1 or MP2. (c)(ii) Allow the opposite argument as ECF from (c)(i) if a lower resistance was deduced; allow 'power does not change' if there is no change of resistance from (b) to (c)(i).",
+    "legacyTopic": 5,
+    "legacySubtopic": "5.2",
+    "legacyArchetype": "Potential Dividers & Meters",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9934
+  },
+  {
+    "id": "phys-sl-2022-May-P2-TZ1-Q5",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2022,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 5,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 May 2022.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics SL Paper 2 TZ1 May 2022 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2022 May P2 TZ1 (SL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 7,
+    "subtopic": "7.3",
+    "archetype": "Particle Physics, Quarks & Feynman Diagrams",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2022-May-P2-TZ1_Q5_p13_fig1.png"
+    ],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Describe the quark structure of a baryon."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The Feynman diagram shows a possible decay of the $\\text{K}^{+}$ meson (quark content $\\text{u}\\bar{\\text{s}}$) into $\\pi^{+}$, $\\pi^{+}$ and $\\pi^{-}$. A is the point where the strange antiquark decays with emission of a $\\text{W}^{+}$ boson; B is the point where a gluon creates a quark-antiquark pair.\n\nIdentify the interactions that are involved at points A and B in this decay."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The $\\text{K}^{+}$ meson can decay as\n\n$$\\text{K}^{+} \\rightarrow \\mu^{+} + \\nu_{\\mu}.$$\n\nState and explain the interaction that is responsible for this decay."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "- A baryon is made of three quarks (for example up, up, down).\n- Any one further property: integer (zero or one) charge with no fractional charge, held together by the strong force (gluons), half-integer spin, baryon number 1, or colour neutral.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "- A: the decay of the strange antiquark is a weak interaction (a $\\text{W}^{+}$ is exchanged).\n- B: the gluon producing a quark and antiquark ($\\text{d}\\bar{\\text{d}}$ or similar) is a strong interaction.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)",
+        "contentLatex": "- The weak interaction.\n- Strangeness is not conserved, which is only possible in weak interactions (or: the weak interaction changes quark flavour; only the weak interaction has a boson ($\\text{W}^{+}$) to conserve charge; neutrinos are only produced via the weak interaction).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) three quarks, e.g. uud; (b) A weak, B strong; (c) weak interaction",
+    "msNotes": "",
+    "legacyTopic": 7,
+    "legacySubtopic": "7.3",
+    "legacyArchetype": "Particle Physics, Quarks & Feynman Diagrams",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.95
+  }
+]

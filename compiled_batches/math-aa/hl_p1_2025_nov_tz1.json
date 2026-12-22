@@ -1,331 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2025-Nov-P1-TZ1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P1 TZ1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 1,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.2",
-  "archetype": "Arithmetic Sequences & Series",
-  "difficulty": "Easy",
-  "pdfFile": "2025-Nov-P1-TZ1.pdf",
-  "pdfPage": 3,
-  "msFile": "2025-Nov-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The $1$st and $5$th terms of an arithmetic sequence are $36$ and $12$ respectively.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 4,
-    "promptLatex": "Find the $13$th term of this arithmetic sequence."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "The sum of the first $n$ terms of this arithmetic sequence is zero. Find the value of $n$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Common difference",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$12=36+4d\\Rightarrow d=-6$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Term formula",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$u_{13}=36+12(-6)=-36$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Set $S_n=0$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\frac n2\\left(72+(n-1)(-6)\\right)=0\\Rightarrow78-6n=0\\Rightarrow n=13$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $-36$ &nbsp; (b) $n=13$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2025-Nov-P1-TZ1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P1 TZ1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 2,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.7",
-  "archetype": "Laws of Exponents & Logarithms",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P1-TZ1.pdf",
-  "pdfPage": 4,
-  "msFile": "2025-Nov-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Given that $x>7$, show that $\\dfrac x{x^2-8x+7}\\times\\dfrac{x^2-1}{x+1}\\equiv\\dfrac x{x-7}$."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Hence, or otherwise, solve $\\log_2\\left[x(x^2-1)\\right]-1=\\log_2\\left[(x^2-8x+7)(x+1)\\right]$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Factorise",
-    "marks": [
-     "M1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$\\dfrac x{(x-7)(x-1)}\\times\\dfrac{(x-1)(x+1)}{x+1}=\\dfrac x{x-7}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Combine logarithms",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$\\log_2\\left[\\dfrac{x(x^2-1)}{(x^2-8x+7)(x+1)}\\right]=1\\Rightarrow\\log_2\\dfrac x{x-7}=1$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Remove logs and solve",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac x{x-7}=2\\Rightarrow x=14$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $x=14$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 1.5"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-Nov-P1-TZ1-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P1 TZ1 · Q3",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 3,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.11",
-  "archetype": "Areas Under & Between Curves",
-  "difficulty": "Easy",
-  "pdfFile": "2025-Nov-P1-TZ1.pdf",
-  "pdfPage": 5,
-  "msFile": "2025-Nov-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-Nov-P1-TZ1_p5.png",
-   "assets/pages/math-aa/2025-Nov-P1-TZ1_p5b.png"
-  ],
-  "statementLatex": "A line with equation $y=-3x+9$ intersects the axes at the points $\\mathrm P(0,9)$ and $\\mathrm Q(3,0)$. A parabola of the form $y=ax^2+c$, where $a,c\\in\\mathbb{Z}$, also passes through the points P and Q.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "(i) Write down the value of $c$. (ii) Find the value of $a$."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "The region enclosed by the line and the parabola is shaded in the second diagram. Find the area of the shaded region."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "$y$-intercept",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$c=9$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Substitute Q",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$9a+9=0\\Rightarrow a=-1$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Area between curves",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\displaystyle\\int_0^3\\left((9-x^2)-(9-3x)\\right)dx=\\int_0^3\\left(3x-x^2\\right)dx=\\left[\\tfrac32x^2-\\tfrac13x^3\\right]_0^3$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Evaluate",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{27}2-9=\\dfrac92$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $c=9$, $a=-1$ &nbsp; (b) $\\frac92$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 2.6"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-Nov-P1-TZ1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P1 TZ1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 4,
-  "section": "A",
-  "marks": 8,
-  "calculator": false,
-  "topic": 2,
-  "subtopic": "SL 2.6",
-  "archetype": "Quadratic Functions",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P1-TZ1.pdf",
-  "pdfPage": 7,
-  "msFile": "2025-Nov-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "For $x\\in\\mathbb{R}$, the functions $f$ and $g$ are defined by $f(x)=-x^2+4x+p$ and $g(x)=x^2+qx-1$, where $p$ and $q$ are non-zero constants. The graph of $y=f(x)$ has a vertex at A and the graph of $y=g(x)$ has a vertex at B. Points A and B both lie on the line $y=2x-1$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Show that $p=-1$."
-   },
-   {
-    "label": "(b)",
-    "marks": 5,
-    "promptLatex": "Find the value of $q$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Vertex of $f$",
-    "marks": [
-     "(A1)",
-     "(M1)"
-    ],
-    "contentLatex": "$x_{\\mathrm A}=2$, and on the line $y=2(2)-1=3$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Substitute",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$3=-4+8+p\\Rightarrow p=-1$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Vertex of $g$",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$x_{\\mathrm B}=-\\dfrac q2$, $y_{\\mathrm B}=-\\dfrac{q^2}4-1$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "B lies on the line",
-    "marks": [
-     "(M1)",
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$-\\dfrac{q^2}4-1=2\\left(-\\dfrac q2\\right)-1\\Rightarrow q^2-4q=0$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$q=4$ (since $q\\ne0$)",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $q=4$",
-  "msNotes": ""
- },
- {
   "id": "math-aa-hl-2025-Nov-P1-TZ1-Q5",
   "subject": "math-aa",
   "level": "HL",
@@ -400,7 +74,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "SL 1.4"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P1-TZ1-Q6",
@@ -461,7 +136,8 @@
    }
   ],
   "finalAnswerLatex": "$\\alpha=2$, $\\beta=10$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P1-TZ1-Q7",
@@ -478,8 +154,8 @@
   "marks": 8,
   "calculator": false,
   "topic": 5,
-  "subtopic": "AHL 5.18",
-  "archetype": "Homogeneous & Integrating Factor DEs",
+  "subtopic": "AHL 5.17",
+  "archetype": "First-Order Differential Equations & Euler's Method",
   "difficulty": "Medium",
   "pdfFile": "2025-Nov-P1-TZ1.pdf",
   "pdfPage": 10,
@@ -554,7 +230,11 @@
   "msNotes": "",
   "secondarySubtopics": [
    "SL 3.6"
-  ]
+  ],
+  "legacySubtopic": "AHL 5.18",
+  "legacyTopic": 5,
+  "remapNote": "Moved from AHL 5.18 (Homogeneous & Integrating Factor DEs) to AHL 5.17 (First-Order Differential Equations & Euler's Method): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P1-TZ1-Q8",
@@ -640,130 +320,8 @@
   "secondarySubtopics": [
    "SL 2.11",
    "SL 3.7"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-Nov-P1-TZ1-Q9",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P1 TZ1 · Q9",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ1",
-  "qnum": 9,
-  "section": "B",
-  "marks": 14,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.7",
-  "archetype": "Second Derivative & Curve Behaviour",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P1-TZ1.pdf",
-  "pdfPage": 12,
-  "msFile": "2025-Nov-P1-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The function $f$ has a derivative given by $f'(x)=3x^2+12x-15$. The graph of $y=f(x)$ has horizontal tangents at the points where $x=a$ and $x=b$, $a<b$. A sign diagram of $f'$ shows $f'>0$ for $x<a$, $f'<0$ for $a<x<b$ and $f'>0$ for $x>b$. The second derivative $f''(x)$ is zero at $x=c$; a sign diagram of $f''$ shows $f''<0$ for $x<c$ and $f''>0$ for $x>c$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find the value of $a$ and the value of $b$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "State, with a reason, whether there is a local maximum point or a local minimum point on the graph of $y=f(x)$ at $x=a$."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Find the value of $c$."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "State, with a reason, whether there is a point of inflexion on the graph of $y=f(x)$ at $x=c$."
-   },
-   {
-    "label": "(e)",
-    "marks": 4,
-    "promptLatex": "Given that $f(-2)=36$, find $f(x)$."
-   }
   ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Solve $f'(x)=0$",
-    "marks": [
-     "(M1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$3(x+5)(x-1)=0\\Rightarrow a=-5$, $b=1$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Sign change of $f'$",
-    "marks": [
-     "A1",
-     "R1"
-    ],
-    "contentLatex": "Local maximum: $f'$ changes from positive to negative at $x=a$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Second derivative",
-    "marks": [
-     "(A1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$f''(x)=6x+12=0\\Rightarrow c=-2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Concavity changes",
-    "marks": [
-     "A1",
-     "R1"
-    ],
-    "contentLatex": "Yes: $f''$ changes sign at $x=c$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Integrate",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$f(x)=x^3+6x^2-15x+C$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Use $f(-2)=36$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$36=-8+24+30+C\\Rightarrow C=-10$, so $f(x)=x^3+6x^2-15x-10$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $a=-5$, $b=1$ &nbsp; (b) maximum &nbsp; (c) $c=-2$ &nbsp; (e) $x^3+6x^2-15x-10$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 5.5",
-   "SL 5.6"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P1-TZ1-Q10",
@@ -901,7 +459,8 @@
   "secondarySubtopics": [
    "SL 1.9",
    "AHL 5.16"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P1-TZ1-Q11",
@@ -1083,6 +642,7 @@
    "AHL 1.12",
    "AHL 1.13",
    "AHL 3.10"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

@@ -1,413 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2021-May-P2-TZ2-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P2 TZ2 · Q1",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 1,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.4",
-  "archetype": "Correlation & Regression (y on x)",
-  "difficulty": "Easy",
-  "pdfFile": "2021-May-P2-TZ2.pdf",
-  "pdfPage": 3,
-  "msFile": "2021-May-P2-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "At a café, the waiting time between ordering and receiving a cup of coffee depends on the number of customers who have already ordered their coffee and are waiting to receive it.\n\nSarah, a regular customer, visited the café on five consecutive days. The table shows the number of customers, $x$, ahead of Sarah who have already ordered and are waiting to receive their coffee, and Sarah's waiting time, $y$ minutes.\n\n| Number of customers ($x$) | $3$ | $9$ | $11$ | $10$ | $5$ |\n|:-:|:-:|:-:|:-:|:-:|:-:|\n| Sarah's waiting time ($y$) | $6$ | $10$ | $12$ | $11$ | $6$ |\n\nThe relationship between $x$ and $y$ can be modelled by the regression line of $y$ on $x$ with equation $y=ax+b$.\n\nOn another day, Sarah visits the café to order a coffee. Seven customers have already ordered their coffee and are waiting to receive it.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "(i) Find the value of $a$ and the value of $b$. (ii) Write down the value of Pearson's product-moment correlation coefficient, $r$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Interpret, in context, the value of $a$ found in part (a)(i)."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Use the result from part (a)(i) to estimate Sarah's waiting time to receive her coffee."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Regression and correlation",
-    "marks": [
-     "A1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$a=0.805084\\ldots\\approx0.805$, $b=2.88135\\ldots\\approx2.88$ and $r=0.97777\\ldots\\approx0.978$",
-    "gdcTip": "Enter the data in two lists and run linear regression $(ax+b)$ with diagnostics on, so that $r$ is shown."
-   },
-   {
-    "part": "(b)",
-    "title": "Interpret the gradient",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "Each additional customer waiting increases Sarah's waiting time by about $0.805$ minutes, on average.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Substitute $x=7$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$y=0.805084\\ldots\\times7+2.88135\\ldots=8.51693\\ldots\\approx8.52$ minutes",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $a=0.805,\\ b=2.88,\\ r=0.978$; (c) $8.52$ minutes",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2021-May-P2-TZ2-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P2 TZ2 · Q2",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 2,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 1,
-  "subtopic": "SL 1.2",
-  "archetype": "Arithmetic Sequences & Series",
-  "difficulty": "Easy",
-  "pdfFile": "2021-May-P2-TZ2.pdf",
-  "pdfPage": 4,
-  "msFile": "2021-May-P2-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "An arithmetic sequence has first term $60$ and common difference $-2.5$. Let $S_n$ denote the sum of the first $n$ terms of the sequence.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Given that the $k$th term of the sequence is zero, find the value of $k$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find the maximum value of $S_n$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "General term equals zero",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$60-2.5(k-1)=0$, so $k-1=24$ and $k=25$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Sum formula",
-    "marks": [
-     "(M1)"
-    ],
-    "contentLatex": "$S_n=\\dfrac n2\\big(2(60)+(n-1)(-2.5)\\big)$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Maximise",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "The terms are positive up to $u_{24}$ and $u_{25}=0$, so the sum is greatest at $n=24$ (or $25$): $S_{24}=S_{25}=\\dfrac{25}{2}(60+0)=750$.",
-    "gdcTip": "Use a table of values of $S_n$ to locate the maximum."
-   }
-  ],
-  "finalAnswerLatex": "(a) $k=25$; (b) $750$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2021-May-P2-TZ2-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P2 TZ2 · Q3",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 3,
-  "section": "A",
-  "marks": 8,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.6",
-  "archetype": "Venn & Tree Diagrams",
-  "difficulty": "Easy",
-  "pdfFile": "2021-May-P2-TZ2.pdf",
-  "pdfPage": 5,
-  "msFile": "2021-May-P2-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "At a school, $70\\%$ of the students play a sport and $20\\%$ of the students are involved in theatre. $18\\%$ of the students do neither activity. A student is selected at random.\n\nAt the school, $48\\%$ of the students are girls, and $25\\%$ of the girls are involved in theatre. Let $G$ be the event \\\"the student is a girl\\\" and let $T$ be the event \\\"the student is involved in theatre\\\".",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the probability that the student plays a sport and is involved in theatre."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the probability that the student is involved in theatre, but does not play a sport."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Find $\\mathrm P(G\\cap T)$."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Determine whether the events $G$ and $T$ are independent. Justify your answer."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Addition rule",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(S\\cup T)=1-0.18=0.82$, so $\\mathrm P(S\\cap T)=0.7+0.2-0.82=0.08$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Theatre only",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(T\\cap S')=0.2-0.08=0.12$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Multiplication rule",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(G\\cap T)=\\mathrm P(T\\mid G)\\,\\mathrm P(G)=0.25\\times0.48=0.12$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Test for independence",
-    "marks": [
-     "A1",
-     "R1"
-    ],
-    "contentLatex": "$\\mathrm P(G)\\,\\mathrm P(T)=0.48\\times0.2=0.096\\neq0.12=\\mathrm P(G\\cap T)$, so $G$ and $T$ are not independent.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $0.08$; (b) $0.12$; (c) $0.12$; (d) not independent",
-  "msNotes": "In (d), you could also compare $\\mathrm P(T\\mid G)=0.25$ with $\\mathrm P(T)=0.2$.",
-  "secondarySubtopics": [
-   "SL 4.11",
-   "SL 4.5"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-May-P2-TZ2-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P2 TZ2 · Q4",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 4,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 2,
-  "subtopic": "SL 2.5",
-  "archetype": "Composite & Inverse Functions",
-  "difficulty": "Medium",
-  "pdfFile": "2021-May-P2-TZ2.pdf",
-  "pdfPage": 6,
-  "msFile": "2021-May-P2-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The functions $f$ and $g$ are defined for $x\\in\\mathbb R$ by $f(x)=6x^2-12x+1$ and $g(x)=-x+c$, where $c\\in\\mathbb R$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the range of $f$."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Given that $(g\\circ f)(x)\\le0$ for all $x\\in\\mathbb R$, determine the set of possible values for $c$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Vertex",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$f(x)=6(x-1)^2-5$, so the minimum value is $-5$ and the range is $f(x)\\ge-5$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Composite",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$(g\\circ f)(x)=-f(x)+c=-\\big(6(x-1)^2-5\\big)+c$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Largest value of the composite",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$-f(x)$ is largest when $f(x)=-5$, so the maximum of $(g\\circ f)(x)$ is $5+c$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Condition",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$5+c\\le0$, so $c\\le-5$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $f(x)\\ge-5$; (b) $c\\le-5$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 2.6"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-May-P2-TZ2-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P2 TZ2 · Q5",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 5,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 2,
-  "subtopic": "SL 2.9",
-  "archetype": "Exponential & Logarithmic Functions",
-  "difficulty": "Easy",
-  "pdfFile": "2021-May-P2-TZ2.pdf",
-  "pdfPage": 7,
-  "msFile": "2021-May-P2-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "All living plants contain an isotope of carbon called carbon-14. When a plant dies, the isotope decays so that the amount of carbon-14 present in the remains of the plant decreases. The time since the death of a plant can be found by measuring the amount of carbon-14 still present in the remains.\n\nThe amount, $A$, of carbon-14 present in a plant $t$ years after its death can be modelled by $A=A_0\\mathrm e^{-kt}$, where $t\\ge0$ and $A_0$, $k$ are positive constants. At the time of death, a plant is defined to have $100$ units of carbon-14.\n\nThe time taken for half the original amount of carbon-14 to decay is known to be $5730$ years.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Show that $A_0=100$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Show that $k=\\dfrac{\\ln2}{5730}$."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Find, correct to the nearest $10$ years, the time taken after the plant's death for $25\\%$ of the carbon-14 to decay."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Use $t=0$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$100=A_0\\mathrm e^{0}$, so $A_0=100$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Half-life",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$50=100\\mathrm e^{-5730k}$, so $\\mathrm e^{-5730k}=\\dfrac12$. Then $-5730k=\\ln\\dfrac12=-\\ln2$, so $k=\\dfrac{\\ln2}{5730}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "$75\\%$ remains",
-    "marks": [
-     "(A1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$75=100\\mathrm e^{-\\frac{\\ln2}{5730}t}$, so $t=\\dfrac{5730\\ln(4/3)}{\\ln2}=2378.16\\ldots\\approx2380$ years.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(c) $2380$ years",
-  "msNotes": "In (c), $25\\%$ has decayed, so $75$ units remain, not $25$.",
-  "secondarySubtopics": [
-   "SL 1.5"
-  ]
- },
- {
   "id": "math-aa-hl-2021-May-P2-TZ2-Q6",
   "subject": "math-aa",
   "level": "HL",
@@ -477,7 +69,8 @@
    }
   ],
   "finalAnswerLatex": "Shown",
-  "msNotes": "Factor out $(n+1)$ before you expand. This keeps the algebra short."
+  "msNotes": "Factor out $(n+1)$ before you expand. This keeps the algebra short.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-May-P2-TZ2-Q7",
@@ -524,7 +117,7 @@
      "(M1)",
      "A1"
     ],
-    "contentLatex": "\\\"Andrea then Jack\\\" is one block, so we arrange $7$ objects: $7!=5040$ ways.",
+    "contentLatex": "\"Andrea then Jack\" is one block, so we arrange $7$ objects: $7!=5040$ ways.",
     "gdcTip": null
    },
    {
@@ -540,7 +133,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $5040$; (b) $20\\,160$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-May-P2-TZ2-Q8",
@@ -610,7 +204,8 @@
   "secondarySubtopics": [
    "AHL 1.12",
    "SL 3.6"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-May-P2-TZ2-Q9",
@@ -709,124 +304,8 @@
   "secondarySubtopics": [
    "AHL 1.10",
    "AHL 5.13"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-May-P2-TZ2-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P2 TZ2 · Q10",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 10,
-  "section": "B",
-  "marks": 15,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.12",
-  "archetype": "Standardization & Unknown Parameters",
-  "difficulty": "Medium",
-  "pdfFile": "2021-May-P2-TZ2.pdf",
-  "pdfPage": 12,
-  "msFile": "2021-May-P2-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The flight times, $T$ minutes, between two cities can be modelled by a normal distribution with a mean of $75$ minutes and a standard deviation of $\\sigma$ minutes.\n\nOn a particular day, there are $64$ flights scheduled between these two cities.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Given that $2\\%$ of the flight times are longer than $82$ minutes, find the value of $\\sigma$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the probability that a randomly selected flight will have a flight time of more than $80$ minutes."
-   },
-   {
-    "label": "(c)",
-    "marks": 4,
-    "promptLatex": "Given that a flight between the two cities takes longer than $80$ minutes, find the probability that it takes less than $82$ minutes."
-   },
-   {
-    "label": "(d)",
-    "marks": 3,
-    "promptLatex": "Find the expected number of flights that will have a flight time of more than $80$ minutes."
-   },
-   {
-    "label": "(e)",
-    "marks": 3,
-    "promptLatex": "Find the probability that more than $6$ of the flights on this particular day will have a flight time of more than $80$ minutes."
-   }
   ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Standardise",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(T>82)=0.02$, so $z=2.0537\\ldots=\\dfrac{82-75}{\\sigma}$ and $\\sigma=3.408401\\ldots\\approx3.41$.",
-    "gdcTip": "Use invNorm$(0.98,\\,0,\\,1)$ to find $z$."
-   },
-   {
-    "part": "(b)",
-    "title": "Normal probability",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(T>80)=0.071193\\ldots\\approx0.0712$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Conditional probability",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(T<82\\mid T>80)=\\dfrac{\\mathrm P(80<T<82)}{\\mathrm P(T>80)}=\\dfrac{0.051193\\ldots}{0.071193\\ldots}=0.719$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Binomial expectation",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$X\\sim\\mathrm B(64,\\,0.071193\\ldots)$, so $\\mathrm E(X)=64\\times0.071193\\ldots=4.56$ flights.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Binomial probability",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(X>6)=1-\\mathrm P(X\\le6)=1-0.83088\\ldots=0.169$",
-    "gdcTip": "Use $1-\\text{binomcdf}(64,\\,p,\\,6)$ with $p$ stored to full accuracy."
-   }
-  ],
-  "finalAnswerLatex": "(a) $3.41$; (b) $0.0712$; (c) $0.719$; (d) $4.56$; (e) $0.169$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.9",
-   "SL 4.11",
-   "SL 4.8"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-May-P2-TZ2-Q11",
@@ -974,7 +453,8 @@
   "secondarySubtopics": [
    "SL 5.10",
    "SL 5.8"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-May-P2-TZ2-Q12",
@@ -1015,7 +495,7 @@
    {
     "label": "(c)",
     "marks": 9,
-    "promptLatex": "(i) Show that $f'(x)=\\dfrac{2x}{|x|\\left(x^2+1\\right)}$ for $x\\in\\mathbb R$, $x\\neq0$. (ii) By using the expression for $f'(x)$ and the result $\\sqrt{x^2}=|x|$, show that $f$ is decreasing for $x<0$."
+    "promptLatex": "(i) Show that $f'(x)=\\dfrac{2x}{\\sqrt{x^2}\\left(x^2+1\\right)}$ for $x\\in\\mathbb R$, $x\\neq0$. (ii) By using the expression for $f'(x)$ and the result $\\sqrt{x^2}=|x|$, show that $f$ is decreasing for $x<0$."
    },
    {
     "label": "(d)",
@@ -1142,6 +622,7 @@
    "SL 2.5",
    "SL 5.6",
    "SL 5.2"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

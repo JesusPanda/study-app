@@ -1,284 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2025-Nov-P1-TZ3-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P1 TZ3 · Q1",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ3",
-  "qnum": 1,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.2",
-  "archetype": "Arithmetic Sequences & Series",
-  "difficulty": "Easy",
-  "pdfFile": "2025-Nov-P1-TZ3.pdf",
-  "pdfPage": 3,
-  "msFile": "2025-Nov-P1-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The $7$th term of an arithmetic sequence is $6$. The sum of the $6$th term and the $12$th term is $24$. Find the first term and the common difference.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Set up equations",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "$u_1+6d=6$ and $(u_1+5d)+(u_1+11d)=24\\Rightarrow u_1+8d=12$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Solve simultaneously",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$2d=6\\Rightarrow d=3$, $u_1=-12$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$u_1=-12$, $d=3$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2025-Nov-P1-TZ3-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P1 TZ3 · Q2",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ3",
-  "qnum": 2,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 4,
-  "subtopic": "SL 4.6",
-  "archetype": "Venn & Tree Diagrams",
-  "difficulty": "Easy",
-  "pdfFile": "2025-Nov-P1-TZ3.pdf",
-  "pdfPage": 4,
-  "msFile": "2025-Nov-P1-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Events $A$ and $B$ are such that $\\mathrm P(A)=\\frac12$, $\\mathrm P(B)=\\frac13$ and $\\mathrm P(A\\mid B)=\\frac14$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the probability that both events $A$ and $B$ occur."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Find $\\mathrm P(A\\mid B')$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Multiplication rule",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(A\\cap B)=\\frac14\\times\\frac13=\\frac1{12}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Complement pieces",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\mathrm P(B')=\\frac23$, $\\mathrm P(A\\cap B')=\\frac12-\\frac1{12}=\\frac5{12}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Conditional probability",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(A\\mid B')=\\dfrac{5/12}{2/3}=\\dfrac58$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $\\frac1{12}$ &nbsp; (b) $\\frac58$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2025-Nov-P1-TZ3-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P1 TZ3 · Q3",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ3",
-  "qnum": 3,
-  "section": "A",
-  "marks": 8,
-  "calculator": false,
-  "topic": 2,
-  "subtopic": "SL 2.8",
-  "archetype": "Rational Functions & Asymptotes",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P1-TZ3.pdf",
-  "pdfPage": 5,
-  "msFile": "2025-Nov-P1-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-Nov-P1-TZ3_p5.png"
-  ],
-  "statementLatex": "The diagram shows the graph of $y=\\dfrac{Ax+B}{x-4}$, where $x\\in\\mathbb{R}$, $x\\ne4$ and $A,B\\in\\mathbb{Z}$. The graph passes through the points $\\mathrm P(-10,1)$ and $\\mathrm Q(3,-12)$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Determine the value of $A$ and the value of $B$."
-   },
-   {
-    "label": "(b)",
-    "marks": 5,
-    "promptLatex": "Describe a sequence of transformations that would map the graph of $y=\\frac1x$ onto the graph of $y=\\dfrac{Ax+B}{x-4}$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Substitute P and Q",
-    "marks": [
-     "(M1)"
-    ],
-    "contentLatex": "$-14=-10A+B$ and $12=3A+B$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Solve",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$13A=26\\Rightarrow A=2$, $B=6$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Rewrite",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\dfrac{2x+6}{x-4}=2+\\dfrac{14}{x-4}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Asymptotes",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "Vertical asymptote $x=4$ (shift $4$ right); horizontal asymptote $y=2$ (shift $2$ up)",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Sequence",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "Horizontal translation $4$ units right; vertical stretch with scale factor $14$; then vertical translation $2$ units up.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $A=2$, $B=6$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 2.11"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-Nov-P1-TZ3-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P1 TZ3 · Q4",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ3",
-  "qnum": 4,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.7",
-  "archetype": "Laws of Exponents & Logarithms",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P1-TZ3.pdf",
-  "pdfPage": 6,
-  "msFile": "2025-Nov-P1-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Solve the equation $3\\log_8(10x)-\\log_4x=1$ for $x>0$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Power rule and change of base",
-    "marks": [
-     "(M1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$3\\cdot\\dfrac{\\log_2(10x)}3-\\dfrac{\\log_2x}2=1\\Rightarrow\\log_2(10x)-\\frac12\\log_2x=1$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Remove logarithms",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\log_2\\left(10\\sqrt x\\right)=1\\Rightarrow10\\sqrt x=2$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Solve",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\sqrt x=\\frac15\\Rightarrow x=\\dfrac1{25}$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$x=\\frac1{25}$",
-  "msNotes": ""
- },
- {
   "id": "math-aa-hl-2025-Nov-P1-TZ3-Q5",
   "subject": "math-aa",
   "level": "HL",
@@ -360,7 +81,8 @@
    }
   ],
   "finalAnswerLatex": "(b) $-4.93\\le x\\le-4.27$, $0.292\\le x\\le5$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P1-TZ3-Q6",
@@ -438,12 +160,13 @@
    }
   ],
   "finalAnswerLatex": "$y=\\dfrac{\\pi-x\\cot x+\\ln\\sin x}{x^3}$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P1-TZ3-Q7",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2025 Nov P1 TZ3 · Q7",
   "sourceType": "past-paper",
   "year": 2025,
@@ -528,7 +251,10 @@
    }
   ],
   "finalAnswerLatex": "(a) $0\\le a\\le0.3$ &nbsp; (b) $0.4$",
-  "msNotes": ""
+  "msNotes": "",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P1-TZ3-Q8",
@@ -632,147 +358,8 @@
   "secondarySubtopics": [
    "AHL 3.9",
    "AHL 5.12"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-Nov-P1-TZ3-Q9",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P1 TZ3 · Q9",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ3",
-  "qnum": 9,
-  "section": "B",
-  "marks": 15,
-  "calculator": false,
-  "topic": 2,
-  "subtopic": "SL 2.6",
-  "archetype": "Quadratic Functions",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P1-TZ3.pdf",
-  "pdfPage": 13,
-  "msFile": "2025-Nov-P1-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-Nov-P1-TZ3_p13.png"
   ],
-  "statementLatex": "Consider the function defined by $f(x)=\\frac12x^2+kx+13$, where $x\\in\\mathbb{R}$ and $k\\in\\mathbb{Z}^+$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Given that the equation $f(x)=0$ has no real roots, show that the greatest possible value of $k$ is $5$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "For the remainder of this question, consider the case $k=5$. (i) Write down the equation of the axis of symmetry of the graph of $f$. (ii) Hence, or otherwise, determine the coordinates of the minimum point on the graph of $f$."
-   },
-   {
-    "label": "(c)",
-    "marks": 5,
-    "promptLatex": "The diagram shows the graph of $f$ and a line $L$ which is normal to the curve at $x=-3$. The shaded area shown is bounded by the curve, the line $L$ and the $y$-axis. Show that the equation of $L$ is given by $y=-\\frac12x+1$."
-   },
-   {
-    "label": "(d)",
-    "marks": 5,
-    "promptLatex": "Hence, find the shaded area."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Negative discriminant",
-    "marks": [
-     "A1",
-     "M1",
-     "AG"
-    ],
-    "contentLatex": "$k^2-4\\cdot\\frac12\\cdot13=k^2-26<0\\Rightarrow k^2<26$, so the greatest $k\\in\\mathbb{Z}^+$ is $5$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Axis of symmetry",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$x=-5$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Substitute",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$f(-5)=\\frac{25}2-25+13=\\frac12$, so $\\left(-5,\\frac12\\right)$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Point and gradient",
-    "marks": [
-     "A1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$f(-3)=\\frac52$; $f'(x)=x+5$, $f'(-3)=2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Normal",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "Gradient $-\\frac12$: $y-\\frac52=-\\frac12(x+3)\\Rightarrow y=-\\frac12x+1$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Area between curve and line",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\displaystyle\\int_{-3}^0\\left(\\tfrac12x^2+5x+13-\\left(-\\tfrac12x+1\\right)\\right)dx=\\int_{-3}^0\\left(\\tfrac12x^2+\\tfrac{11}2x+12\\right)dx$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Integrate",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\left[\\dfrac{x^3}6+\\dfrac{11x^2}4+12x\\right]_{-3}^0$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Evaluate",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$0-\\left(-\\frac92+\\frac{99}4-36\\right)=\\dfrac{63}4$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $x=-5$; $\\left(-5,\\frac12\\right)$ &nbsp; (d) $\\frac{63}4$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 5.4",
-   "SL 5.11",
-   "SL 2.7"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P1-TZ3-Q10",
@@ -939,7 +526,8 @@
    "AHL 3.13",
    "AHL 3.16",
    "AHL 3.17"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P1-TZ3-Q11",
@@ -1107,6 +695,7 @@
    "AHL 1.13",
    "SL 1.9",
    "AHL 3.10"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

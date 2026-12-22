@@ -1,311 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2025-Nov-P2-TZ3-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P2 TZ3 · Q1",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 1,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.6",
-  "archetype": "Trig Identities & Double Angles",
-  "difficulty": "Easy",
-  "pdfFile": "2025-Nov-P2-TZ3.pdf",
-  "pdfPage": 4,
-  "msFile": "2025-Nov-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the expression $3\\cos2x+11\\sin x$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Show that $3\\cos2x+11\\sin x=3+11\\sin x-6\\sin^2x$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Hence, or otherwise, solve the equation $3\\cos2x+11\\sin x-6=0$ for $0^\\circ\\le x\\le180^\\circ$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Double angle formula",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$3\\cos2x=3(1-2\\sin^2x)=3-6\\sin^2x$, so $3\\cos2x+11\\sin x=3+11\\sin x-6\\sin^2x$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Quadratic in $\\sin x$",
-    "marks": [
-     "(M1)"
-    ],
-    "contentLatex": "$3+11\\sin x-6\\sin^2x-6=0\\Rightarrow6\\sin^2x-11\\sin x+3=0\\Rightarrow(3\\sin x-1)(2\\sin x-3)=0$. Since $\\sin x\\ne\\frac32$, $\\sin x=\\frac13$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solutions",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$x=19.4712\\ldots^\\circ\\approx19.5^\\circ$ or $x=180^\\circ-19.47\\ldots^\\circ=160.528\\ldots^\\circ\\approx161^\\circ$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) shown; (b) $x=19.5^\\circ$, $161^\\circ$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.8"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-Nov-P2-TZ3-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P2 TZ3 · Q2",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 2,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.3",
-  "archetype": "Mean, Variance & Standard Deviation",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P2-TZ3.pdf",
-  "pdfPage": 5,
-  "msFile": "2025-Nov-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-Nov-P2-TZ3_p5.png"
-  ],
-  "statementLatex": "A teacher sets her class of $30$ pupils a quiz. Aiden and Brett were absent on the day of the quiz. The box and whisker diagram shows the results of the $28$ pupils who took the quiz on the day.\n\nAiden and Brett take the quiz when they return. Aiden scores less than $6$. Brett scores more than $17$.\n\nThe mean score of the $28$ pupils was $10.5$. The mean score for all $30$ pupils is now $10.6$. The range of scores for all $30$ pupils is $14$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Explain, briefly, why the median score for all $30$ pupils would still be $10.5$."
-   },
-   {
-    "label": "(b)",
-    "marks": 5,
-    "promptLatex": "Determine Aiden's score and Brett's score."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "One score below, one above",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "One new score is below all the others and one is above all of them, so the middle two scores (now the $15$th and $16$th) are the same two values as before, and the median stays $10.5$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Totals",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$30\\times10.6-28\\times10.5=318-294=24$, so $A+B=24$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Range",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "Aiden has the lowest score and Brett the highest, so $B-A=14$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "Aiden scored $5$ and Brett scored $19$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) the two middle values are unchanged; (b) Aiden $5$, Brett $19$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.2"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-Nov-P2-TZ3-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P2 TZ3 · Q3",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 3,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.4",
-  "archetype": "Radians, Arcs & Sectors",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P2-TZ3.pdf",
-  "pdfPage": 6,
-  "msFile": "2025-Nov-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-Nov-P2-TZ3_p6.png"
-  ],
-  "statementLatex": "Consider a circle and a sector. The radius of the circle is $8$ mm. The radius of the sector is $r$ mm and the acute angle at the centre is $\\theta$ radians, as shown in the diagram (not to scale).\n\nThe perimeter of the sector is $1.5$ times the circumference of the circle.\n\nIt is given that the area of the circle is the same as the area of the sector.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Show that $r=\\dfrac{24\\pi}{2+\\theta}$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Determine the value of $\\theta$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Perimeter",
-    "marks": [
-     "A1",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$1.5\\times16\\pi=24\\pi$, and the sector perimeter is $r\\theta+2r$. So $r(2+\\theta)=24\\pi$, i.e. $r=\\dfrac{24\\pi}{2+\\theta}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Equal areas",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$64\\pi=\\tfrac12\\theta\\left(\\dfrac{24\\pi}{2+\\theta}\\right)^2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "This is a quadratic in $\\theta$; the acute solution is $\\theta=0.411273\\ldots\\approx0.411$.",
-    "gdcTip": "Solve graphically, choosing $0<\\theta<\\frac{\\pi}{2}$."
-   }
-  ],
-  "finalAnswerLatex": "(a) shown; (b) $\\theta=0.411$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2025-Nov-P2-TZ3-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P2 TZ3 · Q4",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 4,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.9",
-  "archetype": "Normal & Inverse Normal",
-  "difficulty": "Medium",
-  "pdfFile": "2025-Nov-P2-TZ3.pdf",
-  "pdfPage": 7,
-  "msFile": "2025-Nov-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A garden centre sells seeds for two varieties of sunflowers: large and giant.\n\nThe heights of large sunflowers are normally distributed with mean $\\mu$ and standard deviation $\\sigma$. It is known that $25\\%$ of large sunflowers have a height of over $180$ cm.\n\nThe heights of giant sunflowers are also normally distributed. The giant sunflowers have a mean height that is $35$ cm more than that of the large sunflowers and a standard deviation that is double that of the large sunflowers. It is known that $98\\%$ of giant sunflowers have a height greater than $180$ cm.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Given that $\\mu+A\\sigma=180$, where $A\\in\\mathbb R$, find the value of $A$."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Determine $\\mu$ and $\\sigma$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Upper quartile",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(H>180)=0.25$, so $\\dfrac{180-\\mu}{\\sigma}=0.674489\\ldots$, i.e. $A=0.674$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Giant sunflowers",
-    "marks": [
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "$G\\sim\\mathrm N(\\mu+35,\\,(2\\sigma)^2)$, and $\\mathrm P(G>180)=0.98$ gives $\\dfrac{180-\\mu-35}{2\\sigma}=-2.05374\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve simultaneously",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mu+0.674489\\sigma=180$ and $\\mu-4.10749\\sigma=145$ give $\\sigma=7.31913\\ldots\\approx7.32$ and $\\mu=175.063\\ldots\\approx175$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $A=0.674$; (b) $\\mu=175$, $\\sigma=7.32$",
-  "msNotes": ""
- },
- {
   "id": "math-aa-hl-2025-Nov-P2-TZ3-Q5",
   "subject": "math-aa",
   "level": "HL",
@@ -374,7 +68,8 @@
   "msNotes": "The lower limit is $y=f(0)=1$, not $0$.",
   "secondarySubtopics": [
    "SL 1.5"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P2-TZ3-Q6",
@@ -391,8 +86,8 @@
   "marks": 7,
   "calculator": true,
   "topic": 2,
-  "subtopic": "SL 2.7",
-  "archetype": "Quadratic Equations, Inequalities & Discriminant",
+  "subtopic": "AHL 2.12",
+  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
   "difficulty": "Hard",
   "pdfFile": "2025-Nov-P2-TZ3.pdf",
   "pdfPage": 9,
@@ -453,7 +148,11 @@
   "msNotes": "$q=11$, $r=21$ must be rejected because the roots must be real.",
   "secondarySubtopics": [
    "SL 2.10"
-  ]
+  ],
+  "legacySubtopic": "SL 2.7",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.7 (Quadratic Equations, Inequalities & Discriminant) to AHL 2.12 (Polynomial Functions, Factor & Remainder Theorems): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P2-TZ3-Q7",
@@ -543,7 +242,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $x=\\frac{17}{4}-\\frac t2$, $y=\\frac34+\\frac{3t}{2}$, $z=t$; (b) $(29,\\,-73.5,\\,-49.5)$; (c)(i) $a=4$; (c)(ii) $k=26$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P2-TZ3-Q8",
@@ -621,7 +321,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $15!\\approx1.31\\times10^{12}$; (b) $12\\,441\\,600$; (c) $21$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P2-TZ3-Q9",
@@ -695,166 +396,8 @@
    }
   ],
   "finalAnswerLatex": "Proof by contradiction: the assumption leads to $(2x-y)^2<0$",
-  "msNotes": "State the assumption explicitly, and justify squaring by positivity."
- },
- {
-  "id": "math-aa-hl-2025-Nov-P2-TZ3-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 Nov P2 TZ3 · Q10",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "Nov",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 10,
-  "section": "B",
-  "marks": 17,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.9",
-  "archetype": "Kinematics",
-  "difficulty": "Hard",
-  "pdfFile": "2025-Nov-P2-TZ3.pdf",
-  "pdfPage": 13,
-  "msFile": "2025-Nov-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-Nov-P2-TZ3_p13.png"
-  ],
-  "statementLatex": "A particle $P$ moves in a straight line so that its displacement, $s$ cm, from a fixed point $\\mathrm O$ at time $t$ seconds is given by $s(t)=2^{\\left(1-\\frac t5\\right)}\\sin\\left(\\dfrac{2\\pi t}{3}\\right)$, where $t\\ge0$. The diagram shows part of the graph of $y=s(t)$.\n\nThe first time that $P$ returns and passes through $\\mathrm O$ is when $t=T$. The particle passes through $\\mathrm O$ every $T$ seconds.\n\nA sequence $u_1,u_2,u_3,\\ldots$ is formed where $u_1,u_2,u_3,\\ldots$ are the largest **distances** from $\\mathrm O$ in each of the intervals $0<t<T$, $T<t<2T$, $2T<t<3T,\\ldots$ respectively. It is known that $u_1,u_2,u_3,\\ldots$ form a geometric sequence.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Find the maximum displacement of $P$ from $\\mathrm O$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 3,
-    "promptLatex": "Find the maximum velocity of $P$."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "Find the minimum value of the displacement function $s(t)$."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Find the displacement of $P$ from $\\mathrm O$ when $t=3.5$."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Hence, determine the **total distance** travelled by $P$ in the first $3.5$ seconds."
-   },
-   {
-    "label": "(d)",
-    "marks": 1,
-    "promptLatex": "Write down the value of $T$."
-   },
-   {
-    "label": "(e)(i)",
-    "marks": 2,
-    "promptLatex": "Determine the value of the common ratio $r$ of this geometric sequence."
-   },
-   {
-    "label": "(e)(ii)",
-    "marks": 3,
-    "promptLatex": "Calculate the **total distance** travelled by the particle if it were to continue to move in this way indefinitely."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "First maximum",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "The maximum is at $t=0.718442\\ldots$, where $s=1.80645\\ldots\\approx1.81$ cm.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Largest gradient",
-    "marks": [
-     "(M1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$v=\\frac{\\mathrm ds}{\\mathrm dt}$ is greatest at $t=0$ (the steepest point of the graph): $v(0)=2\\cdot\\frac{2\\pi}{3}=\\dfrac{4\\pi}{3}\\approx4.19\\text{ cm s}^{-1}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "First minimum",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "At $t=2.21844\\ldots$, $s=-1.46729\\ldots\\approx-1.47$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Evaluate",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$s(3.5)=1.06620\\ldots\\approx1.07$ cm",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Sum the legs of the motion",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "Out to $1.806$ and back to $\\mathrm O$, out to $-1.467$ and back, then out to $1.066$ (the next maximum is after $t=3.5$): $2(1.80645\\ldots)+2(1.46729\\ldots)+1.06620\\ldots=7.61369\\ldots\\approx7.61$ cm.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Zero of $\\sin$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$T=1.5$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(i)",
-    "title": "Ratio of successive extremes",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$r=\\dfrac{u_2}{u_1}=\\dfrac{1.46729\\ldots}{1.80645\\ldots}=0.812252\\ldots\\approx0.812$ (that is, $2^{-0.3}$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(ii)",
-    "title": "Sum to infinity, doubled",
-    "marks": [
-     "(M1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "In each interval the particle goes out and back, so the total is $2S_\\infty=2\\times\\dfrac{1.80645\\ldots}{1-0.812252\\ldots}=19.2433\\ldots\\approx19.2$ cm.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) $1.81$ cm; (a)(ii) $\\frac{4\\pi}{3}\\approx4.19\\text{ cm s}^{-1}$; (b)(i) $-1.47$; (b)(ii) $1.07$ cm; (c) $7.61$ cm; (d) $T=1.5$; (e)(i) $0.812$; (e)(ii) $19.2$ cm",
-  "msNotes": "In (e)(ii), each $u_n$ is travelled twice (out and back).",
-  "secondarySubtopics": [
-   "SL 1.8",
-   "SL 2.10"
-  ]
+  "msNotes": "State the assumption explicitly, and justify squaring by positivity.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P2-TZ3-Q11",
@@ -996,7 +539,8 @@
   "secondarySubtopics": [
    "SL 4.6",
    "SL 5.5"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-Nov-P2-TZ3-Q12",
@@ -1178,6 +722,7 @@
    "AHL 5.17",
    "AHL 1.11",
    "AHL 5.14"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

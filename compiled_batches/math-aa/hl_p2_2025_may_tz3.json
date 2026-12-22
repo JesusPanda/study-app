@@ -1,79 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2025-May-P2-TZ3-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P2 TZ3 · Q1",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 1,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.2",
-  "archetype": "Sine Rule, Cosine Rule & Area",
-  "difficulty": "Easy",
-  "pdfFile": "2025-May-P2-TZ3.pdf",
-  "pdfPage": 3,
-  "msFile": "2025-May-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-May-P2-TZ3_p3.png"
-  ],
-  "statementLatex": "The diagram shows a triangle $\\mathrm{ABC}$, with $\\mathrm{AB}=7$, $\\mathrm{AC}=12$ and $\\mathrm B\\hat{\\mathrm A}\\mathrm C=116^\\circ$ (diagram not to scale).",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find $\\mathrm{BC}$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find $\\mathrm A\\hat{\\mathrm C}\\mathrm B$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Cosine rule",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm{BC}^2=12^2+7^2-2(12)(7)\\cos116^\\circ=266.646\\ldots$, so $\\mathrm{BC}=16.3293\\ldots\\approx16.3$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Sine rule",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\dfrac{\\sin\\mathrm A\\hat{\\mathrm C}\\mathrm B}{7}=\\dfrac{\\sin116^\\circ}{16.3293\\ldots}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Angle",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm A\\hat{\\mathrm C}\\mathrm B=22.6618\\ldots^\\circ\\approx22.7^\\circ$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $16.3$; (b) $22.7^\\circ$",
-  "msNotes": "$22.8^\\circ$ is accepted if the 3 s.f. value of $\\mathrm{BC}$ is used with the cosine rule."
- },
- {
   "id": "math-aa-hl-2025-May-P2-TZ3-Q2",
   "subject": "math-aa",
   "level": "HL",
@@ -88,8 +14,8 @@
   "marks": 5,
   "calculator": true,
   "topic": 2,
-  "subtopic": "SL 2.10",
-  "archetype": "Solving Equations Graphically & Analytically",
+  "subtopic": "AHL 2.12",
+  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
   "difficulty": "Easy",
   "pdfFile": "2025-May-P2-TZ3.pdf",
   "pdfPage": 4,
@@ -140,176 +66,16 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 1.16"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-May-P2-TZ3-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P2 TZ3 · Q3",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 3,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.7",
-  "archetype": "Discrete Random Variables",
-  "difficulty": "Easy",
-  "pdfFile": "2025-May-P2-TZ3.pdf",
-  "pdfPage": 5,
-  "msFile": "2025-May-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A supermarket analyses the shopping habits of its customers. The number of times, $X$, each customer visits the supermarket in a week is given by the following probability distribution.\n\n| $x$ | $1$ | $2$ | $3$ | $4$ | $5$ | $\\ge6$ |\n|---|---|---|---|---|---|---|\n| $\\mathrm P(X=x)$ | $1.5a$ | $2a$ | $0.281$ | $a$ | $0.026$ | $0$ |\n\nThe manager wants to know why customers come to their supermarket. They survey the first $50$ customers to arrive at the supermarket on a particular day.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Find the value of $a$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Write down the mode of $X$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the mean of $X$."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "Identify which one of the following best describes the manager's sampling method: simple random / systematic / convenience / quota / stratified."
-   }
   ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Probabilities sum to $1$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$4.5a+0.307=1\\Rightarrow a=0.154$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Largest probability",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(X=2)=0.308$ is the largest, so the mode is $2$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Expected value",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm E(X)=1(0.231)+2(0.308)+3(0.281)+4(0.154)+5(0.026)=2.436\\approx2.44$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Sampling method",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "Convenience sampling",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) $0.154$; (a)(ii) $2$; (b) $2.44$; (c) convenience",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.1"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-May-P2-TZ3-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P2 TZ3 · Q4",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 4,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.4",
-  "archetype": "Radians, Arcs & Sectors",
-  "difficulty": "Medium",
-  "pdfFile": "2025-May-P2-TZ3.pdf",
-  "pdfPage": 6,
-  "msFile": "2025-May-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2025-May-P2-TZ3_p6.png"
-  ],
-  "statementLatex": "The diagram shows a circle with centre $\\mathrm O$. Points $\\mathrm A$, $\\mathrm B$ and $\\mathrm C$ lie on the circle (diagram not to scale).\n\nThe area of triangle $\\mathrm{AOB}$ is $26\\text{ cm}^2$ and $\\mathrm A\\hat{\\mathrm O}\\mathrm B=2.51$ radians.",
-  "parts": [
-   {
-    "label": "",
-    "marks": 5,
-    "promptLatex": "Find the length of arc $\\mathrm{ACB}$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "",
-    "title": "Area of the triangle",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\tfrac12r^2\\sin2.51=26$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Radius",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$r=9.38462\\ldots$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Major arc",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "Arc $\\mathrm{ACB}$ is the major arc, with angle $2\\pi-2.51$: $9.38462\\ldots\\times(2\\pi-2.51)=35.4099\\ldots\\approx35.4$ cm",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$35.4$ cm",
-  "msNotes": "$\\mathrm C$ lies on the major arc, so use $2\\pi-2.51$, not $2.51$.",
-  "secondarySubtopics": [
-   "SL 3.2"
-  ]
+  "legacySubtopic": "SL 2.10",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.10 (Solving Equations Graphically & Analytically) to AHL 2.12 (Polynomial Functions, Factor & Remainder Theorems): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P2-TZ3-Q5",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2025 May P2 TZ3 · Q5",
   "sourceType": "past-paper",
   "year": 2025,
@@ -389,7 +155,10 @@
   "secondarySubtopics": [
    "SL 5.4",
    "SL 3.5"
-  ]
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P2-TZ3-Q6",
@@ -484,7 +253,8 @@
    }
   ],
   "finalAnswerLatex": "(a)(i) $-5p-42$; (a)(ii) $-8p-54$; (b) $p=4.79$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P2-TZ3-Q7",
@@ -554,7 +324,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "SL 1.9"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P2-TZ3-Q8",
@@ -623,7 +394,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "SL 2.7"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P2-TZ3-Q9",
@@ -719,156 +491,13 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 3.9"
-  ]
- },
- {
-  "id": "math-aa-hl-2025-May-P2-TZ3-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2025 May P2 TZ3 · Q10",
-  "sourceType": "past-paper",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 10,
-  "section": "B",
-  "marks": 14,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.9",
-  "archetype": "Kinematics",
-  "difficulty": "Medium",
-  "pdfFile": "2025-May-P2-TZ3.pdf",
-  "pdfPage": 12,
-  "msFile": "2025-May-P2-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Two athletes, Fiona and Lucy, compete in a $200$ metres race along a straight track.\n\nFiona's velocity, in $\\text{m s}^{-1}$, during the race can be modelled by $v(t)=\\dfrac{8.14t}{\\sqrt{t^2+0.2}}$, where $t\\ge0$. Time, $t$, is measured in seconds from when the race starts.\n\nLucy's velocity, in $\\text{m s}^{-1}$, during the race can be modelled by $w(t)=\\dfrac{8t}{\\sqrt{t^2+0.3}}$, where $t\\ge0$.\n\nFiona completes the race and crosses the finishing line in front of Lucy.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "Write down the value of $v(1)$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Find the time when Fiona's velocity is $5\\text{ m s}^{-1}$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the time when Fiona's acceleration is $4\\text{ m s}^{-2}$."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 2,
-    "promptLatex": "Write down the limit of $v(t)$ as $t$ approaches infinity."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "State a reason why the value in part (c)(i) is not valid in the context of this question."
-   },
-   {
-    "label": "(d)",
-    "marks": 6,
-    "promptLatex": "Find the distance Lucy is from the finishing line when Fiona completes the $200$ metres."
-   }
   ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Evaluate",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$v(1)=7.43076\\ldots\\approx7.43\\text{ m s}^{-1}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Solve $v(t)=5$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$t=0.348114\\ldots\\approx0.348$ s",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Acceleration",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$v'(t)=4\\Rightarrow t=0.590930\\ldots\\approx0.591$ s",
-    "gdcTip": "Graph the numerical derivative of $v$ and intersect it with $y=4$."
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Large $t$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\displaystyle\\lim_{t\\to\\infty}v(t)=8.14\\text{ m s}^{-1}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Context",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "The race lasts only a finite time (it ends when Fiona crosses the line), so $t$ never approaches infinity.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Fiona's finishing time",
-    "marks": [
-     "(M1)",
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\displaystyle\\int_0^{t_f}v(t)\\,\\mathrm dt=200\\Rightarrow t_f=25.0132\\ldots$ s",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Lucy's distance",
-    "marks": [
-     "(M1)",
-     "(M1)"
-    ],
-    "contentLatex": "$\\displaystyle\\int_0^{25.0132\\ldots}w(t)\\,\\mathrm dt=195.772\\ldots$ m",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Gap",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$200-195.772\\ldots=4.22788\\ldots\\approx4.23$ m",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) $7.43\\text{ m s}^{-1}$; (a)(ii) $0.348$ s; (b) $0.591$ s; (c)(i) $8.14$; (c)(ii) the race lasts a finite time; (d) $4.23$ m",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 5.1",
-   "SL 5.5"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P2-TZ3-Q11",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2025 May P2 TZ3 · Q11",
   "sourceType": "past-paper",
   "year": 2025,
@@ -1003,7 +632,10 @@
   "secondarySubtopics": [
    "SL 4.6",
    "SL 4.5"
-  ]
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2025-May-P2-TZ3-Q12",
@@ -1168,6 +800,7 @@
   "secondarySubtopics": [
    "AHL 5.15",
    "SL 5.4"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

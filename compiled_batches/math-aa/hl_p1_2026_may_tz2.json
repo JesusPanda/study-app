@@ -1,165 +1,8 @@
 [
  {
-  "id": "math-aa-hl-2026-May-P1-TZ2-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ2 · Q1",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ2",
-  "qnum": 1,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 3,
-  "subtopic": "SL 3.4",
-  "archetype": "Radians, Arcs & Sectors",
-  "difficulty": "Easy",
-  "pdfFile": "2026-May-P1-TZ2.pdf",
-  "pdfPage": 3,
-  "msFile": "2026-May-P1-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2026-May-P1-TZ2_p3.png"
-  ],
-  "statementLatex": "A sector AOB of radius $r$ cm, where $\\mathrm{A\\hat OB}=1.5$ radians, is shown in the diagram.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "(i) Find an expression for the length of arc AB in terms of $r$. (ii) Hence, find an expression for the perimeter of sector AOB in terms of $r$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Given that the perimeter of the sector AOB is $14$ cm, find the value of $r$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Hence, find the area of sector AOB."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Arc and perimeter",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "Arc $=1.5r$; perimeter $=2r+1.5r=3.5r$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$3.5r=14\\Rightarrow r=4$ cm",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Sector area",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\frac12\\cdot4^2\\cdot1.5=12\\ \\text{cm}^2$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $1.5r$; $3.5r$ &nbsp; (b) $4$ cm &nbsp; (c) $12\\ \\text{cm}^2$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2026-May-P1-TZ2-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ2 · Q2",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ2",
-  "qnum": 2,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.11",
-  "archetype": "Areas Under & Between Curves",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P1-TZ2.pdf",
-  "pdfPage": 5,
-  "msFile": "2026-May-P1-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2026-May-P1-TZ2_p5.png"
-  ],
-  "statementLatex": "Consider the function $f(x)=3+\\cos bx$ for $0\\le x\\le2\\pi$, where $b\\in\\mathbb{R}^+$. The points $(0,4)$ and $(2\\pi,2)$ are the maximum and minimum points, respectively, on the graph of $y=f(x)$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Show that $b=\\frac12$."
-   },
-   {
-    "label": "(b)",
-    "marks": 5,
-    "promptLatex": "Find the area enclosed by the graph of $y=f(x)$, the coordinate axes and the line $x=2\\pi$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Half a period is $2\\pi$",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$\\dfrac{2\\pi}b=4\\pi\\Rightarrow b=\\frac12$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Integrate",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\displaystyle\\int_0^{2\\pi}\\left(3+\\cos\\tfrac x2\\right)dx=\\left[3x+2\\sin\\tfrac x2\\right]_0^{2\\pi}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Substitute limits",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$(6\\pi+2\\sin\\pi)-0=6\\pi$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $6\\pi$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.7"
-  ]
- },
- {
   "id": "math-aa-hl-2026-May-P1-TZ2-Q3",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2026 May P1 TZ2 · Q3",
   "sourceType": "past-paper",
   "year": 2026,
@@ -218,7 +61,10 @@
   "msNotes": "",
   "secondarySubtopics": [
    "SL 1.7"
-  ]
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ2-Q4",
@@ -235,8 +81,8 @@
   "marks": 6,
   "calculator": false,
   "topic": 2,
-  "subtopic": "SL 2.11",
-  "archetype": "Transformations of Graphs",
+  "subtopic": "AHL 2.12",
+  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
   "difficulty": "Medium",
   "pdfFile": "2026-May-P1-TZ2.pdf",
   "pdfPage": 7,
@@ -294,91 +140,12 @@
   "finalAnswerLatex": "(a) $-1\\pm\\sqrt3$ &nbsp; (b) $-2,\\ -2\\pm2\\sqrt3$",
   "msNotes": "",
   "secondarySubtopics": [
-   "AHL 2.12"
-  ]
- },
- {
-  "id": "math-aa-hl-2026-May-P1-TZ2-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ2 · Q5",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ2",
-  "qnum": 5,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.7",
-  "archetype": "Laws of Exponents & Logarithms",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P1-TZ2.pdf",
-  "pdfPage": 8,
-  "msFile": "2026-May-P1-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider $\\displaystyle\\sum_{n=2}^{8}\\ln\\left(1-\\frac1n\\right)=\\ln\\left(1-\\frac12\\right)+\\ln\\left(1-\\frac13\\right)+\\dots+\\ln\\left(1-\\frac18\\right)$, where $n\\in\\mathbb{Z}^+$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 5,
-    "promptLatex": "Show that $\\displaystyle\\sum_{n=2}^{8}\\ln\\left(1-\\frac1n\\right)=-\\ln a$, where $a$ is a constant to be determined, $a\\in\\mathbb{Z}^+$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Hence, write down the value of $\\displaystyle\\sum_{n=2}^{2026}\\ln\\left(1-\\frac1n\\right)$."
-   }
+   "SL 2.11"
   ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Simplify each term",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\ln\\frac12+\\ln\\frac23+\\dots+\\ln\\frac78$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Log laws",
-    "marks": [
-     "(M1)",
-     "(M1)"
-    ],
-    "contentLatex": "$\\ln\\left(\\frac12\\times\\frac23\\times\\dots\\times\\frac78\\right)$ (telescoping)",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Cancel",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$=\\ln\\frac18=-\\ln8$, so $a=8$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Same pattern",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$-\\ln2026$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $a=8$ &nbsp; (b) $-\\ln2026$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 1.2"
-  ]
+  "legacySubtopic": "SL 2.11",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.11 (Transformations of Graphs) to AHL 2.12 (Polynomial Functions, Factor & Remainder Theorems): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ2-Q6",
@@ -438,7 +205,8 @@
    }
   ],
   "finalAnswerLatex": "$50$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ2-Q7",
@@ -516,7 +284,8 @@
    }
   ],
   "finalAnswerLatex": "Proof by induction",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ2-Q8",
@@ -597,7 +366,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $\\frac{4x-3y^2}{2+6xy}$ &nbsp; (b) $12$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ2-Q9",
@@ -614,8 +384,8 @@
   "marks": 7,
   "calculator": false,
   "topic": 5,
-  "subtopic": "AHL 5.18",
-  "archetype": "Homogeneous & Integrating Factor DEs",
+  "subtopic": "AHL 5.17",
+  "archetype": "First-Order Differential Equations & Euler's Method",
   "difficulty": "Medium",
   "pdfFile": "2026-May-P1-TZ2.pdf",
   "pdfPage": 12,
@@ -667,136 +437,11 @@
    }
   ],
   "finalAnswerLatex": "$y^2=\\dfrac{x^2}4-1$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2026-May-P1-TZ2-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ2 · Q10",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ2",
-  "qnum": 10,
-  "section": "B",
-  "marks": 15,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.8",
-  "archetype": "Extrema, Optimization & Inflection",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P1-TZ2.pdf",
-  "pdfPage": 13,
-  "msFile": "2026-May-P1-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2026-May-P1-TZ2_p13.png"
-  ],
-  "statementLatex": "A trapezoid ABCD is inscribed in a semicircle centred at O, of radius $2$ cm. The longer parallel side [AD] is along the diameter of the semicircle. The trapezoid is defined by the angle $\\theta$, when the radius is rotated anticlockwise (counterclockwise) from the positive $x$-axis, where $0<\\theta<\\frac\\pi2$. The area of the trapezoid can be considered as the sum of the area of three triangles.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 4,
-    "promptLatex": "Find the area of the trapezoid when $\\theta=\\frac\\pi6$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find an expression for the area of the trapezoid $A(\\theta)$, in terms of $\\theta$. Give your answer in the form $a\\sin\\theta+b\\sin2\\theta$, where $a,b\\in\\mathbb{Z}^+$."
-   },
-   {
-    "label": "(c)",
-    "marks": 6,
-    "promptLatex": "(i) Find $A'(\\theta)$. (ii) Hence, find the maximum possible area of the trapezoid."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Consider the case when $\\theta$ approaches $\\frac\\pi2$. (i) Describe the effect on the shape of ABCD. (ii) The area of ABCD approaches the value $k$. Find the value of $k$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Three triangles",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "$2\\times\\frac12\\cdot2^2\\sin\\frac\\pi6+\\frac12\\cdot2^2\\sin\\frac{2\\pi}3=4\\cdot\\frac12+2\\cdot\\frac{\\sqrt3}2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Area",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$2+\\sqrt3\\ \\text{cm}^2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "General angle",
-    "marks": [
-     "M1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$A(\\theta)=2\\cdot\\frac12\\cdot4\\sin\\theta+\\frac12\\cdot4\\sin(\\pi-2\\theta)=4\\sin\\theta+2\\sin2\\theta$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Differentiate",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$A'(\\theta)=4\\cos\\theta+4\\cos2\\theta$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Set to zero",
-    "marks": [
-     "M1",
-     "M1"
-    ],
-    "contentLatex": "$4\\cos\\theta+4(2\\cos^2\\theta-1)=0\\Rightarrow(\\cos\\theta+1)(2\\cos\\theta-1)=0$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Maximum",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$\\theta=\\frac\\pi3$: $A_{\\max}=4\\cdot\\frac{\\sqrt3}2+2\\cdot\\frac{\\sqrt3}2=3\\sqrt3$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Limit",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "B and C meet at the top of the semicircle, so ABCD becomes a triangle; $k=4\\sin\\frac\\pi2+2\\sin\\pi=4$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $2+\\sqrt3$ &nbsp; (b) $4\\sin\\theta+2\\sin2\\theta$ &nbsp; (c) $3\\sqrt3$ &nbsp; (d) $k=4$",
   "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.5",
-   "SL 3.6"
-  ]
+  "legacySubtopic": "AHL 5.18",
+  "legacyTopic": 5,
+  "remapNote": "Moved from AHL 5.18 (Homogeneous & Integrating Factor DEs) to AHL 5.17 (First-Order Differential Equations & Euler's Method): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ2-Q11",
@@ -950,7 +595,8 @@
    "AHL 1.10",
    "SL 5.11",
    "AHL 5.16"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ2-Q12",
@@ -1119,6 +765,7 @@
    "AHL 1.12",
    "AHL 1.13",
    "AHL 2.12"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

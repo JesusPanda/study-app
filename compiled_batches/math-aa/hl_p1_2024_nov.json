@@ -1,337 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2024-Nov-P1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 Nov P1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 1,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 3,
-  "subtopic": "SL 3.4",
-  "archetype": "Radians, Arcs & Sectors",
-  "difficulty": "Easy",
-  "pdfFile": "2024-Nov-P1.pdf",
-  "pdfPage": 3,
-  "msFile": "2024-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2024-Nov-P1_p3.png"
-  ],
-  "statementLatex": "Points A and B lie on a circle with centre O and radius $r$ cm, where $\\mathrm{A\\hat OB}=1.5$ radians. The area of sector OAB is $48\\ \\text{cm}^2$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find the value of $r$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Hence, find the perimeter of sector OAB."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Sector area",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\frac12r^2(1.5)=48$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Solve",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$r^2=64\\Rightarrow r=8$ cm",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Two radii plus arc",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$2r+r\\theta=16+8(1.5)=28$ cm",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $r=8$ &nbsp; (b) $28$ cm",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2024-Nov-P1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 Nov P1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 2,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 4,
-  "subtopic": "SL 4.6",
-  "archetype": "Venn & Tree Diagrams",
-  "difficulty": "Easy",
-  "pdfFile": "2024-Nov-P1.pdf",
-  "pdfPage": 5,
-  "msFile": "2024-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Two events $A$ and $B$ are such that $\\mathrm P(A)=0.65$, $\\mathrm P(B)=0.45$ and $\\mathrm P(A\\cup B)=0.85$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find $\\mathrm P(A\\cap B)$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find $\\mathrm P(A'\\mid B')$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Addition rule",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(A\\cap B)=0.65+0.45-0.85=0.25$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Neither event",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\mathrm P(A'\\cap B')=1-0.85=0.15$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Conditional probability",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(A'\\mid B')=\\dfrac{0.15}{0.55}=\\dfrac3{11}$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $0.25$ &nbsp; (b) $\\frac3{11}$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2024-Nov-P1-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 Nov P1 · Q3",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 3,
-  "section": "A",
-  "marks": 4,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.6",
-  "archetype": "Simple Deductive Proof",
-  "difficulty": "Easy",
-  "pdfFile": "2024-Nov-P1.pdf",
-  "pdfPage": 6,
-  "msFile": "2024-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Prove that $(3n+2)^2-(3n-2)^2$ is a multiple of $12$ for all $n\\in\\mathbb{Z}^+$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Expand (or difference of two squares)",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$9n^2+12n+4-(9n^2-12n+4)$, or $(6n)(4)$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Simplify",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$=24n$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Conclude",
-    "marks": [
-     "R1",
-     "AG"
-    ],
-    "contentLatex": "$24n=12(2n)$ with $2n\\in\\mathbb{Z}^+$, so it is a multiple of $12$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$(3n+2)^2-(3n-2)^2=24n=12(2n)$",
-  "msNotes": "Proof by induction is also accepted."
- },
- {
-  "id": "math-aa-hl-2024-Nov-P1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 Nov P1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 4,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 3,
-  "subtopic": "SL 3.6",
-  "archetype": "Trig Identities & Double Angles",
-  "difficulty": "Medium",
-  "pdfFile": "2024-Nov-P1.pdf",
-  "pdfPage": 7,
-  "msFile": "2024-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2024-Nov-P1_p7.png"
-  ],
-  "statementLatex": "Triangle ABC has $\\mathrm{AB}=4$ cm, $\\mathrm{BC}=6$ cm, $\\mathrm{AC}=5$ cm and $\\mathrm{A\\hat BC}=2\\theta$. Find the exact value of $\\cos\\theta$, giving your answer in the form $\\dfrac{p\\sqrt2}q$, where $p,q\\in\\mathbb{Z}^+$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Cosine rule",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\cos2\\theta=\\dfrac{4^2+6^2-5^2}{2\\times4\\times6}=\\dfrac{27}{48}=\\dfrac9{16}$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Double-angle identity",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$2\\cos^2\\theta-1=\\frac9{16}\\Rightarrow\\cos^2\\theta=\\frac{25}{32}$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Take the positive root ($\\theta$ acute)",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\cos\\theta=\\dfrac5{\\sqrt{32}}=\\dfrac5{4\\sqrt2}=\\dfrac{5\\sqrt2}8$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$\\cos\\theta=\\dfrac{5\\sqrt2}8$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.3"
-  ]
- },
- {
-  "id": "math-aa-hl-2024-Nov-P1-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 Nov P1 · Q5",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 5,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.2",
-  "archetype": "Arithmetic Sequences & Series",
-  "difficulty": "Easy",
-  "pdfFile": "2024-Nov-P1.pdf",
-  "pdfPage": 8,
-  "msFile": "2024-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "For a particular arithmetic sequence, $u_{10}=16$ and $S_{25}=100$. Find the value of $k$ such that $u_k=0$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Set up equations",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$u_1+9d=16$ and $\\frac{25}2(2u_1+24d)=100\\Rightarrow u_1+12d=4$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Solve simultaneously",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$3d=-12\\Rightarrow d=-4$, $u_1=52$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Solve $u_k=0$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$52-4(k-1)=0\\Rightarrow k=14$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$k=14$",
-  "msNotes": ""
- },
- {
   "id": "math-aa-hl-2024-Nov-P1-Q6",
   "subject": "math-aa",
   "level": "HL",
@@ -403,7 +71,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "SL 2.2"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-Nov-P1-Q7",
@@ -420,8 +89,8 @@
   "marks": 7,
   "calculator": false,
   "topic": 5,
-  "subtopic": "AHL 5.17",
-  "archetype": "First-Order Differential Equations & Euler's Method",
+  "subtopic": "AHL 5.16",
+  "archetype": "Volumes of Revolution",
   "difficulty": "Medium",
   "pdfFile": "2024-Nov-P1.pdf",
   "pdfPage": 10,
@@ -496,7 +165,11 @@
   "secondarySubtopics": [
    "AHL 3.9",
    "SL 5.5"
-  ]
+  ],
+  "legacySubtopic": "AHL 5.17",
+  "legacyTopic": 5,
+  "remapNote": "Moved from AHL 5.17 (First-Order Differential Equations & Euler's Method) to AHL 5.16 (Volumes of Revolution): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-Nov-P1-Q8",
@@ -592,7 +265,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 3.12"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-Nov-P1-Q9",
@@ -688,145 +362,8 @@
   "secondarySubtopics": [
    "SL 3.8",
    "SL 3.6"
-  ]
- },
- {
-  "id": "math-aa-hl-2024-Nov-P1-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2024 Nov P1 · Q10",
-  "sourceType": "past-paper",
-  "year": 2024,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 10,
-  "section": "B",
-  "marks": 17,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.8",
-  "archetype": "Extrema, Optimization & Inflection",
-  "difficulty": "Medium",
-  "pdfFile": "2024-Nov-P1.pdf",
-  "pdfPage": 13,
-  "msFile": "2024-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2024-Nov-P1_p13.png"
   ],
-  "statementLatex": "Consider a cylinder of radius $4r$ and height $h$. A smaller cylinder of radius $r$ is removed from the centre to form a hollow cylinder. All lengths are in centimetres. The total surface area of the hollow cylinder, in $\\text{cm}^2$, is $S$; its volume, in $\\text{cm}^3$, is $V$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Show that $S=30\\pi r^2+10\\pi rh$."
-   },
-   {
-    "label": "(b)",
-    "marks": 6,
-    "promptLatex": "The total surface area of the hollow cylinder is $240\\pi\\ \\text{cm}^2$. Show that $V=360\\pi r-45\\pi r^3$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Find an expression for $\\dfrac{dV}{dr}$."
-   },
-   {
-    "label": "(d)",
-    "marks": 3,
-    "promptLatex": "The hollow cylinder has its maximum volume when $r=p\\sqrt{\\frac23}$, where $p\\in\\mathbb{Z}^+$. Find the value of $p$."
-   },
-   {
-    "label": "(e)",
-    "marks": 3,
-    "promptLatex": "Hence, find this maximum volume, giving your answer in the form $q\\pi\\sqrt{\\frac23}$, where $q\\in\\mathbb{Z}^+$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Curved surfaces and the two annular ends",
-    "marks": [
-     "(A1)",
-     "(A1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$S=2\\left(\\pi(4r)^2-\\pi r^2\\right)+2\\pi(4r)h+2\\pi rh=30\\pi r^2+10\\pi rh$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Express $h$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$30\\pi r^2+10\\pi rh=240\\pi\\Rightarrow rh=24-3r^2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Volume",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$V=\\pi(4r)^2h-\\pi r^2h=15\\pi r^2h$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Substitute",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$V=15\\pi r(24-3r^2)=360\\pi r-45\\pi r^3$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Differentiate",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{dV}{dr}=360\\pi-135\\pi r^2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Set the derivative to zero",
-    "marks": [
-     "M1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$r^2=\\dfrac{360}{135}=\\dfrac83\\Rightarrow r=\\sqrt{\\frac83}=2\\sqrt{\\frac23}$, so $p=2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Substitute",
-    "marks": [
-     "M1",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$V=720\\pi\\sqrt{\\frac23}-45\\pi\\cdot8\\cdot\\frac23\\sqrt{\\frac23}=(720-240)\\pi\\sqrt{\\frac23}=480\\pi\\sqrt{\\frac23}$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(c) $360\\pi-135\\pi r^2$ &nbsp; (d) $p=2$ &nbsp; (e) $480\\pi\\sqrt{\\frac23}$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.1",
-   "SL 5.3"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-Nov-P1-Q11",
@@ -959,7 +496,8 @@
   "secondarySubtopics": [
    "AHL 5.13",
    "AHL 5.14"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2024-Nov-P1-Q12",
@@ -1104,6 +642,7 @@
   "secondarySubtopics": [
    "AHL 1.13",
    "SL 1.3"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

@@ -1,260 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2026-May-P1-TZ3-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ3 · Q1",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ3",
-  "qnum": 1,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 4,
-  "subtopic": "SL 4.2",
-  "archetype": "Cumulative Frequency & Box Plots",
-  "difficulty": "Easy",
-  "pdfFile": "2026-May-P1-TZ3.pdf",
-  "pdfPage": 3,
-  "msFile": "2026-May-P1-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2026-May-P1-TZ3_p3.png"
-  ],
-  "statementLatex": "A school has $600$ students across four grade levels: Grade 9: $114$, Grade 10: $179$, Grade 11: $137$, Grade 12: $170$. A group of $60$ students was surveyed using a stratified sampling technique, such that each grade in the sample was proportional to the population. Each student was asked how much allowance, in Singapore dollars (\\$), they received per week. The results are summarized in the box and whisker diagram (minimum $28$, lower quartile $66$, median $80$, upper quartile $a$, maximum $110$).",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the number of Grade $12$ students in the sample."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "State the median."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "The interquartile range is \\$24. Write down the value of $a$."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "An outlier is a value that is less than $Q_1-1.5\\times\\mathrm{IQR}$ or greater than $Q_3+1.5\\times\\mathrm{IQR}$. Determine the smallest possible allowance, from the sample, that is not an outlier."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Proportion",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{170}{600}\\times60=17$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Read from the diagram",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "\\$80",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "$Q_3=Q_1+\\mathrm{IQR}$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$a=66+24=90$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Lower fence",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$66-1.5\\times24=30$, so \\$30",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $17$ &nbsp; (b) \\$80 &nbsp; (c) $90$ &nbsp; (d) \\$30",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.1"
-  ]
- },
- {
-  "id": "math-aa-hl-2026-May-P1-TZ3-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ3 · Q2",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ3",
-  "qnum": 2,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 3,
-  "subtopic": "SL 3.2",
-  "archetype": "Sine Rule, Cosine Rule & Area",
-  "difficulty": "Easy",
-  "pdfFile": "2026-May-P1-TZ3.pdf",
-  "pdfPage": 5,
-  "msFile": "2026-May-P1-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2026-May-P1-TZ3_p5.png"
-  ],
-  "statementLatex": "The diagram shows triangle ABC. It is known that $\\mathrm{AB}=5$ cm, $\\mathrm{BC}=6$ cm, and $\\cos\\mathrm{A\\hat BC}=\\frac15$ where $\\mathrm{A\\hat BC}$ is acute.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find AC."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "(i) Show that $\\sin\\mathrm{A\\hat BC}=\\dfrac{2\\sqrt6}5$. (ii) Hence, find the area of triangle ABC."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Cosine rule",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\mathrm{AC}^2=25+36-2\\cdot5\\cdot6\\cdot\\frac15=49$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Solve",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm{AC}=7$ cm",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Pythagorean identity",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$\\sin^2\\mathrm{A\\hat BC}=1-\\frac1{25}=\\frac{24}{25}\\Rightarrow\\sin\\mathrm{A\\hat BC}=\\dfrac{\\sqrt{24}}5=\\dfrac{2\\sqrt6}5$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Area",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\frac12\\cdot5\\cdot6\\cdot\\frac{2\\sqrt6}5=6\\sqrt6\\ \\text{cm}^2$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $7$ cm &nbsp; (b)(ii) $6\\sqrt6\\ \\text{cm}^2$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.5"
-  ]
- },
- {
-  "id": "math-aa-hl-2026-May-P1-TZ3-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ3 · Q3",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ3",
-  "qnum": 3,
-  "section": "A",
-  "marks": 6,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.7",
-  "archetype": "Laws of Exponents & Logarithms",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P1-TZ3.pdf",
-  "pdfPage": 6,
-  "msFile": "2026-May-P1-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "In this question, $p$ and $r$ are positive integers greater than $1$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Given that $\\log_3p=3+\\log_3r$, show that $p=27r$."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Hence, find the value of $r$ and the value of $p$ that satisfy the simultaneous equations $\\log_3p=3+\\log_3r$ and $\\log_rp=4$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Log laws",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$\\log_3\\dfrac pr=3\\Rightarrow\\dfrac pr=27\\Rightarrow p=27r$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Substitute",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\log_r(27r)=4\\Rightarrow27r=r^4\\Rightarrow r^3=27$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$r=3$, $p=81$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $r=3$, $p=81$",
-  "msNotes": ""
- },
- {
   "id": "math-aa-hl-2026-May-P1-TZ3-Q4",
   "subject": "math-aa",
   "level": "HL",
@@ -315,86 +60,13 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 3.9"
-  ]
- },
- {
-  "id": "math-aa-hl-2026-May-P1-TZ3-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ3 · Q5",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ3",
-  "qnum": 5,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.10",
-  "archetype": "Indefinite Integration & Substitution",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P1-TZ3.pdf",
-  "pdfPage": 8,
-  "msFile": "2026-May-P1-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Let $y=x^4-\\sin4x$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find $\\dfrac{dy}{dx}$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Hence, or otherwise, find $\\displaystyle\\int\\left(x^4-\\sin4x\\right)^7\\left(x^3-\\cos4x\\right)dx$."
-   }
   ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Differentiate",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{dy}{dx}=4x^3-4\\cos4x$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Integrate by inspection",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\displaystyle\\frac14\\int\\left(x^4-\\sin4x\\right)^7\\left(4x^3-4\\cos4x\\right)dx$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Result",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac1{32}\\left(x^4-\\sin4x\\right)^8+c$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $4x^3-4\\cos4x$ &nbsp; (b) $\\frac1{32}(x^4-\\sin4x)^8+c$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 5.6"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ3-Q6",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2026 May P1 TZ3 · Q6",
   "sourceType": "past-paper",
   "year": 2026,
@@ -461,12 +133,15 @@
    }
   ],
   "finalAnswerLatex": "(a) $\\frac{1-2x}{3x-12}$ &nbsp; (b) $\\frac{1-6x}{9x-12}$",
-  "msNotes": ""
+  "msNotes": "",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ3-Q7",
   "subject": "math-aa",
-  "level": "HL",
+  "level": "SL",
   "source": "2026 May P1 TZ3 · Q7",
   "sourceType": "past-paper",
   "year": 2026,
@@ -542,7 +217,10 @@
    }
   ],
   "finalAnswerLatex": "(b) $\\frac1{32}$",
-  "msNotes": ""
+  "msNotes": "",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ3-Q8",
@@ -611,7 +289,8 @@
    }
   ],
   "finalAnswerLatex": "$k=3\\tan\\left(-\\frac15\\pi\\right),\\ 3\\tan\\left(-\\frac25\\pi\\right)$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ3-Q9",
@@ -698,131 +377,8 @@
    }
   ],
   "finalAnswerLatex": "Proof by induction",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2026-May-P1-TZ3-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2026 May P1 TZ3 · Q10",
-  "sourceType": "past-paper",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1",
-  "tz": "TZ3",
-  "qnum": 10,
-  "section": "B",
-  "marks": 16,
-  "calculator": false,
-  "topic": 3,
-  "subtopic": "SL 3.8",
-  "archetype": "Solving Trigonometric Equations",
-  "difficulty": "Medium",
-  "pdfFile": "2026-May-P1-TZ3.pdf",
-  "pdfPage": 13,
-  "msFile": "2026-May-P1-TZ3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The functions $f$ and $g$ are defined for $0\\le x\\le\\pi$ by $f(x)=\\sin2x$ and $g(x)=1-\\cos2x$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 6,
-    "promptLatex": "Solve the equation $f(x)=g(x)$ for $0\\le x\\le\\pi$."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Sketch the graphs of $y=f(x)$ and $y=g(x)$ on the same set of axes, clearly labelling the points of intersection with their coordinates."
-   },
-   {
-    "label": "(c)",
-    "marks": 6,
-    "promptLatex": "The graphs of $f$ and $g$ intersect at $x=a$ and $x=b$, where $0<a<b$. Find the area of the region enclosed by the graphs of $f$ and $g$ for $a\\le x\\le b$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Double-angle identities",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$2\\sin x\\cos x=1-(1-2\\sin^2x)=2\\sin^2x$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Factorise",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$2\\sin x(\\cos x-\\sin x)=0\\Rightarrow\\sin x=0$ or $\\tan x=1$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Solutions",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$x=0,\\ \\frac\\pi4,\\ \\pi$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Sketch",
-    "marks": [
-     "A1",
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$y=\\sin2x$ and $y=1-\\cos2x$ (from $0$ up to $2$ at $\\frac\\pi2$ and back to $0$), meeting at $(0,0)$, $\\left(\\frac\\pi4,1\\right)$ and $(\\pi,0)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Set up ($g\\ge f$ on $\\left[\\frac\\pi4,\\pi\\right]$)",
-    "marks": [
-     "(M1)"
-    ],
-    "contentLatex": "$\\displaystyle\\int_{\\pi/4}^{\\pi}\\left(1-\\cos2x-\\sin2x\\right)dx$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Integrate",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$\\left[x-\\frac12\\sin2x+\\frac12\\cos2x\\right]_{\\pi/4}^{\\pi}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Evaluate",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\left(\\pi+\\frac12\\right)-\\left(\\frac\\pi4-\\frac12\\right)=\\dfrac{3\\pi}4+1$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $0,\\frac\\pi4,\\pi$ &nbsp; (c) $\\frac{3\\pi}4+1$",
   "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.6",
-   "SL 5.11",
-   "SL 3.7"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ3-Q11",
@@ -984,7 +540,8 @@
   "secondarySubtopics": [
    "AHL 3.14",
    "AHL 3.17"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2026-May-P1-TZ3-Q12",
@@ -1131,6 +688,7 @@
    "AHL 5.14",
    "AHL 5.13",
    "AHL 1.10"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

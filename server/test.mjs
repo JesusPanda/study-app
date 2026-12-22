@@ -67,7 +67,7 @@ assert.equal(scopeState.marks['scope.sc_1'].value,scopeToken);
 assert.equal(scopeState.marks['scope.sc_2'].value,scopeToken);
 const scopeDeleted=await (await write([edit('scope.sc_1',false,Date.now()+200)])).json();
 assert.equal(scopeDeleted.marks['scope.sc_1'].value,false);
-for (const value of ['unknown/sl','physics/x','math-aa/sl?scope=test',true,['biology/sl']]) {
+for (const value of ['unknown/sl','physics/x','ess/x','math-aa/sl?scope=test',true,['biology/sl']]) {
   assert.equal((await write([edit('lastCourse',value)])).status,400);
 }
 const courseEdit=edit('lastCourse','chemistry/hl');
@@ -75,6 +75,11 @@ await write([courseEdit]);
 const latest=await (await write([edit('lastCourse','biology/sl',courseEdit.time-1)])).json();
 assert.equal(latest.marks.lastCourse.value,'chemistry/hl');
 assert.equal(latest.marks['scope.sc_2'].value,scopeToken);
+for (const [i,course] of ['ess/sl','ess/hl'].entries()) {
+  const result=await write([edit('lastCourse',course,courseEdit.time+i+1)]);
+  assert.equal(result.status,200);
+  assert.equal((await result.json()).marks.lastCourse.value,course);
+}
 assert.deepEqual((await (await request('session',{},cookie(b))).json()).marks,{});
 await request('logout',{account},cookie(a));
 assert.equal((await write([])).status,401);

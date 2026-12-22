@@ -1,375 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2022-May-P2-TZ1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P2 TZ1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 1,
-  "section": "A",
-  "marks": 4,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.3",
-  "archetype": "Mean, Variance & Standard Deviation",
-  "difficulty": "Easy",
-  "pdfFile": "2022-May-P2-TZ1.pdf",
-  "pdfPage": 4,
-  "msFile": "2022-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The number of hours spent exercising each week by a group of students is shown in the following table.\n\n| Exercising time (hours) | Number of students |\n|:-:|:-:|\n| $2$ | $5$ |\n| $3$ | $1$ |\n| $4$ | $4$ |\n| $5$ | $3$ |\n| $6$ | $x$ |\n\nThe median is $4.5$ hours.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the value of $x$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the standard deviation."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Median position",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "A median of $4.5$ lies between the $4$s and the $5$s. There are $5+1+4=10$ values at or below $4$, so the total must be $20$. Then $13+x=20$, which gives $x=7$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Standard deviation",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\sigma=1.58429\\ldots\\approx1.58$",
-    "gdcTip": "Enter the values in one list and the frequencies in another, then run 1-variable statistics. Use $\\sigma_x$, not $s_x$."
-   }
-  ],
-  "finalAnswerLatex": "(a) $x=7$; (b) $1.58$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2022-May-P2-TZ1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P2 TZ1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 2,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.4",
-  "archetype": "Radians, Arcs & Sectors",
-  "difficulty": "Medium",
-  "pdfFile": "2022-May-P2-TZ1.pdf",
-  "pdfPage": 5,
-  "msFile": "2022-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2022-May-P2-TZ1_p5a.png",
-   "assets/pages/math-aa/2022-May-P2-TZ1_p5b.png"
-  ],
-  "statementLatex": "A company is designing a new logo. The logo is created by removing two equal segments from a rectangle, as shown in the first diagram.\n\nThe rectangle measures $5\\text{ cm}$ by $4\\text{ cm}$. The points $\\mathrm A$ and $\\mathrm B$ lie on a circle, with centre $\\mathrm O$ and radius $2\\text{ cm}$, such that $\\mathrm A\\hat{\\mathrm O}\\mathrm B=\\theta$, where $0<\\theta<\\pi$. This information is shown in the second diagram.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find the area of one of the shaded segments in terms of $\\theta$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Given that the area of the logo is $13.4\\text{ cm}^2$, find the value of $\\theta$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Sector minus triangle",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$\\text{segment}=\\tfrac12(2)^2\\theta-\\tfrac12(2)^2\\sin\\theta=2\\theta-2\\sin\\theta$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Logo area",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$5\\times4-2(2\\theta-2\\sin\\theta)=13.4$, so $\\theta-\\sin\\theta=1.65$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\theta=2.35672\\ldots\\approx2.36$ (radians)",
-    "gdcTip": "Graph $y=20-4x+4\\sin x$ and $y=13.4$ in radian mode and find the intersection."
-   }
-  ],
-  "finalAnswerLatex": "(a) $2\\theta-2\\sin\\theta$; (b) $\\theta=2.36$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2022-May-P2-TZ1-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P2 TZ1 · Q3",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 3,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.7",
-  "archetype": "Discrete Random Variables",
-  "difficulty": "Easy",
-  "pdfFile": "2022-May-P2-TZ1.pdf",
-  "pdfPage": 7,
-  "msFile": "2022-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A discrete random variable, $X$, has the following probability distribution.\n\n| $x$ | $0$ | $1$ | $2$ | $3$ |\n|:-:|:-:|:-:|:-:|:-:|\n| $\\mathrm P(X=x)$ | $0.41$ | $k-0.28$ | $0.46$ | $0.29-2k^2$ |",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Show that $2k^2-k+0.12=0$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find the value of $k$, giving a reason for your answer."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Hence, find $\\mathrm E(X)$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Probabilities sum to $1$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$0.41+k-0.28+0.46+0.29-2k^2=1$, which simplifies to $2k^2-k+0.12=0$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Solve and reject",
-    "marks": [
-     "A1",
-     "A1",
-     "R1"
-    ],
-    "contentLatex": "$k=0.2$ or $k=0.3$. If $k=0.2$ then $\\mathrm P(X=1)=-0.08<0$, which is impossible. So $k=0.3$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Expected value",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm E(X)=0(0.41)+1(0.02)+2(0.46)+3(0.29-0.18)=0.02+0.92+0.33=1.27$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $k=0.3$; (c) $1.27$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 2.7"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-May-P2-TZ1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P2 TZ1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 4,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.9",
-  "archetype": "Kinematics",
-  "difficulty": "Easy",
-  "pdfFile": "2022-May-P2-TZ1.pdf",
-  "pdfPage": 8,
-  "msFile": "2022-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A particle moves along a straight line so that its velocity, $v\\text{ m s}^{-1}$, after $t$ seconds is given by $v(t)=\\mathrm e^{\\sin t}+4\\sin t$ for $0\\le t\\le6$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the value of $t$ when the particle is at rest."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Find the acceleration of the particle when it changes direction."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Find the total distance travelled by the particle."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Solve $v=0$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$t=3.34692\\ldots\\approx3.35$ s",
-    "gdcTip": "Graph $v$ on $0\\le t\\le6$ and find the zero."
-   },
-   {
-    "part": "(b)",
-    "title": "Acceleration at the turning point",
-    "marks": [
-     "(M1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "The particle changes direction at $t=3.34692\\ldots$. There, $a=v'(t)=\\cos t\\,\\mathrm e^{\\sin t}+4\\cos t=-4.71\\text{ m s}^{-2}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Integrate the speed",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\displaystyle\\int_0^6|v(t)|\\,\\mathrm dt=20.7534\\ldots\\approx20.8$ m",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $3.35$ s; (b) $-4.71\\text{ m s}^{-2}$; (c) $20.8$ m",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2022-May-P2-TZ1-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P2 TZ1 · Q5",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 5,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.11",
-  "archetype": "Conditional Probability & Independence",
-  "difficulty": "Medium",
-  "pdfFile": "2022-May-P2-TZ1.pdf",
-  "pdfPage": 9,
-  "msFile": "2022-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Let $A$ and $B$ be two independent events such that $\\mathrm P(A\\cap B')=0.16$ and $\\mathrm P(A'\\cap B)=0.36$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 4,
-    "promptLatex": "Given that $\\mathrm P(A\\cap B)=x$, find the value of $x$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find $\\mathrm P(A'\\mid B')$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Express $\\mathrm P(A)$ and $\\mathrm P(B)$",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$\\mathrm P(A)=x+0.16$ and $\\mathrm P(B)=x+0.36$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Independence",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$x=(x+0.16)(x+0.36)$, so $x^2-0.48x+0.0576=0$. This is $(x-0.24)^2=0$, giving $x=0.24$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Independent complements",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$A'$ and $B'$ are also independent, so $\\mathrm P(A'\\mid B')=\\mathrm P(A')=1-0.16-0.24=0.6$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $x=0.24$; (b) $0.6$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.6"
-  ]
- },
- {
   "id": "math-aa-hl-2022-May-P2-TZ1-Q6",
   "subject": "math-aa",
   "level": "HL",
@@ -384,8 +14,8 @@
   "marks": 6,
   "calculator": true,
   "topic": 2,
-  "subtopic": "SL 2.10",
-  "archetype": "Solving Equations Graphically & Analytically",
+  "subtopic": "AHL 2.15",
+  "archetype": "Graphical & Analytical Inequalities",
   "difficulty": "Medium",
   "pdfFile": "2022-May-P2-TZ1.pdf",
   "pdfPage": 10,
@@ -442,8 +72,13 @@
   "msNotes": "The inequality can change at the asymptotes of $g$. Exclude $x=-1$ and $x=3$ from the solution.",
   "secondarySubtopics": [
    "SL 2.9",
-   "SL 2.8"
-  ]
+   "SL 2.8",
+   "AHL 2.14"
+  ],
+  "legacySubtopic": "SL 2.10",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.10 (Solving Equations Graphically & Analytically) to AHL 2.15 (Graphical & Analytical Inequalities): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-May-P2-TZ1-Q7",
@@ -534,7 +169,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 3.12"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-May-P2-TZ1-Q8",
@@ -551,8 +187,8 @@
   "marks": 4,
   "calculator": true,
   "topic": 2,
-  "subtopic": "SL 2.7",
-  "archetype": "Quadratic Equations, Inequalities & Discriminant",
+  "subtopic": "AHL 2.12",
+  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
   "difficulty": "Medium",
   "pdfFile": "2022-May-P2-TZ1.pdf",
   "pdfPage": 12,
@@ -596,7 +232,14 @@
    }
   ],
   "finalAnswerLatex": "(a) $\\frac{2k+9}{k}$; (b) $-\\frac92<k<0$",
-  "msNotes": "A negative product forces the discriminant to be positive, so the two real roots are guaranteed."
+  "msNotes": "A negative product forces the discriminant to be positive, so the two real roots are guaranteed.",
+  "legacySubtopic": "SL 2.7",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.7 (Quadratic Equations, Inequalities & Discriminant) to AHL 2.12 (Polynomial Functions, Factor & Remainder Theorems): that is what most marks assess.",
+  "secondarySubtopics": [
+   "SL 2.7"
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-May-P2-TZ1-Q9",
@@ -677,7 +320,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $720$; (b) $10\\,080$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-May-P2-TZ1-Q10",
@@ -838,128 +482,8 @@
   "secondarySubtopics": [
    "SL 2.5",
    "AHL 5.14"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-May-P2-TZ1-Q11",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P2 TZ1 · Q11",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 11,
-  "section": "B",
-  "marks": 16,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.9",
-  "archetype": "Normal & Inverse Normal",
-  "difficulty": "Medium",
-  "pdfFile": "2022-May-P2-TZ1.pdf",
-  "pdfPage": 15,
-  "msFile": "2022-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A bakery makes two types of muffins: chocolate muffins and banana muffins. The weights, $C$ grams, of the chocolate muffins are normally distributed with a mean of $62$ g and standard deviation of $2.9$ g.\n\nThe weights, $B$ grams, of the banana muffins are normally distributed with a mean of $68$ g and standard deviation of $3.4$ g. Each day $60\\%$ of the muffins made are chocolate. On a particular day, a muffin is randomly selected from all those made at the bakery.\n\nThe machine that makes the chocolate muffins is then adjusted so that the mean weight of the chocolate muffins stays the same but their standard deviation changes to $\\sigma$ g. The machine that makes the banana muffins is not adjusted. The probability that the weight of a randomly selected muffin from these machines is less than $61$ g is now $0.157$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the probability that a randomly selected chocolate muffin weighs less than $61$ g."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "In a random selection of $12$ chocolate muffins, find the probability that exactly $5$ weigh less than $61$ g."
-   },
-   {
-    "label": "(c)",
-    "marks": 7,
-    "promptLatex": "(i) Find the probability that the randomly selected muffin weighs less than $61$ g. (ii) Given that a randomly selected muffin weighs less than $61$ g, find the probability that it is chocolate."
-   },
-   {
-    "label": "(d)",
-    "marks": 5,
-    "promptLatex": "Find the value of $\\sigma$."
-   }
   ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Normal probability",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(C<61)=0.365112\\ldots\\approx0.365$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Binomial",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$X\\sim\\mathrm B(12,\\,0.365112\\ldots)$, so $\\mathrm P(X=5)=0.214$.",
-    "gdcTip": "Use binompdf$(12,\\,p,\\,5)$."
-   },
-   {
-    "part": "(c)",
-    "title": "(i) Total probability",
-    "marks": [
-     "(A1)",
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(B<61)=0.0197555\\ldots$, so $\\mathrm P(W<61)=0.6(0.365112\\ldots)+0.4(0.0197555\\ldots)=0.227$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "(ii) Bayes",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(\\text{choc}\\mid W<61)=\\dfrac{0.6\\times0.365112\\ldots}{0.226969\\ldots}=0.965$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "New equation",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$0.6\\,\\mathrm P(C<61)+0.4(0.0197555\\ldots)=0.157$, so $\\mathrm P(C<61)=0.248496\\ldots$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Solve for $\\sigma$",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P\\left(Z<\\dfrac{61-62}{\\sigma}\\right)=0.248496\\ldots$, so $-\\dfrac1\\sigma=-0.67923\\ldots$ and $\\sigma=1.47$ g.",
-    "gdcTip": "Use invNorm$(0.248496\\ldots)$ to find $z$, then solve $z=-1/\\sigma$."
-   }
-  ],
-  "finalAnswerLatex": "(a) $0.365$; (b) $0.214$; (c)(i) $0.227$, (ii) $0.965$; (d) $\\sigma=1.47$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 4.8",
-   "SL 4.13",
-   "SL 4.12"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2022-May-P2-TZ1-Q12",
@@ -1109,6 +633,7 @@
   "secondarySubtopics": [
    "AHL 5.17",
    "AHL 1.11"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

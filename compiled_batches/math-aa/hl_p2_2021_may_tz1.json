@@ -1,391 +1,5 @@
 [
  {
-  "id": "math-aa-hl-2021-May-P2-TZ1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P2 TZ1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 1,
-  "section": "A",
-  "marks": 7,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.4",
-  "archetype": "Correlation & Regression (y on x)",
-  "difficulty": "Easy",
-  "pdfFile": "2021-May-P2-TZ1.pdf",
-  "pdfPage": 3,
-  "msFile": "2021-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2021-May-P2-TZ1_p3.png"
-  ],
-  "statementLatex": "The following table shows the data collected from an experiment.\n\n| $x$ | $3.3$ | $6.9$ | $11.9$ | $13.4$ | $17.8$ | $19.6$ | $21.8$ | $25.3$ |\n|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|\n| $y$ | $6.3$ | $8.1$ | $8.4$ | $11.6$ | $10.3$ | $12.9$ | $13.1$ | $17.3$ |\n\nThe data is also represented on the scatter diagram. The relationship between $x$ and $y$ can be modelled by the regression line of $y$ on $x$ with equation $y=ax+b$, where $a,b\\in\\mathbb R$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Write down the value of $a$ and the value of $b$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Use this model to predict the value of $y$ when $x=18$."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "Write down the value of $\\bar x$ and the value of $\\bar y$."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Draw the line of best fit on the scatter diagram."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Linear regression",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$a=0.433156\\ldots\\approx0.433$ and $b=4.50265\\ldots\\approx4.50$",
-    "gdcTip": "Enter $x$ and $y$ in two lists and run linear regression $(ax+b)$."
-   },
-   {
-    "part": "(b)",
-    "title": "Substitute $x=18$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$y=0.433156\\ldots\\times18+4.50265\\ldots=12.2994\\ldots\\approx12.3$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Means",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\bar x=15$ and $\\bar y=11$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Draw the line",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "Draw a straight line through the mean point $(15,\\,11)$ that meets the $y$-axis at about $4.50$ (the line also passes through about $(25,\\,15.3)$). Draw it across the whole data range $3.3\\le x\\le25.3$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $a=0.433,\\ b=4.50$; (b) $12.3$; (c) $\\bar x=15,\\ \\bar y=11$",
-  "msNotes": "The regression line of $y$ on $x$ always passes through $(\\bar x,\\bar y)$, which is the easiest point to plot."
- },
- {
-  "id": "math-aa-hl-2021-May-P2-TZ1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P2 TZ1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 2,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 4,
-  "subtopic": "SL 4.9",
-  "archetype": "Normal & Inverse Normal",
-  "difficulty": "Easy",
-  "pdfFile": "2021-May-P2-TZ1.pdf",
-  "pdfPage": 5,
-  "msFile": "2021-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A company produces bags of sugar whose masses, in grams, can be modelled by a normal distribution with mean $1000$ and standard deviation $3.5$. A bag of sugar is rejected for sale if its mass is less than $995$ grams.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the probability that a bag selected at random is rejected."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Estimate the number of bags which will be rejected from a random sample of $100$ bags."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Given that a bag is not rejected, find the probability that it has a mass greater than $1005$ grams."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Normal probability",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$X\\sim\\mathrm N(1000,\\,3.5^2)$, so $\\mathrm P(X<995)=0.0765637\\ldots\\approx0.0766$",
-    "gdcTip": "Use normalcdf with lower bound $-10^{99}$, upper bound $995$, $\\mu=1000$, $\\sigma=3.5$."
-   },
-   {
-    "part": "(b)",
-    "title": "Expected number",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$0.0766\\times100\\approx8$ bags",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Conditional probability",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm P(X>1005\\mid X\\ge995)=\\dfrac{\\mathrm P(X>1005)}{\\mathrm P(X\\ge995)}=\\dfrac{0.07656\\ldots}{0.92343\\ldots}=0.0829$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $0.0766$; (b) $8$; (c) $0.0829$",
-  "msNotes": "In (c), the event $X>1005$ is contained in $X\\ge995$, so the intersection is just $\\mathrm P(X>1005)$. By symmetry this equals the answer to (a).",
-  "secondarySubtopics": [
-   "SL 4.11"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-May-P2-TZ1-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P2 TZ1 · Q3",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 3,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 3,
-  "subtopic": "SL 3.7",
-  "archetype": "Sinusoidal Modelling",
-  "difficulty": "Easy",
-  "pdfFile": "2021-May-P2-TZ1.pdf",
-  "pdfPage": 6,
-  "msFile": "2021-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2021-May-P2-TZ1_p6.png"
-  ],
-  "statementLatex": "A Ferris wheel with diameter $110$ metres rotates at a constant speed. The lowest point on the wheel is $10$ metres above the ground. $\\mathrm P$ is a point on the wheel. The wheel starts moving with $\\mathrm P$ at the lowest point and completes one revolution in $20$ minutes.\n\nThe height, $h$ metres, of $\\mathrm P$ above the ground after $t$ minutes is given by $h(t)=a\\cos(bt)+c$, where $a,b,c\\in\\mathbb R$.\n\nFind the values of $a$, $b$ and $c$.",
-  "parts": [
-   {
-    "label": "",
-    "marks": 5,
-    "promptLatex": "Find the values of $a$, $b$ and $c$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "",
-    "title": "Amplitude and sign",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "The amplitude is $\\dfrac{110}{2}=55$. $\\mathrm P$ starts at the lowest point, so $h$ starts at a minimum and $a=-55$.",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Principal axis",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "The centre of the wheel is $10+55=65$ m above the ground, so $c=65$.",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Period",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{2\\pi}{b}=20$, so $b=\\dfrac{\\pi}{10}\\ (0.314)$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$a=-55,\\ b=\\dfrac{\\pi}{10},\\ c=65$",
-  "msNotes": "$a=55$ is wrong, because $h(0)$ must be the minimum height $10$."
- },
- {
-  "id": "math-aa-hl-2021-May-P2-TZ1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P2 TZ1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 4,
-  "section": "A",
-  "marks": 6,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.9",
-  "archetype": "Kinematics",
-  "difficulty": "Easy",
-  "pdfFile": "2021-May-P2-TZ1.pdf",
-  "pdfPage": 7,
-  "msFile": "2021-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2021-May-P2-TZ1_p7.png"
-  ],
-  "statementLatex": "A particle moves in a straight line. The velocity, $v\\text{ m s}^{-1}$, of the particle at time $t$ seconds is given by $v(t)=t\\sin t-3$, for $0\\le t\\le10$. The diagram shows the graph of $v$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the smallest value of $t$ for which the particle is at rest."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the total distance travelled by the particle."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Find the acceleration of the particle when $t=7$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Solve $v=0$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "The first zero of $t\\sin t-3$ is $t=6.74416\\ldots\\approx6.74$ s",
-    "gdcTip": "Graph $v$ and use the zero function near $t=7$."
-   },
-   {
-    "part": "(b)",
-    "title": "Integrate the speed",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$\\displaystyle\\int_0^{10}|t\\sin t-3|\\,\\mathrm dt=37.0968\\ldots\\approx37.1$ m",
-    "gdcTip": "Integrate $|v|$ directly, or split at the zeros $6.744$ and $9.088$."
-   },
-   {
-    "part": "(c)",
-    "title": "Differentiate",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$a=v'(7)=\\sin7+7\\cos7=5.93430\\ldots\\approx5.93\\text{ m s}^{-2}$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $6.74$ s; (b) $37.1$ m; (c) $5.93\\text{ m s}^{-2}$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2021-May-P2-TZ1-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P2 TZ1 · Q5",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 5,
-  "section": "A",
-  "marks": 5,
-  "calculator": true,
-  "topic": 1,
-  "subtopic": "SL 1.9",
-  "archetype": "Binomial Theorem",
-  "difficulty": "Medium",
-  "pdfFile": "2021-May-P2-TZ1.pdf",
-  "pdfPage": 8,
-  "msFile": "2021-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the expansion of $(3+x^2)^{n+1}$, where $n\\in\\mathbb Z^+$.\n\nGiven that the coefficient of $x^4$ is $20\\,412$, find the value of $n$.",
-  "parts": [
-   {
-    "label": "",
-    "marks": 5,
-    "promptLatex": "Find the value of $n$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "",
-    "title": "Identify the term",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "The term in $x^4=(x^2)^2$ is $\\binom{n+1}{2}3^{\\,n-1}(x^2)^2$.",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Set up the equation",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$\\binom{n+1}{2}3^{\\,n-1}=20\\,412$, that is $\\dfrac{n(n+1)}{2}\\cdot3^{\\,n-1}=20\\,412$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Solve",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$n=7$ (check: $28\\times3^6=28\\times729=20\\,412$)",
-    "gdcTip": "Graph $y=\\frac{x(x+1)}{2}3^{x-1}-20412$ and find its zero, or use a table of values."
-   }
-  ],
-  "finalAnswerLatex": "$n=7$",
-  "msNotes": ""
- },
- {
   "id": "math-aa-hl-2021-May-P2-TZ1-Q6",
   "subject": "math-aa",
   "level": "HL",
@@ -400,8 +14,8 @@
   "marks": 5,
   "calculator": true,
   "topic": 3,
-  "subtopic": "AHL 3.18",
-  "archetype": "Intersections of Lines & Planes",
+  "subtopic": "AHL 3.17",
+  "archetype": "Vector, Parametric & Cartesian Equations of Planes",
   "difficulty": "Medium",
   "pdfFile": "2021-May-P2-TZ1.pdf",
   "pdfPage": 9,
@@ -457,9 +71,13 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 3.16",
-   "AHL 3.17",
-   "AHL 1.16"
-  ]
+   "AHL 1.16",
+   "AHL 3.18"
+  ],
+  "legacySubtopic": "AHL 3.18",
+  "legacyTopic": 3,
+  "remapNote": "Moved from AHL 3.18 (Intersections of Lines & Planes) to AHL 3.17 (Vector, Parametric & Cartesian Equations of Planes): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-May-P2-TZ1-Q7",
@@ -543,7 +161,8 @@
   "msNotes": "When you change the variable to $u$, the limits change to $k$ and $16+k$. Alternatively, back-substitute and use the limits $0$ and $4$.",
   "secondarySubtopics": [
    "SL 5.10"
-  ]
+  ],
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-May-P2-TZ1-Q8",
@@ -629,7 +248,8 @@
    }
   ],
   "finalAnswerLatex": "(a) $16$; (b) $\\frac{(1-2k)\\pi}{5}$; (c) $k=3$, $zw=-16$",
-  "msNotes": ""
+  "msNotes": "",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-May-P2-TZ1-Q9",
@@ -723,150 +343,8 @@
   "msNotes": "",
   "secondarySubtopics": [
    "AHL 3.9"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-May-P2-TZ1-Q10",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P2 TZ1 · Q10",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 10,
-  "section": "B",
-  "marks": 15,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.11",
-  "archetype": "Areas Under & Between Curves",
-  "difficulty": "Medium",
-  "pdfFile": "2021-May-P2-TZ1.pdf",
-  "pdfPage": 13,
-  "msFile": "2021-May-P2-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2021-May-P2-TZ1_p13.png",
-   "assets/pages/math-aa/2021-May-P2-TZ1_p14.png"
   ],
-  "statementLatex": "Consider the function $f$ defined by $f(x)=90\\mathrm e^{-0.5x}$ for $x\\in\\mathbb R^+$. The graph of $f$ and the line $y=x$ intersect at the point $\\mathrm P$.\n\nThe line $L$ has a gradient of $-1$ and is a tangent to the graph of $f$ at the point $\\mathrm Q$. The shaded region $A$ is enclosed by the graph of $f$ and the lines $y=x$ and $L$ (first diagram). The line $L$ is tangent to the graphs of both $f$ and the inverse function $f^{-1}$ (second diagram).",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Find the $x$-coordinate of $\\mathrm P$."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Find the exact coordinates of $\\mathrm Q$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Show that the equation of $L$ is $y=-x+2\\ln45+2$."
-   },
-   {
-    "label": "(d)",
-    "marks": 5,
-    "promptLatex": "(i) Find the $x$-coordinate of the point where $L$ intersects the line $y=x$. (ii) Hence, find the area of $A$."
-   },
-   {
-    "label": "(e)",
-    "marks": 2,
-    "promptLatex": "Find the shaded area enclosed by the graphs of $f$ and $f^{-1}$ and the line $L$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Intersection with $y=x$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "Solving $90\\mathrm e^{-0.5x}=x$ gives $x=5.56619\\ldots\\approx5.57$.",
-    "gdcTip": "Graph both functions and use the intersect function."
-   },
-   {
-    "part": "(b)",
-    "title": "Gradient equals $-1$",
-    "marks": [
-     "A1",
-     "(M1)"
-    ],
-    "contentLatex": "$f'(x)=-45\\mathrm e^{-0.5x}$. Setting $-45\\mathrm e^{-0.5x}=-1$ gives $\\mathrm e^{-0.5x}=\\dfrac{1}{45}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Coordinates",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$x=2\\ln45$ and $y=90\\cdot\\dfrac{1}{45}=2$, so $\\mathrm Q(2\\ln45,\\,2)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Equation of the tangent",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$y-2=-(x-2\\ln45)$, so $y=-x+2\\ln45+2$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "(i) $L$ meets $y=x$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$x=-x+2\\ln45+2$, so $x=\\ln45+1\\ (=4.81)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "(ii) Split the area at $\\mathrm P$",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$A=\\displaystyle\\int_{4.806\\ldots}^{5.566\\ldots}\\big(x-(-x+2\\ln45+2)\\big)\\mathrm dx+\\int_{5.566\\ldots}^{7.613\\ldots}\\big(90\\mathrm e^{-0.5x}-(-x+2\\ln45+2)\\big)\\mathrm dx$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Evaluate",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$A=1.51965\\ldots\\approx1.52$",
-    "gdcTip": "Store $\\mathrm P$, $\\ln45+1$ and $2\\ln45$ in memory and evaluate both integrals without rounding."
-   },
-   {
-    "part": "(e)",
-    "title": "Symmetry in $y=x$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "The graphs of $f$ and $f^{-1}$ are reflections of each other in $y=x$, and $L$ (gradient $-1$) is symmetric about $y=x$. So the total area is $2\\times1.51965\\ldots=3.04$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $5.57$; (b) $(2\\ln45,\\,2)$; (d)(i) $\\ln45+1$, (ii) $1.52$; (e) $3.04$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 5.4",
-   "SL 2.5"
-  ]
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-May-P2-TZ1-Q11",
@@ -883,8 +361,8 @@
   "marks": 20,
   "calculator": true,
   "topic": 2,
-  "subtopic": "SL 2.8",
-  "archetype": "Rational Functions & Asymptotes",
+  "subtopic": "AHL 2.13",
+  "archetype": "Rational Functions (Higher Degree & Oblique Asymptotes)",
   "difficulty": "Hard",
   "pdfFile": "2021-May-P2-TZ1.pdf",
   "pdfPage": 14,
@@ -1017,7 +495,11 @@
    "SL 5.6",
    "SL 5.7",
    "SL 2.10"
-  ]
+  ],
+  "legacySubtopic": "SL 2.8",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.8 (Rational Functions & Asymptotes) to AHL 2.13 (Rational Functions (Higher Degree & Oblique Asymptotes)): that is what most marks assess.",
+  "syllabus": "2021"
  },
  {
   "id": "math-aa-hl-2021-May-P2-TZ1-Q12",
@@ -1162,6 +644,7 @@
   "secondarySubtopics": [
    "AHL 1.11",
    "SL 5.8"
-  ]
+  ],
+  "syllabus": "2021"
  }
 ]

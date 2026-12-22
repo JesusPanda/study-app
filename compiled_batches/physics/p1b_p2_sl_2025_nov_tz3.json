@@ -1,0 +1,854 @@
+[
+  {
+    "id": "phys-sl-2025-November-P1B-TZ3-Q1",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P1B",
+    "tz": "TZ3",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 1B TZ3 November 2025.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 1B TZ3 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P1B TZ3 (SL) · Q1",
+    "section": "A",
+    "calculator": true,
+    "questionType": "data",
+    "marks": 12,
+    "topic": 14,
+    "subtopic": "A.2",
+    "secondarySubtopics": [
+      "A.1"
+    ],
+    "archetype": "Newton's Laws & Free-Body Diagrams",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-November-P1B-TZ3_Q1_p4_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "A group of students is trying to determine the density and the viscosity of a liquid.\n\nTo determine the density, they use a balance to read the mass $m$ of a sphere in air and immersed in the liquid.\n\nThey use a sphere of volume $V = 1.827 \\times 10^{-7}\\ \\text{m}^3$.\n\nThe readings are $m_{\\text{air}} = 1.427\\ \\text{g}$ in air and $m_{\\text{immersed}} = 1.208\\ \\text{g}$ in the liquid.\n\nThe readings are different due to buoyancy. The buoyancy force $F_{\\text{b}}$ is given by\n\n$$F_{\\text{b}} = \\rho V g$$\n\nwhere $V$ is the volume of the sphere and $\\rho$ is the density of the liquid.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State the level of precision in the measurement of $m$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Show that $F_{\\text{b}}$ is about $2\\ \\text{mN}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Calculate the density of the liquid."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "To determine the viscosity, they immerse the sphere in the liquid and drop it from rest.\n\nThey collect values and plot a graph of the position $d$ (vertical axis, in $\\text{m}$) of the sphere against time $t$ (horizontal axis, in $\\text{s}$) from the moment they drop it. They verify that the sphere reaches terminal velocity $v_{\\text{t}}$ after $0.5\\ \\text{s}$.\n\nDraw the line of best fit on the graph."
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "Outline how the students may verify that the sphere reaches terminal velocity."
+      },
+      {
+        "label": "(f)",
+        "marks": 4,
+        "promptLatex": "They repeat the experiment several times and estimate an average for\n\n$$v_{\\text{t}} = (0.71 \\pm 0.05)\\ \\text{m s}^{-1}.$$\n\nThey use the equation\n\n$$\\eta = \\frac{m_{\\text{air}}g - \\rho V g}{6\\pi r v_{\\text{t}}},$$\n\nwhere\n- $r =$ radius of the sphere,\n- $v_{\\text{t}} =$ terminal velocity of the sphere,\n- $\\eta =$ viscosity of the liquid.\n\nThe radius $r$ of the sphere is $3.520\\ \\text{mm}$.\n\nCalculate the viscosity of the liquid and its absolute uncertainty. Ignore uncertainties in the mass, radius and volume of the sphere. Give your answer in the form $\\eta \\pm \\Delta\\eta$, to an appropriate number of significant figures, including units."
+      },
+      {
+        "label": "(g)",
+        "marks": 1,
+        "promptLatex": "The students search literature values and find the viscosity of this liquid to be $0.24$, when expressed in SI base units.\n\nSuggest a conclusion reached by the students."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Precision of mass measurements",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The balance reads to three decimal places in grams, so the precision is $0.001\\ \\text{g}$ (or $1\\ \\text{milligram}$; half-division $0.0005\\ \\text{g}$ also accepted).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculating buoyancy force",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The buoyancy force equals the apparent loss of weight:\n\n$$F_{\\text{b}} = (0.001427 - 0.001208) \\times 9.8 = 2.15 \\times 10^{-3}\\ \\text{N} = 2.1\\ \\text{mN} \\approx 2\\ \\text{mN}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Density of the liquid",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $F_{\\text{b}} = \\rho V g = 0.002146\\ \\text{N}$:\n\n$$\\rho = \\frac{F_{\\text{b}}}{Vg} = \\frac{0.002146}{1.827 \\times 10^{-7} \\times 9.8} = 1200\\ \\text{kg m}^{-3}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Best-fit line on position-time graph",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Draw a smooth curve passing through the first three points $(0, 0)$, $(0.1, 0.03)$, $(0.2, 0.095)$ as the sphere accelerates.\n- From $t \\approx 0.5\\ \\text{s}$ onwards (passing through most remaining points), draw a single straight line (which does not pass through the origin if extended back).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Verifying terminal velocity from the graph",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "On the position–time graph, the gradient becomes constant (the line becomes straight) once terminal velocity is reached.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Viscosity and its absolute uncertainty",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "contentLatex": "- Numerator: $m_{\\text{air}}g - \\rho V g = (0.001427)(9.81) - (1200)(1.827 \\times 10^{-7})(9.81) = 0.01185\\ \\text{N}$ (or using $m_{\\text{immersed}}g = 0.001208 \\times 9.8 = 0.01184\\ \\text{N}$).\n- Viscosity: $\\eta = \\dfrac{0.01184}{6\\pi (3.520 \\times 10^{-3})(0.71)} = 0.2512\\ \\text{Pa s}$.\n- Percentage uncertainty in $v_{\\text{t}}$: $\\dfrac{0.05}{0.71} \\times 100\\% = 7\\%$, so $\\Delta\\eta = 0.0704 \\times 0.2512 = 0.018 \\approx 0.02\\ \\text{Pa s}$.\n- Matching precision to 1 s.f. in uncertainty: $\\eta = (0.25 \\pm 0.02)\\ \\text{Pa s}$ (or $\\text{kg m}^{-1}\\text{ s}^{-1}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)",
+        "title": "Comparing experimental result with literature value",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The literature value ($0.24\\ \\text{kg m}^{-1}\\text{ s}^{-1}$) lies within the experimental uncertainty range ($0.23\\text{–}0.27\\ \\text{Pa s}$), so the experiment was accurate (the result agrees with the literature value).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $0.001\\ \\text{g}$ (milligram); (b) $2.1\\ \\text{mN}$; (c) $1200\\ \\text{kg m}^{-3}$; (d) curved through first three points, single straight line for later points not through origin; (e) gradient of the graph becomes constant (line is straight); (f) $(0.25 \\pm 0.02)\\ \\text{Pa s}$ (or $\\text{kg m}^{-1}\\text{ s}^{-1}$); (g) literature value lies within uncertainty range so experiment was accurate",
+    "msNotes": "In (a), accept 0.0005 g (half milligram) and ignore +/-. In (b), look for full substitution or at least 2 s.f. In (c), watch for ECF from (b). In (e), ignore comments not explicitly referring to the graph. In (f), MP1 and MP2 accept any number of s.f.; MP3 requires matching precision with 1 s.f. uncertainty; allow N m^-2 s.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-November-P1B-TZ3-Q2",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P1B",
+    "tz": "TZ3",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 1B TZ3 November 2025.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 1B TZ3 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P1B TZ3 (SL) · Q2",
+    "section": "A",
+    "calculator": true,
+    "questionType": "data",
+    "marks": 8,
+    "topic": 18,
+    "subtopic": "E.5",
+    "secondarySubtopics": [
+      "B.1"
+    ],
+    "archetype": "Stellar Quantities & Parallax",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-November-P1B-TZ3_Q2_p8_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "A student investigates whether the Stefan–Boltzmann law, $L = 4\\pi\\sigma R^2 T^4$, applies to stars.\n- $L =$ luminosity of the star, in $\\text{W}$\n- $\\sigma =$ Stefan–Boltzmann constant\n- $R =$ radius of the star, in $\\text{m}$\n- $T =$ surface temperature of the star, in $\\text{K}$\n\nTo verify the law, they obtain values from databases and manipulate the data as shown.\n\n| Star | $L$ | $R$ | $T$ | $\\dfrac{L}{R^2}$ | $\\log\\!\\left(\\dfrac{L}{R^2}\\right)$ | $\\log(T)$ |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| 10 Lacertae | $3.92 \\times 10^{31}$ | $5.75 \\times 10^9$ | $3.62 \\times 10^4$ | $1.19 \\times 10^{12}$ | $12.1$ | $4.56$ |\n| $\\sigma$-Orionis A | $1.60 \\times 10^{31}$ | $3.90 \\times 10^9$ | $3.49 \\times 10^4$ | $1.05 \\times 10^{12}$ | $12.0$ | $4.54$ |\n| $\\sigma$-Orionis B | $6.08 \\times 10^{30}$ | $3.48 \\times 10^9$ | $2.91 \\times 10^4$ | $5.02 \\times 10^{11}$ | $11.7$ | $4.46$ |\n| Polaris B | $1.50 \\times 10^{27}$ | $9.60 \\times 10^8$ | $6.90 \\times 10^3$ | | $9.21$ | |\n| $\\alpha$-Centauri A | $5.77 \\times 10^{26}$ | $8.49 \\times 10^8$ | $5.79 \\times 10^3$ | $8.00 \\times 10^8$ | $8.90$ | $3.76$ |\n| $\\alpha$-Centauri B | $1.92 \\times 10^{26}$ | $5.97 \\times 10^8$ | $5.26 \\times 10^3$ | $5.39 \\times 10^8$ | $8.73$ | $3.72$ |\n| $\\varepsilon$-Indi | $8.08 \\times 10^{25}$ | $4.95 \\times 10^8$ | $4.65 \\times 10^3$ | $3.30 \\times 10^8$ | $8.52$ | $3.67$ |\n| Sun | $3.85 \\times 10^{26}$ | $6.96 \\times 10^8$ | $5.78 \\times 10^3$ | $7.95 \\times 10^8$ | $8.90$ | $3.76$ |",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Complete the table with the missing values for Polaris B."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The student plots the variation with $\\log T$ of $\\log\\!\\left(\\dfrac{L}{R^2}\\right)$ and draws the line of best fit, as shown in the graph.\n\nThe student uses a GDC (graphical display calculator) to determine the equation of the line of best fit as $y = 3.99x - 6.15$.\n\nExplain how the gradient of the line of best fit relates to the Stefan–Boltzmann law."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Calculate the Stefan–Boltzmann constant obtained in this investigation."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Outline a conclusion for the investigation."
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "Suggest a possible improvement of the investigation, related to the range of the surface temperatures of the stars selected."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Missing values for Polaris B (to 3 s.f.)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- $\\dfrac{L}{R^2} = \\dfrac{1.50 \\times 10^{27}}{(9.60 \\times 10^8)^2} = 1.63 \\times 10^9\\ \\text{W m}^{-2}$.\n- $\\log_{10}(T) = \\log_{10}(6.90 \\times 10^3) = 3.84$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Relating the gradient to the Stefan–Boltzmann law",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Rearranging $L = 4\\pi\\sigma R^2 T^4$ and taking base-10 logarithms:\n\n$$\\log\\!\\left(\\frac{L}{R^2}\\right) = 4\\log T + \\log(4\\pi\\sigma)$$\n\n- Comparing with $y = 3.99x - 6.15$, the experimental gradient ($3.99$) matches the theoretical exponent $4$ (from $T^4$) in the Stefan–Boltzmann law.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Calculating the Stefan–Boltzmann constant $\\sigma$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The $y$-intercept is $-6.15 = \\log_{10}(4\\pi\\sigma)$, so:\n\n$$4\\pi\\sigma = 10^{-6.15} \\implies \\sigma = \\frac{10^{-6.15}}{4\\pi} = 5.63 \\times 10^{-8}\\ \\text{W m}^{-2}\\text{ K}^{-4}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Conclusion of the investigation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Both the linear log–log graph with gradient $3.99 \\approx 4$ and the accurate value of $\\sigma = 5.63 \\times 10^{-8}\\ \\text{W m}^{-2}\\text{ K}^{-4}$ support that the Stefan–Boltzmann law applies to stars.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Improvement regarding temperature range",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Select stars spanning a wider range of surface temperatures (including cooler red stars and hotter stars, and/or intermediate temperatures to fill the gap).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $1.63 \\times 10^9$ and $3.84$; (b) $\\log(L/R^2) = 4\\log T + \\log(4\\pi\\sigma)$, so gradient $3.99 \\approx 4$; (c) $5.63 \\times 10^{-8}\\ \\text{W m}^{-2}\\text{ K}^{-4}$; (d) linear graph and accurate $\\sigma$ indicate Stefan–Boltzmann law applies to stars; (e) use a wider range of surface temperatures",
+    "msNotes": "In (a), maximum 1 mark if more or fewer than 3 s.f. are used. In (c), award 1 mark for using a data point to solve for sigma; do not award a numerical answer without working.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-November-P2-TZ3-Q1",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 November 2025.pdf",
+    "pdfPage": 4,
+    "msFile": "IB Physics SL Paper 2 TZ3 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ3 (SL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 4,
+    "topic": 18,
+    "subtopic": "E.1",
+    "archetype": "Atomic Energy Levels & Spectra",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "hasDiagram": false,
+    "statementLatex": "The three lowest energy levels of the hydrogen atom have energies:\n- $n = 3$: $-1.51\\ \\text{eV}$\n- $n = 2$: $-3.40\\ \\text{eV}$\n- $n = 1$: $-13.6\\ \\text{eV}$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State the number of transitions between these levels that result in the emission of photons."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Calculate the largest photon wavelength for these transitions."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Number of emission transitions",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Downward transitions are $3 \\to 2$, $3 \\to 1$, and $2 \\to 1$, giving **$3$** emission transitions.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Largest photon wavelength",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Largest wavelength corresponds to the smallest energy transition, which is $3 \\to 2$: $\\Delta E = -1.51 - (-3.40) = 1.89\\ \\text{eV}$.\n- Using $\\lambda = \\dfrac{hc}{\\Delta E}$:\n\n$$\\lambda = \\frac{(6.63 \\times 10^{-34})(3.0 \\times 10^8)}{1.89 \\times 1.6 \\times 10^{-19}} = 6.58 \\times 10^{-7}\\ \\text{m}\\ \\text{(or } 6.56 \\times 10^{-7}\\ \\text{m using } hc = 1.24 \\times 10^{-6}\\ \\text{eV m)}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $3$; (b) $6.58 \\times 10^{-7}\\ \\text{m}$ (or $6.56 \\times 10^{-7}\\ \\text{m}$ / $657\\ \\text{nm}$)",
+    "msNotes": "In (b), ignore sign; allow ECF from MP1 if an incorrect transition is chosen, and award 1 max if a single energy level is used instead of Delta E.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-November-P2-TZ3-Q2",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 November 2025.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Physics SL Paper 2 TZ3 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ3 (SL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 11,
+    "topic": 14,
+    "subtopic": "A.2",
+    "secondarySubtopics": [
+      "A.3"
+    ],
+    "archetype": "Circular Motion & Centripetal Force",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-November-P2-TZ3_Q2_p5_fig1.png",
+      "assets/pages/physics/phys-sl-2025-November-P2-TZ3_Q2_p5_fig2.png",
+      "assets/pages/physics/phys-sl-2025-November-P2-TZ3_Q2_p8_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "A ball is connected to a string that is attached to the ceiling of a truck. The truck accelerates to the right on a horizontal road. The string makes an angle of $30^{\\circ}$ with the vertical, as shown in the first diagram.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Draw a labelled free-body diagram of the forces on the ball on the grid provided in the second diagram."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine the acceleration of the truck."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The truck now moves at **constant** speed up an incline that makes an angle of $10^{\\circ}$ to the horizontal. State and explain the angle between the string and the vertical."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "On another occasion, the truck enters a horizontal semicircular road of radius of $75\\ \\text{m}$, as shown in the third diagram. The coefficient of static friction between the road and the tyres is $0.60$.\n\nCalculate the maximum speed at which the truck can travel on this road."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "The truck runs out of fuel just as it enters the semicircle with speed $15\\ \\text{m s}^{-1}$. The resultant force opposing the motion has magnitude $520\\ \\text{N}$. The mass of the truck is $1400\\ \\text{kg}$. A service station is at the other end of the semicircle.\n\nDetermine whether the truck will be able to reach the service station."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Free-body diagram of the ball",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Draw a vertical downward arrow from the ball labelled **weight** ($W$, $mg$, or $F_{\\text{g}}$).\n- Draw a tension arrow along the string (up and to the right at $30^{\\circ}$ to the vertical) labelled **tension** ($T$ or $F_{\\text{T}}$), with its vertical component equal in length to the weight arrow.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Acceleration of the truck",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Resolving forces horizontally and vertically: $T\\sin 30^{\\circ} = ma$ and $T\\cos 30^{\\circ} = mg$.\n\n$$a = g\\tan 30^{\\circ} = 9.81 \\times \\tan 30^{\\circ} = 5.66 \\approx 5.7\\ \\text{m s}^{-2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Angle of string at constant velocity on an incline",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Since the truck moves at constant velocity, the ball is in equilibrium (net force is zero, no acceleration), so the vertical weight must be balanced by a vertical tension.\n- Therefore, the angle between the string and the vertical is **$0^{\\circ}$** (zero).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Maximum speed around the semicircular bend",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Static friction provides the centripetal force: $\\mu mg = m\\dfrac{v^2}{R}$.\n\n$$v = \\sqrt{\\mu g R} = \\sqrt{0.60 \\times 9.8 \\times 75} = 21\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Determining whether the truck reaches the service station",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "The length of the semicircular path is $s = \\pi R = 75\\pi \\approx 236\\ \\text{m}$.\n\n**Alternative 1 (Work–energy):**\n- Initial kinetic energy: $E_{\\text{K}} = \\dfrac{1}{2} \\times 1400 \\times 15^2 = 1.575 \\times 10^5\\ \\text{J} \\approx 1.6 \\times 10^5\\ \\text{J}$.\n- Work done against the opposing force over the semicircle: $W = 520 \\times 75\\pi = 1.23 \\times 10^5\\ \\text{J} \\approx 1.2 \\times 10^5\\ \\text{J}$.\n- Since $W < E_{\\text{K}}$, the truck has kinetic energy remaining and **will make it** to the service station.\n\n**Alternative 2 (Kinematics):**\n- Deceleration: $a = \\dfrac{520}{1400} = 0.371\\ \\text{m s}^{-2}$.\n- Stopping distance: $d_{\\text{stop}} = \\dfrac{15^2}{2 \\times 0.371} = 303\\ \\text{m} > 236\\ \\text{m}$ (or speed at station $= \\sqrt{15^2 - 2(0.371)(75\\pi)} = 7.0\\ \\text{m s}^{-1} > 0$), so **yes**, it reaches the service station.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) Vertical weight downwards and tension along string with equal vertical component; (a)(ii) $5.7\\ \\text{m s}^{-2}$; (b) $0^{\\circ}$ (in equilibrium); (c) $21\\ \\text{m s}^{-1}$; (d) yes, stopping distance $303\\ \\text{m} > 236\\ \\text{m}$ (or $W = 1.2 \\times 10^5\\ \\text{J} < E_{\\text{K}} = 1.6 \\times 10^5\\ \\text{J}$)",
+    "msNotes": "In (a)(ii), accept reversed trig functions if 60° is used. In (b), accept 10° for MP2 only if clearly referring to the normal to the truck ceiling (string still vertically downwards). In (d), allow MP3 for a consistent conclusion following an earlier calculation error.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-November-P2-TZ3-Q3",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 3,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 November 2025.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 2 TZ3 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ3 (SL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 17,
+    "subtopic": "D.3",
+    "secondarySubtopics": [
+      "D.2"
+    ],
+    "archetype": "Charged Particles in Electric & Magnetic Fields",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-November-P2-TZ3_Q3_p9_fig1.png",
+      "assets/pages/physics/phys-sl-2025-November-P2-TZ3_Q3_p10_fig1.png",
+      "assets/pages/physics/phys-sl-2025-November-P2-TZ3_Q3_p12_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "Two identical conducting spheres $\\text{X}$ and $\\text{Y}$ that carry positive charges are separated by a centre-to-centre distance of $24.0\\ \\text{cm}$ in a vacuum. The charge on $\\text{X}$ is $9Q$ and the charge on $\\text{Y}$ is $Q$. Point $\\text{R}$ is $6.0\\ \\text{cm}$ from the centre of $\\text{Y}$, as shown in the first diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "The resultant electric field at $\\text{R}$ is $32.6\\ \\text{MN C}^{-1}$. Determine $Q$, giving an appropriate unit."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "A particle of mass $m$ and positive charge $q$ moves on a circular path with speed $v$ in a vacuum. A uniform magnetic field $B$ is directed into the plane of the page, as shown in the second diagram.\n\nShow that the radius $R$ of the circular path is given by $R = \\dfrac{mv}{qB}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Suggest why the speed of the particle stays constant, even though a force acts on the particle."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The particle in (b), now moving in a region of magnetic field **in air**, follows the path shown in the third diagram.\n\nExplain the shape of this path."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Finding charge $Q$ from resultant electric field",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Both positive charges produce fields to the right at $\\text{R}$, at distances $r_{\\text{X}} = 24.0 + 6.0 = 30.0\\ \\text{cm} = 0.30\\ \\text{m}$ and $r_{\\text{Y}} = 0.06\\ \\text{m}$:\n\n$$E = k\\left(\\frac{9Q}{0.30^2} + \\frac{Q}{0.06^2}\\right) = 8.99 \\times 10^9 \\left(100Q + 277.8Q\\right) = 3.26 \\times 10^7\\ \\text{N C}^{-1}$$\n\n$$Q = \\frac{3.26 \\times 10^7}{8.99 \\times 10^9 \\times 377.8} = 9.6 \\times 10^{-6}\\ \\text{C}\\ \\text{(or } 9.6\\ \\mu\\text{C)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Radius of circular path in a magnetic field",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Equating the magnetic force to the centripetal force: $qvB = \\dfrac{mv^2}{R}$, so rearranging gives $R = \\dfrac{mv}{qB}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Why speed remains constant",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The magnetic force is always perpendicular to the velocity (acting as a centripetal force), so it does no work on the particle and only changes the direction of its velocity.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Explaining the inward spiral path in air",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Air resistance (or collisions/ionization with air molecules) causes the particle to lose kinetic energy, so its speed $v$ decreases.\n- Since $R = \\dfrac{mv}{qB}$ (with $m$, $q$, $B$ constant), the radius $R$ decreases, producing an inward spiral.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $9.6 \\times 10^{-6}\\ \\text{C}$; (b)(i) $qvB = mv^2/R \\Rightarrow R = mv/(qB)$; (b)(ii) magnetic force is perpendicular to velocity and does no work; (c) speed decreases due to energy loss in air, so radius $R = mv/(qB)$ decreases",
+    "msNotes": "In (b)(ii), do not accept reference to centripetal acceleration only. In (c), MP2 scores only if MP1 is scored.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-November-P2-TZ3-Q4",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 4,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 November 2025.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics SL Paper 2 TZ3 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ3 (SL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 18,
+    "subtopic": "E.3",
+    "archetype": "Radioactive Decay & Half-Life",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-November-P2-TZ3_Q4_p13_fig1.png",
+      "assets/pages/physics/phys-sl-2025-November-P2-TZ3_Q4_p13_fig2.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "A pure radioactive sample of bismuth-204 ($^{204}_{83}\\text{Bi}$) is placed near a detector, which is connected to a counter, as shown in the first diagram.\n\nBismuth-204 decays into lead ($^{204}_{82}\\text{Pb}$) by beta-plus decay according to the equation\n\n$${}^{204}_{83}\\text{Bi} \\rightarrow {}^{204}_{82}\\text{Pb} + e^+ + \\nu.$$\n\nThe graph shows the variation with time $t$ of the count rate $R$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "State the background count rate."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "Estimate the half-life of $^{204}_{83}\\text{Bi}$."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "State and explain how the binding energy per nucleon of $^{204}_{83}\\text{Bi}$ compares with that of $^{204}_{82}\\text{Pb}$."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 1,
+        "promptLatex": "The distance between the sample and the detector is $20\\ \\text{cm}$. State why this would be an inappropriate distance for a sample that decayed by alpha decay."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The following data are available for **nuclear** masses:\n- bismuth $= 203.932254\\ \\text{u}$\n- lead $= 203.928034\\ \\text{u}$\n\nCalculate the energy released in the decay of one nucleus of bismuth-204."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Background count rate",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The count rate levels off horizontally at $600\\ \\text{hour}^{-1}$ (counts per hour).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Estimating the half-life of bismuth-204",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "**Alternative 1 (Half-count method):**\n- Subtract the background rate ($600\\ \\text{h}^{-1}$) from the initial count rate ($3000\\ \\text{h}^{-1}$) to get the corrected initial count rate: $R_0 = 2400\\ \\text{h}^{-1}$.\n- Half of this is $1200\\ \\text{h}^{-1}$, so the total count rate at one half-life is $1200 + 600 = 1800\\ \\text{h}^{-1}$ (or $600 + 600 = 1200\\ \\text{h}^{-1}$ at $2t_{1/2}$).\n- Reading from the graph at $R = 1800\\ \\text{h}^{-1}$ gives $t_{1/2} = 10\\ \\text{h}$ (and at $1200\\ \\text{h}^{-1}$, $t = 20\\ \\text{h}$, confirming $t_{1/2} = 10\\ \\text{h}$).\n\n**Alternative 2 (Decay equation):**\n- Using $R_{\\text{corr}}(t) = 2400 e^{-\\lambda t}$ with a point on the curve gives $\\lambda \\approx 0.069\\ \\text{h}^{-1}$ and $T_{1/2} = \\dfrac{\\ln 2}{\\lambda} = 10\\ \\text{h}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Comparing binding energy per nucleon",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The binding energy per nucleon is **greater** for $^{204}_{82}\\text{Pb}$ (smaller for $^{204}_{83}\\text{Bi}$).\n- This is because $^{204}_{82}\\text{Pb}$ is more stable (more tightly bound) than $^{204}_{83}\\text{Bi}$ (and energy is released in the spontaneous decay).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Why $20\\ \\text{cm}$ is too far for alpha particles",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Alpha particles have low penetration and a short range in air (a few centimetres), so they would be absorbed by the air before reaching the detector.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Energy released in beta-plus decay",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since **nuclear** masses are given, include the mass of the emitted positron ($m_{e^+} = 0.000549\\ \\text{u}$):\n\n$$\\Delta m = 203.932254 - (203.928034 + 0.000549) = 3.671 \\times 10^{-3}\\ \\text{u}$$\n\n$$Q = 3.671 \\times 10^{-3} \\times 931.5 \\approx 3.42\\ \\text{MeV}\\ \\text{(or } 5.48 \\times 10^{-13}\\ \\text{J)}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $600\\ \\text{hour}^{-1}$; (a)(ii) $10\\ \\text{h}$; (a)(iii) greater for $^{204}_{82}\\text{Pb}$ because it is more stable; (a)(iv) alpha particles have a short range in air and would be absorbed; (b) $3.42\\ \\text{MeV}$ ($5.48 \\times 10^{-13}\\ \\text{J}$)",
+    "msNotes": "In (a)(ii), allow ECF from (a)(i), accept 9-11 hours for MP3, and allow max 2 if background rate is not subtracted (about 14 h). In (b), allow ECF from MP1, and award 1 mark if the positron/electron mass is neglected (giving 3.93 MeV).",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-November-P2-TZ3-Q5",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 5,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 November 2025.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics SL Paper 2 TZ3 November 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 November P2 TZ3 (SL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 20,
+    "topic": 16,
+    "subtopic": "C.4",
+    "secondarySubtopics": [
+      "B.1",
+      "B.3"
+    ],
+    "archetype": "Standing Waves in Strings & Pipes",
+    "difficulty": "Hard",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-November-P2-TZ3_Q5_p16_fig1.png",
+      "assets/pages/physics/phys-sl-2025-November-P2-TZ3_Q5_p17_fig1.png",
+      "assets/pages/physics/phys-sl-2025-November-P2-TZ3_Q5_p17_fig2.png",
+      "assets/pages/physics/phys-sl-2025-November-P2-TZ3_Q5_p18_fig1.png"
+    ],
+    "hasDiagram": true,
+    "statementLatex": "A copper rod has mass $0.400\\ \\text{kg}$. The density of solid copper is $8.94 \\times 10^3\\ \\text{kg m}^{-3}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "The molar mass (the mass of a mole) of copper is $63.5\\ \\text{g mol}^{-1}$.\n\nEstimate\n\nthe mass of a copper atom;"
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "the volume corresponding to each atom, given by $\\dfrac{\\text{volume of copper}}{\\text{number of copper atoms}}$;"
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "the average separation of two neighbouring copper atoms, assuming that the volume corresponding to each atom is a cube."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "The specific latent heat of fusion of copper is $206\\ \\text{kJ kg}^{-1}$. Calculate the energy needed to completely melt $0.400\\ \\text{kg}$ of solid copper at its melting point."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Copper atoms in the solid and liquid phase coexist at the melting point. Comparing equal numbers of atoms in the solid and liquid phase at the melting point, state and explain which atoms have the greater internal energy."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "A copper rod is suspended at its centre, as shown in the first diagram. $\\text{P}$ and $\\text{Q}$ are the equilibrium positions of two copper atoms in the rod. When a hammer taps the left-hand end of the rod, the first harmonic sound standing wave is formed in the rod. The longitudinal standing wave in this rod is identical to a standing wave in a pipe with both ends open.\n\nExplain, by reference to the principle of superposition, why a standing wave is set up in the pipe."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "Draw, on the second diagram, the standing wave in the rod. The width of the rod is shown larger to help with your drawing."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 2,
+        "promptLatex": "The third diagram shows the variation with time of the displacement of the atom at $\\text{P}$.\n\nDraw, on the same axes, the variation with time of the displacement of the atom at $\\text{Q}$."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 2,
+        "promptLatex": "The copper rod is brought close to a glass tube that contains light sand. When the left-hand end of the rod is tapped with a hammer and the length of the tube is adjusted by moving the piston, a standing wave is established in the tube. Sand collects in piles as shown in the fourth diagram. The distance between the centres of two consecutive piles of sand is $d$.\n\nOutline why the sand collects in piles."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 4,
+        "promptLatex": "The following data are available:\n- $d = 1.8\\ \\text{cm}$\n- speed of sound in air $= 330\\ \\text{m s}^{-1}$\n- length of copper rod $= 34\\ \\text{cm}$\n\nDetermine the speed of sound in copper."
+      }
+    ],
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Mass of a copper atom",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1:**\n- One mole contains $N_{\\text{A}} = 6.02 \\times 10^{23}$ atoms and has mass $63.5\\ \\text{g} = 63.5 \\times 10^{-3}\\ \\text{kg}$.\n- Mass of one atom: $m_{\\text{atom}} = \\dfrac{63.5 \\times 10^{-3}}{6.02 \\times 10^{23}} = 1.055 \\times 10^{-25} \\approx 1.1 \\times 10^{-25}\\ \\text{kg}$.\n\n**Alternative 2:**\n- One copper atom has mass $63.5\\ \\text{u} = 63.5 \\times 1.661 \\times 10^{-27} = 1.055 \\times 10^{-25} \\approx 1.1 \\times 10^{-25}\\ \\text{kg}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Volume per copper atom",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Volume of $1\\ \\text{mol}$ of copper $= \\dfrac{0.0635}{8940} = 7.10 \\times 10^{-6}\\ \\text{m}^3$.\n- Dividing by $N_{\\text{A}}$: $V_{\\text{atom}} = \\dfrac{0.0635}{8940 \\times 6.02 \\times 10^{23}} = 1.180 \\times 10^{-29} \\approx 1.2 \\times 10^{-29}\\ \\text{m}^3$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Average atomic separation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$a = \\sqrt[3]{1.180 \\times 10^{-29}} = 2.277 \\times 10^{-10} \\approx 2 \\times 10^{-10}\\ \\text{m}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Energy required to melt the copper rod",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$Q = mL = 0.400 \\times 206 \\times 10^3 = 82.4\\ \\text{kJ}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Comparing internal energy of solid and liquid copper at the melting point",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- **Liquid phase** atoms have the greater internal energy.\n- Average kinetic energy is unchanged (since temperature is the same at the melting point) and internal energy is the sum of kinetic and potential energies.\n- In the liquid phase, atomic separation is greater and intermolecular potential energy is greater (latent heat energy has been added to break bonds).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Formation of a standing wave by superposition",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The wave created by the hammer reflects at the ends of the rod/pipe, producing two identical waves travelling in opposite directions.\n- These oppositely travelling waves superpose (interfere constructively at antinodes and destructively at nodes) to form a standing wave.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Sketching the first harmonic standing wave",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw a first-harmonic standing-wave pattern with **antinodes at both ends** of the rod and a **node at the centre** (between $\\text{P}$ and $\\text{Q}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Displacement–time graph for atom Q",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Because $\\text{P}$ and $\\text{Q}$ lie on opposite sides of the central node, $\\text{Q}$ oscillates in antiphase with $\\text{P}$ (phase difference of $\\pi$, inverted sine wave).\n- Because $\\text{Q}$ is closer to the central node than $\\text{P}$, the curve for $\\text{Q}$ has a **smaller amplitude** than that for $\\text{P}$ (with the same period).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Why sand collects in piles at nodes",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The standing sound wave in the tube is longitudinal, creating nodes (zero air displacement) and antinodes (maximum horizontal air vibration).\n- Air vibrations push sand grains away from the antinodes so that the sand settles in piles at the **nodes**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Determining the speed of sound in copper",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "contentLatex": "**Alternative 1 (Ratio of wavelengths):**\n- Distance between consecutive nodes is $d = \\dfrac{\\lambda_{\\text{air}}}{2}$, so $\\lambda_{\\text{air}} = 2d = 3.6\\ \\text{cm}$.\n- For the first harmonic in the rod, $\\lambda_{\\text{Cu}} = 2L = 68\\ \\text{cm}$, and the frequency is the same in copper and air ($f_{\\text{Cu}} = f_{\\text{air}}$):\n\n$$\\frac{v_{\\text{Cu}}}{2L} = \\frac{v_{\\text{air}}}{2d} \\implies v_{\\text{Cu}} = \\frac{L}{d} v_{\\text{air}} = \\frac{34}{1.8} \\times 330 = 6.2 \\times 10^3\\ \\text{m s}^{-1}$$\n\n**Alternative 2 (Via frequency):**\n- $f = \\dfrac{330}{3.6 \\times 10^{-2}} = 9.167 \\times 10^3\\ \\text{Hz}$; $\\lambda_{\\text{Cu}} = 0.68\\ \\text{m}$; $v_{\\text{Cu}} = 9167 \\times 0.68 = 6.2 \\times 10^3\\ \\text{m s}^{-1}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $1.1 \\times 10^{-25}\\ \\text{kg}$; (a)(ii) $1.2 \\times 10^{-29}\\ \\text{m}^3$; (a)(iii) $2.3 \\times 10^{-10}\\ \\text{m}$; (b) $82.4\\ \\text{kJ}$; (c) liquid phase (same KE, greater intermolecular PE); (d)(i) reflected wave superposes with incident wave; (d)(ii) node at centre, antinodes at both ends; (d)(iii) inverted sine wave ($\\pi$ phase difference) with smaller amplitude; (e)(i) longitudinal vibrations push sand from antinodes to nodes; (e)(ii) $6.2 \\times 10^3\\ \\text{m s}^{-1}$",
+    "msNotes": "In (a)(i) and (a)(ii), similar calculations using 0.400 kg (n = 6.3 mol) are accepted. In (a)(iii), allow ECF from (a)(ii). In (d)(iii), MP2 (smaller amplitude) only scores if MP1 (phase difference of pi) scores. In (e)(ii), allow ECF from wrong wavelengths.",
+    "syllabus2025Fit": "native"
+  }
+]
