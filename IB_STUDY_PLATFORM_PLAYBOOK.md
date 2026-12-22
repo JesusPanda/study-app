@@ -22,7 +22,7 @@ Clean paired PDFs + Official Topic / Subtopic codes from data/subjects.json + Ar
    ▼  STAGE 2: Deterministic Extraction & Batching (Scripts, NOT AI)
 raw_batches/<subject>/batch_01.json … batch_NN.json  +  assets/pages/<subject>/*.png
    │
-   ▼  STAGE 3: Batched Compilation (AI workers, parallel or sequential)
+   ▼  STAGE 3: Batched Compilation (sequential by default)
 compiled_batches/<subject>/batch_01.json … batch_NN.json
    │
    ▼  STAGE 4: Merge, Normalize & 6 Automated Quality Gates (Scripts)
@@ -47,7 +47,7 @@ Every IB subject in IBfolio already has its official **Topics → Subtopics** lo
 1. **Top-level Topics / Units** from `data/subjects.json` (e.g., Math AA/AI `1–5`; Physics `1–12 + Options`; Chemistry `1–21 + Options`; Biology `1–11 + Options`; Economics Units `1–4`; Business Management Units `1–5`).
 2. **Exact Subtopic Codes** from `data/subjects.json` (e.g., `SL 1.1`–`SL 5.11`, `AHL 1.10`–`AHL 5.19`, `1.1`–`12.2`, `Opt A`–`Opt D`). Every compiled question MUST map to one of these exact codes—never invent free-text codes.
 3. **A Closed List of Canonical Archetypes (~40–65 patterns per subject).** An *archetype* is the recurring question style inside a subtopic (e.g., `"Compound Interest & Doubling Time (TVM)"`, `"Projectile Motion & Kinematics Graphs"`, `"Born-Haber Cycles"`).
-   - **Lesson learned:** If you let compilers invent archetype names freely across batches, they will create 200+ slightly different labels (`"Binomial expansion"`, `"Binomial coefficients"`, `"Binomial theorem"`), breaking the Archetype Guide grouping. Lock a canonical archetype list up front before launching parallel batch workers (and add a normalization map in `build_bundle.py` if needed).
+   - **Lesson learned:** If you let compilers invent archetype names freely across batches, they will create 200+ slightly different labels (`"Binomial expansion"`, `"Binomial coefficients"`, `"Binomial theorem"`), breaking the Archetype Guide grouping. Lock a canonical archetype list before the first batch (and add a normalization map in `build_bundle.py` if needed).
 
 ### 1.3 Keep SL/HL & Test Scopes Non-Destructive
 - **SL + HL layering:** IBfolio renders **HL mode** as **SL Core + HL Extensions on top**. Tag shared SL/Core questions with `"level": "SL"` (they automatically show in both SL and HL modes) and HL-only questions (AHL topics, HL-only Paper 3, or HL-only Paper 1/2 questions) with `"level": "HL"`.
@@ -71,13 +71,15 @@ Use Python (`pymupdf` / `pdfplumber`) or macOS Swift (`PDFKit`) to do all mechan
 4. **Slice into clean, uniform `raw_batches/<subject-id>/`:**
    - **Structured / calculation / essay papers:** **35–55 questions per batch** (~120–180 KB raw JSON), grouped by level + paper + year (e.g., `sl_p2_2021_2022.json`).
    - **Multiple-choice papers (e.g., Physics/Chem/Bio Paper 1):** **80–120 questions per batch**.
-   - **Why batch size matters:** Keeping batches in this sweet spot lets an AI worker compile an entire batch in one pass with consistent formatting, zero truncation, and high accuracy—whether run in parallel or one at a time.
+   - **Adjust for context size.** These ranges are starting points. If long markschemes or diagrams make a batch too large, process smaller groups in sequence and verify the full batch count.
 
 ---
 
 ## Stage 3 — Compiling Batches into Platform Data
 
 Each raw batch gets converted into a matching `compiled_batches/<subject-id>/<batch>.json` following [`SCHEMA.md`](SCHEMA.md).
+
+Follow the [sub-agent rule](AGENT_GUIDE.md#sub-agent-use). Start solo, validate a representative batch, then work through the queue in order. If you delegate, keep related batches and fixes with the same helper. Save and check each batch before moving on.
 
 ### Core Compilation Rules
 1. **Reconstruct mangled PDF text accurately—never guess, never leave notes for students:**

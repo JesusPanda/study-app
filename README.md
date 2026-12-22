@@ -27,6 +27,8 @@ An interactive multi-subject **IB Diploma Programme** study platform deployed on
 > **Instructions for AI Coding Agents (Claude, Codex, Gemini, Cursor, etc.):**
 > If a user asks you to populate **Physics, Chemistry, Biology, Math AI, Math AA HL, Economics, Business Management, or ESS** (or any additional IB past papers) into IBfolio, **do NOT throw raw PDFs directly at an LLM and ask for JSON**, and **do NOT invent your own schema or syllabus codes**.
 >
+> **Start solo and [reuse sub-agents](AGENT_GUIDE.md#sub-agent-use) for large imports.** Give each helper several related batches and their corrections. Do not start a fresh agent per paper, batch or review.
+>
 > Follow the exact 4-stage pipeline established for Math AA SL:
 > 1. Read **[`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md)** — the complete end-to-end conversion playbook, batching guidelines, verification gates, and hard-won lessons.
 > 2. Read **[`AGENT_GUIDE.md`](AGENT_GUIDE.md)** and **[`SCHEMA.md`](SCHEMA.md)** — exact folder layout, ID prefix rules, and JSON/MCQ schemas.
@@ -46,7 +48,7 @@ Extract text page-by-page (pymupdf / pdfplumber), split via `\[Maximum marks?:\s
 assert exact question counts per paper, render/crop diagram PNGs into assets/pages/<subject-id>/,
 and slice into raw_batches/<subject-id>/ (35–55 structured Qs or 80–120 MCQs per batch).
    │
-   ▼  STAGE 3: Batched AI Compilation (Parallel or Sequential Workers)
+   ▼  STAGE 3: Batched AI Compilation (Sequential by Default)
 Compile each raw batch into compiled_batches/<subject-id>/<batch>.json matching SCHEMA.md:
 clean KaTeX LaTeX, progressive markscheme steps[], exact subtopic + canonical archetype,
 cross-checked against both the official markscheme and rendered page PNGs.
@@ -76,7 +78,7 @@ diagram/placeholder/live spot-checks → generates data/<subject-id>/bundle.js &
 4. **Real KaTeX Parse Gate required** — regex `$`-balance checks miss real KaTeX errors like `T\,^\circ\text{C}` (must be `T\,{}^\circ\text{C}`). Validate every `$...$` / `$$...$$` expression with real `katex.min.js` (`throwOnError: true`) and require **0 errors**.
 5. **No bare `$` currency symbols in prose** (use `USD 5000`, `EUR 5000`, or `\$` inside math mode) and **no LaTeX `` ``...'' `` quotes** (use standard `"..."`).
 6. **Watch for IB PDF typos** (e.g., `[Maximum marks: 7]` plural) and verify exact question counts per paper before compiling.
-7. **Classify by actual content, not folder name** — Questionbank folders often mis-file questions; lock a closed canonical archetype list before running parallel batch compilers.
+7. **Classify by actual content, not folder name** — Questionbank folders often mis-file questions. Lock a closed canonical archetype list before compiling the first batch.
 8. **Crop diagrams tightly** into `assets/pages/<subject-id>/` whenever possible and verify 100% of referenced PNGs exist on disk.
 
 See [`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md) for the complete detailed guide.
