@@ -398,6 +398,7 @@
     const retiredTopics = showRetired && era !== 'current' ? legacySyllabus.filter(t => (numbers.get(t.topic) || 0) > 0) : [];
     const e = eraConfig();
     el.innerHTML = `<section><h2>Study scope</h2>${scopeRow('full','layers','Full '+course())}
+      <a class="scope mocks-link" href="#/mocks-2027">${icon('cap')}<span>${mockEntries().some(x=>x.spec.subject===subject.id) ? 'All my mocks' : escape(mocks.name)+'<small>Get your topics for the mocks</small>'}</span></a>
       ${join(subjectScopes(),savedRow)}
       ${button('create-scope','Create study scope','plus','scope create')}
       ${scopeRow('saved','save','Bookmarked / Review')}${scopeRow('done','done','Completed')}
@@ -1015,6 +1016,7 @@
   },true);
   function closeSidebar() { document.body.classList.remove('open'); }
   function updateProgress() {
+    refreshMockPlans();
     const entries = Object.entries(progress.getScopes());
     const scopesChanged = entries.length!==savedScopes.length ||
       entries.some(([id,token],i)=>savedScopes[i]?.id!==id || savedScopes[i]?.token!==token);
@@ -1025,6 +1027,8 @@
       $('#backup-hidden').textContent = '';
       updateFeatured();
       renderCatalog();
+      renderMocksCard();
+      mocksProgressChanged();
       return;
     }
     if (!ready) return;
@@ -1254,8 +1258,11 @@
     let token;
     try { token = codec.encode(spec); }
     catch {$('#scope-error').textContent='Shorten the name to fit in a share link.';return;}
-    const id = editing?.id || codec.createId();
+    // Editing an automatic mock list makes it the student's own, so plan updates leave it alone.
+    const mock = editing && mockKey(editing.id);
+    const id = mock ? mockScopeId('own',mock.subjectId) : editing?.id || codec.createId();
     progress.setScope(id,token);
+    if (mock?.mode==='auto') progress.deleteScope(editing.id);
     editor.close();
     updateProgress();
     if (event.submitter?.value==='copy') copyScope({spec,token});
@@ -1310,6 +1317,27 @@
         [...article.querySelectorAll('.options button')].find(el=>el.dataset.value===v)?.focus({preventScroll:true});
         break;
       }
+      case 'mocks-subjects':
+        if (mockDraft) mockDraft.step='subjects';
+        else openMockDraft('subjects');
+        renderMocks();top();break;
+      case 'mocks-topics':
+        if (!mockDraft.choices.size) {
+          if (confirm('Remove all your '+mocks.name+' subjects?')) saveMocks();
+          break;
+        }
+        mockDraft.step='topics';
+        renderMocks();top();break;
+      case 'mocks-edit': {
+        openMockDraft('topics');
+        renderMocks();
+        const panel = $(`#mocks [data-subject="${v}"]`);
+        panel.scrollIntoView({block:'start'});panel.focus({preventScroll:true});
+        break;
+      }
+      case 'mocks-cancel': mockDraft=null; renderMocks(); top(); break;
+      case 'mocks-save': saveMocks(); break;
+      case 'mocks-sign-in': $('#account-button').click(); break;
       case 'retry': route(); break;
       case 'focus': {
         const list = filtered();
@@ -1443,6 +1471,7 @@
   });
   document.addEventListener('change',({target:el})=>{
     if (el.id==='subject-switcher') {location.hash='#/'+el.value+'/'+level;return;}
+    if (el.closest('#mocks')) {mocksChange(el);return;}
     if (editor.contains(el)) {
       if (el.dataset.filter==='scopeLevel') drawPicker(pickerSpec());
       else {
@@ -1487,6 +1516,269 @@
       grade();
     }
   });
+  // Mocks 2027: a guided way to create one ordinary, synced study scope per subject.
+  // The scope ID records the subject and whether its topics follow the shared plan (auto) or are the student's own.
+  const mocks = window.IBFOLIO_MOCKS;
+  const mockSources = {
+    class:['From class work','These match class tests and lessons since September.'],
+    level:['Same class, other level','Based on the units covered in class, adjusted for this level.'],
+    guess:['Best guess','Estimated from typical first-term teaching. Check it against what your teacher covered.']
+  };
+  const refreshedMocks = new Set();
+  let mockDraft = null, mocksOpen = false;
+  function mockKey(id) {
+    const [prefix,mode,subjectId] = id.split('.');
+    return prefix===mocks.id && ['auto','own'].includes(mode) && subjects.get(subjectId) ? {mode,subjectId} : null;
+  }
+  const mockScopeId = (mode,subjectId) => [mocks.id,mode,subjectId].join('.');
+  const mockToken = (subjectId,l,subtopics) =>
+    codec.encode({subject:subjectId,level:l,name:mocks.name,subtopics,sourceType:'past-paper'});
+  const mockPlan = (subjectId,l) => mocks.plans[subjectId+'/'+l];
+  const mockCodes = (subjectId,l) => subjects.topicsFor(subjects.get(subjectId),l).flatMap(t=>t.subtopics.map(x=>x.code));
+  // Two devices can each save a different mode. The student's own choice wins.
+  function mockEntries() {
+    const found = new Map();
+    for (const entry of savedScopes) {
+      const key = mockKey(entry.id);
+      if (key && key.subjectId===entry.spec.subject && (key.mode==='own' || !found.has(key.subjectId)))
+        found.set(key.subjectId,{...entry,mode:key.mode});
+    }
+    return subjects.all().filter(s=>found.has(s.id)).map(s=>found.get(s.id));
+  }
+  // Corrections to a shared plan reach people who chose auto select. Once per page load, so that
+  // an older open tab and a newer one cannot keep overwriting each other.
+  function refreshMockPlans() {
+    for (const [id,token] of Object.entries(progress.getScopes())) {
+      if (mockKey(id)?.mode!=='auto' || refreshedMocks.has(id)) continue;
+      refreshedMocks.add(id);
+      const spec = codec.decode(token), plan = spec && mockPlan(spec.subject,spec.level);
+      if (!plan) continue;
+      const latest = mockToken(spec.subject,spec.level,plan.topics);
+      if (latest!==token) progress.setScope(id,latest);
+    }
+  }
+  function openMockDraft(step) {
+    const choices = new Map(mockEntries().map(({mode,spec})=>[spec.subject,{level:spec.level,mode,
+      picks:new Set(spec.subtopics.length ? spec.subtopics : mockCodes(spec.subject,spec.level))}]));
+    mockDraft = {step,choices,store:progress,touched:false,hadMocks:choices.size>0};
+  }
+  function mockPicks(subjectId,l) {
+    return new Set(mockPlan(subjectId,l)?.topics || []);
+  }
+  function setMockLevel(subjectId,l) {
+    const {choices} = mockDraft;
+    mockDraft.touched = true;
+    if (!l) {choices.delete(subjectId);return;}
+    // The IB allows one mathematics course, so choosing one clears the other.
+    if (subjects.get(subjectId).groupNum===5) for (const id of [...choices.keys()])
+      if (id!==subjectId && subjects.get(id).groupNum===5) choices.delete(id);
+    const old = choices.get(subjectId);
+    if (old?.level===l) return;
+    const valid = new Set(mockCodes(subjectId,l));
+    const kept = old?.mode==='own' ? [...old.picks].filter(code=>valid.has(code)) : [];
+    choices.set(subjectId,{level:l,mode:kept.length || !mockPlan(subjectId,l) ? 'own' : 'auto',
+      picks:kept.length ? new Set(kept) : mockPicks(subjectId,l)});
+  }
+  function saveMocks() {
+    const {choices} = mockDraft, current = progress.getScopes();
+    const wanted = new Map();
+    for (const [subjectId,{level:l,mode,picks}] of choices) {
+      const all = mockCodes(subjectId,l);
+      const topics = mode==='auto' ? mockPlan(subjectId,l).topics : all.filter(code=>picks.has(code));
+      // An empty list means the whole syllabus in a saved scope.
+      wanted.set(mockScopeId(mode,subjectId),mockToken(subjectId,l,mode==='own' && topics.length===all.length ? [] : topics));
+    }
+    for (const [id,token] of wanted) if (current[id]!==token) progress.setScope(id,token);
+    for (const id of Object.keys(current)) if (mockKey(id) && !wanted.has(id)) progress.deleteScope(id);
+    mockDraft = null;
+    updateProgress();
+    renderMocks();
+    top();
+    notify(wanted.size ? mocks.name+' saved' : mocks.name+' cleared');
+  }
+  function topicNames(subjectId,l,codes) {
+    const chosen = new Set(codes);
+    return join(subjects.topicsFor(subjects.get(subjectId),l).map(t=>({...t,subtopics:t.subtopics.filter(x=>chosen.has(x.code))}))
+      .filter(t=>t.subtopics.length),t=>`<li><b>${escape(t.name)}</b><ul>${join(t.subtopics,x=>
+        `<li>${escape(x.code)} ${escape(x.name)} ${hlBadge(x)}</li>`)}</ul></li>`);
+  }
+  const sourcePill = source => `<span class="pill ${source==='guess'?'t3':'t4'}">${mockSources[source][0]}</span>`;
+  const levelPill = l => `<span class="pill ${l==='hl'?'hl-badge':'pattern'}">${l.toUpperCase()}</span>`;
+  function mockSubjectsStep() {
+    const groups = new Map();
+    for (const s of subjects.all()) groups.set(s.group,[...(groups.get(s.group)||[]),s]);
+    const n = mockDraft.choices.size;
+    return `<div class="mocks-head"><h1>Which subjects do you take?</h1>
+      <p>Choose SL or HL for each one. You will pick the topics next.</p></div>
+      ${join([...groups],([label,items])=>`<section class="subject-group"><h3>${escape(label)}</h3>
+        <div class="panel mock-list">${join(items,s=>{
+          const chosen = mockDraft.choices.get(s.id)?.level || '';
+          return `<fieldset data-accent="${s.accent}"><legend class="sr-only">${escape(s.name)}</legend>
+            <span class="subject-icon">${icon(s.icon)}</span>
+            <div><strong>${escape(s.name)}</strong>${catalog[s.id].pastPaperCount ? '' : '<small>No questions in the app yet. You still get the topic list.</small>'}</div>
+            <div class="segments">${join([['','No'],['sl','SL'],['hl','HL']],([v,text])=>
+              `<label><input type="radio" name="mock-${s.id}" data-mock-level="${s.id}" value="${v}" ${chosen===v?'checked':''}><span>${text}</span></label>`)}</div></fieldset>`;
+        })}</div></section>`)}
+      <div class="mocks-foot"><span role="status" id="mock-count">${count(n,'subject')} selected</span>
+        ${mockEntries().length ? button('mocks-cancel','Cancel','','btn link') : '<a class="btn link" href="#/">Cancel</a>'}
+        <button type="button" class="btn primary" data-action="mocks-topics" ${n || mockEntries().length ? '' : 'disabled'}>${n || !mockEntries().length ? 'Next: topics' : 'Remove all'}</button></div>`;
+  }
+  function mockTopicPanel(s) {
+    const {level:l,mode,picks} = mockDraft.choices.get(s.id);
+    const plan = mockPlan(s.id,l);
+    const option = (value,title,text) => `<label class="mock-mode"><input type="radio" name="mode-${s.id}" data-mock-mode="${s.id}" value="${value}" ${mode===value?'checked':''}>
+      <span><strong>${title}</strong><small>${text}</small></span></label>`;
+    const tree = () => join(subjects.topicsFor(s,l),topic=>{
+      const chosen = topic.subtopics.filter(x=>picks.has(x.code)).length;
+      return `<div class="picker-topic"><div><input type="checkbox" class="parent-check" aria-label="All of ${escape(topic.name)}">
+        <button type="button" data-action="expand-scope" aria-expanded="${chosen>0}">${topicLabel(topic)}${icon('down')}</button></div>
+        <div class="picker-subs" ${chosen?'':'hidden'}>${join(topic.subtopics,x=>`<label><input type="checkbox" data-mock-topic="${s.id}" value="${escape(x.code)}"
+          ${picks.has(x.code)?'checked':''}><span>${escape(x.code)} ${escape(x.name)} ${hlBadge(x)}</span></label>`)}</div></div>`;
+    });
+    return `<section class="panel mock-topics" data-accent="${s.accent}" data-subject="${s.id}" tabindex="-1">
+      <div class="mock-title"><h2>${escape(s.shortName)}</h2>${levelPill(l)}</div>
+      <div role="radiogroup" aria-label="How to choose ${escape(s.shortName)} topics">
+        ${plan ? option('auto','Auto select',`${count(plan.topics.length,'topic')} likely in the mocks`) : ''}
+        ${option('own','Choose myself','Tick the topics you have studied')}</div>
+      ${mode==='auto' ? `<div class="mock-plan">${sourcePill(plan.source)}<p>${mockSources[plan.source][1]} ${escape(plan.note||'')}</p>
+        <details><summary>${icon('right')}See the ${plan.topics.length} topics</summary><ul class="mock-names">${topicNames(s.id,l,plan.topics)}</ul></details></div>` :
+        `<div class="mock-tree">${tree()}</div><p class="mock-error" role="alert"></p>`}</section>`;
+  }
+  function mockTopicsStep() {
+    return `<div class="mocks-head"><h1>What have you studied?</h1>
+      <p>Use the suggested topics or choose your own for each subject. You can change them at any time.</p></div>
+      <div class="mock-panels">${join(subjects.all().filter(s=>mockDraft.choices.has(s.id)),mockTopicPanel)}</div>
+      <div class="mocks-foot">${button('mocks-subjects','Back','back','btn link')}
+        ${button('mocks-save','Save my mocks','','btn primary')}</div>`;
+  }
+  function mockTimetable() {
+    const levels = new Map(mockEntries().map(e=>[e.spec.subject,e.spec.level]));
+    const days = new Map();
+    for (const [date,start,subjectId,paper,hl,sl] of mocks.exams.rows) {
+      const l = levels.get(subjectId), minutes = l==='hl' ? hl : l==='sl' ? sl : 0;
+      if (!minutes) continue;
+      const [h,m] = start.split(':').map(Number), end = h*60+m+minutes;
+      const finish = String(Math.floor(end/60)).padStart(2,'0')+':'+String(end%60).padStart(2,'0');
+      const s = subjects.get(subjectId);
+      days.set(date,[...(days.get(date)||[]),`<li data-accent="${s.accent}"><time datetime="${date}T${start}">${start}–${finish}</time>
+        <strong>${escape(s.shortName)} ${l.toUpperCase()}</strong><span>${escape(paper)} · ${minutes} min</span></li>`]);
+    }
+    if (!days.size) return '';
+    // Dates are plain calendar days, so format them in UTC to keep them the same in every time zone.
+    const dayName = date => new Intl.DateTimeFormat('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}).format(new Date(date+'T00:00:00Z'));
+    return `<section class="panel mock-exams" aria-labelledby="mock-exams-title"><div class="mock-title"><h2 id="mock-exams-title">Your exams</h2>
+      ${mocks.exams.draft ? '<span class="pill t3">Draft timetable</span>' : ''}</div>
+      ${mocks.exams.draft ? '<p>Times can still change. Check them against the final timetable from your school.</p>' : ''}
+      <div>${join([...days].sort(([a],[b])=>a.localeCompare(b)),([date,rows])=>`<section><h3>${dayName(date)}</h3><ul>${rows.join('')}</ul></section>`)}</div></section>`;
+  }
+  function mockOverview() {
+    const signedIn = progress!==guestProgress;
+    return `<div class="mocks-head"><h1>${escape(mocks.name)}</h1>
+      <p>Your topics for the ${escape(mocks.when)} mocks, ready to practise with real past-paper questions.</p>
+      ${button('mocks-subjects','Change subjects','edit')}</div>
+      ${signedIn || checkingSession ? '' : `<div class="notice mock-guest">You are not signed in, so your mocks are saved only in this browser.
+        ${$('#account-button') ? button('mocks-sign-in','Sign in to sync','','btn soft') : ''}</div>`}
+      ${mockTimetable()}
+      <div class="mock-panels">${join(mockEntries(),entry=>{
+        const {spec,mode} = entry, s = subjects.get(spec.subject), plan = mockPlan(s.id,spec.level);
+        const bank = banks.get(s.id);
+        const live = bank && bank.problems.filter(p=>eligible(p,spec.level) && codec.matchesProblem(spec,p));
+        const done = live && live.filter(p=>progress.has('done',progressId(p))).length;
+        const codes = spec.subtopics.length ? spec.subtopics : mockCodes(s.id,spec.level);
+        const stats = catalog[s.id], hasQuestions = spec.level==='hl' ? stats.pastPaperCount : stats.pastPaperSlCount;
+        return `<section class="panel mock-topics" data-accent="${s.accent}" data-subject="${s.id}">
+          <div class="mock-title"><h2>${escape(s.shortName)}</h2>${levelPill(spec.level)}
+            ${mode==='auto' && plan ? sourcePill(plan.source) : '<span class="pill pattern">Chosen by you</span>'}</div>
+          ${mode==='auto' && plan?.note ? `<p>${escape(plan.note)}</p>` : ''}
+          <ul class="mock-names">${topicNames(s.id,spec.level,codes)}</ul>
+          ${live?.length ? `<small>${done} of ${count(live.length)} completed</small><progress value="${done}" max="${live.length}"></progress>` : ''}
+          ${hasQuestions && (!live || live.length) ? '' : '<small>No questions for these topics in the app yet. Use this list as a checklist.</small>'}
+          <div class="mock-actions">${hasQuestions && (!live || live.length) ? `<a class="btn primary" href="${scopeLink(entry)}">Practise</a>` : ''}
+            ${button('mocks-edit','Change topics','','btn',s.id)}</div></section>`;
+      })}</div>`;
+  }
+  function renderMocks() {
+    if (!mocksOpen) return;
+    if (!mockDraft && !mockEntries().length) openMockDraft('subjects');
+    const html = `<div id="mocks">${!mockDraft ? mockOverview() : mockDraft.step==='topics' ? mockTopicsStep() : mockSubjectsStep()}</div>`;
+    $('#landing').innerHTML = html;
+    updateMockTree();
+    renderMath($('#landing'));
+  }
+  function updateMockTree() {
+    for (const el of $$('#mocks .picker-topic')) {
+      const parent = el.querySelector('.parent-check'), boxes = [...el.querySelectorAll('.picker-subs input')];
+      const n = boxes.filter(box=>box.checked).length;
+      parent.checked = n===boxes.length;
+      parent.indeterminate = n>0 && !parent.checked;
+    }
+    if (mockDraft?.step!=='topics') return;
+    let missing = false;
+    for (const el of $$('#mocks .mock-topics')) {
+      const choice = mockDraft.choices.get(el.dataset.subject);
+      const empty = choice.mode==='own' && !choice.picks.size;
+      if (choice.mode==='own') el.querySelector('.mock-error').textContent = empty ? 'Select at least one topic.' : '';
+      missing ||= empty;
+    }
+    $('#mocks [data-action=mocks-save]').disabled = missing;
+  }
+  function mocksChange(el) {
+    const {mockLevel,mockMode,mockTopic} = el.dataset;
+    if (mockLevel) {
+      setMockLevel(mockLevel,el.value);
+      renderMocks();
+      $(`#mocks [data-mock-level="${mockLevel}"][value="${el.value}"]`).focus({preventScroll:true});
+      return;
+    }
+    mockDraft.touched = true;
+    if (mockMode) {
+      mockDraft.choices.get(mockMode).mode = el.value;
+      renderMocks();
+      $(`#mocks [data-mock-mode="${mockMode}"][value="${el.value}"]`).focus({preventScroll:true});
+      return;
+    }
+    const boxes = el.matches('.parent-check') ? [...el.closest('.picker-topic').querySelectorAll('.picker-subs input')] : mockTopic ? [el] : [];
+    for (const box of boxes) {
+      box.checked = el.checked;
+      const {picks} = mockDraft.choices.get(box.dataset.mockTopic);
+      if (el.checked) picks.add(box.value);
+      else picks.delete(box.value);
+    }
+    updateMockTree();
+  }
+  // Signing in or another device can change the saved mocks while this page is open.
+  function mocksProgressChanged() {
+    if (!mocksOpen) return;
+    const existing = mockEntries().length;
+    // Keep an open form unless it would overwrite mocks that this account or device already has.
+    if (mockDraft && (mockDraft.touched ? mockDraft.store===progress || !existing : !existing)) {
+      mockDraft.store = progress;
+      return;
+    }
+    if (mockDraft && mockDraft.store===progress && mockDraft.hadMocks) return;
+    mockDraft = null;
+    renderMocks();
+  }
+  function mocksPage() {
+    document.title = mocks.name+' · IBfolio';
+    mockDraft = null;
+    mocksOpen = true;
+    renderMocks();
+  }
+  function renderMocksCard() {
+    const el = $('#mocks-card');
+    if (!el) return;
+    const entries = mockEntries();
+    const inviting = new Date() < new Date(mocks.inviteUntil+'T00:00:00');
+    el.innerHTML = entries.length ? `<div class="panel mocks-card"><div><h2>${escape(mocks.name)}</h2>
+        <p>Practise the topics you need for the ${escape(mocks.when)} mocks.</p></div>
+        <div class="mock-links">${join(entries,e=>`<a class="btn soft" data-accent="${subjects.get(e.spec.subject).accent}" href="${scopeLink(e)}">${escape(subjects.get(e.spec.subject).shortName)} ${e.spec.level.toUpperCase()}</a>`)}
+        <a class="btn" href="#/mocks-2027">View all</a></div></div>` :
+      inviting ? `<div class="panel mocks-card"><div><span class="pill t1">New</span><h2>${escape(mocks.name)}</h2>
+        <p>Tell us which subjects you take and get the topics to study for the ${escape(mocks.when)} mocks.</p></div>
+        <a class="btn primary" href="#/mocks-2027">Choose my subjects ${icon('right')}</a></div>` : '';
+  }
+
   // A ruled surface between two turning pages, drawn without an image request.
   function folioArt() {
     const lines = Array.from({length:51},(_,i)=>{
@@ -1528,11 +1820,13 @@
   function landing() {
     document.title = 'IBfolio · IB Diploma practice';
     $('#landing').innerHTML = `<section class="home-hero"></section>
+      <section id="mocks-card"></section>
       <section id="my-scopes"></section>
       <div class="catalog-title"><h2>Subjects</h2><label class="search">${icon('search')}<input type="search" id="subject-search" placeholder="Find a subject…" aria-label="Find a subject"></label></div>
       <div id="catalog"></div>`;
     $('#subject-search').oninput = renderCatalog;
     updateFeatured();
+    renderMocksCard();
     renderCatalog();
   }
   function renderCatalog() {
@@ -1548,8 +1842,9 @@
       if (!groups.has(group)) groups.set(group,[]);
       groups.get(group).push(s);
     }
-    $('#my-scopes').innerHTML = savedScopes.length ? `<h2>My study scopes</h2>
-      <div class="saved-grid">${join(savedScopes,entry=>{
+    const ownScopes = savedScopes.filter(x=>!mockKey(x.id));
+    $('#my-scopes').innerHTML = ownScopes.length ? `<h2>My study scopes</h2>
+      <div class="saved-grid">${join(ownScopes,entry=>{
         const {id,spec} = entry;
         const s = subjects.get(spec.subject);
         return `<div class="panel saved-tile" data-accent="${s.accent}"><div><span class="pill t1">${escape(s.shortName)}</span> <span class="pill ${spec.level==='hl'?'hl-badge':'pattern'}">${spec.level.toUpperCase()}</span></div>
@@ -1690,7 +1985,12 @@
     $('#status').textContent = '';
     $('#syllabus').scrollTop = 0;
     top();
-    if (!subject) {landing();return;}
+    mocksOpen=false;
+    if (!subject) {
+      if (id==='mocks-2027') mocksPage();
+      else landing();
+      return;
+    }
     const link=entry?scopeLink(entry):'#/'+subject.id+'/'+level;
     if (location.hash!==link) history.replaceState(null,'',link);
     switcher();

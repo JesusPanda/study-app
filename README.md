@@ -85,6 +85,7 @@ See [`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md) for the com
 
 ## Key Features
 
+- **Mocks 2027:** `#/mocks-2027` asks which subjects you take at SL or HL, then saves one synced study scope per subject from suggested topics or your own choice. **Adding a subject? Add its plans to `data/mocks-2027.js` too** (see `AGENTS.md`).
 - **Unified Landing Page & Subject Workspaces:** Browse all 8 IB subjects from `/` with live problem counts, paper breakdowns, bespoke subject artwork, last-course memory across devices, SL/HL quick launch, and saved custom study scopes.
 - **SL Base + HL Toggle:** Enable HL mode in any subject to layer HL-only topics, HL-only papers (e.g., Paper 3), and HL problems on top of the SL base—with each subject's complementary HL accent theme.
 - **Custom Study Scopes (`+ Create`) & Shareable Links:** Build custom test/exam focus scopes by selecting specific topics, subtopics, papers, and filters directly in the UI. Each scope encodes into a tiny shareable URL token (`#/<subject>/<level>?scope=...`) stored locally and synced via Cloudflare D1 without duplicating question data.
@@ -106,6 +107,7 @@ See [`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md) for the com
 ├── data/
 │   ├── subjects.json               # Single source of truth for all 8 IB subjects
 │   ├── catalog.js/.json            # Lightweight landing-page problem counts
+│   ├── mocks-2027.js               # Hand-written topic lists for the Mocks 2027 page
 │   ├── <subject-id>/               # Per-subject lazy-loaded bundle.js & all_problems.json
 │   └── bundle.js/.json             # Backwards-compatible Math AA bundle
 ├── compiled_batches/               # Per-subject validated JSON batches (plus legacy Math AA SL batches)
