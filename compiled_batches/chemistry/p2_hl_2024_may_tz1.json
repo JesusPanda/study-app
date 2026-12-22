@@ -1,1192 +1,1201 @@
 [
- {
-  "id": "chem-hl-2024-May-P2-TZ1-Q1",
-  "subtopic": "1.3",
-  "secondarySubtopics": [
-   "8.1",
-   "8.2",
-   "8.3",
-   "4.1",
-   "15.1"
-  ],
-  "archetype": "Limiting Reactant, Yield & Stoichiometry",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q1_p4_fig1.png"
-  ],
-  "statementLatex": "A powder has the following percentage composition by mass:\n\n- $30.0\\%$ sucrose, $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$\n- $45.0\\%$ citric acid, $\\text{C}_6\\text{H}_8\\text{O}_7$\n- $25.0\\%$ sodium hydrogencarbonate, $\\text{NaHCO}_3$\n\nIn the presence of water, the powder effervesces as the citric acid reacts with the sodium hydrogencarbonate:\n\n$$3\\text{NaHCO}_3\\text{(s)} + \\text{C}_6\\text{H}_8\\text{O}_7\\text{(aq)} \\rightarrow \\text{Na}_3(\\text{C}_6\\text{H}_5\\text{O}_7)\\text{(aq)} + 3\\text{CO}_2\\text{(g)} + 3\\text{H}_2\\text{O(l)}$$",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 3,
-    "promptLatex": "Determine the limiting reactant when $1.00\\ \\text{g}$ of this powder reacts."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Determine the volume, in $\\text{dm}^3$ at SATP, of carbon dioxide released in the reaction in (a)(i). Use sections 1 and 2 of the data booklet."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 1,
-    "promptLatex": "Calculate the percentage yield obtained by a student who collected $0.043\\ \\text{dm}^3$ of carbon dioxide from $1.00\\ \\text{g}$ of the powder.\n\nIf you did not obtain an answer to (a)(ii), use $0.068\\ \\text{dm}^3$, but this is not the correct value."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "State the number of acidic hydrogens in the citric acid molecule shown in the diagram."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Deduce the structural formula of the conjugate base of citric acid."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 1,
-    "promptLatex": "Predict, giving a reason, the strength of citric acid."
-   },
-   {
-    "label": "(b)(iv)",
-    "marks": 1,
-    "promptLatex": "Explain why sodium citrate solutions are basic."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "Calculate the pH of a solution with a hydrogen ion concentration, $[\\text{H}^+] = 0.0025\\ \\text{mol dm}^{-3}$."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Describe the bonding in solid sodium citrate."
-   },
-   {
-    "label": "(e)",
-    "marks": 2,
-    "promptLatex": "State, giving a reason, how the lattice and hydration enthalpies would differ if potassium ions were present instead of sodium ions."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Calculate moles of each reactant and identify the limiting reactant",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
+  {
+    "id": "chem-hl-2024-May-P2-TZ1-Q1",
+    "subtopic": "R2.1",
+    "archetype": "Balanced Equations, Limiting Reactant & Percentage Yield",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q1_p4_fig1.png"
     ],
-    "contentLatex": "In $1.00\\ \\text{g}$ of powder, the mass of citric acid is $0.45\\ \\text{g}$ and the mass of $\\text{NaHCO}_3$ is $0.25\\ \\text{g}$.\n\n**M1:** Calculate moles of citric acid ($M = 192.14\\ \\text{g mol}^{-1}$):\n$$n(\\text{C}_6\\text{H}_8\\text{O}_7) = \\frac{0.45}{192.14} = 0.00234\\ \\text{mol}$$\n\n**M2:** Calculate moles of sodium hydrogencarbonate ($M = 84.01\\ \\text{g mol}^{-1}$):\n$$n(\\text{NaHCO}_3) = \\frac{0.25}{84.01} = 0.00298\\ \\text{mol}$$\n\n**M3:** Compare using the $3:1$ stoichiometric ratio from the balanced equation:\n$$\\frac{0.00298}{3} = 0.000992\\ \\text{mol}$$\nSince $0.000992\\ \\text{mol} < 0.00234\\ \\text{mol}$, **$\\text{NaHCO}_3$ is the limiting reactant**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Calculate moles and volume of carbon dioxide at SATP",
-    "marks": [
-     "M1",
-     "M2"
+    "statementLatex": "A powder has the following percentage composition by mass:\n\n- $30.0\\%$ sucrose, $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$\n- $45.0\\%$ citric acid, $\\text{C}_6\\text{H}_8\\text{O}_7$\n- $25.0\\%$ sodium hydrogencarbonate, $\\text{NaHCO}_3$\n\nIn the presence of water, the powder effervesces as the citric acid reacts with the sodium hydrogencarbonate:\n\n$$3\\text{NaHCO}_3\\text{(s)} + \\text{C}_6\\text{H}_8\\text{O}_7\\text{(aq)} \\rightarrow \\text{Na}_3(\\text{C}_6\\text{H}_5\\text{O}_7)\\text{(aq)} + 3\\text{CO}_2\\text{(g)} + 3\\text{H}_2\\text{O(l)}$$",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 3,
+        "promptLatex": "Determine the limiting reactant when $1.00\\ \\text{g}$ of this powder reacts."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine the volume, in $\\text{dm}^3$ at SATP, of carbon dioxide released in the reaction in (a)(i). Use sections 1 and 2 of the data booklet."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Calculate the percentage yield obtained by a student who collected $0.043\\ \\text{dm}^3$ of carbon dioxide from $1.00\\ \\text{g}$ of the powder.\n\nIf you did not obtain an answer to (a)(ii), use $0.068\\ \\text{dm}^3$, but this is not the correct value."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "State the number of acidic hydrogens in the citric acid molecule shown in the diagram."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Deduce the structural formula of the conjugate base of citric acid."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Predict, giving a reason, the strength of citric acid."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 1,
+        "promptLatex": "Explain why sodium citrate solutions are basic."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Calculate the pH of a solution with a hydrogen ion concentration, $[\\text{H}^+] = 0.0025\\ \\text{mol dm}^{-3}$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Describe the bonding in solid sodium citrate."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "State, giving a reason, how the lattice and hydration enthalpies would differ if potassium ions were present instead of sodium ions."
+      }
     ],
-    "contentLatex": "**M1:** From the balanced equation, the mole ratio of $\\text{NaHCO}_3 : \\text{CO}_2$ is $3:3$, which simplifies to $1:1$. Therefore:\n$$n(\\text{CO}_2) = 0.00298\\ \\text{mol}$$\n\n**M2:** Using the ideal gas equation $PV = nRT$ at SATP ($T = 298\\ \\text{K}$, $P = 100\\ \\text{kPa}$) and $R = 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1}$:\n$$V = \\frac{nRT}{P} = \\frac{0.00298 \\times 8.31 \\times 298}{100} = 0.0738\\ \\text{dm}^3$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Calculate the percentage yield of carbon dioxide",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate moles of each reactant and identify the limiting reactant",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "In $1.00\\ \\text{g}$ of powder, the mass of citric acid is $0.45\\ \\text{g}$ and the mass of $\\text{NaHCO}_3$ is $0.25\\ \\text{g}$.\n\n**M1:** Calculate moles of citric acid ($M = 192.14\\ \\text{g mol}^{-1}$):\n$$n(\\text{C}_6\\text{H}_8\\text{O}_7) = \\frac{0.45}{192.14} = 0.00234\\ \\text{mol}$$\n\n**M2:** Calculate moles of sodium hydrogencarbonate ($M = 84.01\\ \\text{g mol}^{-1}$):\n$$n(\\text{NaHCO}_3) = \\frac{0.25}{84.01} = 0.00298\\ \\text{mol}$$\n\n**M3:** Compare using the $3:1$ stoichiometric ratio from the balanced equation:\n$$\\frac{0.00298}{3} = 0.000992\\ \\text{mol}$$\nSince $0.000992\\ \\text{mol} < 0.00234\\ \\text{mol}$, **$\\text{NaHCO}_3$ is the limiting reactant**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Calculate moles and volume of carbon dioxide at SATP",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** From the balanced equation, the mole ratio of $\\text{NaHCO}_3 : \\text{CO}_2$ is $3:3$, which simplifies to $1:1$. Therefore:\n$$n(\\text{CO}_2) = 0.00298\\ \\text{mol}$$\n\n**M2:** Using the ideal gas equation $PV = nRT$ at SATP ($T = 298\\ \\text{K}$, $P = 100\\ \\text{kPa}$) and $R = 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1}$:\n$$V = \\frac{nRT}{P} = \\frac{0.00298 \\times 8.31 \\times 298}{100} = 0.0738\\ \\text{dm}^3$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Calculate the percentage yield of carbon dioxide",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**M1:** Divide the experimental volume by the theoretical volume from (a)(ii):\n$$\\%\\text{ yield} = 100 \\times \\frac{0.043}{0.0738} = 58.4\\%$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Count the acidic hydrogens in citric acid",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**M1:** **Three** ($3$).\n\nThe citric acid molecule in the diagram contains three carboxylic acid ($-\\text{COOH}$) groups, each with one acidic hydrogen. (The central $-\\text{OH}$ group is an alcohol group and is not acidic.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Draw or write the structural formula of the conjugate base",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**M1:** Remove one $\\text{H}^+$ from one of the carboxylic acid ($-\\text{COOH}$) groups in the citric acid structure shown in the diagram to form a carboxylate group ($-\\text{COO}^-$):\n$$\\text{HOOCCH}_2\\text{C(OH)(COO}^-\\text{)CH}_2\\text{COOH}$$\n(In the skeletal structure, one $-\\text{C(=O)OH}$ group is converted to $-\\text{C(=O)O}^-$, while the remaining two $-\\text{COOH}$ groups and the central $-\\text{OH}$ group remain unchanged.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Predict and justify the acid strength of citric acid",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**M1:** Citric acid is a **weak** acid **because** it is an organic / carboxylic acid (contains $-\\text{COOH}$ groups) and only partially dissociates in aqueous solution.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Explain the basicity of sodium citrate solutions",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**M1:** Sodium citrate is a **salt of a strong base ($\\text{NaOH}$) and a weak acid (citric acid)**.\n\n*Alternative:* The citrate ion (the conjugate base of a weak acid) reacts with water / undergoes hydrolysis in aqueous solution to form its conjugate acid and hydroxide ions ($\\text{OH}^-$), or removes $\\text{H}^+$ ions from equilibrium.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Calculate the pH from hydrogen ion concentration",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**M1:** Apply $\\text{pH} = -\\log_{10}[\\text{H}^+]$:\n$$\\text{pH} = -\\log(0.0025) = 2.60$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Describe the ionic bonding in solid sodium citrate",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** **Electrostatic attraction**\n\n**M2:** between **$\\text{Na}^+$ and citrate$^-$ (oppositely charged) ions**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Compare lattice and hydration enthalpies for potassium ions vs. sodium ions",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** Both the **lattice enthalpy** and the **hydration enthalpy** would be **lower** (less exothermic / smaller in magnitude).\n\n**M2:** $\\text{K}^+$ has a **lower charge density** / **larger ionic radius** (with the same $+1$ charge) than $\\text{Na}^+$.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "**M1:** Divide the experimental volume by the theoretical volume from (a)(ii):\n$$\\%\\text{ yield} = 100 \\times \\frac{0.043}{0.0738} = 58.4\\%$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Count the acidic hydrogens in citric acid",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)(i)** $\\text{NaHCO}_3$ is the limiting reactant; **(a)(ii)** $0.0738\\ \\text{dm}^3$; **(a)(iii)** $58.4\\%$; **(b)(i)** $3$; **(b)(ii)** $\\text{HOOCCH}_2\\text{C(OH)(COO}^-\\text{)CH}_2\\text{COOH}$; **(b)(iii)** Weak acid (organic/carboxylic acid with $-\\text{COOH}$ groups); **(b)(iv)** Salt of a strong base and a weak acid (citrate ion hydrolyses water to produce $\\text{OH}^-$); **(c)** $\\text{pH} = 2.60$; **(d)** Electrostatic attraction between $\\text{Na}^+$ and citrate$^-$ ions; **(e)** Both lattice and hydration enthalpies are lower because $\\text{K}^+$ has a larger ionic radius / lower charge density.",
+    "msNotes": "(a)(i) Award 1 mark for 2 correct masses of reactants or molar masses; accept 'sodium hydrogen carbonate' for M3; only award M3 if correctly based on previous mole calculations. (a)(iii) ECF applies if an incorrect volume from (a)(ii) or the given fallback value of 0.068 dm^3 is used (0.043 / 0.068 x 100 = 63.2%). (b)(iii) Accept 'weak AND partially dissociated'. (b)(iv) Accept 'conjugate base of weak acid'. (c) Accept 2.6. (d) Award [1 max] for just 'ionic'. (e) Ignore references to atomic radii for M2.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 1,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P2 TZ1 (HL) · Q1",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 27,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 15,
+    "questionType": "extended",
+    "legacyTopic": 1,
+    "legacySubtopic": "1.3",
+    "legacyArchetype": "Limiting Reactant, Yield & Stoichiometry",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.7139
+  },
+  {
+    "id": "chem-hl-2024-May-P2-TZ1-Q2",
+    "subtopic": "R1.1",
+    "archetype": "Calorimetry, Enthalpy Profiles & Standard Enthalpy Changes",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q2_p7_fig1.png",
+      "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q2_p7_fig3.png"
     ],
-    "contentLatex": "**M1:** **Three** ($3$).\n\nThe citric acid molecule in the diagram contains three carboxylic acid ($-\\text{COOH}$) groups, each with one acidic hydrogen. (The central $-\\text{OH}$ group is an alcohol group and is not acidic.)",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Draw or write the structural formula of the conjugate base",
-    "marks": [
-     "M1"
+    "statementLatex": "A student investigated the use of hand sanitising gel containing propan-1-ol as a camping fuel using the apparatus shown in the diagram.\n\n| Measurement | Value |\n| :--- | :---: |\n| Mass of water / $\\text{g} \\pm 0.02\\ \\text{g}$ | $400.00$ |\n| Initial temperature of water / ${}^\\circ\\text{C} \\pm 0.5\\ {}^\\circ\\text{C}$ | $19.0$ |\n| Final temperature of water / ${}^\\circ\\text{C} \\pm 0.5\\ {}^\\circ\\text{C}$ | $40.0$ |\n| Initial mass of gel / $\\text{g} \\pm 0.01\\ \\text{g}$ | $20.00$ |\n| Final mass of gel / $\\text{g} \\pm 0.01\\ \\text{g}$ | $18.20$ |",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Calculate the heat energy absorbed by the water, in $\\text{J}$. Use sections 1 and 2 of the data booklet."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the percentage uncertainty of your answer in (a)(i)."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Suggest a way to reduce the random uncertainty of the answer."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "Calculate the enthalpy of combustion of propan-1-ol, in $\\text{kJ mol}^{-1}$, stating one assumption.\n\nIf you did not obtain an answer to (a)(i), use $30\\,000\\ \\text{J}$, though this is not the correct value."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the percentage error, using section 13 of the data booklet."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Suggest the main source of error, and a way to reduce it."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The student also investigates a second gel containing ethanol, with the same percentage by mass as the propan-1-ol in the first gel.\n\nDetermine whether the second gel would release more or less energy per gram than the first gel. Use section 13 of the data booklet."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "Ethanol and propan-1-ol are members of a homologous series.\n\nState the names of the class of compound and the functional group of this series."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "State the strongest intermolecular force present in ethanol and propan-1-ol."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 1,
+        "promptLatex": "Predict an intermolecular force which would be stronger in the next member of the homologous series, butan-1-ol."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 2,
+        "promptLatex": "Butan-2-ol is optically active.\n\nSketch two enantiomers of butan-2-ol to show the relationship between them."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 2,
+        "promptLatex": "Deduce the organic products when butan-1-ol and butan-2-ol are separately heated under reflux with acidified potassium dichromate(VI)."
+      },
+      {
+        "label": "(f)(i)",
+        "marks": 1,
+        "promptLatex": "Propan-1-ol can be produced from 1-chloropropane.\n\nIdentify a nucleophile which could be used for this reaction."
+      },
+      {
+        "label": "(f)(ii)",
+        "marks": 3,
+        "promptLatex": "Sketch the mechanism of the reaction between 1-chloropropane and the nucleophile in (f)(i), using curly arrows."
+      },
+      {
+        "label": "(g)(i)",
+        "marks": 1,
+        "promptLatex": "Ethyl ethanoate can be produced from ethene via a three-step synthetic route.\n\nstep 1: $\\text{CH}_2\\text{CH}_2 + \\text{H}_2\\text{O} \\rightarrow \\text{CH}_3\\text{CH}_2\\text{OH}$\n\nstep 2: $\\text{CH}_3\\text{CH}_2\\text{OH} + [\\text{O}] \\rightarrow \\text{CH}_3\\text{COOH}$\n\nstep 3: $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{CH}_3\\text{COOH} \\rightarrow \\text{CH}_3\\text{COOCH}_2\\text{CH}_3 + \\underline{\\quad}$\n\nState the conditions necessary for the reaction in step 1."
+      },
+      {
+        "label": "(g)(ii)",
+        "marks": 1,
+        "promptLatex": "Identify the type of reaction occurring in step 3."
+      },
+      {
+        "label": "(g)(iii)",
+        "marks": 1,
+        "promptLatex": "Identify the second product formed in step 3."
+      }
     ],
-    "contentLatex": "**M1:** Remove one $\\text{H}^+$ from one of the carboxylic acid ($-\\text{COOH}$) groups in the citric acid structure shown in the diagram to form a carboxylate group ($-\\text{COO}^-$):\n$$\\text{HOOCCH}_2\\text{C(OH)(COO}^-\\text{)CH}_2\\text{COOH}$$\n(In the skeletal structure, one $-\\text{C(=O)OH}$ group is converted to $-\\text{C(=O)O}^-$, while the remaining two $-\\text{COOH}$ groups and the central $-\\text{OH}$ group remain unchanged.)",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Predict and justify the acid strength of citric acid",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate heat energy absorbed by water",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Use $q = mc\\Delta T$, where $m = 400.00\\ \\text{g}$, $c = 4.18\\ \\text{J g}^{-1}\\ \\text{K}^{-1}$ (section 2), and $\\Delta T = 40.0 - 19.0 = 21.0\\ {}^\\circ\\text{C}$:\n$$q = 400.00 \\times 4.18 \\times 21.0 = 35\\,112\\ \\text{J} = 35\\,100\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Calculate percentage uncertainty",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Find the temperature change and its absolute uncertainty (uncertainties add on subtraction):\n$$\\Delta T = (40.0 \\pm 0.5) - (19.0 \\pm 0.5) = 21 \\pm 1\\ {}^\\circ\\text{C}$$\nSum the percentage uncertainties of mass and temperature change:\n$$\\%\\text{ uncertainty} = \\left(100 \\times \\frac{0.02}{400.00}\\right) + \\left(100 \\times \\frac{1.0}{21}\\right) = 0.005\\% + 4.76\\% = 4.77\\%$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Reduce random uncertainty",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Repeat the experiment **and** take an average.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Calculate enthalpy of combustion and state assumption",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "1. Calculate the moles of propan-1-ol ($\text{C}_3\\text{H}_8\\text{O}$) burned:\n$$M(\\text{C}_3\\text{H}_7\\text{OH}) = 36.03 + 8.08 + 16.00 = 60.11\\ \\text{g mol}^{-1}$$\n$$\\Delta m = 20.00 - 18.20 = 1.80\\ \\text{g}$$\n$$n = \\frac{1.80}{60.11} = 0.0299\\ \\text{mol}$$\n\n2. Calculate $\\Delta H_c$ in $\\text{kJ mol}^{-1}$ (exothermic, so negative sign):\n$$\\Delta H_c = \\frac{-35.1\\ \\text{kJ}}{0.0299\\ \\text{mol}} = -1200\\ \\text{kJ mol}^{-1}$$\n\n3. **Assumption** (any one of):\n- propan-1-ol is the only ingredient to release heat / gel is pure propan-1-ol\n- no heat loss to surroundings / all heat transferred to water\n- no heat absorbed by the copper calorimeter\n- complete combustion occurs",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Calculate percentage error",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From section 13 of the data booklet, $\\Delta H_c^\\circ(\\text{propan-1-ol}) = -2021\\ \\text{kJ mol}^{-1}$:\n$$\\%\\text{ error} = \\left|\\frac{-1200 - (-2021)}{-2021}\\right| \\times 100\\% = 40.6\\%$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Main source of error and reduction",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Main source of error:** heat loss to the surroundings.\n\n**Way to reduce it:** insulate the calorimeter (or decrease distance between calorimeter and flame / use draught shields).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Compare energy released per gram",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "From section 13, $\\Delta H_c^\\circ(\\text{propan-1-ol}) = -2021\\ \\text{kJ mol}^{-1}$ and $\\Delta H_c^\\circ(\\text{ethanol}) = -1367\\ \\text{kJ mol}^{-1}$.\n\n- $1\\ \\text{g}$ of propan-1-ol contains $\\frac{1}{60.11} = 0.017\\ \\text{mol}$, releasing $0.017 \\times (-2021) = -33.62\\ \\text{kJ}$ (more precisely, $\\frac{-2021}{60.11} = -33.62\\ \\text{kJ g}^{-1}$).\n- $1\\ \\text{g}$ of ethanol contains $\\frac{1}{46.08} = 0.022\\ \\text{mol}$, releasing $0.022 \\times (-1367) = -29.72\\ \\text{kJ}$ (using exact $\\frac{-1367}{46.08} = -29.67\\ \\text{kJ g}^{-1}$).\n\nSince both gels have the same percentage by mass of alcohol, the **second gel (ethanol) releases less energy per gram** than the first gel.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Class of compound and functional group",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Class:** alcohol\n- **Functional group:** hydroxyl",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Strongest intermolecular force",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Hydrogen bonding** is the strongest intermolecular force present in ethanol and propan-1-ol.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Intermolecular force stronger in butan-1-ol",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**London (dispersion) forces** increase due to the larger molar mass and greater number of electrons in butan-1-ol.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Sketch enantiomers of butan-2-ol",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Draw a pair of 3D tetrahedral structures around the chiral carbon ($\\text{C}$) separated by a vertical dashed mirror line:\n\n- **MP1:** Correct 3D tetrahedral representation (using wedges and dashes) with the four distinct groups attached to the chiral carbon: $-\\text{H}$, $-\\text{OH}$, $-\\text{CH}_3$, and $-\\text{C}_2\\text{H}_5$.\n- **MP2:** Enantiomeric pair clearly shown as non-superimposable mirror images across a mirror plane (e.g., $\\text{H}$ up, $\\text{CH}_3$ left, $\\text{C}_2\\text{H}_5$ wedge right, $\\text{OH}$ dash right on the left isomer, and its exact reflection on the right isomer).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Oxidation products under reflux",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Butan-1-ol** (primary alcohol heated under reflux with excess $\\text{Cr}_2\\text{O}_7^{2-}/\\text{H}^+$): **butanoic acid**\n- **Butan-2-ol** (secondary alcohol): **butanone**",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(i)",
+        "title": "Identify nucleophile",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Hydroxide ion, $\\text{OH}^-$ (or $\\text{HO}^-$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(ii)",
+        "title": "Sketch SN2 nucleophilic substitution mechanism",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Draw the $\\text{S}_\\text{N}2$ mechanism for $1$-chloropropane with $\\text{OH}^-$:\n\n- **MP1:** Curly arrow starting from the lone pair (and negative charge) on the $\\text{O}$ atom of $\\text{HO}^-$ pointing to the $\\alpha$-carbon atom bonded to $\\text{Cl}$ (backside attack).\n- **MP2:** Curly arrow originating on the $\\text{C}-\\text{Cl}$ covalent bond pointing to the $\\text{Cl}$ atom.\n- **MP3:** Transition state enclosed in square brackets with an overall negative charge ($-$) outside the brackets, showing partial (dashed) bonds $\\text{HO}\\cdots\\text{C}(\\text{H})_2(\\text{CH}_2\\text{CH}_3)\\cdots\\text{Cl}$, leading to products $\\text{HO}-\\text{CH}_2\\text{CH}_2\\text{CH}_3 + \\text{Cl}^-$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(i)",
+        "title": "Conditions for hydration of ethene",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Concentrated $\\text{H}_2\\text{SO}_4$ or $\\text{H}_3\\text{PO}_4$ catalyst **and** high temperature (or high pressure / steam).",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(ii)",
+        "title": "Type of reaction in step 3",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Esterification** (also accepted: condensation or addition-elimination).",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(iii)",
+        "title": "Second product in step 3",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$\\text{H}_2\\text{O}$ (water).",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "**M1:** Citric acid is a **weak** acid **because** it is an organic / carboxylic acid (contains $-\\text{COOH}$ groups) and only partially dissociates in aqueous solution.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iv)",
-    "title": "Explain the basicity of sodium citrate solutions",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)(i)** $35\\,100\\ \\text{J}$; **(a)(ii)** $4.77\\%$; **(a)(iii)** Repeat experiment and take average; **(b)(i)** $-1200\\ \\text{kJ mol}^{-1}$ (e.g. no heat loss / pure propan-1-ol); **(b)(ii)** $40.6\\%$; **(b)(iii)** Heat loss and insulate the calorimeter; **(c)** Second gel (ethanol) releases less energy per gram; **(d)(i)** Alcohol, hydroxyl; **(d)(ii)** Hydrogen bonding; **(d)(iii)** London/dispersion forces; **(e)(i)** 3D mirror-image pair of butan-2-ol; **(e)(ii)** Butanoic acid, butanone; **(f)(i)** $\\text{OH}^-$; **(f)(ii)** $\\text{S}_\\text{N}2$ mechanism with curly arrows and transition state; **(g)(i)** Concentrated $\\text{H}_2\\text{SO}_4$/$\\text{H}_3\\text{PO}_4$ and high temperature/pressure; **(g)(ii)** Esterification; **(g)(iii)** $\\text{H}_2\\text{O}$",
+    "msNotes": "In (a)(i), accept $35.1\\ \\text{kJ}$. In (a)(ii), accept $4.76\\%$ if only temperature uncertainty is used, and award 2 marks for the correct final answer. In (a)(iii), also accept increasing the amount of water, running the experiment longer for greater $\\Delta T$, or using a named more precise instrument (thermometer/temperature probe/balance); do not accept unnamed equipment or references to accuracy. In (b)(i), accept $-1000$ to $-1004\\ \\text{kJ mol}^{-1}$ if $30\\,000\\ \\text{J}$ is used; M2 requires an exothermic (negative) answer. In (b)(ii), ignore negative signs; accept $50\\%$ if $30\\ \\text{kJ}$ was used in (b)(i). In (b)(iii), do not accept 'Styrofoam / coffee cup calorimeter' or 'add a lid'. In (c), accept positive values for M1 and M2; M3 cannot be awarded without M1 and M2. In (d)(i), award [1 max] if swapped; accept 'hydroxy' but not 'hydroxide'. In (d)(iii), do not accept 'van der Waals' forces'. In (e)(ii), accept 'butan-2-one / 2-butanone' or correct structures. In (f)(i), accept $\\text{H}_2\\text{O}$, 'hydroxide', or 'sodium hydroxide / $\\text{NaOH}$'. In (f)(ii), hydroxide must show negative charge and lone pair(s) for M1, and do not award M3 if a full $\\text{HO}-\\text{C}$ bond is drawn in the transition state. In (g)(i), accept $\\text{H}^+/\\text{H}_3\\text{O}^+/$strong acid and 'heat' or 'steam'. In (g)(ii), accept 'condensation' or 'addition-elimination', but not 'addition' only.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 2,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P2 TZ1 (HL) · Q2",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 26,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 27,
+    "questionType": "extended",
+    "legacyTopic": 5,
+    "legacySubtopic": "5.1",
+    "legacyArchetype": "Calorimetry & Enthalpy Change Calculations",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.8568
+  },
+  {
+    "id": "chem-hl-2024-May-P2-TZ1-Q3",
+    "subtopic": "R2.2",
+    "archetype": "Rate Equations, Reaction Mechanisms & Arrhenius Equation",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q3_p13_fig1.png",
+      "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q3_p15_fig1.png"
     ],
-    "contentLatex": "**M1:** Sodium citrate is a **salt of a strong base ($\\text{NaOH}$) and a weak acid (citric acid)**.\n\n*Alternative:* The citrate ion (the conjugate base of a weak acid) reacts with water / undergoes hydrolysis in aqueous solution to form its conjugate acid and hydroxide ions ($\\text{OH}^-$), or removes $\\text{H}^+$ ions from equilibrium.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Calculate the pH from hydrogen ion concentration",
-    "marks": [
-     "M1"
+    "statementLatex": "Hydrogen is manufactured from methane by a process called steam reforming:\n\n$$\\text{CH}_4\\text{(g)} + \\text{H}_2\\text{O(g)} \\rightleftharpoons \\text{CO(g)} + 3\\text{H}_2\\text{(g)} \\qquad \\Delta H = +206\\ \\text{kJ mol}^{-1}$$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Deduce the equilibrium constant, $K_c$, expression for the reaction."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Predict, with a reason, the effect of increasing the temperature on the position of equilibrium."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Explain why the reaction rate increases with temperature, adding annotations to the Maxwell–Boltzmann graph in the diagram to assist your explanation."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Annotate this Maxwell–Boltzmann distribution graph in (c) to show the effect of a catalyst."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 1,
+        "promptLatex": "The reactants, $\\text{CH}_4$ and $\\text{H}_2\\text{O}$, are passed over nickel metal. The following mechanism is proposed:\n\n$$\\text{CH}_4 + \\text{Ni} \\rightarrow \\text{Ni-CH}_2 + \\text{H}_2 \\qquad \\text{(slow)}$$\n$$\\text{H}_2\\text{O} + \\text{Ni-CH}_2 \\rightarrow \\text{Ni-CHOH} + \\text{H}_2 \\qquad \\text{(fast)}$$\n$$\\text{Ni-CHOH} \\rightarrow \\text{Ni-CO} + \\text{H}_2 \\qquad \\text{(fast)}$$\n$$\\text{Ni-CO} \\rightarrow \\text{Ni} + \\text{CO} \\qquad \\text{(fast)}$$\n\nDeduce, giving a reason, the role of nickel in the reaction."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 1,
+        "promptLatex": "Deduce the rate equation corresponding to the mechanism."
+      },
+      {
+        "label": "(e)(iii)",
+        "marks": 1,
+        "promptLatex": "Suggest why experimental confirmation of the rate equation would not prove that the mechanism is correct."
+      },
+      {
+        "label": "(e)(iv)",
+        "marks": 1,
+        "promptLatex": "Sketch a graph of the relationship between the rate of this reaction and the concentration of methane on the axes shown in the diagram."
+      },
+      {
+        "label": "(f)",
+        "marks": 1,
+        "promptLatex": "Calculate the standard entropy change, $\\Delta S^\\ominus$, of the forward reaction, in $\\text{J K}^{-1}$.\n\n$$\\text{CH}_4\\text{(g)} + \\text{H}_2\\text{O(g)} \\rightleftharpoons \\text{CO(g)} + 3\\text{H}_2\\text{(g)} \\qquad \\Delta H = +206\\ \\text{kJ mol}^{-1}$$\n\nUse section 12 of the data booklet, and the standard entropy of hydrogen:\n\n$S^\\circ(\\text{H}_2\\text{(g)}) = +130.7\\ \\text{J K}^{-1}\\text{ mol}^{-1}$"
+      },
+      {
+        "label": "(g)",
+        "marks": 2,
+        "promptLatex": "Calculate the Gibbs Free energy, $\\Delta G$, and the equilibrium constant $K_c$, for the forward reaction, at $1500\\ \\text{K}$. Use sections 1 and 2 of the data booklet.\n\n(If you were unable to obtain an answer for part (f) use $227\\ \\text{J K}^{-1}$, but this is not the correct value.)"
+      },
+      {
+        "label": "(h)",
+        "marks": 2,
+        "promptLatex": "Determine the temperature, in $\\text{K}$, at which the forward reaction becomes spontaneous. Use section 1 of the data booklet."
+      }
     ],
-    "contentLatex": "**M1:** Apply $\\text{pH} = -\\log_{10}[\\text{H}^+]$:\n$$\\text{pH} = -\\log(0.0025) = 2.60$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Describe the ionic bonding in solid sodium citrate",
-    "marks": [
-     "M1",
-     "M2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Equilibrium Constant Expression",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Write the equilibrium concentrations of products over reactants, each raised to its stoichiometric coefficient (square brackets required):\n\n$$K_c = \\frac{[\\text{CO}][\\text{H}_2]^3}{[\\text{CH}_4][\\text{H}_2\\text{O}]}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Effect of Temperature on Equilibrium",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The position of equilibrium **shifts to the right / towards products** because the forward reaction is **endothermic** ($\\Delta H > 0$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Maxwell–Boltzmann Explanation of Temperature Effect",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "1. **Temperature labels (MP1):** Label the two curves appropriately on the graph, identifying the higher temperature line (e.g., $T_1$ for the taller, narrower curve at lower energy and $T_2$ for the broader, flatter curve shifted to higher energy, with $T_2 > T_1$, or low $T$ / high $T$).\n2. **Activation energy (MP2):** Draw a vertical line on the kinetic energy axis at higher energy and label it $E_a$.\n3. **Explanation (MP3):** At the higher temperature, **more molecules have kinetic energy greater than the activation energy** ($KE > E_a$), leading to a greater frequency of successful collisions.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Annotating Catalyst Effect on the Graph",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw a second vertical line to the left of $E_a$ (at a lower kinetic energy) and label both activation energy lines appropriately, for example $E_{a\\text{ cat}}$ (to the left) and $E_a$ (to the right).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Role of Nickel",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Nickel acts as a **catalyst** because it is **regenerated / not consumed** in the overall reaction (it is used in the first step and reformed as a product in the final step).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Rate Equation from Mechanism",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The first step is the slow (rate-determining) step involving one molecule of $\\text{CH}_4$ on the solid nickel surface:\n\n$$\\text{rate} = k[\\text{CH}_4]$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(iii)",
+        "title": "Limitation of Kinetic Evidence for Mechanisms",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any one of the following explanations is valid:\n- **Different mechanisms could give the same rate equation.**\n- Mechanisms can only be **disproved**, never proved.\n- The rate equation **does not give information about what occurs after the rate-determining step (RDS)**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(iv)",
+        "title": "Rate vs. Concentration Graph",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since the reaction is **first order** with respect to $\\text{CH}_4$ ($\\text{rate} = k[\\text{CH}_4]$), sketch a **straight line starting from the origin** $(0, 0)$ with a positive constant gradient.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Standard Entropy Change Calculation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From section 12 of the data booklet: $S^\\circ(\\text{CO(g)}) = +197.7\\ \\text{J K}^{-1}\\text{ mol}^{-1}$, $S^\\circ(\\text{H}_2\\text{O(g)}) = +188.8\\ \\text{J K}^{-1}\\text{ mol}^{-1}$, and $S^\\circ(\\text{CH}_4\\text{(g)}) = +186\\ \\text{J K}^{-1}\\text{ mol}^{-1}$.\n\n$$\\Delta S^\\ominus = \\sum S^\\circ(\\text{products}) - \\sum S^\\circ(\\text{reactants})$$\n$$\\Delta S^\\ominus = 3(130.7) + 197.7 - 188.8 - 186 = 215\\ \\text{J K}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)",
+        "title": "Gibbs Free Energy and Equilibrium Constant at 1500 K",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "1. **Gibbs free energy (MP1):** Using $\\Delta G = \\Delta H - T\\Delta S$ (converting $\\Delta H$ to $\\text{J}$):\n\n$$\\Delta G = 206\\,000 - (215 \\times 1500) = -116\\,500\\ \\text{J} \\quad (\\text{or } -116.5\\ \\text{kJ})$$\n\n2. **Equilibrium constant (MP2):** Using $\\Delta G = -RT\\ln K_c$ with $R = 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1}$ from section 2:\n\n$$-116\\,500 = -8.31(1500)\\ln K_c$$\n$$\\ln K_c = \\frac{116\\,500}{8.31 \\times 1500} \\approx 9.35$$\n$$K_c = e^{9.35} = 1.15 \\times 10^4$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(h)",
+        "title": "Temperature for Spontaneity",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "1. **Condition for spontaneity (MP1):** The reaction becomes spontaneous when $\\Delta G = 0$ (or $\\Delta G \\le 0$).\n2. **Solve for $T$ (MP2):** Converting $\\Delta S^\\ominus = 215\\ \\text{J K}^{-1} = 0.215\\ \\text{kJ K}^{-1}$:\n\n$$0 = 206 - 0.215T$$\n$$T = \\frac{206}{0.215} = 958\\ \\text{K}$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "**M1:** **Electrostatic attraction**\n\n**M2:** between **$\\text{Na}^+$ and citrate$^-$ (oppositely charged) ions**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Compare lattice and hydration enthalpies for potassium ions vs. sodium ions",
-    "marks": [
-     "M1",
-     "M2"
+    "finalAnswerLatex": "**(a)** $K_c = \\frac{[\\text{CO}][\\text{H}_2]^3}{[\\text{CH}_4][\\text{H}_2\\text{O}]}$  \n**(b)** Shifts right / towards products because the forward reaction is endothermic ($\\Delta H > 0$)  \n**(c)** Curves labelled ($T_2 > T_1$), vertical $E_a$ line shown, more molecules with $KE > E_a$ at higher $T$  \n**(d)** Second vertical line to the left of $E_a$ labelled $E_{a\\text{ cat}}$  \n**(e)(i)** Catalyst, as it is regenerated / not consumed  \n**(e)(ii)** $\\text{rate} = k[\\text{CH}_4]$  \n**(e)(iii)** Different mechanisms can give the same rate equation (or mechanisms can only be disproved)  \n**(e)(iv)** Straight line starting from the origin $(0,0)$  \n**(f)** $\\Delta S^\\ominus = 215\\ \\text{J K}^{-1}$  \n**(g)** $\\Delta G = -116\\,500\\ \\text{J}$ ($-116.5\\ \\text{kJ}$), $K_c = 1.15 \\times 10^4$  \n**(h)** $T = 958\\ \\text{K}$",
+    "msNotes": "(a) Square brackets required. (c) Higher temperature line must be identified (e.g. $T_2 > T_1$). (e)(i) Accept catalyst AND Ni is a product. (e)(iii) Accept any valid argument. (e)(iv) First order, i.e. straight line from origin. (g) Accept $\\Delta G = -116.5\\ \\text{kJ}$; if $227\\ \\text{J K}^{-1}$ is used from (f), M1 = $-134\\,500\\ \\text{J}$ and M2 = $4.85 \\times 10^4$. (h) Award [2] for correct final answer; if $227\\ \\text{J K}^{-1}$ is used, $T = 907\\ \\text{K}$.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 3,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P2 TZ1 (HL) · Q3",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 27,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 15,
+    "questionType": "extended",
+    "legacyTopic": 16,
+    "legacySubtopic": "16.1",
+    "legacyArchetype": "Reaction Mechanisms & Rate-Determining Step",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.7264
+  },
+  {
+    "id": "chem-hl-2024-May-P2-TZ1-Q4",
+    "subtopic": "S2.2",
+    "archetype": "Lewis Formulas, VSEPR Shapes, Polarity & Formal Charge",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "The water-gas shift reaction is another way to manufacture hydrogen.\n\n$$\\text{CO(g)} + \\text{H}_2\\text{O(g)} \\rightleftharpoons \\text{CO}_2\\text{(g)} + \\text{H}_2\\text{(g)} \\qquad \\Delta H = -41\\ \\text{kJ mol}^{-1}$$",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "State the oxidation state of carbon in carbon monoxide and carbon dioxide.\n\ncarbon monoxide:\n\ncarbon dioxide:"
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Identify the oxidising and reducing agents, and the species oxidised and reduced, in the forward reaction.\n\n| | $\\text{CO(g)}$ | $\\text{H}_2\\text{O(g)}$ |\n|---|---|---|\n| oxidising or reducing agent? | | |\n| species oxidised or reduced? | | |"
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Draw the Lewis structure of carbon dioxide."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Annotate the Lewis structure in (b)(i) to show the polarity of the bonds by adding the symbols $\\delta+$ and $\\delta-$ as appropriate."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Explain the molecular geometry and polarity of the carbon dioxide molecule."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 1,
+        "promptLatex": "State the hybridization of the carbon atom in carbon monoxide and in carbon dioxide.\n\ncarbon monoxide:\n\ncarbon dioxide:"
+      },
+      {
+        "label": "(b)(v)",
+        "marks": 1,
+        "promptLatex": "State the number of $\\sigma$ and $\\pi$ bonds in a carbon monoxide molecule.\n\n$\\sigma$ bonds:\n\n$\\pi$ bonds:"
+      },
+      {
+        "label": "(b)(vi)",
+        "marks": 2,
+        "promptLatex": "Determine the bond enthalpy of carbon monoxide, in $\\text{kJ mol}^{-1}$. Use section 11 of the data booklet and the equation:\n\n$$\\text{CO(g)} + \\text{H}_2\\text{O(g)} \\rightleftharpoons \\text{CO}_2\\text{(g)} + \\text{H}_2\\text{(g)} \\qquad \\Delta H = -41\\ \\text{kJ mol}^{-1}$$"
+      }
     ],
-    "contentLatex": "**M1:** Both the **lattice enthalpy** and the **hydration enthalpy** would be **lower** (less exothermic / smaller in magnitude).\n\n**M2:** $\\text{K}^+$ has a **lower charge density** / **larger ionic radius** (with the same $+1$ charge) than $\\text{Na}^+$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** $\\text{NaHCO}_3$ is the limiting reactant; **(a)(ii)** $0.0738\\ \\text{dm}^3$; **(a)(iii)** $58.4\\%$; **(b)(i)** $3$; **(b)(ii)** $\\text{HOOCCH}_2\\text{C(OH)(COO}^-\\text{)CH}_2\\text{COOH}$; **(b)(iii)** Weak acid (organic/carboxylic acid with $-\\text{COOH}$ groups); **(b)(iv)** Salt of a strong base and a weak acid (citrate ion hydrolyses water to produce $\\text{OH}^-$); **(c)** $\\text{pH} = 2.60$; **(d)** Electrostatic attraction between $\\text{Na}^+$ and citrate$^-$ ions; **(e)** Both lattice and hydration enthalpies are lower because $\\text{K}^+$ has a larger ionic radius / lower charge density.",
-  "msNotes": "(a)(i) Award 1 mark for 2 correct masses of reactants or molar masses; accept 'sodium hydrogen carbonate' for M3; only award M3 if correctly based on previous mole calculations. (a)(iii) ECF applies if an incorrect volume from (a)(ii) or the given fallback value of 0.068 dm^3 is used (0.043 / 0.068 x 100 = 63.2%). (b)(iii) Accept 'weak AND partially dissociated'. (b)(iv) Accept 'conjugate base of weak acid'. (c) Accept 2.6. (d) Award [1 max] for just 'ionic'. (e) Ignore references to atomic radii for M2.",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 1,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
-  "pdfPage": 3,
-  "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P2 TZ1 (HL) · Q1",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 1,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 15,
-  "questionType": "extended"
- },
- {
-  "id": "chem-hl-2024-May-P2-TZ1-Q2",
-  "subtopic": "5.1",
-  "secondarySubtopics": [
-   "11.1",
-   "4.4",
-   "10.1",
-   "10.2",
-   "20.1",
-   "20.3"
-  ],
-  "archetype": "Calorimetry & Enthalpy Change Calculations",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q2_p7_fig1.png",
-   "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q2_p7_fig3.png"
-  ],
-  "statementLatex": "A student investigated the use of hand sanitising gel containing propan-1-ol as a camping fuel using the apparatus shown in the diagram.\n\n| Measurement | Value |\n| :--- | :---: |\n| Mass of water / $\\text{g} \\pm 0.02\\ \\text{g}$ | $400.00$ |\n| Initial temperature of water / ${}^\\circ\\text{C} \\pm 0.5\\ {}^\\circ\\text{C}$ | $19.0$ |\n| Final temperature of water / ${}^\\circ\\text{C} \\pm 0.5\\ {}^\\circ\\text{C}$ | $40.0$ |\n| Initial mass of gel / $\\text{g} \\pm 0.01\\ \\text{g}$ | $20.00$ |\n| Final mass of gel / $\\text{g} \\pm 0.01\\ \\text{g}$ | $18.20$ |",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "Calculate the heat energy absorbed by the water, in $\\text{J}$. Use sections 1 and 2 of the data booklet."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Calculate the percentage uncertainty of your answer in (a)(i)."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 1,
-    "promptLatex": "Suggest a way to reduce the random uncertainty of the answer."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 3,
-    "promptLatex": "Calculate the enthalpy of combustion of propan-1-ol, in $\\text{kJ mol}^{-1}$, stating one assumption.\n\nIf you did not obtain an answer to (a)(i), use $30\\,000\\ \\text{J}$, though this is not the correct value."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Calculate the percentage error, using section 13 of the data booklet."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 1,
-    "promptLatex": "Suggest the main source of error, and a way to reduce it."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "The student also investigates a second gel containing ethanol, with the same percentage by mass as the propan-1-ol in the first gel.\n\nDetermine whether the second gel would release more or less energy per gram than the first gel. Use section 13 of the data booklet."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 2,
-    "promptLatex": "Ethanol and propan-1-ol are members of a homologous series.\n\nState the names of the class of compound and the functional group of this series."
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 1,
-    "promptLatex": "State the strongest intermolecular force present in ethanol and propan-1-ol."
-   },
-   {
-    "label": "(d)(iii)",
-    "marks": 1,
-    "promptLatex": "Predict an intermolecular force which would be stronger in the next member of the homologous series, butan-1-ol."
-   },
-   {
-    "label": "(e)(i)",
-    "marks": 2,
-    "promptLatex": "Butan-2-ol is optically active.\n\nSketch two enantiomers of butan-2-ol to show the relationship between them."
-   },
-   {
-    "label": "(e)(ii)",
-    "marks": 2,
-    "promptLatex": "Deduce the organic products when butan-1-ol and butan-2-ol are separately heated under reflux with acidified potassium dichromate(VI)."
-   },
-   {
-    "label": "(f)(i)",
-    "marks": 1,
-    "promptLatex": "Propan-1-ol can be produced from 1-chloropropane.\n\nIdentify a nucleophile which could be used for this reaction."
-   },
-   {
-    "label": "(f)(ii)",
-    "marks": 3,
-    "promptLatex": "Sketch the mechanism of the reaction between 1-chloropropane and the nucleophile in (f)(i), using curly arrows."
-   },
-   {
-    "label": "(g)(i)",
-    "marks": 1,
-    "promptLatex": "Ethyl ethanoate can be produced from ethene via a three-step synthetic route.\n\nstep 1: $\\text{CH}_2\\text{CH}_2 + \\text{H}_2\\text{O} \\rightarrow \\text{CH}_3\\text{CH}_2\\text{OH}$\n\nstep 2: $\\text{CH}_3\\text{CH}_2\\text{OH} + [\\text{O}] \\rightarrow \\text{CH}_3\\text{COOH}$\n\nstep 3: $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{CH}_3\\text{COOH} \\rightarrow \\text{CH}_3\\text{COOCH}_2\\text{CH}_3 + \\underline{\\quad}$\n\nState the conditions necessary for the reaction in step 1."
-   },
-   {
-    "label": "(g)(ii)",
-    "marks": 1,
-    "promptLatex": "Identify the type of reaction occurring in step 3."
-   },
-   {
-    "label": "(g)(iii)",
-    "marks": 1,
-    "promptLatex": "Identify the second product formed in step 3."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Calculate heat energy absorbed by water",
-    "marks": [
-     "MP1"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Oxidation states of carbon",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Oxygen has an oxidation state of $-2$ in both compounds (and the molecules are neutral):\n- Carbon monoxide ($\\text{CO}$): $+2$\n- Carbon dioxide ($\\text{CO}_2$): $+4$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Redox agents and species oxidised/reduced",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "In the forward reaction, carbon is oxidised from $+2$ in $\\text{CO}$ to $+4$ in $\\text{CO}_2$, while hydrogen is reduced from $+1$ in $\\text{H}_2\\text{O}$ to $0$ in $\\text{H}_2$:\n\n| | $\\text{CO(g)}$ | $\\text{H}_2\\text{O(g)}$ |\n|---|---|---|\n| oxidising or reducing agent? | reducing | oxidising |\n| species oxidised or reduced? | oxidised | reduced |",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Lewis structure of carbon dioxide",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Carbon forms a double bond to each oxygen atom, with two lone pairs on each oxygen atom (16 valence electrons in total):\n\n$$:\\ddot{\\text{O}}=\\text{C}=\\ddot{\\text{O}}:$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Bond polarity annotations",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Oxygen is more electronegative than carbon, so each oxygen atom carries a partial negative charge ($\\delta-$) and the central carbon atom carries a partial positive charge ($\\delta+$):\n\n$$\\underset{\\delta-}{:\\ddot{\\text{O}}}=\\underset{\\delta+}{\\text{C}}=\\underset{\\delta-}{\\ddot{\\text{O}}:}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Molecular geometry and polarity of CO2",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Geometry:** Linear, because there are two electron domains around the central carbon atom that repel each other to maximum separation ($180^\\circ$).\n- **Polarity:** Non-polar, because the two equal and opposite polar $\\text{C}=\\text{O}$ bond dipoles cancel out due to the symmetrical distribution of charge.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Hybridization of carbon",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Both carbon monoxide ($:\\text{C}\\equiv\\text{O}:$, two electron domains on carbon) and carbon dioxide ($:\\ddot{\\text{O}}=\\text{C}=\\ddot{\\text{O}}:$, two electron domains on carbon) have $\\text{sp}$ hybridization:\n- carbon monoxide: $\\text{sp}$\n- carbon dioxide: $\\text{sp}$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(v)",
+        "title": "Sigma and pi bonds in carbon monoxide",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Carbon monoxide contains a carbon–oxygen triple bond ($:\\text{C}\\equiv\\text{O}:$), which consists of:\n- $\\sigma$ bonds: $1$\n- $\\pi$ bonds: $2$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(vi)",
+        "title": "Bond enthalpy of carbon monoxide",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $\\Delta H = \\sum E(\\text{bonds broken}) - \\sum E(\\text{bonds formed})$ and section 11 of the data booklet ($\\text{O}-\\text{H} = 463\\ \\text{kJ mol}^{-1}$, $\\text{C}=\\text{O} = 804\\ \\text{kJ mol}^{-1}$, $\\text{H}-\\text{H} = 436\\ \\text{kJ mol}^{-1}$):\n\n$$E(\\text{CO}) + 2(\\text{O}-\\text{H}) - 2(\\text{C}=\\text{O}) - (\\text{H}-\\text{H}) = -41$$\n\nLet $x = E(\\text{CO})$:\n\n$$x + 2(463) - 2(804) - 436 = -41$$\n\n$$x + 926 - 1608 - 436 = -41$$\n\n$$x - 1118 = -41 \\implies x = 1077\\ \\text{kJ mol}^{-1}$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Use $q = mc\\Delta T$, where $m = 400.00\\ \\text{g}$, $c = 4.18\\ \\text{J g}^{-1}\\ \\text{K}^{-1}$ (section 2), and $\\Delta T = 40.0 - 19.0 = 21.0\\ {}^\\circ\\text{C}$:\n$$q = 400.00 \\times 4.18 \\times 21.0 = 35\\,112\\ \\text{J} = 35\\,100\\ \\text{J}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Calculate percentage uncertainty",
-    "marks": [
-     "MP1",
-     "MP2"
+    "finalAnswerLatex": "**(a)(i)** $\\text{CO}$: $+2$; $\\text{CO}_2$: $+4$ | **(a)(ii)** $\\text{CO(g)}$: reducing agent, oxidised; $\\text{H}_2\\text{O(g)}$: oxidising agent, reduced | **(b)(i)** $:\\ddot{\\text{O}}=\\text{C}=\\ddot{\\text{O}}:$ | **(b)(ii)** $\\delta-$ on $\\text{O}$, $\\delta+$ on $\\text{C}$ | **(b)(iii)** Linear (2 electron domains repel) and non-polar (bond dipoles cancel symmetrically) | **(b)(iv)** $\\text{sp}$ and $\\text{sp}$ | **(b)(v)** $1\\ \\sigma$ and $2\\ \\pi$ | **(b)(vi)** $1077\\ \\text{kJ mol}^{-1}$",
+    "msNotes": "Part (a)(i): Accept II/2 AND IV/4; do not accept 2+ and 4+. Part (a)(ii): Award [1] for every two correct entries. Part (b)(i): Accept any combination of dots and crosses or lines; ignore non-linear drawing of correct Lewis structure. Part (b)(ii): Accept only one correct δ+ and δ-. Part (b)(iii): Accept OWTTE for two domains; accept non-polar and no net dipole; award [1] if correctly states 'linear and non-polar' without correct explanations. Part (b)(vi): Award [2] for correct final answer (1077); award [1] for -1077.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 4,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P2 TZ1 (HL) · Q4",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 24,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 11,
+    "questionType": "extended",
+    "legacyTopic": 4,
+    "legacySubtopic": "4.3",
+    "legacyArchetype": "Lewis Structures, VSEPR Shapes & Bond Angles",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.838
+  },
+  {
+    "id": "chem-hl-2024-May-P2-TZ1-Q5",
+    "subtopic": "R3.1",
+    "secondarySubtopics": [
+      "S2.2",
+      "S1.3"
     ],
-    "contentLatex": "Find the temperature change and its absolute uncertainty (uncertainties add on subtraction):\n$$\\Delta T = (40.0 \\pm 0.5) - (19.0 \\pm 0.5) = 21 \\pm 1\\ {}^\\circ\\text{C}$$\nSum the percentage uncertainties of mass and temperature change:\n$$\\%\\text{ uncertainty} = \\left(100 \\times \\frac{0.02}{400.00}\\right) + \\left(100 \\times \\frac{1.0}{21}\\right) = 0.005\\% + 4.76\\% = 4.77\\%$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Reduce random uncertainty",
-    "marks": [
-     "MP1"
+    "archetype": "Ka/Kb Calculations, pH Curves, Indicators & Buffer Solutions",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q5_p19_fig1.png",
+      "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q5_p19_fig2.png",
+      "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q5_p20_fig1.png",
+      "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q5_p22_fig1.png"
     ],
-    "contentLatex": "Repeat the experiment **and** take an average.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Calculate enthalpy of combustion and state assumption",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
+    "statementLatex": "Successive ionization energies of an element ($\\text{E}$) are shown. $\\text{E}$ is not the real symbol of the element.\n\n| Number of ionization energy | first | second | third | fourth | fifth | sixth | seventh |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $\\text{IE} / \\text{kJ mol}^{-1}$ | $1000$ | $2295$ | $3375$ | $4565$ | $6950$ | $8490$ | $27\\,107$ |",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Identify the group of the periodic table in which element $\\text{E}$ is located, giving a reason."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "Element $\\text{E}$ forms an oxide $\\text{EO}_3$. Two possible Lewis structures are shown in the diagram.\n\nShow which structure is most likely, using the concept of formal charge."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Write the balanced equation for the reaction of $\\text{EO}_3$ with water."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "A strong acid was titrated with $0.01\\ \\text{mol dm}^{-3}$ ammonia solution, $\\text{NH}_3\\text{(aq)}$. The pH curve for the titration is shown in the diagram.\n\nIdentify the best indicator for this titration, using section 22 of the data booklet."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Sketch on the graph in the diagram the curve expected if $0.01\\ \\text{mol dm}^{-3}\\ \\text{NaOH(aq)}$ is used instead of the $0.01\\ \\text{mol dm}^{-3}\\ \\text{NH}_3\\text{(aq)}$."
+      }
     ],
-    "contentLatex": "1. Calculate the moles of propan-1-ol ($\text{C}_3\\text{H}_8\\text{O}$) burned:\n$$M(\\text{C}_3\\text{H}_7\\text{OH}) = 36.03 + 8.08 + 16.00 = 60.11\\ \\text{g mol}^{-1}$$\n$$\\Delta m = 20.00 - 18.20 = 1.80\\ \\text{g}$$\n$$n = \\frac{1.80}{60.11} = 0.0299\\ \\text{mol}$$\n\n2. Calculate $\\Delta H_c$ in $\\text{kJ mol}^{-1}$ (exothermic, so negative sign):\n$$\\Delta H_c = \\frac{-35.1\\ \\text{kJ}}{0.0299\\ \\text{mol}} = -1200\\ \\text{kJ mol}^{-1}$$\n\n3. **Assumption** (any one of):\n- propan-1-ol is the only ingredient to release heat / gel is pure propan-1-ol\n- no heat loss to surroundings / all heat transferred to water\n- no heat absorbed by the copper calorimeter\n- complete combustion occurs",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Calculate percentage error",
-    "marks": [
-     "MP1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identify group from successive ionization energies",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Element $\\text{E}$ is in **Group 16** because the **7th ionization energy is much higher** (showing a large jump between the 6th and 7th ionization energies, indicating $6$ valence electrons).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Formal charges in Structure 1",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using $\\text{FC} = V - N - \\frac{1}{2}B$ (where $V = 6$ for both $\\text{E}$ and $\\text{O}$):\n\nIn **Structure 1**:\n- $\\text{E}$: $6 - 0 - 4 = +2$\n- Two single-bonded $\\text{O}$ atoms ($2 \\times \\text{O}$): $6 - 6 - 1 = -1$\n- One double-bonded $\\text{O}$ atom ($\\text{O}$): $6 - 4 - 2 = 0$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Formal charges in Structure 2 and conclusion",
+        "marks": [
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "In **Structure 2**:\n- $\\text{E}$: $6 - 0 - 6 = 0$\n- Three double-bonded $\\text{O}$ atoms ($3 \\times \\text{O}$): $6 - 4 - 2 = 0$\n\nTherefore, **Structure 2 is most likely** because all atoms have a formal charge of $0$ (formal charges are minimized).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Equation for reaction of EO3 with water",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\text{EO}_3 + \\text{H}_2\\text{O} \\rightarrow \\text{H}_2\\text{EO}_4$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Select suitable acid-base indicator",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The vertical equivalence region for this strong acid–weak base titration lies approximately between $\\text{pH } 3.8$ and $7.5$, so **methyl red** (pH range $4.4$–$6.2$) is the best indicator.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Sketch titration curve with strong base NaOH",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using $0.01\\ \\text{mol dm}^{-3}\\ \\text{NaOH(aq)}$ (a strong base of the same concentration) gives:\n- **MP1:** The **same equivalence volume** ($20\\ \\text{cm}^3$), with the vertical section extended upward to cover approximately $\\text{pH } 4$ to $10$.\n- **MP2:** The curve **levels off at $\\text{pH } 11$–$12$** (approaching $\\text{pH } 12$ as excess $0.01\\ \\text{mol dm}^{-3}\\ \\text{NaOH}$ is added).",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "From section 13 of the data booklet, $\\Delta H_c^\\circ(\\text{propan-1-ol}) = -2021\\ \\text{kJ mol}^{-1}$:\n$$\\%\\text{ error} = \\left|\\frac{-1200 - (-2021)}{-2021}\\right| \\times 100\\% = 40.6\\%$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Main source of error and reduction",
-    "marks": [
-     "MP1"
+    "finalAnswerLatex": "**(a)** Group 16; 7th ionization energy is much higher. **(b)(i)** Structure 2 is most likely (Structure 1: $\\text{E} = +2$, $2\\times\\text{O} = -1$, $\\text{O} = 0$; Structure 2: $\\text{E} = 0$, $3\\times\\text{O} = 0$). **(b)(ii)** $\\text{EO}_3 + \\text{H}_2\\text{O} \\rightarrow \\text{H}_2\\text{EO}_4$. **(c)(i)** Methyl red. **(c)(ii)** Curve with equivalence point at $20\\ \\text{cm}^3$, vertical region extended from $\\text{pH } 4$ to $10$, and levelling off at $\\text{pH } 11$–$12$.",
+    "msNotes": "(a) Accept Group VI or 6. (b)(i) M1 requires two formal charges for the different oxygen environments; accept notations directly on the diagram for M1 and M2; do not award M3 without an explanation based on formal charge. (c)(i) Accept bromothymol blue or bromocresol green. (c)(ii) Same equivalence volume of 20 cm^3 is required for M1.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 5,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P2 TZ1 (HL) · Q5",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 28,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 8,
+    "questionType": "short",
+    "legacyTopic": 18,
+    "legacySubtopic": "18.3",
+    "legacyArchetype": "pH Curves, Acid-Base Indicators, Salt Hydrolysis & Buffer Solutions",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "chem-hl-2024-May-P2-TZ1-Q6",
+    "subtopic": "S3.1",
+    "archetype": "Transition Metals, Variable Oxidation States & Coloured Complexes",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q6_p23_fig1.png"
     ],
-    "contentLatex": "**Main source of error:** heat loss to the surroundings.\n\n**Way to reduce it:** insulate the calorimeter (or decrease distance between calorimeter and flame / use draught shields).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Compare energy released per gram",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
+    "statementLatex": "Answer the following questions about nickel, its isotopes, and its complex ions.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Determine the relative atomic mass of nickel from the mass spectrum data shown below.\n\n| Mass number | Relative abundance (%) |\n| :---: | :---: |\n| 58 | 68 |\n| 60 | 26 |\n| 61 | 1 |\n| 62 | 4 |\n| 64 | 1 |"
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Deduce the nuclear symbol, ${}^{A}_{Z}\\text{X}$, for an ion of nickel-58 with $26$ electrons."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Draw arrows to represent electrons in the orbital diagram shown for this ion."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Predict, giving a reason, whether $\\text{Ni}^{2+}$ is para- or diamagnetic."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Nickel forms the green complex ion $[\\text{Ni(H}_2\\text{O)}_6]^{2+}$.\n\nExplain why $[\\text{Ni(NH}_3\\text{)}_6]^{2+}$ is blue-violet. Use sections 15 and 17 of the data booklet."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Identify, with a reason, whether ammonia acts as a Lewis acid or Lewis base in the complex ion, $[\\text{Ni(NH}_3\\text{)}_6]^{2+}$."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Describe whether ammonia acts as a Brønsted–Lowry acid or base in its reaction with water. Include an equation in your answer."
+      }
     ],
-    "contentLatex": "From section 13, $\\Delta H_c^\\circ(\\text{propan-1-ol}) = -2021\\ \\text{kJ mol}^{-1}$ and $\\Delta H_c^\\circ(\\text{ethanol}) = -1367\\ \\text{kJ mol}^{-1}$.\n\n- $1\\ \\text{g}$ of propan-1-ol contains $\\frac{1}{60.11} = 0.017\\ \\text{mol}$, releasing $0.017 \\times (-2021) = -33.62\\ \\text{kJ}$ (more precisely, $\\frac{-2021}{60.11} = -33.62\\ \\text{kJ g}^{-1}$).\n- $1\\ \\text{g}$ of ethanol contains $\\frac{1}{46.08} = 0.022\\ \\text{mol}$, releasing $0.022 \\times (-1367) = -29.72\\ \\text{kJ}$ (using exact $\\frac{-1367}{46.08} = -29.67\\ \\text{kJ g}^{-1}$).\n\nSince both gels have the same percentage by mass of alcohol, the **second gel (ethanol) releases less energy per gram** than the first gel.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Class of compound and functional group",
-    "marks": [
-     "MP1",
-     "MP2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate relative atomic mass from isotopic abundances",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Multiply each isotopic mass number by its fractional abundance and sum the contributions:\n\n$$A_{\\text{r}}(\\text{Ni}) = 58 \\times 0.68 + 60 \\times 0.26 + 61 \\times 0.01 + 62 \\times 0.04 + 64 \\times 0.01 = 58.77$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Deduce nuclear symbol of the nickel-58 ion",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Nickel has atomic number $Z = 28$ ($28$ protons), and the nickel-$58$ isotope has mass number $A = 58$. With $26$ electrons, the net charge is $28 - 26 = 2+$:\n\n$${}^{58}_{28}\\text{Ni}^{2+}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Complete orbital box diagram for the Ni2+ ion",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "When transition metals form cations, the $4\\text{s}$ electrons are removed before the $3\\text{d}$ electrons. Thus $\\text{Ni}^{2+}$ ($26$ electrons) has the configuration $[\\text{Ar}]\\ 3\\text{d}^8$, leaving the $4\\text{s}$ orbital empty and placing $8$ electrons in the five $3\\text{d}$ orbitals (three paired, two unpaired according to Hund's rule):\n\n$$4\\text{s}: [\\quad] \\qquad 3\\text{d}: [\\uparrow\\downarrow][\\uparrow\\downarrow][\\uparrow\\downarrow][\\uparrow][\\uparrow]$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Predict magnetic property of Ni2+",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$\\text{Ni}^{2+}$ is **paramagnetic** because it has **unpaired electrons** (two unpaired electrons in its $3\\text{d}$ orbitals).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Explain the colour change using the spectrochemical series and colour wheel",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **MP1:** $\\text{NH}_3$ is a stronger ligand (higher in the spectrochemical series) than $\\text{H}_2\\text{O}$ (from section 15 of the data booklet).\n- **MP2:** This causes a greater splitting of the $3\\text{d}$ orbitals ($\\Delta E$ increases), so higher-energy orange/yellow light (shorter wavelength) is absorbed instead of red light (section 17 of the data booklet), resulting in the complementary blue-violet colour being transmitted.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Identify Lewis acid-base role of ammonia",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Ammonia acts as a **Lewis base** because it **donates an electron pair** (the lone pair on nitrogen) to the $\\text{Ni}^{2+}$ ion to form a coordinate covalent bond.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Identify Brønsted–Lowry role of ammonia and write equation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **MP1:** Ammonia acts as a **Brønsted–Lowry base** because it **accepts a proton** ($\\text{H}^+$ / hydrogen ion) from water.\n- **MP2:**\n\n$$\\text{NH}_3\\text{(g)} + \\text{H}_2\\text{O(l)} \\rightleftharpoons \\text{NH}_4^+\\text{(aq)} + \\text{OH}^-\\text{(aq)}$$\n\n*(Alternatively: $\\text{NH}_3\\text{(g)} + \\text{H}_2\\text{O(l)} \\rightleftharpoons \\text{NH}_4\\text{OH(aq)}$.)*",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "- **Class:** alcohol\n- **Functional group:** hydroxyl",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Strongest intermolecular force",
-    "marks": [
-     "MP1"
+    "finalAnswerLatex": "**(a)** $58.77$; **(b)(i)** ${}^{58}_{28}\\text{Ni}^{2+}$; **(b)(ii)** $4\\text{s}$ empty, $3\\text{d}$ with $3$ pairs and $2$ unpaired electrons; **(b)(iii)** paramagnetic due to unpaired electrons; **(c)(i)** $\\text{NH}_3$ is a stronger ligand causing greater $d$-orbital splitting and absorption of higher-energy orange/yellow light; **(c)(ii)** Lewis base as it donates an electron pair; **(c)(iii)** base as it accepts $\\text{H}^+$, $\\text{NH}_3\\text{(g)} + \\text{H}_2\\text{O(l)} \\rightleftharpoons \\text{NH}_4^+\\text{(aq)} + \\text{OH}^-\\text{(aq)}$.",
+    "msNotes": "Part (a): Do not accept 58.69 (from the data booklet). Part (b)(ii): Accept single- or double-headed arrows; do not award ECF from (b)(i). Part (c)(i): Accept reference to correct wavelength absorbed and accept converse statements for water as a ligand. Part (c)(iii): Accept either single or equilibrium arrow.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 6,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P2 TZ1 (HL) · Q6",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 25,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 9,
+    "questionType": "short",
+    "legacyTopic": 13,
+    "legacySubtopic": "13.2",
+    "legacyArchetype": "d-Orbital Splitting & Coloured Transition Metal Complexes",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.8684
+  },
+  {
+    "id": "chem-hl-2024-May-P2-TZ1-Q7",
+    "subtopic": "R3.2",
+    "archetype": "Voltaic Cells, Standard Electrode Potentials & Electrolysis",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q7_p25_fig1.png"
     ],
-    "contentLatex": "**Hydrogen bonding** is the strongest intermolecular force present in ethanol and propan-1-ol.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(iii)",
-    "title": "Intermolecular force stronger in butan-1-ol",
-    "marks": [
-     "MP1"
+    "statementLatex": "The diagram shows an unlabelled standard hydrogen electrode.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Label the figure with the essential features of the standard hydrogen electrode, by writing in the boxes."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "A standard hydrogen electrode is connected to a copper–copper(II) nitrate half-cell.\n\nFormulate a cell diagram for the spontaneous reaction, representing phase boundaries with \"$\\vert$\" and the salt bridge with \"$\\vert\\vert$\". Use section 24 of the data booklet."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the standard Gibbs free energy of the cell, in $\\text{kJ mol}^{-1}$. Use sections 1, 2 and 24 of the data booklet."
+      }
     ],
-    "contentLatex": "**London (dispersion) forces** increase due to the larger molar mass and greater number of electrons in butan-1-ol.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(i)",
-    "title": "Sketch enantiomers of butan-2-ol",
-    "marks": [
-     "MP1",
-     "MP2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Label the standard hydrogen electrode",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Award [1] for every two correctly placed labels in the diagram:\n\n- **Top-left box (gas inlet):** $\\text{H}_2\\text{(g)}$ AND SATP / $1\\ \\text{atm}$ / $100\\ \\text{kPa}$\n- **Top-right box (connecting wire):** electron flow OR external circuit\n- **Middle-right box (solution):** $1\\ \\text{mol dm}^{-3}\\ \\text{H}^+\\text{(aq)}$ / $\\text{HCl(aq)}$\n- **Bottom box (solid plate):** $\\text{Pt}$ / platinum (electrode)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Formulate the cell diagram",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From section 24 of the data booklet, $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0.34\\ \\text{V}$ and $E^\\circ(\\text{H}^+/\\text{H}_2) = 0.00\\ \\text{V}$. For a spontaneous reaction, $\\text{H}_2$ is oxidized at the anode (left) and $\\text{Cu}^{2+}$ is reduced at the cathode (right):\n\n$$\\text{Pt}\\vert\\text{H}_2\\vert\\text{H}^+\\vert\\vert\\text{Cu}^{2+}\\vert\\text{Cu}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Determine n and calculate standard Gibbs free energy",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the balanced cell reaction $\\text{H}_2\\text{(g)} + \\text{Cu}^{2+}\\text{(aq)} \\rightarrow 2\\text{H}^+\\text{(aq)} + \\text{Cu(s)}$, the number of moles of electrons transferred is:\n\n$$n = 2$$\n\nUsing $\\Delta G^\\circ = -nFE^\\circ$ (section 1), $F = 96\\,500\\ \\text{C mol}^{-1}$ (section 2), and $E^\\circ_{\\text{cell}} = 0.34\\ \\text{V}$ (section 24):\n\n$$\\Delta G^\\circ = -2(96\\,500)(0.34) = -65\\,620\\ \\text{J mol}^{-1} = -65.6\\ \\text{kJ mol}^{-1}$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Draw a pair of 3D tetrahedral structures around the chiral carbon ($\\text{C}$) separated by a vertical dashed mirror line:\n\n- **MP1:** Correct 3D tetrahedral representation (using wedges and dashes) with the four distinct groups attached to the chiral carbon: $-\\text{H}$, $-\\text{OH}$, $-\\text{CH}_3$, and $-\\text{C}_2\\text{H}_5$.\n- **MP2:** Enantiomeric pair clearly shown as non-superimposable mirror images across a mirror plane (e.g., $\\text{H}$ up, $\\text{CH}_3$ left, $\\text{C}_2\\text{H}_5$ wedge right, $\\text{OH}$ dash right on the left isomer, and its exact reflection on the right isomer).",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(ii)",
-    "title": "Oxidation products under reflux",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- **Butan-1-ol** (primary alcohol heated under reflux with excess $\\text{Cr}_2\\text{O}_7^{2-}/\\text{H}^+$): **butanoic acid**\n- **Butan-2-ol** (secondary alcohol): **butanone**",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(i)",
-    "title": "Identify nucleophile",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Hydroxide ion, $\\text{OH}^-$ (or $\\text{HO}^-$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(ii)",
-    "title": "Sketch SN2 nucleophilic substitution mechanism",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
-    ],
-    "contentLatex": "Draw the $\\text{S}_\\text{N}2$ mechanism for $1$-chloropropane with $\\text{OH}^-$:\n\n- **MP1:** Curly arrow starting from the lone pair (and negative charge) on the $\\text{O}$ atom of $\\text{HO}^-$ pointing to the $\\alpha$-carbon atom bonded to $\\text{Cl}$ (backside attack).\n- **MP2:** Curly arrow originating on the $\\text{C}-\\text{Cl}$ covalent bond pointing to the $\\text{Cl}$ atom.\n- **MP3:** Transition state enclosed in square brackets with an overall negative charge ($-$) outside the brackets, showing partial (dashed) bonds $\\text{HO}\\cdots\\text{C}(\\text{H})_2(\\text{CH}_2\\text{CH}_3)\\cdots\\text{Cl}$, leading to products $\\text{HO}-\\text{CH}_2\\text{CH}_2\\text{CH}_3 + \\text{Cl}^-$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(i)",
-    "title": "Conditions for hydration of ethene",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Concentrated $\\text{H}_2\\text{SO}_4$ or $\\text{H}_3\\text{PO}_4$ catalyst **and** high temperature (or high pressure / steam).",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(ii)",
-    "title": "Type of reaction in step 3",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "**Esterification** (also accepted: condensation or addition-elimination).",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(iii)",
-    "title": "Second product in step 3",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "$\\text{H}_2\\text{O}$ (water).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** $35\\,100\\ \\text{J}$; **(a)(ii)** $4.77\\%$; **(a)(iii)** Repeat experiment and take average; **(b)(i)** $-1200\\ \\text{kJ mol}^{-1}$ (e.g. no heat loss / pure propan-1-ol); **(b)(ii)** $40.6\\%$; **(b)(iii)** Heat loss and insulate the calorimeter; **(c)** Second gel (ethanol) releases less energy per gram; **(d)(i)** Alcohol, hydroxyl; **(d)(ii)** Hydrogen bonding; **(d)(iii)** London/dispersion forces; **(e)(i)** 3D mirror-image pair of butan-2-ol; **(e)(ii)** Butanoic acid, butanone; **(f)(i)** $\\text{OH}^-$; **(f)(ii)** $\\text{S}_\\text{N}2$ mechanism with curly arrows and transition state; **(g)(i)** Concentrated $\\text{H}_2\\text{SO}_4$/$\\text{H}_3\\text{PO}_4$ and high temperature/pressure; **(g)(ii)** Esterification; **(g)(iii)** $\\text{H}_2\\text{O}$",
-  "msNotes": "In (a)(i), accept $35.1\\ \\text{kJ}$. In (a)(ii), accept $4.76\\%$ if only temperature uncertainty is used, and award 2 marks for the correct final answer. In (a)(iii), also accept increasing the amount of water, running the experiment longer for greater $\\Delta T$, or using a named more precise instrument (thermometer/temperature probe/balance); do not accept unnamed equipment or references to accuracy. In (b)(i), accept $-1000$ to $-1004\\ \\text{kJ mol}^{-1}$ if $30\\,000\\ \\text{J}$ is used; M2 requires an exothermic (negative) answer. In (b)(ii), ignore negative signs; accept $50\\%$ if $30\\ \\text{kJ}$ was used in (b)(i). In (b)(iii), do not accept 'Styrofoam / coffee cup calorimeter' or 'add a lid'. In (c), accept positive values for M1 and M2; M3 cannot be awarded without M1 and M2. In (d)(i), award [1 max] if swapped; accept 'hydroxy' but not 'hydroxide'. In (d)(iii), do not accept 'van der Waals' forces'. In (e)(ii), accept 'butan-2-one / 2-butanone' or correct structures. In (f)(i), accept $\\text{H}_2\\text{O}$, 'hydroxide', or 'sodium hydroxide / $\\text{NaOH}$'. In (f)(ii), hydroxide must show negative charge and lone pair(s) for M1, and do not award M3 if a full $\\text{HO}-\\text{C}$ bond is drawn in the transition state. In (g)(i), accept $\\text{H}^+/\\text{H}_3\\text{O}^+/$strong acid and 'heat' or 'steam'. In (g)(ii), accept 'condensation' or 'addition-elimination', but not 'addition' only.",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 2,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
-  "pdfPage": 7,
-  "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P2 TZ1 (HL) · Q2",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 5,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 27,
-  "questionType": "extended"
- },
- {
-  "id": "chem-hl-2024-May-P2-TZ1-Q3",
-  "subtopic": "16.1",
-  "secondarySubtopics": [
-   "7.1",
-   "6.1",
-   "15.2",
-   "17.1"
-  ],
-  "archetype": "Reaction Mechanisms & Rate-Determining Step",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q3_p13_fig1.png",
-   "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q3_p15_fig1.png"
-  ],
-  "statementLatex": "Hydrogen is manufactured from methane by a process called steam reforming:\n\n$$\\text{CH}_4\\text{(g)} + \\text{H}_2\\text{O(g)} \\rightleftharpoons \\text{CO(g)} + 3\\text{H}_2\\text{(g)} \\qquad \\Delta H = +206\\ \\text{kJ mol}^{-1}$$",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Deduce the equilibrium constant, $K_c$, expression for the reaction."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Predict, with a reason, the effect of increasing the temperature on the position of equilibrium."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Explain why the reaction rate increases with temperature, adding annotations to the Maxwell–Boltzmann graph in the diagram to assist your explanation."
-   },
-   {
-    "label": "(d)",
-    "marks": 1,
-    "promptLatex": "Annotate this Maxwell–Boltzmann distribution graph in (c) to show the effect of a catalyst."
-   },
-   {
-    "label": "(e)(i)",
-    "marks": 1,
-    "promptLatex": "The reactants, $\\text{CH}_4$ and $\\text{H}_2\\text{O}$, are passed over nickel metal. The following mechanism is proposed:\n\n$$\\text{CH}_4 + \\text{Ni} \\rightarrow \\text{Ni-CH}_2 + \\text{H}_2 \\qquad \\text{(slow)}$$\n$$\\text{H}_2\\text{O} + \\text{Ni-CH}_2 \\rightarrow \\text{Ni-CHOH} + \\text{H}_2 \\qquad \\text{(fast)}$$\n$$\\text{Ni-CHOH} \\rightarrow \\text{Ni-CO} + \\text{H}_2 \\qquad \\text{(fast)}$$\n$$\\text{Ni-CO} \\rightarrow \\text{Ni} + \\text{CO} \\qquad \\text{(fast)}$$\n\nDeduce, giving a reason, the role of nickel in the reaction."
-   },
-   {
-    "label": "(e)(ii)",
-    "marks": 1,
-    "promptLatex": "Deduce the rate equation corresponding to the mechanism."
-   },
-   {
-    "label": "(e)(iii)",
-    "marks": 1,
-    "promptLatex": "Suggest why experimental confirmation of the rate equation would not prove that the mechanism is correct."
-   },
-   {
-    "label": "(e)(iv)",
-    "marks": 1,
-    "promptLatex": "Sketch a graph of the relationship between the rate of this reaction and the concentration of methane on the axes shown in the diagram."
-   },
-   {
-    "label": "(f)",
-    "marks": 1,
-    "promptLatex": "Calculate the standard entropy change, $\\Delta S^\\ominus$, of the forward reaction, in $\\text{J K}^{-1}$.\n\n$$\\text{CH}_4\\text{(g)} + \\text{H}_2\\text{O(g)} \\rightleftharpoons \\text{CO(g)} + 3\\text{H}_2\\text{(g)} \\qquad \\Delta H = +206\\ \\text{kJ mol}^{-1}$$\n\nUse section 12 of the data booklet, and the standard entropy of hydrogen:\n\n$S^\\circ(\\text{H}_2\\text{(g)}) = +130.7\\ \\text{J K}^{-1}\\text{ mol}^{-1}$"
-   },
-   {
-    "label": "(g)",
-    "marks": 2,
-    "promptLatex": "Calculate the Gibbs Free energy, $\\Delta G$, and the equilibrium constant $K_c$, for the forward reaction, at $1500\\ \\text{K}$. Use sections 1 and 2 of the data booklet.\n\n(If you were unable to obtain an answer for part (f) use $227\\ \\text{J K}^{-1}$, but this is not the correct value.)"
-   },
-   {
-    "label": "(h)",
-    "marks": 2,
-    "promptLatex": "Determine the temperature, in $\\text{K}$, at which the forward reaction becomes spontaneous. Use section 1 of the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Equilibrium Constant Expression",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Write the equilibrium concentrations of products over reactants, each raised to its stoichiometric coefficient (square brackets required):\n\n$$K_c = \\frac{[\\text{CO}][\\text{H}_2]^3}{[\\text{CH}_4][\\text{H}_2\\text{O}]}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Effect of Temperature on Equilibrium",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "The position of equilibrium **shifts to the right / towards products** because the forward reaction is **endothermic** ($\\Delta H > 0$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Maxwell–Boltzmann Explanation of Temperature Effect",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
-    ],
-    "contentLatex": "1. **Temperature labels (MP1):** Label the two curves appropriately on the graph, identifying the higher temperature line (e.g., $T_1$ for the taller, narrower curve at lower energy and $T_2$ for the broader, flatter curve shifted to higher energy, with $T_2 > T_1$, or low $T$ / high $T$).\n2. **Activation energy (MP2):** Draw a vertical line on the kinetic energy axis at higher energy and label it $E_a$.\n3. **Explanation (MP3):** At the higher temperature, **more molecules have kinetic energy greater than the activation energy** ($KE > E_a$), leading to a greater frequency of successful collisions.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Annotating Catalyst Effect on the Graph",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Draw a second vertical line to the left of $E_a$ (at a lower kinetic energy) and label both activation energy lines appropriately, for example $E_{a\\text{ cat}}$ (to the left) and $E_a$ (to the right).",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(i)",
-    "title": "Role of Nickel",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Nickel acts as a **catalyst** because it is **regenerated / not consumed** in the overall reaction (it is used in the first step and reformed as a product in the final step).",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(ii)",
-    "title": "Rate Equation from Mechanism",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "The first step is the slow (rate-determining) step involving one molecule of $\\text{CH}_4$ on the solid nickel surface:\n\n$$\\text{rate} = k[\\text{CH}_4]$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(iii)",
-    "title": "Limitation of Kinetic Evidence for Mechanisms",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Any one of the following explanations is valid:\n- **Different mechanisms could give the same rate equation.**\n- Mechanisms can only be **disproved**, never proved.\n- The rate equation **does not give information about what occurs after the rate-determining step (RDS)**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(iv)",
-    "title": "Rate vs. Concentration Graph",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Since the reaction is **first order** with respect to $\\text{CH}_4$ ($\\text{rate} = k[\\text{CH}_4]$), sketch a **straight line starting from the origin** $(0, 0)$ with a positive constant gradient.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Standard Entropy Change Calculation",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "From section 12 of the data booklet: $S^\\circ(\\text{CO(g)}) = +197.7\\ \\text{J K}^{-1}\\text{ mol}^{-1}$, $S^\\circ(\\text{H}_2\\text{O(g)}) = +188.8\\ \\text{J K}^{-1}\\text{ mol}^{-1}$, and $S^\\circ(\\text{CH}_4\\text{(g)}) = +186\\ \\text{J K}^{-1}\\text{ mol}^{-1}$.\n\n$$\\Delta S^\\ominus = \\sum S^\\circ(\\text{products}) - \\sum S^\\circ(\\text{reactants})$$\n$$\\Delta S^\\ominus = 3(130.7) + 197.7 - 188.8 - 186 = 215\\ \\text{J K}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)",
-    "title": "Gibbs Free Energy and Equilibrium Constant at 1500 K",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "1. **Gibbs free energy (MP1):** Using $\\Delta G = \\Delta H - T\\Delta S$ (converting $\\Delta H$ to $\\text{J}$):\n\n$$\\Delta G = 206\\,000 - (215 \\times 1500) = -116\\,500\\ \\text{J} \\quad (\\text{or } -116.5\\ \\text{kJ})$$\n\n2. **Equilibrium constant (MP2):** Using $\\Delta G = -RT\\ln K_c$ with $R = 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1}$ from section 2:\n\n$$-116\\,500 = -8.31(1500)\\ln K_c$$\n$$\\ln K_c = \\frac{116\\,500}{8.31 \\times 1500} \\approx 9.35$$\n$$K_c = e^{9.35} = 1.15 \\times 10^4$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(h)",
-    "title": "Temperature for Spontaneity",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "1. **Condition for spontaneity (MP1):** The reaction becomes spontaneous when $\\Delta G = 0$ (or $\\Delta G \\le 0$).\n2. **Solve for $T$ (MP2):** Converting $\\Delta S^\\ominus = 215\\ \\text{J K}^{-1} = 0.215\\ \\text{kJ K}^{-1}$:\n\n$$0 = 206 - 0.215T$$\n$$T = \\frac{206}{0.215} = 958\\ \\text{K}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $K_c = \\frac{[\\text{CO}][\\text{H}_2]^3}{[\\text{CH}_4][\\text{H}_2\\text{O}]}$  \n**(b)** Shifts right / towards products because the forward reaction is endothermic ($\\Delta H > 0$)  \n**(c)** Curves labelled ($T_2 > T_1$), vertical $E_a$ line shown, more molecules with $KE > E_a$ at higher $T$  \n**(d)** Second vertical line to the left of $E_a$ labelled $E_{a\\text{ cat}}$  \n**(e)(i)** Catalyst, as it is regenerated / not consumed  \n**(e)(ii)** $\\text{rate} = k[\\text{CH}_4]$  \n**(e)(iii)** Different mechanisms can give the same rate equation (or mechanisms can only be disproved)  \n**(e)(iv)** Straight line starting from the origin $(0,0)$  \n**(f)** $\\Delta S^\\ominus = 215\\ \\text{J K}^{-1}$  \n**(g)** $\\Delta G = -116\\,500\\ \\text{J}$ ($-116.5\\ \\text{kJ}$), $K_c = 1.15 \\times 10^4$  \n**(h)** $T = 958\\ \\text{K}$",
-  "msNotes": "(a) Square brackets required. (c) Higher temperature line must be identified (e.g. $T_2 > T_1$). (e)(i) Accept catalyst AND Ni is a product. (e)(iii) Accept any valid argument. (e)(iv) First order, i.e. straight line from origin. (g) Accept $\\Delta G = -116.5\\ \\text{kJ}$; if $227\\ \\text{J K}^{-1}$ is used from (f), M1 = $-134\\,500\\ \\text{J}$ and M2 = $4.85 \\times 10^4$. (h) Award [2] for correct final answer; if $227\\ \\text{J K}^{-1}$ is used, $T = 907\\ \\text{K}$.",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 3,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
-  "pdfPage": 13,
-  "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P2 TZ1 (HL) · Q3",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 16,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 15,
-  "questionType": "extended"
- },
- {
-  "id": "chem-hl-2024-May-P2-TZ1-Q4",
-  "subtopic": "4.3",
-  "secondarySubtopics": [
-   "9.1",
-   "14.2",
-   "5.3"
-  ],
-  "archetype": "Lewis Structures, VSEPR Shapes & Bond Angles",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "The water-gas shift reaction is another way to manufacture hydrogen.\n\n$$\\text{CO(g)} + \\text{H}_2\\text{O(g)} \\rightleftharpoons \\text{CO}_2\\text{(g)} + \\text{H}_2\\text{(g)} \\qquad \\Delta H = -41\\ \\text{kJ mol}^{-1}$$",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "State the oxidation state of carbon in carbon monoxide and carbon dioxide.\n\ncarbon monoxide:\n\ncarbon dioxide:"
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Identify the oxidising and reducing agents, and the species oxidised and reduced, in the forward reaction.\n\n| | $\\text{CO(g)}$ | $\\text{H}_2\\text{O(g)}$ |\n|---|---|---|\n| oxidising or reducing agent? | | |\n| species oxidised or reduced? | | |"
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "Draw the Lewis structure of carbon dioxide."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Annotate the Lewis structure in (b)(i) to show the polarity of the bonds by adding the symbols $\\delta+$ and $\\delta-$ as appropriate."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 2,
-    "promptLatex": "Explain the molecular geometry and polarity of the carbon dioxide molecule."
-   },
-   {
-    "label": "(b)(iv)",
-    "marks": 1,
-    "promptLatex": "State the hybridization of the carbon atom in carbon monoxide and in carbon dioxide.\n\ncarbon monoxide:\n\ncarbon dioxide:"
-   },
-   {
-    "label": "(b)(v)",
-    "marks": 1,
-    "promptLatex": "State the number of $\\sigma$ and $\\pi$ bonds in a carbon monoxide molecule.\n\n$\\sigma$ bonds:\n\n$\\pi$ bonds:"
-   },
-   {
-    "label": "(b)(vi)",
-    "marks": 2,
-    "promptLatex": "Determine the bond enthalpy of carbon monoxide, in $\\text{kJ mol}^{-1}$. Use section 11 of the data booklet and the equation:\n\n$$\\text{CO(g)} + \\text{H}_2\\text{O(g)} \\rightleftharpoons \\text{CO}_2\\text{(g)} + \\text{H}_2\\text{(g)} \\qquad \\Delta H = -41\\ \\text{kJ mol}^{-1}$$"
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Oxidation states of carbon",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Oxygen has an oxidation state of $-2$ in both compounds (and the molecules are neutral):\n- Carbon monoxide ($\\text{CO}$): $+2$\n- Carbon dioxide ($\\text{CO}_2$): $+4$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Redox agents and species oxidised/reduced",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "In the forward reaction, carbon is oxidised from $+2$ in $\\text{CO}$ to $+4$ in $\\text{CO}_2$, while hydrogen is reduced from $+1$ in $\\text{H}_2\\text{O}$ to $0$ in $\\text{H}_2$:\n\n| | $\\text{CO(g)}$ | $\\text{H}_2\\text{O(g)}$ |\n|---|---|---|\n| oxidising or reducing agent? | reducing | oxidising |\n| species oxidised or reduced? | oxidised | reduced |",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Lewis structure of carbon dioxide",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Carbon forms a double bond to each oxygen atom, with two lone pairs on each oxygen atom (16 valence electrons in total):\n\n$$:\\ddot{\\text{O}}=\\text{C}=\\ddot{\\text{O}}:$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Bond polarity annotations",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Oxygen is more electronegative than carbon, so each oxygen atom carries a partial negative charge ($\\delta-$) and the central carbon atom carries a partial positive charge ($\\delta+$):\n\n$$\\underset{\\delta-}{:\\ddot{\\text{O}}}=\\underset{\\delta+}{\\text{C}}=\\underset{\\delta-}{\\ddot{\\text{O}}:}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Molecular geometry and polarity of CO2",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- **Geometry:** Linear, because there are two electron domains around the central carbon atom that repel each other to maximum separation ($180^\\circ$).\n- **Polarity:** Non-polar, because the two equal and opposite polar $\\text{C}=\\text{O}$ bond dipoles cancel out due to the symmetrical distribution of charge.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iv)",
-    "title": "Hybridization of carbon",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Both carbon monoxide ($:\\text{C}\\equiv\\text{O}:$, two electron domains on carbon) and carbon dioxide ($:\\ddot{\\text{O}}=\\text{C}=\\ddot{\\text{O}}:$, two electron domains on carbon) have $\\text{sp}$ hybridization:\n- carbon monoxide: $\\text{sp}$\n- carbon dioxide: $\\text{sp}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(v)",
-    "title": "Sigma and pi bonds in carbon monoxide",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Carbon monoxide contains a carbon–oxygen triple bond ($:\\text{C}\\equiv\\text{O}:$), which consists of:\n- $\\sigma$ bonds: $1$\n- $\\pi$ bonds: $2$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(vi)",
-    "title": "Bond enthalpy of carbon monoxide",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "Using $\\Delta H = \\sum E(\\text{bonds broken}) - \\sum E(\\text{bonds formed})$ and section 11 of the data booklet ($\\text{O}-\\text{H} = 463\\ \\text{kJ mol}^{-1}$, $\\text{C}=\\text{O} = 804\\ \\text{kJ mol}^{-1}$, $\\text{H}-\\text{H} = 436\\ \\text{kJ mol}^{-1}$):\n\n$$E(\\text{CO}) + 2(\\text{O}-\\text{H}) - 2(\\text{C}=\\text{O}) - (\\text{H}-\\text{H}) = -41$$\n\nLet $x = E(\\text{CO})$:\n\n$$x + 2(463) - 2(804) - 436 = -41$$\n\n$$x + 926 - 1608 - 436 = -41$$\n\n$$x - 1118 = -41 \\implies x = 1077\\ \\text{kJ mol}^{-1}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** $\\text{CO}$: $+2$; $\\text{CO}_2$: $+4$ | **(a)(ii)** $\\text{CO(g)}$: reducing agent, oxidised; $\\text{H}_2\\text{O(g)}$: oxidising agent, reduced | **(b)(i)** $:\\ddot{\\text{O}}=\\text{C}=\\ddot{\\text{O}}:$ | **(b)(ii)** $\\delta-$ on $\\text{O}$, $\\delta+$ on $\\text{C}$ | **(b)(iii)** Linear (2 electron domains repel) and non-polar (bond dipoles cancel symmetrically) | **(b)(iv)** $\\text{sp}$ and $\\text{sp}$ | **(b)(v)** $1\\ \\sigma$ and $2\\ \\pi$ | **(b)(vi)** $1077\\ \\text{kJ mol}^{-1}$",
-  "msNotes": "Part (a)(i): Accept II/2 AND IV/4; do not accept 2+ and 4+. Part (a)(ii): Award [1] for every two correct entries. Part (b)(i): Accept any combination of dots and crosses or lines; ignore non-linear drawing of correct Lewis structure. Part (b)(ii): Accept only one correct δ+ and δ-. Part (b)(iii): Accept OWTTE for two domains; accept non-polar and no net dipole; award [1] if correctly states 'linear and non-polar' without correct explanations. Part (b)(vi): Award [2] for correct final answer (1077); award [1] for -1077.",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 4,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
-  "pdfPage": 17,
-  "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P2 TZ1 (HL) · Q4",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 4,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 11,
-  "questionType": "extended"
- },
- {
-  "id": "chem-hl-2024-May-P2-TZ1-Q5",
-  "subtopic": "18.3",
-  "secondarySubtopics": [
-   "12.1",
-   "14.1",
-   "3.2"
-  ],
-  "archetype": "pH Curves, Acid-Base Indicators, Salt Hydrolysis & Buffer Solutions",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q5_p19_fig1.png",
-   "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q5_p19_fig2.png",
-   "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q5_p20_fig1.png",
-   "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q5_p22_fig1.png"
-  ],
-  "statementLatex": "Successive ionization energies of an element ($\\text{E}$) are shown. $\\text{E}$ is not the real symbol of the element.\n\n| Number of ionization energy | first | second | third | fourth | fifth | sixth | seventh |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $\\text{IE} / \\text{kJ mol}^{-1}$ | $1000$ | $2295$ | $3375$ | $4565$ | $6950$ | $8490$ | $27\\,107$ |",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Identify the group of the periodic table in which element $\\text{E}$ is located, giving a reason."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 3,
-    "promptLatex": "Element $\\text{E}$ forms an oxide $\\text{EO}_3$. Two possible Lewis structures are shown in the diagram.\n\nShow which structure is most likely, using the concept of formal charge."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Write the balanced equation for the reaction of $\\text{EO}_3$ with water."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 1,
-    "promptLatex": "A strong acid was titrated with $0.01\\ \\text{mol dm}^{-3}$ ammonia solution, $\\text{NH}_3\\text{(aq)}$. The pH curve for the titration is shown in the diagram.\n\nIdentify the best indicator for this titration, using section 22 of the data booklet."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 2,
-    "promptLatex": "Sketch on the graph in the diagram the curve expected if $0.01\\ \\text{mol dm}^{-3}\\ \\text{NaOH(aq)}$ is used instead of the $0.01\\ \\text{mol dm}^{-3}\\ \\text{NH}_3\\text{(aq)}$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Identify group from successive ionization energies",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Element $\\text{E}$ is in **Group 16** because the **7th ionization energy is much higher** (showing a large jump between the 6th and 7th ionization energies, indicating $6$ valence electrons).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Formal charges in Structure 1",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Using $\\text{FC} = V - N - \\frac{1}{2}B$ (where $V = 6$ for both $\\text{E}$ and $\\text{O}$):\n\nIn **Structure 1**:\n- $\\text{E}$: $6 - 0 - 4 = +2$\n- Two single-bonded $\\text{O}$ atoms ($2 \\times \\text{O}$): $6 - 6 - 1 = -1$\n- One double-bonded $\\text{O}$ atom ($\\text{O}$): $6 - 4 - 2 = 0$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Formal charges in Structure 2 and conclusion",
-    "marks": [
-     "MP2",
-     "MP3"
-    ],
-    "contentLatex": "In **Structure 2**:\n- $\\text{E}$: $6 - 0 - 6 = 0$\n- Three double-bonded $\\text{O}$ atoms ($3 \\times \\text{O}$): $6 - 4 - 2 = 0$\n\nTherefore, **Structure 2 is most likely** because all atoms have a formal charge of $0$ (formal charges are minimized).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Equation for reaction of EO3 with water",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "$$\\text{EO}_3 + \\text{H}_2\\text{O} \\rightarrow \\text{H}_2\\text{EO}_4$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Select suitable acid-base indicator",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "The vertical equivalence region for this strong acid–weak base titration lies approximately between $\\text{pH } 3.8$ and $7.5$, so **methyl red** (pH range $4.4$–$6.2$) is the best indicator.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Sketch titration curve with strong base NaOH",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "Using $0.01\\ \\text{mol dm}^{-3}\\ \\text{NaOH(aq)}$ (a strong base of the same concentration) gives:\n- **MP1:** The **same equivalence volume** ($20\\ \\text{cm}^3$), with the vertical section extended upward to cover approximately $\\text{pH } 4$ to $10$.\n- **MP2:** The curve **levels off at $\\text{pH } 11$–$12$** (approaching $\\text{pH } 12$ as excess $0.01\\ \\text{mol dm}^{-3}\\ \\text{NaOH}$ is added).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Group 16; 7th ionization energy is much higher. **(b)(i)** Structure 2 is most likely (Structure 1: $\\text{E} = +2$, $2\\times\\text{O} = -1$, $\\text{O} = 0$; Structure 2: $\\text{E} = 0$, $3\\times\\text{O} = 0$). **(b)(ii)** $\\text{EO}_3 + \\text{H}_2\\text{O} \\rightarrow \\text{H}_2\\text{EO}_4$. **(c)(i)** Methyl red. **(c)(ii)** Curve with equivalence point at $20\\ \\text{cm}^3$, vertical region extended from $\\text{pH } 4$ to $10$, and levelling off at $\\text{pH } 11$–$12$.",
-  "msNotes": "(a) Accept Group VI or 6. (b)(i) M1 requires two formal charges for the different oxygen environments; accept notations directly on the diagram for M1 and M2; do not award M3 without an explanation based on formal charge. (c)(i) Accept bromothymol blue or bromocresol green. (c)(ii) Same equivalence volume of 20 cm^3 is required for M1.",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 5,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
-  "pdfPage": 19,
-  "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P2 TZ1 (HL) · Q5",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 18,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 8,
-  "questionType": "short"
- },
- {
-  "id": "chem-hl-2024-May-P2-TZ1-Q6",
-  "subtopic": "13.2",
-  "secondarySubtopics": [
-   "2.1",
-   "2.2",
-   "8.1",
-   "13.1"
-  ],
-  "archetype": "d-Orbital Splitting & Coloured Transition Metal Complexes",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q6_p23_fig1.png"
-  ],
-  "statementLatex": "Answer the following questions about nickel, its isotopes, and its complex ions.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Determine the relative atomic mass of nickel from the mass spectrum data shown below.\n\n| Mass number | Relative abundance (%) |\n| :---: | :---: |\n| 58 | 68 |\n| 60 | 26 |\n| 61 | 1 |\n| 62 | 4 |\n| 64 | 1 |"
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "Deduce the nuclear symbol, ${}^{A}_{Z}\\text{X}$, for an ion of nickel-58 with $26$ electrons."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Draw arrows to represent electrons in the orbital diagram shown for this ion."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 1,
-    "promptLatex": "Predict, giving a reason, whether $\\text{Ni}^{2+}$ is para- or diamagnetic."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 2,
-    "promptLatex": "Nickel forms the green complex ion $[\\text{Ni(H}_2\\text{O)}_6]^{2+}$.\n\nExplain why $[\\text{Ni(NH}_3\\text{)}_6]^{2+}$ is blue-violet. Use sections 15 and 17 of the data booklet."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "Identify, with a reason, whether ammonia acts as a Lewis acid or Lewis base in the complex ion, $[\\text{Ni(NH}_3\\text{)}_6]^{2+}$."
-   },
-   {
-    "label": "(c)(iii)",
-    "marks": 2,
-    "promptLatex": "Describe whether ammonia acts as a Brønsted–Lowry acid or base in its reaction with water. Include an equation in your answer."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Calculate relative atomic mass from isotopic abundances",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Multiply each isotopic mass number by its fractional abundance and sum the contributions:\n\n$$A_{\\text{r}}(\\text{Ni}) = 58 \\times 0.68 + 60 \\times 0.26 + 61 \\times 0.01 + 62 \\times 0.04 + 64 \\times 0.01 = 58.77$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Deduce nuclear symbol of the nickel-58 ion",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Nickel has atomic number $Z = 28$ ($28$ protons), and the nickel-$58$ isotope has mass number $A = 58$. With $26$ electrons, the net charge is $28 - 26 = 2+$:\n\n$${}^{58}_{28}\\text{Ni}^{2+}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Complete orbital box diagram for the Ni2+ ion",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "When transition metals form cations, the $4\\text{s}$ electrons are removed before the $3\\text{d}$ electrons. Thus $\\text{Ni}^{2+}$ ($26$ electrons) has the configuration $[\\text{Ar}]\\ 3\\text{d}^8$, leaving the $4\\text{s}$ orbital empty and placing $8$ electrons in the five $3\\text{d}$ orbitals (three paired, two unpaired according to Hund's rule):\n\n$$4\\text{s}: [\\quad] \\qquad 3\\text{d}: [\\uparrow\\downarrow][\\uparrow\\downarrow][\\uparrow\\downarrow][\\uparrow][\\uparrow]$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Predict magnetic property of Ni2+",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "$\\text{Ni}^{2+}$ is **paramagnetic** because it has **unpaired electrons** (two unpaired electrons in its $3\\text{d}$ orbitals).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Explain the colour change using the spectrochemical series and colour wheel",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- **MP1:** $\\text{NH}_3$ is a stronger ligand (higher in the spectrochemical series) than $\\text{H}_2\\text{O}$ (from section 15 of the data booklet).\n- **MP2:** This causes a greater splitting of the $3\\text{d}$ orbitals ($\\Delta E$ increases), so higher-energy orange/yellow light (shorter wavelength) is absorbed instead of red light (section 17 of the data booklet), resulting in the complementary blue-violet colour being transmitted.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Identify Lewis acid-base role of ammonia",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Ammonia acts as a **Lewis base** because it **donates an electron pair** (the lone pair on nitrogen) to the $\\text{Ni}^{2+}$ ion to form a coordinate covalent bond.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(iii)",
-    "title": "Identify Brønsted–Lowry role of ammonia and write equation",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- **MP1:** Ammonia acts as a **Brønsted–Lowry base** because it **accepts a proton** ($\\text{H}^+$ / hydrogen ion) from water.\n- **MP2:**\n\n$$\\text{NH}_3\\text{(g)} + \\text{H}_2\\text{O(l)} \\rightleftharpoons \\text{NH}_4^+\\text{(aq)} + \\text{OH}^-\\text{(aq)}$$\n\n*(Alternatively: $\\text{NH}_3\\text{(g)} + \\text{H}_2\\text{O(l)} \\rightleftharpoons \\text{NH}_4\\text{OH(aq)}$.)*",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $58.77$; **(b)(i)** ${}^{58}_{28}\\text{Ni}^{2+}$; **(b)(ii)** $4\\text{s}$ empty, $3\\text{d}$ with $3$ pairs and $2$ unpaired electrons; **(b)(iii)** paramagnetic due to unpaired electrons; **(c)(i)** $\\text{NH}_3$ is a stronger ligand causing greater $d$-orbital splitting and absorption of higher-energy orange/yellow light; **(c)(ii)** Lewis base as it donates an electron pair; **(c)(iii)** base as it accepts $\\text{H}^+$, $\\text{NH}_3\\text{(g)} + \\text{H}_2\\text{O(l)} \\rightleftharpoons \\text{NH}_4^+\\text{(aq)} + \\text{OH}^-\\text{(aq)}$.",
-  "msNotes": "Part (a): Do not accept 58.69 (from the data booklet). Part (b)(ii): Accept single- or double-headed arrows; do not award ECF from (b)(i). Part (c)(i): Accept reference to correct wavelength absorbed and accept converse statements for water as a ligand. Part (c)(iii): Accept either single or equilibrium arrow.",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 6,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
-  "pdfPage": 23,
-  "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P2 TZ1 (HL) · Q6",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 13,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 9,
-  "questionType": "short"
- },
- {
-  "id": "chem-hl-2024-May-P2-TZ1-Q7",
-  "subtopic": "19.1",
-  "archetype": "Standard Electrode Potentials, Cell Voltage & Delta G = -nFE",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2024-May-P2-TZ1_Q7_p25_fig1.png"
-  ],
-  "statementLatex": "The diagram shows an unlabelled standard hydrogen electrode.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Label the figure with the essential features of the standard hydrogen electrode, by writing in the boxes."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "A standard hydrogen electrode is connected to a copper–copper(II) nitrate half-cell.\n\nFormulate a cell diagram for the spontaneous reaction, representing phase boundaries with \"$\\vert$\" and the salt bridge with \"$\\vert\\vert$\". Use section 24 of the data booklet."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "Calculate the standard Gibbs free energy of the cell, in $\\text{kJ mol}^{-1}$. Use sections 1, 2 and 24 of the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Label the standard hydrogen electrode",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "Award [1] for every two correctly placed labels in the diagram:\n\n- **Top-left box (gas inlet):** $\\text{H}_2\\text{(g)}$ AND SATP / $1\\ \\text{atm}$ / $100\\ \\text{kPa}$\n- **Top-right box (connecting wire):** electron flow OR external circuit\n- **Middle-right box (solution):** $1\\ \\text{mol dm}^{-3}\\ \\text{H}^+\\text{(aq)}$ / $\\text{HCl(aq)}$\n- **Bottom box (solid plate):** $\\text{Pt}$ / platinum (electrode)",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Formulate the cell diagram",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "From section 24 of the data booklet, $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0.34\\ \\text{V}$ and $E^\\circ(\\text{H}^+/\\text{H}_2) = 0.00\\ \\text{V}$. For a spontaneous reaction, $\\text{H}_2$ is oxidized at the anode (left) and $\\text{Cu}^{2+}$ is reduced at the cathode (right):\n\n$$\\text{Pt}\\vert\\text{H}_2\\vert\\text{H}^+\\vert\\vert\\text{Cu}^{2+}\\vert\\text{Cu}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Determine n and calculate standard Gibbs free energy",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "From the balanced cell reaction $\\text{H}_2\\text{(g)} + \\text{Cu}^{2+}\\text{(aq)} \\rightarrow 2\\text{H}^+\\text{(aq)} + \\text{Cu(s)}$, the number of moles of electrons transferred is:\n\n$$n = 2$$\n\nUsing $\\Delta G^\\circ = -nFE^\\circ$ (section 1), $F = 96\\,500\\ \\text{C mol}^{-1}$ (section 2), and $E^\\circ_{\\text{cell}} = 0.34\\ \\text{V}$ (section 24):\n\n$$\\Delta G^\\circ = -2(96\\,500)(0.34) = -65\\,620\\ \\text{J mol}^{-1} = -65.6\\ \\text{kJ mol}^{-1}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Top-left: $\\text{H}_2\\text{(g)}$ and SATP / $1\\ \\text{atm}$ / $100\\ \\text{kPa}$; Top-right: electron flow or external circuit; Middle-right: $1\\ \\text{mol dm}^{-3}\\ \\text{H}^+\\text{(aq)}$ or $\\text{HCl(aq)}$; Bottom: $\\text{Pt}$ / platinum (electrode)  \n**(b)(i)** $\\text{Pt}\\vert\\text{H}_2\\vert\\text{H}^+\\vert\\vert\\text{Cu}^{2+}\\vert\\text{Cu}$  \n**(b)(ii)** $-65.6\\ \\text{kJ mol}^{-1}$",
-  "msNotes": "Part (a): Award [1] for every two correctly placed answers. Accept current / pd / potential difference / voltage for external circuit; do not accept \"electron\" or \"$\\text{e}^-$\" only for external circuit. Part (b)(i): Do not penalize missing $\\text{Pt}$; accept fractions/multiples of species (e.g., $\\frac{1}{2}\\text{H}_2$). Part (b)(ii): Answer must be negative; $-65\\,620\\ \\text{J mol}^{-1}$ is also shown in the markscheme, though the question specifies $\\text{kJ mol}^{-1}$.",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 7,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
-  "pdfPage": 25,
-  "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P2 TZ1 (HL) · Q7",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 19,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 5,
-  "questionType": "short"
- }
+    "finalAnswerLatex": "**(a)** Top-left: $\\text{H}_2\\text{(g)}$ and SATP / $1\\ \\text{atm}$ / $100\\ \\text{kPa}$; Top-right: electron flow or external circuit; Middle-right: $1\\ \\text{mol dm}^{-3}\\ \\text{H}^+\\text{(aq)}$ or $\\text{HCl(aq)}$; Bottom: $\\text{Pt}$ / platinum (electrode)  \n**(b)(i)** $\\text{Pt}\\vert\\text{H}_2\\vert\\text{H}^+\\vert\\vert\\text{Cu}^{2+}\\vert\\text{Cu}$  \n**(b)(ii)** $-65.6\\ \\text{kJ mol}^{-1}$",
+    "msNotes": "Part (a): Award [1] for every two correctly placed answers. Accept current / pd / potential difference / voltage for external circuit; do not accept \"electron\" or \"$\\text{e}^-$\" only for external circuit. Part (b)(i): Do not penalize missing $\\text{Pt}$; accept fractions/multiples of species (e.g., $\\frac{1}{2}\\text{H}_2$). Part (b)(ii): Answer must be negative; $-65\\,620\\ \\text{J mol}^{-1}$ is also shown in the markscheme, though the question specifies $\\text{kJ mol}^{-1}$.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 7,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ1 May 2024.pdf",
+    "pdfPage": 25,
+    "msFile": "IB Chemistry HL Paper 2 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P2 TZ1 (HL) · Q7",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 28,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 5,
+    "questionType": "short",
+    "legacyTopic": 19,
+    "legacySubtopic": "19.1",
+    "legacyArchetype": "Standard Electrode Potentials, Cell Voltage & Delta G = -nFE",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9907
+  }
 ]

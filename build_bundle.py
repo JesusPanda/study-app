@@ -88,16 +88,16 @@ def sync_subjects_js(subjects):
         "window.IBfolioSubjects = {",
         "  all: () => window.IBFOLIO_SUBJECTS,",
         "  get: id => window.IBFOLIO_SUBJECT_MAP.get(id) || null,",
-        "  papersFor(subject, level) {",
+        "  papersFor(subject, level, era = 'all') {",
         "    if (!subject) return [];",
         "    const hl = level === 'hl';",
-        "    return subject.papers.filter(p => hl || !p.hlOnly);",
+        "    return subject.papers.filter(p => (hl || !p.hlOnly) && (era === 'all' || !p.era || p.era === era));",
         "  },",
-        "  topicsFor(subject, level) {",
+        "  topicsFor(subject, level, includeLegacy = false) {",
         "    if (!subject) return [];",
         "    const hl = level === 'hl';",
         "    return subject.topics",
-        "      .filter(t => hl || t.level !== 'HL')",
+        "      .filter(t => (includeLegacy || !t.legacy) && (hl || t.level !== 'HL'))",
         "      .map(t => ({ ...t, subtopics: t.subtopics.filter(sub => hl || sub.level !== 'HL') }))",
         "      .filter(t => t.subtopics.length > 0);",
         "  },",
@@ -223,6 +223,10 @@ def normalize_subtopic(raw_code, raw_topic, sub_meta, num_to_code, first_sub_by_
 
 def sub_sort_key(code):
     s = str(code)
+    # 2025 Tools & Experimental Skills sort after Themes / Structure & Reactivity
+    m = re.fullmatch(r"T\.(\d+)", s)
+    if m:
+        return (190, int(m.group(1)), s)
     # Chemistry 2025 syllabus codes: S1.1-S3.2 then R1.1-R3.4 after numbered topics and options
     m = re.fullmatch(r"([SR])(\d+)\.(\d+)", s)
     if m:
@@ -430,13 +434,15 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
             "problemIds": [x["id"] for x in items],
         })
 
-    # Generate subject-appropriate mock presets (no Monday P2 hardcoding)
+    # Generate subject-appropriate mock presets using active (non-retired) problems
+    active_problems = [p for p in problems if p.get("syllabus2025Fit") != "retired"]
+    retired_count = len(problems) - len(active_problems)
     mock_presets = []
     for paper in subject["papers"]:
         pcode = paper["code"]
         if not paper.get("hlOnly") and paper.get("slMarks"):
             m = pick_mock(
-                problems,
+                active_problems,
                 f"Full {subject['shortName']} SL — {paper['label']}",
                 f"Authentic SL {paper['label']} spanning all SL topics.",
                 paper["slMarks"],
@@ -449,7 +455,7 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
                 mock_presets.append(m)
         if paper.get("hlMarks"):
             m = pick_mock(
-                problems,
+                active_problems,
                 f"Full {subject['shortName']} HL — {paper['label']}",
                 f"Full HL {paper['label']} combining SL core and HL extensions.",
                 paper["hlMarks"],
@@ -462,9 +468,11 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
                 mock_presets.append(m)
 
     for t in subject["topics"]:
+        if t.get("legacy"):
+            continue
         tnum = t["topic"]
         m = pick_mock(
-            problems,
+            active_problems,
             f"{t['short']} Mock — {t['name']}",
             f"Focused topic practice across {t['name']}.",
             36,
@@ -476,22 +484,24 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
             m["topic"] = tnum
             mock_presets.append(m)
 
-    sl_count = sum(1 for p in problems if p["level"] != "HL")
-    hl_only_count = sum(1 for p in problems if p["level"] == "HL")
-    paper_counts = {paper["code"]: sum(1 for p in problems if p["paper"] == paper["code"]) for paper in subject["papers"]}
+    sl_count = sum(1 for p in active_problems if p["level"] != "HL")
+    hl_only_count = sum(1 for p in active_problems if p["level"] == "HL")
+    paper_counts = {paper["code"]: sum(1 for p in active_problems if p["paper"] == paper["code"]) for paper in subject["papers"]}
 
     bundle = {
         "meta": {
             "subject": sid,
             "title": f"IB {subject['name']} — Questionbank & Mock Platform",
-            "totalProblems": len(problems),
+            "totalProblems": len(active_problems),
+            "allProblemsCount": len(problems),
+            "retiredCount": retired_count,
             "slCount": sl_count,
             "hlOnlyCount": hl_only_count,
-            "pastPaperCount": sum(1 for p in problems if p["sourceType"] == "past-paper"),
-            "questionbankCount": sum(1 for p in problems if p["sourceType"] == "questionbank"),
+            "pastPaperCount": sum(1 for p in active_problems if p["sourceType"] == "past-paper"),
+            "questionbankCount": sum(1 for p in active_problems if p["sourceType"] == "questionbank"),
             "paperCounts": paper_counts,
-            "missingMsCount": sum(1 for p in problems if not p["msAvailable"]),
-            "topicCounts": {str(k): v for k, v in Counter(p["topic"] for p in problems).items()},
+            "missingMsCount": sum(1 for p in active_problems if not p["msAvailable"]),
+            "topicCounts": {str(k): v for k, v in Counter(p["topic"] for p in active_problems).items()},
             "batchesLoaded": [label for label, _ in batch_files],
         },
         "topics": subject["topics"],
@@ -523,11 +533,12 @@ def compile_subject(subject, global_seen_ids, global_progress_ids):
             f.write(";\nwindow.IB_MATH_PLATFORM_DATA = window.IBFOLIO_BUNDLES['math-aa'];\n")
 
     summary = {
-        "totalProblems": len(problems),
+        "totalProblems": len(active_problems),
+        "retiredCount": retired_count,
         "slCount": sl_count,
         "hlOnlyCount": hl_only_count,
         "pastPaperCount": bundle["meta"]["pastPaperCount"],
-        "pastPaperSlCount": sum(1 for p in problems if p["sourceType"] == "past-paper" and p["level"] != "HL"),
+        "pastPaperSlCount": sum(1 for p in active_problems if p["sourceType"] == "past-paper" and p["level"] != "HL"),
         "questionbankCount": bundle["meta"]["questionbankCount"],
         "paperCounts": paper_counts,
         "topicCounts": bundle["meta"]["topicCounts"],

@@ -1,2772 +1,2784 @@
 [
- {
-  "id": "math-aa-hl-2021-May-P3-TZ1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P3 TZ1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 1,
-  "section": "B",
-  "marks": 27,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.8",
-  "archetype": "Extrema, Optimization & Inflection",
-  "difficulty": "Hard",
-  "pdfFile": "2021-May-P3-TZ1.pdf",
-  "pdfPage": 3,
-  "msFile": "2021-May-P3-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2021-May-P3-TZ1_p3.png"
-  ],
-  "statementLatex": "**This question asks you to explore the behaviour and key features of cubic polynomials of the form $x^3-3cx+d$.**\n\nConsider the function $f(x)=x^3-3cx+2$ for $x\\in\\mathbb{R}$ and where $c$ is a parameter, $c\\in\\mathbb{R}$.\n\nThe graphs of $y=f(x)$ for $c=-1$ and $c=0$ are shown in the diagram.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 3,
-    "promptLatex": "On separate axes, sketch the graph of $y=f(x)$ for $c=1$, showing the value of the $y$-intercept and the coordinates of any points with zero gradient."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 3,
-    "promptLatex": "Repeat for $c=2$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Write down an expression for $f'(x)$."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 1,
-    "promptLatex": "Hence, or otherwise, find the set of values of $c$ such that the graph of $y=f(x)$ has a point of inflexion with zero gradient."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 2,
-    "promptLatex": "Find the set of values of $c$ such that the graph has one local maximum point and one local minimum point."
-   },
-   {
-    "label": "(c)(iii)",
-    "marks": 1,
-    "promptLatex": "Find the set of values of $c$ such that the graph has no points where the gradient is equal to zero."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 3,
-    "promptLatex": "Given that the graph of $y=f(x)$ has one local maximum point and one local minimum point, show that the $y$-coordinate of the local maximum point is $2c^{\\frac{3}{2}}+2$."
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 1,
-    "promptLatex": "Show that the $y$-coordinate of the local minimum point is $-2c^{\\frac{3}{2}}+2$."
-   },
-   {
-    "label": "(e)(i)",
-    "marks": 2,
-    "promptLatex": "Hence, for $c>0$, find the set of values of $c$ such that the graph of $y=f(x)$ has exactly one $x$-axis intercept."
-   },
-   {
-    "label": "(e)(ii)",
-    "marks": 2,
-    "promptLatex": "Find the set of values of $c$ such that the graph has exactly two $x$-axis intercepts."
-   },
-   {
-    "label": "(e)(iii)",
-    "marks": 2,
-    "promptLatex": "Find the set of values of $c$ such that the graph has exactly three $x$-axis intercepts."
-   },
-   {
-    "label": "(f)",
-    "marks": 6,
-    "promptLatex": "Consider the function $g(x)=x^3-3cx+d$ for $x\\in\\mathbb{R}$ and where $c,d\\in\\mathbb{R}$. Find all conditions on $c$ and $d$ such that the graph of $y=g(x)$ has exactly one $x$-axis intercept, explaining your reasoning."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Sketch for $c=1$",
-    "marks": [
-     "A1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$f(x)=x^3-3x+2$: positive cubic through $(0,2)$ with local maximum at $(-1,4)$ and local minimum at $(1,0)$, found from $f'(x)=3x^2-3=0$.",
-    "gdcTip": "Use the GDC to plot and use *Maximum* / *Minimum* to read the turning points."
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Sketch for $c=2$",
-    "marks": [
-     "A1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$f(x)=x^3-6x+2$: positive cubic through $(0,2)$ with local maximum $\\left(-\\sqrt2,\\,2+4\\sqrt2\\right)$ and local minimum $\\left(\\sqrt2,\\,2-4\\sqrt2\\right)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Differentiate",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$$f'(x)=3x^2-3c$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Inflexion with zero gradient",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$f'(x)=3x^2-3c$ has a repeated root only when $c=0$, so $$c=0$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Two distinct stationary points",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "Consider the number of solutions of $3x^2-3c=0$, i.e. $x^2=c$. Two distinct solutions require $$c>0$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(iii)",
-    "title": "No stationary points",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$x^2=c$ has no real solution when $$c<0$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Local maximum value",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "Solve $f'(x)=0$: $x=\\pm\\sqrt{c}$. The local maximum is at $x=-\\sqrt c$: $$f(-\\sqrt c)=-c\\sqrt c+3c\\sqrt c+2=2c^{\\frac32}+2$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Local minimum value",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$f(\\sqrt c)=c\\sqrt c-3c\\sqrt c+2=-2c^{\\frac32}+2$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(i)",
-    "title": "Exactly one intercept",
-    "marks": [
-     "R1",
-     "A1"
-    ],
-    "contentLatex": "The local minimum must lie above the $x$-axis: $-2c^{\\frac32}+2>0$, so $c^{\\frac32}<1$ and $$0<c<1$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(ii)",
-    "title": "Exactly two intercepts",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "The local minimum touches the $x$-axis: $-2c^{\\frac32}+2=0$, so $$c=1$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(iii)",
-    "title": "Exactly three intercepts",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "The local minimum lies below the $x$-axis: $-2c^{\\frac32}+2<0$, so $$c>1$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Case 1: $c\\le 0$",
-    "marks": [
-     "A1",
-     "R1",
-     "AG"
-    ],
-    "contentLatex": "$g'(x)=3x^2-3c\\ge0$ for all $x$, so $g$ has no local maximum or minimum. A vertical translation of $f$ does not change this, so there is exactly one intercept **for any value of $d$**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Case 2: $c>0$, locate the turning points",
-    "marks": [
-     "(A1)",
-     "(M1)"
-    ],
-    "contentLatex": "The local maximum is $\\left(-\\sqrt c,\\ 2c^{\\frac32}+d\\right)$ and the local minimum is $\\left(\\sqrt c,\\ -2c^{\\frac32}+d\\right)$. There is one intercept only if both turning points are on the same side of the $x$-axis.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Case 2: conditions on $d$",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "Both above the axis: $d>2c^{\\frac32}$. Both below the axis: $d<-2c^{\\frac32}$. So for $c>0$ we need $|d|>2c^{\\frac32}$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(c) $c=0$; $c>0$; $c<0$ &nbsp; (e) $0<c<1$; $c=1$; $c>1$ &nbsp; (f) $c\\le0$ (any $d$), or $c>0$ with $|d|>2c^{3/2}$",
-  "msNotes": "Accept the exact turning points $\\left(\\pm\\sqrt2,\\,2\\pm4\\sqrt2\\right)$ in (a)(ii). Condone $c<1$ in (e)(i).",
-  "secondarySubtopics": [
-   "SL 2.3",
-   "SL 5.7"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-May-P3-TZ1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P3 TZ1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 2,
-  "section": "B",
-  "marks": 28,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "AHL 5.19",
-  "archetype": "Maclaurin Series",
-  "difficulty": "Hard",
-  "pdfFile": "2021-May-P3-TZ1.pdf",
-  "pdfPage": 4,
-  "msFile": "2021-May-P3-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2021-May-P3-TZ1_p4.png"
-  ],
-  "statementLatex": "**This question asks you to examine various polygons for which the numerical value of the area is the same as the numerical value of the perimeter.** For example, a $3$ by $6$ rectangle has an area of $18$ and a perimeter of $18$.\n\nFor each polygon in this question, let the numerical value of its area be $A$ and the numerical value of its perimeter be $P$.\n\nAn $n$-sided regular polygon can be divided into $n$ congruent isosceles triangles. Let $x$ be the length of each of the two equal sides of one such isosceles triangle and let $y$ be the length of the third side. The included angle between the two equal sides has magnitude $\\frac{2\\pi}{n}$. Part of such a polygon is shown in the diagram.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find the side length, $s$, where $s>0$, of a square such that $A=P$."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Write down, in terms of $x$ and $n$, an expression for the area, $A_T$, of one of these isosceles triangles."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Show that $y=2x\\sin\\dfrac{\\pi}{n}$."
-   },
-   {
-    "label": "(d)",
-    "marks": 7,
-    "promptLatex": "Consider an $n$-sided regular polygon such that $A=P$. Use the results from parts (b) and (c) to show that $A=P=4n\\tan\\dfrac{\\pi}{n}$."
-   },
-   {
-    "label": "(e)(i)",
-    "marks": 3,
-    "promptLatex": "The Maclaurin series for $\\tan x$ is $x+\\dfrac{x^3}{3}+\\dfrac{2x^5}{15}+\\dots$ Use it to find $\\displaystyle\\lim_{n\\to\\infty}\\left(4n\\tan\\dfrac{\\pi}{n}\\right)$."
-   },
-   {
-    "label": "(e)(ii)",
-    "marks": 1,
-    "promptLatex": "Interpret your answer to part (e)(i) geometrically."
-   },
-   {
-    "label": "(f)",
-    "marks": 7,
-    "promptLatex": "Consider a right-angled triangle with side lengths $a$, $b$ and $\\sqrt{a^2+b^2}$, where $a\\ge b$, such that $A=P$. Show that $a=\\dfrac{8}{b-4}+4$."
-   },
-   {
-    "label": "(g)(i)",
-    "marks": 3,
-    "promptLatex": "By using the result of part (f) or otherwise, determine the three side lengths of the only two right-angled triangles for which $a,b,A,P\\in\\mathbb{Z}$."
-   },
-   {
-    "label": "(g)(ii)",
-    "marks": 1,
-    "promptLatex": "Determine the area and perimeter of these two right-angled triangles."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Equate area and perimeter",
-    "marks": [
-     "(A1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$A=s^2$ and $P=4s$. Then $s^2=4s\\Rightarrow s(s-4)=0$, and since $s>0$: $$s=4$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Area of one triangle",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$$A_T=\\tfrac12x^2\\sin\\frac{2\\pi}{n}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Use the right-angled half triangle",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "Half the isosceles triangle has hypotenuse $x$, angle $\\frac{\\pi}{n}$ and opposite side $\\frac y2$, so $$\\frac{y/2}{x}=\\sin\\frac{\\pi}{n}\\ \\Rightarrow\\ y=2x\\sin\\frac{\\pi}{n}$$ (Cosine rule, Pythagoras or the sine rule also work.)",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Set $nA_T=ny$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$\\tfrac12nx^2\\sin\\frac{2\\pi}{n}=2nx\\sin\\frac{\\pi}{n}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Use the double-angle formula and solve for $x$",
-    "marks": [
-     "(M1)",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "With $\\sin\\frac{2\\pi}{n}=2\\sin\\frac{\\pi}{n}\\cos\\frac{\\pi}{n}$: $$x^2\\sin\\frac\\pi n\\cos\\frac\\pi n=2x\\sin\\frac\\pi n\\ \\Rightarrow\\ x\\sin\\frac\\pi n\\left(x\\cos\\frac\\pi n-2\\right)=0\\ \\Rightarrow\\ x=\\frac{2}{\\cos\\frac\\pi n}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Substitute into the perimeter",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$P=ny=2n\\cdot\\frac{2}{\\cos\\frac\\pi n}\\sin\\frac\\pi n=4n\\tan\\frac\\pi n$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(i)",
-    "title": "Use the Maclaurin series with $x=\\frac{\\pi}{n}$",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$$4n\\tan\\frac\\pi n=4n\\left(\\frac\\pi n+\\frac{\\pi^3}{3n^3}+\\frac{2\\pi^5}{15n^5}+\\dots\\right)=4\\left(\\pi+\\frac{\\pi^3}{3n^2}+\\frac{2\\pi^5}{15n^4}+\\dots\\right)$$ so $$\\lim_{n\\to\\infty}\\left(4n\\tan\\frac\\pi n\\right)=4\\pi$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(ii)",
-    "title": "Geometric meaning",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "As $n\\to\\infty$, $P\\to4\\pi$ and $A\\to4\\pi$: the polygon becomes a **circle of radius 2** (area $=$ perimeter $=4\\pi$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Area and perimeter of the triangle",
-    "marks": [
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "$$A=\\tfrac12ab,\\qquad P=a+b+\\sqrt{a^2+b^2}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Equate and isolate the square root",
-    "marks": [
-     "M1",
-     "M1"
-    ],
-    "contentLatex": "$A=P\\Rightarrow\\ \\sqrt{a^2+b^2}=\\tfrac12ab-(a+b)$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Square both sides and expand",
-    "marks": [
-     "M1",
-     "M1"
-    ],
-    "contentLatex": "$$a^2+b^2=\\tfrac14a^2b^2-ab(a+b)+(a+b)^2=\\tfrac14a^2b^2-a^2b-ab^2+a^2+2ab+b^2$$ so $$ab\\left(\\tfrac14ab-a-b+2\\right)=0$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Rearrange for $a$",
-    "marks": [
-     "A1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "Since $ab\\ne0$: $\\tfrac14ab-a-b+2=0\\Rightarrow ab-4a=4b-8\\Rightarrow a=\\dfrac{4b-8}{b-4}=\\dfrac{4(b-4)+8}{b-4}=\\dfrac{8}{b-4}+4$",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(i)",
-    "title": "Integer solutions",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$a\\in\\mathbb{Z}$ needs $(b-4)\\mid 8$, and $a\\ge b$ rules out the larger values of $b$. The solutions are $b=5,\\ a=12$ and $b=6,\\ a=8$, giving triangles with sides $$(5,12,13)\\quad\\text{and}\\quad(6,8,10)$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(ii)",
-    "title": "Area and perimeter",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$$A=P=30\\quad\\text{and}\\quad A=P=24$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $s=4$ &nbsp; (e) limit $=4\\pi$ (a circle of radius $2$) &nbsp; (g) triangles $(5,12,13)$ and $(6,8,10)$ with $A=P=30$ and $24$",
-  "msNotes": "In (f), verifying that $A=P$ for the final form earns at most 4 of 7 marks. Part (g)(ii) is not awarded FT.",
-  "secondarySubtopics": [
-   "SL 3.2",
-   "SL 3.6",
-   "AHL 3.10",
-   "AHL 5.13"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-May-P3-TZ2-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P3 TZ2 · Q1",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ2",
-  "qnum": 1,
-  "section": "B",
-  "marks": 31,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "SL 5.8",
-  "archetype": "Extrema, Optimization & Inflection",
-  "difficulty": "Hard",
-  "pdfFile": "2021-May-P3-TZ2.pdf",
-  "pdfPage": 3,
-  "msFile": "2021-May-P3-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "**This question asks you to explore the behaviour and some key features of the function $f_n(x)=x^n(a-x)^n$, where $a\\in\\mathbb{R}^+$ and $n\\in\\mathbb{Z}^+$.**\n\nIn parts (a) and (b), **only** consider the case where $a=2$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Consider $f_1(x)=x(2-x)$. Sketch the graph of $y=f_1(x)$, stating the values of any axes intercepts and the coordinates of any local maximum or minimum points."
-   },
-   {
-    "label": "(b)",
-    "marks": 6,
-    "promptLatex": "Consider $f_n(x)=x^n(2-x)^n$, where $n\\in\\mathbb{Z}^+$, $n>1$. Use your graphic display calculator to explore the graph of $y=f_n(x)$ for the odd values $n=3$ and $n=5$ and the even values $n=2$ and $n=4$. Hence copy and complete the table: for each of $n=3,5$ and $n=2,4$ give the number of local maximum points, local minimum points and points of inflexion with zero gradient."
-   },
-   {
-    "label": "(c)",
-    "marks": 5,
-    "promptLatex": "Now consider $f_n(x)=x^n(a-x)^n$ where $a\\in\\mathbb{R}^+$ and $n\\in\\mathbb{Z}^+$, $n>1$. Show that $f_n'(x)=nx^{n-1}(a-2x)(a-x)^{n-1}$."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "State the three solutions to the equation $f_n'(x)=0$."
-   },
-   {
-    "label": "(e)",
-    "marks": 3,
-    "promptLatex": "Show that the point $\\left(\\dfrac a2,\\ f_n\\!\\left(\\dfrac a2\\right)\\right)$ on the graph of $y=f_n(x)$ is always above the horizontal axis."
-   },
-   {
-    "label": "(f)",
-    "marks": 2,
-    "promptLatex": "Hence, or otherwise, show that $f_n'\\!\\left(\\dfrac a4\\right)>0$, for $n\\in\\mathbb{Z}^+$."
-   },
-   {
-    "label": "(g)(i)",
-    "marks": 3,
-    "promptLatex": "By using the result from part (f) and considering the sign of $f_n'(-1)$, show that the point $(0,0)$ on the graph of $y=f_n(x)$ is a local minimum point for even values of $n$, where $n>1$ and $a\\in\\mathbb{R}^+$."
-   },
-   {
-    "label": "(g)(ii)",
-    "marks": 2,
-    "promptLatex": "Show that $(0,0)$ is a point of inflexion with zero gradient for odd values of $n$, where $n>1$ and $a\\in\\mathbb{R}^+$."
-   },
-   {
-    "label": "(h)",
-    "marks": 5,
-    "promptLatex": "Consider the graph of $y=x^n(a-x)^n-k$, where $n\\in\\mathbb{Z}^+$, $a\\in\\mathbb{R}^+$ and $k\\in\\mathbb{R}$. State the conditions on $n$ and $k$ such that the equation $x^n(a-x)^n=k$ has four solutions for $x$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Sketch $y=x(2-x)$",
-    "marks": [
-     "A1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "An inverted parabola extending below the $x$-axis, with $x$-intercepts at $x=0$ and $x=2$ and local maximum at $(1,1)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Explore $n=3,5$ and $n=2,4$ on the GDC",
-    "marks": [
-     "A1",
-     "A1",
-     "A1",
-     "A1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "| | Local maxima | Local minima | Inflexion points with zero gradient |\n|---|:-:|:-:|:-:|\n| $n=3$ and $n=5$ | 1 | 0 | 2 |\n| $n=2$ and $n=4$ | 1 | 2 | 0 |",
-    "gdcTip": "Plot $y=x^n(2-x)^n$ for each $n$ and count the turning points and flat inflexions."
-   },
-   {
-    "part": "(c)",
-    "title": "Product rule",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "With $u=x^n$ and $v=(a-x)^n$: $$f_n'(x)=nx^{n-1}(a-x)^n-nx^n(a-x)^{n-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Factorise",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$f_n'(x)=nx^{n-1}(a-x)^{n-1}\\big((a-x)-x\\big)=nx^{n-1}(a-2x)(a-x)^{n-1}$$ *(Method 2: write $f_n=(ax-x^2)^n$ and use the chain rule to get $n(a-2x)(ax-x^2)^{n-1}$, which is the same.)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Solve $f_n'(x)=0$",
-    "marks": [
-     "A2"
-    ],
-    "contentLatex": "$$x=0,\\qquad x=\\frac a2,\\qquad x=a$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Evaluate $f_n\\left(\\frac a2\\right)$",
-    "marks": [
-     "(M1)",
-     "A1",
-     "R1",
-     "AG"
-    ],
-    "contentLatex": "$$f_n\\!\\left(\\frac a2\\right)=\\left(\\frac a2\\right)^n\\left(a-\\frac a2\\right)^n=\\left(\\frac a2\\right)^{2n}$$ Since $a>0$ and $2n$ is even, this is positive, so the point lies above the horizontal axis.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Sign of $f_n'\\left(\\frac a4\\right)$",
-    "marks": [
-     "A1",
-     "R1",
-     "AG"
-    ],
-    "contentLatex": "$$f_n'\\!\\left(\\frac a4\\right)=n\\left(\\frac a4\\right)^{n-1}\\left(\\frac a2\\right)\\left(\\frac{3a}4\\right)^{n-1}>0$$ because $a>0$ and $n\\ge1$, so every factor is positive.",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(i)",
-    "title": "Even $n$: sign change at $0$",
-    "marks": [
-     "R1",
-     "A1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$f_n'(-1)=n(-1)^{n-1}(a+2)(a+1)^{n-1}$. For even $n$, $n-1$ is odd, so $(-1)^{n-1}<0$ and $f_n'(-1)<0$. Also $f_n'(0)=0$ and $f_n'\\!\\left(\\frac a4\\right)>0$. The gradient changes from negative to positive through $x=0$, so $(0,0)$ is a **local minimum**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(ii)",
-    "title": "Odd $n$: no sign change at $0$",
-    "marks": [
-     "R1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "For odd $n$, $n-1$ is even so $(-1)^{n-1}>0$ and $f_n'(-1)>0$. With $f_n'(0)=0$ and $f_n'\\!\\left(\\frac a4\\right)>0$ the gradient is positive on both sides, so $(0,0)$ is a **point of inflexion with zero gradient**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(h)",
-    "title": "Parity of $n$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "Four solutions require a graph with two local minima (touching the axis at $0$ and $a$) and a local maximum between them, so $n$ must be **even**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(h)",
-    "title": "Range of $k$",
-    "marks": [
-     "A1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "The horizontal line $y=k$ must lie above the minima and below the local maximum $f_n\\!\\left(\\frac a2\\right)=\\left(\\frac a2\\right)^{2n}$: $$0<k<\\left(\\frac a2\\right)^{2n}$$ (strict inequalities)",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(d) $x=0,\\ \\frac a2,\\ a$ &nbsp; (h) $n$ even and $0<k<\\left(\\frac a2\\right)^{2n}$",
-  "msNotes": "In (b), if the table is unlabelled, assume the order of the paper's table. In (g), the third A1 can come from a labelled gradient sign diagram or a specific case such as $n=2$.",
-  "secondarySubtopics": [
-   "SL 5.7",
-   "SL 2.4"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-May-P3-TZ2-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 May P3 TZ2 · Q2",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ2",
-  "qnum": 2,
-  "section": "B",
-  "marks": 24,
-  "calculator": true,
-  "topic": 1,
-  "subtopic": "AHL 1.14",
-  "archetype": "De Moivre's Theorem & Roots",
-  "difficulty": "Hard",
-  "pdfFile": "2021-May-P3-TZ2.pdf",
-  "pdfPage": 5,
-  "msFile": "2021-May-P3-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2021-May-P3-TZ2_p4.png",
-   "assets/pages/math-aa/2021-May-P3-TZ2_p5.png",
-   "assets/pages/math-aa/2021-May-P3-TZ2_p6.png"
-  ],
-  "statementLatex": "**This question asks you to investigate and prove a geometric property involving the roots of the equation $z^n=1$ where $z\\in\\mathbb{C}$ for integers $n$, where $n\\ge2$.**\n\nThe roots of $z^n=1$ are $1,\\omega,\\omega^2,\\dots,\\omega^{n-1}$, where $\\omega=e^{\\frac{2\\pi i}{n}}$. Each root can be represented by a point $\\mathrm{P_0,P_1,P_2,\\dots,P_{n-1}}$ respectively on an Argand diagram. They lie on a circle of radius $1$ with centre $\\mathrm O(0,0)$.\n\nFor $n=3$ the points $\\mathrm{P_0,P_1,P_2}$ are shown, with line segments $[\\mathrm{P_0P_1}]$ and $[\\mathrm{P_0P_2}]$. For $n=4$ the points $\\mathrm{P_0,P_1,P_2,P_3}$ are shown with line segments $[\\mathrm{P_0P_1}],[\\mathrm{P_0P_2}],[\\mathrm{P_0P_3}]$.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Show that $(\\omega-1)(\\omega^2+\\omega+1)=\\omega^3-1$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Hence, deduce that $\\omega^2+\\omega+1=0$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "$\\mathrm{P_0P_1}$ is the length of $[\\mathrm{P_0P_1}]$ and $\\mathrm{P_0P_2}$ is the length of $[\\mathrm{P_0P_2}]$. Show that $\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}=3$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Consider $n=4$, where the roots of $z^4=1$ are $1,\\omega,\\omega^2,\\omega^3$. By factorizing $z^4-1$, or otherwise, deduce that $\\omega^3+\\omega^2+\\omega+1=0$."
-   },
-   {
-    "label": "(d)",
-    "marks": 4,
-    "promptLatex": "Show that $\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}\\times\\mathrm{P_0P_3}=4$."
-   },
-   {
-    "label": "(e)",
-    "marks": 1,
-    "promptLatex": "It can be shown that for $n=5$, $\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}\\times\\mathrm{P_0P_3}\\times\\mathrm{P_0P_4}=5$. For the general case, suggest a value for $\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}\\times\\dots\\times\\mathrm{P_0P_{n-1}}$."
-   },
-   {
-    "label": "(f)(i)",
-    "marks": 2,
-    "promptLatex": "$\\mathrm{P_0P_1}$ can be expressed as $|1-\\omega|$. Write down expressions for $\\mathrm{P_0P_2}$ and $\\mathrm{P_0P_3}$ in terms of $\\omega$."
-   },
-   {
-    "label": "(f)(ii)",
-    "marks": 1,
-    "promptLatex": "Hence, write down an expression for $\\mathrm{P_0P_{n-1}}$ in terms of $n$ and $\\omega$."
-   },
-   {
-    "label": "(g)(i)",
-    "marks": 3,
-    "promptLatex": "Consider $z^n-1=(z-1)(z^{n-1}+z^{n-2}+\\dots+z+1)$ where $z\\in\\mathbb{C}$. Express $z^{n-1}+z^{n-2}+\\dots+z+1$ as a product of linear factors over the set $\\mathbb{C}$."
-   },
-   {
-    "label": "(g)(ii)",
-    "marks": 4,
-    "promptLatex": "Hence, using the part (g)(i) and part (f) results, or otherwise, prove your suggested result to part (e)."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Expand",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$(\\omega-1)(\\omega^2+\\omega+1)=\\omega^3+\\omega^2+\\omega-\\omega^2-\\omega-1=\\omega^3-1$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Use $\\omega^3=1$",
-    "marks": [
-     "R1",
-     "R1",
-     "AG"
-    ],
-    "contentLatex": "Since $\\omega$ is a root of $z^3=1$, $\\omega^3-1=0$. Also $\\omega\\ne1$, so $\\omega-1\\ne0$ and therefore $$\\omega^2+\\omega+1=0$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Find the two lengths",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "Using $\\omega=e^{2\\pi i/3}$: $\\mathrm{P_0P_1}=|1-\\omega|=\\sqrt3$ and $\\mathrm{P_0P_2}=|1-\\omega^2|=\\sqrt3$ (e.g. from the isosceles triangle $\\mathrm{OP_0P_1}$ with $\\mathrm{P_0P_1}=2\\sin\\frac\\pi3$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Multiply",
-    "marks": [
-     "AG"
-    ],
-    "contentLatex": "$$\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}=\\sqrt3\\times\\sqrt3=3$$ *(Alternative: $|1-\\omega||1-\\omega^2|=|1-(\\omega+\\omega^2)+\\omega^3|=|1-(-1)+1|=3$, using part (a).)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Factorise $z^4-1$",
-    "marks": [
-     "A1",
-     "R1",
-     "AG"
-    ],
-    "contentLatex": "$z^4-1=(z-1)(z^3+z^2+z+1)$. Since $\\omega^4-1=0$ and $\\omega\\ne1$: $$\\omega^3+\\omega^2+\\omega+1=0$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Find $\\mathrm{P_0P_2}$ and the other two lengths",
-    "marks": [
-     "A1",
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$\\omega=i$, so $\\mathrm{P_0P_2}=|1-(-1)|=2$, $\\mathrm{P_0P_1}=|1-i|=\\sqrt2$ and $\\mathrm{P_0P_3}=|1+i|=\\sqrt2$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Multiply",
-    "marks": [
-     "AG"
-    ],
-    "contentLatex": "$$\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}\\times\\mathrm{P_0P_3}=\\sqrt2\\times2\\times\\sqrt2=4$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Pattern",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$$\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}\\times\\dots\\times\\mathrm{P_0P_{n-1}}=n$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(i)",
-    "title": "Distances to $\\mathrm{P_2}$ and $\\mathrm{P_3}$",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$$\\mathrm{P_0P_2}=|1-\\omega^2|,\\qquad\\mathrm{P_0P_3}=|1-\\omega^3|$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(ii)",
-    "title": "General term",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$$\\mathrm{P_0P_{n-1}}=|1-\\omega^{n-1}|$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(i)",
-    "title": "Factorise using the roots",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "The roots of $z^{n-1}+\\dots+z+1=0$ are $\\omega,\\omega^2,\\dots,\\omega^{n-1}$ (all $n$th roots of unity except $1$), so $$z^{n-1}+z^{n-2}+\\dots+z+1=(z-\\omega)(z-\\omega^2)\\cdots(z-\\omega^{n-1})$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(ii)",
-    "title": "Substitute $z=1$",
-    "marks": [
-     "M1",
-     "(A1)"
-    ],
-    "contentLatex": "$$(1-\\omega)(1-\\omega^2)\\cdots(1-\\omega^{n-1})=1^{n-1}+1^{n-2}+\\dots+1+1=n$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(ii)",
-    "title": "Take the modulus",
-    "marks": [
-     "M1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$|1-\\omega|\\,|1-\\omega^2|\\cdots|1-\\omega^{n-1}|=n\\ \\Rightarrow\\ \\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}\\times\\dots\\times\\mathrm{P_0P_{n-1}}=n$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(e) the product equals $n$ &nbsp; (g)(i) $(z-\\omega)(z-\\omega^2)\\cdots(z-\\omega^{n-1})$ &nbsp; (g)(ii) proves $\\prod\\mathrm{P_0P_k}=n$",
-  "msNotes": "Award at most A1M1A1A0 in (d) if the lengths are not labelled; full marks if shown on a clearly labelled diagram.",
-  "secondarySubtopics": [
-   "AHL 1.13",
-   "AHL 1.12"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-Nov-P3-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 Nov P3 · Q1",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "Nov",
-  "paper": "P3",
-  "tz": "TZ0",
-  "qnum": 1,
-  "section": "B",
-  "marks": 25,
-  "calculator": true,
-  "topic": 1,
-  "subtopic": "AHL 1.13",
-  "archetype": "Polar & Euler Forms of Complex Numbers",
-  "difficulty": "Hard",
-  "pdfFile": "2021-Nov-P3.pdf",
-  "pdfPage": 3,
-  "msFile": "2021-Nov-P3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "**In this question you will explore some of the properties of special functions $f$ and $g$ and their relationship with the trigonometric functions, sine and cosine.**\n\nFunctions $f$ and $g$ are defined as $f(z)=\\dfrac{e^z+e^{-z}}2$ and $g(z)=\\dfrac{e^z-e^{-z}}2$, where $z\\in\\mathbb{C}$. Consider $t$ and $u$, such that $t,u\\in\\mathbb{R}$.\n\nThe functions $\\cos x$ and $\\sin x$ are circular functions: the point $(\\cos\\theta,\\sin\\theta)$ lies on the unit circle $x^2+y^2=1$. The functions $f(x)$ and $g(x)$ are hyperbolic functions: the point $(f(\\theta),g(\\theta))$ lies on a hyperbola with equation $x^2-y^2=1$, which has two asymptotes.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Verify that $u=f(t)$ satisfies the differential equation $\\dfrac{d^2u}{dt^2}=u$."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Show that $(f(t))^2+(g(t))^2=f(2t)$."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 3,
-    "promptLatex": "Using $e^{iw}=\\cos w+i\\sin w$, find an expression for $f(iu)$ in terms of $\\sin u$ and $\\cos u$."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 2,
-    "promptLatex": "Find an expression for $g(iu)$ in terms of $\\sin u$ and $\\cos u$."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Hence find, and simplify, an expression for $(f(iu))^2+(g(iu))^2$."
-   },
-   {
-    "label": "(e)",
-    "marks": 4,
-    "promptLatex": "Show that $(f(t))^2-(g(t))^2=(f(iu))^2-(g(iu))^2$."
-   },
-   {
-    "label": "(f)",
-    "marks": 4,
-    "promptLatex": "Sketch the graph of $x^2-y^2=1$, stating the coordinates of any axis intercepts and the equation of each asymptote."
-   },
-   {
-    "label": "(g)",
-    "marks": 5,
-    "promptLatex": "The hyperbola with equation $x^2-y^2=1$ can be rotated to coincide with the curve defined by $xy=k$, $k\\in\\mathbb{R}$. Find the possible values of $k$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Differentiate $f$ twice",
-    "marks": [
-     "A1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$f(t)=\\dfrac{e^t+e^{-t}}2\\Rightarrow f'(t)=\\dfrac{e^t-e^{-t}}2\\Rightarrow f''(t)=\\dfrac{e^t+e^{-t}}2=f(t)$, so $\\dfrac{d^2u}{dt^2}=u$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Expand the squares",
-    "marks": [
-     "M1",
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$(f(t))^2+(g(t))^2=\\frac{(e^t+e^{-t})^2+(e^t-e^{-t})^2}{4}=\\frac{(e^{2t}+2+e^{-2t})+(e^{2t}-2+e^{-2t})}{4}=\\frac{e^{2t}+e^{-2t}}2=f(2t)$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Use $e^{iu}=\\cos u+i\\sin u$ and $e^{-iu}=\\cos u-i\\sin u$",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$$f(iu)=\\frac{e^{iu}+e^{-iu}}2=\\frac{2\\cos u}2=\\cos u$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Substitute into $g$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$g(iu)=\\frac{e^{iu}-e^{-iu}}2=\\frac{2i\\sin u}2=i\\sin u$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Substitute the part (c) results",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$(f(iu))^2+(g(iu))^2=\\cos^2u+(i\\sin u)^2=\\cos^2u-\\sin^2u\\ (=\\cos2u)$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Evaluate the left side",
-    "marks": [
-     "M1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$$(f(t))^2-(g(t))^2=\\frac{(e^{2t}+e^{-2t}+2)-(e^{2t}+e^{-2t}-2)}{4}=\\frac44=1$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Evaluate the right side",
-    "marks": [
-     "M1",
-     "AG"
-    ],
-    "contentLatex": "$$(f(iu))^2-(g(iu))^2=\\cos^2u+\\sin^2u=1$$ so the two expressions are equal.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Sketch the hyperbola",
-    "marks": [
-     "A1",
-     "A1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "Two branches in the left and right regions: upper and lower curves symmetric about both axes, crossing the $x$-axis at $(-1,0)$ and $(1,0)$, approaching the asymptotes $y=x$ and $y=-x$. *(Marks: curves in the upper quadrants, curves in the lower quadrants, intercepts $(\\pm1,0)$, asymptotes.)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)",
-    "title": "Rotate by $45^\\circ$",
-    "marks": [
-     "(M1)",
-     "(M1)"
-    ],
-    "contentLatex": "The asymptotes $y=\\pm x$ must become the coordinate axes, so the rotation is through $45^\\circ$ in either direction. Rotate a point such as $(1,0)$ on the hyperbola.",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)",
-    "title": "Read off $k$",
-    "marks": [
-     "(A1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$(1,0)$ rotates to $\\left(\\dfrac1{\\sqrt2},\\dfrac1{\\sqrt2}\\right)$ or $\\left(\\dfrac1{\\sqrt2},-\\dfrac1{\\sqrt2}\\right)$, so $xy=\\pm\\dfrac12$: $$k=\\pm\\frac12$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(c) $f(iu)=\\cos u$, $g(iu)=i\\sin u$ &nbsp; (d) $\\cos^2u-\\sin^2u$ &nbsp; (f) asymptotes $y=\\pm x$, intercepts $(\\pm1,0)$ &nbsp; (g) $k=\\pm\\frac12$",
-  "msNotes": "In (e), full marks for showing $(f(z))^2-(g(z))^2=1$ for all $z\\in\\mathbb{C}$. In (g) the evidence of relating to a sketch of $xy=k$ earns the first (M1).",
-  "secondarySubtopics": [
-   "AHL 1.12",
-   "AHL 3.10"
-  ]
- },
- {
-  "id": "math-aa-hl-2021-Nov-P3-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2021 Nov P3 · Q2",
-  "sourceType": "past-paper",
-  "year": 2021,
-  "session": "Nov",
-  "paper": "P3",
-  "tz": "TZ0",
-  "qnum": 2,
-  "section": "B",
-  "marks": 30,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "AHL 5.18",
-  "archetype": "Homogeneous & Integrating Factor DEs",
-  "difficulty": "Hard",
-  "pdfFile": "2021-Nov-P3.pdf",
-  "pdfPage": 4,
-  "msFile": "2021-Nov-P3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "**In this question you will be exploring the strategies required to solve a system of linear differential equations.**\n\nConsider the system of linear differential equations $\\dfrac{dx}{dt}=x-y$ and $\\dfrac{dy}{dt}=ax+y$, where $x,y,t\\in\\mathbb{R}^+$ and $a$ is a parameter. In part (a) consider $a=0$; in part (b) consider $a=-1$; in part (c) consider $a=-4$.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 3,
-    "promptLatex": "Case $a=0$. By solving the differential equation $\\dfrac{dy}{dt}=y$, show that $y=Ae^t$ where $A$ is a constant."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Show that $\\dfrac{dx}{dt}-x=-Ae^t$."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 4,
-    "promptLatex": "Solve the differential equation in part (a)(ii) to find $x$ as a function of $t$."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 3,
-    "promptLatex": "Case $a=-1$. By differentiating $\\dfrac{dy}{dt}=-x+y$ with respect to $t$, show that $\\dfrac{d^2y}{dt^2}=2\\dfrac{dy}{dt}$."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 3,
-    "promptLatex": "By substituting $Y=\\dfrac{dy}{dt}$, show that $Y=Be^{2t}$ where $B$ is a constant."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 2,
-    "promptLatex": "Hence find $y$ as a function of $t$."
-   },
-   {
-    "label": "(b)(iv)",
-    "marks": 3,
-    "promptLatex": "Hence show that $x=-\\dfrac B2e^{2t}+C$, where $C$ is a constant."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 3,
-    "promptLatex": "Case $a=-4$. Show that $\\dfrac{d^2y}{dt^2}-2\\dfrac{dy}{dt}-3y=0$."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 4,
-    "promptLatex": "A solution to this differential equation is conjectured to be $y=Fe^{\\lambda t}$, $\\lambda\\in\\mathbb{R}$, $F$ a constant. Find the two values of $\\lambda$ that satisfy $\\dfrac{d^2y}{dt^2}-2\\dfrac{dy}{dt}-3y=0$."
-   },
-   {
-    "label": "(c)(iii)",
-    "marks": 4,
-    "promptLatex": "Let the two values be $\\lambda_1$ and $\\lambda_2$. Verify that $y=Fe^{\\lambda_1t}+Ge^{\\lambda_2t}$ is a solution to the differential equation in (c)(i), where $G$ is a constant."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Separate variables",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$\\int\\frac{dy}y=\\int dt\\ \\Rightarrow\\ \\ln y=t+c\\ \\Rightarrow\\ y=Ae^t$$ *(Method 2: multiply $\\frac{dy}{dt}-y=0$ by the integrating factor $e^{-t}$ to get $ye^{-t}=A$.)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Substitute $y=Ae^t$",
-    "marks": [
-     "M1",
-     "AG"
-    ],
-    "contentLatex": "$\\dfrac{dx}{dt}=x-y=x-Ae^t$, so $\\dfrac{dx}{dt}-x=-Ae^t$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Integrating factor",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$$I=e^{\\int-1\\,dt}=e^{-t}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Integrate",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$$\\frac d{dt}\\left(xe^{-t}\\right)=-A\\ \\Rightarrow\\ xe^{-t}=-At+D\\ \\Rightarrow\\ x=(-At+D)e^t$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Differentiate $\\frac{dy}{dt}=-x+y$",
-    "marks": [
-     "A1",
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$\\frac{d^2y}{dt^2}=-\\frac{dx}{dt}+\\frac{dy}{dt}=-(x-y)+\\frac{dy}{dt}$$ and since $-x+y=\\frac{dy}{dt}$: $$\\frac{d^2y}{dt^2}=\\frac{dy}{dt}+\\frac{dy}{dt}=2\\frac{dy}{dt}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Let $Y=\\frac{dy}{dt}$ and separate",
-    "marks": [
-     "A1",
-     "M1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$\\dfrac{dY}{dt}=2Y\\Rightarrow\\displaystyle\\int\\frac{dY}Y=\\int2\\,dt\\Rightarrow\\ln Y=2t+c\\Rightarrow Y=Be^{2t}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Integrate once more",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$$y=\\int Be^{2t}\\,dt=\\frac B2e^{2t}+C$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iv)",
-    "title": "Substitute into $\\frac{dy}{dt}=-x+y$",
-    "marks": [
-     "M1",
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$Be^{2t}=-x+\\frac B2e^{2t}+C\\ \\Rightarrow\\ x=-\\frac B2e^{2t}+C$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Differentiate and eliminate $x$",
-    "marks": [
-     "M1",
-     "M1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$\\dfrac{dy}{dt}=-4x+y\\Rightarrow\\dfrac{d^2y}{dt^2}=-4\\dfrac{dx}{dt}+\\dfrac{dy}{dt}=-4(x-y)+\\dfrac{dy}{dt}$. With $x=\\frac14\\left(y-\\frac{dy}{dt}\\right)$: $$\\frac{d^2y}{dt^2}=-\\left(y-\\frac{dy}{dt}\\right)+4y+\\frac{dy}{dt}=2\\frac{dy}{dt}+3y$$ so $\\dfrac{d^2y}{dt^2}-2\\dfrac{dy}{dt}-3y=0$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Substitute $y=Fe^{\\lambda t}$",
-    "marks": [
-     "(A1)",
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$$F\\lambda^2e^{\\lambda t}-2F\\lambda e^{\\lambda t}-3Fe^{\\lambda t}=0\\ \\Rightarrow\\ \\lambda^2-2\\lambda-3=0\\ \\Rightarrow\\ (\\lambda-3)(\\lambda+1)=0$$ so $\\lambda=3$ and $\\lambda=-1$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(iii)",
-    "title": "Differentiate $y=Fe^{3t}+Ge^{-t}$",
-    "marks": [
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "$$y'=3Fe^{3t}-Ge^{-t},\\qquad y''=9Fe^{3t}+Ge^{-t}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(iii)",
-    "title": "Substitute",
-    "marks": [
-     "M1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$y''-2y'-3y=(9-6-3)Fe^{3t}+(1+2-3)Ge^{-t}=0$$ *(Equivalently, for general $\\lambda_1,\\lambda_2$ each term has factor $\\lambda^2-2\\lambda-3=0$.)*",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(iii) $x=(-At+D)e^t$ &nbsp; (b)(iii) $y=\\frac B2e^{2t}+C$ &nbsp; (c)(ii) $\\lambda=3,\\ -1$",
-  "msNotes": "In (a)(iii) the first constant must be $A$ and the second can be any constant. Accept a change of constant applied at the end.",
-  "secondarySubtopics": [
-   "AHL 5.17"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-May-P3-TZ1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P3 TZ1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 1,
-  "section": "B",
-  "marks": 27,
-  "calculator": true,
-  "topic": 1,
-  "subtopic": "AHL 1.15",
-  "archetype": "Proof by Induction & Contradiction",
-  "difficulty": "Hard",
-  "pdfFile": "2022-May-P3-TZ1.pdf",
-  "pdfPage": 3,
-  "msFile": "2022-May-P3-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2022-May-P3-TZ1_p3.png"
-  ],
-  "statementLatex": "**This question asks you to explore some properties of polygonal numbers and to determine and prove interesting results involving these numbers.**\n\nA polygonal number is an integer which can be represented as a series of dots arranged in the shape of a regular polygon. The table shows the first five triangular numbers ($1,3,6,10,15,\\dots$), square numbers ($1,4,9,16,25,\\dots$) and pentagonal numbers ($1,5,12,22,35,\\dots$).\n\nFor an $r$-sided regular polygon, where $r\\in\\mathbb{Z}^+$, $r\\ge3$, the $n$th polygonal number $P_r(n)$ is given by $$P_r(n)=\\frac{(r-2)n^2-(r-4)n}{2},\\quad n\\in\\mathbb{Z}^+.$$ Hence, for square numbers, $P_4(n)=n^2$.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "For triangular numbers, verify that $P_3(n)=\\dfrac{n(n+1)}{2}$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "The number $351$ is a triangular number. Determine which one it is."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "Show that $P_3(n)+P_3(n+1)\\equiv(n+1)^2$."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "State, in words, what the identity given in part (b)(i) shows for two consecutive triangular numbers."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 1,
-    "promptLatex": "For $n=4$, sketch a diagram clearly showing your answer to part (b)(ii)."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Show that $8P_3(n)+1$ is the square of an odd number for all $n\\in\\mathbb{Z}^+$."
-   },
-   {
-    "label": "(d)",
-    "marks": 3,
-    "promptLatex": "The $n$th pentagonal number can be represented by the arithmetic series $P_5(n)=1+4+7+\\dots+(3n-2)$. Hence show that $P_5(n)=\\dfrac{n(3n-1)}{2}$ for $n\\in\\mathbb{Z}^+$."
-   },
-   {
-    "label": "(e)",
-    "marks": 5,
-    "promptLatex": "By using a suitable table of values or otherwise, determine the smallest positive integer, greater than $1$, that is both a triangular number and a pentagonal number."
-   },
-   {
-    "label": "(f)",
-    "marks": 8,
-    "promptLatex": "A polygonal number $P_r(n)$ can be represented by the series $\\displaystyle\\sum_{m=1}^{n}\\big(1+(m-1)(r-2)\\big)$ where $r\\in\\mathbb{Z}^+$, $r\\ge3$. Use mathematical induction to prove that $P_r(n)=\\dfrac{(r-2)n^2-(r-4)n}{2}$ where $n\\in\\mathbb{Z}^+$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Substitute $r=3$",
-    "marks": [
-     "A1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$P_3(n)=\\frac{(3-2)n^2-(3-4)n}{2}=\\frac{n^2+n}{2}=\\frac{n(n+1)}2$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Solve $P_3(n)=351$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$n^2+n-702=0\\Rightarrow(n-26)(n+27)=0$. Since $n>0$, $n=26$: **351 is the 26th triangular number** (a GDC table showing $325,351,378$ also works).",
-    "gdcTip": "Use *Table* on $y=\\frac{x(x+1)}2$ and look for $351$, or use the equation solver."
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Add consecutive triangular numbers",
-    "marks": [
-     "M1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$P_3(n)+P_3(n+1)=\\frac{n(n+1)}2+\\frac{(n+1)(n+2)}2=\\frac{(n+1)(2n+2)}2=(n+1)^2$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Interpret",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "The sum of the $n$th and $(n+1)$th triangular numbers is the $(n+1)$th **square number**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Diagram for $n=4$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "A $5\\times5$ square of dots split along a diagonal into a triangle of $10$ dots ($P_3(4)$) and a triangle of $15$ dots ($P_3(5)$), total $25=P_4(5)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Expand $8P_3(n)+1$",
-    "marks": [
-     "A1",
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$8P_3(n)+1=8\\cdot\\frac{n(n+1)}2+1=4n^2+4n+1=(2n+1)^2$$ and $2n+1$ is odd.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Arithmetic series with $u_1=1$, $d=3$",
-    "marks": [
-     "(A1)",
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$$P_5(n)=\\frac n2\\big(2(1)+(n-1)3\\big)=\\frac n2(3n-1)$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Compare tables of $P_3(n)$ and $P_5(m)$",
-    "marks": [
-     "(M1)",
-     "(M1)"
-    ],
-    "contentLatex": "Tabulate $P_3(n)=\\frac{n^2+n}2$ and $P_5(m)=\\frac{3m^2-m}2$ for $n,m>5$.",
-    "gdcTip": "Enter both formulas in the GDC *Table* and scan for a common value."
-   },
-   {
-    "part": "(e)",
-    "title": "Find the match",
-    "marks": [
-     "(A1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$P_3(20)=210$ and $P_5(12)=\\frac{3(144)-12}2=210$. The smallest such integer greater than $1$ is $$\\mathbf{210}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Base case $n=1$",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "$P_r(1)=1+0=1$ and $\\dfrac{(r-2)-(r-4)}2=1$, so true for $n=1$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Inductive assumption",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Assume true for $n=k$: $P_r(k)=\\dfrac{(r-2)k^2-(r-4)k}2$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Show $n=k+1$",
-    "marks": [
-     "M1",
-     "A1",
-     "M1",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$$P_r(k+1)=P_r(k)+\\big(1+k(r-2)\\big)=\\frac{(r-2)k^2-(r-4)k+2+2k(r-2)}2$$ $$=\\frac{(r-2)(k^2+2k+1)-(r-2)-(r-4)k+2}2=\\frac{(r-2)(k+1)^2-(r-4)(k+1)}2$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Conclude",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "True for $n=1$, and if true for $n=k$ then true for $n=k+1$; therefore true for all $n\\in\\mathbb{Z}^+$ by mathematical induction.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(ii) the 26th triangular number &nbsp; (b)(ii) two consecutive triangular numbers sum to a square number &nbsp; (e) $210$",
-  "msNotes": "Numerical verification earns no marks in (a)(i). In (e), all five marks for $210$ seen with or without working. In (f), a proof using $n$ and $n+1$ earns at most R1M0M0A1M1A1A1R0.",
-  "secondarySubtopics": [
-   "SL 1.2",
-   "SL 1.6"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-May-P3-TZ1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P3 TZ1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 2,
-  "section": "B",
-  "marks": 28,
-  "calculator": true,
-  "topic": 2,
-  "subtopic": "AHL 2.12",
-  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
-  "difficulty": "Hard",
-  "pdfFile": "2022-May-P3-TZ1.pdf",
-  "pdfPage": 5,
-  "msFile": "2022-May-P3-TZ1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2022-May-P3-TZ1_p6.png"
-  ],
-  "statementLatex": "**This question asks you to explore cubic polynomials of the form $(x-r)(x^2-2ax+a^2+b^2)$ for $x\\in\\mathbb{R}$ and corresponding cubic equations with one real root and two complex roots of the form $(z-r)(z^2-2az+a^2+b^2)=0$ for $z\\in\\mathbb{C}$.**",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "In parts (a), (b), (c), let $r=1$, $a=4$ and $b=1$. Consider $(z-1)(z^2-8z+17)=0$ for $z\\in\\mathbb{C}$. Given that $1$ and $4+i$ are roots, write down the third root."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Verify that the mean of the two complex roots is $4$."
-   },
-   {
-    "label": "(b)",
-    "marks": 4,
-    "promptLatex": "Consider $f(x)=(x-1)(x^2-8x+17)$. Show that the line $y=x-1$ is tangent to the curve $y=f(x)$ at the point $\\mathrm A(4,3)$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Sketch the curve $y=f(x)$ and the tangent to the curve at point $\\mathrm A$, clearly showing where the tangent crosses the $x$-axis."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 2,
-    "promptLatex": "Consider $g(x)=(x-r)(x^2-2ax+a^2+b^2)$ where $r,a\\in\\mathbb{R}$ and $b>0$. Show that $g'(x)=2(x-r)(x-a)+x^2-2ax+a^2+b^2$."
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 6,
-    "promptLatex": "Hence, or otherwise, prove that the tangent to the curve $y=g(x)$ at the point $\\mathrm A(a,g(a))$ intersects the $x$-axis at the point $\\mathrm R(r,0)$."
-   },
-   {
-    "label": "(e)",
-    "marks": 1,
-    "promptLatex": "The equation $(z-r)(z^2-2az+a^2+b^2)=0$ has roots $r$ and $a\\pm bi$. Deduce from part (d)(i) that the complex roots can be expressed as $a\\pm i\\sqrt{g'(a)}$."
-   },
-   {
-    "label": "(f)(i)",
-    "marks": 4,
-    "promptLatex": "The diagram shows the curve $y=(x-r)(x^2-2ax+a^2+16)$ with its tangent at $\\mathrm A(a,80)$; both meet the $x$-axis at $\\mathrm R(-2,0)$. The points $\\mathrm C_1\\big(a,\\sqrt{g'(a)}\\big)$ and $\\mathrm C_2\\big(a,-\\sqrt{g'(a)}\\big)$ are also shown. Use the diagram to determine the roots of the corresponding equation $(z-r)(z^2-2az+a^2+16)=0$."
-   },
-   {
-    "label": "(f)(ii)",
-    "marks": 1,
-    "promptLatex": "State the coordinates of $\\mathrm C_2$."
-   },
-   {
-    "label": "(g)(i)",
-    "marks": 2,
-    "promptLatex": "Consider the curve $y=(x-r)(x^2-2ax+a^2+b^2)$ for $a\\ne r$, $b>0$. It has a point of inflexion at point $\\mathrm P$. Show that the $x$-coordinate of $\\mathrm P$ is $\\frac13(2a+r)$. You are **not** required to demonstrate a change in concavity."
-   },
-   {
-    "label": "(g)(ii)",
-    "marks": 1,
-    "promptLatex": "Hence describe numerically the horizontal position of point $\\mathrm P$ relative to the horizontal positions of the points $\\mathrm R$ and $\\mathrm A$."
-   },
-   {
-    "label": "(h)(i)",
-    "marks": 2,
-    "promptLatex": "Consider the special case $a=r$ and $b>0$. Sketch the curve $y=(x-r)(x^2-2ax+a^2+b^2)$ for $a=r=1$ and $b=2$."
-   },
-   {
-    "label": "(h)(ii)",
-    "marks": 1,
-    "promptLatex": "For $a=r$ and $b>0$, state in terms of $r$ the coordinates of points $\\mathrm P$ and $\\mathrm A$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Conjugate root",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "Complex roots occur in conjugate pairs, so the third root is $4-i$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Mean of the complex roots",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$\\frac12\\big((4+i)+(4-i)\\big)=4$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Product rule",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$f'(x)=(x-1)(2x-8)+x^2-8x+17=3x^2-18x+25$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Gradient and equation of the tangent at $x=4$",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$f'(4)=48-72+25=1$, so the tangent is $y-3=1(x-4)$, i.e. $y=x-1$. *(Alternatively set $f(x)=x-1$: $(x-1)(x-4)^2=0$, and $x=4$ is a double root, so the line is tangent at $\\mathrm A(4,3)$.)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Sketch",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "A positive cubic with $x$-intercept at $x=1$ and a local maximum and local minimum in the first quadrant, both to the left of $\\mathrm A$. The tangent through $\\mathrm A(4,3)$ crosses the $x$-axis at the same point $(1,0)$ as the curve.",
-    "gdcTip": "Plot $y=f(x)$ and $y=x-1$ on the GDC to see the shape."
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Product rule",
-    "marks": [
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$g'(x)=(x-r)(2x-2a)+x^2-2ax+a^2+b^2=2(x-r)(x-a)+x^2-2ax+a^2+b^2$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Value and gradient at $x=a$",
-    "marks": [
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "$g(a)=b^2(a-r)$ and $g'(a)=b^2$ (the quadratic factor equals $b^2$ at $x=a$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Equation of the tangent",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$y-b^2(a-r)=b^2(x-a)\\Rightarrow y=b^2(x-r)$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Where it meets the $x$-axis",
-    "marks": [
-     "M1",
-     "R1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "Set $y=0$: $b^2(x-r)=0$ and since $b>0$, $x=r$. The tangent meets the $x$-axis at $\\mathrm R(r,0)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Complex roots",
-    "marks": [
-     "R1",
-     "AG"
-    ],
-    "contentLatex": "$g'(a)=b^2$ and $b>0$ gives $b=\\sqrt{g'(a)}$, so the complex roots $a\\pm bi$ are $a\\pm i\\sqrt{g'(a)}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(i)",
-    "title": "Use the diagram",
-    "marks": [
-     "A1",
-     "(M1)"
-    ],
-    "contentLatex": "$b^2=16$ so $b=4$. The tangent has gradient $g'(a)=b^2=16$ and passes through $\\mathrm R(-2,0)$ and $\\mathrm A(a,80)$: $$\\frac{80}{a+2}=16\\ \\Rightarrow\\ a=3$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(i)",
-    "title": "State the roots",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$$z=-2,\\qquad z=3\\pm4i$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(ii)",
-    "title": "Coordinates of $\\mathrm C_2$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\mathrm C_2=(a,-\\sqrt{g'(a)})=(3,-4)$",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(i)",
-    "title": "Second derivative",
-    "marks": [
-     "M1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$g''(x)=2(x-a)+2(x-r)+2x-2a=6x-2r-4a$. Setting $g''(x)=0$ gives $3x=2a+r$, so $x=\\frac13(2a+r)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(ii)",
-    "title": "Horizontal position",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "P is **two-thirds of the horizontal distance from $\\mathrm R$ to $\\mathrm A$**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(h)(i)",
-    "title": "Sketch for $a=r=1$, $b=2$",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$y=(x-1)(x^2-2x+5)$: a positive cubic with **no stationary points** and a non-stationary point of inflexion at $x=1$ (it looks almost linear), crossing the $x$-axis at $x=1$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(h)(ii)",
-    "title": "Coordinates",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "When $a=r$, $x_\\mathrm P=\\frac13(2r+r)=r$, so $$\\mathrm P=\\mathrm A=(r,0)$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $4-i$ &nbsp; (f) roots $-2,\\ 3\\pm4i$; $\\mathrm C_2=(3,-4)$ &nbsp; (g) $x_\\mathrm P=\\tfrac13(2a+r)$, two-thirds of the way from R to A &nbsp; (h) $\\mathrm P=\\mathrm A=(r,0)$",
-  "msNotes": "In (c), condone a sketch where the local minimum and A nearly coincide. In (g)(ii), non-numerical statements such as 'between R and A, closer to A' score A0. In (h)(ii) the MS gives $(r,0)$ for both points.",
-  "secondarySubtopics": [
-   "AHL 1.12",
-   "SL 5.4",
-   "SL 5.7"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-May-P3-TZ2-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P3 TZ2 · Q1",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ2",
-  "qnum": 1,
-  "section": "B",
-  "marks": 28,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "AHL 5.14",
-  "archetype": "Implicit Differentiation & Related Rates",
-  "difficulty": "Hard",
-  "pdfFile": "2022-May-P3-TZ2.pdf",
-  "pdfPage": 3,
-  "msFile": "2022-May-P3-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "**This question asks you to explore properties of a family of curves of the type $y^2=x^3+ax+b$ for various values of $a$ and $b$, where $a,b\\in\\mathbb{N}$.**",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "On the same set of axes, sketch the following curves for $-2\\le x\\le2$ and $-2\\le y\\le2$, clearly indicating any points of intersection with the coordinate axes: $y^2=x^3$, $x\\ge0$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Sketch $y^2=x^3+1$, $x\\ge-1$ on the same axes."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "Write down the coordinates of the two points of inflexion on the curve $y^2=x^3+1$."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "By considering each curve from part (a), identify two key features that would distinguish one curve from the other."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Now consider curves of the form $y^2=x^3+b$, for $x\\ge-\\sqrt[3]b$, where $b\\in\\mathbb{Z}^+$. By varying the value of $b$, suggest two key features common to these curves."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 3,
-    "promptLatex": "Next, consider the curve $y^2=x^3+x$, $x\\ge0$. Show that $\\dfrac{dy}{dx}=\\pm\\dfrac{3x^2+1}{2\\sqrt{x^3+x}}$, for $x>0$."
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 1,
-    "promptLatex": "Hence deduce that the curve $y^2=x^3+x$ has no local minimum or maximum points."
-   },
-   {
-    "label": "(e)",
-    "marks": 7,
-    "promptLatex": "The curve $y^2=x^3+x$ has two points of inflexion. Due to the symmetry of the curve these points have the same $x$-coordinate. Find the value of this $x$-coordinate, giving your answer in the form $x=\\sqrt{\\dfrac{p\\sqrt3+q}{r}}$, where $p,q,r\\in\\mathbb{Z}$."
-   },
-   {
-    "label": "(f)(i)",
-    "marks": 2,
-    "promptLatex": "$\\mathrm P(x,y)$ is a rational point on a curve if $x$ and $y$ are rational numbers. The tangent to the curve $y^2=x^3+ax+b$ at a rational point $\\mathrm P$ intersects the curve at another rational point $\\mathrm Q$. Let $C$ be the curve $y^2=x^3+2$, for $x\\ge-\\sqrt[3]2$. The rational point $\\mathrm P(-1,-1)$ lies on $C$. Find the equation of the tangent to $C$ at $\\mathrm P$."
-   },
-   {
-    "label": "(f)(ii)",
-    "marks": 2,
-    "promptLatex": "Hence, find the coordinates of the rational point $\\mathrm Q$ where this tangent intersects $C$, expressing each coordinate as a fraction."
-   },
-   {
-    "label": "(g)",
-    "marks": 5,
-    "promptLatex": "The point $\\mathrm S(-1,1)$ also lies on $C$. The line $[\\mathrm{QS}]$ intersects $C$ at a further point. Determine the coordinates of this point."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Sketch $y^2=x^3$",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "A curve symmetric about the $x$-axis for $x\\ge0$ with a **cusp (sharp point) at $(0,0)$**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Sketch $y^2=x^3+1$",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "A curve symmetric about the $x$-axis for $x\\ge-1$, crossing the $x$-axis at $(-1,0)$ with a vertical tangent there, and the $y$-axis at $(0,\\pm1)$. The two curves approach each other for large $x$.",
-    "gdcTip": "Plot $y=\\pm\\sqrt{x^3}$ and $y=\\pm\\sqrt{x^3+1}$ on the GDC."
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Inflexion points",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$$(0,1)\\ \\text{and}\\ (0,-1)$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Distinguishing features (any two)",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$y^2=x^3$ has a cusp at the origin; the domains differ; $y^2=x^3+1$ has points of inflexion but the other does not; they have different $x$- and $y$-intercepts.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Common features (any two)",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "e.g. all curves are symmetric about the $x$-axis ($y=0$); all have exactly one $x$-intercept (with a vertical tangent) and two $y$-intercepts; as $x\\to\\infty$, $y^2=x^3+b$ is approximated by $y^2=x^3$; all have the same range; all have two points of inflexion.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Implicit differentiation",
-    "marks": [
-     "M1",
-     "A1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$2y\\dfrac{dy}{dx}=3x^2+1\\Rightarrow\\dfrac{dy}{dx}=\\dfrac{3x^2+1}{2y}=\\pm\\dfrac{3x^2+1}{2\\sqrt{x^3+x}}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "No stationary points",
-    "marks": [
-     "R1",
-     "AG"
-    ],
-    "contentLatex": "Stationary points need $\\frac{dy}{dx}=0$, i.e. $3x^2+1=0$, which has no real solution, so there are no local maxima or minima.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Differentiate implicitly again",
-    "marks": [
-     "M1",
-     "A1",
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "$$2\\left(\\frac{dy}{dx}\\right)^2+2y\\frac{d^2y}{dx^2}=6x$$ and set $\\dfrac{d^2y}{dx^2}=0$, so $\\left(\\dfrac{dy}{dx}\\right)^2=3x$, i.e. $\\dfrac{(3x^2+1)^2}{4(x^3+x)}=3x$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Form and solve the quartic",
-    "marks": [
-     "A1",
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$12x(x+x^3)=(1+3x^2)^2\\ \\Rightarrow\\ 3x^4+6x^2-1=0\\ \\Rightarrow\\ x^2=\\frac{-6+\\sqrt{48}}{6}=\\frac{2\\sqrt3-3}{3}$$ so $$x=\\sqrt{\\frac{2\\sqrt3-3}{3}}\\qquad(p=2,\\ q=-3,\\ r=3)$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(i)",
-    "title": "Tangent at $\\mathrm P(-1,-1)$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$2y\\frac{dy}{dx}=3x^2\\Rightarrow\\frac{dy}{dx}=\\frac{3}{-2}=-\\frac32$, so $$y+1=-\\tfrac32(x+1)\\ \\Rightarrow\\ y=-1.5x-2.5$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(ii)",
-    "title": "Intersect with $y^2=x^3+2$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "Solving simultaneously gives $$\\mathrm Q=\\left(\\frac{17}4,\\ -\\frac{71}8\\right)$$",
-    "gdcTip": "Use the GDC to solve $(-1.5x-2.5)^2=x^3+2$; the roots are $x=-1$ (double) and $x=4.25$."
-   },
-   {
-    "part": "(g)",
-    "title": "Line through $\\mathrm Q$ and $\\mathrm S$",
-    "marks": [
-     "(M1)",
-     "(A1)"
-    ],
-    "contentLatex": "Gradient $=\\dfrac{1-(-71/8)}{-1-17/4}=-\\dfrac{79}{42}$, so $y-1=-\\dfrac{79}{42}(x+1)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)",
-    "title": "Intersect with $C$",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "Solve with $y^2=x^3+2$: the third root is $x=\\dfrac{127}{441}\\approx0.288$, giving $$\\left(\\frac{127}{441},\\ -\\frac{13175}{9261}\\right)\\approx(0.288,\\,-1.42)$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b)(i) $(0,\\pm1)$ &nbsp; (e) $x=\\sqrt{\\frac{2\\sqrt3-3}{3}}$ &nbsp; (f) tangent $y=-1.5x-2.5$, $\\mathrm Q=\\left(\\frac{17}4,-\\frac{71}8\\right)$ &nbsp; (g) $\\left(\\frac{127}{441},-\\frac{13175}{9261}\\right)$",
-  "msNotes": "Accept any integer multiple of $p,q,r$ in (e) (e.g. $4,-6,6$). In (a), award A1A1A1A0 if the graphs 'merge' or are discontinuous at the $x$-axis but otherwise correct; sketches on separate axes earn at most 2 marks.",
-  "secondarySubtopics": [
-   "SL 5.7",
-   "SL 5.4"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-May-P3-TZ2-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 May P3 TZ2 · Q2",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ2",
-  "qnum": 2,
-  "section": "B",
-  "marks": 27,
-  "calculator": true,
-  "topic": 2,
-  "subtopic": "AHL 2.12",
-  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
-  "difficulty": "Hard",
-  "pdfFile": "2022-May-P3-TZ2.pdf",
-  "pdfPage": 5,
-  "msFile": "2022-May-P3-TZ2-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "**This question asks you to investigate conditions for the existence of complex roots of polynomial equations of degree $3$ and $4$.**",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "The cubic equation $x^3+px^2+qx+r=0$, where $p,q,r\\in\\mathbb{R}$, has roots $\\alpha,\\beta,\\gamma$. By expanding $(x-\\alpha)(x-\\beta)(x-\\gamma)$ show that $p=-(\\alpha+\\beta+\\gamma)$, $q=\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha$, $r=-\\alpha\\beta\\gamma$."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 3,
-    "promptLatex": "Show that $p^2-2q=\\alpha^2+\\beta^2+\\gamma^2$."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 3,
-    "promptLatex": "Hence show that $(\\alpha-\\beta)^2+(\\beta-\\gamma)^2+(\\gamma-\\alpha)^2=2p^2-6q$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Given that $p^2<3q$, deduce that $\\alpha,\\beta$ and $\\gamma$ cannot all be real."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Consider the equation $x^3-7x^2+qx+1=0$, where $q\\in\\mathbb{R}$. Using the result from part (c), show that when $q=17$, this equation has at least one complex root."
-   },
-   {
-    "label": "(e)(i)",
-    "marks": 2,
-    "promptLatex": "Noah believes that if $p^2\\ge3q$ then $\\alpha,\\beta,\\gamma$ are all real. By varying the value of $q$ in the equation $x^3-7x^2+qx+1=0$, determine the smallest positive integer value of $q$ required to show that Noah is incorrect."
-   },
-   {
-    "label": "(e)(ii)",
-    "marks": 1,
-    "promptLatex": "Explain why the equation will have at least one real root for all values of $q$."
-   },
-   {
-    "label": "(f)(i)",
-    "marks": 3,
-    "promptLatex": "Now consider $x^4+px^3+qx^2+rx+s=0$ with roots $\\alpha,\\beta,\\gamma,\\delta$, where $p=-(\\alpha+\\beta+\\gamma+\\delta)$ and $q=\\alpha\\beta+\\alpha\\gamma+\\alpha\\delta+\\beta\\gamma+\\beta\\delta+\\gamma\\delta$. Find an expression for $\\alpha^2+\\beta^2+\\gamma^2+\\delta^2$ in terms of $p$ and $q$."
-   },
-   {
-    "label": "(f)(ii)",
-    "marks": 1,
-    "promptLatex": "Hence state a condition in terms of $p$ and $q$ that would imply $x^4+px^3+qx^2+rx+s=0$ has at least one complex root."
-   },
-   {
-    "label": "(g)",
-    "marks": 1,
-    "promptLatex": "Use your result from part (f)(ii) to show that the equation $x^4-2x^3+3x^2-4x+5=0$ has at least one complex root."
-   },
-   {
-    "label": "(h)(i)",
-    "marks": 1,
-    "promptLatex": "The equation $x^4-9x^3+24x^2+22x-12=0$ has one integer root. State what the result in part (f)(ii) tells us when considering this equation."
-   },
-   {
-    "label": "(h)(ii)",
-    "marks": 1,
-    "promptLatex": "Write down the integer root of this equation."
-   },
-   {
-    "label": "(h)(iii)",
-    "marks": 4,
-    "promptLatex": "By writing $x^4-9x^3+24x^2+22x-12$ as a product of one linear and one cubic factor, prove that the equation has at least one complex root."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Expand $(x-\\alpha)(x-\\beta)(x-\\gamma)$",
-    "marks": [
-     "M1",
-     "A1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$x^3-(\\alpha+\\beta+\\gamma)x^2+(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)x-\\alpha\\beta\\gamma$$ Comparing coefficients with $x^3+px^2+qx+r$ gives the three results.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Expand $p^2$",
-    "marks": [
-     "(A1)",
-     "(M1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$p^2-2q=(\\alpha+\\beta+\\gamma)^2-2(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)=\\alpha^2+\\beta^2+\\gamma^2$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Expand the squared differences",
-    "marks": [
-     "(M1)",
-     "A1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$(\\alpha-\\beta)^2+(\\beta-\\gamma)^2+(\\gamma-\\alpha)^2=2(\\alpha^2+\\beta^2+\\gamma^2)-2(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)=2(p^2-2q)-2q=2p^2-6q$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Use the sign of $2p^2-6q$",
-    "marks": [
-     "A1",
-     "R1",
-     "AG"
-    ],
-    "contentLatex": "$p^2<3q\\Rightarrow2p^2-6q<0$, so $(\\alpha-\\beta)^2+(\\beta-\\gamma)^2+(\\gamma-\\alpha)^2<0$. If all roots were real this sum of squares would be $\\ge0$, so the roots cannot all be real.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Compare $p^2$ and $3q$",
-    "marks": [
-     "A1",
-     "R1"
-    ],
-    "contentLatex": "$p=-7$ so $p^2=49$, and $3q=51$. Since $p^2<3q$, there is at least one complex root.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(i)",
-    "title": "Vary $q$ on the GDC",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$p^2\\ge3q$ needs $q\\le16$. Graphing $y=x^3-7x^2+qx+1$ for decreasing $q$, the smallest positive integer for which the equation still has complex roots (the local minimum stays above the $x$-axis) is $$q=12$$ so Noah is wrong.",
-    "gdcTip": "Plot $x^3-7x^2+qx+1$ with a slider (or table) for $q$ and check the number of $x$-intercepts."
-   },
-   {
-    "part": "(e)(ii)",
-    "title": "At least one real root",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "Complex roots come in conjugate pairs, so a cubic always has at least one real root (equivalently, a cubic curve always crosses the $x$-axis).",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(i)",
-    "title": "Expand $(\\alpha+\\beta+\\gamma+\\delta)^2$",
-    "marks": [
-     "(M1)",
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$$p^2=\\alpha^2+\\beta^2+\\gamma^2+\\delta^2+2q\\ \\Rightarrow\\ \\alpha^2+\\beta^2+\\gamma^2+\\delta^2=p^2-2q$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(ii)",
-    "title": "Condition",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "If $p^2<2q$ then $\\alpha^2+\\beta^2+\\gamma^2+\\delta^2<0$, which is impossible for real roots, so at least one root is complex.",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)",
-    "title": "Test the quartic",
-    "marks": [
-     "R1",
-     "AG"
-    ],
-    "contentLatex": "$p=-2$, $q=3$: $p^2=4<2q=6$, so there is at least one complex root.",
-    "gdcTip": null
-   },
-   {
-    "part": "(h)(i)",
-    "title": "Test the new quartic",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "$p=-9$, $q=24$: $p^2=81\\ge2q=48$, so nothing can be deduced.",
-    "gdcTip": null
-   },
-   {
-    "part": "(h)(ii)",
-    "title": "Integer root",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "Testing $x=-1$: $1+9+24-22-12=0$, so the integer root is $x=-1$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(h)(iii)",
-    "title": "Factorise and test the cubic",
-    "marks": [
-     "M1",
-     "A1",
-     "A1",
-     "R1"
-    ],
-    "contentLatex": "$$x^4-9x^3+24x^2+22x-12=(x+1)(x^3-10x^2+34x-12)$$ For the cubic, $p=-10$, $q=34$: $p^2=100<3q=102$, so by part (c) the cubic has at least one complex root, and therefore so does the quartic.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(d) $p^2=49<51=3q$ &nbsp; (e)(i) $q=12$ &nbsp; (f)(i) $p^2-2q$; condition $p^2<2q$ &nbsp; (h) integer root $-1$; cubic factor $x^3-10x^2+34x-12$ has $p^2<3q$",
-  "msNotes": "In (a) candidates who do not include the AG lines can still score full marks. Condone strict inequality in (c). In (h)(i) no follow-through is allowed for the R1.",
-  "secondarySubtopics": [
-   "AHL 1.12"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-Nov-P3-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P3 · Q1",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P3",
-  "tz": "TZ0",
-  "qnum": 1,
-  "section": "B",
-  "marks": 28,
-  "calculator": true,
-  "topic": 1,
-  "subtopic": "AHL 1.15",
-  "archetype": "Proof by Induction & Contradiction",
-  "difficulty": "Hard",
-  "pdfFile": "2022-Nov-P3.pdf",
-  "pdfPage": 3,
-  "msFile": "2022-Nov-P3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "**In this question you will investigate series of the form $\\displaystyle\\sum_{i=1}^{n}i^q=1^q+2^q+3^q+\\dots+n^q$ where $n,q\\in\\mathbb{Z}^+$, and use various methods to find polynomials, in terms of $n$, for such series.**",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "When $q=1$, the series $\\sum_{i=1}^{n}i^q$ is arithmetic. Show that $\\displaystyle\\sum_{i=1}^{n}i=\\tfrac12n(n+1)$."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "Consider $q=2$. The table gives $n^2$ and $\\sum_{i=1}^{n}i^2$ for $n=1,2,3$: for $n=1$ they are $1$ and $1$; for $n=2$ they are $4$ and $5$; for $n=3$ they are $9$ and $p$. Write down the value of $p$."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 3,
-    "promptLatex": "The sum of the first $n$ square numbers can be expressed as a cubic polynomial with three terms $\\sum_{i=1}^{n}i^2=a_1n+a_2n^2+a_3n^3$ where $a_1,a_2,a_3\\in\\mathbb{Q}^+$. Hence, write down a system of three linear equations in $a_1,a_2,a_3$."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 2,
-    "promptLatex": "Hence, find the values of $a_1$, $a_2$ and $a_3$."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "Consider the function $f(x)=1+x+x^2+\\dots+x^n$, $n\\in\\mathbb{Z}^+$. Show that $xf'(x)=x+2x^2+3x^3+\\dots+nx^n$."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 2,
-    "promptLatex": "Let $f_1(x)=xf'(x)$ and consider the family $f_2(x)=xf_1'(x)$, $f_3(x)=xf_2'(x)$, $\\dots$, $f_q(x)=xf_{q-1}'(x)$. Show that $f_2(x)=\\sum_{i=1}^{n}i^2x^i$."
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 6,
-    "promptLatex": "Prove by mathematical induction that $f_q(x)=\\sum_{i=1}^{n}i^qx^i$, $q\\in\\mathbb{Z}^+$."
-   },
-   {
-    "label": "(d)(iii)",
-    "marks": 1,
-    "promptLatex": "Using sigma notation, write down an expression for $f_q(1)$."
-   },
-   {
-    "label": "(e)",
-    "marks": 2,
-    "promptLatex": "By considering $f(x)=1+x+x^2+\\dots+x^n$ as a geometric series, for $x\\ne1$, show that $f(x)=\\dfrac{x^{n+1}-1}{x-1}$."
-   },
-   {
-    "label": "(f)",
-    "marks": 3,
-    "promptLatex": "For $x\\ne1$, show that $f_1(x)=\\dfrac{nx^{n+2}-(n+1)x^{n+1}+x}{(x-1)^2}$."
-   },
-   {
-    "label": "(g)(i)",
-    "marks": 1,
-    "promptLatex": "Show that $\\displaystyle\\lim_{x\\to1}f_1(x)$ is in indeterminate form."
-   },
-   {
-    "label": "(g)(ii)",
-    "marks": 5,
-    "promptLatex": "Hence, by applying l'Hôpital's rule, show that $\\displaystyle\\lim_{x\\to1}f_1(x)=\\tfrac12n(n+1)$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Arithmetic series",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$u_1=1$, $d=1$: $$S_n=\\frac n2\\big(2\\times1+(n-1)\\times1\\big)=\\frac n2(1+n)$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Add the third square",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$p=1+4+9=14$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Substitute $n=1,2,3$",
-    "marks": [
-     "A1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$$a_1+a_2+a_3=1,\\qquad 2a_1+4a_2+8a_3=5,\\qquad 3a_1+9a_2+27a_3=14$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Solve the system",
-    "marks": [
-     "A2"
-    ],
-    "contentLatex": "$$a_1=\\tfrac16,\\qquad a_2=\\tfrac12,\\qquad a_3=\\tfrac13$$",
-    "gdcTip": "Use *Simultaneous equation solver* (3 unknowns) on the GDC."
-   },
-   {
-    "part": "(c)",
-    "title": "Differentiate and multiply by $x$",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$f'(x)=1+2x+3x^2+\\dots+nx^{n-1}\\Rightarrow xf'(x)=x+2x^2+3x^3+\\dots+nx^n$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Apply the operator to $f_1$",
-    "marks": [
-     "A1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$f_1(x)=\\sum_{i=1}^{n}ix^i\\Rightarrow f_1'(x)=\\sum i^2x^{i-1}$, so $$f_2(x)=xf_1'(x)=\\sum_{i=1}^{n}i^2x^i$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Base case $q=1$",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "$f_1(x)=x+2x^2+\\dots+nx^n=\\sum_{i=1}^{n}ix^i$ by part (c).",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Assume true for $q=k$",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Assume $f_k(x)=\\sum_{i=1}^{n}i^kx^i$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Show $q=k+1$",
-    "marks": [
-     "M1",
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$$f_{k+1}(x)=xf_k'(x)=x\\sum_{i=1}^{n}i^{k+1}x^{i-1}=\\sum_{i=1}^{n}i^{k+1}x^i$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Conclude",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "True for $q=1$, and true for $q=k+1$ whenever true for $q=k$, so true for all $q\\in\\mathbb{Z}^+$ by induction.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(iii)",
-    "title": "Set $x=1$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$$f_q(1)=\\sum_{i=1}^{n}i^q=1^q+2^q+\\dots+n^q$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Geometric series",
-    "marks": [
-     "M1",
-     "R1",
-     "AG"
-    ],
-    "contentLatex": "First term $1$, ratio $x$ and $n+1$ terms: $$f(x)=\\frac{1\\cdot(x^{n+1}-1)}{x-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Differentiate $f(x)$ with the quotient rule",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$$f'(x)=\\frac{(n+1)x^n(x-1)-(x^{n+1}-1)}{(x-1)^2}=\\frac{nx^{n+1}-(n+1)x^n+1}{(x-1)^2}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Multiply by $x$",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$f_1(x)=xf'(x)=\\frac{nx^{n+2}-(n+1)x^{n+1}+x}{(x-1)^2}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(i)",
-    "title": "Indeterminate form",
-    "marks": [
-     "R1"
-    ],
-    "contentLatex": "As $x\\to1$ the numerator $\\to n-(n+1)+1=0$ and the denominator $\\to0$, so $\\lim f_1(x)$ is of the form $\\frac00$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(ii)",
-    "title": "First application of l'Hôpital",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$$\\lim_{x\\to1}\\frac{n(n+2)x^{n+1}-(n+1)^2x^n+1}{2(x-1)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(ii)",
-    "title": "Still $\\frac00$: apply again",
-    "marks": [
-     "R1",
-     "M1"
-    ],
-    "contentLatex": "The numerator $\\to n(n+2)-(n+1)^2+1=0$ again, so differentiate numerator and denominator once more: $$\\lim_{x\\to1}\\frac{n(n+2)(n+1)x^n-n(n+1)^2x^{n-1}}{2}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(ii)",
-    "title": "Evaluate",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$=\\frac{n(n+1)\\big((n+2)-(n+1)\\big)}{2}=\\frac12n(n+1)$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $p=14$; $a_1=\\frac16,\\ a_2=\\frac12,\\ a_3=\\frac13$ &nbsp; (e) $f(x)=\\frac{x^{n+1}-1}{x-1}$ &nbsp; (g) $\\lim_{x\\to1}f_1(x)=\\frac12n(n+1)$",
-  "msNotes": "A numerical verification in (a) earns A0. In (d)(ii) the final R1 needs three of the previous five marks. In (g) the limit must be referred to explicitly for the R1 marks.",
-  "secondarySubtopics": [
-   "SL 1.2",
-   "AHL 1.16",
-   "AHL 5.13"
-  ]
- },
- {
-  "id": "math-aa-hl-2022-Nov-P3-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2022 Nov P3 · Q2",
-  "sourceType": "past-paper",
-  "year": 2022,
-  "session": "Nov",
-  "paper": "P3",
-  "tz": "TZ0",
-  "qnum": 2,
-  "section": "B",
-  "marks": 27,
-  "calculator": true,
-  "topic": 5,
-  "subtopic": "AHL 5.16",
-  "archetype": "Volumes of Revolution",
-  "difficulty": "Hard",
-  "pdfFile": "2022-Nov-P3.pdf",
-  "pdfPage": 4,
-  "msFile": "2022-Nov-P3-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2022-Nov-P3_p4.png",
-   "assets/pages/math-aa/2022-Nov-P3_p5.png"
-  ],
-  "statementLatex": "**In this question you will investigate curved surface areas and use calculus to derive key formulae used in geometry.**\n\nConsider the straight line from the origin, $y=mx$, where $0\\le x\\le h$ and $m,h$ are positive constants (see diagram). When this line is rotated through $360^\\circ$ about the $x$-axis, a cone is formed with a curved surface area $A$ given by $A=2\\pi\\displaystyle\\int_0^hy\\sqrt{1+m^2}\\,dx$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Consider the line $y=mx$, $0\\le x\\le h$, where $m,h$ are positive constants. When rotated through $360^\\circ$ about the $x$-axis it forms a cone with curved surface area $A=2\\pi\\int_0^hy\\sqrt{1+m^2}\\,dx$. Given that $m=2$ and $h=3$, show that $A=18\\sqrt5\\,\\pi$."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "Now consider the general cone formed by rotating $y=mx$, $0\\le x\\le h$. Deduce an expression for the radius of this cone, $r$, in terms of $h$ and $m$."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "Deduce an expression for the slant height $l$ in terms of $h$ and $m$."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 3,
-    "promptLatex": "Hence, by using the above integral, show that $A=\\pi rl$."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Consider the semi-circle with radius $r$ defined by $y=\\sqrt{r^2-x^2}$, where $-r\\le x\\le r$. Find an expression for $\\dfrac{dy}{dx}$."
-   },
-   {
-    "label": "(d)",
-    "marks": 4,
-    "promptLatex": "A differentiable curve $y=f(x)$, $x_1\\le x\\le x_2$, $y\\ge0$, rotated through $360^\\circ$ about the $x$-axis forms a surface of area $A=2\\pi\\int_{x_1}^{x_2}y\\sqrt{1+\\left(\\dfrac{dy}{dx}\\right)^2}\\,dx$. A sphere is formed by rotating the semi-circle $y=\\sqrt{r^2-x^2}$ through $360^\\circ$ about the $x$-axis. Show by integration that the surface area of this sphere is $4\\pi r^2$."
-   },
-   {
-    "label": "(e)(i)",
-    "marks": 2,
-    "promptLatex": "Let $f(x)=\\sqrt{r^2-x^2}$ where $-r\\le x\\le r$. The graph of $y=f(x)$ is transformed to the graph of $y=f(kx)$, $k>0$, forming a semi-ellipse. Describe this geometric transformation."
-   },
-   {
-    "label": "(e)(ii)",
-    "marks": 1,
-    "promptLatex": "Write down the $x$-intercepts of the graph $y=f(kx)$ in terms of $r$ and $k$."
-   },
-   {
-    "label": "(e)(iii)",
-    "marks": 2,
-    "promptLatex": "For $y=f(kx)$, find an expression for $\\dfrac{dy}{dx}$ in terms of $x$, $r$ and $k$."
-   },
-   {
-    "label": "(e)(iv)",
-    "marks": 4,
-    "promptLatex": "The semi-ellipse $y=f(kx)$ is rotated $360^\\circ$ about the $x$-axis to form an ellipsoid. Find an expression in terms of $r$ and $k$ for the surface area $A$ of the ellipsoid. Give your answer in the form $2\\pi\\int_{x_1}^{x_2}\\sqrt{p(x)}\\,dx$, where $p(x)$ is a polynomial."
-   },
-   {
-    "label": "(e)(v)",
-    "marks": 4,
-    "promptLatex": "Planet Earth can be modelled as an ellipsoid with an axis of rotational symmetry from the North Pole to the South Pole. The distance from the North Pole to the South Pole is $12\\,714$ km and the diameter of the equator is $12\\,756$ km. By choosing suitable values for $r$ and $k$, find the surface area of Earth in $\\text{km}^2$ correct to $4$ significant figures. Give your answer in the form $a\\times10^q$ where $1\\le a<10$ and $q\\in\\mathbb{Z}^+$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Substitute $y=2x$",
-    "marks": [
-     "(A1)",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$A=2\\pi\\int_0^3 2x\\sqrt{1+2^2}\\,dx=4\\pi\\sqrt5\\int_0^3x\\,dx=4\\pi\\sqrt5\\left[\\tfrac{x^2}{2}\\right]_0^3=18\\sqrt5\\,\\pi$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Radius",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "The radius is the height of the line at $x=h$: $$r=mh$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Slant height",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "By Pythagoras, $l=\\sqrt{h^2+r^2}=\\sqrt{h^2+h^2m^2}=h\\sqrt{1+m^2}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Integrate",
-    "marks": [
-     "(A1)",
-     "(M1)"
-    ],
-    "contentLatex": "$$A=2\\pi\\int_0^hmx\\sqrt{1+m^2}\\,dx=2\\pi m\\sqrt{1+m^2}\\left[\\tfrac{x^2}{2}\\right]_0^h=\\pi h^2m\\sqrt{1+m^2}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Recognise $rl$",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$A=\\pi(mh)\\left(h\\sqrt{1+m^2}\\right)=\\pi rl$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Chain rule",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$\\frac{dy}{dx}=\\tfrac12(r^2-x^2)^{-\\frac12}(-2x)=-\\frac{x}{\\sqrt{r^2-x^2}}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Substitute into the area formula",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$A=2\\pi\\int_{-r}^{r}\\sqrt{r^2-x^2}\\sqrt{1+\\frac{x^2}{r^2-x^2}}\\,dx$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Simplify and integrate",
-    "marks": [
-     "M1",
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$\\sqrt{r^2-x^2}\\cdot\\sqrt{\\dfrac{r^2}{r^2-x^2}}=r$, so $$A=2\\pi\\int_{-r}^{r}r\\,dx=2\\pi r[x]_{-r}^{r}=4\\pi r^2$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(i)",
-    "title": "Describe the transformation",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "A **horizontal stretch** with scale factor $\\dfrac1k$ (invariant line: the $y$-axis); equivalently a horizontal compression by factor $k$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(ii)",
-    "title": "Intercepts",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$r^2-k^2x^2=0\\Rightarrow x=\\pm\\dfrac rk$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(iii)",
-    "title": "Chain rule",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$\\frac{dy}{dx}=-\\frac{k^2x}{\\sqrt{r^2-k^2x^2}}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(iv)",
-    "title": "Substitute into the area formula",
-    "marks": [
-     "(A1)",
-     "(M1)"
-    ],
-    "contentLatex": "$$A=2\\pi\\int_{-r/k}^{r/k}\\sqrt{r^2-k^2x^2}\\sqrt{1+\\frac{k^4x^2}{r^2-k^2x^2}}\\,dx$$ Combine over the common denominator $r^2-k^2x^2$ and cancel.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(iv)",
-    "title": "State the integral",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$$A=2\\pi\\int_{-r/k}^{r/k}\\sqrt{r^2-k^2x^2+k^4x^2}\\,dx=2\\pi\\int_{-r/k}^{r/k}\\sqrt{r^2+(k^4-k^2)x^2}\\,dx$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(v)",
-    "title": "Choose $r$ and $k$",
-    "marks": [
-     "(A1)",
-     "(A1)"
-    ],
-    "contentLatex": "Equator radius $r=6378$ km. The $x$-intercepts are $\\pm\\frac rk=\\pm6357$ (half the pole-to-pole distance), so $k=\\dfrac{6378}{6357}\\approx1.00330$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(v)",
-    "title": "Evaluate the integral",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$A=2\\pi\\int_{-6357}^{6357}\\sqrt{6378^2+\\left(k^4-k^2\\right)x^2}\\,dx\\approx5.101\\times10^{8}\\ \\text{km}^2$$",
-    "gdcTip": "Enter the integrand in the GDC definite-integral template with the limits $\\pm6357$."
-   }
-  ],
-  "finalAnswerLatex": "(b) $r=mh$, $l=h\\sqrt{1+m^2}$ &nbsp; (c) $\\frac{dy}{dx}=-\\frac{x}{\\sqrt{r^2-x^2}}$ &nbsp; (e)(iv) $2\\pi\\int_{-r/k}^{r/k}\\sqrt{r^2+(k^4-k^2)x^2}\\,dx$ &nbsp; (e)(v) $5.101\\times10^8\\ \\text{km}^2$",
-  "msNotes": "In (e)(v), award A0A1FT(M1)A0 if $r=6357$ is used with $k=0.996707\\ldots$ instead. In (e)(iv) the A1 for correct limits is independent of the (M1).",
-  "secondarySubtopics": [
-   "SL 5.10",
-   "SL 2.11",
-   "AHL 5.14"
-  ]
- }
+  {
+    "id": "math-aa-hl-2021-May-P3-TZ1-Q1",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2021 May P3 TZ1 · Q1",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 1,
+    "section": "B",
+    "marks": 27,
+    "calculator": true,
+    "topic": 5,
+    "subtopic": "SL 5.8",
+    "archetype": "Extrema, Optimization & Inflection",
+    "difficulty": "Hard",
+    "pdfFile": "2021-May-P3-TZ1.pdf",
+    "pdfPage": 3,
+    "msFile": "2021-May-P3-TZ1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/math-aa/2021-May-P3-TZ1_p3.png"
+    ],
+    "statementLatex": "**This question asks you to explore the behaviour and key features of cubic polynomials of the form $x^3-3cx+d$.**\n\nConsider the function $f(x)=x^3-3cx+2$ for $x\\in\\mathbb{R}$ and where $c$ is a parameter, $c\\in\\mathbb{R}$.\n\nThe graphs of $y=f(x)$ for $c=-1$ and $c=0$ are shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 3,
+        "promptLatex": "On separate axes, sketch the graph of $y=f(x)$ for $c=1$, showing the value of the $y$-intercept and the coordinates of any points with zero gradient."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "Repeat for $c=2$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Write down an expression for $f'(x)$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Hence, or otherwise, find the set of values of $c$ such that the graph of $y=f(x)$ has a point of inflexion with zero gradient."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Find the set of values of $c$ such that the graph has one local maximum point and one local minimum point."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 1,
+        "promptLatex": "Find the set of values of $c$ such that the graph has no points where the gradient is equal to zero."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 3,
+        "promptLatex": "Given that the graph of $y=f(x)$ has one local maximum point and one local minimum point, show that the $y$-coordinate of the local maximum point is $2c^{\\frac{3}{2}}+2$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "Show that the $y$-coordinate of the local minimum point is $-2c^{\\frac{3}{2}}+2$."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 2,
+        "promptLatex": "Hence, for $c>0$, find the set of values of $c$ such that the graph of $y=f(x)$ has exactly one $x$-axis intercept."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 2,
+        "promptLatex": "Find the set of values of $c$ such that the graph has exactly two $x$-axis intercepts."
+      },
+      {
+        "label": "(e)(iii)",
+        "marks": 2,
+        "promptLatex": "Find the set of values of $c$ such that the graph has exactly three $x$-axis intercepts."
+      },
+      {
+        "label": "(f)",
+        "marks": 6,
+        "promptLatex": "Consider the function $g(x)=x^3-3cx+d$ for $x\\in\\mathbb{R}$ and where $c,d\\in\\mathbb{R}$. Find all conditions on $c$ and $d$ such that the graph of $y=g(x)$ has exactly one $x$-axis intercept, explaining your reasoning."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Sketch for $c=1$",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$f(x)=x^3-3x+2$: positive cubic through $(0,2)$ with local maximum at $(-1,4)$ and local minimum at $(1,0)$, found from $f'(x)=3x^2-3=0$.",
+        "gdcTip": "Use the GDC to plot and use *Maximum* / *Minimum* to read the turning points."
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Sketch for $c=2$",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$f(x)=x^3-6x+2$: positive cubic through $(0,2)$ with local maximum $\\left(-\\sqrt2,\\,2+4\\sqrt2\\right)$ and local minimum $\\left(\\sqrt2,\\,2-4\\sqrt2\\right)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Differentiate",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$f'(x)=3x^2-3c$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Inflexion with zero gradient",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$f'(x)=3x^2-3c$ has a repeated root only when $c=0$, so $$c=0$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Two distinct stationary points",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Consider the number of solutions of $3x^2-3c=0$, i.e. $x^2=c$. Two distinct solutions require $$c>0$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "No stationary points",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$x^2=c$ has no real solution when $$c<0$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Local maximum value",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "Solve $f'(x)=0$: $x=\\pm\\sqrt{c}$. The local maximum is at $x=-\\sqrt c$: $$f(-\\sqrt c)=-c\\sqrt c+3c\\sqrt c+2=2c^{\\frac32}+2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Local minimum value",
+        "marks": [
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$f(\\sqrt c)=c\\sqrt c-3c\\sqrt c+2=-2c^{\\frac32}+2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Exactly one intercept",
+        "marks": [
+          "R1",
+          "A1"
+        ],
+        "contentLatex": "The local minimum must lie above the $x$-axis: $-2c^{\\frac32}+2>0$, so $c^{\\frac32}<1$ and $$0<c<1$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Exactly two intercepts",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "The local minimum touches the $x$-axis: $-2c^{\\frac32}+2=0$, so $$c=1$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(iii)",
+        "title": "Exactly three intercepts",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "The local minimum lies below the $x$-axis: $-2c^{\\frac32}+2<0$, so $$c>1$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Case 1: $c\\le 0$",
+        "marks": [
+          "A1",
+          "R1",
+          "AG"
+        ],
+        "contentLatex": "$g'(x)=3x^2-3c\\ge0$ for all $x$, so $g$ has no local maximum or minimum. A vertical translation of $f$ does not change this, so there is exactly one intercept **for any value of $d$**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Case 2: $c>0$, locate the turning points",
+        "marks": [
+          "(A1)",
+          "(M1)"
+        ],
+        "contentLatex": "The local maximum is $\\left(-\\sqrt c,\\ 2c^{\\frac32}+d\\right)$ and the local minimum is $\\left(\\sqrt c,\\ -2c^{\\frac32}+d\\right)$. There is one intercept only if both turning points are on the same side of the $x$-axis.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Case 2: conditions on $d$",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Both above the axis: $d>2c^{\\frac32}$. Both below the axis: $d<-2c^{\\frac32}$. So for $c>0$ we need $|d|>2c^{\\frac32}$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(c) $c=0$; $c>0$; $c<0$ &nbsp; (e) $0<c<1$; $c=1$; $c>1$ &nbsp; (f) $c\\le0$ (any $d$), or $c>0$ with $|d|>2c^{3/2}$",
+    "msNotes": "Accept the exact turning points $\\left(\\pm\\sqrt2,\\,2\\pm4\\sqrt2\\right)$ in (a)(ii). Condone $c<1$ in (e)(i).",
+    "secondarySubtopics": [
+      "SL 2.3",
+      "SL 5.7"
+    ],
+    "syllabus": "2021"
+  },
+  {
+    "id": "math-aa-hl-2021-May-P3-TZ1-Q2",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2021 May P3 TZ1 · Q2",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 2,
+    "section": "B",
+    "marks": 28,
+    "calculator": true,
+    "topic": 5,
+    "subtopic": "AHL 5.19",
+    "archetype": "Maclaurin Series",
+    "difficulty": "Hard",
+    "pdfFile": "2021-May-P3-TZ1.pdf",
+    "pdfPage": 4,
+    "msFile": "2021-May-P3-TZ1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/math-aa/2021-May-P3-TZ1_p4.png"
+    ],
+    "statementLatex": "**This question asks you to examine various polygons for which the numerical value of the area is the same as the numerical value of the perimeter.** For example, a $3$ by $6$ rectangle has an area of $18$ and a perimeter of $18$.\n\nFor each polygon in this question, let the numerical value of its area be $A$ and the numerical value of its perimeter be $P$.\n\nAn $n$-sided regular polygon can be divided into $n$ congruent isosceles triangles. Let $x$ be the length of each of the two equal sides of one such isosceles triangle and let $y$ be the length of the third side. The included angle between the two equal sides has magnitude $\\frac{2\\pi}{n}$. Part of such a polygon is shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find the side length, $s$, where $s>0$, of a square such that $A=P$."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Write down, in terms of $x$ and $n$, an expression for the area, $A_T$, of one of these isosceles triangles."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Show that $y=2x\\sin\\dfrac{\\pi}{n}$."
+      },
+      {
+        "label": "(d)",
+        "marks": 7,
+        "promptLatex": "Consider an $n$-sided regular polygon such that $A=P$. Use the results from parts (b) and (c) to show that $A=P=4n\\tan\\dfrac{\\pi}{n}$."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 3,
+        "promptLatex": "The Maclaurin series for $\\tan x$ is $x+\\dfrac{x^3}{3}+\\dfrac{2x^5}{15}+\\dots$ Use it to find $\\displaystyle\\lim_{n\\to\\infty}\\left(4n\\tan\\dfrac{\\pi}{n}\\right)$."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 1,
+        "promptLatex": "Interpret your answer to part (e)(i) geometrically."
+      },
+      {
+        "label": "(f)",
+        "marks": 7,
+        "promptLatex": "Consider a right-angled triangle with side lengths $a$, $b$ and $\\sqrt{a^2+b^2}$, where $a\\ge b$, such that $A=P$. Show that $a=\\dfrac{8}{b-4}+4$."
+      },
+      {
+        "label": "(g)(i)",
+        "marks": 3,
+        "promptLatex": "By using the result of part (f) or otherwise, determine the three side lengths of the only two right-angled triangles for which $a,b,A,P\\in\\mathbb{Z}$."
+      },
+      {
+        "label": "(g)(ii)",
+        "marks": 1,
+        "promptLatex": "Determine the area and perimeter of these two right-angled triangles."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Equate area and perimeter",
+        "marks": [
+          "(A1)",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$A=s^2$ and $P=4s$. Then $s^2=4s\\Rightarrow s(s-4)=0$, and since $s>0$: $$s=4$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Area of one triangle",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$A_T=\\tfrac12x^2\\sin\\frac{2\\pi}{n}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Use the right-angled half triangle",
+        "marks": [
+          "(M1)",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "Half the isosceles triangle has hypotenuse $x$, angle $\\frac{\\pi}{n}$ and opposite side $\\frac y2$, so $$\\frac{y/2}{x}=\\sin\\frac{\\pi}{n}\\ \\Rightarrow\\ y=2x\\sin\\frac{\\pi}{n}$$ (Cosine rule, Pythagoras or the sine rule also work.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Set $nA_T=ny$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\tfrac12nx^2\\sin\\frac{2\\pi}{n}=2nx\\sin\\frac{\\pi}{n}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Use the double-angle formula and solve for $x$",
+        "marks": [
+          "(M1)",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "With $\\sin\\frac{2\\pi}{n}=2\\sin\\frac{\\pi}{n}\\cos\\frac{\\pi}{n}$: $$x^2\\sin\\frac\\pi n\\cos\\frac\\pi n=2x\\sin\\frac\\pi n\\ \\Rightarrow\\ x\\sin\\frac\\pi n\\left(x\\cos\\frac\\pi n-2\\right)=0\\ \\Rightarrow\\ x=\\frac{2}{\\cos\\frac\\pi n}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Substitute into the perimeter",
+        "marks": [
+          "(M1)",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$P=ny=2n\\cdot\\frac{2}{\\cos\\frac\\pi n}\\sin\\frac\\pi n=4n\\tan\\frac\\pi n$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Use the Maclaurin series with $x=\\frac{\\pi}{n}$",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$4n\\tan\\frac\\pi n=4n\\left(\\frac\\pi n+\\frac{\\pi^3}{3n^3}+\\frac{2\\pi^5}{15n^5}+\\dots\\right)=4\\left(\\pi+\\frac{\\pi^3}{3n^2}+\\frac{2\\pi^5}{15n^4}+\\dots\\right)$$ so $$\\lim_{n\\to\\infty}\\left(4n\\tan\\frac\\pi n\\right)=4\\pi$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Geometric meaning",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "As $n\\to\\infty$, $P\\to4\\pi$ and $A\\to4\\pi$: the polygon becomes a **circle of radius 2** (area $=$ perimeter $=4\\pi$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Area and perimeter of the triangle",
+        "marks": [
+          "(A1)",
+          "(A1)"
+        ],
+        "contentLatex": "$$A=\\tfrac12ab,\\qquad P=a+b+\\sqrt{a^2+b^2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Equate and isolate the square root",
+        "marks": [
+          "M1",
+          "M1"
+        ],
+        "contentLatex": "$A=P\\Rightarrow\\ \\sqrt{a^2+b^2}=\\tfrac12ab-(a+b)$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Square both sides and expand",
+        "marks": [
+          "M1",
+          "M1"
+        ],
+        "contentLatex": "$$a^2+b^2=\\tfrac14a^2b^2-ab(a+b)+(a+b)^2=\\tfrac14a^2b^2-a^2b-ab^2+a^2+2ab+b^2$$ so $$ab\\left(\\tfrac14ab-a-b+2\\right)=0$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Rearrange for $a$",
+        "marks": [
+          "A1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "Since $ab\\ne0$: $\\tfrac14ab-a-b+2=0\\Rightarrow ab-4a=4b-8\\Rightarrow a=\\dfrac{4b-8}{b-4}=\\dfrac{4(b-4)+8}{b-4}=\\dfrac{8}{b-4}+4$",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(i)",
+        "title": "Integer solutions",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$a\\in\\mathbb{Z}$ needs $(b-4)\\mid 8$, and $a\\ge b$ rules out the larger values of $b$. The solutions are $b=5,\\ a=12$ and $b=6,\\ a=8$, giving triangles with sides $$(5,12,13)\\quad\\text{and}\\quad(6,8,10)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(ii)",
+        "title": "Area and perimeter",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$A=P=30\\quad\\text{and}\\quad A=P=24$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $s=4$ &nbsp; (e) limit $=4\\pi$ (a circle of radius $2$) &nbsp; (g) triangles $(5,12,13)$ and $(6,8,10)$ with $A=P=30$ and $24$",
+    "msNotes": "In (f), verifying that $A=P$ for the final form earns at most 4 of 7 marks. Part (g)(ii) is not awarded FT.",
+    "secondarySubtopics": [
+      "SL 3.2",
+      "SL 3.6",
+      "AHL 3.10",
+      "AHL 5.13"
+    ],
+    "syllabus": "2021"
+  },
+  {
+    "id": "math-aa-hl-2021-May-P3-TZ2-Q1",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2021 May P3 TZ2 · Q1",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 1,
+    "section": "B",
+    "marks": 31,
+    "calculator": true,
+    "topic": 5,
+    "subtopic": "SL 5.8",
+    "archetype": "Extrema, Optimization & Inflection",
+    "difficulty": "Hard",
+    "pdfFile": "2021-May-P3-TZ2.pdf",
+    "pdfPage": 3,
+    "msFile": "2021-May-P3-TZ2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "**This question asks you to explore the behaviour and some key features of the function $f_n(x)=x^n(a-x)^n$, where $a\\in\\mathbb{R}^+$ and $n\\in\\mathbb{Z}^+$.**\n\nIn parts (a) and (b), **only** consider the case where $a=2$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Consider $f_1(x)=x(2-x)$. Sketch the graph of $y=f_1(x)$, stating the values of any axes intercepts and the coordinates of any local maximum or minimum points."
+      },
+      {
+        "label": "(b)",
+        "marks": 6,
+        "promptLatex": "Consider $f_n(x)=x^n(2-x)^n$, where $n\\in\\mathbb{Z}^+$, $n>1$. Use your graphic display calculator to explore the graph of $y=f_n(x)$ for the odd values $n=3$ and $n=5$ and the even values $n=2$ and $n=4$. Hence copy and complete the table: for each of $n=3,5$ and $n=2,4$ give the number of local maximum points, local minimum points and points of inflexion with zero gradient."
+      },
+      {
+        "label": "(c)",
+        "marks": 5,
+        "promptLatex": "Now consider $f_n(x)=x^n(a-x)^n$ where $a\\in\\mathbb{R}^+$ and $n\\in\\mathbb{Z}^+$, $n>1$. Show that $f_n'(x)=nx^{n-1}(a-2x)(a-x)^{n-1}$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "State the three solutions to the equation $f_n'(x)=0$."
+      },
+      {
+        "label": "(e)",
+        "marks": 3,
+        "promptLatex": "Show that the point $\\left(\\dfrac a2,\\ f_n\\!\\left(\\dfrac a2\\right)\\right)$ on the graph of $y=f_n(x)$ is always above the horizontal axis."
+      },
+      {
+        "label": "(f)",
+        "marks": 2,
+        "promptLatex": "Hence, or otherwise, show that $f_n'\\!\\left(\\dfrac a4\\right)>0$, for $n\\in\\mathbb{Z}^+$."
+      },
+      {
+        "label": "(g)(i)",
+        "marks": 3,
+        "promptLatex": "By using the result from part (f) and considering the sign of $f_n'(-1)$, show that the point $(0,0)$ on the graph of $y=f_n(x)$ is a local minimum point for even values of $n$, where $n>1$ and $a\\in\\mathbb{R}^+$."
+      },
+      {
+        "label": "(g)(ii)",
+        "marks": 2,
+        "promptLatex": "Show that $(0,0)$ is a point of inflexion with zero gradient for odd values of $n$, where $n>1$ and $a\\in\\mathbb{R}^+$."
+      },
+      {
+        "label": "(h)",
+        "marks": 5,
+        "promptLatex": "Consider the graph of $y=x^n(a-x)^n-k$, where $n\\in\\mathbb{Z}^+$, $a\\in\\mathbb{R}^+$ and $k\\in\\mathbb{R}$. State the conditions on $n$ and $k$ such that the equation $x^n(a-x)^n=k$ has four solutions for $x$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Sketch $y=x(2-x)$",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "An inverted parabola extending below the $x$-axis, with $x$-intercepts at $x=0$ and $x=2$ and local maximum at $(1,1)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Explore $n=3,5$ and $n=2,4$ on the GDC",
+        "marks": [
+          "A1",
+          "A1",
+          "A1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "| | Local maxima | Local minima | Inflexion points with zero gradient |\n|---|:-:|:-:|:-:|\n| $n=3$ and $n=5$ | 1 | 0 | 2 |\n| $n=2$ and $n=4$ | 1 | 2 | 0 |",
+        "gdcTip": "Plot $y=x^n(2-x)^n$ for each $n$ and count the turning points and flat inflexions."
+      },
+      {
+        "part": "(c)",
+        "title": "Product rule",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "With $u=x^n$ and $v=(a-x)^n$: $$f_n'(x)=nx^{n-1}(a-x)^n-nx^n(a-x)^{n-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Factorise",
+        "marks": [
+          "(M1)",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$f_n'(x)=nx^{n-1}(a-x)^{n-1}\\big((a-x)-x\\big)=nx^{n-1}(a-2x)(a-x)^{n-1}$$ *(Method 2: write $f_n=(ax-x^2)^n$ and use the chain rule to get $n(a-2x)(ax-x^2)^{n-1}$, which is the same.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Solve $f_n'(x)=0$",
+        "marks": [
+          "A2"
+        ],
+        "contentLatex": "$$x=0,\\qquad x=\\frac a2,\\qquad x=a$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Evaluate $f_n\\left(\\frac a2\\right)$",
+        "marks": [
+          "(M1)",
+          "A1",
+          "R1",
+          "AG"
+        ],
+        "contentLatex": "$$f_n\\!\\left(\\frac a2\\right)=\\left(\\frac a2\\right)^n\\left(a-\\frac a2\\right)^n=\\left(\\frac a2\\right)^{2n}$$ Since $a>0$ and $2n$ is even, this is positive, so the point lies above the horizontal axis.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Sign of $f_n'\\left(\\frac a4\\right)$",
+        "marks": [
+          "A1",
+          "R1",
+          "AG"
+        ],
+        "contentLatex": "$$f_n'\\!\\left(\\frac a4\\right)=n\\left(\\frac a4\\right)^{n-1}\\left(\\frac a2\\right)\\left(\\frac{3a}4\\right)^{n-1}>0$$ because $a>0$ and $n\\ge1$, so every factor is positive.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(i)",
+        "title": "Even $n$: sign change at $0$",
+        "marks": [
+          "R1",
+          "A1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$f_n'(-1)=n(-1)^{n-1}(a+2)(a+1)^{n-1}$. For even $n$, $n-1$ is odd, so $(-1)^{n-1}<0$ and $f_n'(-1)<0$. Also $f_n'(0)=0$ and $f_n'\\!\\left(\\frac a4\\right)>0$. The gradient changes from negative to positive through $x=0$, so $(0,0)$ is a **local minimum**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(ii)",
+        "title": "Odd $n$: no sign change at $0$",
+        "marks": [
+          "R1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "For odd $n$, $n-1$ is even so $(-1)^{n-1}>0$ and $f_n'(-1)>0$. With $f_n'(0)=0$ and $f_n'\\!\\left(\\frac a4\\right)>0$ the gradient is positive on both sides, so $(0,0)$ is a **point of inflexion with zero gradient**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(h)",
+        "title": "Parity of $n$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Four solutions require a graph with two local minima (touching the axis at $0$ and $a$) and a local maximum between them, so $n$ must be **even**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(h)",
+        "title": "Range of $k$",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "The horizontal line $y=k$ must lie above the minima and below the local maximum $f_n\\!\\left(\\frac a2\\right)=\\left(\\frac a2\\right)^{2n}$: $$0<k<\\left(\\frac a2\\right)^{2n}$$ (strict inequalities)",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(d) $x=0,\\ \\frac a2,\\ a$ &nbsp; (h) $n$ even and $0<k<\\left(\\frac a2\\right)^{2n}$",
+    "msNotes": "In (b), if the table is unlabelled, assume the order of the paper's table. In (g), the third A1 can come from a labelled gradient sign diagram or a specific case such as $n=2$.",
+    "secondarySubtopics": [
+      "SL 5.7",
+      "SL 2.4"
+    ],
+    "syllabus": "2021"
+  },
+  {
+    "id": "math-aa-hl-2021-May-P3-TZ2-Q2",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2021 May P3 TZ2 · Q2",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 2,
+    "section": "B",
+    "marks": 24,
+    "calculator": true,
+    "topic": 1,
+    "subtopic": "AHL 1.14",
+    "archetype": "De Moivre's Theorem & Roots",
+    "difficulty": "Hard",
+    "pdfFile": "2021-May-P3-TZ2.pdf",
+    "pdfPage": 5,
+    "msFile": "2021-May-P3-TZ2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/math-aa/2021-May-P3-TZ2_p4.png",
+      "assets/pages/math-aa/2021-May-P3-TZ2_p5.png",
+      "assets/pages/math-aa/2021-May-P3-TZ2_p6.png"
+    ],
+    "statementLatex": "**This question asks you to investigate and prove a geometric property involving the roots of the equation $z^n=1$ where $z\\in\\mathbb{C}$ for integers $n$, where $n\\ge2$.**\n\nThe roots of $z^n=1$ are $1,\\omega,\\omega^2,\\dots,\\omega^{n-1}$, where $\\omega=e^{\\frac{2\\pi i}{n}}$. Each root can be represented by a point $\\mathrm{P_0,P_1,P_2,\\dots,P_{n-1}}$ respectively on an Argand diagram. They lie on a circle of radius $1$ with centre $\\mathrm O(0,0)$.\n\nFor $n=3$ the points $\\mathrm{P_0,P_1,P_2}$ are shown, with line segments $[\\mathrm{P_0P_1}]$ and $[\\mathrm{P_0P_2}]$. For $n=4$ the points $\\mathrm{P_0,P_1,P_2,P_3}$ are shown with line segments $[\\mathrm{P_0P_1}],[\\mathrm{P_0P_2}],[\\mathrm{P_0P_3}]$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Show that $(\\omega-1)(\\omega^2+\\omega+1)=\\omega^3-1$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Hence, deduce that $\\omega^2+\\omega+1=0$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "$\\mathrm{P_0P_1}$ is the length of $[\\mathrm{P_0P_1}]$ and $\\mathrm{P_0P_2}$ is the length of $[\\mathrm{P_0P_2}]$. Show that $\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}=3$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Consider $n=4$, where the roots of $z^4=1$ are $1,\\omega,\\omega^2,\\omega^3$. By factorizing $z^4-1$, or otherwise, deduce that $\\omega^3+\\omega^2+\\omega+1=0$."
+      },
+      {
+        "label": "(d)",
+        "marks": 4,
+        "promptLatex": "Show that $\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}\\times\\mathrm{P_0P_3}=4$."
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "It can be shown that for $n=5$, $\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}\\times\\mathrm{P_0P_3}\\times\\mathrm{P_0P_4}=5$. For the general case, suggest a value for $\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}\\times\\dots\\times\\mathrm{P_0P_{n-1}}$."
+      },
+      {
+        "label": "(f)(i)",
+        "marks": 2,
+        "promptLatex": "$\\mathrm{P_0P_1}$ can be expressed as $|1-\\omega|$. Write down expressions for $\\mathrm{P_0P_2}$ and $\\mathrm{P_0P_3}$ in terms of $\\omega$."
+      },
+      {
+        "label": "(f)(ii)",
+        "marks": 1,
+        "promptLatex": "Hence, write down an expression for $\\mathrm{P_0P_{n-1}}$ in terms of $n$ and $\\omega$."
+      },
+      {
+        "label": "(g)(i)",
+        "marks": 3,
+        "promptLatex": "Consider $z^n-1=(z-1)(z^{n-1}+z^{n-2}+\\dots+z+1)$ where $z\\in\\mathbb{C}$. Express $z^{n-1}+z^{n-2}+\\dots+z+1$ as a product of linear factors over the set $\\mathbb{C}$."
+      },
+      {
+        "label": "(g)(ii)",
+        "marks": 4,
+        "promptLatex": "Hence, using the part (g)(i) and part (f) results, or otherwise, prove your suggested result to part (e)."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Expand",
+        "marks": [
+          "(M1)",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$(\\omega-1)(\\omega^2+\\omega+1)=\\omega^3+\\omega^2+\\omega-\\omega^2-\\omega-1=\\omega^3-1$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Use $\\omega^3=1$",
+        "marks": [
+          "R1",
+          "R1",
+          "AG"
+        ],
+        "contentLatex": "Since $\\omega$ is a root of $z^3=1$, $\\omega^3-1=0$. Also $\\omega\\ne1$, so $\\omega-1\\ne0$ and therefore $$\\omega^2+\\omega+1=0$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Find the two lengths",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Using $\\omega=e^{2\\pi i/3}$: $\\mathrm{P_0P_1}=|1-\\omega|=\\sqrt3$ and $\\mathrm{P_0P_2}=|1-\\omega^2|=\\sqrt3$ (e.g. from the isosceles triangle $\\mathrm{OP_0P_1}$ with $\\mathrm{P_0P_1}=2\\sin\\frac\\pi3$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Multiply",
+        "marks": [
+          "AG"
+        ],
+        "contentLatex": "$$\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}=\\sqrt3\\times\\sqrt3=3$$ *(Alternative: $|1-\\omega||1-\\omega^2|=|1-(\\omega+\\omega^2)+\\omega^3|=|1-(-1)+1|=3$, using part (a).)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Factorise $z^4-1$",
+        "marks": [
+          "A1",
+          "R1",
+          "AG"
+        ],
+        "contentLatex": "$z^4-1=(z-1)(z^3+z^2+z+1)$. Since $\\omega^4-1=0$ and $\\omega\\ne1$: $$\\omega^3+\\omega^2+\\omega+1=0$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Find $\\mathrm{P_0P_2}$ and the other two lengths",
+        "marks": [
+          "A1",
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$\\omega=i$, so $\\mathrm{P_0P_2}=|1-(-1)|=2$, $\\mathrm{P_0P_1}=|1-i|=\\sqrt2$ and $\\mathrm{P_0P_3}=|1+i|=\\sqrt2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Multiply",
+        "marks": [
+          "AG"
+        ],
+        "contentLatex": "$$\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}\\times\\mathrm{P_0P_3}=\\sqrt2\\times2\\times\\sqrt2=4$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Pattern",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$\\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}\\times\\dots\\times\\mathrm{P_0P_{n-1}}=n$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(i)",
+        "title": "Distances to $\\mathrm{P_2}$ and $\\mathrm{P_3}$",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$\\mathrm{P_0P_2}=|1-\\omega^2|,\\qquad\\mathrm{P_0P_3}=|1-\\omega^3|$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(ii)",
+        "title": "General term",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$\\mathrm{P_0P_{n-1}}=|1-\\omega^{n-1}|$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(i)",
+        "title": "Factorise using the roots",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "The roots of $z^{n-1}+\\dots+z+1=0$ are $\\omega,\\omega^2,\\dots,\\omega^{n-1}$ (all $n$th roots of unity except $1$), so $$z^{n-1}+z^{n-2}+\\dots+z+1=(z-\\omega)(z-\\omega^2)\\cdots(z-\\omega^{n-1})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(ii)",
+        "title": "Substitute $z=1$",
+        "marks": [
+          "M1",
+          "(A1)"
+        ],
+        "contentLatex": "$$(1-\\omega)(1-\\omega^2)\\cdots(1-\\omega^{n-1})=1^{n-1}+1^{n-2}+\\dots+1+1=n$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(ii)",
+        "title": "Take the modulus",
+        "marks": [
+          "M1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$|1-\\omega|\\,|1-\\omega^2|\\cdots|1-\\omega^{n-1}|=n\\ \\Rightarrow\\ \\mathrm{P_0P_1}\\times\\mathrm{P_0P_2}\\times\\dots\\times\\mathrm{P_0P_{n-1}}=n$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(e) the product equals $n$ &nbsp; (g)(i) $(z-\\omega)(z-\\omega^2)\\cdots(z-\\omega^{n-1})$ &nbsp; (g)(ii) proves $\\prod\\mathrm{P_0P_k}=n$",
+    "msNotes": "Award at most A1M1A1A0 in (d) if the lengths are not labelled; full marks if shown on a clearly labelled diagram.",
+    "secondarySubtopics": [
+      "AHL 1.13",
+      "AHL 1.12"
+    ],
+    "syllabus": "2021"
+  },
+  {
+    "id": "math-aa-hl-2021-Nov-P3-Q1",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2021 Nov P3 · Q1",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 1,
+    "section": "B",
+    "marks": 25,
+    "calculator": true,
+    "topic": 1,
+    "subtopic": "AHL 1.13",
+    "archetype": "Polar & Euler Forms of Complex Numbers",
+    "difficulty": "Hard",
+    "pdfFile": "2021-Nov-P3.pdf",
+    "pdfPage": 3,
+    "msFile": "2021-Nov-P3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "**In this question you will explore some of the properties of special functions $f$ and $g$ and their relationship with the trigonometric functions, sine and cosine.**\n\nFunctions $f$ and $g$ are defined as $f(z)=\\dfrac{e^z+e^{-z}}2$ and $g(z)=\\dfrac{e^z-e^{-z}}2$, where $z\\in\\mathbb{C}$. Consider $t$ and $u$, such that $t,u\\in\\mathbb{R}$.\n\nThe functions $\\cos x$ and $\\sin x$ are circular functions: the point $(\\cos\\theta,\\sin\\theta)$ lies on the unit circle $x^2+y^2=1$. The functions $f(x)$ and $g(x)$ are hyperbolic functions: the point $(f(\\theta),g(\\theta))$ lies on a hyperbola with equation $x^2-y^2=1$, which has two asymptotes.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Verify that $u=f(t)$ satisfies the differential equation $\\dfrac{d^2u}{dt^2}=u$."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Show that $(f(t))^2+(g(t))^2=f(2t)$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 3,
+        "promptLatex": "Using $e^{iw}=\\cos w+i\\sin w$, find an expression for $f(iu)$ in terms of $\\sin u$ and $\\cos u$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Find an expression for $g(iu)$ in terms of $\\sin u$ and $\\cos u$."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Hence find, and simplify, an expression for $(f(iu))^2+(g(iu))^2$."
+      },
+      {
+        "label": "(e)",
+        "marks": 4,
+        "promptLatex": "Show that $(f(t))^2-(g(t))^2=(f(iu))^2-(g(iu))^2$."
+      },
+      {
+        "label": "(f)",
+        "marks": 4,
+        "promptLatex": "Sketch the graph of $x^2-y^2=1$, stating the coordinates of any axis intercepts and the equation of each asymptote."
+      },
+      {
+        "label": "(g)",
+        "marks": 5,
+        "promptLatex": "The hyperbola with equation $x^2-y^2=1$ can be rotated to coincide with the curve defined by $xy=k$, $k\\in\\mathbb{R}$. Find the possible values of $k$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Differentiate $f$ twice",
+        "marks": [
+          "A1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$f(t)=\\dfrac{e^t+e^{-t}}2\\Rightarrow f'(t)=\\dfrac{e^t-e^{-t}}2\\Rightarrow f''(t)=\\dfrac{e^t+e^{-t}}2=f(t)$, so $\\dfrac{d^2u}{dt^2}=u$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Expand the squares",
+        "marks": [
+          "M1",
+          "(M1)",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$(f(t))^2+(g(t))^2=\\frac{(e^t+e^{-t})^2+(e^t-e^{-t})^2}{4}=\\frac{(e^{2t}+2+e^{-2t})+(e^{2t}-2+e^{-2t})}{4}=\\frac{e^{2t}+e^{-2t}}2=f(2t)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Use $e^{iu}=\\cos u+i\\sin u$ and $e^{-iu}=\\cos u-i\\sin u$",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$f(iu)=\\frac{e^{iu}+e^{-iu}}2=\\frac{2\\cos u}2=\\cos u$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Substitute into $g$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$g(iu)=\\frac{e^{iu}-e^{-iu}}2=\\frac{2i\\sin u}2=i\\sin u$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Substitute the part (c) results",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$(f(iu))^2+(g(iu))^2=\\cos^2u+(i\\sin u)^2=\\cos^2u-\\sin^2u\\ (=\\cos2u)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Evaluate the left side",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$(f(t))^2-(g(t))^2=\\frac{(e^{2t}+e^{-2t}+2)-(e^{2t}+e^{-2t}-2)}{4}=\\frac44=1$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Evaluate the right side",
+        "marks": [
+          "M1",
+          "AG"
+        ],
+        "contentLatex": "$$(f(iu))^2-(g(iu))^2=\\cos^2u+\\sin^2u=1$$ so the two expressions are equal.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Sketch the hyperbola",
+        "marks": [
+          "A1",
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Two branches in the left and right regions: upper and lower curves symmetric about both axes, crossing the $x$-axis at $(-1,0)$ and $(1,0)$, approaching the asymptotes $y=x$ and $y=-x$. *(Marks: curves in the upper quadrants, curves in the lower quadrants, intercepts $(\\pm1,0)$, asymptotes.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)",
+        "title": "Rotate by $45^\\circ$",
+        "marks": [
+          "(M1)",
+          "(M1)"
+        ],
+        "contentLatex": "The asymptotes $y=\\pm x$ must become the coordinate axes, so the rotation is through $45^\\circ$ in either direction. Rotate a point such as $(1,0)$ on the hyperbola.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)",
+        "title": "Read off $k$",
+        "marks": [
+          "(A1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$(1,0)$ rotates to $\\left(\\dfrac1{\\sqrt2},\\dfrac1{\\sqrt2}\\right)$ or $\\left(\\dfrac1{\\sqrt2},-\\dfrac1{\\sqrt2}\\right)$, so $xy=\\pm\\dfrac12$: $$k=\\pm\\frac12$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(c) $f(iu)=\\cos u$, $g(iu)=i\\sin u$ &nbsp; (d) $\\cos^2u-\\sin^2u$ &nbsp; (f) asymptotes $y=\\pm x$, intercepts $(\\pm1,0)$ &nbsp; (g) $k=\\pm\\frac12$",
+    "msNotes": "In (e), full marks for showing $(f(z))^2-(g(z))^2=1$ for all $z\\in\\mathbb{C}$. In (g) the evidence of relating to a sketch of $xy=k$ earns the first (M1).",
+    "secondarySubtopics": [
+      "AHL 1.12",
+      "AHL 3.10"
+    ],
+    "syllabus": "2021"
+  },
+  {
+    "id": "math-aa-hl-2021-Nov-P3-Q2",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2021 Nov P3 · Q2",
+    "sourceType": "past-paper",
+    "year": 2021,
+    "session": "Nov",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 2,
+    "section": "B",
+    "marks": 30,
+    "calculator": true,
+    "topic": 5,
+    "subtopic": "AHL 5.18",
+    "archetype": "Homogeneous & Integrating Factor DEs",
+    "difficulty": "Hard",
+    "pdfFile": "2021-Nov-P3.pdf",
+    "pdfPage": 4,
+    "msFile": "2021-Nov-P3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "**In this question you will be exploring the strategies required to solve a system of linear differential equations.**\n\nConsider the system of linear differential equations $\\dfrac{dx}{dt}=x-y$ and $\\dfrac{dy}{dt}=ax+y$, where $x,y,t\\in\\mathbb{R}^+$ and $a$ is a parameter. In part (a) consider $a=0$; in part (b) consider $a=-1$; in part (c) consider $a=-4$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 3,
+        "promptLatex": "Case $a=0$. By solving the differential equation $\\dfrac{dy}{dt}=y$, show that $y=Ae^t$ where $A$ is a constant."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Show that $\\dfrac{dx}{dt}-x=-Ae^t$."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 4,
+        "promptLatex": "Solve the differential equation in part (a)(ii) to find $x$ as a function of $t$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "Case $a=-1$. By differentiating $\\dfrac{dy}{dt}=-x+y$ with respect to $t$, show that $\\dfrac{d^2y}{dt^2}=2\\dfrac{dy}{dt}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "By substituting $Y=\\dfrac{dy}{dt}$, show that $Y=Be^{2t}$ where $B$ is a constant."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Hence find $y$ as a function of $t$."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 3,
+        "promptLatex": "Hence show that $x=-\\dfrac B2e^{2t}+C$, where $C$ is a constant."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 3,
+        "promptLatex": "Case $a=-4$. Show that $\\dfrac{d^2y}{dt^2}-2\\dfrac{dy}{dt}-3y=0$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 4,
+        "promptLatex": "A solution to this differential equation is conjectured to be $y=Fe^{\\lambda t}$, $\\lambda\\in\\mathbb{R}$, $F$ a constant. Find the two values of $\\lambda$ that satisfy $\\dfrac{d^2y}{dt^2}-2\\dfrac{dy}{dt}-3y=0$."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 4,
+        "promptLatex": "Let the two values be $\\lambda_1$ and $\\lambda_2$. Verify that $y=Fe^{\\lambda_1t}+Ge^{\\lambda_2t}$ is a solution to the differential equation in (c)(i), where $G$ is a constant."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Separate variables",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$\\int\\frac{dy}y=\\int dt\\ \\Rightarrow\\ \\ln y=t+c\\ \\Rightarrow\\ y=Ae^t$$ *(Method 2: multiply $\\frac{dy}{dt}-y=0$ by the integrating factor $e^{-t}$ to get $ye^{-t}=A$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Substitute $y=Ae^t$",
+        "marks": [
+          "M1",
+          "AG"
+        ],
+        "contentLatex": "$\\dfrac{dx}{dt}=x-y=x-Ae^t$, so $\\dfrac{dx}{dt}-x=-Ae^t$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Integrating factor",
+        "marks": [
+          "(M1)",
+          "(A1)"
+        ],
+        "contentLatex": "$$I=e^{\\int-1\\,dt}=e^{-t}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Integrate",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac d{dt}\\left(xe^{-t}\\right)=-A\\ \\Rightarrow\\ xe^{-t}=-At+D\\ \\Rightarrow\\ x=(-At+D)e^t$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Differentiate $\\frac{dy}{dt}=-x+y$",
+        "marks": [
+          "A1",
+          "(M1)",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$\\frac{d^2y}{dt^2}=-\\frac{dx}{dt}+\\frac{dy}{dt}=-(x-y)+\\frac{dy}{dt}$$ and since $-x+y=\\frac{dy}{dt}$: $$\\frac{d^2y}{dt^2}=\\frac{dy}{dt}+\\frac{dy}{dt}=2\\frac{dy}{dt}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Let $Y=\\frac{dy}{dt}$ and separate",
+        "marks": [
+          "A1",
+          "M1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$\\dfrac{dY}{dt}=2Y\\Rightarrow\\displaystyle\\int\\frac{dY}Y=\\int2\\,dt\\Rightarrow\\ln Y=2t+c\\Rightarrow Y=Be^{2t}$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Integrate once more",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$y=\\int Be^{2t}\\,dt=\\frac B2e^{2t}+C$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Substitute into $\\frac{dy}{dt}=-x+y$",
+        "marks": [
+          "M1",
+          "(M1)",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$Be^{2t}=-x+\\frac B2e^{2t}+C\\ \\Rightarrow\\ x=-\\frac B2e^{2t}+C$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Differentiate and eliminate $x$",
+        "marks": [
+          "M1",
+          "M1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$\\dfrac{dy}{dt}=-4x+y\\Rightarrow\\dfrac{d^2y}{dt^2}=-4\\dfrac{dx}{dt}+\\dfrac{dy}{dt}=-4(x-y)+\\dfrac{dy}{dt}$. With $x=\\frac14\\left(y-\\frac{dy}{dt}\\right)$: $$\\frac{d^2y}{dt^2}=-\\left(y-\\frac{dy}{dt}\\right)+4y+\\frac{dy}{dt}=2\\frac{dy}{dt}+3y$$ so $\\dfrac{d^2y}{dt^2}-2\\dfrac{dy}{dt}-3y=0$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Substitute $y=Fe^{\\lambda t}$",
+        "marks": [
+          "(A1)",
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$F\\lambda^2e^{\\lambda t}-2F\\lambda e^{\\lambda t}-3Fe^{\\lambda t}=0\\ \\Rightarrow\\ \\lambda^2-2\\lambda-3=0\\ \\Rightarrow\\ (\\lambda-3)(\\lambda+1)=0$$ so $\\lambda=3$ and $\\lambda=-1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Differentiate $y=Fe^{3t}+Ge^{-t}$",
+        "marks": [
+          "(A1)",
+          "(A1)"
+        ],
+        "contentLatex": "$$y'=3Fe^{3t}-Ge^{-t},\\qquad y''=9Fe^{3t}+Ge^{-t}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Substitute",
+        "marks": [
+          "M1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$y''-2y'-3y=(9-6-3)Fe^{3t}+(1+2-3)Ge^{-t}=0$$ *(Equivalently, for general $\\lambda_1,\\lambda_2$ each term has factor $\\lambda^2-2\\lambda-3=0$.)*",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(iii) $x=(-At+D)e^t$ &nbsp; (b)(iii) $y=\\frac B2e^{2t}+C$ &nbsp; (c)(ii) $\\lambda=3,\\ -1$",
+    "msNotes": "In (a)(iii) the first constant must be $A$ and the second can be any constant. Accept a change of constant applied at the end.",
+    "secondarySubtopics": [
+      "AHL 5.17"
+    ],
+    "syllabus": "2021"
+  },
+  {
+    "id": "math-aa-hl-2022-May-P3-TZ1-Q1",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2022 May P3 TZ1 · Q1",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 1,
+    "section": "B",
+    "marks": 27,
+    "calculator": true,
+    "topic": 1,
+    "subtopic": "AHL 1.15",
+    "archetype": "Proof by Induction & Contradiction",
+    "difficulty": "Hard",
+    "pdfFile": "2022-May-P3-TZ1.pdf",
+    "pdfPage": 3,
+    "msFile": "2022-May-P3-TZ1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/math-aa/2022-May-P3-TZ1_p3.png"
+    ],
+    "statementLatex": "**This question asks you to explore some properties of polygonal numbers and to determine and prove interesting results involving these numbers.**\n\nA polygonal number is an integer which can be represented as a series of dots arranged in the shape of a regular polygon. The table shows the first five triangular numbers ($1,3,6,10,15,\\dots$), square numbers ($1,4,9,16,25,\\dots$) and pentagonal numbers ($1,5,12,22,35,\\dots$).\n\nFor an $r$-sided regular polygon, where $r\\in\\mathbb{Z}^+$, $r\\ge3$, the $n$th polygonal number $P_r(n)$ is given by $$P_r(n)=\\frac{(r-2)n^2-(r-4)n}{2},\\quad n\\in\\mathbb{Z}^+.$$ Hence, for square numbers, $P_4(n)=n^2$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "For triangular numbers, verify that $P_3(n)=\\dfrac{n(n+1)}{2}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "The number $351$ is a triangular number. Determine which one it is."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Show that $P_3(n)+P_3(n+1)\\equiv(n+1)^2$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "State, in words, what the identity given in part (b)(i) shows for two consecutive triangular numbers."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "For $n=4$, sketch a diagram clearly showing your answer to part (b)(ii)."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Show that $8P_3(n)+1$ is the square of an odd number for all $n\\in\\mathbb{Z}^+$."
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "The $n$th pentagonal number can be represented by the arithmetic series $P_5(n)=1+4+7+\\dots+(3n-2)$. Hence show that $P_5(n)=\\dfrac{n(3n-1)}{2}$ for $n\\in\\mathbb{Z}^+$."
+      },
+      {
+        "label": "(e)",
+        "marks": 5,
+        "promptLatex": "By using a suitable table of values or otherwise, determine the smallest positive integer, greater than $1$, that is both a triangular number and a pentagonal number."
+      },
+      {
+        "label": "(f)",
+        "marks": 8,
+        "promptLatex": "A polygonal number $P_r(n)$ can be represented by the series $\\displaystyle\\sum_{m=1}^{n}\\big(1+(m-1)(r-2)\\big)$ where $r\\in\\mathbb{Z}^+$, $r\\ge3$. Use mathematical induction to prove that $P_r(n)=\\dfrac{(r-2)n^2-(r-4)n}{2}$ where $n\\in\\mathbb{Z}^+$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Substitute $r=3$",
+        "marks": [
+          "A1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$P_3(n)=\\frac{(3-2)n^2-(3-4)n}{2}=\\frac{n^2+n}{2}=\\frac{n(n+1)}2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Solve $P_3(n)=351$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$n^2+n-702=0\\Rightarrow(n-26)(n+27)=0$. Since $n>0$, $n=26$: **351 is the 26th triangular number** (a GDC table showing $325,351,378$ also works).",
+        "gdcTip": "Use *Table* on $y=\\frac{x(x+1)}2$ and look for $351$, or use the equation solver."
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Add consecutive triangular numbers",
+        "marks": [
+          "M1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$P_3(n)+P_3(n+1)=\\frac{n(n+1)}2+\\frac{(n+1)(n+2)}2=\\frac{(n+1)(2n+2)}2=(n+1)^2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Interpret",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The sum of the $n$th and $(n+1)$th triangular numbers is the $(n+1)$th **square number**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Diagram for $n=4$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "A $5\\times5$ square of dots split along a diagonal into a triangle of $10$ dots ($P_3(4)$) and a triangle of $15$ dots ($P_3(5)$), total $25=P_4(5)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Expand $8P_3(n)+1$",
+        "marks": [
+          "A1",
+          "(M1)",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$8P_3(n)+1=8\\cdot\\frac{n(n+1)}2+1=4n^2+4n+1=(2n+1)^2$$ and $2n+1$ is odd.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Arithmetic series with $u_1=1$, $d=3$",
+        "marks": [
+          "(A1)",
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$P_5(n)=\\frac n2\\big(2(1)+(n-1)3\\big)=\\frac n2(3n-1)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Compare tables of $P_3(n)$ and $P_5(m)$",
+        "marks": [
+          "(M1)",
+          "(M1)"
+        ],
+        "contentLatex": "Tabulate $P_3(n)=\\frac{n^2+n}2$ and $P_5(m)=\\frac{3m^2-m}2$ for $n,m>5$.",
+        "gdcTip": "Enter both formulas in the GDC *Table* and scan for a common value."
+      },
+      {
+        "part": "(e)",
+        "title": "Find the match",
+        "marks": [
+          "(A1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$P_3(20)=210$ and $P_5(12)=\\frac{3(144)-12}2=210$. The smallest such integer greater than $1$ is $$\\mathbf{210}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Base case $n=1$",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "$P_r(1)=1+0=1$ and $\\dfrac{(r-2)-(r-4)}2=1$, so true for $n=1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Inductive assumption",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Assume true for $n=k$: $P_r(k)=\\dfrac{(r-2)k^2-(r-4)k}2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Show $n=k+1$",
+        "marks": [
+          "M1",
+          "A1",
+          "M1",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$P_r(k+1)=P_r(k)+\\big(1+k(r-2)\\big)=\\frac{(r-2)k^2-(r-4)k+2+2k(r-2)}2$$ $$=\\frac{(r-2)(k^2+2k+1)-(r-2)-(r-4)k+2}2=\\frac{(r-2)(k+1)^2-(r-4)(k+1)}2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Conclude",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "True for $n=1$, and if true for $n=k$ then true for $n=k+1$; therefore true for all $n\\in\\mathbb{Z}^+$ by mathematical induction.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(ii) the 26th triangular number &nbsp; (b)(ii) two consecutive triangular numbers sum to a square number &nbsp; (e) $210$",
+    "msNotes": "Numerical verification earns no marks in (a)(i). In (e), all five marks for $210$ seen with or without working. In (f), a proof using $n$ and $n+1$ earns at most R1M0M0A1M1A1A1R0.",
+    "secondarySubtopics": [
+      "SL 1.2",
+      "SL 1.6"
+    ],
+    "syllabus": "2021"
+  },
+  {
+    "id": "math-aa-hl-2022-May-P3-TZ1-Q2",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2022 May P3 TZ1 · Q2",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 2,
+    "section": "B",
+    "marks": 28,
+    "calculator": true,
+    "topic": 2,
+    "subtopic": "AHL 2.12",
+    "archetype": "Polynomial Functions, Factor & Remainder Theorems",
+    "difficulty": "Hard",
+    "pdfFile": "2022-May-P3-TZ1.pdf",
+    "pdfPage": 5,
+    "msFile": "2022-May-P3-TZ1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/math-aa/2022-May-P3-TZ1_p6.png"
+    ],
+    "statementLatex": "**This question asks you to explore cubic polynomials of the form $(x-r)(x^2-2ax+a^2+b^2)$ for $x\\in\\mathbb{R}$ and corresponding cubic equations with one real root and two complex roots of the form $(z-r)(z^2-2az+a^2+b^2)=0$ for $z\\in\\mathbb{C}$.**",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "In parts (a), (b), (c), let $r=1$, $a=4$ and $b=1$. Consider $(z-1)(z^2-8z+17)=0$ for $z\\in\\mathbb{C}$. Given that $1$ and $4+i$ are roots, write down the third root."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Verify that the mean of the two complex roots is $4$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Consider $f(x)=(x-1)(x^2-8x+17)$. Show that the line $y=x-1$ is tangent to the curve $y=f(x)$ at the point $\\mathrm A(4,3)$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Sketch the curve $y=f(x)$ and the tangent to the curve at point $\\mathrm A$, clearly showing where the tangent crosses the $x$-axis."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "Consider $g(x)=(x-r)(x^2-2ax+a^2+b^2)$ where $r,a\\in\\mathbb{R}$ and $b>0$. Show that $g'(x)=2(x-r)(x-a)+x^2-2ax+a^2+b^2$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 6,
+        "promptLatex": "Hence, or otherwise, prove that the tangent to the curve $y=g(x)$ at the point $\\mathrm A(a,g(a))$ intersects the $x$-axis at the point $\\mathrm R(r,0)$."
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "The equation $(z-r)(z^2-2az+a^2+b^2)=0$ has roots $r$ and $a\\pm bi$. Deduce from part (d)(i) that the complex roots can be expressed as $a\\pm i\\sqrt{g'(a)}$."
+      },
+      {
+        "label": "(f)(i)",
+        "marks": 4,
+        "promptLatex": "The diagram shows the curve $y=(x-r)(x^2-2ax+a^2+16)$ with its tangent at $\\mathrm A(a,80)$; both meet the $x$-axis at $\\mathrm R(-2,0)$. The points $\\mathrm C_1\\big(a,\\sqrt{g'(a)}\\big)$ and $\\mathrm C_2\\big(a,-\\sqrt{g'(a)}\\big)$ are also shown. Use the diagram to determine the roots of the corresponding equation $(z-r)(z^2-2az+a^2+16)=0$."
+      },
+      {
+        "label": "(f)(ii)",
+        "marks": 1,
+        "promptLatex": "State the coordinates of $\\mathrm C_2$."
+      },
+      {
+        "label": "(g)(i)",
+        "marks": 2,
+        "promptLatex": "Consider the curve $y=(x-r)(x^2-2ax+a^2+b^2)$ for $a\\ne r$, $b>0$. It has a point of inflexion at point $\\mathrm P$. Show that the $x$-coordinate of $\\mathrm P$ is $\\frac13(2a+r)$. You are **not** required to demonstrate a change in concavity."
+      },
+      {
+        "label": "(g)(ii)",
+        "marks": 1,
+        "promptLatex": "Hence describe numerically the horizontal position of point $\\mathrm P$ relative to the horizontal positions of the points $\\mathrm R$ and $\\mathrm A$."
+      },
+      {
+        "label": "(h)(i)",
+        "marks": 2,
+        "promptLatex": "Consider the special case $a=r$ and $b>0$. Sketch the curve $y=(x-r)(x^2-2ax+a^2+b^2)$ for $a=r=1$ and $b=2$."
+      },
+      {
+        "label": "(h)(ii)",
+        "marks": 1,
+        "promptLatex": "For $a=r$ and $b>0$, state in terms of $r$ the coordinates of points $\\mathrm P$ and $\\mathrm A$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Conjugate root",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Complex roots occur in conjugate pairs, so the third root is $4-i$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Mean of the complex roots",
+        "marks": [
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$\\frac12\\big((4+i)+(4-i)\\big)=4$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Product rule",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$f'(x)=(x-1)(2x-8)+x^2-8x+17=3x^2-18x+25$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Gradient and equation of the tangent at $x=4$",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$f'(4)=48-72+25=1$, so the tangent is $y-3=1(x-4)$, i.e. $y=x-1$. *(Alternatively set $f(x)=x-1$: $(x-1)(x-4)^2=0$, and $x=4$ is a double root, so the line is tangent at $\\mathrm A(4,3)$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Sketch",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "A positive cubic with $x$-intercept at $x=1$ and a local maximum and local minimum in the first quadrant, both to the left of $\\mathrm A$. The tangent through $\\mathrm A(4,3)$ crosses the $x$-axis at the same point $(1,0)$ as the curve.",
+        "gdcTip": "Plot $y=f(x)$ and $y=x-1$ on the GDC to see the shape."
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Product rule",
+        "marks": [
+          "(M1)",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$g'(x)=(x-r)(2x-2a)+x^2-2ax+a^2+b^2=2(x-r)(x-a)+x^2-2ax+a^2+b^2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Value and gradient at $x=a$",
+        "marks": [
+          "(A1)",
+          "(A1)"
+        ],
+        "contentLatex": "$g(a)=b^2(a-r)$ and $g'(a)=b^2$ (the quadratic factor equals $b^2$ at $x=a$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Equation of the tangent",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$y-b^2(a-r)=b^2(x-a)\\Rightarrow y=b^2(x-r)$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Where it meets the $x$-axis",
+        "marks": [
+          "M1",
+          "R1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "Set $y=0$: $b^2(x-r)=0$ and since $b>0$, $x=r$. The tangent meets the $x$-axis at $\\mathrm R(r,0)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Complex roots",
+        "marks": [
+          "R1",
+          "AG"
+        ],
+        "contentLatex": "$g'(a)=b^2$ and $b>0$ gives $b=\\sqrt{g'(a)}$, so the complex roots $a\\pm bi$ are $a\\pm i\\sqrt{g'(a)}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(i)",
+        "title": "Use the diagram",
+        "marks": [
+          "A1",
+          "(M1)"
+        ],
+        "contentLatex": "$b^2=16$ so $b=4$. The tangent has gradient $g'(a)=b^2=16$ and passes through $\\mathrm R(-2,0)$ and $\\mathrm A(a,80)$: $$\\frac{80}{a+2}=16\\ \\Rightarrow\\ a=3$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(i)",
+        "title": "State the roots",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$z=-2,\\qquad z=3\\pm4i$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(ii)",
+        "title": "Coordinates of $\\mathrm C_2$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$\\mathrm C_2=(a,-\\sqrt{g'(a)})=(3,-4)$",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(i)",
+        "title": "Second derivative",
+        "marks": [
+          "M1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$g''(x)=2(x-a)+2(x-r)+2x-2a=6x-2r-4a$. Setting $g''(x)=0$ gives $3x=2a+r$, so $x=\\frac13(2a+r)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(ii)",
+        "title": "Horizontal position",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "P is **two-thirds of the horizontal distance from $\\mathrm R$ to $\\mathrm A$**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(h)(i)",
+        "title": "Sketch for $a=r=1$, $b=2$",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$y=(x-1)(x^2-2x+5)$: a positive cubic with **no stationary points** and a non-stationary point of inflexion at $x=1$ (it looks almost linear), crossing the $x$-axis at $x=1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(h)(ii)",
+        "title": "Coordinates",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "When $a=r$, $x_\\mathrm P=\\frac13(2r+r)=r$, so $$\\mathrm P=\\mathrm A=(r,0)$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a) $4-i$ &nbsp; (f) roots $-2,\\ 3\\pm4i$; $\\mathrm C_2=(3,-4)$ &nbsp; (g) $x_\\mathrm P=\\tfrac13(2a+r)$, two-thirds of the way from R to A &nbsp; (h) $\\mathrm P=\\mathrm A=(r,0)$",
+    "msNotes": "In (c), condone a sketch where the local minimum and A nearly coincide. In (g)(ii), non-numerical statements such as 'between R and A, closer to A' score A0. In (h)(ii) the MS gives $(r,0)$ for both points.",
+    "secondarySubtopics": [
+      "AHL 1.12",
+      "SL 5.4",
+      "SL 5.7"
+    ],
+    "syllabus": "2021"
+  },
+  {
+    "id": "math-aa-hl-2022-May-P3-TZ2-Q1",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2022 May P3 TZ2 · Q1",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 1,
+    "section": "B",
+    "marks": 28,
+    "calculator": true,
+    "topic": 5,
+    "subtopic": "AHL 5.14",
+    "archetype": "Implicit Differentiation & Related Rates",
+    "difficulty": "Hard",
+    "pdfFile": "2022-May-P3-TZ2.pdf",
+    "pdfPage": 3,
+    "msFile": "2022-May-P3-TZ2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "**This question asks you to explore properties of a family of curves of the type $y^2=x^3+ax+b$ for various values of $a$ and $b$, where $a,b\\in\\mathbb{N}$.**",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "On the same set of axes, sketch the following curves for $-2\\le x\\le2$ and $-2\\le y\\le2$, clearly indicating any points of intersection with the coordinate axes: $y^2=x^3$, $x\\ge0$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Sketch $y^2=x^3+1$, $x\\ge-1$ on the same axes."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Write down the coordinates of the two points of inflexion on the curve $y^2=x^3+1$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "By considering each curve from part (a), identify two key features that would distinguish one curve from the other."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Now consider curves of the form $y^2=x^3+b$, for $x\\ge-\\sqrt[3]b$, where $b\\in\\mathbb{Z}^+$. By varying the value of $b$, suggest two key features common to these curves."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 3,
+        "promptLatex": "Next, consider the curve $y^2=x^3+x$, $x\\ge0$. Show that $\\dfrac{dy}{dx}=\\pm\\dfrac{3x^2+1}{2\\sqrt{x^3+x}}$, for $x>0$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "Hence deduce that the curve $y^2=x^3+x$ has no local minimum or maximum points."
+      },
+      {
+        "label": "(e)",
+        "marks": 7,
+        "promptLatex": "The curve $y^2=x^3+x$ has two points of inflexion. Due to the symmetry of the curve these points have the same $x$-coordinate. Find the value of this $x$-coordinate, giving your answer in the form $x=\\sqrt{\\dfrac{p\\sqrt3+q}{r}}$, where $p,q,r\\in\\mathbb{Z}$."
+      },
+      {
+        "label": "(f)(i)",
+        "marks": 2,
+        "promptLatex": "$\\mathrm P(x,y)$ is a rational point on a curve if $x$ and $y$ are rational numbers. The tangent to the curve $y^2=x^3+ax+b$ at a rational point $\\mathrm P$ intersects the curve at another rational point $\\mathrm Q$. Let $C$ be the curve $y^2=x^3+2$, for $x\\ge-\\sqrt[3]2$. The rational point $\\mathrm P(-1,-1)$ lies on $C$. Find the equation of the tangent to $C$ at $\\mathrm P$."
+      },
+      {
+        "label": "(f)(ii)",
+        "marks": 2,
+        "promptLatex": "Hence, find the coordinates of the rational point $\\mathrm Q$ where this tangent intersects $C$, expressing each coordinate as a fraction."
+      },
+      {
+        "label": "(g)",
+        "marks": 5,
+        "promptLatex": "The point $\\mathrm S(-1,1)$ also lies on $C$. The line $[\\mathrm{QS}]$ intersects $C$ at a further point. Determine the coordinates of this point."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Sketch $y^2=x^3$",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "A curve symmetric about the $x$-axis for $x\\ge0$ with a **cusp (sharp point) at $(0,0)$**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Sketch $y^2=x^3+1$",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "A curve symmetric about the $x$-axis for $x\\ge-1$, crossing the $x$-axis at $(-1,0)$ with a vertical tangent there, and the $y$-axis at $(0,\\pm1)$. The two curves approach each other for large $x$.",
+        "gdcTip": "Plot $y=\\pm\\sqrt{x^3}$ and $y=\\pm\\sqrt{x^3+1}$ on the GDC."
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Inflexion points",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$(0,1)\\ \\text{and}\\ (0,-1)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Distinguishing features (any two)",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$y^2=x^3$ has a cusp at the origin; the domains differ; $y^2=x^3+1$ has points of inflexion but the other does not; they have different $x$- and $y$-intercepts.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Common features (any two)",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "e.g. all curves are symmetric about the $x$-axis ($y=0$); all have exactly one $x$-intercept (with a vertical tangent) and two $y$-intercepts; as $x\\to\\infty$, $y^2=x^3+b$ is approximated by $y^2=x^3$; all have the same range; all have two points of inflexion.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Implicit differentiation",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$2y\\dfrac{dy}{dx}=3x^2+1\\Rightarrow\\dfrac{dy}{dx}=\\dfrac{3x^2+1}{2y}=\\pm\\dfrac{3x^2+1}{2\\sqrt{x^3+x}}$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "No stationary points",
+        "marks": [
+          "R1",
+          "AG"
+        ],
+        "contentLatex": "Stationary points need $\\frac{dy}{dx}=0$, i.e. $3x^2+1=0$, which has no real solution, so there are no local maxima or minima.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Differentiate implicitly again",
+        "marks": [
+          "M1",
+          "A1",
+          "(M1)",
+          "(A1)"
+        ],
+        "contentLatex": "$$2\\left(\\frac{dy}{dx}\\right)^2+2y\\frac{d^2y}{dx^2}=6x$$ and set $\\dfrac{d^2y}{dx^2}=0$, so $\\left(\\dfrac{dy}{dx}\\right)^2=3x$, i.e. $\\dfrac{(3x^2+1)^2}{4(x^3+x)}=3x$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Form and solve the quartic",
+        "marks": [
+          "A1",
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$12x(x+x^3)=(1+3x^2)^2\\ \\Rightarrow\\ 3x^4+6x^2-1=0\\ \\Rightarrow\\ x^2=\\frac{-6+\\sqrt{48}}{6}=\\frac{2\\sqrt3-3}{3}$$ so $$x=\\sqrt{\\frac{2\\sqrt3-3}{3}}\\qquad(p=2,\\ q=-3,\\ r=3)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(i)",
+        "title": "Tangent at $\\mathrm P(-1,-1)$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$2y\\frac{dy}{dx}=3x^2\\Rightarrow\\frac{dy}{dx}=\\frac{3}{-2}=-\\frac32$, so $$y+1=-\\tfrac32(x+1)\\ \\Rightarrow\\ y=-1.5x-2.5$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(ii)",
+        "title": "Intersect with $y^2=x^3+2$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Solving simultaneously gives $$\\mathrm Q=\\left(\\frac{17}4,\\ -\\frac{71}8\\right)$$",
+        "gdcTip": "Use the GDC to solve $(-1.5x-2.5)^2=x^3+2$; the roots are $x=-1$ (double) and $x=4.25$."
+      },
+      {
+        "part": "(g)",
+        "title": "Line through $\\mathrm Q$ and $\\mathrm S$",
+        "marks": [
+          "(M1)",
+          "(A1)"
+        ],
+        "contentLatex": "Gradient $=\\dfrac{1-(-71/8)}{-1-17/4}=-\\dfrac{79}{42}$, so $y-1=-\\dfrac{79}{42}(x+1)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)",
+        "title": "Intersect with $C$",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "Solve with $y^2=x^3+2$: the third root is $x=\\dfrac{127}{441}\\approx0.288$, giving $$\\left(\\frac{127}{441},\\ -\\frac{13175}{9261}\\right)\\approx(0.288,\\,-1.42)$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(b)(i) $(0,\\pm1)$ &nbsp; (e) $x=\\sqrt{\\frac{2\\sqrt3-3}{3}}$ &nbsp; (f) tangent $y=-1.5x-2.5$, $\\mathrm Q=\\left(\\frac{17}4,-\\frac{71}8\\right)$ &nbsp; (g) $\\left(\\frac{127}{441},-\\frac{13175}{9261}\\right)$",
+    "msNotes": "Accept any integer multiple of $p,q,r$ in (e) (e.g. $4,-6,6$). In (a), award A1A1A1A0 if the graphs 'merge' or are discontinuous at the $x$-axis but otherwise correct; sketches on separate axes earn at most 2 marks.",
+    "secondarySubtopics": [
+      "SL 5.7",
+      "SL 5.4"
+    ],
+    "syllabus": "2021"
+  },
+  {
+    "id": "math-aa-hl-2022-May-P3-TZ2-Q2",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2022 May P3 TZ2 · Q2",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ2",
+    "qnum": 2,
+    "section": "B",
+    "marks": 27,
+    "calculator": true,
+    "topic": 2,
+    "subtopic": "AHL 2.12",
+    "archetype": "Polynomial Functions, Factor & Remainder Theorems",
+    "difficulty": "Hard",
+    "pdfFile": "2022-May-P3-TZ2.pdf",
+    "pdfPage": 5,
+    "msFile": "2022-May-P3-TZ2-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "**This question asks you to investigate conditions for the existence of complex roots of polynomial equations of degree $3$ and $4$.**",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "The cubic equation $x^3+px^2+qx+r=0$, where $p,q,r\\in\\mathbb{R}$, has roots $\\alpha,\\beta,\\gamma$. By expanding $(x-\\alpha)(x-\\beta)(x-\\gamma)$ show that $p=-(\\alpha+\\beta+\\gamma)$, $q=\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha$, $r=-\\alpha\\beta\\gamma$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "Show that $p^2-2q=\\alpha^2+\\beta^2+\\gamma^2$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "Hence show that $(\\alpha-\\beta)^2+(\\beta-\\gamma)^2+(\\gamma-\\alpha)^2=2p^2-6q$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Given that $p^2<3q$, deduce that $\\alpha,\\beta$ and $\\gamma$ cannot all be real."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Consider the equation $x^3-7x^2+qx+1=0$, where $q\\in\\mathbb{R}$. Using the result from part (c), show that when $q=17$, this equation has at least one complex root."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 2,
+        "promptLatex": "Noah believes that if $p^2\\ge3q$ then $\\alpha,\\beta,\\gamma$ are all real. By varying the value of $q$ in the equation $x^3-7x^2+qx+1=0$, determine the smallest positive integer value of $q$ required to show that Noah is incorrect."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 1,
+        "promptLatex": "Explain why the equation will have at least one real root for all values of $q$."
+      },
+      {
+        "label": "(f)(i)",
+        "marks": 3,
+        "promptLatex": "Now consider $x^4+px^3+qx^2+rx+s=0$ with roots $\\alpha,\\beta,\\gamma,\\delta$, where $p=-(\\alpha+\\beta+\\gamma+\\delta)$ and $q=\\alpha\\beta+\\alpha\\gamma+\\alpha\\delta+\\beta\\gamma+\\beta\\delta+\\gamma\\delta$. Find an expression for $\\alpha^2+\\beta^2+\\gamma^2+\\delta^2$ in terms of $p$ and $q$."
+      },
+      {
+        "label": "(f)(ii)",
+        "marks": 1,
+        "promptLatex": "Hence state a condition in terms of $p$ and $q$ that would imply $x^4+px^3+qx^2+rx+s=0$ has at least one complex root."
+      },
+      {
+        "label": "(g)",
+        "marks": 1,
+        "promptLatex": "Use your result from part (f)(ii) to show that the equation $x^4-2x^3+3x^2-4x+5=0$ has at least one complex root."
+      },
+      {
+        "label": "(h)(i)",
+        "marks": 1,
+        "promptLatex": "The equation $x^4-9x^3+24x^2+22x-12=0$ has one integer root. State what the result in part (f)(ii) tells us when considering this equation."
+      },
+      {
+        "label": "(h)(ii)",
+        "marks": 1,
+        "promptLatex": "Write down the integer root of this equation."
+      },
+      {
+        "label": "(h)(iii)",
+        "marks": 4,
+        "promptLatex": "By writing $x^4-9x^3+24x^2+22x-12$ as a product of one linear and one cubic factor, prove that the equation has at least one complex root."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Expand $(x-\\alpha)(x-\\beta)(x-\\gamma)$",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$x^3-(\\alpha+\\beta+\\gamma)x^2+(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)x-\\alpha\\beta\\gamma$$ Comparing coefficients with $x^3+px^2+qx+r$ gives the three results.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Expand $p^2$",
+        "marks": [
+          "(A1)",
+          "(M1)",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$p^2-2q=(\\alpha+\\beta+\\gamma)^2-2(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)=\\alpha^2+\\beta^2+\\gamma^2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Expand the squared differences",
+        "marks": [
+          "(M1)",
+          "A1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$(\\alpha-\\beta)^2+(\\beta-\\gamma)^2+(\\gamma-\\alpha)^2=2(\\alpha^2+\\beta^2+\\gamma^2)-2(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)=2(p^2-2q)-2q=2p^2-6q$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Use the sign of $2p^2-6q$",
+        "marks": [
+          "A1",
+          "R1",
+          "AG"
+        ],
+        "contentLatex": "$p^2<3q\\Rightarrow2p^2-6q<0$, so $(\\alpha-\\beta)^2+(\\beta-\\gamma)^2+(\\gamma-\\alpha)^2<0$. If all roots were real this sum of squares would be $\\ge0$, so the roots cannot all be real.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Compare $p^2$ and $3q$",
+        "marks": [
+          "A1",
+          "R1"
+        ],
+        "contentLatex": "$p=-7$ so $p^2=49$, and $3q=51$. Since $p^2<3q$, there is at least one complex root.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Vary $q$ on the GDC",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$p^2\\ge3q$ needs $q\\le16$. Graphing $y=x^3-7x^2+qx+1$ for decreasing $q$, the smallest positive integer for which the equation still has complex roots (the local minimum stays above the $x$-axis) is $$q=12$$ so Noah is wrong.",
+        "gdcTip": "Plot $x^3-7x^2+qx+1$ with a slider (or table) for $q$ and check the number of $x$-intercepts."
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "At least one real root",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "Complex roots come in conjugate pairs, so a cubic always has at least one real root (equivalently, a cubic curve always crosses the $x$-axis).",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(i)",
+        "title": "Expand $(\\alpha+\\beta+\\gamma+\\delta)^2$",
+        "marks": [
+          "(M1)",
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$p^2=\\alpha^2+\\beta^2+\\gamma^2+\\delta^2+2q\\ \\Rightarrow\\ \\alpha^2+\\beta^2+\\gamma^2+\\delta^2=p^2-2q$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(ii)",
+        "title": "Condition",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "If $p^2<2q$ then $\\alpha^2+\\beta^2+\\gamma^2+\\delta^2<0$, which is impossible for real roots, so at least one root is complex.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)",
+        "title": "Test the quartic",
+        "marks": [
+          "R1",
+          "AG"
+        ],
+        "contentLatex": "$p=-2$, $q=3$: $p^2=4<2q=6$, so there is at least one complex root.",
+        "gdcTip": null
+      },
+      {
+        "part": "(h)(i)",
+        "title": "Test the new quartic",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "$p=-9$, $q=24$: $p^2=81\\ge2q=48$, so nothing can be deduced.",
+        "gdcTip": null
+      },
+      {
+        "part": "(h)(ii)",
+        "title": "Integer root",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "Testing $x=-1$: $1+9+24-22-12=0$, so the integer root is $x=-1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(h)(iii)",
+        "title": "Factorise and test the cubic",
+        "marks": [
+          "M1",
+          "A1",
+          "A1",
+          "R1"
+        ],
+        "contentLatex": "$$x^4-9x^3+24x^2+22x-12=(x+1)(x^3-10x^2+34x-12)$$ For the cubic, $p=-10$, $q=34$: $p^2=100<3q=102$, so by part (c) the cubic has at least one complex root, and therefore so does the quartic.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(d) $p^2=49<51=3q$ &nbsp; (e)(i) $q=12$ &nbsp; (f)(i) $p^2-2q$; condition $p^2<2q$ &nbsp; (h) integer root $-1$; cubic factor $x^3-10x^2+34x-12$ has $p^2<3q$",
+    "msNotes": "In (a) candidates who do not include the AG lines can still score full marks. Condone strict inequality in (c). In (h)(i) no follow-through is allowed for the R1.",
+    "secondarySubtopics": [
+      "AHL 1.12"
+    ],
+    "syllabus": "2021"
+  },
+  {
+    "id": "math-aa-hl-2022-Nov-P3-Q1",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2022 Nov P3 · Q1",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 1,
+    "section": "B",
+    "marks": 28,
+    "calculator": true,
+    "topic": 1,
+    "subtopic": "AHL 1.15",
+    "archetype": "Proof by Induction & Contradiction",
+    "difficulty": "Hard",
+    "pdfFile": "2022-Nov-P3.pdf",
+    "pdfPage": 3,
+    "msFile": "2022-Nov-P3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "**In this question you will investigate series of the form $\\displaystyle\\sum_{i=1}^{n}i^q=1^q+2^q+3^q+\\dots+n^q$ where $n,q\\in\\mathbb{Z}^+$, and use various methods to find polynomials, in terms of $n$, for such series.**",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "When $q=1$, the series $\\sum_{i=1}^{n}i^q$ is arithmetic. Show that $\\displaystyle\\sum_{i=1}^{n}i=\\tfrac12n(n+1)$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Consider $q=2$. The table gives $n^2$ and $\\sum_{i=1}^{n}i^2$ for $n=1,2,3$: for $n=1$ they are $1$ and $1$; for $n=2$ they are $4$ and $5$; for $n=3$ they are $9$ and $p$. Write down the value of $p$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "The sum of the first $n$ square numbers can be expressed as a cubic polynomial with three terms $\\sum_{i=1}^{n}i^2=a_1n+a_2n^2+a_3n^3$ where $a_1,a_2,a_3\\in\\mathbb{Q}^+$. Hence, write down a system of three linear equations in $a_1,a_2,a_3$."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Hence, find the values of $a_1$, $a_2$ and $a_3$."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Consider the function $f(x)=1+x+x^2+\\dots+x^n$, $n\\in\\mathbb{Z}^+$. Show that $xf'(x)=x+2x^2+3x^3+\\dots+nx^n$."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "Let $f_1(x)=xf'(x)$ and consider the family $f_2(x)=xf_1'(x)$, $f_3(x)=xf_2'(x)$, $\\dots$, $f_q(x)=xf_{q-1}'(x)$. Show that $f_2(x)=\\sum_{i=1}^{n}i^2x^i$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 6,
+        "promptLatex": "Prove by mathematical induction that $f_q(x)=\\sum_{i=1}^{n}i^qx^i$, $q\\in\\mathbb{Z}^+$."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 1,
+        "promptLatex": "Using sigma notation, write down an expression for $f_q(1)$."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "By considering $f(x)=1+x+x^2+\\dots+x^n$ as a geometric series, for $x\\ne1$, show that $f(x)=\\dfrac{x^{n+1}-1}{x-1}$."
+      },
+      {
+        "label": "(f)",
+        "marks": 3,
+        "promptLatex": "For $x\\ne1$, show that $f_1(x)=\\dfrac{nx^{n+2}-(n+1)x^{n+1}+x}{(x-1)^2}$."
+      },
+      {
+        "label": "(g)(i)",
+        "marks": 1,
+        "promptLatex": "Show that $\\displaystyle\\lim_{x\\to1}f_1(x)$ is in indeterminate form."
+      },
+      {
+        "label": "(g)(ii)",
+        "marks": 5,
+        "promptLatex": "Hence, by applying l'Hôpital's rule, show that $\\displaystyle\\lim_{x\\to1}f_1(x)=\\tfrac12n(n+1)$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Arithmetic series",
+        "marks": [
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$u_1=1$, $d=1$: $$S_n=\\frac n2\\big(2\\times1+(n-1)\\times1\\big)=\\frac n2(1+n)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Add the third square",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$p=1+4+9=14$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Substitute $n=1,2,3$",
+        "marks": [
+          "A1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$a_1+a_2+a_3=1,\\qquad 2a_1+4a_2+8a_3=5,\\qquad 3a_1+9a_2+27a_3=14$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Solve the system",
+        "marks": [
+          "A2"
+        ],
+        "contentLatex": "$$a_1=\\tfrac16,\\qquad a_2=\\tfrac12,\\qquad a_3=\\tfrac13$$",
+        "gdcTip": "Use *Simultaneous equation solver* (3 unknowns) on the GDC."
+      },
+      {
+        "part": "(c)",
+        "title": "Differentiate and multiply by $x$",
+        "marks": [
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$f'(x)=1+2x+3x^2+\\dots+nx^{n-1}\\Rightarrow xf'(x)=x+2x^2+3x^3+\\dots+nx^n$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Apply the operator to $f_1$",
+        "marks": [
+          "A1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$f_1(x)=\\sum_{i=1}^{n}ix^i\\Rightarrow f_1'(x)=\\sum i^2x^{i-1}$, so $$f_2(x)=xf_1'(x)=\\sum_{i=1}^{n}i^2x^i$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Base case $q=1$",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "$f_1(x)=x+2x^2+\\dots+nx^n=\\sum_{i=1}^{n}ix^i$ by part (c).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Assume true for $q=k$",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Assume $f_k(x)=\\sum_{i=1}^{n}i^kx^i$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Show $q=k+1$",
+        "marks": [
+          "M1",
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$f_{k+1}(x)=xf_k'(x)=x\\sum_{i=1}^{n}i^{k+1}x^{i-1}=\\sum_{i=1}^{n}i^{k+1}x^i$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Conclude",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "True for $q=1$, and true for $q=k+1$ whenever true for $q=k$, so true for all $q\\in\\mathbb{Z}^+$ by induction.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Set $x=1$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$f_q(1)=\\sum_{i=1}^{n}i^q=1^q+2^q+\\dots+n^q$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Geometric series",
+        "marks": [
+          "M1",
+          "R1",
+          "AG"
+        ],
+        "contentLatex": "First term $1$, ratio $x$ and $n+1$ terms: $$f(x)=\\frac{1\\cdot(x^{n+1}-1)}{x-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Differentiate $f(x)$ with the quotient rule",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$f'(x)=\\frac{(n+1)x^n(x-1)-(x^{n+1}-1)}{(x-1)^2}=\\frac{nx^{n+1}-(n+1)x^n+1}{(x-1)^2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Multiply by $x$",
+        "marks": [
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$f_1(x)=xf'(x)=\\frac{nx^{n+2}-(n+1)x^{n+1}+x}{(x-1)^2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(i)",
+        "title": "Indeterminate form",
+        "marks": [
+          "R1"
+        ],
+        "contentLatex": "As $x\\to1$ the numerator $\\to n-(n+1)+1=0$ and the denominator $\\to0$, so $\\lim f_1(x)$ is of the form $\\frac00$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(ii)",
+        "title": "First application of l'Hôpital",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$\\lim_{x\\to1}\\frac{n(n+2)x^{n+1}-(n+1)^2x^n+1}{2(x-1)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(ii)",
+        "title": "Still $\\frac00$: apply again",
+        "marks": [
+          "R1",
+          "M1"
+        ],
+        "contentLatex": "The numerator $\\to n(n+2)-(n+1)^2+1=0$ again, so differentiate numerator and denominator once more: $$\\lim_{x\\to1}\\frac{n(n+2)(n+1)x^n-n(n+1)^2x^{n-1}}{2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(ii)",
+        "title": "Evaluate",
+        "marks": [
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$=\\frac{n(n+1)\\big((n+2)-(n+1)\\big)}{2}=\\frac12n(n+1)$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(b) $p=14$; $a_1=\\frac16,\\ a_2=\\frac12,\\ a_3=\\frac13$ &nbsp; (e) $f(x)=\\frac{x^{n+1}-1}{x-1}$ &nbsp; (g) $\\lim_{x\\to1}f_1(x)=\\frac12n(n+1)$",
+    "msNotes": "A numerical verification in (a) earns A0. In (d)(ii) the final R1 needs three of the previous five marks. In (g) the limit must be referred to explicitly for the R1 marks.",
+    "secondarySubtopics": [
+      "SL 1.2",
+      "AHL 1.16",
+      "AHL 5.13"
+    ],
+    "syllabus": "2021"
+  },
+  {
+    "id": "math-aa-hl-2022-Nov-P3-Q2",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2022 Nov P3 · Q2",
+    "sourceType": "past-paper",
+    "year": 2022,
+    "session": "Nov",
+    "paper": "P3",
+    "tz": "TZ0",
+    "qnum": 2,
+    "section": "B",
+    "marks": 27,
+    "calculator": true,
+    "topic": 5,
+    "subtopic": "AHL 5.16",
+    "archetype": "Volumes of Revolution",
+    "difficulty": "Hard",
+    "pdfFile": "2022-Nov-P3.pdf",
+    "pdfPage": 4,
+    "msFile": "2022-Nov-P3-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/math-aa/2022-Nov-P3_p4.png",
+      "assets/pages/math-aa/2022-Nov-P3_p5.png"
+    ],
+    "statementLatex": "**In this question you will investigate curved surface areas and use calculus to derive key formulae used in geometry.**\n\nConsider the straight line from the origin, $y=mx$, where $0\\le x\\le h$ and $m,h$ are positive constants (see diagram). When this line is rotated through $360^\\circ$ about the $x$-axis, a cone is formed with a curved surface area $A$ given by $A=2\\pi\\displaystyle\\int_0^hy\\sqrt{1+m^2}\\,dx$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Consider the line $y=mx$, $0\\le x\\le h$, where $m,h$ are positive constants. When rotated through $360^\\circ$ about the $x$-axis it forms a cone with curved surface area $A=2\\pi\\int_0^hy\\sqrt{1+m^2}\\,dx$. Given that $m=2$ and $h=3$, show that $A=18\\sqrt5\\,\\pi$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Now consider the general cone formed by rotating $y=mx$, $0\\le x\\le h$. Deduce an expression for the radius of this cone, $r$, in terms of $h$ and $m$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Deduce an expression for the slant height $l$ in terms of $h$ and $m$."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 3,
+        "promptLatex": "Hence, by using the above integral, show that $A=\\pi rl$."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Consider the semi-circle with radius $r$ defined by $y=\\sqrt{r^2-x^2}$, where $-r\\le x\\le r$. Find an expression for $\\dfrac{dy}{dx}$."
+      },
+      {
+        "label": "(d)",
+        "marks": 4,
+        "promptLatex": "A differentiable curve $y=f(x)$, $x_1\\le x\\le x_2$, $y\\ge0$, rotated through $360^\\circ$ about the $x$-axis forms a surface of area $A=2\\pi\\int_{x_1}^{x_2}y\\sqrt{1+\\left(\\dfrac{dy}{dx}\\right)^2}\\,dx$. A sphere is formed by rotating the semi-circle $y=\\sqrt{r^2-x^2}$ through $360^\\circ$ about the $x$-axis. Show by integration that the surface area of this sphere is $4\\pi r^2$."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 2,
+        "promptLatex": "Let $f(x)=\\sqrt{r^2-x^2}$ where $-r\\le x\\le r$. The graph of $y=f(x)$ is transformed to the graph of $y=f(kx)$, $k>0$, forming a semi-ellipse. Describe this geometric transformation."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 1,
+        "promptLatex": "Write down the $x$-intercepts of the graph $y=f(kx)$ in terms of $r$ and $k$."
+      },
+      {
+        "label": "(e)(iii)",
+        "marks": 2,
+        "promptLatex": "For $y=f(kx)$, find an expression for $\\dfrac{dy}{dx}$ in terms of $x$, $r$ and $k$."
+      },
+      {
+        "label": "(e)(iv)",
+        "marks": 4,
+        "promptLatex": "The semi-ellipse $y=f(kx)$ is rotated $360^\\circ$ about the $x$-axis to form an ellipsoid. Find an expression in terms of $r$ and $k$ for the surface area $A$ of the ellipsoid. Give your answer in the form $2\\pi\\int_{x_1}^{x_2}\\sqrt{p(x)}\\,dx$, where $p(x)$ is a polynomial."
+      },
+      {
+        "label": "(e)(v)",
+        "marks": 4,
+        "promptLatex": "Planet Earth can be modelled as an ellipsoid with an axis of rotational symmetry from the North Pole to the South Pole. The distance from the North Pole to the South Pole is $12\\,714$ km and the diameter of the equator is $12\\,756$ km. By choosing suitable values for $r$ and $k$, find the surface area of Earth in $\\text{km}^2$ correct to $4$ significant figures. Give your answer in the form $a\\times10^q$ where $1\\le a<10$ and $q\\in\\mathbb{Z}^+$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Substitute $y=2x$",
+        "marks": [
+          "(A1)",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$A=2\\pi\\int_0^3 2x\\sqrt{1+2^2}\\,dx=4\\pi\\sqrt5\\int_0^3x\\,dx=4\\pi\\sqrt5\\left[\\tfrac{x^2}{2}\\right]_0^3=18\\sqrt5\\,\\pi$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Radius",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "The radius is the height of the line at $x=h$: $$r=mh$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Slant height",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "By Pythagoras, $l=\\sqrt{h^2+r^2}=\\sqrt{h^2+h^2m^2}=h\\sqrt{1+m^2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Integrate",
+        "marks": [
+          "(A1)",
+          "(M1)"
+        ],
+        "contentLatex": "$$A=2\\pi\\int_0^hmx\\sqrt{1+m^2}\\,dx=2\\pi m\\sqrt{1+m^2}\\left[\\tfrac{x^2}{2}\\right]_0^h=\\pi h^2m\\sqrt{1+m^2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Recognise $rl$",
+        "marks": [
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$A=\\pi(mh)\\left(h\\sqrt{1+m^2}\\right)=\\pi rl$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Chain rule",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{dy}{dx}=\\tfrac12(r^2-x^2)^{-\\frac12}(-2x)=-\\frac{x}{\\sqrt{r^2-x^2}}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Substitute into the area formula",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$A=2\\pi\\int_{-r}^{r}\\sqrt{r^2-x^2}\\sqrt{1+\\frac{x^2}{r^2-x^2}}\\,dx$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Simplify and integrate",
+        "marks": [
+          "M1",
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$\\sqrt{r^2-x^2}\\cdot\\sqrt{\\dfrac{r^2}{r^2-x^2}}=r$, so $$A=2\\pi\\int_{-r}^{r}r\\,dx=2\\pi r[x]_{-r}^{r}=4\\pi r^2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Describe the transformation",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "A **horizontal stretch** with scale factor $\\dfrac1k$ (invariant line: the $y$-axis); equivalently a horizontal compression by factor $k$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Intercepts",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$r^2-k^2x^2=0\\Rightarrow x=\\pm\\dfrac rk$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(iii)",
+        "title": "Chain rule",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{dy}{dx}=-\\frac{k^2x}{\\sqrt{r^2-k^2x^2}}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(iv)",
+        "title": "Substitute into the area formula",
+        "marks": [
+          "(A1)",
+          "(M1)"
+        ],
+        "contentLatex": "$$A=2\\pi\\int_{-r/k}^{r/k}\\sqrt{r^2-k^2x^2}\\sqrt{1+\\frac{k^4x^2}{r^2-k^2x^2}}\\,dx$$ Combine over the common denominator $r^2-k^2x^2$ and cancel.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(iv)",
+        "title": "State the integral",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$A=2\\pi\\int_{-r/k}^{r/k}\\sqrt{r^2-k^2x^2+k^4x^2}\\,dx=2\\pi\\int_{-r/k}^{r/k}\\sqrt{r^2+(k^4-k^2)x^2}\\,dx$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(v)",
+        "title": "Choose $r$ and $k$",
+        "marks": [
+          "(A1)",
+          "(A1)"
+        ],
+        "contentLatex": "Equator radius $r=6378$ km. The $x$-intercepts are $\\pm\\frac rk=\\pm6357$ (half the pole-to-pole distance), so $k=\\dfrac{6378}{6357}\\approx1.00330$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(v)",
+        "title": "Evaluate the integral",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$A=2\\pi\\int_{-6357}^{6357}\\sqrt{6378^2+\\left(k^4-k^2\\right)x^2}\\,dx\\approx5.101\\times10^{8}\\ \\text{km}^2$$",
+        "gdcTip": "Enter the integrand in the GDC definite-integral template with the limits $\\pm6357$."
+      }
+    ],
+    "finalAnswerLatex": "(b) $r=mh$, $l=h\\sqrt{1+m^2}$ &nbsp; (c) $\\frac{dy}{dx}=-\\frac{x}{\\sqrt{r^2-x^2}}$ &nbsp; (e)(iv) $2\\pi\\int_{-r/k}^{r/k}\\sqrt{r^2+(k^4-k^2)x^2}\\,dx$ &nbsp; (e)(v) $5.101\\times10^8\\ \\text{km}^2$",
+    "msNotes": "In (e)(v), award A0A1FT(M1)A0 if $r=6357$ is used with $k=0.996707\\ldots$ instead. In (e)(iv) the A1 for correct limits is independent of the (M1).",
+    "secondarySubtopics": [
+      "SL 5.10",
+      "SL 2.11",
+      "AHL 5.14"
+    ],
+    "syllabus": "2021"
+  }
 ]

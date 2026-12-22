@@ -1,980 +1,987 @@
 [
- {
-  "id": "chem-sl-2026-May-P1B-TZ2-Q1",
-  "subtopic": "R2.2",
-  "archetype": "Collision Theory, Rate Graphs & Maxwell-Boltzmann Curves",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ2_Q1_p4_fig1.png",
-   "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ2_Q1_p4_fig2.png",
-   "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ2_Q1_p5_fig1.png",
-   "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ2_Q1_p8_fig1.png"
-  ],
-  "statementLatex": "A student investigated the effect of temperature on the light intensity and duration of a glow stick.\n\nAs shown in the diagram, the glow stick contains hydrogen peroxide ($\\text{H}_2\\text{O}_2$) in an inner glass vial surrounded by diphenyl oxalate and a fluorescent (light-emitting) dye in a flexible tube. Glow sticks emit light when the inner glass vial is broken, allowing the hydrogen peroxide to mix with the diphenyl oxalate and fluorescent dye.\n\nFour glow sticks were tested. Each one was bent to break the glass vial, briefly shaken, and placed in a water bath at a different temperature ($17.9\\ {}^\\circ\\text{C}$, $39.1\\ {}^\\circ\\text{C}$, $49.4\\ {}^\\circ\\text{C}$, and $58.9\\ {}^\\circ\\text{C}$), with a light sensor mounted next to it as shown in the apparatus diagram. The graph of light intensity (in lux) against time (in min) was obtained.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "State the dependent and independent variables."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "State **two** variables to be controlled."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Discuss the range and quantity of the data."
-   },
-   {
-    "label": "(d)",
-    "marks": 1,
-    "promptLatex": "Suggest why the light intensity increased for several minutes."
-   },
-   {
-    "label": "(e)",
-    "marks": 1,
-    "promptLatex": "Suggest how the total light output of each glow stick could be determined from the graph."
-   },
-   {
-    "label": "(f)",
-    "marks": 2,
-    "promptLatex": "Explain how the instantaneous rate of change in light intensity could be determined from the graph."
-   },
-   {
-    "label": "(g)(i)",
-    "marks": 1,
-    "promptLatex": "The final graph shows the maximum rate of decrease in light intensity (in $\\text{lux min}^{-1}$) vs. temperature (in ${}^\\circ\\text{C}$). Draw the best fit curve on the graph."
-   },
-   {
-    "label": "(g)(ii)",
-    "marks": 2,
-    "promptLatex": "Suggest **two** possible conclusions to the investigation."
-   },
-   {
-    "label": "(h)",
-    "marks": 2,
-    "promptLatex": "Suggest **two** ways the experiment could be modified to improve the reliability of the data."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Identify variables",
-    "marks": [
-     "M1"
+  {
+    "id": "chem-sl-2026-May-P1B-TZ2-Q1",
+    "subtopic": "R2.2",
+    "archetype": "Collision Theory, Rate Graphs & Maxwell-Boltzmann Curves",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ2_Q1_p4_fig1.png",
+      "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ2_Q1_p4_fig2.png",
+      "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ2_Q1_p5_fig1.png",
+      "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ2_Q1_p8_fig1.png"
     ],
-    "contentLatex": "**Dependent variable:** light intensity\n\n**Independent variable:** temperature\n\n*(Both must be correctly identified to earn the mark.)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Controlled variables",
-    "marks": [
-     "M1",
-     "M2"
+    "statementLatex": "A student investigated the effect of temperature on the light intensity and duration of a glow stick.\n\nAs shown in the diagram, the glow stick contains hydrogen peroxide ($\\text{H}_2\\text{O}_2$) in an inner glass vial surrounded by diphenyl oxalate and a fluorescent (light-emitting) dye in a flexible tube. Glow sticks emit light when the inner glass vial is broken, allowing the hydrogen peroxide to mix with the diphenyl oxalate and fluorescent dye.\n\nFour glow sticks were tested. Each one was bent to break the glass vial, briefly shaken, and placed in a water bath at a different temperature ($17.9\\ {}^\\circ\\text{C}$, $39.1\\ {}^\\circ\\text{C}$, $49.4\\ {}^\\circ\\text{C}$, and $58.9\\ {}^\\circ\\text{C}$), with a light sensor mounted next to it as shown in the apparatus diagram. The graph of light intensity (in lux) against time (in min) was obtained.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State the dependent and independent variables."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "State **two** variables to be controlled."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Discuss the range and quantity of the data."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Suggest why the light intensity increased for several minutes."
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "Suggest how the total light output of each glow stick could be determined from the graph."
+      },
+      {
+        "label": "(f)",
+        "marks": 2,
+        "promptLatex": "Explain how the instantaneous rate of change in light intensity could be determined from the graph."
+      },
+      {
+        "label": "(g)(i)",
+        "marks": 1,
+        "promptLatex": "The final graph shows the maximum rate of decrease in light intensity (in $\\text{lux min}^{-1}$) vs. temperature (in ${}^\\circ\\text{C}$). Draw the best fit curve on the graph."
+      },
+      {
+        "label": "(g)(ii)",
+        "marks": 2,
+        "promptLatex": "Suggest **two** possible conclusions to the investigation."
+      },
+      {
+        "label": "(h)",
+        "marks": 2,
+        "promptLatex": "Suggest **two** ways the experiment could be modified to improve the reliability of the data."
+      }
     ],
-    "contentLatex": "State **any two** of the following controlled variables:\n\n- Maintain the water bath at the target temperature / insulate the water bath\n- (Same) surrounding light / darkness\n- (Glow sticks are the) same type / colour / size / brand\n- (Same) method / duration of shaking\n- (Same) distance to the light sensor\n- (Same) time to mount the glow stick (in the water bath) / (same) starting time (after snapping the vial)\n- (Same) stick position / orientation / percentage submerged\n- (Same) volume / mass / depth of water in the bath\n- (Glow sticks) from the same batch / expiry date\n- (Same) light sensor / calibration / data logger settings\n- (Same) container / beaker\n- (Same) storage conditions before use\n- (Same) method to break / bend / snap the glow stick",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Evaluate range and quantity of data",
-    "marks": [
-     "M1",
-     "M2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identify variables",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**Dependent variable:** light intensity\n\n**Independent variable:** temperature\n\n*(Both must be correctly identified to earn the mark.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Controlled variables",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "State **any two** of the following controlled variables:\n\n- Maintain the water bath at the target temperature / insulate the water bath\n- (Same) surrounding light / darkness\n- (Glow sticks are the) same type / colour / size / brand\n- (Same) method / duration of shaking\n- (Same) distance to the light sensor\n- (Same) time to mount the glow stick (in the water bath) / (same) starting time (after snapping the vial)\n- (Same) stick position / orientation / percentage submerged\n- (Same) volume / mass / depth of water in the bath\n- (Glow sticks) from the same batch / expiry date\n- (Same) light sensor / calibration / data logger settings\n- (Same) container / beaker\n- (Same) storage conditions before use\n- (Same) method to break / bend / snap the glow stick",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Evaluate range and quantity of data",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **Range (M1):** Reasonable range of temperatures (or temperatures are not evenly spaced; or should include lower / room / higher temperatures; or data collected until light intensity reaches baseline; or data collected for sufficient time; or wide range of lux data).\n- **Quantity (M2):** Should have more than one trial per temperature (or data collected for sufficient time).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Account for initial rise in light intensity",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "The glow stick is still adjusting to the water bath temperature **or** the reactants are insufficiently mixed initially (so mixing/warming increases the reaction rate over the first few minutes).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Determine total light output",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Calculate the **area under the curve** (for each temperature trace).",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Determine instantaneous rate of change",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "1. Draw a **tangent** to the curve (at the time of interest). **(M1)**\n2. Determine the **gradient / slope** of the tangent ($\\frac{\\Delta y}{\\Delta x}$). **(M2)**",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(i)",
+        "title": "Sketch best fit curve",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Draw a smooth upward-curving (exponential-style) best fit line passing close to the four plotted data points from $(17.9, 1)$ through $(39.1, 3)$ and $(49.4, 15)$ up to $(58.9, 80)$, matching the non-linear increasing trend.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(ii)",
+        "title": "State conclusions from the data",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "State **any two** of the following conclusions:\n\n- Light intensity increases with temperature **or** higher temperatures produce higher maximum light intensities.\n- The relationship between light intensity / maximum rate **and** temperature shows a positive correlation / is non-linear.\n- Light duration decreases with temperature **or** higher temperatures cause light intensity to decrease more rapidly / give a shorter duration **or** the (maximum) rate of reaction increases with temperature.\n- The relationship between light duration **and** temperature is exponential / shows a negative correlation.",
+        "gdcTip": null
+      },
+      {
+        "part": "(h)",
+        "title": "Modifications to improve reliability",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Suggest **any two** of the following modifications:\n\n- Perform more / multiple trials\n- Shake the glow stick for longer\n- Pre-heat (or pre-equilibrate) the glow stick in the water bath\n- Submerge the glow stick completely\n- Use more / evenly spaced temperatures\n- Extend measurements until light intensity approaches zero\n- Use a stirred / circulating water bath\n- Use a larger water bath\n- Calibrate / zero the sensor before each run / use a higher-precision light sensor\n- Position the sensor parallel to the glow stick\n- Ensure the same surrounding light / darkness, same glow stick type/colour/size/brand/batch/expiry date/storage conditions, same distance/position/orientation/percentage submerged, same time to mount/start, same method to break/snap, same container/beaker, or same sensor/data logger settings",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "- **Range (M1):** Reasonable range of temperatures (or temperatures are not evenly spaced; or should include lower / room / higher temperatures; or data collected until light intensity reaches baseline; or data collected for sufficient time; or wide range of lux data).\n- **Quantity (M2):** Should have more than one trial per temperature (or data collected for sufficient time).",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Account for initial rise in light intensity",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)** Dependent: light intensity; Independent: temperature. **(b)** Any two controlled variables (e.g. same surrounding light, same glow stick type/brand/size). **(c)** Range: reasonable/unevenly spaced temperatures or wide lux range / sufficient time; Quantity: only one trial per temperature (needs repeats). **(d)** Adjusting to water bath temperature or incomplete initial mixing. **(e)** Area under the curve. **(f)** Draw a tangent at the time of interest and find its gradient/slope. **(g)(i)** Smooth upward curve through the plotted points. **(g)(ii)** Any two valid conclusions (e.g. higher temperature gives higher maximum light intensity/rate, positive non-linear correlation; shorter duration at higher temperature). **(h)** Any two valid reliability improvements (e.g. multiple trials, pre-heat glow sticks in water bath, stirred water bath).",
+    "msNotes": "Part (b), (g)(ii), and (h): Apply List Principle (extra incorrect responses can negate credit). Part (e): Do not accept 'height of peak'; accept 'triangulation of peak/equation' or 'integral of curve'. Part (f): Award [2] marks if the student correctly refers to taking the derivative / differentiating the curve / function; accept '$\\Delta y / \\Delta x$' for M2.",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1B",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Chemistry SL Paper 1B TZ2 May 2026.pdf",
+    "pdfPage": 4,
+    "msFile": "IB Chemistry SL Paper 1B TZ2 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P1B TZ2 (SL) · Q1",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "A",
+    "topic": 27,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 14,
+    "questionType": "data",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-sl-2026-May-P1B-TZ2-Q2",
+    "subtopic": "R1.3",
+    "archetype": "Combustion of Fuels, Biofuels & Energy Density",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ2_Q2_p9_fig1.png"
     ],
-    "contentLatex": "The glow stick is still adjusting to the water bath temperature **or** the reactants are insufficiently mixed initially (so mixing/warming increases the reaction rate over the first few minutes).",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Determine total light output",
-    "marks": [
-     "M1"
+    "statementLatex": "Specific energy is the heat energy produced per unit mass of fuel.\n\nA student determined the specific energy of a gel camping fuel. The diagram shows the apparatus used.\n\n| Crucible with fuel | Trial 1 | Trial 2 | Trial 3 | Trial 4 | Trial 5 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Initial mass $\\pm 0.001\\ \\text{g}$ | 26.800 | 27.610 | 26.926 | 26.861 | 26.720 |\n| Final mass $\\pm 0.001\\ \\text{g}$ | 26.147 | 26.953 | 26.410 | 26.228 | 26.119 |\n\n| Water in calorimeter | Trial 1 | Trial 2 | Trial 3 | Trial 4 | Trial 5 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Initial temperature $\\pm 0.05\\ {}^\\circ\\text{C}$ | 25.00 | 25.50 | 28.00 | 26.00 | 26.00 |\n| Final temperature $\\pm 0.05\\ {}^\\circ\\text{C}$ | 35.00 | 36.50 | 32.00 | 36.00 | 35.50 |",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate the change in temperature and its uncertainty for trial 5.\n\nExpress the temperature change to an appropriate number of decimal places and the uncertainty to an appropriate number of significant figures."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The student decided to disregard the uncertainty in the mass of fuel when calculating the specific energy.\n\nDiscuss the validity of the student's decision, referring to the percentage uncertainties for trial 5."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Calculate the specific energy of the fuel for trial 5, in $\\text{J g}^{-1}$. Refer to sections 1 and 2 of the data booklet.\n\n$$\\text{Specific energy} = \\frac{Q}{m_{\\text{fuel}}}$$\n\n$m_{\\text{water}} = 95.5\\ \\text{g}$"
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Determine the average specific energy of the fuel, explaining your method.\n\nIf you did not obtain an answer for (c), use $6500\\ \\text{J g}^{-1}$, although this is not the correct answer.\n\n| | Trial 1 | Trial 2 | Trial 3 | Trial 4 | Trial 5 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Specific energy / $\\text{J g}^{-1}$ | 6113 | 6684 | 3094 | 6306 | |"
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "Calculate the percentage error in the specific energy of the fuel.\n\nLiterature value of specific energy of fuel $= 21.5\\ \\text{kJ g}^{-1}$"
+      },
+      {
+        "label": "(f)",
+        "marks": 2,
+        "promptLatex": "Suggest **two** ways of reducing the error."
+      }
     ],
-    "contentLatex": "Calculate the **area under the curve** (for each temperature trace).",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Determine instantaneous rate of change",
-    "marks": [
-     "M1",
-     "M2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate temperature change and absolute uncertainty",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Temperature change:**\n$$\\Delta T = 35.50 - 26.00 = 9.50\\ {}^\\circ\\text{C}$$\n\n**Uncertainty:**\n$$\\Delta(\\Delta T) = \\pm(0.05 + 0.05) = \\pm 0.1\\ {}^\\circ\\text{C} \\text{ (or } \\pm 0.10\\ {}^\\circ\\text{C})$$\n\n*Alternative method (quadrature):*\n$$\\Delta(\\Delta T) = \\pm\\sqrt{0.05^2 + 0.05^2} = \\pm 0.07\\ {}^\\circ\\text{C}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Evaluate percentage uncertainties and validity of disregarding mass uncertainty",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Mass of fuel burned in trial 5:** $m_{\\text{fuel}} = 26.720 - 26.119 = 0.601\\ \\text{g}$, with absolute uncertainty $\\pm(0.001 + 0.001) = \\pm 0.002\\ \\text{g}$.\n\n**Percentage uncertainty in mass:**\n$$\\frac{0.002}{0.601} \\times 100\\% = \\pm 0.3\\%$$\n\n**Percentage uncertainty in temperature:**\n$$\\frac{0.1}{9.50} \\times 100\\% = \\pm 1\\% \\text{ (or } \\pm 1.1\\% \\text{; or } \\pm 0.7\\% \\text{ if using } \\pm 0.07\\ {}^\\circ\\text{C})$$\n\n**Validity of student's decision:**\nThe decision is **not valid** because the uncertainty in mass is significant compared to the uncertainty in temperature (about one-third to one-half as large) and should not be ignored (including it gives a final uncertainty of $\\pm 1.4\\%$ or $\\pm 1.3\\%$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Calculate heat absorbed and specific energy for trial 5",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Heat absorbed by water (using $c = 4.18\\ \\text{J g}^{-1}\\ \\text{K}^{-1}$ from section 2 of the data booklet):**\n$$Q = m_{\\text{water}} c \\Delta T = 95.5 \\times 4.18 \\times 9.50 = 3792\\ \\text{J}$$\n\n**Specific energy of the fuel:**\n$$\\text{Specific energy} = \\frac{Q}{m_{\\text{fuel}}} = \\frac{3792}{0.601} = 6310\\ \\text{J g}^{-1} \\text{ (or } 6.31 \\times 10^3\\ \\text{J g}^{-1})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Identify outlier and calculate average specific energy",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Method:** Ignore Trial 3 ($3094\\ \\text{J g}^{-1}$) because it is an outlier/anomaly.\n\n**Average specific energy:**\n$$\\text{Average} = \\frac{6113 + 6684 + 6306 + 6310}{4} = 6350\\ \\text{J g}^{-1} \\text{ (or } 6353\\ \\text{J g}^{-1})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Calculate percentage error against literature value",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Convert the literature value to $\\text{J g}^{-1}$: $21.5\\ \\text{kJ g}^{-1} = 21500\\ \\text{J g}^{-1}$.\n\n$$\\text{Percentage error} = \\frac{|21500 - 6350|}{21500} \\times 100\\% = 70.5\\% \\text{ (or } 71\\%)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Suggest two experimental improvements to reduce error",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Any **two** of the following:\n- Insulate the calorimeter\n- Use a draft shield\n- Use the same initial water temperature\n- Maintain a similar/same surrounding temperature\n- Use a clamp to maintain a consistent flame position\n- Remove soot between trials\n- Stir the water\n- Use a temperature probe/data logger/thermometer with smaller uncertainty\n- Measure the heat capacity of the calorimeter and include it in $Q$\n- Weigh the fuel with a lid\n- Improve air/oxygen flow\n- Increase the mass of fuel burned\n- Use a cooling/extrapolation correction",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "1. Draw a **tangent** to the curve (at the time of interest). **(M1)**\n2. Determine the **gradient / slope** of the tangent ($\\frac{\\Delta y}{\\Delta x}$). **(M2)**",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(i)",
-    "title": "Sketch best fit curve",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)** $9.50\\ {}^\\circ\\text{C}$, $\\pm 0.1\\ {}^\\circ\\text{C}$ (or $\\pm 0.10\\ {}^\\circ\\text{C}$ / $\\pm 0.07\\ {}^\\circ\\text{C}$)\n**(b)** Mass: $\\pm 0.3\\%$; Temperature: $\\pm 1\\%$ (or $\\pm 1.1\\%$ / $\\pm 0.7\\%$); uncertainty in mass is significant and should not be ignored (total uncertainty $\\pm 1.4\\%$ or $\\pm 1.3\\%$)\n**(c)** $6310\\ \\text{J g}^{-1}$ (or $6.31 \\times 10^3\\ \\text{J g}^{-1}$)\n**(d)** Ignore Trial 3 (outlier/anomaly); average $= 6350\\ \\text{J g}^{-1}$ (or $6353\\ \\text{J g}^{-1}$)\n**(e)** $70.5\\%$ (or $71\\%$)\n**(f)** Any two valid improvements, e.g., insulate calorimeter and use a draft shield.",
+    "msNotes": "(a) Accept 0.1 or 0.10 °C for uncertainty, or 0.07 °C from quadrature. (c) Award [2] for correct final answer; accept 6300–6323 J g⁻¹ due to differences in significant figures in student calculations and ECF. (d) Accept (6113 + 6684 + 6306 + 6500)/4 = 6400/6401 J g⁻¹ when 6500 is used for M2; award [1 max] for 5700/5701/5739/5740 J g⁻¹ if outlier is not ignored. (e) Accept 73–74% if outlier was not ignored and final value from (d) is 5700 J g⁻¹; accept 70.2/70% from 6400 J g⁻¹. (f) Apply List Principle.",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P1B",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Chemistry SL Paper 1B TZ2 May 2026.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Chemistry SL Paper 1B TZ2 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P1B TZ2 (SL) · Q2",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "A",
+    "topic": 26,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 11,
+    "questionType": "data",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-sl-2026-May-P2-TZ2-Q1",
+    "subtopic": "R3.1",
+    "secondarySubtopics": [
+      "S1.4",
+      "R2.1"
     ],
-    "contentLatex": "Draw a smooth upward-curving (exponential-style) best fit line passing close to the four plotted data points from $(17.9, 1)$ through $(39.1, 3)$ and $(49.4, 15)$ up to $(58.9, 80)$, matching the non-linear increasing trend.",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(ii)",
-    "title": "State conclusions from the data",
-    "marks": [
-     "M1",
-     "M2"
+    "archetype": "Bronsted-Lowry Acids/Bases, pH & Strong vs Weak Acids",
+    "difficulty": "Easy",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2026-May-P2-TZ2_Q1_p4_fig1.png"
     ],
-    "contentLatex": "State **any two** of the following conclusions:\n\n- Light intensity increases with temperature **or** higher temperatures produce higher maximum light intensities.\n- The relationship between light intensity / maximum rate **and** temperature shows a positive correlation / is non-linear.\n- Light duration decreases with temperature **or** higher temperatures cause light intensity to decrease more rapidly / give a shorter duration **or** the (maximum) rate of reaction increases with temperature.\n- The relationship between light duration **and** temperature is exponential / shows a negative correlation.",
-    "gdcTip": null
-   },
-   {
-    "part": "(h)",
-    "title": "Modifications to improve reliability",
-    "marks": [
-     "M1",
-     "M2"
+    "statementLatex": "Hydrobromic acid, $\\text{HBr(aq)}$, and hydrochloric acid, $\\text{HCl(aq)}$, are strong acids and methanoic acid, $\\text{HCOOH(aq)}$, is a weak acid.\n\n(a) $20.0\\ \\text{cm}^3$ of $0.250\\ \\text{mol dm}^{-3}$ $\\text{HBr(aq)}$ was titrated with potassium hydroxide solution, $\\text{KOH(aq)}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Calculate the initial pH of the hydrobromic acid. Use section 1 of the data booklet."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Write the equation for the neutralization reaction between $\\text{HBr(aq)}$ and $\\text{KOH(aq)}$."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Calculate the amount, in mol, of $\\text{KOH(aq)}$ needed to neutralize the solution of $\\text{HBr(aq)}$. Use section 1 of the data booklet."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 1,
+        "promptLatex": "Calculate the volume of $0.220\\ \\text{mol dm}^{-3}$ $\\text{KOH(aq)}$ required for neutralization. Use section 1 of the data booklet."
+      },
+      {
+        "label": "(a)(v)",
+        "marks": 2,
+        "promptLatex": "Suggest one method, and the expected result, that could distinguish between unlabelled solutions of $\\text{HBr(aq)}$ and $\\text{HCOOH(aq)}$ of the same concentration."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Famotidine is a drug that reduces the production of stomach acid which contains $\\text{HCl(aq)}$.\n\nAs shown in the diagram, famotidine has the molecular formula $\\text{C}_8\\text{H}_{15}\\text{N}_7\\text{O}_2\\text{S}_3$ and $M_{\\text{r}} = 337.51$.\n\nCalculate the percentage by mass of nitrogen in a molecule of famotidine. Use section 7 of the data booklet."
+      }
     ],
-    "contentLatex": "Suggest **any two** of the following modifications:\n\n- Perform more / multiple trials\n- Shake the glow stick for longer\n- Pre-heat (or pre-equilibrate) the glow stick in the water bath\n- Submerge the glow stick completely\n- Use more / evenly spaced temperatures\n- Extend measurements until light intensity approaches zero\n- Use a stirred / circulating water bath\n- Use a larger water bath\n- Calibrate / zero the sensor before each run / use a higher-precision light sensor\n- Position the sensor parallel to the glow stick\n- Ensure the same surrounding light / darkness, same glow stick type/colour/size/brand/batch/expiry date/storage conditions, same distance/position/orientation/percentage submerged, same time to mount/start, same method to break/snap, same container/beaker, or same sensor/data logger settings",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Dependent: light intensity; Independent: temperature. **(b)** Any two controlled variables (e.g. same surrounding light, same glow stick type/brand/size). **(c)** Range: reasonable/unevenly spaced temperatures or wide lux range / sufficient time; Quantity: only one trial per temperature (needs repeats). **(d)** Adjusting to water bath temperature or incomplete initial mixing. **(e)** Area under the curve. **(f)** Draw a tangent at the time of interest and find its gradient/slope. **(g)(i)** Smooth upward curve through the plotted points. **(g)(ii)** Any two valid conclusions (e.g. higher temperature gives higher maximum light intensity/rate, positive non-linear correlation; shorter duration at higher temperature). **(h)** Any two valid reliability improvements (e.g. multiple trials, pre-heat glow sticks in water bath, stirred water bath).",
-  "msNotes": "Part (b), (g)(ii), and (h): Apply List Principle (extra incorrect responses can negate credit). Part (e): Do not accept 'height of peak'; accept 'triangulation of peak/equation' or 'integral of curve'. Part (f): Award [2] marks if the student correctly refers to taking the derivative / differentiating the curve / function; accept '$\\Delta y / \\Delta x$' for M2.",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1B",
-  "tz": "TZ2",
-  "qnum": 1,
-  "pdfFile": "IB Chemistry SL Paper 1B TZ2 May 2026.pdf",
-  "pdfPage": 4,
-  "msFile": "IB Chemistry SL Paper 1B TZ2 May 2026 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2026 May P1B TZ2 (SL) · Q1",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "A",
-  "topic": 27,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 14,
-  "questionType": "data"
- },
- {
-  "id": "chem-sl-2026-May-P1B-TZ2-Q2",
-  "subtopic": "R1.3",
-  "archetype": "Combustion of Fuels, Biofuels & Energy Density",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2026-May-P1B-TZ2_Q2_p9_fig1.png"
-  ],
-  "statementLatex": "Specific energy is the heat energy produced per unit mass of fuel.\n\nA student determined the specific energy of a gel camping fuel. The diagram shows the apparatus used.\n\n| Crucible with fuel | Trial 1 | Trial 2 | Trial 3 | Trial 4 | Trial 5 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Initial mass $\\pm 0.001\\ \\text{g}$ | 26.800 | 27.610 | 26.926 | 26.861 | 26.720 |\n| Final mass $\\pm 0.001\\ \\text{g}$ | 26.147 | 26.953 | 26.410 | 26.228 | 26.119 |\n\n| Water in calorimeter | Trial 1 | Trial 2 | Trial 3 | Trial 4 | Trial 5 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Initial temperature $\\pm 0.05\\ {}^\\circ\\text{C}$ | 25.00 | 25.50 | 28.00 | 26.00 | 26.00 |\n| Final temperature $\\pm 0.05\\ {}^\\circ\\text{C}$ | 35.00 | 36.50 | 32.00 | 36.00 | 35.50 |",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Calculate the change in temperature and its uncertainty for trial 5.\n\nExpress the temperature change to an appropriate number of decimal places and the uncertainty to an appropriate number of significant figures."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "The student decided to disregard the uncertainty in the mass of fuel when calculating the specific energy.\n\nDiscuss the validity of the student's decision, referring to the percentage uncertainties for trial 5."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Calculate the specific energy of the fuel for trial 5, in $\\text{J g}^{-1}$. Refer to sections 1 and 2 of the data booklet.\n\n$$\\text{Specific energy} = \\frac{Q}{m_{\\text{fuel}}}$$\n\n$m_{\\text{water}} = 95.5\\ \\text{g}$"
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Determine the average specific energy of the fuel, explaining your method.\n\nIf you did not obtain an answer for (c), use $6500\\ \\text{J g}^{-1}$, although this is not the correct answer.\n\n| | Trial 1 | Trial 2 | Trial 3 | Trial 4 | Trial 5 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Specific energy / $\\text{J g}^{-1}$ | 6113 | 6684 | 3094 | 6306 | |"
-   },
-   {
-    "label": "(e)",
-    "marks": 1,
-    "promptLatex": "Calculate the percentage error in the specific energy of the fuel.\n\nLiterature value of specific energy of fuel $= 21.5\\ \\text{kJ g}^{-1}$"
-   },
-   {
-    "label": "(f)",
-    "marks": 2,
-    "promptLatex": "Suggest **two** ways of reducing the error."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Calculate temperature change and absolute uncertainty",
-    "marks": [
-     "M1",
-     "M2"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate initial pH of HBr(aq)",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Since $\\text{HBr}$ is a strong monoprotic acid, it dissociates completely in aqueous solution:\n$$[\\text{H}^+] = 0.250\\ \\text{mol dm}^{-3}$$\n\nUsing $\\text{pH} = -\\log_{10}[\\text{H}^+]$ (Section 1 of the data booklet):\n$$\\text{pH} = -\\log_{10}(0.250) = 0.602$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Neutralization equation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Write the balanced chemical equation with state symbols:\n$$\\text{HBr(aq)} + \\text{KOH(aq)} \\rightarrow \\text{KBr(aq)} + \\text{H}_2\\text{O(l)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Amount of KOH(aq) required",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "From the $1:1$ stoichiometry in the neutralization equation, $n(\\text{KOH}) = n(\\text{HBr})$:\n$$n(\\text{KOH}) = 0.250\\ \\text{mol dm}^{-3} \\times 0.0200\\ \\text{dm}^3 = 0.00500\\ \\text{mol}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Volume of KOH(aq) required",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Using $V = \\dfrac{n}{c}$:\n$$V(\\text{KOH}) = \\frac{0.00500\\ \\text{mol}}{0.220\\ \\text{mol dm}^{-3}} = 0.0227\\ \\text{dm}^3 \\quad (\\text{or } 22.7\\ \\text{cm}^3)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(v)",
+        "title": "Distinguish strong acid HBr(aq) from weak acid HCOOH(aq)",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Any one of the following methods with its matching expected result:\n\n- **Alternative 1 (pH):**\n  - **Method:** Measure pH / use a pH meter / use universal indicator. **[1]**\n  - **Expected result:** Lower pH / red for $\\text{HBr(aq)}$ (or higher pH / orange / yellow for $\\text{HCOOH(aq)}$). **[1]**\n- **Alternative 2 (Reaction rate):**\n  - **Method:** React with a carbonate / hydrogencarbonate / (reactive) metal. **[1]**\n  - **Expected result:** $\\text{HBr(aq)}$ bubbles more vigorously / produces bubbles (of gas) faster. **[1]**\n- **Alternative 3 (Electrical conductivity):**\n  - **Method:** Measure electrical conductivity / use a conductivity meter. **[1]**\n  - **Expected result:** $\\text{HBr(aq)}$ has higher conductivity. **[1]**\n- **Alternative 4 (Enthalpy/temperature change):**\n  - **Method:** Measure temperature of reaction with an alkali / (solid) base / metal oxide. **[1]**\n  - **Expected result:** $\\text{HBr(aq)}$ gives a greater temperature (change). **[1]**",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Percentage by mass of nitrogen in famotidine",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "From Section 7 of the data booklet, $A_{\\text{r}}(\\text{N}) = 14.01$. There are $7$ nitrogen atoms in $\\text{C}_8\\text{H}_{15}\\text{N}_7\\text{O}_2\\text{S}_3$:\n$$\\%\\ \\text{by mass of N} = \\frac{7 \\times 14.01 \\times 100}{337.51} = 29.06\\%$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "**Temperature change:**\n$$\\Delta T = 35.50 - 26.00 = 9.50\\ {}^\\circ\\text{C}$$\n\n**Uncertainty:**\n$$\\Delta(\\Delta T) = \\pm(0.05 + 0.05) = \\pm 0.1\\ {}^\\circ\\text{C} \\text{ (or } \\pm 0.10\\ {}^\\circ\\text{C})$$\n\n*Alternative method (quadrature):*\n$$\\Delta(\\Delta T) = \\pm\\sqrt{0.05^2 + 0.05^2} = \\pm 0.07\\ {}^\\circ\\text{C}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Evaluate percentage uncertainties and validity of disregarding mass uncertainty",
-    "marks": [
-     "M1",
-     "M2"
+    "finalAnswerLatex": "**(a)(i)** $\\text{pH} = 0.602$ | **(a)(ii)** $\\text{HBr(aq)} + \\text{KOH(aq)} \\rightarrow \\text{KBr(aq)} + \\text{H}_2\\text{O(l)}$ | **(a)(iii)** $0.00500\\ \\text{mol}$ | **(a)(iv)** $0.0227\\ \\text{dm}^3$ (or $22.7\\ \\text{cm}^3$) | **(a)(v)** e.g. measure pH with a pH meter; $\\text{HBr(aq)}$ has a lower pH | **(b)** $29.06\\%$",
+    "msNotes": "In (a)(v), the expected result must match the chosen method. Specific bases or metals are accepted for Alternatives 2 and 4.",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Chemistry SL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P2 TZ2 (SL) · Q1",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 28,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 7,
+    "questionType": "short",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-sl-2026-May-P2-TZ2-Q2",
+    "subtopic": "R2.3",
+    "secondarySubtopics": [
+      "S2.2",
+      "S1.5",
+      "R3.2",
+      "R2.2",
+      "S1.2"
     ],
-    "contentLatex": "**Mass of fuel burned in trial 5:** $m_{\\text{fuel}} = 26.720 - 26.119 = 0.601\\ \\text{g}$, with absolute uncertainty $\\pm(0.001 + 0.001) = \\pm 0.002\\ \\text{g}$.\n\n**Percentage uncertainty in mass:**\n$$\\frac{0.002}{0.601} \\times 100\\% = \\pm 0.3\\%$$\n\n**Percentage uncertainty in temperature:**\n$$\\frac{0.1}{9.50} \\times 100\\% = \\pm 1\\% \\text{ (or } \\pm 1.1\\% \\text{; or } \\pm 0.7\\% \\text{ if using } \\pm 0.07\\ {}^\\circ\\text{C})$$\n\n**Validity of student's decision:**\nThe decision is **not valid** because the uncertainty in mass is significant compared to the uncertainty in temperature (about one-third to one-half as large) and should not be ignored (including it gives a final uncertainty of $\\pm 1.4\\%$ or $\\pm 1.3\\%$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Calculate heat absorbed and specific energy for trial 5",
-    "marks": [
-     "M1",
-     "M2"
+    "archetype": "Dynamic Equilibrium, Le Chatelier's Principle & Reaction Quotient Q",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Iodine occurs naturally in seawater.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Iodine crystals, $\\text{I}_2\\text{(s)}$, were placed in a sealed flask. Some of the solid turned into purple vapour as equilibrium was reached.\n\n$$\\text{I}_2\\text{(s)} \\rightleftharpoons \\text{I}_2\\text{(g)}$$\n\nState the name of the change from $\\text{I}_2\\text{(s)}$ to $\\text{I}_2\\text{(g)}$, and the type of force which is overcome.\n\nChange of state:\n\nType of force:"
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain why the purple vapour became darker as temperature increased."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "Explain why the pressure in the flask increased as temperature increased."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 3,
+        "promptLatex": "At equilibrium, $2.05 \\times 10^{-3}\\ \\text{g}$ of iodine was present as vapour in a $500\\ \\text{cm}^3$ flask at $25\\ {}^\\circ\\text{C}$.\n\nCalculate the pressure, in $\\text{kPa}$, in the flask due to the iodine vapour."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "An 'iodine clock' experiment involves two reactions occurring at the same time.\n\n$$\\text{H}_2\\text{O}_2\\text{(aq)} + 2\\text{I}^-\\text{(aq)} + 2\\text{H}^+\\text{(aq)} \\rightarrow \\text{I}_2\\text{(aq)} + 2\\text{H}_2\\text{O(l)} \\quad \\text{slow}$$\n$$2\\text{S}_2\\text{O}_3^{2-}\\text{(aq)} + \\text{I}_2\\text{(aq)} \\rightarrow \\text{S}_4\\text{O}_6^{2-}\\text{(aq)} + 2\\text{I}^-\\text{(aq)} \\quad \\text{fast}$$\n\nWhen the $\\text{S}_2\\text{O}_3^{2-}$ has all reacted, excess $\\text{I}_2$ reacts with starch indicator to produce a dark blue complex.\n\nDeduce the oxidation state of $\\text{O}$ in $\\text{H}_2\\text{O}_2$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Write a redox half-equation for the conversion of $\\text{S}_2\\text{O}_3^{2-}$ to $\\text{S}_4\\text{O}_6^{2-}$."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Suggest one change that would decrease the time for the dark blue colour to appear."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Outline what is known about the electron configuration of an iodine atom from its position in the periodic table.\n\nInformation from group number:\n\nInformation from period number:"
+      }
     ],
-    "contentLatex": "**Heat absorbed by water (using $c = 4.18\\ \\text{J g}^{-1}\\ \\text{K}^{-1}$ from section 2 of the data booklet):**\n$$Q = m_{\\text{water}} c \\Delta T = 95.5 \\times 4.18 \\times 9.50 = 3792\\ \\text{J}$$\n\n**Specific energy of the fuel:**\n$$\\text{Specific energy} = \\frac{Q}{m_{\\text{fuel}}} = \\frac{3792}{0.601} = 6310\\ \\text{J g}^{-1} \\text{ (or } 6.31 \\times 10^3\\ \\text{J g}^{-1})$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Identify outlier and calculate average specific energy",
-    "marks": [
-     "M1",
-     "M2"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Identify change of state and intermolecular force",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **Change of state:** sublimation\n- **Type of force:** London (dispersion) forces",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Apply Le Chatelier's principle to temperature increase",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- The forward reaction (phase change from solid to gas) is **endothermic**.\n- Increasing temperature favours the endothermic direction, so **formation of vapour is favoured** (or **equilibrium shifts to the right / vapour side**), increasing the concentration of purple $\\text{I}_2\\text{(g)}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Explain pressure increase using kinetic molecular theory",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Any two of the following points:\n- There are **more (gas) molecules / moles** of $\\text{I}_2\\text{(g)}$ (or concentration of gas increases).\n- The gas molecules have **more (kinetic) energy** (or are moving faster).\n- Molecules **collide (with the flask wall) with greater force**.\n- There are **more frequent collisions** with the flask walls.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Convert volume and temperature, find moles, and calculate pressure",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "1. **Convert units to SI/consistent units:**\n   $$V = 500\\ \\text{cm}^3 = 0.500\\ \\text{dm}^3 \\quad (\\text{or } 5.00 \\times 10^{-4}\\ \\text{m}^3)$$\n   $$T = 25 + 273 = 298\\ \\text{K}$$\n2. **Calculate moles of $\\text{I}_2$:**\n   $$n = \\frac{m}{M} = \\frac{2.05 \\times 10^{-3}\\ \\text{g}}{2 \\times 126.90\\ \\text{g mol}^{-1}} = 8.077 \\times 10^{-6}\\ \\text{mol}$$\n3. **Apply the ideal gas equation ($PV = nRT$):**\n   $$P = \\frac{nRT}{V} = \\frac{8.077 \\times 10^{-6} \\times 8.31 \\times 298}{0.500} = 0.0400\\ \\text{kPa}$$",
+        "gdcTip": "Using $V$ in $\\text{dm}^3$ with $R = 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1}$ directly gives $P$ in $\\text{kPa}$."
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Deduce oxidation state of oxygen in hydrogen peroxide",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Since $\\text{H}$ has an oxidation state of $+1$ and $\\text{H}_2\\text{O}_2$ is neutral:\n$$2(+1) + 2(x) = 0 \\implies x = -1$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Write balanced oxidation half-equation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Balance $\\text{S}$ atoms and then balance charge with electrons:\n$$2\\text{S}_2\\text{O}_3^{2-}\\text{(aq)} \\rightarrow \\text{S}_4\\text{O}_6^{2-}\\text{(aq)} + 2\\text{e}^-$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Suggest a factor that increases reaction rate",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Increase the rate of the slow step by either:\n- **Increasing the concentration** of $\\text{H}^+$, $\\text{I}^-$, or $\\text{H}_2\\text{O}_2$ (decreasing pH is also accepted), **OR**\n- **Increasing the temperature**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Relate group and period number to electron configuration",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **Information from group number (Group 17):** $7$ valence electrons / outer subshell configuration $\\text{s}^2\\text{p}^5$.\n- **Information from period number (Period 5):** $5$ (occupied electron) shells / energy levels.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "**Method:** Ignore Trial 3 ($3094\\ \\text{J g}^{-1}$) because it is an outlier/anomaly.\n\n**Average specific energy:**\n$$\\text{Average} = \\frac{6113 + 6684 + 6306 + 6310}{4} = 6350\\ \\text{J g}^{-1} \\text{ (or } 6353\\ \\text{J g}^{-1})$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Calculate percentage error against literature value",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)(i)** Sublimation; London (dispersion) forces  \n**(a)(ii)** Endothermic phase change; equilibrium shifts right (vapour favoured)  \n**(a)(iii)** More gas molecules/concentration and faster molecules with higher kinetic energy causing more frequent and forceful collisions  \n**(a)(iv)** $0.0400\\ \\text{kPa}$  \n**(b)(i)** $-1$  \n**(b)(ii)** $2\\text{S}_2\\text{O}_3^{2-} \\rightarrow \\text{S}_4\\text{O}_6^{2-} + 2\\text{e}^-$  \n**(b)(iii)** Increase concentration of $\\text{H}^+/\\text{I}^-/\\text{H}_2\\text{O}_2$ or increase temperature  \n**(c)** Group: $7$ valence electrons ($\\text{s}^2\\text{p}^5$); Period: $5$ occupied electron shells / energy levels",
+    "msNotes": "For (a)(i) M2, do not accept 'van der Waals' forces' or 'intermolecular forces'. For (a)(iii), award max [2] for any two valid points. For (a)(iv), award [3] for the correct final answer (0.0400 kPa). For (b)(i), do not accept '1-' or 'I'. For (b)(iii), accept 'decrease in pH'.",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Chemistry SL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P2 TZ2 (SL) · Q2",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 27,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 14,
+    "questionType": "extended",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-sl-2026-May-P2-TZ2-Q3",
+    "subtopic": "S2.3",
+    "secondarySubtopics": [
+      "S3.2",
+      "R1.1"
     ],
-    "contentLatex": "Convert the literature value to $\\text{J g}^{-1}$: $21.5\\ \\text{kJ g}^{-1} = 21500\\ \\text{J g}^{-1}$.\n\n$$\\text{Percentage error} = \\frac{|21500 - 6350|}{21500} \\times 100\\% = 70.5\\% \\text{ (or } 71\\%)$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Suggest two experimental improvements to reduce error",
-    "marks": [
-     "M1",
-     "M2"
+    "archetype": "Metallic Bonding, Alloys & Transition Metal Properties",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2026-May-P2-TZ2_Q3_p10_fig1.png"
     ],
-    "contentLatex": "Any **two** of the following:\n- Insulate the calorimeter\n- Use a draft shield\n- Use the same initial water temperature\n- Maintain a similar/same surrounding temperature\n- Use a clamp to maintain a consistent flame position\n- Remove soot between trials\n- Stir the water\n- Use a temperature probe/data logger/thermometer with smaller uncertainty\n- Measure the heat capacity of the calorimeter and include it in $Q$\n- Weigh the fuel with a lid\n- Improve air/oxygen flow\n- Increase the mass of fuel burned\n- Use a cooling/extrapolation correction",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $9.50\\ {}^\\circ\\text{C}$, $\\pm 0.1\\ {}^\\circ\\text{C}$ (or $\\pm 0.10\\ {}^\\circ\\text{C}$ / $\\pm 0.07\\ {}^\\circ\\text{C}$)\n**(b)** Mass: $\\pm 0.3\\%$; Temperature: $\\pm 1\\%$ (or $\\pm 1.1\\%$ / $\\pm 0.7\\%$); uncertainty in mass is significant and should not be ignored (total uncertainty $\\pm 1.4\\%$ or $\\pm 1.3\\%$)\n**(c)** $6310\\ \\text{J g}^{-1}$ (or $6.31 \\times 10^3\\ \\text{J g}^{-1}$)\n**(d)** Ignore Trial 3 (outlier/anomaly); average $= 6350\\ \\text{J g}^{-1}$ (or $6353\\ \\text{J g}^{-1}$)\n**(e)** $70.5\\%$ (or $71\\%$)\n**(f)** Any two valid improvements, e.g., insulate calorimeter and use a draft shield.",
-  "msNotes": "(a) Accept 0.1 or 0.10 °C for uncertainty, or 0.07 °C from quadrature. (c) Award [2] for correct final answer; accept 6300–6323 J g⁻¹ due to differences in significant figures in student calculations and ECF. (d) Accept (6113 + 6684 + 6306 + 6500)/4 = 6400/6401 J g⁻¹ when 6500 is used for M2; award [1 max] for 5700/5701/5739/5740 J g⁻¹ if outlier is not ignored. (e) Accept 73–74% if outlier was not ignored and final value from (d) is 5700 J g⁻¹; accept 70.2/70% from 6400 J g⁻¹. (f) Apply List Principle.",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2026,
-  "session": "May",
-  "paper": "P1B",
-  "tz": "TZ2",
-  "qnum": 2,
-  "pdfFile": "IB Chemistry SL Paper 1B TZ2 May 2026.pdf",
-  "pdfPage": 9,
-  "msFile": "IB Chemistry SL Paper 1B TZ2 May 2026 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2026 May P1B TZ2 (SL) · Q2",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "A",
-  "topic": 26,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 11,
-  "questionType": "data"
- },
- {
-  "id": "chem-sl-2026-May-P2-TZ2-Q1",
-  "subtopic": "R3.1",
-  "secondarySubtopics": [
-   "S1.4",
-   "R2.1"
-  ],
-  "archetype": "Bronsted-Lowry Acids/Bases, pH & Strong vs Weak Acids",
-  "difficulty": "Easy",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2026-May-P2-TZ2_Q1_p4_fig1.png"
-  ],
-  "statementLatex": "Hydrobromic acid, $\\text{HBr(aq)}$, and hydrochloric acid, $\\text{HCl(aq)}$, are strong acids and methanoic acid, $\\text{HCOOH(aq)}$, is a weak acid.\n\n(a) $20.0\\ \\text{cm}^3$ of $0.250\\ \\text{mol dm}^{-3}$ $\\text{HBr(aq)}$ was titrated with potassium hydroxide solution, $\\text{KOH(aq)}$.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "Calculate the initial pH of the hydrobromic acid. Use section 1 of the data booklet."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Write the equation for the neutralization reaction between $\\text{HBr(aq)}$ and $\\text{KOH(aq)}$."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 1,
-    "promptLatex": "Calculate the amount, in mol, of $\\text{KOH(aq)}$ needed to neutralize the solution of $\\text{HBr(aq)}$. Use section 1 of the data booklet."
-   },
-   {
-    "label": "(a)(iv)",
-    "marks": 1,
-    "promptLatex": "Calculate the volume of $0.220\\ \\text{mol dm}^{-3}$ $\\text{KOH(aq)}$ required for neutralization. Use section 1 of the data booklet."
-   },
-   {
-    "label": "(a)(v)",
-    "marks": 2,
-    "promptLatex": "Suggest one method, and the expected result, that could distinguish between unlabelled solutions of $\\text{HBr(aq)}$ and $\\text{HCOOH(aq)}$ of the same concentration."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Famotidine is a drug that reduces the production of stomach acid which contains $\\text{HCl(aq)}$.\n\nAs shown in the diagram, famotidine has the molecular formula $\\text{C}_8\\text{H}_{15}\\text{N}_7\\text{O}_2\\text{S}_3$ and $M_{\\text{r}} = 337.51$.\n\nCalculate the percentage by mass of nitrogen in a molecule of famotidine. Use section 7 of the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Calculate initial pH of HBr(aq)",
-    "marks": [
-     "M1"
+    "statementLatex": "Metals are widely used in industry.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Aluminium is used by itself and in alloys.\n\nDescribe the structure of aluminium and the forces holding the metal together.\n\nStructure:\n\nForces:"
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Explain why aluminium is malleable."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "Explain why aluminium has a higher melting point than magnesium."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "An alloy of aluminium and lithium is used in aerospace applications.\n\nSuggest why the addition of lithium creates a material that is stronger and less flexible than aluminium alone."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Suggest why adding lithium to aluminium is a good choice for an aerospace alloy."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Lithium is a reactive metal.\n\nWrite an equation for the reaction between lithium and water, including state symbols."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Describe an **observation** from the reaction in (c)(i)."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Sketch an energy profile for the reaction between lithium and water on the axes shown in the diagram, showing activation energy, $E_{\\text{a}}$ and enthalpy change of reaction, $\\Delta H$."
+      }
     ],
-    "contentLatex": "Since $\\text{HBr}$ is a strong monoprotic acid, it dissociates completely in aqueous solution:\n$$[\\text{H}^+] = 0.250\\ \\text{mol dm}^{-3}$$\n\nUsing $\\text{pH} = -\\log_{10}[\\text{H}^+]$ (Section 1 of the data booklet):\n$$\\text{pH} = -\\log_{10}(0.250) = 0.602$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Neutralization equation",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Structure and bonding in aluminium",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Structure:** (lattice of) metal / $\\text{Al}$ / positive ions **AND** sea of / delocalized (valence) electrons. **[1]**\n- **Forces:** electrostatic attraction (between cations and delocalized electrons). **[1]**",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Malleability of aluminium",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "- (Layers of) cations can slide over each other without disrupting the bonding. **[1]**\n- *Alternative accepted explanations:* changing position of atoms / changing shape does not disrupt bonding / forces of attraction, **OR** metallic bonds are non-directional.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Melting point comparison between aluminium and magnesium",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Aluminium has a higher charge density (than magnesium). **[1]**\n- Therefore, aluminium has stronger (metallic) bonding / electrostatic forces of attraction (than magnesium). **[1]**",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Strength and reduced flexibility of the Al-Li alloy",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Adding lithium disrupts the regular arrangement of $\\text{Al}$ atoms (because $\\text{Li}$ and $\\text{Al}$ atoms are different sizes). **[1]**\n- This prevents atoms / layers from sliding over each other. **[1]**",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Suitability of lithium for an aerospace alloy",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "- Lithium has a low density (or reduces the density of the alloy compared to pure $\\text{Al}$ metal / lithium is lighter). **[1]**",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Equation for the reaction of lithium with water",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "$$2\\text{Li(s)} + 2\\text{H}_2\\text{O(l)} \\rightarrow 2\\text{LiOH(aq)} + \\text{H}_2\\text{(g)}$$\n\n- Correctly balanced chemical equation. **[1]**\n- Correct state symbols for all species: (s), (l), (aq), (g). **[1]**",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Observation during the reaction",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any **one** of the following observations **[1]**:\n- The solution becomes warm.\n- Lithium floats / moves on the surface / disappears.\n- Bubbles of gas / hydrogen / effervescence / fizzing.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Energy profile for the exothermic reaction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Curve drawn for an **exothermic reaction** with the products at a lower potential energy than the reactants, passing over an activation energy barrier. **[1]**\n- $E_{\\text{a}}$ correctly labelled with an upward arrow from the reactants energy level to the peak (transition state), and $\\Delta H$ correctly labelled with a downward arrow from the reactants energy level to the products energy level. **[1]**",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Write the balanced chemical equation with state symbols:\n$$\\text{HBr(aq)} + \\text{KOH(aq)} \\rightarrow \\text{KBr(aq)} + \\text{H}_2\\text{O(l)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Amount of KOH(aq) required",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)(i)** Structure: lattice of positive ions and sea of delocalized electrons; Forces: electrostatic attraction between cations and delocalized electrons. **(a)(ii)** Layers of cations slide over each other without disrupting metallic bonding. **(a)(iii)** $\\text{Al}$ has a higher charge density than $\\text{Mg}$, giving stronger metallic bonding. **(b)(i)** Different atomic sizes disrupt the regular lattice, preventing layers from sliding over each other. **(b)(ii)** $\\text{Li}$ has low density, making the alloy lighter. **(c)(i)** $2\\text{Li(s)} + 2\\text{H}_2\\text{O(l)} \\rightarrow 2\\text{LiOH(aq)} + \\text{H}_2\\text{(g)}$. **(c)(ii)** Effervescence / lithium floats and moves on the surface / solution warms. **(c)(iii)** Exothermic energy profile (products lower than reactants) with $E_{\\text{a}}$ (reactants to peak) and $\\Delta H$ (reactants down to products) labelled.",
+    "msNotes": "- **(a)(i):** Do **not** accept \"positive nucleus\" for positive ions.\n- **(a)(iii):** Accept $\\text{Al}$ has higher (ionic) charge (than $\\text{Mg}$).\n- **(c)(i):** Award [1] for balanced equation and [1] for correct state symbols.\n- **(c)(ii):** Maximum 1 mark; any one listed observation is credited.",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 3,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 8,
+    "msFile": "IB Chemistry SL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P2 TZ2 (SL) · Q3",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 24,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 13,
+    "questionType": "extended",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-sl-2026-May-P2-TZ2-Q4",
+    "subtopic": "S3.2",
+    "secondarySubtopics": [
+      "S2.2",
+      "R2.2",
+      "R3.3",
+      "R3.4"
     ],
-    "contentLatex": "From the $1:1$ stoichiometry in the neutralization equation, $n(\\text{KOH}) = n(\\text{HBr})$:\n$$n(\\text{KOH}) = 0.250\\ \\text{mol dm}^{-3} \\times 0.0200\\ \\text{dm}^3 = 0.00500\\ \\text{mol}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iv)",
-    "title": "Volume of KOH(aq) required",
-    "marks": [
-     "M1"
+    "archetype": "Functional Groups, IUPAC Nomenclature & Structural/Stereoisomerism",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2026-May-P2-TZ2_Q4_p11_fig1.png"
     ],
-    "contentLatex": "Using $V = \\dfrac{n}{c}$:\n$$V(\\text{KOH}) = \\frac{0.00500\\ \\text{mol}}{0.220\\ \\text{mol dm}^{-3}} = 0.0227\\ \\text{dm}^3 \\quad (\\text{or } 22.7\\ \\text{cm}^3)$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(v)",
-    "title": "Distinguish strong acid HBr(aq) from weak acid HCOOH(aq)",
-    "marks": [
-     "M1",
-     "M2"
+    "statementLatex": "Organic compounds are the main constituents of living organisms.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Compound **X** is found in plant and animal cells, as shown in the diagram.\n\nState the IUPAC name of compound **X**."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "State the name of the $\\text{C}=\\text{O}$ functional group in compound **X**."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Predict the $\\text{H}-\\text{C}=\\text{O}$ bond angle in compound **X**."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 1,
+        "promptLatex": "Sketch the full structural formula of the product formed from the reaction of compound **X** with a reducing agent."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "1-Bromopropane is used as a solvent and a building block for organic molecules.\n\nPredict the organic product formed when 1-bromopropane reacts with hydroxide ions."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Deduce, with a reason, the reaction type in (b)(i)."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Ethane reacts with chlorine gas in the presence of UV radiation to produce chlorinated hydrocarbons.\n\nExplain, using an equation, the homolytic fission of chlorine."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain, using two equations, the propagation steps for the reaction between ethane and chlorine."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Ethene can be reduced by hydrogen gas in the presence of a nickel catalyst at $150\\ {}^\\circ\\text{C}$.\n\nOutline how the catalyst increases the reaction rate."
+      }
     ],
-    "contentLatex": "Any one of the following methods with its matching expected result:\n\n- **Alternative 1 (pH):**\n  - **Method:** Measure pH / use a pH meter / use universal indicator. **[1]**\n  - **Expected result:** Lower pH / red for $\\text{HBr(aq)}$ (or higher pH / orange / yellow for $\\text{HCOOH(aq)}$). **[1]**\n- **Alternative 2 (Reaction rate):**\n  - **Method:** React with a carbonate / hydrogencarbonate / (reactive) metal. **[1]**\n  - **Expected result:** $\\text{HBr(aq)}$ bubbles more vigorously / produces bubbles (of gas) faster. **[1]**\n- **Alternative 3 (Electrical conductivity):**\n  - **Method:** Measure electrical conductivity / use a conductivity meter. **[1]**\n  - **Expected result:** $\\text{HBr(aq)}$ has higher conductivity. **[1]**\n- **Alternative 4 (Enthalpy/temperature change):**\n  - **Method:** Measure temperature of reaction with an alkali / (solid) base / metal oxide. **[1]**\n  - **Expected result:** $\\text{HBr(aq)}$ gives a greater temperature (change). **[1]**",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Percentage by mass of nitrogen in famotidine",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Determine the IUPAC name of compound X",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Identify the longest continuous carbon chain containing the aldehyde ($-\\text{CHO}$) group, which has $4$ carbon atoms (butanal). Numbering from the aldehyde carbon ($\\text{C}1$), the methyl substituent is on $\\text{C}2$:\n\n**2-methylbutanal**",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Identify the C=O functional group",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The $\\text{C}=\\text{O}$ group is the **carbonyl** functional group.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Predict the H-C=O bond angle",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The aldehyde carbon has $3$ electron domains (one $\\text{C}=\\text{O}$ double bond, one $\\text{C}-\\text{H}$ single bond, and one $\\text{C}-\\text{C}$ single bond), giving a trigonal planar arrangement and a bond angle of **$120{}^\\circ$**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Draw the full structural formula of the reduction product",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Reducing an aldehyde forms a primary alcohol (2-methylbutan-1-ol). All covalent bonds—including every $\\text{C}-\\text{H}$ and $\\text{O}-\\text{H}$ bond—must be shown explicitly:\n\n$$\\begin{array}{ccccccccccc} & & \\text{H} & & \\text{H} & & \\text{H} & & & & \\\\ & & | & & | & & | & & & & \\\\ \\text{H} & - & \\text{C} & - & \\text{C} & - & \\text{C} & - & \\text{O} & - & \\text{H} \\\\ & & | & & | & & | & & & & \\\\ & & \\text{H} & & \\text{H}-\\text{C}-\\text{H} & & \\text{H} & & & & \\\\ & & & & | & & & & & & \\\\ & & & & \\text{H}-\\text{C}-\\text{H} & & & & & & \\\\ & & & & | & & & & & & \\\\ & & & & \\text{H} & & & & & & \\end{array}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Predict the product from 1-bromopropane and hydroxide ions",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Hydroxide ions replace the bromine atom to form the primary alcohol **propan-1-ol** (or **1-propanol**).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Deduce the reaction type with a reason",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Nucleophilic substitution**, because the hydroxide ion ($\\text{OH}^-$) acts as a nucleophile and donates an electron pair (or because the bromide ion, $\\text{Br}^-$, is substituted by the hydroxide ion, $\\text{OH}^-$).\n\nAlternatively, it is an **$\\text{S}_\\text{N}2$** reaction because 1-bromopropane is a primary halogenoalkane.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Write the equation for homolytic fission of chlorine",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "In the presence of UV radiation, the $\\text{Cl}-\\text{Cl}$ covalent bond breaks evenly so each chlorine atom retains one unpaired electron, forming two chlorine radicals:\n\n$$\\text{Cl}_2\\text{(g)} \\rightarrow 2\\text{Cl}\\bullet\\text{(g)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Write the propagation equations",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Step 1 (MP1):** A chlorine radical abstracts a hydrogen atom from ethane to form an ethyl radical and hydrogen chloride:\n$$\\text{CH}_3\\text{CH}_3 + \\text{Cl}\\bullet \\rightarrow \\bullet\\text{CH}_2\\text{CH}_3 + \\text{HCl}$$\n\n**Step 2 (MP2):** The ethyl radical reacts with a chlorine molecule to form chloroethane and regenerate a chlorine radical:\n$$\\bullet\\text{CH}_2\\text{CH}_3 + \\text{Cl}_2 \\rightarrow \\text{CH}_3\\text{CH}_2\\text{Cl} + \\text{Cl}\\bullet$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Outline how a catalyst increases reaction rate",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **MP1:** The nickel catalyst provides an **alternative reaction pathway**.\n- **MP2:** This lowers (reduces) the **activation energy** of the reaction, so a greater proportion of colliding particles have energy greater than or equal to $E_\\text{a}$.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "From Section 7 of the data booklet, $A_{\\text{r}}(\\text{N}) = 14.01$. There are $7$ nitrogen atoms in $\\text{C}_8\\text{H}_{15}\\text{N}_7\\text{O}_2\\text{S}_3$:\n$$\\%\\ \\text{by mass of N} = \\frac{7 \\times 14.01 \\times 100}{337.51} = 29.06\\%$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** $\\text{pH} = 0.602$ | **(a)(ii)** $\\text{HBr(aq)} + \\text{KOH(aq)} \\rightarrow \\text{KBr(aq)} + \\text{H}_2\\text{O(l)}$ | **(a)(iii)** $0.00500\\ \\text{mol}$ | **(a)(iv)** $0.0227\\ \\text{dm}^3$ (or $22.7\\ \\text{cm}^3$) | **(a)(v)** e.g. measure pH with a pH meter; $\\text{HBr(aq)}$ has a lower pH | **(b)** $29.06\\%$",
-  "msNotes": "In (a)(v), the expected result must match the chosen method. Specific bases or metals are accepted for Alternatives 2 and 4.",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 1,
-  "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2026.pdf",
-  "pdfPage": 3,
-  "msFile": "IB Chemistry SL Paper 2 TZ2 May 2026 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2026 May P2 TZ2 (SL) · Q1",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 28,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 7,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2026-May-P2-TZ2-Q2",
-  "subtopic": "R2.3",
-  "secondarySubtopics": [
-   "S2.2",
-   "S1.5",
-   "R3.2",
-   "R2.2",
-   "S1.2"
-  ],
-  "archetype": "Dynamic Equilibrium, Le Chatelier's Principle & Reaction Quotient Q",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "Iodine occurs naturally in seawater.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Iodine crystals, $\\text{I}_2\\text{(s)}$, were placed in a sealed flask. Some of the solid turned into purple vapour as equilibrium was reached.\n\n$$\\text{I}_2\\text{(s)} \\rightleftharpoons \\text{I}_2\\text{(g)}$$\n\nState the name of the change from $\\text{I}_2\\text{(s)}$ to $\\text{I}_2\\text{(g)}$, and the type of force which is overcome.\n\nChange of state:\n\nType of force:"
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Explain why the purple vapour became darker as temperature increased."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 2,
-    "promptLatex": "Explain why the pressure in the flask increased as temperature increased."
-   },
-   {
-    "label": "(a)(iv)",
-    "marks": 3,
-    "promptLatex": "At equilibrium, $2.05 \\times 10^{-3}\\ \\text{g}$ of iodine was present as vapour in a $500\\ \\text{cm}^3$ flask at $25\\ {}^\\circ\\text{C}$.\n\nCalculate the pressure, in $\\text{kPa}$, in the flask due to the iodine vapour."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "An 'iodine clock' experiment involves two reactions occurring at the same time.\n\n$$\\text{H}_2\\text{O}_2\\text{(aq)} + 2\\text{I}^-\\text{(aq)} + 2\\text{H}^+\\text{(aq)} \\rightarrow \\text{I}_2\\text{(aq)} + 2\\text{H}_2\\text{O(l)} \\quad \\text{slow}$$\n$$2\\text{S}_2\\text{O}_3^{2-}\\text{(aq)} + \\text{I}_2\\text{(aq)} \\rightarrow \\text{S}_4\\text{O}_6^{2-}\\text{(aq)} + 2\\text{I}^-\\text{(aq)} \\quad \\text{fast}$$\n\nWhen the $\\text{S}_2\\text{O}_3^{2-}$ has all reacted, excess $\\text{I}_2$ reacts with starch indicator to produce a dark blue complex.\n\nDeduce the oxidation state of $\\text{O}$ in $\\text{H}_2\\text{O}_2$."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Write a redox half-equation for the conversion of $\\text{S}_2\\text{O}_3^{2-}$ to $\\text{S}_4\\text{O}_6^{2-}$."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 1,
-    "promptLatex": "Suggest one change that would decrease the time for the dark blue colour to appear."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Outline what is known about the electron configuration of an iodine atom from its position in the periodic table.\n\nInformation from group number:\n\nInformation from period number:"
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Identify change of state and intermolecular force",
-    "marks": [
-     "M1",
-     "M2"
+    "finalAnswerLatex": "**(a)(i)** 2-methylbutanal; **(a)(ii)** carbonyl; **(a)(iii)** $120{}^\\circ$; **(a)(iv)** full structural formula of 2-methylbutan-1-ol with all bonds shown; **(b)(i)** propan-1-ol (or 1-propanol); **(b)(ii)** nucleophilic substitution (with $\\text{OH}^-$ as nucleophile donating an electron pair / $\\text{Br}^-$ substituted by $\\text{OH}^-$); **(c)(i)** $\\text{Cl}_2\\text{(g)} \\rightarrow 2\\text{Cl}\\bullet\\text{(g)}$; **(c)(ii)** $\\text{CH}_3\\text{CH}_3 + \\text{Cl}\\bullet \\rightarrow \\bullet\\text{CH}_2\\text{CH}_3 + \\text{HCl}$ and $\\bullet\\text{CH}_2\\text{CH}_3 + \\text{Cl}_2 \\rightarrow \\text{CH}_3\\text{CH}_2\\text{Cl} + \\text{Cl}\\bullet$; **(d)** provides an alternative reaction pathway with reduced activation energy.",
+    "msNotes": "(a)(ii) Do not accept \"aldehyde\". (a)(iv) Do not accept condensed or skeletal formula: all bonds must be shown. (b)(i) Accept a structural formula but not a molecular formula. (b)(ii) Accept \"$\\text{S}_\\text{N}2$ AND 1-bromopropane is a primary halogenoalkane\".",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 4,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Chemistry SL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P2 TZ2 (SL) · Q4",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 25,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 11,
+    "questionType": "extended",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-sl-2026-May-P2-TZ2-Q5",
+    "subtopic": "R1.2",
+    "archetype": "Hess's Law, Enthalpy of Formation/Combustion & Bond Enthalpies",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Nitrogen (II) oxide reacts with ozone in the stratosphere.\n\n$$\\text{NO(g)} + \\text{O}_3\\text{(g)} \\rightarrow \\text{NO}_2\\text{(g)} + \\text{O}_2\\text{(g)} \\qquad \\Delta H^\\ominus = -199.8\\ \\text{kJ mol}^{-1}$$\n\n$$\\text{NO}_2\\text{(g)} + \\text{O}\\bullet\\text{(g)} \\rightarrow \\text{NO(g)} + \\text{O}_2\\text{(g)} \\qquad \\Delta H^\\ominus = -192.9\\ \\text{kJ mol}^{-1}$$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Determine the enthalpy change, in $\\text{kJ mol}^{-1}$, for the overall reaction.\n\nOverall reaction:\n$\\Delta H_{\\text{reaction}}$:"
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Calculate the enthalpy change, in $\\text{kJ mol}^{-1}$, for the first reaction.\n\n$$\\text{NO(g)} + \\text{O}_3\\text{(g)} \\rightarrow \\text{NO}_2\\text{(g)} + \\text{O}_2\\text{(g)}$$\n\nUse section 12 of the data booklet and the information provided.\n\n| Bond | Bond enthalpy / $\\text{kJ mol}^{-1}$ |\n|---|---|\n| Between N and O in NO molecule | 632 |\n| Between N and O in $\\text{NO}_2$ molecule | 469 |\n| Between O and O in $\\text{O}_3$ molecule | 302 |"
+      }
     ],
-    "contentLatex": "- **Change of state:** sublimation\n- **Type of force:** London (dispersion) forces",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Apply Le Chatelier's principle to temperature increase",
-    "marks": [
-     "M1",
-     "M2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Determine the overall equation and enthalpy change using Hess's law",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Overall reaction:** Add the two equations and cancel the intermediates $\\text{NO(g)}$ and $\\text{NO}_2\\text{(g)}$:\n$$\\text{O}_3\\text{(g)} + \\text{O}\\bullet\\text{(g)} \\rightarrow 2\\text{O}_2\\text{(g)}$$\n\n**Enthalpy change:** Sum the enthalpy changes of the two steps:\n$$\\Delta H_{\\text{reaction}} = -199.8 + (-192.9) = -392.7\\ \\text{kJ mol}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate enthalpy change from bond enthalpies",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "From section 12 of the data booklet, the $\\text{O}=\\text{O}$ bond enthalpy in $\\text{O}_2$ is $498\\ \\text{kJ mol}^{-1}$.\n\n**Bonds broken** ($1$ N–O bond in $\\text{NO}$ and $2$ O–O bonds in $\\text{O}_3$):\n$$\\Sigma \\Delta H_{\\text{broken}} = 632 + 2(302) = 1236\\ \\text{kJ mol}^{-1}$$\n\n**Bonds formed** ($2$ N–O bonds in $\\text{NO}_2$ and $1$ $\\text{O}=\\text{O}$ bond in $\\text{O}_2$):\n$$\\Sigma \\Delta H_{\\text{formed}} = 2(469) + 498 = 1436\\ \\text{kJ mol}^{-1}$$\n\n**Enthalpy change of reaction:**\n$$\\Delta H = \\text{bonds broken} - \\text{bonds formed} = 1236 - 1436 = -200\\ \\text{kJ mol}^{-1}$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "- The forward reaction (phase change from solid to gas) is **endothermic**.\n- Increasing temperature favours the endothermic direction, so **formation of vapour is favoured** (or **equilibrium shifts to the right / vapour side**), increasing the concentration of purple $\\text{I}_2\\text{(g)}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Explain pressure increase using kinetic molecular theory",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Any two of the following points:\n- There are **more (gas) molecules / moles** of $\\text{I}_2\\text{(g)}$ (or concentration of gas increases).\n- The gas molecules have **more (kinetic) energy** (or are moving faster).\n- Molecules **collide (with the flask wall) with greater force**.\n- There are **more frequent collisions** with the flask walls.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iv)",
-    "title": "Convert volume and temperature, find moles, and calculate pressure",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
-    ],
-    "contentLatex": "1. **Convert units to SI/consistent units:**\n   $$V = 500\\ \\text{cm}^3 = 0.500\\ \\text{dm}^3 \\quad (\\text{or } 5.00 \\times 10^{-4}\\ \\text{m}^3)$$\n   $$T = 25 + 273 = 298\\ \\text{K}$$\n2. **Calculate moles of $\\text{I}_2$:**\n   $$n = \\frac{m}{M} = \\frac{2.05 \\times 10^{-3}\\ \\text{g}}{2 \\times 126.90\\ \\text{g mol}^{-1}} = 8.077 \\times 10^{-6}\\ \\text{mol}$$\n3. **Apply the ideal gas equation ($PV = nRT$):**\n   $$P = \\frac{nRT}{V} = \\frac{8.077 \\times 10^{-6} \\times 8.31 \\times 298}{0.500} = 0.0400\\ \\text{kPa}$$",
-    "gdcTip": "Using $V$ in $\\text{dm}^3$ with $R = 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1}$ directly gives $P$ in $\\text{kPa}$."
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Deduce oxidation state of oxygen in hydrogen peroxide",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Since $\\text{H}$ has an oxidation state of $+1$ and $\\text{H}_2\\text{O}_2$ is neutral:\n$$2(+1) + 2(x) = 0 \\implies x = -1$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Write balanced oxidation half-equation",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Balance $\\text{S}$ atoms and then balance charge with electrons:\n$$2\\text{S}_2\\text{O}_3^{2-}\\text{(aq)} \\rightarrow \\text{S}_4\\text{O}_6^{2-}\\text{(aq)} + 2\\text{e}^-$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Suggest a factor that increases reaction rate",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Increase the rate of the slow step by either:\n- **Increasing the concentration** of $\\text{H}^+$, $\\text{I}^-$, or $\\text{H}_2\\text{O}_2$ (decreasing pH is also accepted), **OR**\n- **Increasing the temperature**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Relate group and period number to electron configuration",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- **Information from group number (Group 17):** $7$ valence electrons / outer subshell configuration $\\text{s}^2\\text{p}^5$.\n- **Information from period number (Period 5):** $5$ (occupied electron) shells / energy levels.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** Sublimation; London (dispersion) forces  \n**(a)(ii)** Endothermic phase change; equilibrium shifts right (vapour favoured)  \n**(a)(iii)** More gas molecules/concentration and faster molecules with higher kinetic energy causing more frequent and forceful collisions  \n**(a)(iv)** $0.0400\\ \\text{kPa}$  \n**(b)(i)** $-1$  \n**(b)(ii)** $2\\text{S}_2\\text{O}_3^{2-} \\rightarrow \\text{S}_4\\text{O}_6^{2-} + 2\\text{e}^-$  \n**(b)(iii)** Increase concentration of $\\text{H}^+/\\text{I}^-/\\text{H}_2\\text{O}_2$ or increase temperature  \n**(c)** Group: $7$ valence electrons ($\\text{s}^2\\text{p}^5$); Period: $5$ occupied electron shells / energy levels",
-  "msNotes": "For (a)(i) M2, do not accept 'van der Waals' forces' or 'intermolecular forces'. For (a)(iii), award max [2] for any two valid points. For (a)(iv), award [3] for the correct final answer (0.0400 kPa). For (b)(i), do not accept '1-' or 'I'. For (b)(iii), accept 'decrease in pH'.",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 2,
-  "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2026.pdf",
-  "pdfPage": 5,
-  "msFile": "IB Chemistry SL Paper 2 TZ2 May 2026 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2026 May P2 TZ2 (SL) · Q2",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 27,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 14,
-  "questionType": "extended"
- },
- {
-  "id": "chem-sl-2026-May-P2-TZ2-Q3",
-  "subtopic": "S2.3",
-  "secondarySubtopics": [
-   "S3.2",
-   "R1.1"
-  ],
-  "archetype": "Metallic Bonding, Alloys & Transition Metal Properties",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2026-May-P2-TZ2_Q3_p10_fig1.png"
-  ],
-  "statementLatex": "Metals are widely used in industry.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Aluminium is used by itself and in alloys.\n\nDescribe the structure of aluminium and the forces holding the metal together.\n\nStructure:\n\nForces:"
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Explain why aluminium is malleable."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 2,
-    "promptLatex": "Explain why aluminium has a higher melting point than magnesium."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "An alloy of aluminium and lithium is used in aerospace applications.\n\nSuggest why the addition of lithium creates a material that is stronger and less flexible than aluminium alone."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Suggest why adding lithium to aluminium is a good choice for an aerospace alloy."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 2,
-    "promptLatex": "Lithium is a reactive metal.\n\nWrite an equation for the reaction between lithium and water, including state symbols."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "Describe an **observation** from the reaction in (c)(i)."
-   },
-   {
-    "label": "(c)(iii)",
-    "marks": 2,
-    "promptLatex": "Sketch an energy profile for the reaction between lithium and water on the axes shown in the diagram, showing activation energy, $E_{\\text{a}}$ and enthalpy change of reaction, $\\Delta H$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Structure and bonding in aluminium",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- **Structure:** (lattice of) metal / $\\text{Al}$ / positive ions **AND** sea of / delocalized (valence) electrons. **[1]**\n- **Forces:** electrostatic attraction (between cations and delocalized electrons). **[1]**",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Malleability of aluminium",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "- (Layers of) cations can slide over each other without disrupting the bonding. **[1]**\n- *Alternative accepted explanations:* changing position of atoms / changing shape does not disrupt bonding / forces of attraction, **OR** metallic bonds are non-directional.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Melting point comparison between aluminium and magnesium",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- Aluminium has a higher charge density (than magnesium). **[1]**\n- Therefore, aluminium has stronger (metallic) bonding / electrostatic forces of attraction (than magnesium). **[1]**",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Strength and reduced flexibility of the Al-Li alloy",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- Adding lithium disrupts the regular arrangement of $\\text{Al}$ atoms (because $\\text{Li}$ and $\\text{Al}$ atoms are different sizes). **[1]**\n- This prevents atoms / layers from sliding over each other. **[1]**",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Suitability of lithium for an aerospace alloy",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "- Lithium has a low density (or reduces the density of the alloy compared to pure $\\text{Al}$ metal / lithium is lighter). **[1]**",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Equation for the reaction of lithium with water",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "$$2\\text{Li(s)} + 2\\text{H}_2\\text{O(l)} \\rightarrow 2\\text{LiOH(aq)} + \\text{H}_2\\text{(g)}$$\n\n- Correctly balanced chemical equation. **[1]**\n- Correct state symbols for all species: (s), (l), (aq), (g). **[1]**",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Observation during the reaction",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Any **one** of the following observations **[1]**:\n- The solution becomes warm.\n- Lithium floats / moves on the surface / disappears.\n- Bubbles of gas / hydrogen / effervescence / fizzing.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(iii)",
-    "title": "Energy profile for the exothermic reaction",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- Curve drawn for an **exothermic reaction** with the products at a lower potential energy than the reactants, passing over an activation energy barrier. **[1]**\n- $E_{\\text{a}}$ correctly labelled with an upward arrow from the reactants energy level to the peak (transition state), and $\\Delta H$ correctly labelled with a downward arrow from the reactants energy level to the products energy level. **[1]**",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** Structure: lattice of positive ions and sea of delocalized electrons; Forces: electrostatic attraction between cations and delocalized electrons. **(a)(ii)** Layers of cations slide over each other without disrupting metallic bonding. **(a)(iii)** $\\text{Al}$ has a higher charge density than $\\text{Mg}$, giving stronger metallic bonding. **(b)(i)** Different atomic sizes disrupt the regular lattice, preventing layers from sliding over each other. **(b)(ii)** $\\text{Li}$ has low density, making the alloy lighter. **(c)(i)** $2\\text{Li(s)} + 2\\text{H}_2\\text{O(l)} \\rightarrow 2\\text{LiOH(aq)} + \\text{H}_2\\text{(g)}$. **(c)(ii)** Effervescence / lithium floats and moves on the surface / solution warms. **(c)(iii)** Exothermic energy profile (products lower than reactants) with $E_{\\text{a}}$ (reactants to peak) and $\\Delta H$ (reactants down to products) labelled.",
-  "msNotes": "- **(a)(i):** Do **not** accept \"positive nucleus\" for positive ions.\n- **(a)(iii):** Accept $\\text{Al}$ has higher (ionic) charge (than $\\text{Mg}$).\n- **(c)(i):** Award [1] for balanced equation and [1] for correct state symbols.\n- **(c)(ii):** Maximum 1 mark; any one listed observation is credited.",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 3,
-  "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2026.pdf",
-  "pdfPage": 8,
-  "msFile": "IB Chemistry SL Paper 2 TZ2 May 2026 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2026 May P2 TZ2 (SL) · Q3",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 24,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 13,
-  "questionType": "extended"
- },
- {
-  "id": "chem-sl-2026-May-P2-TZ2-Q4",
-  "subtopic": "S3.2",
-  "secondarySubtopics": [
-   "S2.2",
-   "R2.2",
-   "R3.3",
-   "R3.4"
-  ],
-  "archetype": "Functional Groups, IUPAC Nomenclature & Structural/Stereoisomerism",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2026-May-P2-TZ2_Q4_p11_fig1.png"
-  ],
-  "statementLatex": "Organic compounds are the main constituents of living organisms.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "Compound **X** is found in plant and animal cells, as shown in the diagram.\n\nState the IUPAC name of compound **X**."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "State the name of the $\\text{C}=\\text{O}$ functional group in compound **X**."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 1,
-    "promptLatex": "Predict the $\\text{H}-\\text{C}=\\text{O}$ bond angle in compound **X**."
-   },
-   {
-    "label": "(a)(iv)",
-    "marks": 1,
-    "promptLatex": "Sketch the full structural formula of the product formed from the reaction of compound **X** with a reducing agent."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "1-Bromopropane is used as a solvent and a building block for organic molecules.\n\nPredict the organic product formed when 1-bromopropane reacts with hydroxide ions."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Deduce, with a reason, the reaction type in (b)(i)."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 1,
-    "promptLatex": "Ethane reacts with chlorine gas in the presence of UV radiation to produce chlorinated hydrocarbons.\n\nExplain, using an equation, the homolytic fission of chlorine."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 2,
-    "promptLatex": "Explain, using two equations, the propagation steps for the reaction between ethane and chlorine."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Ethene can be reduced by hydrogen gas in the presence of a nickel catalyst at $150\\ {}^\\circ\\text{C}$.\n\nOutline how the catalyst increases the reaction rate."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Determine the IUPAC name of compound X",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Identify the longest continuous carbon chain containing the aldehyde ($-\\text{CHO}$) group, which has $4$ carbon atoms (butanal). Numbering from the aldehyde carbon ($\\text{C}1$), the methyl substituent is on $\\text{C}2$:\n\n**2-methylbutanal**",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Identify the C=O functional group",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "The $\\text{C}=\\text{O}$ group is the **carbonyl** functional group.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Predict the H-C=O bond angle",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "The aldehyde carbon has $3$ electron domains (one $\\text{C}=\\text{O}$ double bond, one $\\text{C}-\\text{H}$ single bond, and one $\\text{C}-\\text{C}$ single bond), giving a trigonal planar arrangement and a bond angle of **$120{}^\\circ$**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iv)",
-    "title": "Draw the full structural formula of the reduction product",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Reducing an aldehyde forms a primary alcohol (2-methylbutan-1-ol). All covalent bonds—including every $\\text{C}-\\text{H}$ and $\\text{O}-\\text{H}$ bond—must be shown explicitly:\n\n$$\\begin{array}{ccccccccccc} & & \\text{H} & & \\text{H} & & \\text{H} & & & & \\\\ & & | & & | & & | & & & & \\\\ \\text{H} & - & \\text{C} & - & \\text{C} & - & \\text{C} & - & \\text{O} & - & \\text{H} \\\\ & & | & & | & & | & & & & \\\\ & & \\text{H} & & \\text{H}-\\text{C}-\\text{H} & & \\text{H} & & & & \\\\ & & & & | & & & & & & \\\\ & & & & \\text{H}-\\text{C}-\\text{H} & & & & & & \\\\ & & & & | & & & & & & \\\\ & & & & \\text{H} & & & & & & \\end{array}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Predict the product from 1-bromopropane and hydroxide ions",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Hydroxide ions replace the bromine atom to form the primary alcohol **propan-1-ol** (or **1-propanol**).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Deduce the reaction type with a reason",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "**Nucleophilic substitution**, because the hydroxide ion ($\\text{OH}^-$) acts as a nucleophile and donates an electron pair (or because the bromide ion, $\\text{Br}^-$, is substituted by the hydroxide ion, $\\text{OH}^-$).\n\nAlternatively, it is an **$\\text{S}_\\text{N}2$** reaction because 1-bromopropane is a primary halogenoalkane.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Write the equation for homolytic fission of chlorine",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "In the presence of UV radiation, the $\\text{Cl}-\\text{Cl}$ covalent bond breaks evenly so each chlorine atom retains one unpaired electron, forming two chlorine radicals:\n\n$$\\text{Cl}_2\\text{(g)} \\rightarrow 2\\text{Cl}\\bullet\\text{(g)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Write the propagation equations",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "**Step 1 (MP1):** A chlorine radical abstracts a hydrogen atom from ethane to form an ethyl radical and hydrogen chloride:\n$$\\text{CH}_3\\text{CH}_3 + \\text{Cl}\\bullet \\rightarrow \\bullet\\text{CH}_2\\text{CH}_3 + \\text{HCl}$$\n\n**Step 2 (MP2):** The ethyl radical reacts with a chlorine molecule to form chloroethane and regenerate a chlorine radical:\n$$\\bullet\\text{CH}_2\\text{CH}_3 + \\text{Cl}_2 \\rightarrow \\text{CH}_3\\text{CH}_2\\text{Cl} + \\text{Cl}\\bullet$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Outline how a catalyst increases reaction rate",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- **MP1:** The nickel catalyst provides an **alternative reaction pathway**.\n- **MP2:** This lowers (reduces) the **activation energy** of the reaction, so a greater proportion of colliding particles have energy greater than or equal to $E_\\text{a}$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** 2-methylbutanal; **(a)(ii)** carbonyl; **(a)(iii)** $120{}^\\circ$; **(a)(iv)** full structural formula of 2-methylbutan-1-ol with all bonds shown; **(b)(i)** propan-1-ol (or 1-propanol); **(b)(ii)** nucleophilic substitution (with $\\text{OH}^-$ as nucleophile donating an electron pair / $\\text{Br}^-$ substituted by $\\text{OH}^-$); **(c)(i)** $\\text{Cl}_2\\text{(g)} \\rightarrow 2\\text{Cl}\\bullet\\text{(g)}$; **(c)(ii)** $\\text{CH}_3\\text{CH}_3 + \\text{Cl}\\bullet \\rightarrow \\bullet\\text{CH}_2\\text{CH}_3 + \\text{HCl}$ and $\\bullet\\text{CH}_2\\text{CH}_3 + \\text{Cl}_2 \\rightarrow \\text{CH}_3\\text{CH}_2\\text{Cl} + \\text{Cl}\\bullet$; **(d)** provides an alternative reaction pathway with reduced activation energy.",
-  "msNotes": "(a)(ii) Do not accept \"aldehyde\". (a)(iv) Do not accept condensed or skeletal formula: all bonds must be shown. (b)(i) Accept a structural formula but not a molecular formula. (b)(ii) Accept \"$\\text{S}_\\text{N}2$ AND 1-bromopropane is a primary halogenoalkane\".",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 4,
-  "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2026.pdf",
-  "pdfPage": 11,
-  "msFile": "IB Chemistry SL Paper 2 TZ2 May 2026 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2026 May P2 TZ2 (SL) · Q4",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 25,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 11,
-  "questionType": "extended"
- },
- {
-  "id": "chem-sl-2026-May-P2-TZ2-Q5",
-  "subtopic": "R1.2",
-  "archetype": "Hess's Law, Enthalpy of Formation/Combustion & Bond Enthalpies",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "Nitrogen (II) oxide reacts with ozone in the stratosphere.\n\n$$\\text{NO(g)} + \\text{O}_3\\text{(g)} \\rightarrow \\text{NO}_2\\text{(g)} + \\text{O}_2\\text{(g)} \\qquad \\Delta H^\\ominus = -199.8\\ \\text{kJ mol}^{-1}$$\n\n$$\\text{NO}_2\\text{(g)} + \\text{O}\\bullet\\text{(g)} \\rightarrow \\text{NO(g)} + \\text{O}_2\\text{(g)} \\qquad \\Delta H^\\ominus = -192.9\\ \\text{kJ mol}^{-1}$$",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Determine the enthalpy change, in $\\text{kJ mol}^{-1}$, for the overall reaction.\n\nOverall reaction:\n$\\Delta H_{\\text{reaction}}$:"
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Calculate the enthalpy change, in $\\text{kJ mol}^{-1}$, for the first reaction.\n\n$$\\text{NO(g)} + \\text{O}_3\\text{(g)} \\rightarrow \\text{NO}_2\\text{(g)} + \\text{O}_2\\text{(g)}$$\n\nUse section 12 of the data booklet and the information provided.\n\n| Bond | Bond enthalpy / $\\text{kJ mol}^{-1}$ |\n|---|---|\n| Between N and O in NO molecule | 632 |\n| Between N and O in $\\text{NO}_2$ molecule | 469 |\n| Between O and O in $\\text{O}_3$ molecule | 302 |"
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Determine the overall equation and enthalpy change using Hess's law",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "**Overall reaction:** Add the two equations and cancel the intermediates $\\text{NO(g)}$ and $\\text{NO}_2\\text{(g)}$:\n$$\\text{O}_3\\text{(g)} + \\text{O}\\bullet\\text{(g)} \\rightarrow 2\\text{O}_2\\text{(g)}$$\n\n**Enthalpy change:** Sum the enthalpy changes of the two steps:\n$$\\Delta H_{\\text{reaction}} = -199.8 + (-192.9) = -392.7\\ \\text{kJ mol}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Calculate enthalpy change from bond enthalpies",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
-    ],
-    "contentLatex": "From section 12 of the data booklet, the $\\text{O}=\\text{O}$ bond enthalpy in $\\text{O}_2$ is $498\\ \\text{kJ mol}^{-1}$.\n\n**Bonds broken** ($1$ N–O bond in $\\text{NO}$ and $2$ O–O bonds in $\\text{O}_3$):\n$$\\Sigma \\Delta H_{\\text{broken}} = 632 + 2(302) = 1236\\ \\text{kJ mol}^{-1}$$\n\n**Bonds formed** ($2$ N–O bonds in $\\text{NO}_2$ and $1$ $\\text{O}=\\text{O}$ bond in $\\text{O}_2$):\n$$\\Sigma \\Delta H_{\\text{formed}} = 2(469) + 498 = 1436\\ \\text{kJ mol}^{-1}$$\n\n**Enthalpy change of reaction:**\n$$\\Delta H = \\text{bonds broken} - \\text{bonds formed} = 1236 - 1436 = -200\\ \\text{kJ mol}^{-1}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Overall reaction: $\\text{O}_3 + \\text{O}\\bullet \\rightarrow 2\\text{O}_2$; $\\Delta H_{\\text{reaction}} = -392.7\\ \\text{kJ mol}^{-1}$\n\n**(b)** $\\Delta H = -200\\ \\text{kJ mol}^{-1}$",
-  "msNotes": "In (b), award **[3]** for the correct final answer ($-200\\ \\text{kJ mol}^{-1}$).",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2026,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 5,
-  "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2026.pdf",
-  "pdfPage": 14,
-  "msFile": "IB Chemistry SL Paper 2 TZ2 May 2026 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2026 May P2 TZ2 (SL) · Q5",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 26,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 5,
-  "questionType": "short"
- }
+    "finalAnswerLatex": "**(a)** Overall reaction: $\\text{O}_3 + \\text{O}\\bullet \\rightarrow 2\\text{O}_2$; $\\Delta H_{\\text{reaction}} = -392.7\\ \\text{kJ mol}^{-1}$\n\n**(b)** $\\Delta H = -200\\ \\text{kJ mol}^{-1}$",
+    "msNotes": "In (b), award **[3]** for the correct final answer ($-200\\ \\text{kJ mol}^{-1}$).",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2026,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Chemistry SL Paper 2 TZ2 May 2026.pdf",
+    "pdfPage": 14,
+    "msFile": "IB Chemistry SL Paper 2 TZ2 May 2026 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2026 May P2 TZ2 (SL) · Q5",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 26,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 5,
+    "questionType": "short",
+    "syllabus2025Fit": "native"
+  }
 ]

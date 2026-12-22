@@ -1,590 +1,615 @@
 [
- {
-  "id": "phys-sl-2023-May-P2-TZ1-Q1",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 1,
-  "pdfFile": "IB Physics SL Paper 2 TZ1 May 2023.pdf",
-  "pdfPage": 3,
-  "msFile": "IB Physics SL Paper 2 TZ1 May 2023 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2023 May P2 TZ1 (SL) · Q1",
-  "section": "B",
-  "calculator": true,
-  "questionType": "extended",
-  "marks": 14,
-  "topic": 2,
-  "subtopic": "2.4",
-  "archetype": "Conservation of Momentum & Collisions",
-  "difficulty": "Medium",
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q1_p3_fig1.png"
-  ],
-  "statementLatex": "A ball of mass $0.800\\ \\text{kg}$ is attached to a string. The distance to the centre of mass of the ball from the point of support is $95.0\\ \\text{cm}$. The ball is released from rest when the string is horizontal. When the string becomes vertical the ball collides with a block of mass $2.40\\ \\text{kg}$ that is at rest on a horizontal surface, as shown in the diagram.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Just before the collision of the ball with the block, draw a free-body diagram for the ball."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Just before the collision of the ball with the block, show that the speed of the ball is about $4.3\\ \\text{m s}^{-1}$."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 2,
-    "promptLatex": "Just before the collision of the ball with the block, determine the tension in the string."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 4,
-    "promptLatex": "After the collision, the ball rebounds and the block moves with speed $2.16\\ \\text{m s}^{-1}$.\n\nShow that the collision is elastic."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "Calculate the maximum height risen by the centre of the ball."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "The coefficient of dynamic friction between the block and the rough surface is $0.400$.\n\nEstimate the distance travelled by the block on the rough surface until it stops."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "marks": [
-     "MP1",
-     "MP2"
+  {
+    "id": "phys-sl-2023-May-P2-TZ1-Q1",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 May 2023.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 2 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ1 (SL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 14,
+    "topic": 14,
+    "subtopic": "A.2",
+    "archetype": "Conservation of Momentum & Collisions",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q1_p3_fig1.png"
     ],
-    "title": "Part (a)(i)",
-    "contentLatex": "- Draw two vertical arrows acting on the ball: **tension** pointing **upwards** along the string, and **weight** ($mg$) pointing **downwards**.\n- Since the ball is accelerating upwards towards the centre of the circle, the upward tension arrow must be **clearly longer** than the downward weight arrow.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "marks": [
-     "MP1"
+    "statementLatex": "A ball of mass $0.800\\ \\text{kg}$ is attached to a string. The distance to the centre of mass of the ball from the point of support is $95.0\\ \\text{cm}$. The ball is released from rest when the string is horizontal. When the string becomes vertical the ball collides with a block of mass $2.40\\ \\text{kg}$ that is at rest on a horizontal surface, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Just before the collision of the ball with the block, draw a free-body diagram for the ball."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Just before the collision of the ball with the block, show that the speed of the ball is about $4.3\\ \\text{m s}^{-1}$."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "Just before the collision of the ball with the block, determine the tension in the string."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 4,
+        "promptLatex": "After the collision, the ball rebounds and the block moves with speed $2.16\\ \\text{m s}^{-1}$.\n\nShow that the collision is elastic."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the maximum height risen by the centre of the ball."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "The coefficient of dynamic friction between the block and the rough surface is $0.400$.\n\nEstimate the distance travelled by the block on the rough surface until it stops."
+      }
     ],
-    "title": "Part (a)(ii)",
-    "contentLatex": "By conservation of mechanical energy ($mgh = \\tfrac{1}{2}mv^2$):\n$$v = \\sqrt{2gh} = \\sqrt{2 \\times 9.81 \\times 0.95} = 4.32\\ \\text{m s}^{-1} \\approx 4.3\\ \\text{m s}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "marks": [
-     "MP1",
-     "MP2"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)(i)",
+        "contentLatex": "- Draw two vertical arrows acting on the ball: **tension** pointing **upwards** along the string, and **weight** ($mg$) pointing **downwards**.\n- Since the ball is accelerating upwards towards the centre of the circle, the upward tension arrow must be **clearly longer** than the downward weight arrow.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (a)(ii)",
+        "contentLatex": "By conservation of mechanical energy ($mgh = \\tfrac{1}{2}mv^2$):\n$$v = \\sqrt{2gh} = \\sqrt{2 \\times 9.81 \\times 0.95} = 4.32\\ \\text{m s}^{-1} \\approx 4.3\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)(iii)",
+        "contentLatex": "- Net centripetal force at the bottom: $T - mg = \\dfrac{mv^2}{r}$.\n- Substituting values ($v = 4.317\\ \\text{m s}^{-1}$, $r = 0.95\\ \\text{m}$):\n$$T = 0.800 \\times 9.81 + \\frac{0.800 \\times 4.317^2}{0.95} = 23.5\\ \\text{N}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "title": "Part (b)(i)",
+        "contentLatex": "- By conservation of momentum (taking initial ball direction as positive):\n  $0.800 \\times 4.317 = -0.800 v_{\\text{ball}} + 2.40 \\times 2.16 \\implies v_{\\text{ball}} = 2.16\\ \\text{m s}^{-1}$ (rebound speed).\n- Initial kinetic energy: $E_{k,\\text{i}} = \\tfrac{1}{2} \\times 0.800 \\times 4.317^2 = 7.46\\ \\text{J}$.\n- Final kinetic energy: $E_{k,\\text{f}} = \\tfrac{1}{2} \\times 0.800 \\times 2.16^2 + \\tfrac{1}{2} \\times 2.40 \\times 2.16^2 = 7.46\\ \\text{J}$.\n- Since $E_{k,\\text{f}} = E_{k,\\text{i}}$, the collision is elastic.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)(ii)",
+        "contentLatex": "**Alternative 1 (Proportionality):**\n- The rebound speed is halved ($2.16\\ \\text{m s}^{-1}$ vs $4.32\\ \\text{m s}^{-1}$), so its kinetic energy (and maximum GPE) is reduced by a factor of $4$.\n- Hence $h = \\dfrac{95.0}{4} = 23.8\\ \\text{cm}$ ($0.238\\ \\text{m}$).\n\n**Alternative 2 (Energy conservation / kinematics):**\n- $\\tfrac{1}{2} \\times 0.800 \\times 2.16^2 = 0.800 \\times 9.81 \\times h \\implies h = 0.238\\ \\text{m} = 23.8\\ \\text{cm}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (c)",
+        "contentLatex": "**Alternative 1 (Work–energy):**\n- Frictional force: $f = \\mu_d mg = 0.400 \\times 2.40 \\times 9.81 = 9.42\\ \\text{N}$.\n- Work done by friction equals initial kinetic energy of the block: $9.42 \\times d = \\tfrac{1}{2} \\times 2.40 \\times 2.16^2 = 5.60\\ \\text{J}$.\n- Distance: $d = \\dfrac{5.60}{9.42} = 0.594\\ \\text{m}$.\n\n**Alternative 2 (Kinematics):**\n- Deceleration $a = \\dfrac{f}{m} = \\mu_d g = 0.400 \\times 9.81 = 3.924\\ \\text{m s}^{-2}$.\n- Using $v^2 = u^2 - 2ad$ with $v = 0$: $d = \\dfrac{2.16^2}{2 \\times 3.924} = 0.594\\ \\text{m}$.",
+        "gdcTip": null
+      }
     ],
-    "title": "Part (a)(iii)",
-    "contentLatex": "- Net centripetal force at the bottom: $T - mg = \\dfrac{mv^2}{r}$.\n- Substituting values ($v = 4.317\\ \\text{m s}^{-1}$, $r = 0.95\\ \\text{m}$):\n$$T = 0.800 \\times 9.81 + \\frac{0.800 \\times 4.317^2}{0.95} = 23.5\\ \\text{N}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3",
-     "MP4"
+    "finalAnswerLatex": "(a)(i) upward tension longer than downward weight; (a)(ii) $4.32\\ \\text{m s}^{-1}$; (a)(iii) $23.5\\ \\text{N}$; (b)(i) $v_{\\text{rebound}} = 2.16\\ \\text{m s}^{-1}$ and $E_{k,\\text{i}} = E_{k,\\text{f}} = 7.46\\ \\text{J}$; (b)(ii) $23.8\\ \\text{cm}$; (c) $0.594\\ \\text{m}$",
+    "msNotes": "(a)(ii) Must see either full substitution or answer to at least 3 s.f. (b)(ii) Allow ECF from (b)(i).",
+    "legacyTopic": 2,
+    "legacySubtopic": "2.4",
+    "legacyArchetype": "Conservation of Momentum & Collisions",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.8788
+  },
+  {
+    "id": "phys-sl-2023-May-P2-TZ1-Q2",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 May 2023.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 2 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ1 (SL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 7,
+    "topic": 15,
+    "subtopic": "B.1",
+    "archetype": "Specific Heat Capacity & Latent Heat",
+    "difficulty": "Easy",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q2_p7_fig1.png"
     ],
-    "title": "Part (b)(i)",
-    "contentLatex": "- By conservation of momentum (taking initial ball direction as positive):\n  $0.800 \\times 4.317 = -0.800 v_{\\text{ball}} + 2.40 \\times 2.16 \\implies v_{\\text{ball}} = 2.16\\ \\text{m s}^{-1}$ (rebound speed).\n- Initial kinetic energy: $E_{k,\\text{i}} = \\tfrac{1}{2} \\times 0.800 \\times 4.317^2 = 7.46\\ \\text{J}$.\n- Final kinetic energy: $E_{k,\\text{f}} = \\tfrac{1}{2} \\times 0.800 \\times 2.16^2 + \\tfrac{1}{2} \\times 2.40 \\times 2.16^2 = 7.46\\ \\text{J}$.\n- Since $E_{k,\\text{f}} = E_{k,\\text{i}}$, the collision is elastic.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "marks": [
-     "MP1",
-     "MP2"
+    "statementLatex": "A solid piece of chocolate of mass $82\\ \\text{g}$ is placed in a pan over fire. Thermal energy is transferred to the chocolate at a constant rate. The graph shows the variation with time $t$ (in minutes) of the temperature $T$ of the chocolate. At $6.0\\ \\text{minutes}$ all the chocolate has melted.\n\nThe specific heat capacity of solid chocolate is $1.6 \\times 10^3\\ \\text{J kg}^{-1}\\text{K}^{-1}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that the average rate at which thermal energy is transferred into the chocolate is about $15\\ \\text{W}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Estimate the specific latent heat of fusion of chocolate."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Compare the internal energy of the chocolate at $t = 2\\ \\text{minutes}$ with that at $t = 6\\ \\text{minutes}$."
+      }
     ],
-    "title": "Part (b)(ii)",
-    "contentLatex": "**Alternative 1 (Proportionality):**\n- The rebound speed is halved ($2.16\\ \\text{m s}^{-1}$ vs $4.32\\ \\text{m s}^{-1}$), so its kinetic energy (and maximum GPE) is reduced by a factor of $4$.\n- Hence $h = \\dfrac{95.0}{4} = 23.8\\ \\text{cm}$ ($0.238\\ \\text{m}$).\n\n**Alternative 2 (Energy conservation / kinematics):**\n- $\\tfrac{1}{2} \\times 0.800 \\times 2.16^2 = 0.800 \\times 9.81 \\times h \\implies h = 0.238\\ \\text{m} = 23.8\\ \\text{cm}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "- From the graph, between $t = 0$ and $t = 2.0\\ \\text{min}$ the temperature rises from $31\\ {}^{\\circ}\\text{C}$ to $45\\ {}^{\\circ}\\text{C}$, so $\\Delta T = 45 - 31 = 14\\ {}^{\\circ}\\text{C}$ ($14\\ \\text{K}$).\n- Thermal energy absorbed: $Q = mc\\Delta T = 0.082 \\times 1.6 \\times 10^3 \\times 14 = 1.84 \\times 10^3\\ \\text{J}$.\n- Average power input: $P = \\dfrac{Q}{t} = \\dfrac{1.84 \\times 10^3}{2.0 \\times 60} = 15.3\\ \\text{W} \\approx 15\\ \\text{W}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "- Melting occurs at constant temperature ($45\\ {}^{\\circ}\\text{C}$) from $t = 2.0\\ \\text{min}$ to $t = 6.0\\ \\text{min}$ ($\\Delta t = 4.0\\ \\text{min}$).\n- Energy supplied during melting: $Q = P \\Delta t = 15.3 \\times 4.0 \\times 60 = 3.67 \\times 10^3\\ \\text{J}$.\n- Specific latent heat of fusion: $L = \\dfrac{Q}{m} = \\dfrac{3.67 \\times 10^3}{0.082} = 4.5 \\times 10^4\\ \\text{J kg}^{-1}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)",
+        "contentLatex": "- The internal energy is **greater** at $t = 6\\ \\text{minutes}$ than at $t = 2\\ \\text{minutes}$ (energy has been added to the chocolate).\n- Because the temperature is constant ($45\\ {}^{\\circ}\\text{C}$), the average molecular kinetic energy is the same, while the intermolecular potential energy has increased as bonds are broken during melting.",
+        "gdcTip": null
+      }
     ],
-    "title": "Part (c)",
-    "contentLatex": "**Alternative 1 (Work–energy):**\n- Frictional force: $f = \\mu_d mg = 0.400 \\times 2.40 \\times 9.81 = 9.42\\ \\text{N}$.\n- Work done by friction equals initial kinetic energy of the block: $9.42 \\times d = \\tfrac{1}{2} \\times 2.40 \\times 2.16^2 = 5.60\\ \\text{J}$.\n- Distance: $d = \\dfrac{5.60}{9.42} = 0.594\\ \\text{m}$.\n\n**Alternative 2 (Kinematics):**\n- Deceleration $a = \\dfrac{f}{m} = \\mu_d g = 0.400 \\times 9.81 = 3.924\\ \\text{m s}^{-2}$.\n- Using $v^2 = u^2 - 2ad$ with $v = 0$: $d = \\dfrac{2.16^2}{2 \\times 3.924} = 0.594\\ \\text{m}$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) upward tension longer than downward weight; (a)(ii) $4.32\\ \\text{m s}^{-1}$; (a)(iii) $23.5\\ \\text{N}$; (b)(i) $v_{\\text{rebound}} = 2.16\\ \\text{m s}^{-1}$ and $E_{k,\\text{i}} = E_{k,\\text{f}} = 7.46\\ \\text{J}$; (b)(ii) $23.8\\ \\text{cm}$; (c) $0.594\\ \\text{m}$",
-  "msNotes": "(a)(ii) Must see either full substitution or answer to at least 3 s.f. (b)(ii) Allow ECF from (b)(i).",
-  "secondarySubtopics": [
-   "2.2",
-   "2.3",
-   "6.1"
-  ]
- },
- {
-  "id": "phys-sl-2023-May-P2-TZ1-Q2",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 2,
-  "pdfFile": "IB Physics SL Paper 2 TZ1 May 2023.pdf",
-  "pdfPage": 7,
-  "msFile": "IB Physics SL Paper 2 TZ1 May 2023 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2023 May P2 TZ1 (SL) · Q2",
-  "section": "B",
-  "calculator": true,
-  "questionType": "short",
-  "marks": 7,
-  "topic": 3,
-  "subtopic": "3.1",
-  "archetype": "Specific Heat Capacity & Latent Heat",
-  "difficulty": "Easy",
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q2_p7_fig1.png"
-  ],
-  "statementLatex": "A solid piece of chocolate of mass $82\\ \\text{g}$ is placed in a pan over fire. Thermal energy is transferred to the chocolate at a constant rate. The graph shows the variation with time $t$ (in minutes) of the temperature $T$ of the chocolate. At $6.0\\ \\text{minutes}$ all the chocolate has melted.\n\nThe specific heat capacity of solid chocolate is $1.6 \\times 10^3\\ \\text{J kg}^{-1}\\text{K}^{-1}$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Show that the average rate at which thermal energy is transferred into the chocolate is about $15\\ \\text{W}$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Estimate the specific latent heat of fusion of chocolate."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Compare the internal energy of the chocolate at $t = 2\\ \\text{minutes}$ with that at $t = 6\\ \\text{minutes}$."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
+    "finalAnswerLatex": "(a) $15.3\\ \\text{W}$; (b) $4.5 \\times 10^4\\ \\text{J kg}^{-1}$; (c) internal energy is greater at $t = 6\\ \\text{min}$ because molecular potential energy increases at constant molecular kinetic energy",
+    "msNotes": "(a) Must see either full substitution or answer to at least 3 s.f. for MP3. (b) Allow ECF from MP1 (and using $15\\ \\text{W}$ gives $4.4 \\times 10^4\\ \\text{J kg}^{-1}$).",
+    "legacyTopic": 3,
+    "legacySubtopic": "3.1",
+    "legacyArchetype": "Specific Heat Capacity & Latent Heat",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9946
+  },
+  {
+    "id": "phys-sl-2023-May-P2-TZ1-Q3",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 3,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 May 2023.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 2 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ1 (SL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 8,
+    "topic": 16,
+    "subtopic": "C.3",
+    "archetype": "Diffraction & Two-Source Interference",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q3_p9_fig1.png",
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q3_p10_fig1.png",
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q3_p12_fig1.png"
     ],
-    "title": "Part (a)",
-    "contentLatex": "- From the graph, between $t = 0$ and $t = 2.0\\ \\text{min}$ the temperature rises from $31\\ {}^{\\circ}\\text{C}$ to $45\\ {}^{\\circ}\\text{C}$, so $\\Delta T = 45 - 31 = 14\\ {}^{\\circ}\\text{C}$ ($14\\ \\text{K}$).\n- Thermal energy absorbed: $Q = mc\\Delta T = 0.082 \\times 1.6 \\times 10^3 \\times 14 = 1.84 \\times 10^3\\ \\text{J}$.\n- Average power input: $P = \\dfrac{Q}{t} = \\dfrac{1.84 \\times 10^3}{2.0 \\times 60} = 15.3\\ \\text{W} \\approx 15\\ \\text{W}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "marks": [
-     "MP1",
-     "MP2"
+    "statementLatex": "This question is about transverse water waves and two-slit interference of light.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "A transverse water wave travels to the right. The first diagram shows the shape of the surface of the water ($y$ against $x$ in $\\text{m}$) at time $t = 0$. P and Q show two corks floating on the surface.\n\nState what is meant by a transverse wave."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "The frequency of the wave is $0.50\\ \\text{Hz}$. Calculate the speed of the wave."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Plot on the diagram the position of P at time $t = 0.50\\ \\text{s}$."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 1,
+        "promptLatex": "Show that the phase difference between the oscillations of the two corks is $\\pi$ radians."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Monochromatic light is incident on two very narrow slits, as shown in the second diagram. The light that passes through the slits is observed on a screen. M is directly opposite the midpoint of the slits. $x$ represents the displacement from M in the direction shown.\n\nA student argues that what will be observed on the screen will be a total of two bright spots opposite the slits. Explain why the student's argument is incorrect."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "The third graph shows the actual variation with displacement $x$ (in $\\text{cm}$) from M of the intensity of the light on the screen. $I_0$ is the intensity of light at the screen from one slit only.\n\nThe slits are separated by a distance of $0.18\\ \\text{mm}$ and the distance to the screen is $2.2\\ \\text{m}$. Determine, in $\\text{m}$, the wavelength of light."
+      }
     ],
-    "title": "Part (b)",
-    "contentLatex": "- Melting occurs at constant temperature ($45\\ {}^{\\circ}\\text{C}$) from $t = 2.0\\ \\text{min}$ to $t = 6.0\\ \\text{min}$ ($\\Delta t = 4.0\\ \\text{min}$).\n- Energy supplied during melting: $Q = P \\Delta t = 15.3 \\times 4.0 \\times 60 = 3.67 \\times 10^3\\ \\text{J}$.\n- Specific latent heat of fusion: $L = \\dfrac{Q}{m} = \\dfrac{3.67 \\times 10^3}{0.082} = 4.5 \\times 10^4\\ \\text{J kg}^{-1}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "marks": [
-     "MP1",
-     "MP2"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (a)(i)",
+        "contentLatex": "A wave in which the displacement (oscillation/vibration) of the medium particles is perpendicular (normal) to the direction of energy transfer (wave propagation).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (a)(ii)",
+        "contentLatex": "From the graph, one full wavelength is $\\lambda = 16\\ \\text{m}$, so $v = f\\lambda = 0.50 \\times 16 = 8.0\\ \\text{m s}^{-1}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (a)(iii)",
+        "contentLatex": "- Period $T = \\dfrac{1}{f} = \\dfrac{1}{0.50} = 2.0\\ \\text{s}$, so $t = 0.50\\ \\text{s} = \\dfrac{T}{4}$.\n- As the wave travels to the right, a crest ($y = +1.2\\ \\text{m}$) at $x = 4\\ \\text{m}$ moves $4\\ \\text{m}$ right to $x = 8\\ \\text{m}$, so cork P (which only oscillates vertically at $x = 8\\ \\text{m}$) moves to $(8,\\ 1.2)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (a)(iv)",
+        "contentLatex": "**Alternative 1:** P is at $x = 8\\ \\text{m}$ and Q is at $x = 16\\ \\text{m}$, separated by $\\Delta x = 8\\ \\text{m} = \\dfrac{\\lambda}{2}$. Phase difference $\\Delta \\phi = \\dfrac{2\\pi}{\\lambda} \\times \\dfrac{\\lambda}{2} = \\pi\\ \\text{rad}$.\n\n**Alternative 2:** One full wavelength corresponds to a phase difference of $2\\pi\\ \\text{rad}$, and the corks are $\\tfrac{1}{2}$ wavelength apart, so the phase difference is $\\pi\\ \\text{rad}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "- Light behaves as a wave in this situation (not a particle travelling purely in straight rays).\n- Light passing through the narrow slits diffracts (spreads out).\n- The diffracted waves from the two slits overlap and interfere, producing a pattern of multiple bright and dark fringes on the screen.\n\n*(Any 2 marking points, max 2 marks.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)",
+        "contentLatex": "- From the graph, $3$ fringe spacings span from $x = 0$ to $x = 1.7\\ \\text{cm}$, giving fringe separation $s = \\dfrac{1.7}{3}\\ \\text{cm} = 0.567 \\times 10^{-2}\\ \\text{m}$.\n- Using $s = \\dfrac{\\lambda D}{d}$:\n$$\\lambda = \\frac{sd}{D} = \\frac{0.567 \\times 10^{-2} \\times 0.18 \\times 10^{-3}}{2.2} = 4.6 \\times 10^{-7}\\ \\text{m}$$",
+        "gdcTip": null
+      }
     ],
-    "title": "Part (c)",
-    "contentLatex": "- The internal energy is **greater** at $t = 6\\ \\text{minutes}$ than at $t = 2\\ \\text{minutes}$ (energy has been added to the chocolate).\n- Because the temperature is constant ($45\\ {}^{\\circ}\\text{C}$), the average molecular kinetic energy is the same, while the intermolecular potential energy has increased as bonds are broken during melting.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $15.3\\ \\text{W}$; (b) $4.5 \\times 10^4\\ \\text{J kg}^{-1}$; (c) internal energy is greater at $t = 6\\ \\text{min}$ because molecular potential energy increases at constant molecular kinetic energy",
-  "msNotes": "(a) Must see either full substitution or answer to at least 3 s.f. for MP3. (b) Allow ECF from MP1 (and using $15\\ \\text{W}$ gives $4.4 \\times 10^4\\ \\text{J kg}^{-1}$)."
- },
- {
-  "id": "phys-sl-2023-May-P2-TZ1-Q3",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 3,
-  "pdfFile": "IB Physics SL Paper 2 TZ1 May 2023.pdf",
-  "pdfPage": 9,
-  "msFile": "IB Physics SL Paper 2 TZ1 May 2023 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2023 May P2 TZ1 (SL) · Q3",
-  "section": "B",
-  "calculator": true,
-  "questionType": "short",
-  "marks": 8,
-  "topic": 4,
-  "subtopic": "4.4",
-  "archetype": "Diffraction & Two-Source Interference",
-  "difficulty": "Medium",
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q3_p9_fig1.png",
-   "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q3_p10_fig1.png",
-   "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q3_p12_fig1.png"
-  ],
-  "statementLatex": "This question is about transverse water waves and two-slit interference of light.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "A transverse water wave travels to the right. The first diagram shows the shape of the surface of the water ($y$ against $x$ in $\\text{m}$) at time $t = 0$. P and Q show two corks floating on the surface.\n\nState what is meant by a transverse wave."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "The frequency of the wave is $0.50\\ \\text{Hz}$. Calculate the speed of the wave."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 1,
-    "promptLatex": "Plot on the diagram the position of P at time $t = 0.50\\ \\text{s}$."
-   },
-   {
-    "label": "(a)(iv)",
-    "marks": 1,
-    "promptLatex": "Show that the phase difference between the oscillations of the two corks is $\\pi$ radians."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Monochromatic light is incident on two very narrow slits, as shown in the second diagram. The light that passes through the slits is observed on a screen. M is directly opposite the midpoint of the slits. $x$ represents the displacement from M in the direction shown.\n\nA student argues that what will be observed on the screen will be a total of two bright spots opposite the slits. Explain why the student's argument is incorrect."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "The third graph shows the actual variation with displacement $x$ (in $\\text{cm}$) from M of the intensity of the light on the screen. $I_0$ is the intensity of light at the screen from one slit only.\n\nThe slits are separated by a distance of $0.18\\ \\text{mm}$ and the distance to the screen is $2.2\\ \\text{m}$. Determine, in $\\text{m}$, the wavelength of light."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "marks": [
-     "MP1"
+    "finalAnswerLatex": "(a)(i) particle oscillations perpendicular to energy transfer; (a)(ii) $8.0\\ \\text{m s}^{-1}$; (a)(iii) $(8,\\ 1.2)$; (a)(iv) separation $\\lambda/2$ gives phase difference $\\pi$; (b) light acts as a wave, diffracts at the slits and interferes to form bright and dark fringes; (c) $4.6 \\times 10^{-7}\\ \\text{m}$",
+    "msNotes": "(a)(i) Allow medium, material, water, molecules, or atoms for particles.",
+    "secondarySubtopics": [
+      "C.2"
     ],
-    "title": "Part (a)(i)",
-    "contentLatex": "A wave in which the displacement (oscillation/vibration) of the medium particles is perpendicular (normal) to the direction of energy transfer (wave propagation).",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "marks": [
-     "MP1"
+    "legacyTopic": 4,
+    "legacySubtopic": "4.4",
+    "legacyArchetype": "Diffraction & Two-Source Interference",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.6998
+  },
+  {
+    "id": "phys-sl-2023-May-P2-TZ1-Q4",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 4,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 May 2023.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Physics SL Paper 2 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ1 (SL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 8,
+    "topic": 15,
+    "subtopic": "B.5",
+    "archetype": "Resistance, Resistivity & Circuits",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q4_p13_fig1.png",
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q4_p13_fig2.png"
     ],
-    "title": "Part (a)(ii)",
-    "contentLatex": "From the graph, one full wavelength is $\\lambda = 16\\ \\text{m}$, so $v = f\\lambda = 0.50 \\times 16 = 8.0\\ \\text{m s}^{-1}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "marks": [
-     "MP1"
+    "statementLatex": "A cell of negligible internal resistance and electromotive force (emf) $6.0\\ \\text{V}$ is connected to three resistors R, P and Q, as shown in the circuit diagram. R is an ohmic resistor. The $I$–$V$ characteristics of P and Q are shown in the graph.\n\nThe current in P is $0.40\\ \\text{A}$.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 3,
+        "promptLatex": "Show that the current in Q is $0.45\\ \\text{A}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Calculate the resistance of R."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Calculate the total power dissipated in the circuit."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Resistor P is removed. Suggest, without any calculations, the effect of this on the resistance of Q."
+      }
     ],
-    "title": "Part (a)(iii)",
-    "contentLatex": "- Period $T = \\dfrac{1}{f} = \\dfrac{1}{0.50} = 2.0\\ \\text{s}$, so $t = 0.50\\ \\text{s} = \\dfrac{T}{4}$.\n- As the wave travels to the right, a crest ($y = +1.2\\ \\text{m}$) at $x = 4\\ \\text{m}$ moves $4\\ \\text{m}$ right to $x = 8\\ \\text{m}$, so cork P (which only oscillates vertically at $x = 8\\ \\text{m}$) moves to $(8,\\ 1.2)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iv)",
-    "marks": [
-     "MP1"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (a)(i)",
+        "contentLatex": "- From curve P on the graph at $I_P = 0.40\\ \\text{A}$, the potential difference across P is $V_P = 1.4\\ \\text{V}$.\n- Since Q is in series with the parallel P–R combination and the cell has emf $6.0\\ \\text{V}$: $V_Q = 6.0 - 1.4 = 4.6\\ \\text{V}$.\n- Reading curve Q at $V_Q = 4.6\\ \\text{V}$ gives the current in Q as $I_Q = 0.45\\ \\text{A}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)(ii)",
+        "contentLatex": "- Current in R: $I_R = I_Q - I_P = 0.45 - 0.40 = 0.05\\ \\text{A}$.\n- Since R is in parallel with P, $V_R = V_P = 1.4\\ \\text{V}$, so:\n$$R = \\frac{V_R}{I_R} = \\frac{1.4}{0.05} = 28\\ \\Omega$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (a)(iii)",
+        "contentLatex": "Total current from the cell is $I_Q = 0.45\\ \\text{A}$, so $P_{\\text{total}} = \\varepsilon I = 6.0 \\times 0.45 = 2.7\\ \\text{W}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)",
+        "contentLatex": "- The resistance of Q **decreases** (becomes smaller).\n- Removing the parallel branch P increases the total resistance of the circuit, so the current through Q (and potential difference across Q) decreases; from Q's $I$–$V$ curve ($R = V/I$, which gets shallower or $I/V$ gets steeper at lower $V$), Q's resistance is smaller at lower current/voltage.",
+        "gdcTip": null
+      }
     ],
-    "title": "Part (a)(iv)",
-    "contentLatex": "**Alternative 1:** P is at $x = 8\\ \\text{m}$ and Q is at $x = 16\\ \\text{m}$, separated by $\\Delta x = 8\\ \\text{m} = \\dfrac{\\lambda}{2}$. Phase difference $\\Delta \\phi = \\dfrac{2\\pi}{\\lambda} \\times \\dfrac{\\lambda}{2} = \\pi\\ \\text{rad}$.\n\n**Alternative 2:** One full wavelength corresponds to a phase difference of $2\\pi\\ \\text{rad}$, and the corks are $\\tfrac{1}{2}$ wavelength apart, so the phase difference is $\\pi\\ \\text{rad}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "marks": [
-     "MP1",
-     "MP2"
+    "finalAnswerLatex": "(a)(i) $V_P = 1.4\\ \\text{V}$, $V_Q = 6.0 - 1.4 = 4.6\\ \\text{V}$, giving $I_Q = 0.45\\ \\text{A}$; (a)(ii) $28\\ \\Omega$; (a)(iii) $2.7\\ \\text{W}$; (b) resistance of Q decreases because total circuit resistance increases and current/voltage across Q decreases",
+    "msNotes": "(a)(i) Must show a calculation involving the two voltages and the total emf ($6 - 1.4 = 4.6\\ \\text{V}$) for MP3. (a)(ii) ECF allowed from (a)(i) and MP1. (b) Allow argument for MP2 based on voltage across Q becoming smaller.",
+    "legacyTopic": 5,
+    "legacySubtopic": "5.2",
+    "legacyArchetype": "Resistance, Resistivity & Circuits",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9919
+  },
+  {
+    "id": "phys-sl-2023-May-P2-TZ1-Q5",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 5,
+    "pdfFile": "IB Physics SL Paper 2 TZ1 May 2023.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Physics SL Paper 2 TZ1 May 2023 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2023 May P2 TZ1 (SL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 13,
+    "topic": 18,
+    "subtopic": "E.5",
+    "archetype": "Fusion, Stellar Evolution & HR Diagram",
+    "difficulty": "Medium",
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q5_p18_fig1.png"
     ],
-    "title": "Part (b)",
-    "contentLatex": "- Light behaves as a wave in this situation (not a particle travelling purely in straight rays).\n- Light passing through the narrow slits diffracts (spreads out).\n- The diffracted waves from the two slits overlap and interfere, producing a pattern of multiple bright and dark fringes on the screen.\n\n*(Any 2 marking points, max 2 marks.)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "marks": [
-     "MP1",
-     "MP2"
+    "statementLatex": "This question is about fundamental interactions, nuclear fusion and beta decay.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Identify with ticks in the table the forces that can act on electrons and the forces that can act on quarks.\n\n| | Weak nuclear | Strong nuclear |\n| :--- | :---: | :---: |\n| Electrons | | |\n| Quarks | | |"
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "The following data is available for atomic masses for the fusion reaction $^2_1\\text{H} + {}^3_1\\text{H} \\rightarrow {}^4_2\\text{He} + {}^1_0\\text{n}$:\n\n| Nuclide | Atomic mass |\n| :--- | :---: |\n| $^2_1\\text{H}$ | $2.0141\\ \\text{u}$ |\n| $^3_1\\text{H}$ | $3.0160\\ \\text{u}$ |\n| $^4_2\\text{He}$ | $4.0026\\ \\text{u}$ |\n\nShow that the energy released is about $18\\ \\text{MeV}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Estimate the specific energy of hydrogen by finding the energy produced when $0.4\\ \\text{kg}$ of $^2_1\\text{H}$ and $0.6\\ \\text{kg}$ of $^3_1\\text{H}$ undergo fusion."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "It is hoped that nuclear fusion can be used for commercial production of energy.\n\nOutline **two** difficulties of energy production by nuclear fusion."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Outline **one** advantage of energy production by nuclear fusion compared to nuclear fission."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "Tritium ($^3_1\\text{H}$) is unstable and decays into an isotope of helium ($\\text{He}$) by beta minus decay with a half-life of $12.3\\ \\text{years}$.\n\nState the nucleon number of the $\\text{He}$ isotope that $^3_1\\text{H}$ decays into."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 3,
+        "promptLatex": "The diagram is an incomplete Feynman diagram describing the beta minus decay of $^3_1\\text{H}$ into $\\text{He}$. Complete the diagram and label all the missing particles."
+      }
     ],
-    "title": "Part (c)",
-    "contentLatex": "- From the graph, $3$ fringe spacings span from $x = 0$ to $x = 1.7\\ \\text{cm}$, giving fringe separation $s = \\dfrac{1.7}{3}\\ \\text{cm} = 0.567 \\times 10^{-2}\\ \\text{m}$.\n- Using $s = \\dfrac{\\lambda D}{d}$:\n$$\\lambda = \\frac{sd}{D} = \\frac{0.567 \\times 10^{-2} \\times 0.18 \\times 10^{-3}}{2.2} = 4.6 \\times 10^{-7}\\ \\text{m}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) particle oscillations perpendicular to energy transfer; (a)(ii) $8.0\\ \\text{m s}^{-1}$; (a)(iii) $(8,\\ 1.2)$; (a)(iv) separation $\\lambda/2$ gives phase difference $\\pi$; (b) light acts as a wave, diffracts at the slits and interferes to form bright and dark fringes; (c) $4.6 \\times 10^{-7}\\ \\text{m}$",
-  "msNotes": "(a)(i) Allow medium, material, water, molecules, or atoms for particles.",
-  "secondarySubtopics": [
-   "4.2"
-  ]
- },
- {
-  "id": "phys-sl-2023-May-P2-TZ1-Q4",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 4,
-  "pdfFile": "IB Physics SL Paper 2 TZ1 May 2023.pdf",
-  "pdfPage": 13,
-  "msFile": "IB Physics SL Paper 2 TZ1 May 2023 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2023 May P2 TZ1 (SL) · Q4",
-  "section": "B",
-  "calculator": true,
-  "questionType": "short",
-  "marks": 8,
-  "topic": 5,
-  "subtopic": "5.2",
-  "archetype": "Resistance, Resistivity & Circuits",
-  "difficulty": "Medium",
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q4_p13_fig1.png",
-   "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q4_p13_fig2.png"
-  ],
-  "statementLatex": "A cell of negligible internal resistance and electromotive force (emf) $6.0\\ \\text{V}$ is connected to three resistors R, P and Q, as shown in the circuit diagram. R is an ohmic resistor. The $I$–$V$ characteristics of P and Q are shown in the graph.\n\nThe current in P is $0.40\\ \\text{A}$.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 3,
-    "promptLatex": "Show that the current in Q is $0.45\\ \\text{A}$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Calculate the resistance of R."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 1,
-    "promptLatex": "Calculate the total power dissipated in the circuit."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Resistor P is removed. Suggest, without any calculations, the effect of this on the resistance of Q."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (a)",
+        "contentLatex": "- **Weak nuclear:** tick both **Electrons** and **Quarks**.\n- **Strong nuclear:** tick **Quarks only** (electrons are leptons and do not experience the strong nuclear force).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)(i)",
+        "contentLatex": "- Using the neutron mass $m_n = 1.008665\\ \\text{u}$, the mass defect is:\n$$\\Delta m = 2.0141 + 3.0160 - (4.0026 + 1.008665) = 0.0188\\ \\text{u}$$\n- Energy released: $E = 0.0188 \\times 931.5 = 17.5\\ \\text{MeV} \\approx 18\\ \\text{MeV}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (b)(ii)",
+        "contentLatex": "**Alternative 1:**\n- Number of deuterium nuclei in $0.40\\ \\text{kg}$ (and tritium nuclei in $0.60\\ \\text{kg}$): $N = \\dfrac{400}{2} \\times 6.02 \\times 10^{23} = 1.20 \\times 10^{26}$ reaction pairs.\n- Specific energy for $1.0\\ \\text{kg}$ of fuel:\n$$E_{\\text{spec}} = \\frac{1.20 \\times 10^{26} \\times 17.51 \\times 10^6 \\times 1.60 \\times 10^{-19}}{0.40 + 0.60} = 3.4 \\times 10^{14}\\ \\text{J kg}^{-1}$$\n\n**Alternative 2:**\n- Energy per reaction $= 17.51 \\times 10^6 \\times 1.60 \\times 10^{-19} = 2.80 \\times 10^{-12}\\ \\text{J}$; mass of reactants per reaction $= (2.0141 + 3.0160) \\times 1.661 \\times 10^{-27} = 8.35 \\times 10^{-27}\\ \\text{kg}$.\n- Specific energy $= \\dfrac{2.80 \\times 10^{-12}}{8.35 \\times 10^{-27}} = 3.4 \\times 10^{14}\\ \\text{J kg}^{-1}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "title": "Part (c)(i)",
+        "contentLatex": "Any two of the following difficulties:\n- Requires extremely high temperature and/or pressure to initiate.\n- Must overcome strong electrostatic (Coulomb) repulsion between positively charged nuclei.\n- Difficult to contain or control the hot plasma at such high temperatures/pressures.\n- Difficult to achieve net positive energy output (energy input often exceeds useful output) or capture energy / sustain a constant reaction rate.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (c)(ii)",
+        "contentLatex": "Plentiful fuel supplies (or higher specific energy / energy density, or little/no long-lived radioactive waste compared with fission).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "marks": [
+          "MP1"
+        ],
+        "title": "Part (d)(i)",
+        "contentLatex": "Beta-minus decay keeps the nucleon number unchanged, so the nucleon number is $3$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "title": "Part (d)(ii)",
+        "contentLatex": "- Continue the bottom neutron line from the vertex to the right as a **proton** (arrow pointing right, labelled $p$ or proton).\n- Draw an exchange boson line (solid, dashed, or wavy) downward/right from that vertex to a second vertex, labelled **$W^-$**.\n- From the second vertex, draw two outgoing lines: an **electron** ($e^-$ or $\\beta^-$) with its arrow pointing **right** (forward in time), and an **electron antineutrino** ($\\bar{\\nu}_e$) with its arrow pointing **left** (backward in time toward the vertex).",
+        "gdcTip": null
+      }
     ],
-    "title": "Part (a)(i)",
-    "contentLatex": "- From curve P on the graph at $I_P = 0.40\\ \\text{A}$, the potential difference across P is $V_P = 1.4\\ \\text{V}$.\n- Since Q is in series with the parallel P–R combination and the cell has emf $6.0\\ \\text{V}$: $V_Q = 6.0 - 1.4 = 4.6\\ \\text{V}$.\n- Reading curve Q at $V_Q = 4.6\\ \\text{V}$ gives the current in Q as $I_Q = 0.45\\ \\text{A}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "marks": [
-     "MP1",
-     "MP2"
+    "finalAnswerLatex": "(a) Weak: Electrons & Quarks; Strong: Quarks only; (b)(i) $17.5\\ \\text{MeV}$; (b)(ii) $3.4 \\times 10^{14}\\ \\text{J kg}^{-1}$; (c)(i) very high temperature/pressure needed to overcome Coulomb repulsion; plasma containment difficulties; (c)(ii) plentiful fuel / higher specific energy / less radioactive waste; (d)(i) $3$; (d)(ii) $n \\rightarrow p + W^-$, $W^- \\rightarrow e^- + \\bar{\\nu}_e$",
+    "msNotes": "(b)(i) Must see clear substitutions or answer to at least 3 s.f. for MP2. (b)(ii) Allow $\\approx 2.1 \\times 10^{27}\\ \\text{MeV kg}^{-1}$; ECF from MP1. (d)(i) Do not accept $^3_2\\text{He}$ by itself. (d)(ii) Allow solid, dashed, or wavy line for $W^-$; must include the bar if symbol $\\bar{\\nu}$ is used.",
+    "secondarySubtopics": [
+      "E.3",
+      "E.4"
     ],
-    "title": "Part (a)(ii)",
-    "contentLatex": "- Current in R: $I_R = I_Q - I_P = 0.45 - 0.40 = 0.05\\ \\text{A}$.\n- Since R is in parallel with P, $V_R = V_P = 1.4\\ \\text{V}$, so:\n$$R = \\frac{V_R}{I_R} = \\frac{1.4}{0.05} = 28\\ \\Omega$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "marks": [
-     "MP1"
-    ],
-    "title": "Part (a)(iii)",
-    "contentLatex": "Total current from the cell is $I_Q = 0.45\\ \\text{A}$, so $P_{\\text{total}} = \\varepsilon I = 6.0 \\times 0.45 = 2.7\\ \\text{W}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "title": "Part (b)",
-    "contentLatex": "- The resistance of Q **decreases** (becomes smaller).\n- Removing the parallel branch P increases the total resistance of the circuit, so the current through Q (and potential difference across Q) decreases; from Q's $I$–$V$ curve ($R = V/I$, which gets shallower or $I/V$ gets steeper at lower $V$), Q's resistance is smaller at lower current/voltage.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) $V_P = 1.4\\ \\text{V}$, $V_Q = 6.0 - 1.4 = 4.6\\ \\text{V}$, giving $I_Q = 0.45\\ \\text{A}$; (a)(ii) $28\\ \\Omega$; (a)(iii) $2.7\\ \\text{W}$; (b) resistance of Q decreases because total circuit resistance increases and current/voltage across Q decreases",
-  "msNotes": "(a)(i) Must show a calculation involving the two voltages and the total emf ($6 - 1.4 = 4.6\\ \\text{V}$) for MP3. (a)(ii) ECF allowed from (a)(i) and MP1. (b) Allow argument for MP2 based on voltage across Q becoming smaller."
- },
- {
-  "id": "phys-sl-2023-May-P2-TZ1-Q5",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 5,
-  "pdfFile": "IB Physics SL Paper 2 TZ1 May 2023.pdf",
-  "pdfPage": 15,
-  "msFile": "IB Physics SL Paper 2 TZ1 May 2023 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2023 May P2 TZ1 (SL) · Q5",
-  "section": "B",
-  "calculator": true,
-  "questionType": "extended",
-  "marks": 13,
-  "topic": 7,
-  "subtopic": "7.2",
-  "archetype": "Binding Energy, Mass Defect, Fission & Fusion",
-  "difficulty": "Medium",
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/physics/phys-sl-2023-May-P2-TZ1_Q5_p18_fig1.png"
-  ],
-  "statementLatex": "This question is about fundamental interactions, nuclear fusion and beta decay.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Identify with ticks in the table the forces that can act on electrons and the forces that can act on quarks.\n\n| | Weak nuclear | Strong nuclear |\n| :--- | :---: | :---: |\n| Electrons | | |\n| Quarks | | |"
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "The following data is available for atomic masses for the fusion reaction $^2_1\\text{H} + {}^3_1\\text{H} \\rightarrow {}^4_2\\text{He} + {}^1_0\\text{n}$:\n\n| Nuclide | Atomic mass |\n| :--- | :---: |\n| $^2_1\\text{H}$ | $2.0141\\ \\text{u}$ |\n| $^3_1\\text{H}$ | $3.0160\\ \\text{u}$ |\n| $^4_2\\text{He}$ | $4.0026\\ \\text{u}$ |\n\nShow that the energy released is about $18\\ \\text{MeV}$."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "Estimate the specific energy of hydrogen by finding the energy produced when $0.4\\ \\text{kg}$ of $^2_1\\text{H}$ and $0.6\\ \\text{kg}$ of $^3_1\\text{H}$ undergo fusion."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 2,
-    "promptLatex": "It is hoped that nuclear fusion can be used for commercial production of energy.\n\nOutline **two** difficulties of energy production by nuclear fusion."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "Outline **one** advantage of energy production by nuclear fusion compared to nuclear fission."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 1,
-    "promptLatex": "Tritium ($^3_1\\text{H}$) is unstable and decays into an isotope of helium ($\\text{He}$) by beta minus decay with a half-life of $12.3\\ \\text{years}$.\n\nState the nucleon number of the $\\text{He}$ isotope that $^3_1\\text{H}$ decays into."
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 3,
-    "promptLatex": "The diagram is an incomplete Feynman diagram describing the beta minus decay of $^3_1\\text{H}$ into $\\text{He}$. Complete the diagram and label all the missing particles."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "title": "Part (a)",
-    "contentLatex": "- **Weak nuclear:** tick both **Electrons** and **Quarks**.\n- **Strong nuclear:** tick **Quarks only** (electrons are leptons and do not experience the strong nuclear force).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "title": "Part (b)(i)",
-    "contentLatex": "- Using the neutron mass $m_n = 1.008665\\ \\text{u}$, the mass defect is:\n$$\\Delta m = 2.0141 + 3.0160 - (4.0026 + 1.008665) = 0.0188\\ \\text{u}$$\n- Energy released: $E = 0.0188 \\times 931.5 = 17.5\\ \\text{MeV} \\approx 18\\ \\text{MeV}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "title": "Part (b)(ii)",
-    "contentLatex": "**Alternative 1:**\n- Number of deuterium nuclei in $0.40\\ \\text{kg}$ (and tritium nuclei in $0.60\\ \\text{kg}$): $N = \\dfrac{400}{2} \\times 6.02 \\times 10^{23} = 1.20 \\times 10^{26}$ reaction pairs.\n- Specific energy for $1.0\\ \\text{kg}$ of fuel:\n$$E_{\\text{spec}} = \\frac{1.20 \\times 10^{26} \\times 17.51 \\times 10^6 \\times 1.60 \\times 10^{-19}}{0.40 + 0.60} = 3.4 \\times 10^{14}\\ \\text{J kg}^{-1}$$\n\n**Alternative 2:**\n- Energy per reaction $= 17.51 \\times 10^6 \\times 1.60 \\times 10^{-19} = 2.80 \\times 10^{-12}\\ \\text{J}$; mass of reactants per reaction $= (2.0141 + 3.0160) \\times 1.661 \\times 10^{-27} = 8.35 \\times 10^{-27}\\ \\text{kg}$.\n- Specific energy $= \\dfrac{2.80 \\times 10^{-12}}{8.35 \\times 10^{-27}} = 3.4 \\times 10^{14}\\ \\text{J kg}^{-1}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "title": "Part (c)(i)",
-    "contentLatex": "Any two of the following difficulties:\n- Requires extremely high temperature and/or pressure to initiate.\n- Must overcome strong electrostatic (Coulomb) repulsion between positively charged nuclei.\n- Difficult to contain or control the hot plasma at such high temperatures/pressures.\n- Difficult to achieve net positive energy output (energy input often exceeds useful output) or capture energy / sustain a constant reaction rate.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "marks": [
-     "MP1"
-    ],
-    "title": "Part (c)(ii)",
-    "contentLatex": "Plentiful fuel supplies (or higher specific energy / energy density, or little/no long-lived radioactive waste compared with fission).",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "marks": [
-     "MP1"
-    ],
-    "title": "Part (d)(i)",
-    "contentLatex": "Beta-minus decay keeps the nucleon number unchanged, so the nucleon number is $3$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
-    ],
-    "title": "Part (d)(ii)",
-    "contentLatex": "- Continue the bottom neutron line from the vertex to the right as a **proton** (arrow pointing right, labelled $p$ or proton).\n- Draw an exchange boson line (solid, dashed, or wavy) downward/right from that vertex to a second vertex, labelled **$W^-$**.\n- From the second vertex, draw two outgoing lines: an **electron** ($e^-$ or $\\beta^-$) with its arrow pointing **right** (forward in time), and an **electron antineutrino** ($\\bar{\\nu}_e$) with its arrow pointing **left** (backward in time toward the vertex).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) Weak: Electrons & Quarks; Strong: Quarks only; (b)(i) $17.5\\ \\text{MeV}$; (b)(ii) $3.4 \\times 10^{14}\\ \\text{J kg}^{-1}$; (c)(i) very high temperature/pressure needed to overcome Coulomb repulsion; plasma containment difficulties; (c)(ii) plentiful fuel / higher specific energy / less radioactive waste; (d)(i) $3$; (d)(ii) $n \\rightarrow p + W^-$, $W^- \\rightarrow e^- + \\bar{\\nu}_e$",
-  "msNotes": "(b)(i) Must see clear substitutions or answer to at least 3 s.f. for MP2. (b)(ii) Allow $\\approx 2.1 \\times 10^{27}\\ \\text{MeV kg}^{-1}$; ECF from MP1. (d)(i) Do not accept $^3_2\\text{He}$ by itself. (d)(ii) Allow solid, dashed, or wavy line for $W^-$; must include the bar if symbol $\\bar{\\nu}$ is used.",
-  "secondarySubtopics": [
-   "7.3",
-   "8.1"
-  ]
- }
+    "legacyTopic": 7,
+    "legacySubtopic": "7.2",
+    "legacyArchetype": "Binding Energy, Mass Defect, Fission & Fusion",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95
+  }
 ]

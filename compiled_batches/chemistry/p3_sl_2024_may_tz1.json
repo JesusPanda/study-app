@@ -1,1666 +1,1774 @@
 [
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q1",
-  "subtopic": "6.1",
-  "secondarySubtopics": [
-   "11.2"
-  ],
-  "archetype": "Collision Theory, Rate Graphs & Measuring Rates",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q1_p3_fig1.png",
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q1_p5_fig1.png"
-  ],
-  "statementLatex": "Hydrogen peroxide decomposes to form water and oxygen.\n\n$$2\\text{H}_2\\text{O}_2\\text{(aq)} \\rightarrow 2\\text{H}_2\\text{O(l)} + \\text{O}_2\\text{(g)}$$\n\nThe reaction is catalysed by solid manganese(IV) oxide, $\\text{MnO}_2\\text{(s)}$.\n\nA student carried out a series of experiments to determine how the rate of decomposition depends on the mass of catalyst. Each time a different mass of $\\text{MnO}_2$ was added to $25.0\\ \\text{cm}^3$ of hydrogen peroxide solution. The oxygen was collected in a graduated gas syringe and the volume recorded at regular intervals, producing the graph shown in **Figure 1** (first diagram).",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "The $0.3\\ \\text{g}$ data seems to be anomalous. Suggest a possible cause for this."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "The student hypothesized, based on underlying theory, that doubling the mass of $\\text{MnO}_2$ would double the rate of the catalysed reaction.\n\nSuggest why it is important to have hypotheses on the outcome of experiments."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "Explain how the student's hypothesis might be supported by collision theory."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 1,
-    "promptLatex": "Identify the critical controlled variable that is not specified in the description of the method."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 2,
-    "promptLatex": "The results from **Figure 1** were processed to produce a graph showing how the initial rate varied with the mass of catalyst, as shown in **Figure 2** (second diagram).\n\nOutline how the $y$-axis values on **Figure 2** were obtained from the results in **Figure 1**."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "Suggest, giving a reason, whether a best-fit line for **Figure 2** should pass through the origin."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Identify cause of the anomalous final gas volume",
-    "marks": [
-     "M1"
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q1",
+    "subtopic": "R2.2",
+    "archetype": "Collision Theory, Rate Graphs & Maxwell-Boltzmann Curves",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q1_p3_fig1.png",
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q1_p5_fig1.png"
     ],
-    "contentLatex": "In **Figure 1**, the $0.3\\ \\text{g}$ trial levels off at a much lower final volume of oxygen (around $54\\ \\text{cm}^3$) than all the other trials (around $96\\text{--}100\\ \\text{cm}^3$). A possible cause is **a leak (of gas from the system)**.\n\n(Alternatively, the amount, volume, or concentration of $\\text{H}_2\\text{O}_2$ used in that trial was much lower.)",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "State the scientific role of hypotheses",
-    "marks": [
-     "M1"
+    "statementLatex": "Hydrogen peroxide decomposes to form water and oxygen.\n\n$$2\\text{H}_2\\text{O}_2\\text{(aq)} \\rightarrow 2\\text{H}_2\\text{O(l)} + \\text{O}_2\\text{(g)}$$\n\nThe reaction is catalysed by solid manganese(IV) oxide, $\\text{MnO}_2\\text{(s)}$.\n\nA student carried out a series of experiments to determine how the rate of decomposition depends on the mass of catalyst. Each time a different mass of $\\text{MnO}_2$ was added to $25.0\\ \\text{cm}^3$ of hydrogen peroxide solution. The oxygen was collected in a graduated gas syringe and the volume recorded at regular intervals, producing the graph shown in **Figure 1** (first diagram).",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "The $0.3\\ \\text{g}$ data seems to be anomalous. Suggest a possible cause for this."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The student hypothesized, based on underlying theory, that doubling the mass of $\\text{MnO}_2$ would double the rate of the catalysed reaction.\n\nSuggest why it is important to have hypotheses on the outcome of experiments."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain how the student's hypothesis might be supported by collision theory."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Identify the critical controlled variable that is not specified in the description of the method."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "The results from **Figure 1** were processed to produce a graph showing how the initial rate varied with the mass of catalyst, as shown in **Figure 2** (second diagram).\n\nOutline how the $y$-axis values on **Figure 2** were obtained from the results in **Figure 1**."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Suggest, giving a reason, whether a best-fit line for **Figure 2** should pass through the origin."
+      }
     ],
-    "contentLatex": "**Scientific claims must be falsifiable**, or equivalently, **it should be possible to test a scientific prediction by an experiment** (so that if the hypothesis is not supported, the underlying theory can be examined).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Relate catalyst mass to collision frequency",
-    "marks": [
-     "M1",
-     "M2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identify cause of the anomalous final gas volume",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "In **Figure 1**, the $0.3\\ \\text{g}$ trial levels off at a much lower final volume of oxygen (around $54\\ \\text{cm}^3$) than all the other trials (around $96\\text{--}100\\ \\text{cm}^3$). A possible cause is **a leak (of gas from the system)**.\n\n(Alternatively, the amount, volume, or concentration of $\\text{H}_2\\text{O}_2$ used in that trial was much lower.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "State the scientific role of hypotheses",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**Scientific claims must be falsifiable**, or equivalently, **it should be possible to test a scientific prediction by an experiment** (so that if the hypothesis is not supported, the underlying theory can be examined).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Relate catalyst mass to collision frequency",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **M1:** Doubling the mass of $\\text{MnO}_2\\text{(s)}$ will **double the surface area** of the catalyst.\n- **M2:** Doubling the surface area will **double the collision rate (frequency of collisions)** between $\\text{H}_2\\text{O}_2$ molecules and the catalyst surface.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Identify the missing controlled variable",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "The missing critical controlled variable is **temperature** OR **concentration of hydrogen peroxide** ($[\\text{H}_2\\text{O}_2]$) (or specific surface area / particle size of $\\text{MnO}_2$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Determine initial rate from volume-time curves",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **M1:** Draw a **tangent** to each curve in **Figure 1** at **$t = 0\\ \\text{s}$** (start of the reaction).\n- **M2:** Calculate the **slope / gradient** ($\\frac{\\Delta V}{\\Delta t}$) of each tangent.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Evaluate whether the best-fit line passes through the origin",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**Yes**, because the **rate is negligible** (or zero) when no catalyst is present.\n\n**OR**\n\n**No**, because the **reaction still occurs** (at a slow uncatalysed rate) even when no catalyst is present.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "- **M1:** Doubling the mass of $\\text{MnO}_2\\text{(s)}$ will **double the surface area** of the catalyst.\n- **M2:** Doubling the surface area will **double the collision rate (frequency of collisions)** between $\\text{H}_2\\text{O}_2$ molecules and the catalyst surface.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Identify the missing controlled variable",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)** A leak (of gas from the system) (or lower amount/volume/concentration of $\\text{H}_2\\text{O}_2$).\n\n**(b)(i)** Scientific claims must be falsifiable / it should be possible to test a scientific prediction by an experiment.\n\n**(b)(ii)** Doubling the mass doubles the surface area, which doubles the collision rate / frequency of collisions.\n\n**(b)(iii)** Temperature OR concentration of hydrogen peroxide ($[\\text{H}_2\\text{O}_2]$).\n\n**(c)(i)** Draw a tangent to each curve at $t = 0\\ \\text{s}$ and calculate its slope/gradient.\n\n**(c)(ii)** Yes, because the rate is negligible when no catalyst is present (OR No, because the reaction still occurs even when no catalyst is present).",
+    "msNotes": "- **(a):** Accept amount/volume/concentration of $\\text{H}_2\\text{O}_2$ much lower. Do not accept answers that refer to $\\text{MnO}_2$.\n- **(b)(i):** Accept answers that imply falsifiability, such as if the hypothesis is not supported, the underlying theory needs to be examined.\n- **(b)(ii):** Accept \"increasing\" instead of \"doubling\" for both M1 and M2. Do not accept \"more/greater probability/chance of collisions\".\n- **(b)(iii):** Accept different specific surface area / particle size. Do not accept simply \"surface area\".\n- **(c)(i):** Accept \"start of reaction\" for $t = 0\\ \\text{s}$ for M1. Do not accept \"line\" instead of \"tangent\" for M1. Do not accept simply \"taking a derivative\" for M2.\n- **(c)(ii):** Accept \"yes AND rate is zero when no catalyst is present\". Do not accept \"yes AND the line gives a better fit with the data\".",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 1,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q1",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "A",
+    "topic": 27,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 8,
+    "questionType": "data",
+    "legacyTopic": 6,
+    "legacySubtopic": "6.1",
+    "legacyArchetype": "Collision Theory, Rate Graphs & Measuring Rates",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9453
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q2",
+    "subtopic": "T.1",
+    "archetype": "Uncertainties, Measurement & Graphical Data Analysis",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q2_p6_fig1.png"
     ],
-    "contentLatex": "The missing critical controlled variable is **temperature** OR **concentration of hydrogen peroxide** ($[\\text{H}_2\\text{O}_2]$) (or specific surface area / particle size of $\\text{MnO}_2$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Determine initial rate from volume-time curves",
-    "marks": [
-     "M1",
-     "M2"
+    "statementLatex": "Figure 3 (shown in the diagram) shows the change in mass when $10.0\\ \\text{g}$ of copper(II) sulfate crystals are heated from $20\\ {}^\\circ\\text{C}$ to $400\\ {}^\\circ\\text{C}$. Only water vapour is lost during this process and no further water vapour is lost on heating to higher temperatures.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Demonstrate that this data is consistent with the formula $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "The uncertainty in the mass readings is $\\pm 0.05\\ \\text{g}$.\n\nCalculate the percentage uncertainty in mass loss."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "From your answer in (b)(i), calculate the absolute uncertainty of the ratio of $\\text{CuSO}_4:\\text{H}_2\\text{O}$ in $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ (the uncertainty in the $5$), to two significant figures."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Deduce what the graph shows about the water in hydrated copper(II) sulfate."
+      }
     ],
-    "contentLatex": "- **M1:** Draw a **tangent** to each curve in **Figure 1** at **$t = 0\\ \\text{s}$** (start of the reaction).\n- **M2:** Calculate the **slope / gradient** ($\\frac{\\Delta V}{\\Delta t}$) of each tangent.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Evaluate whether the best-fit line passes through the origin",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate moles of anhydrous copper(II) sulfate and water lost",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From the graph, the final constant mass of anhydrous $\\text{CuSO}_4$ is $6.4\\ \\text{g}$, and the mass of water lost is $10.0\\ \\text{g} - 6.4\\ \\text{g} = 3.6\\ \\text{g}$.\n\n**Alternative 1 (Mole ratio method):**\n$$n(\\text{CuSO}_4) = \\frac{6.4\\ \\text{g}}{(63.55 + 32.07 + 4 \\times 16.00)\\ \\text{g mol}^{-1}} = \\frac{6.4\\ \\text{g}}{159.62\\ \\text{g mol}^{-1}} = 0.040\\ \\text{mol}$$\n$$n(\\text{H}_2\\text{O}) = \\frac{3.6\\ \\text{g}}{(2 \\times 1.01 + 16.00)\\ \\text{g mol}^{-1}} = \\frac{3.6\\ \\text{g}}{18.02\\ \\text{g mol}^{-1}} = 0.20\\ \\text{mol}$$\n$$\\frac{n(\\text{H}_2\\text{O})}{n(\\text{CuSO}_4)} = \\frac{0.20\\ \\text{mol}}{0.040\\ \\text{mol}} = 5.0$$\nThus, the ratio $n(\\text{CuSO}_4):n(\\text{H}_2\\text{O})$ is $1:5.0$, which is consistent with $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$.\n\n**Alternative 2 (Percentage by mass of $\\text{CuSO}_4$):**\n$$\\%\\ \\text{CuSO}_4 = 100 \\times \\frac{159.62\\ \\text{g mol}^{-1}}{(63.55 + 32.07 + 9 \\times 16.00 + 10 \\times 1.01)\\ \\text{g mol}^{-1}} = 100 \\times \\frac{159.62}{249.72} = 63.92\\%$$\n$$\\text{Mass of }\\text{CuSO}_4 = 10.0\\ \\text{g} \\times \\frac{63.92}{100} = 6.392\\ \\text{g} \\approx 6.4\\ \\text{g}$$\n\n**Alternative 3 (Theoretical mass of $\\text{H}_2\\text{O}$):**\n$$\\text{Mass of }\\text{H}_2\\text{O} = 10.0\\ \\text{g} \\times \\frac{(5 \\times 16.00 + 10 \\times 1.01)\\ \\text{g mol}^{-1}}{249.72\\ \\text{g mol}^{-1}} = \\frac{900.1\\ \\text{g}}{249.72} = 3.6\\ \\text{g}$$\nThis gives a remaining $\\text{CuSO}_4$ mass of $10.0\\ \\text{g} - 3.6\\ \\text{g} = 6.4\\ \\text{g}$, matching the graph.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Determine the absolute and percentage uncertainty in mass loss",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since mass loss is calculated from the difference between two mass readings ($m_{\\text{initial}} - m_{\\text{final}}$), the absolute uncertainties are added:\n$$\\Delta m_{\\text{loss}} = 0.05\\ \\text{g} + 0.05\\ \\text{g} = \\pm 0.1\\ \\text{g}$$\n\nThe mass loss is $10.0\\ \\text{g} - 6.4\\ \\text{g} = 3.6\\ \\text{g}$, so the percentage uncertainty is:\n$$\\%\\ \\text{uncertainty} = \\frac{0.1\\ \\text{g}}{3.6\\ \\text{g}} \\times 100\\% = \\pm 2.78\\% \\text{ (or } \\pm 3\\%\\text{)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Calculate the absolute uncertainty in the water of crystallization",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Multiply the value ($5$) by the fractional uncertainty from (b)(i) and round to two significant figures:\n$$\\text{Absolute uncertainty} = 5 \\times \\frac{2.78}{100} = \\pm 0.14$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Interpret the two-step mass loss in the thermogram",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The graph shows two distinct mass-loss plateaus (a drop of $\\approx 2.9\\ \\text{g}$ from $10.0\\ \\text{g}$ to $\\approx 7.1\\ \\text{g}$ below $150\\ {}^\\circ\\text{C}$, followed by a further drop of $\\approx 0.7\\ \\text{g}$ to $6.4\\ \\text{g}$ above $200\\ {}^\\circ\\text{C}$), indicating:\n- The water molecules are in different (chemical) environments (or have different types of bonding).\n- They are present in a $4:1$ (or $1:4$) ratio.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "**Yes**, because the **rate is negligible** (or zero) when no catalyst is present.\n\n**OR**\n\n**No**, because the **reaction still occurs** (at a slow uncatalysed rate) even when no catalyst is present.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** A leak (of gas from the system) (or lower amount/volume/concentration of $\\text{H}_2\\text{O}_2$).\n\n**(b)(i)** Scientific claims must be falsifiable / it should be possible to test a scientific prediction by an experiment.\n\n**(b)(ii)** Doubling the mass doubles the surface area, which doubles the collision rate / frequency of collisions.\n\n**(b)(iii)** Temperature OR concentration of hydrogen peroxide ($[\\text{H}_2\\text{O}_2]$).\n\n**(c)(i)** Draw a tangent to each curve at $t = 0\\ \\text{s}$ and calculate its slope/gradient.\n\n**(c)(ii)** Yes, because the rate is negligible when no catalyst is present (OR No, because the reaction still occurs even when no catalyst is present).",
-  "msNotes": "- **(a):** Accept amount/volume/concentration of $\\text{H}_2\\text{O}_2$ much lower. Do not accept answers that refer to $\\text{MnO}_2$.\n- **(b)(i):** Accept answers that imply falsifiability, such as if the hypothesis is not supported, the underlying theory needs to be examined.\n- **(b)(ii):** Accept \"increasing\" instead of \"doubling\" for both M1 and M2. Do not accept \"more/greater probability/chance of collisions\".\n- **(b)(iii):** Accept different specific surface area / particle size. Do not accept simply \"surface area\".\n- **(c)(i):** Accept \"start of reaction\" for $t = 0\\ \\text{s}$ for M1. Do not accept \"line\" instead of \"tangent\" for M1. Do not accept simply \"taking a derivative\" for M2.\n- **(c)(ii):** Accept \"yes AND rate is zero when no catalyst is present\". Do not accept \"yes AND the line gives a better fit with the data\".",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 1,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 3,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q1",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "A",
-  "topic": 6,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 8,
-  "questionType": "data"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q2",
-  "subtopic": "11.1",
-  "secondarySubtopics": [
-   "1.2"
-  ],
-  "archetype": "Uncertainties, Significant Figures & Error Propagation",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q2_p6_fig1.png"
-  ],
-  "statementLatex": "Figure 3 (shown in the diagram) shows the change in mass when $10.0\\ \\text{g}$ of copper(II) sulfate crystals are heated from $20\\ {}^\\circ\\text{C}$ to $400\\ {}^\\circ\\text{C}$. Only water vapour is lost during this process and no further water vapour is lost on heating to higher temperatures.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Demonstrate that this data is consistent with the formula $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "The uncertainty in the mass readings is $\\pm 0.05\\ \\text{g}$.\n\nCalculate the percentage uncertainty in mass loss."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "From your answer in (b)(i), calculate the absolute uncertainty of the ratio of $\\text{CuSO}_4:\\text{H}_2\\text{O}$ in $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ (the uncertainty in the $5$), to two significant figures."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Deduce what the graph shows about the water in hydrated copper(II) sulfate."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Calculate moles of anhydrous copper(II) sulfate and water lost",
-    "marks": [
-     "MP1",
-     "MP2"
+    "finalAnswerLatex": "**(a)** $n(\\text{CuSO}_4) = 0.040\\ \\text{mol}$ and $n(\\text{H}_2\\text{O}) = 0.20\\ \\text{mol}$, giving a $1:5.0$ ratio consistent with $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$.\n**(b)(i)** $\\pm 2.78\\%$ (or $\\pm 3\\%$)\n**(b)(ii)** $\\pm 0.14$\n**(c)** Water molecules are in different chemical environments (or have different types of bonding) in a $4:1$ ratio.",
+    "msNotes": "Part (a): Accept other valid methods.\nPart (b)(i): Award [2] for correct final answer. Accept 2.77%.\nPart (b)(ii): Accept ±0.15 if percentage uncertainty taken as 3%. Do not award marks for answers with more or less than two significant figures.\nPart (c): Do not accept 'different kinds of water molecules'. Accept answers that clearly communicate the 4:1 / 1:4 ratio.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 2,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 6,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q2",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "A",
+    "topic": 29,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 7,
+    "questionType": "data",
+    "legacyTopic": 11,
+    "legacySubtopic": "11.1",
+    "legacyArchetype": "Uncertainties, Significant Figures & Error Propagation",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "tools",
+    "remapConfidence": 0.8214
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q3",
+    "subtopic": "Opt A",
+    "archetype": "Materials Classification, Bonding Triangles & Metals/ICP-OES",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q3_p8_fig1.png"
     ],
-    "contentLatex": "From the graph, the final constant mass of anhydrous $\\text{CuSO}_4$ is $6.4\\ \\text{g}$, and the mass of water lost is $10.0\\ \\text{g} - 6.4\\ \\text{g} = 3.6\\ \\text{g}$.\n\n**Alternative 1 (Mole ratio method):**\n$$n(\\text{CuSO}_4) = \\frac{6.4\\ \\text{g}}{(63.55 + 32.07 + 4 \\times 16.00)\\ \\text{g mol}^{-1}} = \\frac{6.4\\ \\text{g}}{159.62\\ \\text{g mol}^{-1}} = 0.040\\ \\text{mol}$$\n$$n(\\text{H}_2\\text{O}) = \\frac{3.6\\ \\text{g}}{(2 \\times 1.01 + 16.00)\\ \\text{g mol}^{-1}} = \\frac{3.6\\ \\text{g}}{18.02\\ \\text{g mol}^{-1}} = 0.20\\ \\text{mol}$$\n$$\\frac{n(\\text{H}_2\\text{O})}{n(\\text{CuSO}_4)} = \\frac{0.20\\ \\text{mol}}{0.040\\ \\text{mol}} = 5.0$$\nThus, the ratio $n(\\text{CuSO}_4):n(\\text{H}_2\\text{O})$ is $1:5.0$, which is consistent with $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$.\n\n**Alternative 2 (Percentage by mass of $\\text{CuSO}_4$):**\n$$\\%\\ \\text{CuSO}_4 = 100 \\times \\frac{159.62\\ \\text{g mol}^{-1}}{(63.55 + 32.07 + 9 \\times 16.00 + 10 \\times 1.01)\\ \\text{g mol}^{-1}} = 100 \\times \\frac{159.62}{249.72} = 63.92\\%$$\n$$\\text{Mass of }\\text{CuSO}_4 = 10.0\\ \\text{g} \\times \\frac{63.92}{100} = 6.392\\ \\text{g} \\approx 6.4\\ \\text{g}$$\n\n**Alternative 3 (Theoretical mass of $\\text{H}_2\\text{O}$):**\n$$\\text{Mass of }\\text{H}_2\\text{O} = 10.0\\ \\text{g} \\times \\frac{(5 \\times 16.00 + 10 \\times 1.01)\\ \\text{g mol}^{-1}}{249.72\\ \\text{g mol}^{-1}} = \\frac{900.1\\ \\text{g}}{249.72} = 3.6\\ \\text{g}$$\nThis gives a remaining $\\text{CuSO}_4$ mass of $10.0\\ \\text{g} - 3.6\\ \\text{g} = 6.4\\ \\text{g}$, matching the graph.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Determine the absolute and percentage uncertainty in mass loss",
-    "marks": [
-     "MP1",
-     "MP2"
+    "statementLatex": "Caesium chloride, $\\text{CsCl}$, has the ionic lattice structure shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Demonstrate, using sections 8 and 29 of the data booklet, how this type of bonding could be predicted."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Outline the nature of the forces holding this structure together."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Outline why caesium chloride crystals are very brittle."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Justify why caesium chloride is diamagnetic."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Caesium metal is produced by electrolysis of molten caesium chloride.\n\nOutline why caesium can only be produced by electrolysis."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "State the half-equation for the formation of caesium by electrolysis."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Determine the charge, in $\\text{C}$, required to produce $1.00\\ \\text{g}$ of caesium. Use sections 2 and 6 of the data booklet."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "Caesium metal and $\\text{Cu}$–$\\text{Ni}$ nanoparticles are combined as the heterogeneous catalyst in the synthesis of long-chain alcohols.\n\nCompare and contrast homogeneous and heterogeneous catalysts.\n\nOne similarity:\n\nOne difference:"
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "State why many heterogeneous catalysts involve nanoparticles."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 1,
+        "promptLatex": "Nanoparticles are often produced by chemical vapour deposition (CVD). Suggest why this is carried out in an inert atmosphere."
+      },
+      {
+        "label": "(d)(iv)",
+        "marks": 1,
+        "promptLatex": "Suggest **one** ethical concern about the use of nanoparticles."
+      }
     ],
-    "contentLatex": "Since mass loss is calculated from the difference between two mass readings ($m_{\\text{initial}} - m_{\\text{final}}$), the absolute uncertainties are added:\n$$\\Delta m_{\\text{loss}} = 0.05\\ \\text{g} + 0.05\\ \\text{g} = \\pm 0.1\\ \\text{g}$$\n\nThe mass loss is $10.0\\ \\text{g} - 6.4\\ \\text{g} = 3.6\\ \\text{g}$, so the percentage uncertainty is:\n$$\\%\\ \\text{uncertainty} = \\frac{0.1\\ \\text{g}}{3.6\\ \\text{g}} \\times 100\\% = \\pm 2.78\\% \\text{ (or } \\pm 3\\%\\text{)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Calculate the absolute uncertainty in the water of crystallization",
-    "marks": [
-     "MP1"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Calculate electronegativity parameters and locate on bonding triangle",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "From section 8 of the data booklet, the electronegativity values are $\\chi(\\text{Cl}) = 3.2$ and $\\chi(\\text{Cs}) = 0.8$.\n\n- Electronegativity difference: $\\Delta\\chi = 3.2 - 0.8 = 2.4$\n- Average electronegativity: $\\sum\\chi = \\frac{1}{2}(3.2 + 0.8) = 2.0$\n\nPlotting $(\\sum\\chi, \\Delta\\chi) = (2.0, 2.4)$ on the bonding triangle diagram (section 29) falls in the **ionic** region of the diagram (approximately $75\\%$ ionic and $25\\%$ covalent).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Identify inter-ionic forces",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "The structure is held together by **electrostatic attraction** (attraction between oppositely charged ions, $\\text{Cs}^+$ and $\\text{Cl}^-$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Explain brittleness of the ionic lattice",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "A (small) displacement of the layers brings ions of the **same charge** close together, resulting in **repulsion** between like-charged ions so the crystal shatters.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Explain diamagnetism",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "In $\\text{Cs}^+$ and $\\text{Cl}^-$, **all electrons are paired** (have paired spins), so there are no unpaired electrons and the substance is diamagnetic.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Explain necessity of electrolysis",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Caesium is **very reactive** / **very high in the reactivity series** (so $\\text{Cs}^+$ cannot be reduced by chemical methods such as reduction with carbon).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Write reduction half-equation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "$$\\text{Cs}^+\\text{(l)} + \\text{e}^- \\rightarrow \\text{Cs(l)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Calculate moles of caesium and charge required",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Using section 6 of the data booklet ($M(\\text{Cs}) = 132.91\\ \\text{g mol}^{-1}$):\n\n$$n(\\text{Cs}) = \\frac{1.00\\ \\text{g}}{132.91\\ \\text{g mol}^{-1}} = 0.00752\\ \\text{mol}$$\n\nSince $1\\ \\text{mol}$ of $\\text{e}^-$ is required per $1\\ \\text{mol}$ of $\\text{Cs}$ and Faraday's constant $F = 9.65 \\times 10^4\\ \\text{C mol}^{-1}$ (section 2):\n\n$$Q = n(\\text{e}^-) \\times F = 0.00752\\ \\text{mol} \\times 9.65 \\times 10^4\\ \\text{C mol}^{-1} = 726\\ \\text{C}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Compare and contrast homogeneous and heterogeneous catalysts",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Similarity** (any one of):\n- Both increase the rate of reaction.\n- Both provide an alternative reaction mechanism.\n- Both reduce the activation energy ($E_{\\text{a}}$) for the reaction.\n- Both are not consumed in the overall reaction.\n\n**Difference** (any one of):\n- Heterogeneous catalysts are in a different phase (state) to the reactants, whereas homogeneous catalysts are in the same phase (state).\n- Heterogeneous catalysts are solids, whereas homogeneous catalysts are fluids/liquids/gases/in solution.\n- Heterogeneous catalysts act on the surface, whereas homogeneous catalysts act in the fluid/medium.\n- Heterogeneous catalysts remain unchanged, whereas homogeneous catalysts are consumed at one stage and regenerated at another.\n- Heterogeneous catalysts are more easily removed from the product than homogeneous catalysts.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Reason for using nanoparticles in heterogeneous catalysis",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Nanoparticles have a **(very) large surface area (to mass ratio)**, providing more active sites for catalysis.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Purpose of an inert atmosphere in CVD",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "An inert atmosphere **prevents oxidation** (prevents reaction of the metal/nanoparticles with air or oxygen).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iv)",
+        "title": "Ethical concern about nanoparticles",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "They may have a **negative effect on / be harmful to the environment or human health** (or have **uncertain long-term effects** on human health).",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Multiply the value ($5$) by the fractional uncertainty from (b)(i) and round to two significant figures:\n$$\\text{Absolute uncertainty} = 5 \\times \\frac{2.78}{100} = \\pm 0.14$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Interpret the two-step mass loss in the thermogram",
-    "marks": [
-     "MP1",
-     "MP2"
+    "finalAnswerLatex": "**(a)(i)** $\\Delta\\chi = 2.4$, $\\sum\\chi = 2.0$, placing $\\text{CsCl}$ in the ionic region of the bonding diagram; **(a)(ii)** Electrostatic attraction between oppositely charged ions; **(a)(iii)** Small displacement brings like-charged ions close together causing repulsion; **(b)** All electrons are paired / have paired spins; **(c)(i)** Caesium is very high in the reactivity series and cannot be reduced by chemical methods; **(c)(ii)** $\\text{Cs}^+\\text{(l)} + \\text{e}^- \\rightarrow \\text{Cs(l)}$; **(c)(iii)** $726\\ \\text{C}$; **(d)(i)** Similarity: lower $E_{\\text{a}}$ / increase rate; Difference: heterogeneous are in a different phase from reactants whereas homogeneous are in the same phase; **(d)(ii)** Very large surface area (to mass ratio); **(d)(iii)** Prevents oxidation; **(d)(iv)** Harmful/uncertain effects on human health or the environment.",
+    "msNotes": "(a)(i) Accept 75% ionic and 25% covalent for M2; do not accept 'ionic' without reference to the bonding diagram. (a)(ii) Do not accept 'ionic'. (a)(iii) Do not accept 'bonds are weak'. (c)(i) Do not accept simply 'caesium is reactive'; accept 'difficult to reduce caesium ions' or 'Cs is higher on the activity series than C'. (c)(iii) Accept $0.007$ mol for M1; award [2] for correct final answer ($726\\ \\text{C}$). (d)(i) Accept 'state' for 'phase'. (d)(iii) Accept 'prevents reaction with air'. (d)(iv) Accept 'uncertain effect on human health'; do not award mark for 'poisonous/toxic' alone.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 3,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 8,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q3",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 14,
+    "questionType": "extended",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Materials Classification, Bonding Triangles & Metals/ICP-OES",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "S2.4",
+      "R3.2"
+    ]
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q4",
+    "subtopic": "Opt A",
+    "secondarySubtopics": [
+      "S2.4",
+      "S3.2"
     ],
-    "contentLatex": "The graph shows two distinct mass-loss plateaus (a drop of $\\approx 2.9\\ \\text{g}$ from $10.0\\ \\text{g}$ to $\\approx 7.1\\ \\text{g}$ below $150\\ {}^\\circ\\text{C}$, followed by a further drop of $\\approx 0.7\\ \\text{g}$ to $6.4\\ \\text{g}$ above $200\\ {}^\\circ\\text{C}$), indicating:\n- The water molecules are in different (chemical) environments (or have different types of bonding).\n- They are present in a $4:1$ (or $1:4$) ratio.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $n(\\text{CuSO}_4) = 0.040\\ \\text{mol}$ and $n(\\text{H}_2\\text{O}) = 0.20\\ \\text{mol}$, giving a $1:5.0$ ratio consistent with $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$.\n**(b)(i)** $\\pm 2.78\\%$ (or $\\pm 3\\%$)\n**(b)(ii)** $\\pm 0.14$\n**(c)** Water molecules are in different chemical environments (or have different types of bonding) in a $4:1$ ratio.",
-  "msNotes": "Part (a): Accept other valid methods.\nPart (b)(i): Award [2] for correct final answer. Accept 2.77%.\nPart (b)(ii): Accept ±0.15 if percentage uncertainty taken as 3%. Do not award marks for answers with more or less than two significant figures.\nPart (c): Do not accept 'different kinds of water molecules'. Accept answers that clearly communicate the 4:1 / 1:4 ratio.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 2,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 6,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q2",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "A",
-  "topic": 11,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 7,
-  "questionType": "data"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q3",
-  "subtopic": "Opt A",
-  "archetype": "Materials Classification, Bonding Triangles & Metals/ICP-OES",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q3_p8_fig1.png"
-  ],
-  "statementLatex": "Caesium chloride, $\\text{CsCl}$, has the ionic lattice structure shown in the diagram.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Demonstrate, using sections 8 and 29 of the data booklet, how this type of bonding could be predicted."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Outline the nature of the forces holding this structure together."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 1,
-    "promptLatex": "Outline why caesium chloride crystals are very brittle."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Justify why caesium chloride is diamagnetic."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 1,
-    "promptLatex": "Caesium metal is produced by electrolysis of molten caesium chloride.\n\nOutline why caesium can only be produced by electrolysis."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "State the half-equation for the formation of caesium by electrolysis."
-   },
-   {
-    "label": "(c)(iii)",
-    "marks": 2,
-    "promptLatex": "Determine the charge, in $\\text{C}$, required to produce $1.00\\ \\text{g}$ of caesium. Use sections 2 and 6 of the data booklet."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 2,
-    "promptLatex": "Caesium metal and $\\text{Cu}$–$\\text{Ni}$ nanoparticles are combined as the heterogeneous catalyst in the synthesis of long-chain alcohols.\n\nCompare and contrast homogeneous and heterogeneous catalysts.\n\nOne similarity:\n\nOne difference:"
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 1,
-    "promptLatex": "State why many heterogeneous catalysts involve nanoparticles."
-   },
-   {
-    "label": "(d)(iii)",
-    "marks": 1,
-    "promptLatex": "Nanoparticles are often produced by chemical vapour deposition (CVD). Suggest why this is carried out in an inert atmosphere."
-   },
-   {
-    "label": "(d)(iv)",
-    "marks": 1,
-    "promptLatex": "Suggest **one** ethical concern about the use of nanoparticles."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Calculate electronegativity parameters and locate on bonding triangle",
-    "marks": [
-     "M1",
-     "M2"
+    "archetype": "Environmental Impact: Heavy Metals, Plastics & Chelation",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q4_p11_fig1.png",
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q4_p11_fig2.png",
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q4_p12_fig1.png",
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q4_p12_fig2.png"
     ],
-    "contentLatex": "From section 8 of the data booklet, the electronegativity values are $\\chi(\\text{Cl}) = 3.2$ and $\\chi(\\text{Cs}) = 0.8$.\n\n- Electronegativity difference: $\\Delta\\chi = 3.2 - 0.8 = 2.4$\n- Average electronegativity: $\\sum\\chi = \\frac{1}{2}(3.2 + 0.8) = 2.0$\n\nPlotting $(\\sum\\chi, \\Delta\\chi) = (2.0, 2.4)$ on the bonding triangle diagram (section 29) falls in the **ionic** region of the diagram (approximately $75\\%$ ionic and $25\\%$ covalent).",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Identify inter-ionic forces",
-    "marks": [
-     "M1"
+    "statementLatex": "Polychloroethene, often known as polyvinylchloride or PVC, is synthesized from chloroethene, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Phthalates are often added as plasticisers to PVC.\n\nOutline, giving a reason, how these affect the physical properties of the plastic."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The formula of a toxic product from the combustion of PVC is shown in the diagram.\n\nIdentify the class of compounds to which it belongs and one harmful effect it has on humans."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Plastics are often stamped with a resin identification code, RIC.\n\nState the principal reason for RIC."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "The IR spectra shown in the diagram are those of plastics with RIC 1 and 3.\n\nDeduce, giving a reason, which spectrum shows RIC 1. Use sections 26 and 30 of the data booklet."
+      }
     ],
-    "contentLatex": "The structure is held together by **electrostatic attraction** (attraction between oppositely charged ions, $\\text{Cs}^+$ and $\\text{Cl}^-$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Explain brittleness of the ionic lattice",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Effect of Plasticisers and Explanation",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Effect (M1):** Plasticisers increase the flexibility of the PVC (or make it softer, less brittle, or reduce its density).\n\n**Reason (M2):** Plasticiser molecules fit between the polymer chains, increasing the distance between them and reducing the intermolecular forces between the polymer chains (allowing chains to slide past each other more easily).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Identification of Dioxins and Health Effects",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Class (M1):** (Polychlorinated dibenzo) dioxin(s).\n\n**Harmful effect (M2):** Any one of the following:\n- Hormone disrupting / disrupts metabolic processes\n- Cellular damage\n- Genetic damage\n- Carcinogenic",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Purpose of Resin Identification Codes",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "The principal reason for a resin identification code (RIC) is to facilitate sorting for **recycling** (M1).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "IR Spectrum Deduction for RIC 1",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "From Section 30 of the data booklet, RIC 1 is polyethylene terephthalate (PET/PETE, a polyester containing ester $\\text{C=O}$ groups), whereas RIC 3 is PVC (containing $\\text{C}-\\text{Cl}$ bonds).\n\n**Spectrum A** shows RIC 1 because it has a strong $\\text{C=O}$ absorption at $\\sim 1700\\ \\text{cm}^{-1}$ (Section 26) (M1).\n\n*(Alternatively, Spectrum A shows RIC 1 because Spectrum B has a $\\text{C}-\\text{Cl}$ absorption at $\\sim 700\\ \\text{cm}^{-1}$ characteristic of PVC, RIC 3.)*",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "A (small) displacement of the layers brings ions of the **same charge** close together, resulting in **repulsion** between like-charged ions so the crystal shatters.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Explain diamagnetism",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)** Increase flexibility; reduce intermolecular forces between polymer chains.\n\n**(b)** Class: (polychlorinated dibenzo) dioxin(s); Effect: carcinogenic / hormone disrupting / cellular damage / genetic damage.\n\n**(c)(i)** (Facilitates sorting for) recycling.\n\n**(c)(ii)** Spectrum **A**, because it has a $\\text{C=O}$ absorption at $\\sim 1700\\ \\text{cm}^{-1}$ (or Spectrum B has a $\\text{C}-\\text{Cl}$ absorption at $\\sim 700\\ \\text{cm}^{-1}$).",
+    "msNotes": "For (a): Accept increase softness / reduce density / make less brittle for M1; accept increase distance between chains or allow chains to slide past each other more easily for M2. For (b): Do not accept 'toxic' for M2 (already given in the question stem). For (c)(ii): Accept A AND B has C–Cl / ~700 cm^-1 absorption.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 4,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q4",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 6,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Environmental Impact: Heavy Metals, Plastics & Chelation",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q5",
+    "subtopic": "Opt B",
+    "archetype": "Lipids, Carbohydrates & Vitamins",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "statementLatex": "Glucose is an energy-rich molecule that can be synthesized in plants.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Write the equation for photosynthesis."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Glucose is polymerized in the plant cell to form starch. Identify the type of reaction and the by-product.\n\nType of reaction:\n\nBy-product:"
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Outline, in terms of its properties, why starch cannot be used as a direct energy source."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "State how the energy in starch can be made available for respiration."
+      }
     ],
-    "contentLatex": "In $\\text{Cs}^+$ and $\\text{Cl}^-$, **all electrons are paired** (have paired spins), so there are no unpaired electrons and the substance is diamagnetic.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Explain necessity of electrolysis",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Equation for Photosynthesis",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$6\\text{CO}_2\\text{(g)} + 6\\text{H}_2\\text{O(l)} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6\\text{(aq)} + 6\\text{O}_2\\text{(g)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Type of Reaction and By-product",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Type of reaction:** condensation\n\n**By-product:** water / $\\text{H}_2\\text{O}$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Properties of Starch",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "insoluble (in water / cytoplasm)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Making Energy in Starch Available",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Hydrolyze the starch (break it down back into soluble glucose monomers for cellular respiration).",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Caesium is **very reactive** / **very high in the reactivity series** (so $\\text{Cs}^+$ cannot be reduced by chemical methods such as reduction with carbon).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Write reduction half-equation",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)** $6\\text{CO}_2\\text{(g)} + 6\\text{H}_2\\text{O(l)} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6\\text{(aq)} + 6\\text{O}_2\\text{(g)}$\n\n**(b)(i)** Type of reaction: condensation; By-product: water\n\n**(b)(ii)** Insoluble (in water / cytoplasm)\n\n**(b)(iii)** Hydrolyze",
+    "msNotes": "(a) Ignore light in the equation.\n(b)(i) Accept addition–elimination for Type of reaction.\n(b)(ii) Accept stored as solid grains.\n(b)(iii) Accept convert back to glucose. Accept break down starch (into smaller units/components/monomers).",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 5,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 13,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q5",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 4,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Lipids, Carbohydrates & Vitamins",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.986
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q6",
+    "subtopic": "Opt B",
+    "archetype": "Lipids, Carbohydrates & Vitamins",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Lipids, such as fats and oils, are triglycerides of fatty acids. The table shows the fatty acid composition of commonly used oils and fats.\n\n| Source | Fatty acids / %: Saturated | Fatty acids / %: Monounsaturated | Fatty acids / %: Polyunsaturated |\n| :--- | :---: | :---: | :---: |\n| Corn oil | $13$ | $28$ | $59$ |\n| Sunflower oil | $10$ | $48$ | $42$ |\n| Olive oil | $14$ | $75$ | $11$ |\n| Canola oil | $8$ | $64$ | $28$ |\n| Butter | $66$ | $30$ | $4$ |",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Suggest, with a reason, which lipid will be most likely to undergo oxidative rancidity."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "$5.00\\text{ g}$ of olive oil reacts completely with $33.0\\text{ cm}^3$ of $0.500\\text{ mol dm}^{-3}$ iodine solution.\n\nCalculate the iodine number of olive oil."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Explain why butter is solid at room temperature with reference to the structure and bonding of its fatty acids."
+      }
     ],
-    "contentLatex": "$$\\text{Cs}^+\\text{(l)} + \\text{e}^- \\rightarrow \\text{Cs(l)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(iii)",
-    "title": "Calculate moles of caesium and charge required",
-    "marks": [
-     "M1",
-     "M2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identification and Reason",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Corn oil **AND** highest content of polyunsaturated fatty acids\n*OR*\ncorn oil **AND** highest number of $\\text{C=C}$ / double bonds (per molecule/triglyceride)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Amount of Iodine",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "$$n(\\text{I}_2) = 0.0330\\text{ dm}^3 \\times 0.500\\text{ mol dm}^{-3} = 0.0165\\text{ mol}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Mass of Iodine",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "$$m(\\text{I}_2) = 0.0165\\text{ mol} \\times 253.8\\text{ g mol}^{-1} = 4.19\\text{ g}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Iodine Number Calculation",
+        "marks": [
+          "M3"
+        ],
+        "contentLatex": "$$\\text{iodine number} = \\frac{4.19\\text{ g}}{5.00\\text{ g}} \\times 100 = 83.8$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Structure and Packing",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Higher proportion of (triglycerides of) saturated fatty acids\n*OR*\nsaturated fatty acids have greater surface area / higher electron density\n*OR*\nmolecules of (triglycerides of) saturated fatty acids are packed more closely / have a linear structure",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Intermolecular Forces",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Stronger London / dispersion / instantaneous induced dipole–induced dipole forces (between linear chains)",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Using section 6 of the data booklet ($M(\\text{Cs}) = 132.91\\ \\text{g mol}^{-1}$):\n\n$$n(\\text{Cs}) = \\frac{1.00\\ \\text{g}}{132.91\\ \\text{g mol}^{-1}} = 0.00752\\ \\text{mol}$$\n\nSince $1\\ \\text{mol}$ of $\\text{e}^-$ is required per $1\\ \\text{mol}$ of $\\text{Cs}$ and Faraday's constant $F = 9.65 \\times 10^4\\ \\text{C mol}^{-1}$ (section 2):\n\n$$Q = n(\\text{e}^-) \\times F = 0.00752\\ \\text{mol} \\times 9.65 \\times 10^4\\ \\text{C mol}^{-1} = 726\\ \\text{C}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Compare and contrast homogeneous and heterogeneous catalysts",
-    "marks": [
-     "M1",
-     "M2"
+    "finalAnswerLatex": "(a) Corn oil, because it has the highest content of polyunsaturated fatty acids / $\\text{C=C}$ double bonds.\n(b) $83.8$\n(c) Saturated fatty acid chains are linear and pack together more closely, resulting in stronger London dispersion forces.",
+    "msNotes": "(a) Do not accept \"least saturated\" or \"most unsaturated\".\n(b) Award [3] for correct final answer ($83.8$). Award [2 max] for $41.9$ (if molar mass of $\\text{I}$ rather than $\\text{I}_2$ was used).\n(c) For M1, do not accept \"butter is saturated\" without reference to proportions. For M2, accept \"stronger intermolecular forces\" or \"LDF\" for London dispersion forces.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 6,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 14,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q6",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 6,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Lipids, Carbohydrates & Vitamins",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9847
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q7",
+    "subtopic": "Opt B",
+    "archetype": "Proteins, Enzymes & Amino Acid Electrophoresis/Buffers",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q7_p15_fig1.png"
     ],
-    "contentLatex": "**Similarity** (any one of):\n- Both increase the rate of reaction.\n- Both provide an alternative reaction mechanism.\n- Both reduce the activation energy ($E_{\\text{a}}$) for the reaction.\n- Both are not consumed in the overall reaction.\n\n**Difference** (any one of):\n- Heterogeneous catalysts are in a different phase (state) to the reactants, whereas homogeneous catalysts are in the same phase (state).\n- Heterogeneous catalysts are solids, whereas homogeneous catalysts are fluids/liquids/gases/in solution.\n- Heterogeneous catalysts act on the surface, whereas homogeneous catalysts act in the fluid/medium.\n- Heterogeneous catalysts remain unchanged, whereas homogeneous catalysts are consumed at one stage and regenerated at another.\n- Heterogeneous catalysts are more easily removed from the product than homogeneous catalysts.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Reason for using nanoparticles in heterogeneous catalysis",
-    "marks": [
-     "M1"
+    "statementLatex": "2-amino acids can be combined to form peptides and proteins.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "The tripeptide glutathione is shown in the diagram. Circle all the amide links."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Glutathione can undergo hydrolysis in the cell. Identify the products using section 33 of the data booklet."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "The products of the hydrolysis were analysed by electrophoresis using a buffer of $\\text{pH} = 6$. Deduce which amino acid did not move when the voltage was applied using section 33 of the data booklet."
+      }
     ],
-    "contentLatex": "Nanoparticles have a **(very) large surface area (to mass ratio)**, providing more active sites for catalysis.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(iii)",
-    "title": "Purpose of an inert atmosphere in CVD",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identify the amide (peptide) links",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "An amide link consists of a carbonyl group bonded directly to a nitrogen atom, $-\\text{C}(=\\text{O})-\\text{N}-$ (or $-\\text{CONH}-$ including the attached $\\text{H}$ atom).\n\nIn the glutathione structure shown in the diagram, there are **two** amide links to circle:\n1. The $-\\text{C}(=\\text{O})-\\text{NH}-$ group linking the left-hand $-\\text{CH}_2\\text{CH}_2-$ chain to the central $-\\text{CH}(\\text{CH}_2\\text{SH})-$ unit.\n2. The $-\\text{C}(=\\text{O})-\\text{NH}-$ group linking the central $-\\text{CH}(\\text{CH}_2\\text{SH})-$ unit to the right-hand $-\\text{CH}_2\\text{COOH}$ unit.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Identify the amino acid hydrolysis products",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Hydrolysis cleaves both amide links ($-\\text{CO}-\\text{NH}-$) to form $-\\text{COOH}$ and $-\\text{NH}_2$ groups, yielding three 2-amino acids. Comparing the three side chains/structures with section 33 of the data booklet:\n- Left residue ($\\text{HOOC}-\\text{CH}(\\text{NH}_2)-\\text{CH}_2\\text{CH}_2\\text{COOH}$): **glutamic acid** (glu)\n- Central residue ($\\text{HS}-\\text{CH}_2-\\text{CH}(\\text{NH}_2)-\\text{COOH}$): **cysteine** (cys)\n- Right residue ($\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$): **glycine** (gly)\n\nAll three products (**glycine**, **glutamic acid**, and **cysteine**) are required for the mark.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Deduce the stationary amino acid at pH = 6",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "From section 33 of the data booklet, the isoelectric points ($\\text{pI}$) of the three amino acids are:\n- Glycine: $\\text{pI} = 6.0$\n- Cysteine: $\\text{pI} = 5.1$\n- Glutamic acid: $\\text{pI} = 3.2$\n\nAt $\\text{pH} = 6$, **glycine** (gly) is at its isoelectric point and exists predominantly as a neutral zwitterion ($\\text{H}_3\\text{N}^+\\text{CH}_2\\text{COO}^-$) with zero net charge, so it does not migrate when the voltage is applied.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "An inert atmosphere **prevents oxidation** (prevents reaction of the metal/nanoparticles with air or oxygen).",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(iv)",
-    "title": "Ethical concern about nanoparticles",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "They may have a **negative effect on / be harmful to the environment or human health** (or have **uncertain long-term effects** on human health).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** $\\Delta\\chi = 2.4$, $\\sum\\chi = 2.0$, placing $\\text{CsCl}$ in the ionic region of the bonding diagram; **(a)(ii)** Electrostatic attraction between oppositely charged ions; **(a)(iii)** Small displacement brings like-charged ions close together causing repulsion; **(b)** All electrons are paired / have paired spins; **(c)(i)** Caesium is very high in the reactivity series and cannot be reduced by chemical methods; **(c)(ii)** $\\text{Cs}^+\\text{(l)} + \\text{e}^- \\rightarrow \\text{Cs(l)}$; **(c)(iii)** $726\\ \\text{C}$; **(d)(i)** Similarity: lower $E_{\\text{a}}$ / increase rate; Difference: heterogeneous are in a different phase from reactants whereas homogeneous are in the same phase; **(d)(ii)** Very large surface area (to mass ratio); **(d)(iii)** Prevents oxidation; **(d)(iv)** Harmful/uncertain effects on human health or the environment.",
-  "msNotes": "(a)(i) Accept 75% ionic and 25% covalent for M2; do not accept 'ionic' without reference to the bonding diagram. (a)(ii) Do not accept 'ionic'. (a)(iii) Do not accept 'bonds are weak'. (c)(i) Do not accept simply 'caesium is reactive'; accept 'difficult to reduce caesium ions' or 'Cs is higher on the activity series than C'. (c)(iii) Accept $0.007$ mol for M1; award [2] for correct final answer ($726\\ \\text{C}$). (d)(i) Accept 'state' for 'phase'. (d)(iii) Accept 'prevents reaction with air'. (d)(iv) Accept 'uncertain effect on human health'; do not award mark for 'poisonous/toxic' alone.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 3,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 8,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q3",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 14,
-  "questionType": "extended"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q4",
-  "subtopic": "Opt A",
-  "secondarySubtopics": [
-   "11.3"
-  ],
-  "archetype": "Environmental Impact: Heavy Metals, Plastics & Chelation",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q4_p11_fig1.png",
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q4_p11_fig2.png",
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q4_p12_fig1.png",
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q4_p12_fig2.png"
-  ],
-  "statementLatex": "Polychloroethene, often known as polyvinylchloride or PVC, is synthesized from chloroethene, as shown in the diagram.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Phthalates are often added as plasticisers to PVC.\n\nOutline, giving a reason, how these affect the physical properties of the plastic."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "The formula of a toxic product from the combustion of PVC is shown in the diagram.\n\nIdentify the class of compounds to which it belongs and one harmful effect it has on humans."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 1,
-    "promptLatex": "Plastics are often stamped with a resin identification code, RIC.\n\nState the principal reason for RIC."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "The IR spectra shown in the diagram are those of plastics with RIC 1 and 3.\n\nDeduce, giving a reason, which spectrum shows RIC 1. Use sections 26 and 30 of the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Effect of Plasticisers and Explanation",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**Effect (M1):** Plasticisers increase the flexibility of the PVC (or make it softer, less brittle, or reduce its density).\n\n**Reason (M2):** Plasticiser molecules fit between the polymer chains, increasing the distance between them and reducing the intermolecular forces between the polymer chains (allowing chains to slide past each other more easily).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Identification of Dioxins and Health Effects",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**Class (M1):** (Polychlorinated dibenzo) dioxin(s).\n\n**Harmful effect (M2):** Any one of the following:\n- Hormone disrupting / disrupts metabolic processes\n- Cellular damage\n- Genetic damage\n- Carcinogenic",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Purpose of Resin Identification Codes",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "The principal reason for a resin identification code (RIC) is to facilitate sorting for **recycling** (M1).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "IR Spectrum Deduction for RIC 1",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "From Section 30 of the data booklet, RIC 1 is polyethylene terephthalate (PET/PETE, a polyester containing ester $\\text{C=O}$ groups), whereas RIC 3 is PVC (containing $\\text{C}-\\text{Cl}$ bonds).\n\n**Spectrum A** shows RIC 1 because it has a strong $\\text{C=O}$ absorption at $\\sim 1700\\ \\text{cm}^{-1}$ (Section 26) (M1).\n\n*(Alternatively, Spectrum A shows RIC 1 because Spectrum B has a $\\text{C}-\\text{Cl}$ absorption at $\\sim 700\\ \\text{cm}^{-1}$ characteristic of PVC, RIC 3.)*",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Increase flexibility; reduce intermolecular forces between polymer chains.\n\n**(b)** Class: (polychlorinated dibenzo) dioxin(s); Effect: carcinogenic / hormone disrupting / cellular damage / genetic damage.\n\n**(c)(i)** (Facilitates sorting for) recycling.\n\n**(c)(ii)** Spectrum **A**, because it has a $\\text{C=O}$ absorption at $\\sim 1700\\ \\text{cm}^{-1}$ (or Spectrum B has a $\\text{C}-\\text{Cl}$ absorption at $\\sim 700\\ \\text{cm}^{-1}$).",
-  "msNotes": "For (a): Accept increase softness / reduce density / make less brittle for M1; accept increase distance between chains or allow chains to slide past each other more easily for M2. For (b): Do not accept 'toxic' for M2 (already given in the question stem). For (c)(ii): Accept A AND B has C–Cl / ~700 cm^-1 absorption.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 4,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 11,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q4",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 6,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q5",
-  "subtopic": "Opt B",
-  "archetype": "Lipids, Carbohydrates & Vitamins",
-  "difficulty": "Easy",
-  "diagramImages": [],
-  "statementLatex": "Glucose is an energy-rich molecule that can be synthesized in plants.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Write the equation for photosynthesis."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "Glucose is polymerized in the plant cell to form starch. Identify the type of reaction and the by-product.\n\nType of reaction:\n\nBy-product:"
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Outline, in terms of its properties, why starch cannot be used as a direct energy source."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 1,
-    "promptLatex": "State how the energy in starch can be made available for respiration."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Equation for Photosynthesis",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "$$6\\text{CO}_2\\text{(g)} + 6\\text{H}_2\\text{O(l)} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6\\text{(aq)} + 6\\text{O}_2\\text{(g)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Type of Reaction and By-product",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "**Type of reaction:** condensation\n\n**By-product:** water / $\\text{H}_2\\text{O}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Properties of Starch",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "insoluble (in water / cytoplasm)",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Making Energy in Starch Available",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Hydrolyze the starch (break it down back into soluble glucose monomers for cellular respiration).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $6\\text{CO}_2\\text{(g)} + 6\\text{H}_2\\text{O(l)} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6\\text{(aq)} + 6\\text{O}_2\\text{(g)}$\n\n**(b)(i)** Type of reaction: condensation; By-product: water\n\n**(b)(ii)** Insoluble (in water / cytoplasm)\n\n**(b)(iii)** Hydrolyze",
-  "msNotes": "(a) Ignore light in the equation.\n(b)(i) Accept addition–elimination for Type of reaction.\n(b)(ii) Accept stored as solid grains.\n(b)(iii) Accept convert back to glucose. Accept break down starch (into smaller units/components/monomers).",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 5,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 13,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q5",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 4,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q6",
-  "subtopic": "Opt B",
-  "archetype": "Lipids, Carbohydrates & Vitamins",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "Lipids, such as fats and oils, are triglycerides of fatty acids. The table shows the fatty acid composition of commonly used oils and fats.\n\n| Source | Fatty acids / %: Saturated | Fatty acids / %: Monounsaturated | Fatty acids / %: Polyunsaturated |\n| :--- | :---: | :---: | :---: |\n| Corn oil | $13$ | $28$ | $59$ |\n| Sunflower oil | $10$ | $48$ | $42$ |\n| Olive oil | $14$ | $75$ | $11$ |\n| Canola oil | $8$ | $64$ | $28$ |\n| Butter | $66$ | $30$ | $4$ |",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Suggest, with a reason, which lipid will be most likely to undergo oxidative rancidity."
-   },
-   {
-    "label": "(b)",
+    "finalAnswerLatex": "**(a)** Both $-\\text{C}(=\\text{O})-\\text{N}-$ (or $-\\text{CONH}-$) amide links circled on the diagram\n\n**(b)** glycine (gly), glutamic acid (glu), and cysteine (cys)\n\n**(c)** glycine (gly)",
+    "msNotes": "Part (a): Accept circle including H on the amide nitrogen; both amide bonds must be correctly identified for [1].\nPart (b): Accept full names, three-letter abbreviations (gly, glu, cys), or structures in any order; all three must be identified for [1].\nPart (c): Accept glycine, gly, or its structure.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 7,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q7",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
     "marks": 3,
-    "promptLatex": "$5.00\\text{ g}$ of olive oil reacts completely with $33.0\\text{ cm}^3$ of $0.500\\text{ mol dm}^{-3}$ iodine solution.\n\nCalculate the iodine number of olive oil."
-   },
-   {
-    "label": "(c)",
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Proteins, Enzymes & Amino Acid Electrophoresis/Buffers",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9676
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q8",
+    "subtopic": "Opt B",
+    "archetype": "Proteins, Enzymes & Amino Acid Electrophoresis/Buffers",
+    "difficulty": "Easy",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q8_p16_fig1.png"
+    ],
+    "statementLatex": "Biological laundry detergents contain enzymes that can efficiently remove stains at low temperatures.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Sketch a graph on the axes shown in the diagram to show how the efficiency of the enzyme varies with temperature."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain why enzymes are less effective at low and high temperatures."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Suggest why biological detergents have a lower environmental impact than non-biological detergents."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "State **one** use of enzymes and microorganisms to reduce environmental damage resulting from human activities."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Sketch enzyme efficiency vs. temperature curve",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Sketch a smooth curve starting with low efficiency at low temperature, rising to a single maximum (optimum temperature), and then falling steeply at higher temperatures (approaching or reaching the horizontal axis).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Explain reduced enzyme efficiency at low and high temperatures",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **Low temperature (M1):** Molecules collide less frequently, **OR** molecules have insufficient/low (kinetic) energy (to overcome $E_{\\text{A}}$).\n- **High temperature (M2):** Enzymes are denatured, **OR** the tertiary structure is disrupted.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Explain lower environmental impact of biological detergents",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Any **one** of the following:\n- Partial replacement of (non-/scarcely biodegradable) detergent by biodegradable enzymes.\n- Saves energy as washing requires a lower temperature.\n- Enzymes are biodegradable (break down naturally).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "State an environmental application of enzymes and microorganisms",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Any **one** of the following:\n- (Treatment of) oil spills.\n- (Treatment of harmful) effluents from sewage, paper mills, leather processing, the textile industry, or the food industry.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** Curve with a single maximum (rising gradually to an optimum temperature then dropping steeply).\n\n**(a)(ii)** Low temperature: molecules collide less frequently / have insufficient kinetic energy to overcome $E_{\\text{A}}$. High temperature: enzymes are denatured / tertiary structure is disrupted.\n\n**(b)** Enzymes are biodegradable (partially replacing non-/scarcely biodegradable detergent) / save energy by operating at lower washing temperatures.\n\n**(c)** Treatment of oil spills (or treatment of harmful effluents from sewage/paper mills/leather processing/textile/food industries).",
+    "msNotes": "- **(a)(i):** Accept any curve with a single maximum. Ignore other annotations, such as temperature values on the x-axis. Do **not** penalize if the curve does not touch the x-axis at high temperature.\n- **(a)(ii):** For M1, accept low reaction rate; do **not** accept more/greater probability or chance of collisions. For M2, accept enzymes break down/decompose.\n- **(b):** Accept break down naturally. Do **not** accept references to eutrophication, phosphates, nitrates, etc.\n- **(c):** Accept other reasonable examples. Do **not** accept plastics.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 8,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 16,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q8",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 5,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Proteins, Enzymes & Amino Acid Electrophoresis/Buffers",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9856
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q9",
+    "subtopic": "Opt B",
+    "archetype": "Lipids, Carbohydrates & Vitamins",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "statementLatex": "Citrus fruit juices are good sources of ascorbic acid (vitamin C). Explain why vitamin C is soluble in water, referring to its structure. Use section 35 of the data booklet.",
+    "parts": [
+      {
+        "label": "",
+        "marks": 2,
+        "promptLatex": ""
+      }
+    ],
+    "steps": [
+      {
+        "part": "",
+        "title": "Solubility of Vitamin C",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- It contains (many) $\\text{OH}$ / hydroxyl groups [1].\n- It can form hydrogen bonds (H-bonds) to water [1].",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "Ascorbic acid contains multiple hydroxyl ($\\text{OH}$) groups that form hydrogen bonds with water molecules.",
+    "msNotes": "Accept \"alcohol\" or \"hydroxy\", but do **not** accept \"hydroxide\" for hydroxyl.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 9,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q9",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
     "marks": 2,
-    "promptLatex": "Explain why butter is solid at room temperature with reference to the structure and bonding of its fatty acids."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Identification and Reason",
-    "marks": [
-     "M1"
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Lipids, Carbohydrates & Vitamins",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9686
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q10",
+    "subtopic": "R1.3",
+    "archetype": "Combustion of Fuels, Biofuels & Energy Density",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q10_p19_fig1.png",
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q10_p20_fig1.png"
     ],
-    "contentLatex": "Corn oil **AND** highest content of polyunsaturated fatty acids\n*OR*\ncorn oil **AND** highest number of $\\text{C=C}$ / double bonds (per molecule/triglyceride)",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Amount of Iodine",
-    "marks": [
-     "M1"
+    "statementLatex": "Methane clathrate looks like ice but burns when ignited because it turns back to water and methane.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Write an equation for the complete combustion of methane."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Calculate the specific energy of methane, in $\\text{kJ g}^{-1}$. Use sections 1, 6 and 13 of the data booklet."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Suggest why methane clathrate has a lower specific energy but higher energy density than methane."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Outline how the energy in methane originates from sunlight."
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "Methane has both symmetric and asymmetric stretching modes as illustrated in the diagram.\n\nState, giving a reason, which of these modes is responsible for greenhouse gas activity."
+      },
+      {
+        "label": "(f)",
+        "marks": 1,
+        "promptLatex": "There are significant quantities of methane clathrate on the ocean bed and in arctic permafrost layers.\n\nSuggest why burning methane clathrate is preferable to allowing the methane it contains to escape into the atmosphere."
+      },
+      {
+        "label": "(g)",
+        "marks": 2,
+        "promptLatex": "The graph in the diagram shows the increase in temperature and the level of carbon dioxide in the atmosphere.\n\nDiscuss how this data could be used to both support and refute the theory that carbon dioxide is a cause of global warming."
+      }
     ],
-    "contentLatex": "$$n(\\text{I}_2) = 0.0330\\text{ dm}^3 \\times 0.500\\text{ mol dm}^{-3} = 0.0165\\text{ mol}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Mass of Iodine",
-    "marks": [
-     "M2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Complete combustion equation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "$$\\text{CH}_4\\text{(g)} + 2\\text{O}_2\\text{(g)} \\rightarrow \\text{CO}_2\\text{(g)} + 2\\text{H}_2\\text{O(l)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate specific energy of methane",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "From section 13 of the data booklet, the enthalpy of combustion of methane is $-891\\ \\text{kJ mol}^{-1}$ (so $891\\ \\text{kJ mol}^{-1}$ is released). From section 6, $M(\\text{CH}_4) = 12.01 + 4(1.01) = 16.05\\ \\text{g mol}^{-1}$.\n\n$$\\text{specific energy} = \\frac{891\\ \\text{kJ mol}^{-1}}{16.05\\ \\text{g mol}^{-1}} = 55.5\\ \\text{kJ g}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Lower specific energy and higher energy density",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Lower specific energy (M1):** Not all methane clathrate is methane (or part of methane clathrate is water, which does not burn).\n\n**Higher energy density (M2):** Methane is a gas whereas methane clathrate is a solid (or methane has a much lower density than methane clathrate / methane clathrate occupies a much smaller volume than the same mass of methane).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Origin of energy in methane from sunlight",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** Photosynthesis in green plants uses sunlight to produce carbohydrates (e.g. $6\\text{CO}_2\\text{(g)} + 6\\text{H}_2\\text{O(l)} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6\\text{(aq)} + 6\\text{O}_2\\text{(g)}$).\n\n**M2:** Reduction / anaerobic decay of carbohydrates / biological compounds / plant material produces hydrocarbons such as methane.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "IR-active stretching mode of methane",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "The **asymmetric** stretch is responsible for greenhouse gas activity because it produces / changes the dipole moment of the molecule.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Comparing methane and carbon dioxide greenhouse impact",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Methane is a more potent greenhouse gas (has a higher global warming potential, GWP) than the carbon dioxide produced by burning it.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)",
+        "title": "Evaluating the temperature and CO2 data",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Support (M1):** There is an overall increase in both the carbon dioxide concentration and the global temperature anomaly over the period shown.\n\n**Refute (M2):** $\\text{CO}_2$ concentration increases between $\\sim 1940$ and $\\sim 1970$ without a corresponding increase in temperature (OR global temperatures rose between $\\sim 1935$ and $\\sim 1945$ despite $[\\text{CO}_2]$ remaining relatively constant; OR increases in global temperature between $\\sim 1900$ and $\\sim 1940$ and between $\\sim 1970$ and $\\sim 2010$ are similar, but the increase in $\\text{CO}_2$ levels is much higher in the latter period).",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "$$m(\\text{I}_2) = 0.0165\\text{ mol} \\times 253.8\\text{ g mol}^{-1} = 4.19\\text{ g}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Iodine Number Calculation",
-    "marks": [
-     "M3"
+    "finalAnswerLatex": "**(a)** $\\text{CH}_4\\text{(g)} + 2\\text{O}_2\\text{(g)} \\rightarrow \\text{CO}_2\\text{(g)} + 2\\text{H}_2\\text{O(l)}$; **(b)** $55.5\\ \\text{kJ g}^{-1}$; **(c)** Not all methane clathrate is methane (contains non-combustible water), and clathrate is a solid (much higher density / smaller volume than gaseous methane); **(d)** Photosynthesis produces carbohydrates, followed by anaerobic decay / reduction to methane; **(e)** Asymmetric stretch (changes dipole moment); **(f)** Methane is a more potent greenhouse gas (higher GWP) than $\\text{CO}_2$; **(g)** Support: overall increase in both $\\text{CO}_2$ and temperature; Refute: e.g. $\\text{CO}_2$ rises $\\sim 1940\\text{--}1970$ without corresponding temperature rise.",
+    "msNotes": "Part (b): Accept $55.7\\ \\text{kJ g}^{-1}$ if integer atomic masses are used; do not accept $-55.5\\ \\text{kJ g}^{-1}$. Part (c): For M1 accept reference to water molecules in methane clathrate as indicating it is not all methane. Part (d): Accept a balanced equation for photosynthesis for M1; for M2 accept geological processing converting plant material into methane or digestive processes converting carbohydrates to methane. Part (f): Accept answers that imply harnessing the energy released by the combustion. Part (g): For M1 accept that there is a good/close correlation in their shapes; for M2 accept that the connection may just be coincidental (not causative), do not accept comments about short-term fluctuations, and accept approximate years.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 10,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 18,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q10",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 26,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 10,
+    "questionType": "extended",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Global Warming, Electrochemistry, Batteries & Fuel Cells",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "S3.2",
+      "R1.1"
+    ]
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q11",
+    "subtopic": "R1.3",
+    "archetype": "Combustion of Fuels, Biofuels & Energy Density",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q11_p22_fig1.png"
     ],
-    "contentLatex": "$$\\text{iodine number} = \\frac{4.19\\text{ g}}{5.00\\text{ g}} \\times 100 = 83.8$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Structure and Packing",
-    "marks": [
-     "M1"
+    "statementLatex": "Methane, gasoline and biodiesel are used as fuels for transport.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Outline why the combustion of methane has a lower environmental impact than gasoline."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Suggest why gasoline is more widely used than methane as a car fuel, even though it is more expensive in most countries."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Transesterification is used to convert vegetable oils into a sustainable alternative fuel for internal combustion engines.\n\nComplete the equation for transesterification shown in the diagram.\n\n**A:** $\\rule{2cm}{0.4pt}$\n\n**B:** $\\rule{2cm}{0.4pt}$"
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Vegetable oils cannot be used directly as a fuel in a standard internal combustion engine.\n\nOutline why the product can however be used as a fuel, giving the underlying reason in terms of intermolecular forces."
+      }
     ],
-    "contentLatex": "Higher proportion of (triglycerides of) saturated fatty acids\n*OR*\nsaturated fatty acids have greater surface area / higher electron density\n*OR*\nmolecules of (triglycerides of) saturated fatty acids are packed more closely / have a linear structure",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Intermolecular Forces",
-    "marks": [
-     "M2"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Compare greenhouse gas and pollutant emissions",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **M1:** Methane produces less $\\text{CO}_2$ per $\\text{kJ}$ of energy released (higher specific energy/carbon ratio advantage).\n- **M2:** Methane undergoes cleaner combustion and produces fewer pollutants, particulates, $\\text{CO}$, or volatile organic compounds ($\\text{VOCs}$) than gasoline (which undergoes more incomplete combustion).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Practical advantage of liquid gasoline over gaseous methane",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Gasoline has a **greater energy density** (more concentrated source of energy per unit volume) **OR** provides a **longer driving range** for the same volume of fuel / requires a smaller fuel tank (any valid practical advantage such as easier storage/handling/transport, wider availability, or lower explosion risk is also credited).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Identify alcohol reactant A and biodiesel ester product B",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "In the transesterification shown in the diagram, 1 mole of triglyceride reacts with 3 moles of a short-chain alcohol (**A**) to produce 3 moles of fatty acid alkyl ester (**B**, biodiesel) and 1 mole of glycerol:\n\n- **A:** $\\text{CH}_3\\text{OH}$ **AND** **B:** $\\text{CH}_3\\text{-O-CO-R}$\n\n**OR**\n\n- **A:** $\\text{C}_2\\text{H}_5\\text{OH}$ **AND** **B:** $\\text{C}_2\\text{H}_5\\text{-O-CO-R}$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Relate viscosity of biodiesel to intermolecular forces",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **M1:** The simple ester product (biodiesel) has a **lower viscosity** than vegetable oil (so it flows and atomizes effectively in standard engines).\n- **M2:** Simple esters have **weaker London (dispersion) forces** between molecules than the larger triglyceride molecules in vegetable oils.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Stronger London / dispersion / instantaneous induced dipole–induced dipole forces (between linear chains)",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) Corn oil, because it has the highest content of polyunsaturated fatty acids / $\\text{C=C}$ double bonds.\n(b) $83.8$\n(c) Saturated fatty acid chains are linear and pack together more closely, resulting in stronger London dispersion forces.",
-  "msNotes": "(a) Do not accept \"least saturated\" or \"most unsaturated\".\n(b) Award [3] for correct final answer ($83.8$). Award [2 max] for $41.9$ (if molar mass of $\\text{I}$ rather than $\\text{I}_2$ was used).\n(c) For M1, do not accept \"butter is saturated\" without reference to proportions. For M2, accept \"stronger intermolecular forces\" or \"LDF\" for London dispersion forces.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 6,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 14,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q6",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 6,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q7",
-  "subtopic": "Opt B",
-  "archetype": "Proteins, Enzymes & Amino Acid Electrophoresis/Buffers",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q7_p15_fig1.png"
-  ],
-  "statementLatex": "2-amino acids can be combined to form peptides and proteins.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "The tripeptide glutathione is shown in the diagram. Circle all the amide links."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Glutathione can undergo hydrolysis in the cell. Identify the products using section 33 of the data booklet."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "The products of the hydrolysis were analysed by electrophoresis using a buffer of $\\text{pH} = 6$. Deduce which amino acid did not move when the voltage was applied using section 33 of the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Identify the amide (peptide) links",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)(i)** Methane produces less $\\text{CO}_2$ per $\\text{kJ}$ of energy and fewer pollutants/particulates/$\\text{CO}$/$\\text{VOCs}$.\n\n**(a)(ii)** Greater energy density (or longer range for the same volume of fuel / smaller fuel tank required).\n\n**(b)(i)** **A:** $\\text{CH}_3\\text{OH}$ and **B:** $\\text{CH}_3\\text{-O-CO-R}$ (or **A:** $\\text{C}_2\\text{H}_5\\text{OH}$ and **B:** $\\text{C}_2\\text{H}_5\\text{-O-CO-R}$).\n\n**(b)(ii)** Lower viscosity because simple esters have weaker London/dispersion forces than vegetable oils.",
+    "msNotes": "- **(a)(i):** For M1, do **not** accept simply \"methane produces less $\\text{CO}_2$\" without reference to energy (per $\\text{kJ}$). For M2, accept \"gasoline undergoes incomplete combustion\".\n- **(a)(ii):** Accept \"more concentrated source of energy\", \"greater distance between refuelling\", \"gasoline more readily available\", \"gasoline fuelled cars safer / have lower explosion/auto-ignition risk\", or \"gasoline easier to handle / store / transport\".\n- **(b)(i):** Accept generic alcohol/ester formulas $\\text{R-OH}$ / $\\text{R}'\\text{-OH}$ AND $\\text{R-O-CO-R}$ / $\\text{R}'\\text{-O-CO-R}$. Do **not** accept names.\n- **(b)(ii):** Do **not** accept \"intermolecular forces\" or \"van der Waals' forces\" in place of \"London/dispersion forces\".",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 11,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q11",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 26,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 6,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Solar Energy, Biofuels & Dye-Sensitized Solar Cells",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "S2.2"
+    ]
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q12",
+    "subtopic": "Opt C",
+    "archetype": "Nuclear Fusion, Fission & Binding Energy",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Fusion and fission both involve changes to atomic nuclei.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Compare and contrast the nuclear processes involved in fusion and fission.\n\nSimilarity:\n\nDifference:"
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Outline how we know that helium, the product of hydrogen fusion, is present in the sun."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Suggest why, apart from the inherent dangers of radioactive materials, some countries would like to prevent others building nuclear fission reactors."
+      }
     ],
-    "contentLatex": "An amide link consists of a carbonyl group bonded directly to a nitrogen atom, $-\\text{C}(=\\text{O})-\\text{N}-$ (or $-\\text{CONH}-$ including the attached $\\text{H}$ atom).\n\nIn the glutathione structure shown in the diagram, there are **two** amide links to circle:\n1. The $-\\text{C}(=\\text{O})-\\text{NH}-$ group linking the left-hand $-\\text{CH}_2\\text{CH}_2-$ chain to the central $-\\text{CH}(\\text{CH}_2\\text{SH})-$ unit.\n2. The $-\\text{C}(=\\text{O})-\\text{NH}-$ group linking the central $-\\text{CH}(\\text{CH}_2\\text{SH})-$ unit to the right-hand $-\\text{CH}_2\\text{COOH}$ unit.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Identify the amino acid hydrolysis products",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Similarity and Difference",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Similarity:**\nBoth convert mass into energy\n*OR*\nBoth increase the binding energy (per nucleon)\n*OR*\nMass is lost / mass of products is less than that of reactants\n*OR*\nChange of atomic number / new elements produced.\n\n**Difference:**\nIn fusion, two smaller/lighter nuclei combine (to produce a larger/heavier one), whereas in fission, a heavy nucleus splits (into fragments/smaller/lighter nuclei).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Helium Presence in the Sun",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "(Dark) lines in the (absorption) spectrum of sunlight.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Opposition to Nuclear Fission Reactors",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Nuclear reactor technology / by-products can be adapted for nuclear weapons production.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Hydrolysis cleaves both amide links ($-\\text{CO}-\\text{NH}-$) to form $-\\text{COOH}$ and $-\\text{NH}_2$ groups, yielding three 2-amino acids. Comparing the three side chains/structures with section 33 of the data booklet:\n- Left residue ($\\text{HOOC}-\\text{CH}(\\text{NH}_2)-\\text{CH}_2\\text{CH}_2\\text{COOH}$): **glutamic acid** (glu)\n- Central residue ($\\text{HS}-\\text{CH}_2-\\text{CH}(\\text{NH}_2)-\\text{COOH}$): **cysteine** (cys)\n- Right residue ($\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$): **glycine** (gly)\n\nAll three products (**glycine**, **glutamic acid**, and **cysteine**) are required for the mark.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Deduce the stationary amino acid at pH = 6",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "",
+    "msNotes": "For (a):\n- For similarity, accept that mass is lost / mass of products is less than that of reactants.\n- For similarity, accept change of atomic number / new elements produced.\n- For difference, do not accept \"atoms\" instead of \"nuclei\" / \"nucleus\".\n\nFor (b):\n- Do not accept simply \"spectrometry\" or \"spectroscopy\".\n- Do not accept references to emission spectra.\n\nFor (c):\n- Do not accept purely geopolitical reasons without reference to nuclear weapons.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 12,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q12",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 4,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Nuclear Fusion, Fission & Binding Energy",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9869
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q13",
+    "subtopic": "Opt D",
+    "archetype": "Pharmaceutical Products, Drug Action & Aspirin/Penicillin",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q13_p24_fig1.png"
     ],
-    "contentLatex": "From section 33 of the data booklet, the isoelectric points ($\\text{pI}$) of the three amino acids are:\n- Glycine: $\\text{pI} = 6.0$\n- Cysteine: $\\text{pI} = 5.1$\n- Glutamic acid: $\\text{pI} = 3.2$\n\nAt $\\text{pH} = 6$, **glycine** (gly) is at its isoelectric point and exists predominantly as a neutral zwitterion ($\\text{H}_3\\text{N}^+\\text{CH}_2\\text{COO}^-$) with zero net charge, so it does not migrate when the voltage is applied.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Both $-\\text{C}(=\\text{O})-\\text{N}-$ (or $-\\text{CONH}-$) amide links circled on the diagram\n\n**(b)** glycine (gly), glutamic acid (glu), and cysteine (cys)\n\n**(c)** glycine (gly)",
-  "msNotes": "Part (a): Accept circle including H on the amide nitrogen; both amide bonds must be correctly identified for [1].\nPart (b): Accept full names, three-letter abbreviations (gly, glu, cys), or structures in any order; all three must be identified for [1].\nPart (c): Accept glycine, gly, or its structure.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 7,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 15,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q7",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 3,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q8",
-  "subtopic": "Opt B",
-  "archetype": "Proteins, Enzymes & Amino Acid Electrophoresis/Buffers",
-  "difficulty": "Easy",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q8_p16_fig1.png"
-  ],
-  "statementLatex": "Biological laundry detergents contain enzymes that can efficiently remove stains at low temperatures.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "Sketch a graph on the axes shown in the diagram to show how the efficiency of the enzyme varies with temperature."
-   },
-   {
-    "label": "(a)(ii)",
+    "statementLatex": "Penicillin was the first of a class of antibiotics known as $\\beta$-lactams.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Suggest, with reference to their mechanism of action, why these antibiotics affect bacteria but not animal cells."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Oxacillin (shown in the diagram) was developed to treat infections with bacteria that produce beta-lactamase.\n\nSuggest why modifying the side-chain generates penicillinase resistance."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "The sodium salt of oxacillin is used to increase its solubility in water. Draw a circle on the structure in (b) (shown in the diagram) identifying the group in the oxacillin molecule that can react with a base to form the salt."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Explain how the addition of antibiotics to animal feeds has contributed to the development of antibiotic-resistant bacteria."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Selectivity of beta-lactam antibiotics",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$\\beta$-lactam antibiotics interfere with the formation of the (bacterial) cell wall (by inhibiting cross-linking).\n\n**OR**\n\nAnimal cells do not have a cell wall (so they are unaffected by this mechanism).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Steric protection by the modified side-chain",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The modified side-chain acts as a (bulky group / steric shield) that prevents the enzyme (penicillinase / beta-lactamase) from attacking the $\\beta$-lactam ring.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Identifying the acidic functional group",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "A circle is drawn around the entire carboxylic acid group ($-\\text{COOH}$, located at the bottom right of the oxacillin structure in the diagram), as this acidic group reacts with a base (such as $\\text{NaOH}$ or $\\text{NaHCO}_3$) to form the water-soluble sodium carboxylate salt ($-\\text{COO}^-\\text{Na}^+$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Selection pressure from antibiotics in animal feed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**MP1:** (Low doses of) antibiotics reach the water, soil, or animal waste **OR** (low doses of) antibiotics remain present in the animals or food produced from animals.\n\n**MP2:** This prolonged exposure favours the survival and spread of mutant or antibiotic-resistant bacteria.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** $\\beta$-lactam antibiotics interfere with the bacterial cell wall, whereas animal cells do not have a cell wall.\n\n**(b)(i)** The bulky side-chain provides steric hindrance that prevents penicillinase (beta-lactamase) from attacking the $\\beta$-lactam ring.\n\n**(b)(ii)** Circle enclosing the entire $-\\text{COOH}$ (carboxylic acid) group.\n\n**(c)** Low doses of antibiotics enter water/soil/animal waste (or remain in animal food products), favouring the survival and spread of resistant/mutant bacteria.",
+    "msNotes": "Part (a): Do not accept reference to transpeptidase without reference to the cell wall.\nPart (b)(i): Accept 'harder for penicillinase to access/reach the $\\beta$-lactam ring' and 'shields/increases stability of the $\\beta$-lactam ring'.\nPart (b)(ii): The circle must enclose the whole of the $-\\text{COOH}$ group.\nPart (c): Do not accept 'increased probability of mutation' for M2.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 13,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 24,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q13",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 5,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Pharmaceutical Products, Drug Action & Aspirin/Penicillin",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9933
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q14",
+    "subtopic": "Opt D",
+    "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Morphine and its derivatives (opiates) are only used to treat severe pain due to their side effects.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "State **one** side effect of the long-term use of opiates."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Prolonged use of opiates can lead to tolerance. Outline what is meant by tolerance."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "Codeine is generally produced by semi-synthesis from morphine.\n\nDescribe how the morphine molecule must be modified to produce codeine. Use section 37 of the data booklet."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Codeine is less potent than morphine. Suggest, with reference to their structures, why you would expect the opposite."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Long-term side effect of opiates",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "State **any one** of the following long-term side effects:\n- addiction / dependency\n- decreased breathing rate\n- decreased heart rate\n- constipation\n- reduced sex drive\n- loss of appetite\n- depression",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Meaning of tolerance",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Tolerance means the **need to increase the dose** of opiates to achieve the **same effect**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Structural modification from morphine to codeine",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Referring to section 37 of the data booklet, the (phenolic) $\\text{-OH}$ / hydroxyl group on morphine is replaced by an $\\text{-OCH}_3$ / ether / methoxy group (methylation of the phenolic hydroxyl group).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Expected potency based on structure and polarity",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** Codeine has **fewer** $\\text{-OH}$ / hydroxyl groups (than morphine), making it more lipid-soluble / less polar.\n\n**M2:** Therefore, codeine can **cross the blood-brain barrier more easily** (which would be expected to make it more potent).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** Addiction / dependency (or decreased breathing rate, decreased heart rate, constipation, reduced sex drive, loss of appetite, or depression).\n\n**(a)(ii)** Need to increase the dose of opiates for the same effect.\n\n**(b)(i)** The (phenolic) $\\text{-OH}$ / hydroxyl group is replaced by an $\\text{-OCH}_3$ / ether / methoxy group.\n\n**(b)(ii)** Codeine has fewer $\\text{-OH}$ / hydroxyl groups than morphine (more lipid-soluble / less polar), so it can cross the blood-brain barrier more easily.",
+    "msNotes": "**(a)(i)** Do not accept vague responses such as suppression/decrease in brain activity.\n\n**(a)(ii)** Do not accept just \"body adapts to action of the drug\". Do not accept just \"less effective\".\n\n**(b)(i)** Accept \"methylated\". Accept \"alcohol\" / \"hydroxy\", but **not** \"hydroxide\" for hydroxyl.\n\n**(b)(ii)** Accept \"codeine is more lipid soluble / less polar (than morphine)\" for M1.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 14,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 25,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q14",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 5,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9933
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q15",
+    "subtopic": "Opt D",
+    "archetype": "Pharmaceutical Products, Drug Action & Aspirin/Penicillin",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "statementLatex": "Aspirin is a mild analgesic and can reduce fever and inflammation.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State **one** other effect of aspirin."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Suggest why aspirin should not be taken together with alcohol."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Effect of Aspirin",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Anticoagulant / prevention of blood clots",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Interaction with Alcohol",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Synergistic effect\n*OR*\nIncreases anticoagulant effect / increased risk of stomach or gastrointestinal bleeding",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "",
+    "msNotes": "(a) Accept blood thinner / reducing chance/incidence of strokes/heart attacks.\n(b) Accept \"the effect of one reinforces the effect of the other\". Accept increased (risk of) stomach/gastrointestinal bleeding.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 15,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 27,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q15",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
     "marks": 2,
-    "promptLatex": "Explain why enzymes are less effective at low and high temperatures."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Suggest why biological detergents have a lower environmental impact than non-biological detergents."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "State **one** use of enzymes and microorganisms to reduce environmental damage resulting from human activities."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Sketch enzyme efficiency vs. temperature curve",
-    "marks": [
-     "M1"
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Pharmaceutical Products, Drug Action & Aspirin/Penicillin",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9976
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q16",
+    "subtopic": "Opt D",
+    "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Excessive acidity of gastric juice can be treated at different levels.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Antacids such as aluminium hydroxide, $\\text{Al(OH)}_3$, are bases that react directly with the stomach acid. State an equation for the reaction of $\\text{Al(OH)}_3$ with stomach acid."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Outline how omeprazole reduces stomach acidity."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "In the intestine, the gastric juice is buffered.\n\n$$\\text{H}_2\\text{CO}_3\\text{(aq)} \\rightleftharpoons \\text{HCO}_3^-\\text{(aq)} + \\text{H}^+\\text{(aq)} \\quad \\text{p}K_\\text{a} = 6.31\\ (\\text{at } 37\\ {}^\\circ\\text{C})$$\n\nCalculate the concentration of $\\text{HCO}_3^-$ in a buffer of $\\text{pH} = 7.43$ when the concentration of $\\text{H}_2\\text{CO}_3$ is $2.03 \\times 10^{-3}\\ \\text{mol dm}^{-3}$. Use section 1 of the data booklet."
+      }
     ],
-    "contentLatex": "Sketch a smooth curve starting with low efficiency at low temperature, rising to a single maximum (optimum temperature), and then falling steeply at higher temperatures (approaching or reaching the horizontal axis).",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Explain reduced enzyme efficiency at low and high temperatures",
-    "marks": [
-     "M1",
-     "M2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Neutralization equation for aluminium hydroxide",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Stomach acid is hydrochloric acid, $\\text{HCl(aq)}$. Aluminium hydroxide reacts with it in a $1:3$ molar ratio to form aluminium chloride and water:\n\n$$\\text{Al(OH)}_3\\text{(s)} + 3\\text{HCl(aq)} \\rightarrow \\text{AlCl}_3\\text{(aq)} + 3\\text{H}_2\\text{O(l)}$$\n\n*(Accept the ionic equation using $\\text{H}^+\\text{(aq)}$: $\\text{Al(OH)}_3\\text{(s)} + 3\\text{H}^+\\text{(aq)} \\rightarrow \\text{Al}^{3+}\\text{(aq)} + 3\\text{H}_2\\text{O(l)}$.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Action of omeprazole",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Omeprazole inhibits the enzyme / $\\text{H}^+\\text{ K}^+\\text{-ATPase}$ / gastric proton pump which secretes $\\text{H}^+$ (ions into gastric juice).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Apply the Henderson-Hasselbalch equation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "From section 1 of the data booklet, $\\text{pH} = \\text{p}K_\\text{a} + \\log\\left(\\frac{[\\text{A}^-]}{[\\text{HA}]}\\right)$. Rearranging for the buffer ratio:\n\n$$\\text{pH} - \\text{p}K_\\text{a} = \\log\\left(\\frac{[\\text{HCO}_3^-]}{[\\text{H}_2\\text{CO}_3]}\\right) = 7.43 - 6.31 = 1.12$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Calculate the hydrogen carbonate concentration",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Taking the antilog and multiplying by $[\\text{H}_2\\text{CO}_3] = 2.03 \\times 10^{-3}\\ \\text{mol dm}^{-3}$:\n\n$$\\frac{[\\text{HCO}_3^-]}{[\\text{H}_2\\text{CO}_3]} = 10^{1.12} = 13.18$$\n\n$$[\\text{HCO}_3^-] = 13.18 \\times 2.03 \\times 10^{-3} = 2.68 \\times 10^{-2}\\ \\text{mol dm}^{-3}$$",
+        "gdcTip": "Keep full calculator precision for $10^{1.12}$ ($13.18257\\ldots$) before multiplying by $2.03 \\times 10^{-3}$; both give $2.68 \\times 10^{-2}\\ \\text{mol dm}^{-3}$ to 3 significant figures."
+      }
     ],
-    "contentLatex": "- **Low temperature (M1):** Molecules collide less frequently, **OR** molecules have insufficient/low (kinetic) energy (to overcome $E_{\\text{A}}$).\n- **High temperature (M2):** Enzymes are denatured, **OR** the tertiary structure is disrupted.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Explain lower environmental impact of biological detergents",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)** $\\text{Al(OH)}_3\\text{(s)} + 3\\text{HCl(aq)} \\rightarrow \\text{AlCl}_3\\text{(aq)} + 3\\text{H}_2\\text{O(l)}$\n\n**(b)** Inhibits the enzyme / $\\text{H}^+\\text{ K}^+\\text{-ATPase}$ / gastric proton pump which secretes $\\text{H}^+$ ions into gastric juice\n\n**(c)** $[\\text{HCO}_3^-] = 2.68 \\times 10^{-2}\\ \\text{mol dm}^{-3}$",
+    "msNotes": "(a) Accept equations with $\\text{H}^+\\text{(aq)}$ rather than $\\text{HCl(aq)}$. (b) Accept proton pump inhibitor / PPI. (c) Award [2] for correct final answer.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 16,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 27,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q16",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 4,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9039
+  },
+  {
+    "id": "chem-sl-2024-May-P3-TZ1-Q17",
+    "subtopic": "Opt D",
+    "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Antiviral drugs act by interfering with the virus replication cycle.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Outline **one** difference between bacteria and viruses that make antibiotics ineffective against viruses."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Oseltamivir and zanamivir are two antiviral drugs used to prevent flu.\n\nOutline how these drugs work."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Predict, with a reason, which of the two drugs is more soluble in water. Use section 37 of the data booklet."
+      }
     ],
-    "contentLatex": "Any **one** of the following:\n- Partial replacement of (non-/scarcely biodegradable) detergent by biodegradable enzymes.\n- Saves energy as washing requires a lower temperature.\n- Enzymes are biodegradable (break down naturally).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "State an environmental application of enzymes and microorganisms",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Difference between bacteria and viruses",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any *one* of:\n* viruses lack cellular structure\n* viruses do not have their own metabolism\n* viruses have a protein capsid rather than a cell wall",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Mechanism of oseltamivir and zanamivir",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "The drug blocks/inhibits the viral enzyme neuraminidase (NA) activity [1].\n\nThis prevents the virus from leaving/escaping host cells, thus preventing it from infecting other cells [1].",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Water solubility comparison",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Zanamivir** **AND** it has many $-\\text{OH}$ / hydroxyl / $-\\text{NH}$ / $-\\text{NH}_2$ groups that can form hydrogen bonds with water.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Any **one** of the following:\n- (Treatment of) oil spills.\n- (Treatment of harmful) effluents from sewage, paper mills, leather processing, the textile industry, or the food industry.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** Curve with a single maximum (rising gradually to an optimum temperature then dropping steeply).\n\n**(a)(ii)** Low temperature: molecules collide less frequently / have insufficient kinetic energy to overcome $E_{\\text{A}}$. High temperature: enzymes are denatured / tertiary structure is disrupted.\n\n**(b)** Enzymes are biodegradable (partially replacing non-/scarcely biodegradable detergent) / save energy by operating at lower washing temperatures.\n\n**(c)** Treatment of oil spills (or treatment of harmful effluents from sewage/paper mills/leather processing/textile/food industries).",
-  "msNotes": "- **(a)(i):** Accept any curve with a single maximum. Ignore other annotations, such as temperature values on the x-axis. Do **not** penalize if the curve does not touch the x-axis at high temperature.\n- **(a)(ii):** For M1, accept low reaction rate; do **not** accept more/greater probability or chance of collisions. For M2, accept enzymes break down/decompose.\n- **(b):** Accept break down naturally. Do **not** accept references to eutrophication, phosphates, nitrates, etc.\n- **(c):** Accept other reasonable examples. Do **not** accept plastics.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 8,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 16,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q8",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 5,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q9",
-  "subtopic": "Opt B",
-  "archetype": "Lipids, Carbohydrates & Vitamins",
-  "difficulty": "Easy",
-  "diagramImages": [],
-  "statementLatex": "Citrus fruit juices are good sources of ascorbic acid (vitamin C). Explain why vitamin C is soluble in water, referring to its structure. Use section 35 of the data booklet.",
-  "parts": [
-   {
-    "label": "",
-    "marks": 2,
-    "promptLatex": ""
-   }
-  ],
-  "steps": [
-   {
-    "part": "",
-    "title": "Solubility of Vitamin C",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- It contains (many) $\\text{OH}$ / hydroxyl groups [1].\n- It can form hydrogen bonds (H-bonds) to water [1].",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "Ascorbic acid contains multiple hydroxyl ($\\text{OH}$) groups that form hydrogen bonds with water molecules.",
-  "msNotes": "Accept \"alcohol\" or \"hydroxy\", but do **not** accept \"hydroxide\" for hydroxyl.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 9,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 17,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q9",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 2,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q10",
-  "subtopic": "Opt C",
-  "archetype": "Global Warming, Electrochemistry, Batteries & Fuel Cells",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q10_p19_fig1.png",
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q10_p20_fig1.png"
-  ],
-  "statementLatex": "Methane clathrate looks like ice but burns when ignited because it turns back to water and methane.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Write an equation for the complete combustion of methane."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Calculate the specific energy of methane, in $\\text{kJ g}^{-1}$. Use sections 1, 6 and 13 of the data booklet."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Suggest why methane clathrate has a lower specific energy but higher energy density than methane."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Outline how the energy in methane originates from sunlight."
-   },
-   {
-    "label": "(e)",
-    "marks": 1,
-    "promptLatex": "Methane has both symmetric and asymmetric stretching modes as illustrated in the diagram.\n\nState, giving a reason, which of these modes is responsible for greenhouse gas activity."
-   },
-   {
-    "label": "(f)",
-    "marks": 1,
-    "promptLatex": "There are significant quantities of methane clathrate on the ocean bed and in arctic permafrost layers.\n\nSuggest why burning methane clathrate is preferable to allowing the methane it contains to escape into the atmosphere."
-   },
-   {
-    "label": "(g)",
-    "marks": 2,
-    "promptLatex": "The graph in the diagram shows the increase in temperature and the level of carbon dioxide in the atmosphere.\n\nDiscuss how this data could be used to both support and refute the theory that carbon dioxide is a cause of global warming."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Complete combustion equation",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "$$\\text{CH}_4\\text{(g)} + 2\\text{O}_2\\text{(g)} \\rightarrow \\text{CO}_2\\text{(g)} + 2\\text{H}_2\\text{O(l)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Calculate specific energy of methane",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "From section 13 of the data booklet, the enthalpy of combustion of methane is $-891\\ \\text{kJ mol}^{-1}$ (so $891\\ \\text{kJ mol}^{-1}$ is released). From section 6, $M(\\text{CH}_4) = 12.01 + 4(1.01) = 16.05\\ \\text{g mol}^{-1}$.\n\n$$\\text{specific energy} = \\frac{891\\ \\text{kJ mol}^{-1}}{16.05\\ \\text{g mol}^{-1}} = 55.5\\ \\text{kJ g}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Lower specific energy and higher energy density",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**Lower specific energy (M1):** Not all methane clathrate is methane (or part of methane clathrate is water, which does not burn).\n\n**Higher energy density (M2):** Methane is a gas whereas methane clathrate is a solid (or methane has a much lower density than methane clathrate / methane clathrate occupies a much smaller volume than the same mass of methane).",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Origin of energy in methane from sunlight",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**M1:** Photosynthesis in green plants uses sunlight to produce carbohydrates (e.g. $6\\text{CO}_2\\text{(g)} + 6\\text{H}_2\\text{O(l)} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6\\text{(aq)} + 6\\text{O}_2\\text{(g)}$).\n\n**M2:** Reduction / anaerobic decay of carbohydrates / biological compounds / plant material produces hydrocarbons such as methane.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "IR-active stretching mode of methane",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "The **asymmetric** stretch is responsible for greenhouse gas activity because it produces / changes the dipole moment of the molecule.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Comparing methane and carbon dioxide greenhouse impact",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Methane is a more potent greenhouse gas (has a higher global warming potential, GWP) than the carbon dioxide produced by burning it.",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)",
-    "title": "Evaluating the temperature and CO2 data",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**Support (M1):** There is an overall increase in both the carbon dioxide concentration and the global temperature anomaly over the period shown.\n\n**Refute (M2):** $\\text{CO}_2$ concentration increases between $\\sim 1940$ and $\\sim 1970$ without a corresponding increase in temperature (OR global temperatures rose between $\\sim 1935$ and $\\sim 1945$ despite $[\\text{CO}_2]$ remaining relatively constant; OR increases in global temperature between $\\sim 1900$ and $\\sim 1940$ and between $\\sim 1970$ and $\\sim 2010$ are similar, but the increase in $\\text{CO}_2$ levels is much higher in the latter period).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $\\text{CH}_4\\text{(g)} + 2\\text{O}_2\\text{(g)} \\rightarrow \\text{CO}_2\\text{(g)} + 2\\text{H}_2\\text{O(l)}$; **(b)** $55.5\\ \\text{kJ g}^{-1}$; **(c)** Not all methane clathrate is methane (contains non-combustible water), and clathrate is a solid (much higher density / smaller volume than gaseous methane); **(d)** Photosynthesis produces carbohydrates, followed by anaerobic decay / reduction to methane; **(e)** Asymmetric stretch (changes dipole moment); **(f)** Methane is a more potent greenhouse gas (higher GWP) than $\\text{CO}_2$; **(g)** Support: overall increase in both $\\text{CO}_2$ and temperature; Refute: e.g. $\\text{CO}_2$ rises $\\sim 1940\\text{--}1970$ without corresponding temperature rise.",
-  "msNotes": "Part (b): Accept $55.7\\ \\text{kJ g}^{-1}$ if integer atomic masses are used; do not accept $-55.5\\ \\text{kJ g}^{-1}$. Part (c): For M1 accept reference to water molecules in methane clathrate as indicating it is not all methane. Part (d): Accept a balanced equation for photosynthesis for M1; for M2 accept geological processing converting plant material into methane or digestive processes converting carbohydrates to methane. Part (f): Accept answers that imply harnessing the energy released by the combustion. Part (g): For M1 accept that there is a good/close correlation in their shapes; for M2 accept that the connection may just be coincidental (not causative), do not accept comments about short-term fluctuations, and accept approximate years.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 10,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 18,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q10",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 10,
-  "questionType": "extended"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q11",
-  "subtopic": "Opt C",
-  "archetype": "Solar Energy, Biofuels & Dye-Sensitized Solar Cells",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q11_p22_fig1.png"
-  ],
-  "statementLatex": "Methane, gasoline and biodiesel are used as fuels for transport.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Outline why the combustion of methane has a lower environmental impact than gasoline."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Suggest why gasoline is more widely used than methane as a car fuel, even though it is more expensive in most countries."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "Transesterification is used to convert vegetable oils into a sustainable alternative fuel for internal combustion engines.\n\nComplete the equation for transesterification shown in the diagram.\n\n**A:** $\\rule{2cm}{0.4pt}$\n\n**B:** $\\rule{2cm}{0.4pt}$"
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "Vegetable oils cannot be used directly as a fuel in a standard internal combustion engine.\n\nOutline why the product can however be used as a fuel, giving the underlying reason in terms of intermolecular forces."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Compare greenhouse gas and pollutant emissions",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- **M1:** Methane produces less $\\text{CO}_2$ per $\\text{kJ}$ of energy released (higher specific energy/carbon ratio advantage).\n- **M2:** Methane undergoes cleaner combustion and produces fewer pollutants, particulates, $\\text{CO}$, or volatile organic compounds ($\\text{VOCs}$) than gasoline (which undergoes more incomplete combustion).",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Practical advantage of liquid gasoline over gaseous methane",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Gasoline has a **greater energy density** (more concentrated source of energy per unit volume) **OR** provides a **longer driving range** for the same volume of fuel / requires a smaller fuel tank (any valid practical advantage such as easier storage/handling/transport, wider availability, or lower explosion risk is also credited).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Identify alcohol reactant A and biodiesel ester product B",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "In the transesterification shown in the diagram, 1 mole of triglyceride reacts with 3 moles of a short-chain alcohol (**A**) to produce 3 moles of fatty acid alkyl ester (**B**, biodiesel) and 1 mole of glycerol:\n\n- **A:** $\\text{CH}_3\\text{OH}$ **AND** **B:** $\\text{CH}_3\\text{-O-CO-R}$\n\n**OR**\n\n- **A:** $\\text{C}_2\\text{H}_5\\text{OH}$ **AND** **B:** $\\text{C}_2\\text{H}_5\\text{-O-CO-R}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Relate viscosity of biodiesel to intermolecular forces",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- **M1:** The simple ester product (biodiesel) has a **lower viscosity** than vegetable oil (so it flows and atomizes effectively in standard engines).\n- **M2:** Simple esters have **weaker London (dispersion) forces** between molecules than the larger triglyceride molecules in vegetable oils.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** Methane produces less $\\text{CO}_2$ per $\\text{kJ}$ of energy and fewer pollutants/particulates/$\\text{CO}$/$\\text{VOCs}$.\n\n**(a)(ii)** Greater energy density (or longer range for the same volume of fuel / smaller fuel tank required).\n\n**(b)(i)** **A:** $\\text{CH}_3\\text{OH}$ and **B:** $\\text{CH}_3\\text{-O-CO-R}$ (or **A:** $\\text{C}_2\\text{H}_5\\text{OH}$ and **B:** $\\text{C}_2\\text{H}_5\\text{-O-CO-R}$).\n\n**(b)(ii)** Lower viscosity because simple esters have weaker London/dispersion forces than vegetable oils.",
-  "msNotes": "- **(a)(i):** For M1, do **not** accept simply \"methane produces less $\\text{CO}_2$\" without reference to energy (per $\\text{kJ}$). For M2, accept \"gasoline undergoes incomplete combustion\".\n- **(a)(ii):** Accept \"more concentrated source of energy\", \"greater distance between refuelling\", \"gasoline more readily available\", \"gasoline fuelled cars safer / have lower explosion/auto-ignition risk\", or \"gasoline easier to handle / store / transport\".\n- **(b)(i):** Accept generic alcohol/ester formulas $\\text{R-OH}$ / $\\text{R}'\\text{-OH}$ AND $\\text{R-O-CO-R}$ / $\\text{R}'\\text{-O-CO-R}$. Do **not** accept names.\n- **(b)(ii):** Do **not** accept \"intermolecular forces\" or \"van der Waals' forces\" in place of \"London/dispersion forces\".",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 11,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 21,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q11",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 6,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q12",
-  "subtopic": "Opt C",
-  "archetype": "Nuclear Fusion, Fission & Binding Energy",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "Fusion and fission both involve changes to atomic nuclei.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Compare and contrast the nuclear processes involved in fusion and fission.\n\nSimilarity:\n\nDifference:"
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Outline how we know that helium, the product of hydrogen fusion, is present in the sun."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "Suggest why, apart from the inherent dangers of radioactive materials, some countries would like to prevent others building nuclear fission reactors."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Similarity and Difference",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "**Similarity:**\nBoth convert mass into energy\n*OR*\nBoth increase the binding energy (per nucleon)\n*OR*\nMass is lost / mass of products is less than that of reactants\n*OR*\nChange of atomic number / new elements produced.\n\n**Difference:**\nIn fusion, two smaller/lighter nuclei combine (to produce a larger/heavier one), whereas in fission, a heavy nucleus splits (into fragments/smaller/lighter nuclei).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Helium Presence in the Sun",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "(Dark) lines in the (absorption) spectrum of sunlight.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Opposition to Nuclear Fission Reactors",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Nuclear reactor technology / by-products can be adapted for nuclear weapons production.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "",
-  "msNotes": "For (a):\n- For similarity, accept that mass is lost / mass of products is less than that of reactants.\n- For similarity, accept change of atomic number / new elements produced.\n- For difference, do not accept \"atoms\" instead of \"nuclei\" / \"nucleus\".\n\nFor (b):\n- Do not accept simply \"spectrometry\" or \"spectroscopy\".\n- Do not accept references to emission spectra.\n\nFor (c):\n- Do not accept purely geopolitical reasons without reference to nuclear weapons.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 12,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 23,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q12",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 4,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q13",
-  "subtopic": "Opt D",
-  "archetype": "Pharmaceutical Products, Drug Action & Aspirin/Penicillin",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2024-May-P3-TZ1_Q13_p24_fig1.png"
-  ],
-  "statementLatex": "Penicillin was the first of a class of antibiotics known as $\\beta$-lactams.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Suggest, with reference to their mechanism of action, why these antibiotics affect bacteria but not animal cells."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "Oxacillin (shown in the diagram) was developed to treat infections with bacteria that produce beta-lactamase.\n\nSuggest why modifying the side-chain generates penicillinase resistance."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "The sodium salt of oxacillin is used to increase its solubility in water. Draw a circle on the structure in (b) (shown in the diagram) identifying the group in the oxacillin molecule that can react with a base to form the salt."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Explain how the addition of antibiotics to animal feeds has contributed to the development of antibiotic-resistant bacteria."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Selectivity of beta-lactam antibiotics",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "$\\beta$-lactam antibiotics interfere with the formation of the (bacterial) cell wall (by inhibiting cross-linking).\n\n**OR**\n\nAnimal cells do not have a cell wall (so they are unaffected by this mechanism).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Steric protection by the modified side-chain",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "The modified side-chain acts as a (bulky group / steric shield) that prevents the enzyme (penicillinase / beta-lactamase) from attacking the $\\beta$-lactam ring.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Identifying the acidic functional group",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "A circle is drawn around the entire carboxylic acid group ($-\\text{COOH}$, located at the bottom right of the oxacillin structure in the diagram), as this acidic group reacts with a base (such as $\\text{NaOH}$ or $\\text{NaHCO}_3$) to form the water-soluble sodium carboxylate salt ($-\\text{COO}^-\\text{Na}^+$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Selection pressure from antibiotics in animal feed",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "**MP1:** (Low doses of) antibiotics reach the water, soil, or animal waste **OR** (low doses of) antibiotics remain present in the animals or food produced from animals.\n\n**MP2:** This prolonged exposure favours the survival and spread of mutant or antibiotic-resistant bacteria.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $\\beta$-lactam antibiotics interfere with the bacterial cell wall, whereas animal cells do not have a cell wall.\n\n**(b)(i)** The bulky side-chain provides steric hindrance that prevents penicillinase (beta-lactamase) from attacking the $\\beta$-lactam ring.\n\n**(b)(ii)** Circle enclosing the entire $-\\text{COOH}$ (carboxylic acid) group.\n\n**(c)** Low doses of antibiotics enter water/soil/animal waste (or remain in animal food products), favouring the survival and spread of resistant/mutant bacteria.",
-  "msNotes": "Part (a): Do not accept reference to transpeptidase without reference to the cell wall.\nPart (b)(i): Accept 'harder for penicillinase to access/reach the $\\beta$-lactam ring' and 'shields/increases stability of the $\\beta$-lactam ring'.\nPart (b)(ii): The circle must enclose the whole of the $-\\text{COOH}$ group.\nPart (c): Do not accept 'increased probability of mutation' for M2.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 13,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 24,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q13",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 5,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q14",
-  "subtopic": "Opt D",
-  "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "Morphine and its derivatives (opiates) are only used to treat severe pain due to their side effects.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "State **one** side effect of the long-term use of opiates."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Prolonged use of opiates can lead to tolerance. Outline what is meant by tolerance."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "Codeine is generally produced by semi-synthesis from morphine.\n\nDescribe how the morphine molecule must be modified to produce codeine. Use section 37 of the data booklet."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "Codeine is less potent than morphine. Suggest, with reference to their structures, why you would expect the opposite."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Long-term side effect of opiates",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "State **any one** of the following long-term side effects:\n- addiction / dependency\n- decreased breathing rate\n- decreased heart rate\n- constipation\n- reduced sex drive\n- loss of appetite\n- depression",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Meaning of tolerance",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Tolerance means the **need to increase the dose** of opiates to achieve the **same effect**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Structural modification from morphine to codeine",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Referring to section 37 of the data booklet, the (phenolic) $\\text{-OH}$ / hydroxyl group on morphine is replaced by an $\\text{-OCH}_3$ / ether / methoxy group (methylation of the phenolic hydroxyl group).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Expected potency based on structure and polarity",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**M1:** Codeine has **fewer** $\\text{-OH}$ / hydroxyl groups (than morphine), making it more lipid-soluble / less polar.\n\n**M2:** Therefore, codeine can **cross the blood-brain barrier more easily** (which would be expected to make it more potent).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** Addiction / dependency (or decreased breathing rate, decreased heart rate, constipation, reduced sex drive, loss of appetite, or depression).\n\n**(a)(ii)** Need to increase the dose of opiates for the same effect.\n\n**(b)(i)** The (phenolic) $\\text{-OH}$ / hydroxyl group is replaced by an $\\text{-OCH}_3$ / ether / methoxy group.\n\n**(b)(ii)** Codeine has fewer $\\text{-OH}$ / hydroxyl groups than morphine (more lipid-soluble / less polar), so it can cross the blood-brain barrier more easily.",
-  "msNotes": "**(a)(i)** Do not accept vague responses such as suppression/decrease in brain activity.\n\n**(a)(ii)** Do not accept just \"body adapts to action of the drug\". Do not accept just \"less effective\".\n\n**(b)(i)** Accept \"methylated\". Accept \"alcohol\" / \"hydroxy\", but **not** \"hydroxide\" for hydroxyl.\n\n**(b)(ii)** Accept \"codeine is more lipid soluble / less polar (than morphine)\" for M1.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 14,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 25,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q14",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 5,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q15",
-  "subtopic": "Opt D",
-  "archetype": "Pharmaceutical Products, Drug Action & Aspirin/Penicillin",
-  "difficulty": "Easy",
-  "diagramImages": [],
-  "statementLatex": "Aspirin is a mild analgesic and can reduce fever and inflammation.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "State **one** other effect of aspirin."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Suggest why aspirin should not be taken together with alcohol."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Effect of Aspirin",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Anticoagulant / prevention of blood clots",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Interaction with Alcohol",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Synergistic effect\n*OR*\nIncreases anticoagulant effect / increased risk of stomach or gastrointestinal bleeding",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "",
-  "msNotes": "(a) Accept blood thinner / reducing chance/incidence of strokes/heart attacks.\n(b) Accept \"the effect of one reinforces the effect of the other\". Accept increased (risk of) stomach/gastrointestinal bleeding.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 15,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 27,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q15",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 2,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q16",
-  "subtopic": "Opt D",
-  "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "Excessive acidity of gastric juice can be treated at different levels.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Antacids such as aluminium hydroxide, $\\text{Al(OH)}_3$, are bases that react directly with the stomach acid. State an equation for the reaction of $\\text{Al(OH)}_3$ with stomach acid."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Outline how omeprazole reduces stomach acidity."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "In the intestine, the gastric juice is buffered.\n\n$$\\text{H}_2\\text{CO}_3\\text{(aq)} \\rightleftharpoons \\text{HCO}_3^-\\text{(aq)} + \\text{H}^+\\text{(aq)} \\quad \\text{p}K_\\text{a} = 6.31\\ (\\text{at } 37\\ {}^\\circ\\text{C})$$\n\nCalculate the concentration of $\\text{HCO}_3^-$ in a buffer of $\\text{pH} = 7.43$ when the concentration of $\\text{H}_2\\text{CO}_3$ is $2.03 \\times 10^{-3}\\ \\text{mol dm}^{-3}$. Use section 1 of the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Neutralization equation for aluminium hydroxide",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Stomach acid is hydrochloric acid, $\\text{HCl(aq)}$. Aluminium hydroxide reacts with it in a $1:3$ molar ratio to form aluminium chloride and water:\n\n$$\\text{Al(OH)}_3\\text{(s)} + 3\\text{HCl(aq)} \\rightarrow \\text{AlCl}_3\\text{(aq)} + 3\\text{H}_2\\text{O(l)}$$\n\n*(Accept the ionic equation using $\\text{H}^+\\text{(aq)}$: $\\text{Al(OH)}_3\\text{(s)} + 3\\text{H}^+\\text{(aq)} \\rightarrow \\text{Al}^{3+}\\text{(aq)} + 3\\text{H}_2\\text{O(l)}$.)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Action of omeprazole",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Omeprazole inhibits the enzyme / $\\text{H}^+\\text{ K}^+\\text{-ATPase}$ / gastric proton pump which secretes $\\text{H}^+$ (ions into gastric juice).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Apply the Henderson-Hasselbalch equation",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "From section 1 of the data booklet, $\\text{pH} = \\text{p}K_\\text{a} + \\log\\left(\\frac{[\\text{A}^-]}{[\\text{HA}]}\\right)$. Rearranging for the buffer ratio:\n\n$$\\text{pH} - \\text{p}K_\\text{a} = \\log\\left(\\frac{[\\text{HCO}_3^-]}{[\\text{H}_2\\text{CO}_3]}\\right) = 7.43 - 6.31 = 1.12$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Calculate the hydrogen carbonate concentration",
-    "marks": [
-     "M2"
-    ],
-    "contentLatex": "Taking the antilog and multiplying by $[\\text{H}_2\\text{CO}_3] = 2.03 \\times 10^{-3}\\ \\text{mol dm}^{-3}$:\n\n$$\\frac{[\\text{HCO}_3^-]}{[\\text{H}_2\\text{CO}_3]} = 10^{1.12} = 13.18$$\n\n$$[\\text{HCO}_3^-] = 13.18 \\times 2.03 \\times 10^{-3} = 2.68 \\times 10^{-2}\\ \\text{mol dm}^{-3}$$",
-    "gdcTip": "Keep full calculator precision for $10^{1.12}$ ($13.18257\\ldots$) before multiplying by $2.03 \\times 10^{-3}$; both give $2.68 \\times 10^{-2}\\ \\text{mol dm}^{-3}$ to 3 significant figures."
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $\\text{Al(OH)}_3\\text{(s)} + 3\\text{HCl(aq)} \\rightarrow \\text{AlCl}_3\\text{(aq)} + 3\\text{H}_2\\text{O(l)}$\n\n**(b)** Inhibits the enzyme / $\\text{H}^+\\text{ K}^+\\text{-ATPase}$ / gastric proton pump which secretes $\\text{H}^+$ ions into gastric juice\n\n**(c)** $[\\text{HCO}_3^-] = 2.68 \\times 10^{-2}\\ \\text{mol dm}^{-3}$",
-  "msNotes": "(a) Accept equations with $\\text{H}^+\\text{(aq)}$ rather than $\\text{HCl(aq)}$. (b) Accept proton pump inhibitor / PPI. (c) Award [2] for correct final answer.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 16,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 27,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q16",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 4,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2024-May-P3-TZ1-Q17",
-  "subtopic": "Opt D",
-  "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "Antiviral drugs act by interfering with the virus replication cycle.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Outline **one** difference between bacteria and viruses that make antibiotics ineffective against viruses."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "Oseltamivir and zanamivir are two antiviral drugs used to prevent flu.\n\nOutline how these drugs work."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Predict, with a reason, which of the two drugs is more soluble in water. Use section 37 of the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Difference between bacteria and viruses",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Any *one* of:\n* viruses lack cellular structure\n* viruses do not have their own metabolism\n* viruses have a protein capsid rather than a cell wall",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Mechanism of oseltamivir and zanamivir",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "The drug blocks/inhibits the viral enzyme neuraminidase (NA) activity [1].\n\nThis prevents the virus from leaving/escaping host cells, thus preventing it from infecting other cells [1].",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Water solubility comparison",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "**Zanamivir** **AND** it has many $-\\text{OH}$ / hydroxyl / $-\\text{NH}$ / $-\\text{NH}_2$ groups that can form hydrogen bonds with water.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Viruses lack a cellular structure / lack their own metabolism / have a protein capsid rather than a cell wall.\n**(b)(i)** Inhibits viral neuraminidase, preventing new viral particles from being released from host cells.\n**(b)(ii)** Zanamivir, because it has more hydroxyl ($-\\text{OH}$) / amine ($-\\text{NH}_2$) groups capable of hydrogen bonding with water.",
-  "msNotes": "For (a): Do not accept simply \"lack of cell wall\". Accept viruses have a (protein) capsid rather than a cell wall.\nFor (b)(ii): Accept alcohol/hydroxy, but not hydroxide for hydroxyl.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2024,
-  "session": "May",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 17,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
-  "pdfPage": 28,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2024 May P3 TZ1 (SL) · Q17",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 4,
-  "questionType": "short"
- }
+    "finalAnswerLatex": "**(a)** Viruses lack a cellular structure / lack their own metabolism / have a protein capsid rather than a cell wall.\n**(b)(i)** Inhibits viral neuraminidase, preventing new viral particles from being released from host cells.\n**(b)(ii)** Zanamivir, because it has more hydroxyl ($-\\text{OH}$) / amine ($-\\text{NH}_2$) groups capable of hydrogen bonding with water.",
+    "msNotes": "For (a): Do not accept simply \"lack of cell wall\". Accept viruses have a (protein) capsid rather than a cell wall.\nFor (b)(ii): Accept alcohol/hydroxy, but not hydroxide for hydroxyl.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2024,
+    "session": "May",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 17,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 May 2024.pdf",
+    "pdfPage": 28,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 May 2024 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2024 May P3 TZ1 (SL) · Q17",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 4,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9924
+  }
 ]

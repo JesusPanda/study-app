@@ -1,631 +1,670 @@
 [
- {
-  "id": "math-aa-hl-2020-Nov-P1-Q1",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2020 Nov P1 · Q1",
-  "sourceType": "past-paper",
-  "year": 2020,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 1,
-  "section": "A",
-  "marks": 4,
-  "calculator": false,
-  "topic": 4,
-  "subtopic": "SL 4.7",
-  "archetype": "Discrete Random Variables",
-  "difficulty": "Easy",
-  "pdfFile": "2020-Nov-P1.pdf",
-  "pdfPage": 3,
-  "msFile": "2020-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "A discrete random variable $X$ has the probability distribution given in the table.\n\n| $x$ | $0$ | $1$ | $2$ | $3$ |\n|:-:|:-:|:-:|:-:|:-:|\n| $\\mathrm P(X=x)$ | $p$ | $\\frac14$ | $\\frac16$ | $q$ |\n\nGiven that $\\mathrm E(X)=\\dfrac{19}{12}$, determine the value of $p$ and the value of $q$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Use $\\mathrm E(X)=\\sum x\\,\\mathrm P(X=x)$",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$0\\cdot p+1\\cdot\\tfrac14+2\\cdot\\tfrac16+3q=\\tfrac{19}{12}\\ \\Rightarrow\\ \\tfrac14+\\tfrac13+3q=\\tfrac{19}{12}\\ \\Rightarrow\\ q=\\tfrac13$$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Probabilities sum to 1",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$p+\\tfrac14+\\tfrac16+q=1\\ \\Rightarrow\\ p=1-\\tfrac14-\\tfrac16-\\tfrac13=\\tfrac14$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$p=\\dfrac14,\\quad q=\\dfrac13$",
-  "msNotes": ""
- },
- {
-  "id": "math-aa-hl-2020-Nov-P1-Q2",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2020 Nov P1 · Q2",
-  "sourceType": "past-paper",
-  "year": 2020,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 2,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.4",
-  "archetype": "Tangents & Normals",
-  "difficulty": "Easy",
-  "pdfFile": "2020-Nov-P1.pdf",
-  "pdfPage": 4,
-  "msFile": "2020-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Find the equation of the tangent to the curve $y=e^{2x}-3x$ at the point where $x=0$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Find the point",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "At $x=0$: $y=e^0-0=1$, so the point is $(0,1)$.",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Differentiate",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$\\frac{dy}{dx}=2e^{2x}-3$$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Gradient at $x=0$",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$\\dfrac{dy}{dx}=2-3=-1$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Equation of the tangent",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$$y-1=-1(x-0)\\ \\Rightarrow\\ y=1-x$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$y=1-x$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 5.6"
-  ]
- },
- {
-  "id": "math-aa-hl-2020-Nov-P1-Q3",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2020 Nov P1 · Q3",
-  "sourceType": "past-paper",
-  "year": 2020,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 3,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 4,
-  "subtopic": "SL 4.11",
-  "archetype": "Conditional Probability & Independence",
-  "difficulty": "Medium",
-  "pdfFile": "2020-Nov-P1.pdf",
-  "pdfPage": 5,
-  "msFile": "2020-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": true,
-  "diagramImages": [
-   "assets/pages/math-aa/2020-Nov-P1_p4.png"
-  ],
-  "statementLatex": "At Nusaybah's Breakfast Diner, three types of omelette are available to order: chicken, vegetarian and steak. Each omelette is served with either a portion of fries or hash browns. It is known that $20\\%$ of customers choose a chicken omelette, $70\\%$ choose a vegetarian omelette and $10\\%$ choose a steak omelette.\n\nIt is also known that $65\\%$ of those ordering the chicken omelette, $70\\%$ of those ordering the vegetarian omelette and $60\\%$ of those ordering the steak omelette, order fries.\n\nThe tree diagram represents the orders made by each customer.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Complete the tree diagram by adding the respective probabilities to each branch."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Find the probability that a randomly selected customer orders fries."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Find the probability that a randomly selected customer orders fries, given that they do **not** order a chicken omelette."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Fill in the branch probabilities",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "| Omelette | First branch | Fries | Hash browns |\n|---|:-:|:-:|:-:|\n| Chicken | $0.2$ | $0.65$ | $0.35$ |\n| Vegetarian | $0.7$ | $0.7$ | $0.3$ |\n| Steak | $0.1$ | $0.6$ | $0.4$ |",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Add the three fries routes",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$\\mathrm P(\\text{fries})=0.2(0.65)+0.7(0.7)+0.1(0.6)=0.13+0.49+0.06=0.68\\ \\left(=\\tfrac{17}{25}\\right)$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Conditional probability",
-    "marks": [
-     "(M1)"
-    ],
-    "contentLatex": "$$\\mathrm P(\\text{fries}\\mid\\text{not chicken})=\\frac{\\mathrm P(\\text{fries and not chicken})}{\\mathrm P(\\text{not chicken})}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Evaluate",
-    "marks": [
-     "(A1)",
-     "A1"
-    ],
-    "contentLatex": "$$=\\frac{0.7(0.7)+0.1(0.6)}{0.7+0.1}=\\frac{0.55}{0.8}=\\frac{11}{16}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $0.68$ &nbsp; (c) $\\dfrac{11}{16}$",
-  "msNotes": "In (a), one A1 for the omelette probabilities and one for the fries / hash browns probabilities.",
-  "secondarySubtopics": [
-   "SL 4.6"
-  ]
- },
- {
-  "id": "math-aa-hl-2020-Nov-P1-Q4",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2020 Nov P1 · Q4",
-  "sourceType": "past-paper",
-  "year": 2020,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 4,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "AHL 1.12",
-  "archetype": "Complex Numbers (Cartesian Form)",
-  "difficulty": "Medium",
-  "pdfFile": "2020-Nov-P1.pdf",
-  "pdfPage": 6,
-  "msFile": "2020-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the equation $\\dfrac{2z}{3-z^*}=i$, where $z=x+iy$ and $x,y\\in\\mathbb{R}$. Find the value of $x$ and the value of $y$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Substitute $z=x+iy$, $z^*=x-iy$",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "$$2(x+iy)=i\\big(3-(x-iy)\\big)\\ \\Rightarrow\\ 2x+2iy=-y+i(3-x)$$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Equate real and imaginary parts",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$$2x=-y\\quad\\text{and}\\quad2y=3-x$$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Solve simultaneously",
-    "marks": [
-     "A1",
-     "A1"
-    ],
-    "contentLatex": "$y=-2x\\Rightarrow-4x=3-x\\Rightarrow x=-1,\\ y=2$ (so $z=-1+2i$).",
-    "gdcTip": "Use the GDC simultaneous equation solver on $2x+y=0$, $x+2y=3$."
-   }
-  ],
-  "finalAnswerLatex": "$x=-1,\\quad y=2$",
-  "msNotes": "If both numerator and denominator are multiplied by the conjugate, the equations $6x-2x^2+2y^2=0$ and $6y-4xy=(3-x)^2+y^2$ may appear; allow for A1."
- },
- {
-  "id": "math-aa-hl-2020-Nov-P1-Q5",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2020 Nov P1 · Q5",
-  "sourceType": "past-paper",
-  "year": 2020,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 5,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "SL 1.2",
-  "archetype": "Arithmetic Sequences & Series",
-  "difficulty": "Medium",
-  "pdfFile": "2020-Nov-P1.pdf",
-  "pdfPage": 7,
-  "msFile": "2020-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "The first term in an arithmetic sequence is $4$ and the fifth term is $\\log_2625$. Find the common difference of the sequence, expressing your answer in the form $\\log_2p$, where $p\\in\\mathbb{Q}$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Use $u_5=u_1+4d$",
-    "marks": [
-     "(A1)"
-    ],
-    "contentLatex": "$$4+4d=\\log_2625\\ \\Rightarrow\\ 4d=\\log_2625-4$$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Write $4$ as a logarithm and combine",
-    "marks": [
-     "M1",
-     "M1"
-    ],
-    "contentLatex": "$$4d=\\log_2625-\\log_216=\\log_2\\frac{625}{16}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Apply the power rule",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$$d=\\tfrac14\\log_2\\frac{625}{16}=\\log_2\\left(\\frac{625}{16}\\right)^{\\frac14}=\\log_2\\frac52$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$d=\\log_2\\dfrac52$",
-  "msNotes": "Award the method marks in any order.",
-  "secondarySubtopics": [
-   "SL 1.7"
-  ]
- },
- {
-  "id": "math-aa-hl-2020-Nov-P1-Q6",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2020 Nov P1 · Q6",
-  "sourceType": "past-paper",
-  "year": 2020,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 6,
-  "section": "A",
-  "marks": 4,
-  "calculator": false,
-  "topic": 2,
-  "subtopic": "SL 2.7",
-  "archetype": "Quadratic Equations, Inequalities & Discriminant",
-  "difficulty": "Medium",
-  "pdfFile": "2020-Nov-P1.pdf",
-  "pdfPage": 8,
-  "msFile": "2020-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the equation $ax^2+bx+c=0$, where $a\\ne0$. Given that the roots of this equation are $x=\\sin\\theta$ and $x=\\cos\\theta$, show that $b^2=a^2+2ac$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Sum and product of roots",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$$\\sin\\theta\\cos\\theta=\\frac ca,\\qquad\\sin\\theta+\\cos\\theta=-\\frac ba$$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Square the sum",
-    "marks": [
-     "M1",
-     "A1"
-    ],
-    "contentLatex": "$$\\frac{b^2}{a^2}=(\\sin\\theta+\\cos\\theta)^2=1+2\\sin\\theta\\cos\\theta$$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Substitute the product",
-    "marks": [
-     "A1",
-     "AG"
-    ],
-    "contentLatex": "$$\\frac{b^2}{a^2}=1+\\frac{2c}{a}\\ \\Rightarrow\\ b^2=a^2+2ac$$ *(Method 2: add $a\\sin^2\\theta+b\\sin\\theta+c=0$ and $a\\cos^2\\theta+b\\cos\\theta+c=0$ to get $a+b(\\sin\\theta+\\cos\\theta)+2c=0$, then use the sum of roots.)*",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.6"
-  ]
- },
- {
-  "id": "math-aa-hl-2020-Nov-P1-Q7",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2020 Nov P1 · Q7",
-  "sourceType": "past-paper",
-  "year": 2020,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 7,
-  "section": "A",
-  "marks": 5,
-  "calculator": false,
-  "topic": 1,
-  "subtopic": "AHL 1.13",
-  "archetype": "Polar & Euler Forms of Complex Numbers",
-  "difficulty": "Medium",
-  "pdfFile": "2020-Nov-P1.pdf",
-  "pdfPage": 9,
-  "msFile": "2020-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "Consider the complex numbers $z_1=\\cos\\dfrac{11\\pi}{12}+i\\sin\\dfrac{11\\pi}{12}$ and $z_2=\\cos\\dfrac\\pi6+i\\sin\\dfrac\\pi6$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Find (i) $\\dfrac{z_1}{z_2}$ and (ii) $\\dfrac{z_2}{z_1}$."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "$0$, $\\dfrac{z_1}{z_2}$ and $\\dfrac{z_2}{z_1}$ are represented by three points O, A and B respectively on an Argand diagram. Determine the area of the triangle OAB."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Divide moduli, subtract arguments",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "$$\\frac{z_1}{z_2}=\\cos\\!\\left(\\frac{11\\pi}{12}-\\frac\\pi6\\right)+i\\sin\\!\\left(\\frac{11\\pi}{12}-\\frac\\pi6\\right)=\\cos\\frac{3\\pi}4+i\\sin\\frac{3\\pi}4$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Reciprocal",
-    "marks": [
-     "A1"
-    ],
-    "contentLatex": "$$\\frac{z_2}{z_1}=\\cos\\frac{3\\pi}4-i\\sin\\frac{3\\pi}4\\ \\left(=\\cos\\!\\left(-\\tfrac{3\\pi}4\\right)+i\\sin\\!\\left(-\\tfrac{3\\pi}4\\right)\\right)$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Triangle OAB",
-    "marks": [
-     "(M1)",
-     "A1"
-    ],
-    "contentLatex": "Both points are at distance $1$ from O. The angle between OA and OB is $2\\pi-\\frac{3\\pi}4-\\frac{3\\pi}4=\\frac\\pi2$, so $$\\text{area}=\\tfrac12(1)(1)\\sin\\frac\\pi2=\\frac12$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) $\\cos\\frac{3\\pi}4+i\\sin\\frac{3\\pi}4$ &nbsp; (ii) $\\cos\\frac{3\\pi}4-i\\sin\\frac{3\\pi}4$ &nbsp; (b) $\\frac12$",
-  "msNotes": "Accept equivalent forms such as cis notation."
- },
- {
-  "id": "math-aa-hl-2020-Nov-P1-Q8",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2020 Nov P1 · Q8",
-  "sourceType": "past-paper",
-  "year": 2020,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 8,
-  "section": "A",
-  "marks": 7,
-  "calculator": false,
-  "topic": 3,
-  "subtopic": "SL 3.6",
-  "archetype": "Trig Identities & Double Angles",
-  "difficulty": "Hard",
-  "pdfFile": "2020-Nov-P1.pdf",
-  "pdfPage": 11,
-  "msFile": "2020-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "Show that $\\dfrac{\\sin x\\tan x}{1-\\cos x}\\equiv1+\\dfrac1{\\cos x}$, $x\\ne2n\\pi$, $n\\in\\mathbb{Z}$."
-   },
-   {
-    "label": "(b)",
+  {
+    "id": "math-aa-hl-2020-Nov-P1-Q1",
+    "subject": "math-aa",
+    "level": "SL",
+    "source": "2020 Nov P1 · Q1",
+    "sourceType": "past-paper",
+    "year": 2020,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 1,
+    "section": "A",
     "marks": 4,
-    "promptLatex": "Hence determine the range of values of $k$ for which $\\dfrac{\\sin x\\tan x}{1-\\cos x}=k$ has no real solutions."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Replace $\\tan x$ and use $\\sin^2x+\\cos^2x=1$",
-    "marks": [
-     "M1",
-     "M1"
+    "calculator": false,
+    "topic": 4,
+    "subtopic": "SL 4.7",
+    "archetype": "Discrete Random Variables",
+    "difficulty": "Easy",
+    "pdfFile": "2020-Nov-P1.pdf",
+    "pdfPage": 3,
+    "msFile": "2020-Nov-P1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "A discrete random variable $X$ has the probability distribution given in the table.\n\n| $x$ | $0$ | $1$ | $2$ | $3$ |\n|:-:|:-:|:-:|:-:|:-:|\n| $\\mathrm P(X=x)$ | $p$ | $\\frac14$ | $\\frac16$ | $q$ |\n\nGiven that $\\mathrm E(X)=\\dfrac{19}{12}$, determine the value of $p$ and the value of $q$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Use $\\mathrm E(X)=\\sum x\\,\\mathrm P(X=x)$",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$0\\cdot p+1\\cdot\\tfrac14+2\\cdot\\tfrac16+3q=\\tfrac{19}{12}\\ \\Rightarrow\\ \\tfrac14+\\tfrac13+3q=\\tfrac{19}{12}\\ \\Rightarrow\\ q=\\tfrac13$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Probabilities sum to 1",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$p+\\tfrac14+\\tfrac16+q=1\\ \\Rightarrow\\ p=1-\\tfrac14-\\tfrac16-\\tfrac13=\\tfrac14$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "$$\\frac{\\sin x\\tan x}{1-\\cos x}=\\frac{\\sin^2x}{\\cos x(1-\\cos x)}=\\frac{1-\\cos^2x}{\\cos x(1-\\cos x)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Factorise and cancel",
-    "marks": [
-     "A1",
-     "AG"
+    "finalAnswerLatex": "$p=\\dfrac14,\\quad q=\\dfrac13$",
+    "msNotes": "",
+    "syllabus": "pre-2021",
+    "legacySubtopic": "SL 4.7",
+    "legacyTopic": 4,
+    "legacyLevel": "HL",
+    "remapNote": "Finding unknown probabilities in a discrete random variable distribution using the sum of probabilities and expected value formula is entirely within SL 4.7."
+  },
+  {
+    "id": "math-aa-hl-2020-Nov-P1-Q2",
+    "subject": "math-aa",
+    "level": "SL",
+    "source": "2020 Nov P1 · Q2",
+    "sourceType": "past-paper",
+    "year": 2020,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 2,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 5,
+    "subtopic": "SL 5.4",
+    "archetype": "Tangents & Normals",
+    "difficulty": "Easy",
+    "pdfFile": "2020-Nov-P1.pdf",
+    "pdfPage": 4,
+    "msFile": "2020-Nov-P1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Find the equation of the tangent to the curve $y=e^{2x}-3x$ at the point where $x=0$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Find the point",
+        "marks": [
+          "(A1)"
+        ],
+        "contentLatex": "At $x=0$: $y=e^0-0=1$, so the point is $(0,1)$.",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Differentiate",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{dy}{dx}=2e^{2x}-3$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Gradient at $x=0$",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$\\dfrac{dy}{dx}=2-3=-1$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Equation of the tangent",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$y-1=-1(x-0)\\ \\Rightarrow\\ y=1-x$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "$$=\\frac{(1+\\cos x)(1-\\cos x)}{\\cos x(1-\\cos x)}=\\frac{1+\\cos x}{\\cos x}=1+\\frac1{\\cos x}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Range of $1+\\sec x$",
-    "marks": [
-     "(M1)",
-     "(M1)"
+    "finalAnswerLatex": "$y=1-x$",
+    "msNotes": "",
+    "secondarySubtopics": [
+      "SL 5.6"
     ],
-    "contentLatex": "The equation becomes $1+\\dfrac1{\\cos x}=k$. Since $-1\\le\\cos x\\le1$ (and $\\cos x\\ne0$): $\\dfrac1{\\cos x}\\ge1$ or $\\dfrac1{\\cos x}\\le-1$, so $1+\\dfrac1{\\cos x}\\ge2$ or $\\le0$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "No real solutions",
-    "marks": [
-     "A1",
-     "A1"
+    "syllabus": "pre-2021",
+    "legacySubtopic": "SL 5.4",
+    "legacyTopic": 5,
+    "legacyLevel": "HL",
+    "remapNote": "Finding the tangent to y = e^{2x} - 3x at x = 0 uses only SL 5.4 tangents and SL 5.6 differentiation of e^{2x}, so the question is fully accessible at SL despite appearing on an HL paper."
+  },
+  {
+    "id": "math-aa-hl-2020-Nov-P1-Q3",
+    "subject": "math-aa",
+    "level": "SL",
+    "source": "2020 Nov P1 · Q3",
+    "sourceType": "past-paper",
+    "year": 2020,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 3,
+    "section": "A",
+    "marks": 7,
+    "calculator": false,
+    "topic": 4,
+    "subtopic": "SL 4.11",
+    "archetype": "Conditional Probability & Independence",
+    "difficulty": "Medium",
+    "pdfFile": "2020-Nov-P1.pdf",
+    "pdfPage": 5,
+    "msFile": "2020-Nov-P1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": true,
+    "diagramImages": [
+      "assets/pages/math-aa/2020-Nov-P1_p4.png"
     ],
-    "contentLatex": "There are no real solutions when $$0<k<2$$ (critical values $0$ and $2$, with strict inequalities).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(b) $0<k<2$",
-  "msNotes": "Award A1 for the critical values $0$ and $2$ and A1 for the correct inequalities. The range may also be written as $k>0$ and $k<2$.",
-  "secondarySubtopics": [
-   "AHL 3.9"
-  ]
- },
- {
-  "id": "math-aa-hl-2020-Nov-P1-Q9",
-  "subject": "math-aa",
-  "level": "HL",
-  "source": "2020 Nov P1 · Q9",
-  "sourceType": "past-paper",
-  "year": 2020,
-  "session": "Nov",
-  "paper": "P1",
-  "tz": "TZ0",
-  "qnum": 9,
-  "section": "A",
-  "marks": 8,
-  "calculator": false,
-  "topic": 5,
-  "subtopic": "SL 5.10",
-  "archetype": "Indefinite Integration & Substitution",
-  "difficulty": "Hard",
-  "pdfFile": "2020-Nov-P1.pdf",
-  "pdfPage": 13,
-  "msFile": "2020-Nov-P1-MS.pdf",
-  "msAvailable": true,
-  "hasDiagram": false,
-  "diagramImages": [],
-  "statementLatex": "By using the substitution $x=\\tan u$, find the value of $\\displaystyle\\int_0^1\\frac{x^2}{(1+x^2)^3}\\,dx$.",
-  "parts": [],
-  "steps": [
-   {
-    "part": "",
-    "title": "Substitute",
-    "marks": [
-     "A1",
-     "M1"
+    "statementLatex": "At Nusaybah's Breakfast Diner, three types of omelette are available to order: chicken, vegetarian and steak. Each omelette is served with either a portion of fries or hash browns. It is known that $20\\%$ of customers choose a chicken omelette, $70\\%$ choose a vegetarian omelette and $10\\%$ choose a steak omelette.\n\nIt is also known that $65\\%$ of those ordering the chicken omelette, $70\\%$ of those ordering the vegetarian omelette and $60\\%$ of those ordering the steak omelette, order fries.\n\nThe tree diagram represents the orders made by each customer.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Complete the tree diagram by adding the respective probabilities to each branch."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Find the probability that a randomly selected customer orders fries."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Find the probability that a randomly selected customer orders fries, given that they do **not** order a chicken omelette."
+      }
     ],
-    "contentLatex": "$x=\\tan u\\Rightarrow dx=\\sec^2u\\,du$; limits $x=0\\to u=0$, $x=1\\to u=\\frac\\pi4$. $$\\int_0^{\\pi/4}\\frac{\\tan^2u\\sec^2u}{(1+\\tan^2u)^3}\\,du=\\int_0^{\\pi/4}\\frac{\\tan^2u\\sec^2u}{\\sec^6u}\\,du$$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Simplify to sines and cosines",
-    "marks": [
-     "(A1)",
-     "A1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Fill in the branch probabilities",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "| Omelette | First branch | Fries | Hash browns |\n|---|:-:|:-:|:-:|\n| Chicken | $0.2$ | $0.65$ | $0.35$ |\n| Vegetarian | $0.7$ | $0.7$ | $0.3$ |\n| Steak | $0.1$ | $0.6$ | $0.4$ |",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Add the three fries routes",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\mathrm P(\\text{fries})=0.2(0.65)+0.7(0.7)+0.1(0.6)=0.13+0.49+0.06=0.68\\ \\left(=\\tfrac{17}{25}\\right)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Conditional probability",
+        "marks": [
+          "(M1)"
+        ],
+        "contentLatex": "$$\\mathrm P(\\text{fries}\\mid\\text{not chicken})=\\frac{\\mathrm P(\\text{fries and not chicken})}{\\mathrm P(\\text{not chicken})}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Evaluate",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$=\\frac{0.7(0.7)+0.1(0.6)}{0.7+0.1}=\\frac{0.55}{0.8}=\\frac{11}{16}$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "$$=\\int_0^{\\pi/4}\\sin^2u\\cos^2u\\,du$$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Double-angle identity",
-    "marks": [
-     "M1",
-     "M1"
+    "finalAnswerLatex": "(b) $0.68$ &nbsp; (c) $\\dfrac{11}{16}$",
+    "msNotes": "In (a), one A1 for the omelette probabilities and one for the fries / hash browns probabilities.",
+    "secondarySubtopics": [
+      "SL 4.6"
     ],
-    "contentLatex": "$\\sin^2u\\cos^2u=\\tfrac14\\sin^22u=\\tfrac18(1-\\cos4u)$, so $$\\frac18\\int_0^{\\pi/4}(1-\\cos4u)\\,du$$",
-    "gdcTip": null
-   },
-   {
-    "part": "",
-    "title": "Integrate and evaluate",
-    "marks": [
-     "A1",
-     "A1"
+    "syllabus": "pre-2021",
+    "legacySubtopic": "SL 4.11",
+    "legacyTopic": 4,
+    "legacyLevel": "HL",
+    "remapNote": "The question focuses on completing a tree diagram (SL 4.6) and calculating a total and conditional probability (SL 4.11), all of which are strictly SL content despite appearing in an HL paper."
+  },
+  {
+    "id": "math-aa-hl-2020-Nov-P1-Q4",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2020 Nov P1 · Q4",
+    "sourceType": "past-paper",
+    "year": 2020,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 4,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 1,
+    "subtopic": "AHL 1.12",
+    "archetype": "Complex Numbers (Cartesian Form)",
+    "difficulty": "Medium",
+    "pdfFile": "2020-Nov-P1.pdf",
+    "pdfPage": 6,
+    "msFile": "2020-Nov-P1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the equation $\\dfrac{2z}{3-z^*}=i$, where $z=x+iy$ and $x,y\\in\\mathbb{R}$. Find the value of $x$ and the value of $y$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Substitute $z=x+iy$, $z^*=x-iy$",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "$$2(x+iy)=i\\big(3-(x-iy)\\big)\\ \\Rightarrow\\ 2x+2iy=-y+i(3-x)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Equate real and imaginary parts",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$2x=-y\\quad\\text{and}\\quad2y=3-x$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Solve simultaneously",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$y=-2x\\Rightarrow-4x=3-x\\Rightarrow x=-1,\\ y=2$ (so $z=-1+2i$).",
+        "gdcTip": "Use the GDC simultaneous equation solver on $2x+y=0$, $x+2y=3$."
+      }
     ],
-    "contentLatex": "$$\\frac18\\left[u-\\frac{\\sin4u}{4}\\right]_0^{\\pi/4}=\\frac18\\left(\\frac\\pi4-0\\right)=\\frac\\pi{32}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "$\\dfrac{\\pi}{32}$",
-  "msNotes": "",
-  "secondarySubtopics": [
-   "SL 3.6"
-  ]
- }
+    "finalAnswerLatex": "$x=-1,\\quad y=2$",
+    "msNotes": "If both numerator and denominator are multiplied by the conjugate, the equations $6x-2x^2+2y^2=0$ and $6y-4xy=(3-x)^2+y^2$ may appear; allow for A1.",
+    "syllabus": "pre-2021"
+  },
+  {
+    "id": "math-aa-hl-2020-Nov-P1-Q5",
+    "subject": "math-aa",
+    "level": "SL",
+    "source": "2020 Nov P1 · Q5",
+    "sourceType": "past-paper",
+    "year": 2020,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 5,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 1,
+    "subtopic": "SL 1.2",
+    "archetype": "Arithmetic Sequences & Series",
+    "difficulty": "Medium",
+    "pdfFile": "2020-Nov-P1.pdf",
+    "pdfPage": 7,
+    "msFile": "2020-Nov-P1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "The first term in an arithmetic sequence is $4$ and the fifth term is $\\log_2625$. Find the common difference of the sequence, expressing your answer in the form $\\log_2p$, where $p\\in\\mathbb{Q}$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Use $u_5=u_1+4d$",
+        "marks": [
+          "(A1)"
+        ],
+        "contentLatex": "$$4+4d=\\log_2625\\ \\Rightarrow\\ 4d=\\log_2625-4$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Write $4$ as a logarithm and combine",
+        "marks": [
+          "M1",
+          "M1"
+        ],
+        "contentLatex": "$$4d=\\log_2625-\\log_216=\\log_2\\frac{625}{16}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Apply the power rule",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$d=\\tfrac14\\log_2\\frac{625}{16}=\\log_2\\left(\\frac{625}{16}\\right)^{\\frac14}=\\log_2\\frac52$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$d=\\log_2\\dfrac52$",
+    "msNotes": "Award the method marks in any order.",
+    "secondarySubtopics": [
+      "SL 1.7"
+    ],
+    "syllabus": "pre-2021",
+    "legacySubtopic": "SL 1.2",
+    "legacyTopic": 1,
+    "legacyLevel": "HL",
+    "remapNote": "Uses the arithmetic sequence term formula (SL 1.2) combined with laws of logarithms (SL 1.7), both strictly within the SL syllabus."
+  },
+  {
+    "id": "math-aa-hl-2020-Nov-P1-Q6",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2020 Nov P1 · Q6",
+    "sourceType": "past-paper",
+    "year": 2020,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 6,
+    "section": "A",
+    "marks": 4,
+    "calculator": false,
+    "topic": 2,
+    "subtopic": "AHL 2.12",
+    "archetype": "Quadratic Equations, Inequalities & Discriminant",
+    "difficulty": "Medium",
+    "pdfFile": "2020-Nov-P1.pdf",
+    "pdfPage": 8,
+    "msFile": "2020-Nov-P1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the equation $ax^2+bx+c=0$, where $a\\ne0$. Given that the roots of this equation are $x=\\sin\\theta$ and $x=\\cos\\theta$, show that $b^2=a^2+2ac$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Sum and product of roots",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$\\sin\\theta\\cos\\theta=\\frac ca,\\qquad\\sin\\theta+\\cos\\theta=-\\frac ba$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Square the sum",
+        "marks": [
+          "M1",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{b^2}{a^2}=(\\sin\\theta+\\cos\\theta)^2=1+2\\sin\\theta\\cos\\theta$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Substitute the product",
+        "marks": [
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$\\frac{b^2}{a^2}=1+\\frac{2c}{a}\\ \\Rightarrow\\ b^2=a^2+2ac$$ *(Method 2: add $a\\sin^2\\theta+b\\sin\\theta+c=0$ and $a\\cos^2\\theta+b\\cos\\theta+c=0$ to get $a+b(\\sin\\theta+\\cos\\theta)+2c=0$, then use the sum of roots.)*",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "",
+    "msNotes": "",
+    "secondarySubtopics": [
+      "SL 3.6",
+      "SL 2.7"
+    ],
+    "syllabus": "pre-2021",
+    "legacySubtopic": "SL 2.7",
+    "legacyTopic": 2,
+    "legacyLevel": "HL",
+    "remapNote": "The intended HL method uses Vieta's formulas for the sum and product of roots (AHL 2.12) combined with the Pythagorean identity (SL 3.6), although it can alternatively be solved using the quadratic formula (SL 2.7)."
+  },
+  {
+    "id": "math-aa-hl-2020-Nov-P1-Q7",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2020 Nov P1 · Q7",
+    "sourceType": "past-paper",
+    "year": 2020,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 7,
+    "section": "A",
+    "marks": 5,
+    "calculator": false,
+    "topic": 1,
+    "subtopic": "AHL 1.13",
+    "archetype": "Polar & Euler Forms of Complex Numbers",
+    "difficulty": "Medium",
+    "pdfFile": "2020-Nov-P1.pdf",
+    "pdfPage": 9,
+    "msFile": "2020-Nov-P1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "Consider the complex numbers $z_1=\\cos\\dfrac{11\\pi}{12}+i\\sin\\dfrac{11\\pi}{12}$ and $z_2=\\cos\\dfrac\\pi6+i\\sin\\dfrac\\pi6$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Find (i) $\\dfrac{z_1}{z_2}$ and (ii) $\\dfrac{z_2}{z_1}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "$0$, $\\dfrac{z_1}{z_2}$ and $\\dfrac{z_2}{z_1}$ are represented by three points O, A and B respectively on an Argand diagram. Determine the area of the triangle OAB."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Divide moduli, subtract arguments",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{z_1}{z_2}=\\cos\\!\\left(\\frac{11\\pi}{12}-\\frac\\pi6\\right)+i\\sin\\!\\left(\\frac{11\\pi}{12}-\\frac\\pi6\\right)=\\cos\\frac{3\\pi}4+i\\sin\\frac{3\\pi}4$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Reciprocal",
+        "marks": [
+          "A1"
+        ],
+        "contentLatex": "$$\\frac{z_2}{z_1}=\\cos\\frac{3\\pi}4-i\\sin\\frac{3\\pi}4\\ \\left(=\\cos\\!\\left(-\\tfrac{3\\pi}4\\right)+i\\sin\\!\\left(-\\tfrac{3\\pi}4\\right)\\right)$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Triangle OAB",
+        "marks": [
+          "(M1)",
+          "A1"
+        ],
+        "contentLatex": "Both points are at distance $1$ from O. The angle between OA and OB is $2\\pi-\\frac{3\\pi}4-\\frac{3\\pi}4=\\frac\\pi2$, so $$\\text{area}=\\tfrac12(1)(1)\\sin\\frac\\pi2=\\frac12$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(a)(i) $\\cos\\frac{3\\pi}4+i\\sin\\frac{3\\pi}4$ &nbsp; (ii) $\\cos\\frac{3\\pi}4-i\\sin\\frac{3\\pi}4$ &nbsp; (b) $\\frac12$",
+    "msNotes": "Accept equivalent forms such as cis notation.",
+    "syllabus": "pre-2021"
+  },
+  {
+    "id": "math-aa-hl-2020-Nov-P1-Q8",
+    "subject": "math-aa",
+    "level": "SL",
+    "source": "2020 Nov P1 · Q8",
+    "sourceType": "past-paper",
+    "year": 2020,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 8,
+    "section": "A",
+    "marks": 7,
+    "calculator": false,
+    "topic": 3,
+    "subtopic": "SL 3.6",
+    "archetype": "Trig Identities & Double Angles",
+    "difficulty": "Hard",
+    "pdfFile": "2020-Nov-P1.pdf",
+    "pdfPage": 11,
+    "msFile": "2020-Nov-P1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "Show that $\\dfrac{\\sin x\\tan x}{1-\\cos x}\\equiv1+\\dfrac1{\\cos x}$, $x\\ne2n\\pi$, $n\\in\\mathbb{Z}$."
+      },
+      {
+        "label": "(b)",
+        "marks": 4,
+        "promptLatex": "Hence determine the range of values of $k$ for which $\\dfrac{\\sin x\\tan x}{1-\\cos x}=k$ has no real solutions."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Replace $\\tan x$ and use $\\sin^2x+\\cos^2x=1$",
+        "marks": [
+          "M1",
+          "M1"
+        ],
+        "contentLatex": "$$\\frac{\\sin x\\tan x}{1-\\cos x}=\\frac{\\sin^2x}{\\cos x(1-\\cos x)}=\\frac{1-\\cos^2x}{\\cos x(1-\\cos x)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Factorise and cancel",
+        "marks": [
+          "A1",
+          "AG"
+        ],
+        "contentLatex": "$$=\\frac{(1+\\cos x)(1-\\cos x)}{\\cos x(1-\\cos x)}=\\frac{1+\\cos x}{\\cos x}=1+\\frac1{\\cos x}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Range of $1+\\sec x$",
+        "marks": [
+          "(M1)",
+          "(M1)"
+        ],
+        "contentLatex": "The equation becomes $1+\\dfrac1{\\cos x}=k$. Since $-1\\le\\cos x\\le1$ (and $\\cos x\\ne0$): $\\dfrac1{\\cos x}\\ge1$ or $\\dfrac1{\\cos x}\\le-1$, so $1+\\dfrac1{\\cos x}\\ge2$ or $\\le0$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "No real solutions",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "There are no real solutions when $$0<k<2$$ (critical values $0$ and $2$, with strict inequalities).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "(b) $0<k<2$",
+    "msNotes": "Award A1 for the critical values $0$ and $2$ and A1 for the correct inequalities. The range may also be written as $k>0$ and $k<2$.",
+    "secondarySubtopics": [
+      "SL 3.8"
+    ],
+    "syllabus": "pre-2021",
+    "legacySubtopic": "SL 3.6",
+    "legacyTopic": 3,
+    "legacyLevel": "HL",
+    "remapNote": "Part (a) proves an identity using only the SL identities tan x = sin x / cos x and sin^2 x + cos^2 x = 1 (without using sec x), and part (b) determines when the resulting trigonometric equation has no real solutions using the range -1 <= cos x <= 1, so the entire question is fully accessible at SL."
+  },
+  {
+    "id": "math-aa-hl-2020-Nov-P1-Q9",
+    "subject": "math-aa",
+    "level": "HL",
+    "source": "2020 Nov P1 · Q9",
+    "sourceType": "past-paper",
+    "year": 2020,
+    "session": "Nov",
+    "paper": "P1",
+    "tz": "TZ0",
+    "qnum": 9,
+    "section": "A",
+    "marks": 8,
+    "calculator": false,
+    "topic": 5,
+    "subtopic": "AHL 5.15",
+    "archetype": "Indefinite Integration & Substitution",
+    "difficulty": "Hard",
+    "pdfFile": "2020-Nov-P1.pdf",
+    "pdfPage": 13,
+    "msFile": "2020-Nov-P1-MS.pdf",
+    "msAvailable": true,
+    "hasDiagram": false,
+    "diagramImages": [],
+    "statementLatex": "By using the substitution $x=\\tan u$, find the value of $\\displaystyle\\int_0^1\\frac{x^2}{(1+x^2)^3}\\,dx$.",
+    "parts": [],
+    "steps": [
+      {
+        "part": "",
+        "title": "Substitute",
+        "marks": [
+          "A1",
+          "M1"
+        ],
+        "contentLatex": "$x=\\tan u\\Rightarrow dx=\\sec^2u\\,du$; limits $x=0\\to u=0$, $x=1\\to u=\\frac\\pi4$. $$\\int_0^{\\pi/4}\\frac{\\tan^2u\\sec^2u}{(1+\\tan^2u)^3}\\,du=\\int_0^{\\pi/4}\\frac{\\tan^2u\\sec^2u}{\\sec^6u}\\,du$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Simplify to sines and cosines",
+        "marks": [
+          "(A1)",
+          "A1"
+        ],
+        "contentLatex": "$$=\\int_0^{\\pi/4}\\sin^2u\\cos^2u\\,du$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Double-angle identity",
+        "marks": [
+          "M1",
+          "M1"
+        ],
+        "contentLatex": "$\\sin^2u\\cos^2u=\\tfrac14\\sin^22u=\\tfrac18(1-\\cos4u)$, so $$\\frac18\\int_0^{\\pi/4}(1-\\cos4u)\\,du$$",
+        "gdcTip": null
+      },
+      {
+        "part": "",
+        "title": "Integrate and evaluate",
+        "marks": [
+          "A1",
+          "A1"
+        ],
+        "contentLatex": "$$\\frac18\\left[u-\\frac{\\sin4u}{4}\\right]_0^{\\pi/4}=\\frac18\\left(\\frac\\pi4-0\\right)=\\frac\\pi{32}$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "$\\dfrac{\\pi}{32}$",
+    "msNotes": "",
+    "secondarySubtopics": [
+      "AHL 3.9",
+      "SL 3.6"
+    ],
+    "syllabus": "pre-2021",
+    "legacySubtopic": "SL 5.10",
+    "legacyTopic": 5,
+    "legacyLevel": "HL",
+    "remapNote": "Trigonometric substitution requiring the derivative of tan u = sec^2 u and the identity 1 + tan^2 u = sec^2 u is strictly HL content and belongs under HL integration techniques (AHL 5.15) rather than SL 5.10."
+  }
 ]

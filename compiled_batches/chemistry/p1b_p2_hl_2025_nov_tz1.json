@@ -1,1367 +1,1375 @@
 [
- {
-  "id": "chem-hl-2025-November-P1B-TZ1-Q1",
-  "subtopic": "R3.1",
-  "secondarySubtopics": [
-   "S1.4"
-  ],
-  "archetype": "Ka/Kb Calculations, pH Curves, Indicators & Buffer Solutions",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2025-November-P1B-TZ1_Q1_p3_fig1.png"
-  ],
-  "statementLatex": "A student needed to make $500.0\\ \\text{cm}^3$ of a $0.2500\\ \\text{mol dm}^{-3}$ solution of sodium hydroxide, $\\text{NaOH}$, from the solid for a titration.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Calculate the mass of sodium hydroxide needed."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Describe the process of preparing a standard solution from a solid using a volumetric flask."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "A $10.00\\ \\text{cm}^3$ sample of the sodium hydroxide solution was titrated with $0.2000\\ \\text{mol dm}^{-3}$ solution of hydrochloric acid, $\\text{HCl(aq)}$. The initial and final burette readings are shown in the diagram.\n\nDetermine the actual concentration of the sodium hydroxide solution for this titration trial. Record the initial and final volume in the data table to the correct number of significant figures.\n\n| | NaOH trial |\n| --- | --- |\n| Initial volume / $\\text{cm}^3$ | |\n| Final volume / $\\text{cm}^3$ | |\n| Volume used / $\\text{cm}^3$ | |"
-   },
-   {
-    "label": "(d)",
-    "marks": 1,
-    "promptLatex": "Calculate the percentage error for the concentration of the sodium hydroxide based on the calculation from (c) and the intended value of $0.2500\\ \\text{mol dm}^{-3}$.\n\nIf you did not determine a concentration value for (c) use $0.2155\\ \\text{mol dm}^{-3}$ although this is not the correct answer."
-   },
-   {
-    "label": "(e)",
-    "marks": 2,
-    "promptLatex": "Explain why the sodium hydroxide solution must be standardized. Assume there are no systematic errors."
-   },
-   {
-    "label": "(f)(i)",
-    "marks": 1,
-    "promptLatex": "The standardized sodium hydroxide solution from (c) was used to titrate a propanoic acid solution of unknown concentration.\n\nCalculate the concentration of the propanoic acid if $15.00\\ \\text{cm}^3$ of its solution was neutralized with $20.00\\ \\text{cm}^3$ of standardized sodium hydroxide.\n\nIf you did not determine the concentration of sodium hydroxide in part (c), use $0.2155\\ \\text{mol dm}^{-3}$ although this is not the correct answer."
-   },
-   {
-    "label": "(f)(ii)",
-    "marks": 2,
-    "promptLatex": "Determine the pH of the propanoic acid from (f)(i). Propanoic acid has a $\\text{p}K_\\text{a}$ of $4.87$.\n\nIf you did not determine a concentration for the propanoic acid in (f)(i) use $0.2755\\ \\text{mol dm}^{-3}$ although this is not the correct answer."
-   },
-   {
-    "label": "(f)(iii)",
-    "marks": 3,
-    "promptLatex": "Evaluate the use of an indicator versus a pH probe to determine the end point of the titration of propanoic acid with sodium hydroxide."
-   },
-   {
-    "label": "(f)(iv)",
-    "marks": 1,
-    "promptLatex": "State the name of an indicator which could be used for the titration of propanoic acid with sodium hydroxide using section 18 of the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Calculate Mass of NaOH",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Convert volume to $\\text{dm}^3$ ($500.0\\ \\text{cm}^3 = 0.5000\\ \\text{dm}^3$) and multiply by concentration and molar mass ($M(\\text{NaOH}) = 40.00\\ \\text{g mol}^{-1}$):\n\n$$m(\\text{NaOH}) = 0.5000\\ \\text{dm}^3 \\times 0.2500\\ \\text{mol dm}^{-3} \\times 40.00\\ \\text{g mol}^{-1} = 5.000\\ \\text{g}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Procedure for Preparing a Standard Solution",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
-    ],
-    "contentLatex": "Any three of the following four points (distilled/deionized/pure water must be mentioned at least once):\n\n- Fully dissolve the $\\text{NaOH}$ solid in distilled/deionized/pure water (in a beaker).\n- Transfer the solution with washings (rinsings) into the volumetric flask.\n- Fill up to the graduation line/mark with distilled/deionized/pure water.\n- Stopper the flask and invert several times / shake / homogenize the solution.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Record Burette Readings and Calculate Concentration",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**M1:** Read the bottom of the meniscus in the diagram to two decimal places (nearest $0.05\\ \\text{cm}^3$):\n\n| | NaOH trial 1 |\n| --- | --- |\n| Initial volume / $\\text{cm}^3$ | $10.15$ |\n| Final volume / $\\text{cm}^3$ | $22.60$ |\n| Volume used / $\\text{cm}^3$ | $12.45$ |\n\n**M2:** Since $\\text{NaOH}$ and $\\text{HCl}$ react in a $1:1$ molar ratio ($\\text{NaOH(aq)} + \\text{HCl(aq)} \\rightarrow \\text{NaCl(aq)} + \\text{H}_2\\text{O(l)}$):\n\n$$[\\text{NaOH}] = \\frac{12.45\\ \\text{cm}^3 \\times 0.2000\\ \\text{mol dm}^{-3}}{10.00\\ \\text{cm}^3} = 0.2490\\ \\text{mol dm}^{-3}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Calculate Percentage Error",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Use the experimental concentration from (c) and the intended value of $0.2500\\ \\text{mol dm}^{-3}$:\n\n$$\\text{Percentage error} = \\left|\\frac{0.2490 - 0.2500}{0.2500}\\right| \\times 100 = 0.4000\\%$$\n\n(If $0.2155\\ \\text{mol dm}^{-3}$ is used instead, the percentage error is $\\left|\\frac{0.2155 - 0.2500}{0.2500}\\right| \\times 100 = 13.80\\%$.)",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Explain Need for Standardization",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**M1:** Solid $\\text{NaOH}$ is hygroscopic and absorbs water/moisture from the air (or reacts with / absorbs $\\text{CO}_2$ from the air).\n\n**M2:** Therefore, the actual concentration cannot be accurately determined from the measured mass of $\\text{NaOH}$ alone (titration is needed to confirm the actual concentration).",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(i)",
-    "title": "Calculate Concentration of Propanoic Acid",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Propanoic acid ($\\text{CH}_3\\text{CH}_2\\text{COOH}$) is monoprotic and reacts in a $1:1$ molar ratio with $\\text{NaOH}$:\n\n$$[\\text{CH}_3\\text{CH}_2\\text{COOH}] = \\frac{20.00\\ \\text{cm}^3 \\times 0.2490\\ \\text{mol dm}^{-3}}{15.00\\ \\text{cm}^3} = 0.3320\\ \\text{mol dm}^{-3}$$\n\n(If $0.2155\\ \\text{mol dm}^{-3}$ is used, $[\\text{CH}_3\\text{CH}_2\\text{COOH}] = 0.2873\\ \\text{mol dm}^{-3}$.)",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(ii)",
-    "title": "Determine pH of Weak Acid",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**M1:** Calculate $K_\\text{a} = 10^{-\\text{p}K_\\text{a}} = 10^{-4.87} = 1.35 \\times 10^{-5}$ and solve for $[\\text{H}^+]$ using the weak acid approximation $[\\text{H}^+] = \\sqrt{K_\\text{a} \\times [\\text{HA}]}$:\n\n$$[\\text{H}^+] = \\sqrt{0.3320 \\times 1.35 \\times 10^{-5}} = 2.12 \\times 10^{-3}\\ \\text{mol dm}^{-3}$$\n\n**M2:** Calculate $\\text{pH}$:\n\n$$\\text{pH} = -\\log_{10}(2.12 \\times 10^{-3}) = 2.67$$\n\n(If $0.2755\\ \\text{mol dm}^{-3}$ is used, $[\\text{H}^+] = 1.93 \\times 10^{-3}\\ \\text{mol dm}^{-3}$ and $\\text{pH} = 2.71$.)",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(iii)",
-    "title": "Evaluate Indicator vs pH Probe",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
-    ],
-    "contentLatex": "Any three of the following evaluative points (converse statements about indicators are equally valid):\n\n- A pH probe provides more accurate/precise values than an indicator.\n- A pH probe avoids personal judgement of a colour change.\n- A pH probe works for a full range of equivalence points / provides continuous monitoring so a titration curve can be plotted.\n- A pH probe does not chemically add anything to the reaction system and can be reused for many trials.\n- However, a pH probe must be calibrated before use, can drift or become less sensitive over time, and is less convenient.\n- A pH probe is more fragile and more expensive than an indicator.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(iv)",
-    "title": "Select Suitable Indicator",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Because propanoic acid (weak acid) is titrated with sodium hydroxide (strong base), the equivalence point is basic ($\\text{pH} > 7$). From section 18 of the data booklet, a suitable indicator with a colour change range in the basic region is **phenolphthalein** (or **phenol red**).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $5.000\\ \\text{g}$ | **(b)** Dissolve in distilled water, transfer with washings to volumetric flask, fill to mark, stopper and invert to homogenize | **(c)** Initial: $10.15\\ \\text{cm}^3$, Final: $22.60\\ \\text{cm}^3$, Used: $12.45\\ \\text{cm}^3$; $[\\text{NaOH}] = 0.2490\\ \\text{mol dm}^{-3}$ | **(d)** $0.4000\\%$ | **(e)** $\\text{NaOH}$ absorbs moisture/$\\text{CO}_2$ from air so mass does not give accurate concentration | **(f)(i)** $0.3320\\ \\text{mol dm}^{-3}$ | **(f)(ii)** $\\text{pH} = 2.67$ | **(f)(iii)** Any 3 valid comparison points (accuracy, subjectivity, calibration/drift, cost/fragility, continuous curve, reusability) | **(f)(iv)** phenolphthalein (or phenol red)",
-  "msNotes": "Part (b): Penalize [1] mark if distilled/deionized/pure water is not mentioned once; do not accept 'stir' for 'mix' for M4; do not award marks for preparation by dilution. Part (c): Do not award M1 unless all three table values have the correct number of significant figures (2 d.p.); apply ECF from M1 to M2. Part (d): Award [1] for 13.80% if 0.2155 mol dm^-3 is used. Part (e): Do not accept 'to ensure same concentration of NaOH throughout experiment' for M2. Part (f)(i): Accept 0.2873 mol dm^-3 if 0.2155 mol dm^-3 is used. Part (f)(ii): Accept [H+] = 1.93 x 10^-3 mol dm^-3 for [1] or pH = 2.71 for [2] if 0.2755 mol dm^-3 is used. Part (f)(iii): Do not accept 'indicator can be incorrect for end point'.",
-  "level": "HL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "November",
-  "paper": "P1B",
-  "tz": "TZ1",
-  "qnum": 1,
-  "pdfFile": "IB Chemistry HL Paper 1B TZ1 November 2025.pdf",
-  "pdfPage": 3,
-  "msFile": "IB Chemistry HL Paper 1B TZ1 November 2025 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2025 November P1B TZ1 (HL) · Q1",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "A",
-  "topic": 28,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 16,
-  "questionType": "data"
- },
- {
-  "id": "chem-hl-2025-November-P1B-TZ1-Q2",
-  "subtopic": "R1.1",
-  "archetype": "Calorimetry, Enthalpy Profiles & Standard Enthalpy Changes",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "A student was asked to identify an unknown metal with a mass of $1.28\\ \\text{g}$ using calorimetry. The metal was placed in beaker **A** with boiling water at $100.00\\ {}^\\circ\\text{C}$ until the metal reached the same temperature as the water. The metal was then quickly transferred to beaker **B** with $5.65\\ \\text{g}$ of water which had an initial temperature of $25.00\\ {}^\\circ\\text{C}$. The final temperature of the water in beaker **B** and the metal was $26.77\\ {}^\\circ\\text{C}$.\n\n| Data for unknown metal sample | |\n| :--- | :---: |\n| Mass of unknown metal / $\\text{g}$ | $1.28$ |\n| Initial temperature of metal / ${}^\\circ\\text{C}$ | $100.00$ |\n| Mass of cool water in beaker **B** / $\\text{g}$ | $5.65$ |\n| Initial temperature of water in beaker **B** / ${}^\\circ\\text{C}$ | $25.00$ |\n| Final temperature of water in beaker **B** and metal / ${}^\\circ\\text{C}$ | $26.77$ |",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Determine the amount of energy transferred from the metal to the water in beaker **B** using sections 1 and 2 of the data booklet."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Determine the specific heat capacity of the metal assuming the heat absorbed by the water in beaker **B** in (a) is equal to the heat released by the metal.\n\nUse section 1 of the data booklet.\n\nIf you did not get an answer to (a) use $40.5\\ \\text{J}$ although this is not the correct answer."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "State the name of the unknown metal using the table.\n\n| Metal | Specific heat capacity ($\\text{J g}^{-1}\\text{ K}^{-1}$) |\n| :--- | :---: |\n| Lead | $0.129$ |\n| Silver | $0.235$ |\n| Iron | $0.449$ |\n| Aluminium | $0.897$ |"
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Deduce **two** sources of systematic error for this experiment based on the results."
-   },
-   {
-    "label": "(e)",
-    "marks": 1,
-    "promptLatex": "State another physical property that could be used to identify the metal without damaging the sample."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Calculate temperature change of water in beaker B",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Calculate the temperature rise of the cool water in beaker **B**:\n$$\\Delta T_{\\text{water}} = 26.77\\ {}^\\circ\\text{C} - 25.00\\ {}^\\circ\\text{C} = 1.77\\ {}^\\circ\\text{C} = 1.77\\ \\text{K}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Calculate energy transferred to the water",
-    "marks": [
-     "M2"
-    ],
-    "contentLatex": "Use $q = mc\\Delta T$ (section 1) with the specific heat capacity of water $c = 4.18\\ \\text{J g}^{-1}\\text{ K}^{-1}$ (section 2):\n$$q = 5.65\\ \\text{g} \\times 4.18\\ \\text{J g}^{-1}\\text{ K}^{-1} \\times 1.77\\ \\text{K} = 41.8\\ \\text{J}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Calculate temperature change of the metal",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Calculate the temperature change of the unknown metal:\n$$\\Delta T_{\\text{metal}} = 26.77\\ {}^\\circ\\text{C} - 100.00\\ {}^\\circ\\text{C} = -73.23\\ {}^\\circ\\text{C} = -73.23\\ \\text{K}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Determine specific heat capacity of the metal",
-    "marks": [
-     "M2"
-    ],
-    "contentLatex": "Since heat released by the metal equals heat absorbed by the water, $q_{\\text{metal}} = -41.8\\ \\text{J}$. Rearrange $q = mc\\Delta T$ to solve for $c_{\\text{metal}}$:\n$$c_{\\text{metal}} = \\frac{-41.8\\ \\text{J}}{1.28\\ \\text{g} \\times (-73.23\\ \\text{K})} = 0.446\\ \\text{J g}^{-1}\\text{ K}^{-1}$$\n\n(If using the given value $40.5\\ \\text{J}$: $c_{\\text{metal}} = \\frac{-40.5\\ \\text{J}}{1.28\\ \\text{g} \\times (-73.23\\ \\text{K})} = 0.432\\ \\text{J g}^{-1}\\text{ K}^{-1}$.)",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Identify the unknown metal",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Comparing the experimental specific heat capacity ($0.446\\ \\text{J g}^{-1}\\text{ K}^{-1}$) to the table values, the closest match is **iron** ($0.449\\ \\text{J g}^{-1}\\text{ K}^{-1}$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Deduce two sources of systematic error",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "The experimental value ($0.446\\ \\text{J g}^{-1}\\text{ K}^{-1}$) is lower than the literature value for iron ($0.449\\ \\text{J g}^{-1}\\text{ K}^{-1}$), indicating less heat reached the water in beaker **B** than expected. Any **two** of the following systematic errors explain this:\n- Loss of heat from the metal during transfer from beaker **A** to beaker **B**.\n- Loss of heat from (or lack of insulation for) beaker **B** / the second calorimeter to the surroundings.\n- Water evaporating from beaker **B** / the second calorimeter during the metal transfer.\n- Not accounting for the heat absorbed by (or heat capacity of) beaker **B** / the second calorimeter.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "State a non-destructive identifying physical property",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Any **one** of the following physical properties can identify the metal without damaging the sample:\n- **Density**\n- **Electrical conductivity** or **thermal conductivity**\n- **Hardness**",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $41.8\\ \\text{J}$  \n**(b)** $0.446\\ \\text{J g}^{-1}\\text{ K}^{-1}$  \n**(c)** Iron  \n**(d)** Any two of: heat loss from metal during transfer; heat loss from beaker **B** to surroundings (no insulation); water evaporation from beaker **B** during transfer; heat absorbed by beaker **B** not accounted for  \n**(e)** Density (or electrical/thermal conductivity, or hardness)",
-  "msNotes": "**(a)** Award [2] for correct final answer.\n**(b)** Award [2] for correct final answer. Award [2] if $40.5\\ \\text{J}$ is used and answer is $0.432\\ \\text{J g}^{-1}\\text{ K}^{-1}$. Award [1] max for $-0.446\\ \\text{J g}^{-1}\\text{ K}^{-1}$.\n**(d)** Accept \"water mass very small\" or \"distilled/deionized/pure water not used\". Do not penalize failing to identify beaker more than once. Do not accept \"metal may have oxidized\", \"water transferred with metal\" (as this would give the opposite result), or \"heat loss\" alone.\n**(e)** Accept \"magnetic\" properties. Accept \"strength\" for hardness. Ignore any other physical property.",
-  "level": "HL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "November",
-  "paper": "P1B",
-  "tz": "TZ1",
-  "qnum": 2,
-  "pdfFile": "IB Chemistry HL Paper 1B TZ1 November 2025.pdf",
-  "pdfPage": 6,
-  "msFile": "IB Chemistry HL Paper 1B TZ1 November 2025 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2025 November P1B TZ1 (HL) · Q2",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "A",
-  "topic": 26,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 8,
-  "questionType": "data"
- },
- {
-  "id": "chem-hl-2025-November-P1B-TZ1-Q3",
-  "subtopic": "S1.1",
-  "archetype": "Particulate Nature of Matter, Mixtures & Separation Techniques",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2025-November-P1B-TZ1_Q3_p8_fig1.png"
-  ],
-  "statementLatex": "A student wanted to determine what colour inks were mixed to produce black ink and their relative polarities using paper chromatography. The student decided to use two different solvent systems for the separation, both a mixture of propan-2-ol and water.\n\nSystem 1 was 20% propan-2-ol and system 2 was 80% propan-2-ol, as shown in the diagram.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Chromatography chambers are sealed while the solvent is moving up the paper.\n\nExplain why it is important to seal the chamber for proper experimental design."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Explain why it is important to keep the start line horizontal and above the solvent level when running the chromatograph."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Calculate the retardation factor, $R_{\\text{F}}$, of the red ink in both chromatograms.\n\n| Substances | $R_{\\text{F}}$ values |\n| --- | --- |\n| Red ink separated with 20% propan-2-ol | |\n| Red ink separated with 80% propan-2-ol | |"
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Deduce, with a reason, which coloured ink is more polar, red or blue."
-   },
-   {
-    "label": "(e)",
-    "marks": 1,
-    "promptLatex": "The student hypothesized there were more than four coloured inks in the mixture.\n\nSuggest how the student could modify this chromatography experiment to evaluate the hypothesis."
-   },
-   {
-    "label": "(f)",
-    "marks": 2,
-    "promptLatex": "Explain how the separation of inks is achieved using paper chromatography."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Purpose of sealing the chromatography chamber",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**M1:** To saturate the chamber (and chromatogram) with solvent vapour.\n\n**M2:** This prevents evaporation of the solvent (propan-2-ol/alcohol) before completion of the experiment, OR maintains the solvent composition/ratio.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Orientation and position of the start line",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**Horizontal start line (M1):** Prevents an angled solvent front for improved separation, OR ensures the solvent moves vertically/straight up the paper at the same rate giving the best separation.\n\n**Above the solvent level (M2):** Prevents the solute/sample/ink from dissolving directly into the bulk solvent (which would cause irregular/unpredictable movement).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Calculating Rf values for the red ink",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Using $R_{\\text{F}} = \\frac{\\text{distance travelled by ink spot}}{\\text{distance travelled by solvent front}}$ measured from the start line (at approximately $1.2\\ \\text{cm}$):\n\n- **20% propan-2-ol (M1):** The red ink moves from $1.2\\ \\text{cm}$ to $\\approx 11.2\\ \\text{cm}$ ($\\Delta d \\approx 10.0\\ \\text{cm}$) and the solvent front moves to $\\approx 18.9\\ \\text{cm}$ ($\\Delta d \\approx 17.7\\ \\text{cm}$), giving $R_{\\text{F}} = 0.566$.\n- **80% propan-2-ol (M2):** The red ink moves from $1.2\\ \\text{cm}$ to $\\approx 8.0\\ \\text{cm}$ ($\\Delta d \\approx 6.8\\ \\text{cm}$) and the solvent front moves to $\\approx 16.3\\ \\text{cm}$ ($\\Delta d \\approx 15.1\\ \\text{cm}$), giving $R_{\\text{F}} = 0.451$.\n\n| Substances | $R_{\\text{F}}$ values |\n| --- | --- |\n| Red ink separated with 20% propan-2-ol | $0.566$ |\n| Red ink separated with 80% propan-2-ol | $0.451$ |",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Comparing polarity of red and blue inks",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**M1:** **Blue** is more polar, because it travels further than red with the higher concentration of water (lower concentration of propan-2-ol), OR travels less than red with the lower concentration of water (higher concentration of propan-2-ol).\n\n**M2:** A higher concentration water mixture is more polar (OR a higher concentration propan-2-ol mixture is less polar), so the more polar blue ink has a greater affinity for the more polar mobile phase.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Modifying the experiment to test for additional components",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Any one of the following modifications (**M1**):\n- Try a different solvent or solvent system.\n- Run a 2D chromatogram (turn the chromatogram $90{}^\\circ$ and run it again).\n- Run the chromatogram on longer paper (for a longer time).\n- Run the separation using silica gel / thin layer chromatography (TLC).",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Mechanism of separation in paper chromatography",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**M1:** Separation occurs through a continuous cycle of adsorption and desorption/dissolution (OR the ink/solute moves when dissolved in the solvent and does not move when adsorbed on the paper).\n\n**M2:** The different inks have different attractions to the mobile phase and stationary phase (OR separate based on their different solubilities/affinities for the two phases, OR based on differences in polarities/polar attractions).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Saturates the chamber with solvent vapour; prevents evaporation of the solvent (or maintains the solvent composition/ratio).\n\n**(b)** Horizontal line: ensures the solvent moves straight up the paper at the same rate (prevents an angled solvent front). Above solvent level: prevents the ink from dissolving directly into the solvent.\n\n**(c)** $R_{\\text{F}}$ (20% propan-2-ol) $= 0.566$ (accept $0.530\\text{–}0.580$); $R_{\\text{F}}$ (80% propan-2-ol) $= 0.451$ (accept $0.430\\text{–}0.480$).\n\n**(d)** **Blue** is more polar because it travels further in the more polar solvent mixture (higher water / lower propan-2-ol concentration) and less in the less polar mixture.\n\n**(e)** Any one of: use a different solvent/solvent system; run a 2D chromatogram (rotate $90{}^\\circ$ and run again); use longer paper; or use TLC/silica gel.\n\n**(f)** Continuous cycle of adsorption and desorption/dissolution, where different inks have different attractions/affinities (or polarities/solubilities) for the mobile and stationary phases.",
-  "msNotes": "General markscheme notes by part:\n- **(a):** Accept \"affects/increases distance the solvent travels\" for M1. Award [1] for descriptions of safety precautions due to volatile solvents for M2. Do not accept \"moisture/water absorbed from air (on paper) changes concentration of propan-2-ol\" for M2.\n- **(b):** Accept \"more consistent separation/solvent front distance/$R_{\\text{F}}$ values\" or \"accurately measure distance travelled by dots/solvent\" for M1. Award \"ink spot wouldn't move\" or \"chromatogram would be blank\" for M2.\n- **(c):** Accept $0.530\\text{–}0.580$ for M1 (20% propan-2-ol). Accept $0.430\\text{–}0.480$ for M2 (80% propan-2-ol).\n- **(e):** 1 mark max.\n- **(f):** Allow answers in terms of an equilibrium/partitioning for M1.",
-  "level": "HL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "November",
-  "paper": "P1B",
-  "tz": "TZ1",
-  "qnum": 3,
-  "pdfFile": "IB Chemistry HL Paper 1B TZ1 November 2025.pdf",
-  "pdfPage": 8,
-  "msFile": "IB Chemistry HL Paper 1B TZ1 November 2025 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2025 November P1B TZ1 (HL) · Q3",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "A",
-  "topic": 23,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 11,
-  "questionType": "data"
- },
- {
-  "id": "chem-hl-2025-November-P2-TZ1-Q1",
-  "subtopic": "S1.3",
-  "secondarySubtopics": [
-   "S1.4",
-   "S2.2"
-  ],
-  "archetype": "Electron Configurations, Sublevels & Ionization Energy Trends",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q1_p3_fig1.png"
-  ],
-  "statementLatex": "Phosphorus is an element that is an essential part of the biological molecules involved in both respiration and photosynthesis.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Draw the orbital diagram of the phosphorus atom in the ground state by adding, filling and labelling the orbitals shown in the diagram. Use section 7 of the data booklet."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Sketch the shapes of two different orbital types in the second energy level on the axes shown in the diagram and label each orbital."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 2,
-    "promptLatex": "Explain why the first ionization energy decreases as you descend group 15 from nitrogen to bismuth."
-   },
-   {
-    "label": "(a)(iv)",
-    "marks": 2,
-    "promptLatex": "Determine the frequency of electromagnetic radiation, in $\\text{s}^{-1}$, equivalent to the first ionization energy of phosphorus. Use sections 1, 2 and 9 of the data booklet."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "$7.75\\ \\text{g}$ of phosphorus was combusted in a limited supply of oxygen, and the mass of the oxide produced was $13.75\\ \\text{g}$.\n\nCalculate the number of atoms in $7.75\\ \\text{g}$ of phosphorus. Use sections 2 and 7 of the data booklet."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 3,
-    "promptLatex": "Determine the empirical formula of the oxide formed, showing your working. Use section 7 of the data booklet."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 1,
-    "promptLatex": "The $M_r$ of the oxide formed in (b)(ii) was known to be $219.88\\ \\text{g mol}^{-1}$.\n\nDetermine the molecular formula of the oxide formed, showing your working. Use section 7 of the data booklet."
-   },
-   {
-    "label": "(b)(iv)",
-    "marks": 2,
-    "promptLatex": "This oxide of phosphorus has a melting point of $296.9\\ \\text{K}$.\n\nOutline, with reference to structure and bonding, the reasons why the melting point of this oxide is low."
-   },
-   {
-    "label": "(b)(v)",
-    "marks": 2,
-    "promptLatex": "Describe the nature of the bond between oxygen and phosphorus. Use sections 9 and 17 of the data booklet."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 1,
-    "promptLatex": "Phosphorus has two chlorides, phosphorus(III) chloride, $\\text{PCl}_3$, and phosphorus(V) chloride, $\\text{PCl}_5$.\n\nDeduce the Lewis formula of $\\text{PCl}_3$."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 2,
-    "promptLatex": "Deduce the molecular geometry of $\\text{PCl}_3$ and $\\text{PCl}_5$."
-   },
-   {
-    "label": "(c)(iii)",
-    "marks": 1,
-    "promptLatex": "Suggest a value for the bond angle in $\\text{PCl}_3$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Orbital diagram of ground-state phosphorus",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "From section 7 of the data booklet, phosphorus ($Z = 15$) has $15$ electrons with configuration $1\\text{s}^2\\ 2\\text{s}^2\\ 2\\text{p}^6\\ 3\\text{s}^2\\ 3\\text{p}^3$.\n\n- **Labels (M1):** Add three boxes for $2\\text{p}$ above $2\\text{s}$, one box for $3\\text{s}$ above $2\\text{p}$, and three boxes for $3\\text{p}$ above $3\\text{s}$ (with the $3\\text{rd}$ shell orbitals placed higher in energy than the $2\\text{nd}$ shell).\n- **Electron filling (M2):** Fill $1\\text{s}$, $2\\text{s}$, all three $2\\text{p}$ boxes, and $3\\text{s}$ with paired opposite-spin arrows ($\\uparrow\\downarrow$), and place three parallel single-spin arrows ($\\uparrow\\ \\uparrow\\ \\uparrow$) in the three $3\\text{p}$ boxes following Hund's rule:\n  - $3\\text{p}$: $[\\uparrow]\\ [\\uparrow]\\ [\\uparrow]$\n  - $3\\text{s}$: $[\\uparrow\\downarrow]$\n  - $2\\text{p}$: $[\\uparrow\\downarrow]\\ [\\uparrow\\downarrow]\\ [\\uparrow\\downarrow]$\n  - $2\\text{s}$: $[\\uparrow\\downarrow]$\n  - $1\\text{s}$: $[\\uparrow\\downarrow]$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Shapes of orbitals in the second energy level",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- **s-orbital (M1):** Sketch a sphere (circle centred at the origin of the $x, y, z$ axes) and label it **s-orbital** (or $2\\text{s}$ orbital).\n- **p-orbital (M2):** Sketch a dumbbell shape with two lobes aligned along one of the three axes ($x$, $y$, or $z$) with the node at the origin, and label it **p-orbital** (or $2\\text{p}$ orbital).",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Trend in first ionization energy down group 15",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- **Distance / energy level (M1):** The outer electron is removed from a higher orbital / shell / energy level, so it is further away from the nucleus.\n- **Shielding / attraction (M2):** There is greater shielding by inner electron shells, resulting in a lower electrostatic attractive force between the nucleus and the outer electron.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iv)",
-    "title": "Frequency equivalent to the first ionization energy of P",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "From section 9 of the data booklet, the first ionization energy of phosphorus is $1012\\ \\text{kJ mol}^{-1} = 1.012 \\times 10^6\\ \\text{J mol}^{-1}$.\n\n- **Energy per atom (M1):** Using Avogadro's constant $N_A = 6.02 \\times 10^{23}\\ \\text{mol}^{-1}$ (section 2):\n$$E = \\frac{1.012 \\times 10^6\\ \\text{J mol}^{-1}}{6.02 \\times 10^{23}\\ \\text{mol}^{-1}} = 1.68 \\times 10^{-18}\\ \\text{J}$$\n\n- **Frequency (M2):** Using $E = h\\nu$ with $h = 6.63 \\times 10^{-34}\\ \\text{J s}$ (sections 1 and 2):\n$$\\nu = \\frac{E}{h} = \\frac{1.68 \\times 10^{-18}\\ \\text{J}}{6.63 \\times 10^{-34}\\ \\text{J s}} = 2.54 \\times 10^{15}\\ \\text{s}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Number of atoms in 7.75 g of phosphorus",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Using $A_r(\\text{P}) = 30.97$ (section 7) and $N_A = 6.02 \\times 10^{23}\\ \\text{mol}^{-1}$ (section 2):\n$$N = \\left(\\frac{7.75\\ \\text{g}}{30.97\\ \\text{g mol}^{-1}}\\right) \\times 6.02 \\times 10^{23}\\ \\text{mol}^{-1} = 1.51 \\times 10^{23}\\ \\text{atoms}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Empirical formula of the phosphorus oxide",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
-    ],
-    "contentLatex": "Mass of oxygen combined with phosphorus $= 13.75\\ \\text{g} - 7.75\\ \\text{g} = 6.00\\ \\text{g}$.\n\n- **Moles of each element (M1):**\n$$n(\\text{P}) = \\frac{7.75}{30.97} = 0.250\\ \\text{mol} \\quad \\text{and} \\quad n(\\text{O}) = \\frac{6.00}{16.00} = 0.375\\ \\text{mol}$$\n\n- **Simplest mole ratio (M2):**\n$$\\frac{n(\\text{O})}{n(\\text{P})} = \\frac{0.375}{0.250} = 1.5$$\nMultiplying the $1 : 1.5$ ratio by $2$ gives the whole-number ratio $2 : 3$.\n\n- **Empirical formula (M3):** $\\text{P}_2\\text{O}_3$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Molecular formula of the phosphorus oxide",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Calculate the empirical formula mass of $\\text{P}_2\\text{O}_3$:\n$$M_{\\text{empirical}} = 2(30.97) + 3(16.00) = 109.94\\ \\text{g mol}^{-1}$$\nDivide the molar mass by the empirical formula mass:\n$$\\frac{219.88}{109.94} = 2$$\nTherefore, the molecular formula is $\\text{P}_4\\text{O}_6$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iv)",
-    "title": "Reason for low melting point of P4O6",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- **Structure and bonding (M1):** $\\text{P}_4\\text{O}_6$ has a simple / molecular (and polar) covalent structure.\n- **Intermolecular forces (M2):** The London dispersion forces / dipole-dipole forces / intermolecular forces between molecules are weak, so little thermal energy is needed to overcome them.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(v)",
-    "title": "Nature of the P-O bond from electronegativity values",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "From section 9 of the data booklet, $\\chi(\\text{O}) = 3.4$ and $\\chi(\\text{P}) = 2.2$.\n\n- **Electronegativity difference and average (M1):**\n$$\\Delta\\chi = 3.4 - 2.2 = 1.2 \\quad \\text{and} \\quad \\bar{\\chi} = \\frac{3.4 + 2.2}{2} = 2.8$$\n\n- **Bond classification (M2):** Plotting $(\\bar{\\chi}, \\Delta\\chi) = (2.8, 1.2)$ on the bonding triangle in section 17 shows the $\\text{P--O}$ bond is **polar covalent**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Lewis formula of PCl3",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Phosphorus ($5$ valence electrons) forms three single covalent bonds to three chlorine atoms ($3 \\times 7 = 21$ valence electrons), giving $26$ valence electrons in total:\n- Central $\\text{P}$ atom with **three single bonds** to the three $\\text{Cl}$ atoms and **one lone pair** on $\\text{P}$.\n- Each $\\text{Cl}$ atom has **three lone pairs** to complete its octet (any combination of lines and dots/crosses for electron pairs is accepted).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Molecular geometries of PCl3 and PCl5",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- **$\\text{PCl}_3$ (M1):** $4$ electron domains ($3$ bonding pairs, $1$ lone pair) $\\rightarrow$ **trigonal pyramid** (trigonal pyramidal).\n- **$\\text{PCl}_5$ (M2):** $5$ electron domains ($5$ bonding pairs, $0$ lone pairs) $\\rightarrow$ **trigonal bipyramid** (trigonal bipyramidal).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(iii)",
-    "title": "Bond angle in PCl3",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Because lone pair-bonding pair repulsion is greater than bonding pair-bonding pair repulsion, the $\\text{Cl--P--Cl}$ bond angle is compressed below the tetrahedral angle ($109.5{}^\\circ$):\n$$107{}^\\circ\\text{--}100{}^\\circ$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** $1\\text{s}^2\\ 2\\text{s}^2\\ 2\\text{p}^6\\ 3\\text{s}^2\\ 3\\text{p}^3$ orbital box diagram with paired spins in $1\\text{s}, 2\\text{s}, 2\\text{p}, 3\\text{s}$ and three parallel unpaired electrons in $3\\text{p}$ \n**(a)(ii)** Sphere labelled **s-orbital** and axial dumbbell labelled **p-orbital** \n**(a)(iii)** Outer electron is in a higher energy level / further from the nucleus, with greater shielding / lower attractive force \n**(a)(iv)** $2.54 \\times 10^{15}\\ \\text{s}^{-1}$ \n**(b)(i)** $1.51 \\times 10^{23}$ atoms \n**(b)(ii)** $\\text{P}_2\\text{O}_3$ \n**(b)(iii)** $\\text{P}_4\\text{O}_6$ \n**(b)(iv)** Simple molecular covalent substance with weak intermolecular forces (London dispersion / dipole-dipole) \n**(b)(v)** $\\Delta\\chi = 1.2$, $\\bar{\\chi} = 2.8$; polar covalent \n**(c)(i)** Central $\\text{P}$ with one lone pair single-bonded to three $\\text{Cl}$ atoms, each $\\text{Cl}$ having three lone pairs \n**(c)(ii)** $\\text{PCl}_3$: trigonal pyramid; $\\text{PCl}_5$: trigonal bipyramid \n**(c)(iii)** $107{}^\\circ\\text{--}100{}^\\circ$",
-  "msNotes": "(a)(i) 3rd shell orbitals must be drawn higher in energy than 2nd shell orbitals for M2. (a)(ii) The p-orbital must be aligned with any of the three axes and the node must be at or close to the origin. (a)(iii) Do not accept increase in atomic radius on its own for M1. (a)(iv) Award [2] for the correct final answer. (b)(ii) Award [1] for P2O3 if no working is shown. (b)(iii) Working must be shown. (c)(i) Accept any combination of lines and dots/crosses to represent electron pairs. (c)(iii) Actual bond angle in PCl3 is 100.3 degrees; accept any value in the range 100-107 degrees.",
-  "level": "HL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "November",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 1,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ1 November 2025.pdf",
-  "pdfPage": 3,
-  "msFile": "IB Chemistry HL Paper 2 TZ1 November 2025 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2025 November P2 TZ1 (HL) · Q1",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 23,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 21,
-  "questionType": "extended"
- },
- {
-  "id": "chem-hl-2025-November-P2-TZ1-Q2",
-  "subtopic": "S2.2",
-  "archetype": "Intermolecular Forces, Resonance & Hybridization",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q2_p7_fig1.png"
-  ],
-  "statementLatex": "Styrene has the chemical formula $\\text{C}_8\\text{H}_8$ and can be represented by the structures shown in the diagram (Structure A and Structure B). Structure A is the usual representation of styrene.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Describe what the circle represents in terms of bonding."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "The Styrene molecule is a derivative of benzene.\n\nState both a chemical and physical reason structure A is a better representation of benzene."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Styrene can undergo polymerization.\n\nDraw the structure of the polymer chain. Show three repeating units and state the type of polymerization that occurs."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Meaning of the circle in benzene",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "The circle represents a delocalised (cloud of) $\\pi$ electrons (or delocalised $\\pi$ bonds) shared equally around the six carbon atoms of the ring.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Chemical reason favouring Structure A",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "**Chemical reason (any one of the following):**\n- Benzene does not (easily) undergo (electrophilic) addition reactions.\n- Benzene undergoes electrophilic substitution reactions.\n- The enthalpy of hydrogenation of benzene is not $3\\times$ that of cyclohexene (it is less exothermic than $3\\times$ that of cyclohexene).\n- All $\\text{C}-\\text{C}$ bond energies in the ring are the same.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Physical reason favouring Structure A",
-    "marks": [
-     "MP2"
-    ],
-    "contentLatex": "**Physical reason (any one of the following):**\n- All carbon-carbon bond lengths in the ring are the same (intermediate between single and double bonds).\n- All bond angles in the ring are the same (or the benzene ring is planar).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Structure of polystyrene (three repeating units)",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Break the $\\text{C}=\\text{C}$ double bond of the vinyl group in three styrene monomers and link them into a saturated six-carbon backbone with continuation bonds at both ends:\n\n$$-\\text{CH}(\\text{C}_6\\text{H}_5)-\\text{CH}_2-\\text{CH}(\\text{C}_6\\text{H}_5)-\\text{CH}_2-\\text{CH}(\\text{C}_6\\text{H}_5)-\\text{CH}_2-$$\n\nWhen drawn as a full structural formula, show a chain of six $\\text{C}$ atoms joined by single bonds with open continuation bonds on the two terminal carbons, a phenyl ring ($-\\text{C}_6\\text{H}_5$, drawn with either a circle or alternating double bonds) attached to carbons 1, 3, and 5 (on either side of the backbone), and $\\text{H}$ atoms filling all remaining valences.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Type of polymerization",
-    "marks": [
-     "MP2"
-    ],
-    "contentLatex": "The reaction is **addition (polymerization)**, as the monomers join across their $\\text{C}=\\text{C}$ double bonds without the loss of any small molecules.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Delocalised (cloud of) $\\pi$ electrons / $\\pi$ bonds.\n\n**(b)** **Chemical:** e.g. undergoes electrophilic substitution rather than (electrophilic) addition (or enthalpy of hydrogenation is less exothermic than $3\\times$ that of cyclohexene / all $\\text{C}-\\text{C}$ bond energies are the same). **Physical:** all bond lengths are the same (or all bond angles are the same / molecule is planar).\n\n**(c)** Three repeating units $-\\text{CH}(\\text{C}_6\\text{H}_5)-\\text{CH}_2-\\text{CH}(\\text{C}_6\\text{H}_5)-\\text{CH}_2-\\text{CH}(\\text{C}_6\\text{H}_5)-\\text{CH}_2-$ with continuation bonds shown at both ends; **addition polymerization**.",
-  "msNotes": "For (a), $\\pi$/pi electrons or bonds must be mentioned; accept answers describing a resonance structure. For (b), award [1 max] for each property, and award [1 max] if the chemical and physical properties are reversed. For (c), accept either representation for the benzene ring, accept phenyl rings on either side of the polymer backbone, and both the correct structure and continuation bonds are required for the structure mark.",
-  "level": "HL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "November",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 2,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ1 November 2025.pdf",
-  "pdfPage": 7,
-  "msFile": "IB Chemistry HL Paper 2 TZ1 November 2025 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2025 November P2 TZ1 (HL) · Q2",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 24,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 5,
-  "questionType": "short"
- },
- {
-  "id": "chem-hl-2025-November-P2-TZ1-Q3",
-  "subtopic": "S3.2",
-  "secondarySubtopics": [
-   "R1.1",
-   "R1.2",
-   "R1.4",
-   "R2.1",
-   "R2.2",
-   "R2.3",
-   "R3.1",
-   "R3.2",
-   "R3.3",
-   "R3.4"
-  ],
-  "archetype": "Functional Groups, IUPAC Nomenclature & Structural/Stereoisomerism",
-  "difficulty": "Hard",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q3_p9_fig1.png",
-   "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q3_p14_fig1.png",
-   "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q3_p16_fig1.png"
-  ],
-  "statementLatex": "Nitrous acid, $\\text{HNO}_2$, is a weak acid which can be used to make acidic buffers.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "A $1.00\\ \\text{mol dm}^{-3}$ solution of nitrous acid was prepared. This solution contains two conjugate acid–base pairs.\n\nState the formulas of the conjugate acid and conjugate base in each pair."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 3,
-    "promptLatex": "This $1.00\\ \\text{mol dm}^{-3}$ solution of nitrous acid was used to prepare a buffer with $\\text{pH}\\ 3.00$.\n\nCalculate the concentration of the conjugate base of nitrous acid required to make this buffer. The $\\text{p}K_{\\text{a}}$ of nitrous acid is $3.25$."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 1,
-    "promptLatex": "State the oxidation state of nitrogen in nitrous acid, $\\text{HNO}_2$."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "Picric acid, carbolic acid and aspirin are trivial names of chemical substances. They can cause misunderstanding when communicating information internationally.\n\nOutline how modern chemists have improved communication when naming chemical substances."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "The molecule of aspirin, shown in the diagram, contains an ester functional group.\n\nState the names of the other two functional groups."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 2,
-    "promptLatex": "Ethyl ethanoate, $\\text{C}_4\\text{H}_8\\text{O}_2$ ($\\text{CH}_3\\text{CO}_2\\text{CH}_2\\text{CH}_3$), is another ester.\n\nDeduce the structure and name for a functional group isomer of ethyl ethanoate."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 2,
-    "promptLatex": "A catalyst, usually concentrated sulfuric acid, $\\text{H}_2\\text{SO}_4$, is used in the manufacture of this ester.\n\nExplain the action of a catalyst."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "Ethyl ethanoate can be produced by the reaction of ethanol with ethanoic acid. Both reactants can be synthesized from ethane through a series of reactions, the first of which is shown.\n\n$$\\text{C}_2\\text{H}_6\\text{(g)} + \\text{Cl}_2\\text{(g)} \\rightarrow \\text{C}_2\\text{H}_5\\text{Cl(g)} + \\text{HCl(g)}$$\n\nThe first step in this reaction, initiation, is given by the following equation.\n\n$$\\text{Cl}_2 \\rightarrow 2\\text{Cl}\\cdot$$\n\nState an essential condition for this reaction."
-   },
-   {
-    "label": "(c)(iii)",
-    "marks": 4,
-    "promptLatex": "Chloroethane is then converted into ethanol using aqueous potassium hydroxide, $\\text{KOH(aq)}$.\n\nExplain, using curly arrows, the mechanism of this reaction."
-   },
-   {
-    "label": "(c)(iv)",
-    "marks": 4,
-    "promptLatex": "Deduce the features of a high-resolution $^1\\text{H}$ NMR spectrum of ethanol, including the number of signals, their expected chemical shifts, integration traces and the splitting patterns."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 3,
-    "promptLatex": "The overall reaction for the synthesis of ethyl ethanoate from ethane is:\n\n$$2\\text{C}_2\\text{H}_6\\text{(g)} + \\text{Cl}_2\\text{(g)} + \\frac{3}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{C}_4\\text{H}_8\\text{O}_2\\text{(g)} + 2\\text{HCl(g)} + \\text{H}_2\\text{O(g)}$$\n\nCalculate the enthalpy change for the reaction, $\\Delta H$. Use section 12 of the data booklet."
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 1,
-    "promptLatex": "One student used bond enthalpy data and correctly calculated the enthalpy change for the reaction between ethanol and ethanoic acid as $0\\ \\text{kJ mol}^{-1}$. Another student used enthalpy of formation data and correctly calculated the enthalpy change for the same reaction as $-4\\ \\text{kJ mol}^{-1}$.\n\n$$\\text{C}_2\\text{H}_6\\text{O(l)} + \\text{C}_2\\text{H}_4\\text{O}_2\\text{(l)} \\rightleftharpoons \\text{C}_4\\text{H}_8\\text{O}_2\\text{(l)} + \\text{H}_2\\text{O(l)}$$\n\nExplain how the two students can carry out a calculation for the same reaction and obtain different results when both calculations are correct."
-   },
-   {
-    "label": "(d)(iii)",
-    "marks": 2,
-    "promptLatex": "Calculate the standard enthalpy change of formation, $\\Delta H^\\theta_{\\text{f}}$, in $\\text{kJ mol}^{-1}$, of ethyl ethanoate, $\\text{C}_4\\text{H}_8\\text{O}_2$. Use sections 1 and 13 of the data booklet and the value of $-4\\ \\text{kJ mol}^{-1}$ for the standard enthalpy change of reaction, $\\Delta H^\\theta_{\\text{r}}$."
-   },
-   {
-    "label": "(d)(iv)",
-    "marks": 1,
-    "promptLatex": "Calculate the standard entropy change, $\\Delta S^\\theta_{\\text{r}}$, in $\\text{J K}^{-1}\\text{ mol}^{-1}$, for this reaction. Use section 13 of the data booklet and $S^\\theta$ of ethyl ethanoate $= 259\\ \\text{J K}^{-1}\\text{ mol}^{-1}$."
-   },
-   {
-    "label": "(d)(v)",
-    "marks": 2,
-    "promptLatex": "Calculate the Gibbs energy change, $\\Delta G^\\theta$ in $\\text{kJ mol}^{-1}$, for this reaction under standard conditions. Use the value of $-4\\ \\text{kJ mol}^{-1}$ for $\\Delta H^\\theta_{\\text{r}}$ and your answer from (d)(iv). If you did not obtain an answer for (d)(iv) use $-10\\ \\text{J K}^{-1}\\text{ mol}^{-1}$, although this is not the correct answer. Use sections 1 and 4 of the data booklet."
-   },
-   {
-    "label": "(d)(vi)",
-    "marks": 2,
-    "promptLatex": "Explain the effect, if any, on the spontaneity of this reaction if the temperature was increased. Use section 1 of the data booklet."
-   },
-   {
-    "label": "(d)(vii)",
-    "marks": 2,
-    "promptLatex": "The progress of the reaction was followed until equilibrium was reached.\n\nSketch a graph on the axes shown in the diagram showing how the rates of the forward and reverse reactions change from the beginning of the reaction, until equilibrium has been reached."
-   },
-   {
-    "label": "(d)(viii)",
-    "marks": 2,
-    "promptLatex": "Determine the value of the equilibrium constant of this reaction at $60\\ {}^\\circ\\text{C}$. Use sections 1 and 2 of the data booklet and your answer to (d)(v). If you did not obtain an answer to (d)(v) use $\\Delta G^\\theta = -8.5\\ \\text{kJ mol}^{-1}$ although this is not the correct answer."
-   },
-   {
-    "label": "(e)(i)",
-    "marks": 3,
-    "promptLatex": "A student attempted to confirm the value for $K$ obtained in (d)(viii).\n\n$0.6$ moles each of ethanol and ethanoic acid reacted in the presence of an acid catalyst. The volume remained constant. After $10$ minutes, $0.2$ moles of ethanoic acid remained in the reaction mixture.\n\n$$K = \\frac{[\\text{C}_4\\text{H}_8\\text{O}_2][\\text{H}_2\\text{O}]}{[\\text{C}_2\\text{H}_6\\text{O}][\\text{C}_2\\text{H}_4\\text{O}_2]}$$\n\nDetermine the student's experimental value of $K$ under these conditions."
-   },
-   {
-    "label": "(e)(ii)",
-    "marks": 1,
-    "promptLatex": "Suggest a reason for the difference between the value of the equilibrium constant, $K$, determined from experimental values in (e)(i) and the correct value calculated for $K$, in (d)(viii).\n\nIf you did not obtain values for these, use $7.15$ for (d)(viii) and $3.75$ for (e)(i), although these are not the correct values."
-   },
-   {
-    "label": "(e)(iii)",
-    "marks": 1,
-    "promptLatex": "State the correct name for the value determined in (e)(i)."
-   },
-   {
-    "label": "(f)(i)",
-    "marks": 2,
-    "promptLatex": "Sketch the Maxwell–Boltzmann energy distribution curve for this reaction at $60\\ {}^\\circ\\text{C}$ on the axes shown in the diagram. Label the activation energy with and without a catalyst on the diagram."
-   },
-   {
-    "label": "(f)(ii)",
-    "marks": 1,
-    "promptLatex": "Sketch and label the second Maxwell–Boltzmann curve for the same reaction at room temperature, on the axes given in part (f)(i)."
-   },
-   {
-    "label": "(g)",
-    "marks": 2,
-    "promptLatex": "Calculate the atom economy for the synthesis of ethyl ethanoate by the reaction below. Use sections 1 and 7 of the data booklet.\n\n$$2\\text{C}_2\\text{H}_6\\text{(g)} + \\text{Cl}_2\\text{(g)} + \\frac{3}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{C}_4\\text{H}_8\\text{O}_2\\text{(l)} + 2\\text{HCl(aq)} + \\text{H}_2\\text{O(l)}$$"
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Identify the two conjugate acid–base pairs",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "In aqueous nitrous acid, the equilibrium is $\\text{HNO}_2\\text{(aq)} + \\text{H}_2\\text{O(l)} \\rightleftharpoons \\text{H}_3\\text{O}^+\\text{(aq)} + \\text{NO}_2^-\\text{(aq)}$.\n\n- **Pair 1:** Conjugate acid $\\text{H}_3\\text{O}^+\\text{(aq)}$ **AND** conjugate base $\\text{H}_2\\text{O(l)}$\n- **Pair 2:** Conjugate acid $\\text{HNO}_2\\text{(aq)}$ **AND** conjugate base $\\text{NO}_2^-\\text{(aq)}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Calculate the conjugate base concentration for the buffer",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
-    ],
-    "contentLatex": "**Method 1 (via $K_{\\text{a}}$):**\n\n$$K_{\\text{a}} = 10^{-\\text{p}K_{\\text{a}}} = 10^{-3.25} = 5.62 \\times 10^{-4}$$\n\n$$[\\text{H}^+] = 10^{-\\text{pH}} = 10^{-3.00} = 0.001\\ \\text{mol dm}^{-3}$$\n\n$$[\\text{A}^-] = \\frac{K_{\\text{a}}[\\text{HA}]}{[\\text{H}^+]} = \\frac{5.62 \\times 10^{-4} \\times 1.00}{0.001} = 0.562\\ \\text{mol dm}^{-3}$$\n\n**Alternative method (Henderson–Hasselbalch equation):**\n\n$$\\text{pH} = \\text{p}K_{\\text{a}} + \\log_{10}\\left(\\frac{[\\text{salt}]}{[\\text{acid}]}\\right)$$\n\n$$\\log_{10}\\left(\\frac{[\\text{salt}]}{[\\text{acid}]}\\right) = 3.00 - 3.25 = -0.25 \\implies \\frac{[\\text{salt}]}{[\\text{acid}]} = 10^{-0.25} = 0.562$$\n\n$$[\\text{A}^-] = 0.562 \\times 1.00 = 0.562\\ \\text{mol dm}^{-3}$$",
-    "gdcTip": "Keep full precision for $10^{-3.25}$ ($5.6234 \\times 10^{-4}$) before rounding the final concentration to 3 significant figures."
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "State the oxidation state of nitrogen in HNO2",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Assigning $\\text{H} = +1$ and $\\text{O} = -2$ in neutral $\\text{HNO}_2$: $(+1) + x + 2(-2) = 0 \\implies x = +3$.\n\nOxidation state of nitrogen: **$+3$**",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Outline IUPAC systematic naming",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- Chemists use **IUPAC** (an international system to name substances / systematic naming).\n- Names are **based on their structure** (following agreed rules based on molecular structure).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Identify the other two functional groups in aspirin",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "From the structure of aspirin shown in the diagram, apart from the ester group, the two functional groups are:\n\n- **carboxyl**\n- **phenyl** (ring)",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Deduce a functional group isomer of ethyl ethanoate",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "A carboxylic acid with molecular formula $\\text{C}_4\\text{H}_8\\text{O}_2$ is a functional group isomer of ethyl ethanoate:\n\n- **Structure:** $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{COOH}$ (drawn as a full structural or skeletal formula showing the four-carbon chain and $-\\text{COOH}$ group)\n- **Name:** **butanoic acid**\n\n*(Any other valid non-ester structural isomer of $\\text{C}_4\\text{H}_8\\text{O}_2$, such as $2$-methylpropanoic acid, is also acceptable.)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Explain the action of a catalyst",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- A catalyst **increases the rate of reaction**.\n- It **lowers the activation energy** by providing an **alternative/lower energy pathway**, so a **greater number of particles have energy greater than the activation energy**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "State an essential condition for initiation",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Homolytic fission of $\\text{Cl}_2$ requires **ultraviolet / UV (light)** *(or sunlight / heat)*.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(iii)",
-    "title": "Explain the SN2 nucleophilic substitution mechanism",
-    "marks": [
-     "M1",
-     "M2",
-     "M3",
-     "M4"
-    ],
-    "contentLatex": "Chloroethane undergoes an $\\text{S}_{\\text{N}}2$ nucleophilic substitution with hydroxide ions:\n\n$$\\text{Cl}-\\text{CH}_2(\\text{CH}_3) + \\text{:OH}^- \\longrightarrow \\left[\\text{Cl}\\cdots\\text{CH}_2(\\text{CH}_3)\\cdots\\text{OH}\\right]^- \\longrightarrow \\text{CH}_3\\text{CH}_2\\text{OH} + \\text{Cl}^-$$\n\n- **M1:** Curly arrow going from the lone pair/negative charge on $\\text{O}$ in $\\text{HO}^-$ to the $\\text{C}$ atom bonded to $\\text{Cl}$.\n- **M2:** Curly arrow from the $\\text{C}-\\text{Cl}$ bond to $\\text{Cl}$.\n- **M3:** Transition state enclosed in square brackets showing an overall **negative charge** AND **partial bonds** ($\\text{Cl}\\cdots\\text{C}\\cdots\\text{OH}$).\n- **M4:** Formation of organic product $\\text{CH}_3\\text{CH}_2\\text{OH}$ **AND** $\\text{Cl}^-$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(iv)",
-    "title": "Deduce the 1H NMR spectrum features of ethanol",
-    "marks": [
-     "M1",
-     "M2",
-     "M3",
-     "M4"
-    ],
-    "contentLatex": "Ethanol ($\\text{CH}_3\\text{CH}_2\\text{OH}$) has three distinct proton environments:\n\n- **Number of signals:** $3$\n- **Chemical shift (ppm) range of each signal:**\n  - $-\\text{CH}_3$: $0.9\\text{–}1.0\\ \\text{ppm}$\n  - $-\\text{CH}_2-$: $3.3\\text{–}3.7\\ \\text{ppm}$\n  - $-\\text{OH}$: $1.0\\text{–}6.0\\ \\text{ppm}$\n- **Integration traces:** $3$ ($-\\text{CH}_3$) **AND** $2$ ($-\\text{CH}_2-$) **AND** $1$ ($-\\text{OH}$)\n- **Splitting pattern expected:**\n  - $-\\text{CH}_3$: **triplet** / $3$\n  - $-\\text{CH}_2-$: **quartet** / quadruplet / $4$ / multiplet\n  - $-\\text{OH}$: **(broad) singlet** / $1$ *(or triplet / $3$ if pure/dry)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Calculate ΔH using bond enthalpies",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
-    ],
-    "contentLatex": "**Alternative 1 (only bonds broken and formed):**\n\n- **Bonds broken:** $\\frac{3}{2}(\\text{O}=\\text{O}) + 4(\\text{C}-\\text{H}) + (\\text{Cl}-\\text{Cl})$\n  $$= 1.5(498) + 4(414) + 242 = 2645\\ \\text{kJ mol}^{-1}$$\n- **Bonds formed:** $(\\text{C}=\\text{O}) + 2(\\text{C}-\\text{O}) + 2(\\text{H}-\\text{O}) + 2(\\text{H}-\\text{Cl})$\n  $$= 804 + 2(358) + 2(463) + 2(431) = 3308\\ \\text{kJ mol}^{-1}$$\n- **Enthalpy change:**\n  $$\\Delta H = \\sum \\text{bonds broken} - \\sum \\text{bonds formed} = 2645 - 3308 = -663\\ \\text{kJ mol}^{-1}$$\n\n**Alternative 2 (breaking and forming all bonds):**\n\n- **Bonds broken:** $12(414) + 2(346) + 242 + 1.5(498) = 6649\\ \\text{kJ mol}^{-1}$\n- **Bonds formed:** $8(414) + 804 + 2(358) + 2(346) + 2(431) + 2(463) = 7312\\ \\text{kJ mol}^{-1}$\n- **Enthalpy change:** $\\Delta H = 6649 - 7312 = -663\\ \\text{kJ mol}^{-1}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Explain the difference between bond enthalpy and ΔHf calculations",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Any one of the following explanations:\n\n- **Bond enthalpy values are averages** / not specific to this reaction.\n- **OR** **Bond enthalpies apply to gases**, whereas this reaction involves **liquids**.\n- **OR** The second set of data ($\\Delta H^\\theta_{\\text{f}}$) was **specific to the reaction** (including the liquid states).",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(iii)",
-    "title": "Calculate the standard enthalpy of formation of ethyl ethanoate",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Using $\\Delta H^\\theta_{\\text{r}} = \\sum \\Delta H^\\theta_{\\text{f}}(\\text{products}) - \\sum \\Delta H^\\theta_{\\text{f}}(\\text{reactants})$ and section 13 of the data booklet ($\\Delta H^\\theta_{\\text{f}}[\\text{H}_2\\text{O(l)}] = -286$, $\\Delta H^\\theta_{\\text{f}}[\\text{C}_2\\text{H}_6\\text{O(l)}] = -278$, $\\Delta H^\\theta_{\\text{f}}[\\text{C}_2\\text{H}_4\\text{O}_2\\text{(l)}] = -484\\ \\text{kJ mol}^{-1}$):\n\n$$-4 = \\Delta H^\\theta_{\\text{f}}(\\text{ester}) + (-286) - (-278 + (-484))$$\n\n$$\\Delta H^\\theta_{\\text{f}}(\\text{ester}) = -4 + 286 - 278 - 484 = -480\\ \\text{kJ mol}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(iv)",
-    "title": "Calculate the standard entropy change ΔSθr",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Using $\\Delta S^\\theta_{\\text{r}} = \\sum S^\\theta(\\text{products}) - \\sum S^\\theta(\\text{reactants})$ with $S^\\theta[\\text{H}_2\\text{O(l)}] = 70$, $S^\\theta[\\text{C}_2\\text{H}_6\\text{O(l)}] = 161$, and $S^\\theta[\\text{C}_2\\text{H}_4\\text{O}_2\\text{(l)}] = 160\\ \\text{J K}^{-1}\\text{ mol}^{-1}$:\n\n$$\\Delta S^\\theta_{\\text{r}} = 70 + 259 - (161 + 160) = 8\\ \\text{J K}^{-1}\\text{ mol}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(v)",
-    "title": "Calculate ΔGθ under standard conditions",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- **Convert to common units:** $\\Delta S^\\theta_{\\text{r}} = 8\\ \\text{J K}^{-1}\\text{ mol}^{-1} = 0.008\\ \\text{kJ K}^{-1}\\text{ mol}^{-1}$, and standard temperature $T = 298\\ \\text{K}$.\n- **Calculate $\\Delta G^\\theta$:**\n  $$\\Delta G^\\theta = \\Delta H^\\theta - T\\Delta S^\\theta = -4\\ \\text{kJ mol}^{-1} - (298\\ \\text{K} \\times 0.008\\ \\text{kJ K}^{-1}\\text{ mol}^{-1}) = -6.4\\ \\text{kJ mol}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(vi)",
-    "title": "Explain the effect of increasing temperature on spontaneity",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Since $\\Delta G = \\Delta H - T\\Delta S$ and $\\Delta S^\\theta_{\\text{r}} = +8\\ \\text{J K}^{-1}\\text{ mol}^{-1} > 0$:\n\n- The $-T\\Delta S$ term becomes **more negative**, so $\\Delta G$ becomes **more negative**.\n- Therefore, there is an **increase in spontaneity** (feasibility) as temperature is increased.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(vii)",
-    "title": "Sketch rate vs time graph for forward and reverse reactions",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "On the axes provided in the diagram:\n\n- **Shape and endpoint:** Two curves (or straight lines from their starting points) approaching each other and **finishing at the same horizontal rate** once equilibrium is reached.\n- **Labels:** The **top line** (starting at a positive rate and decreasing) is labelled **forward reaction**, and the **lower line** (starting at zero and increasing) is labelled **reverse reaction**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(viii)",
-    "title": "Determine the equilibrium constant K at 60 °C",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Convert temperature to Kelvin: $T = 60 + 273 = 333\\ \\text{K}$, and $\\Delta G^\\theta = -6400\\ \\text{J mol}^{-1}$. Using $\\Delta G^\\theta = -RT\\ln K$:\n\n$$\\ln K = \\frac{\\Delta G^\\theta}{-RT} = \\frac{-6400\\ \\text{J mol}^{-1}}{-8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1} \\times 333\\ \\text{K}} = 2.313$$\n\n$$K = e^{2.313} = 10.10$$",
-    "gdcTip": "Remember to convert $\\Delta G^\\theta$ from $\\text{kJ mol}^{-1}$ to $\\text{J mol}^{-1}$ ($\\times 1000$) to match $R = 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1}$, and convert $60\\ {}^\\circ\\text{C}$ to $333\\ \\text{K}$."
-   },
-   {
-    "part": "(e)(i)",
-    "title": "Determine the student's experimental value of K",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
-    ],
-    "contentLatex": "Since $0.6\\ \\text{mol}$ of ethanoic acid initially reacted and $0.2\\ \\text{mol}$ remained, $0.4\\ \\text{mol}$ reacted. By $1:1:1:1$ stoichiometry:\n\n- **Moles after 10 minutes:**\n  - ethanol $= 0.6 - 0.4 = 0.2\\ \\text{mol}$\n  - ethanoic acid $= 0.2\\ \\text{mol}$\n  - ethyl ethanoate $= 0.4\\ \\text{mol}$\n  - water $= 0.4\\ \\text{mol}$\n- **Substitute into the expression** (volume $V$ cancels because there are equal moles on numerator and denominator):\n  $$K = \\frac{0.4^2}{0.2^2} = \\frac{0.16}{0.04} = 4.0$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(ii)",
-    "title": "Suggest a reason for the difference in K values",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "The experimental value in (e)(i) is lower than the theoretical value in (d)(viii) because **insufficient time was given for equilibrium to be reached**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(iii)",
-    "title": "State the name of the value determined in (e)(i)",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "The value determined before equilibrium is reached is the **reaction quotient** ($Q$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(i)",
-    "title": "Sketch and label the Maxwell–Boltzmann curve at 60 °C",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "On the axes provided in the diagram:\n\n- **Curve:** Asymmetric bell-shaped curve **starting at the origin** $(0, 0)$ and approaching the $x$-axis asymptotically at high kinetic energy **without touching the $x$-axis**.\n- **Activation energies:** Two vertical lines/labels on the kinetic energy ($x$) axis with **$(E_{\\text{a}})_{\\text{catalysed}} < (E_{\\text{a}})_{\\text{uncatalysed}}$**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)(ii)",
-    "title": "Sketch and label the Maxwell–Boltzmann curve at room temperature",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "On the same axes as part (f)(i), draw and label a second curve (room temperature) starting at the origin with its **peak higher AND shifted to the left**, crossing the $60\\ {}^\\circ\\text{C}$ curve and **decreasing below it at high kinetic energy** (without touching the $x$-axis).",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)",
-    "title": "Calculate the atom economy for ethyl ethanoate synthesis",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Using data booklet molar masses ($\\text{C} = 12.01$, $\\text{H} = 1.01$, $\\text{O} = 16.00$, $\\text{Cl} = 35.45\\ \\text{g mol}^{-1}$):\n\n- **Molar mass of desired product ($\\text{C}_4\\text{H}_8\\text{O}_2$):**\n  $$4(12.01) + 8(1.01) + 2(16.00) = 88.12\\ \\text{g mol}^{-1}$$\n- **Total molar mass of reactants ($2\\text{C}_2\\text{H}_6 + \\text{Cl}_2 + \\frac{3}{2}\\text{O}_2$):**\n  $$2(30.08) + 70.90 + 1.5(32.00) = 179.06\\ \\text{g mol}^{-1}$$\n- **Atom economy:**\n  $$\\text{Atom economy} = \\frac{88.12}{179.06} \\times 100\\% = 49.21\\%$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** $\\text{H}_3\\text{O}^+\\text{(aq)} / \\text{H}_2\\text{O(l)}$ and $\\text{HNO}_2\\text{(aq)} / \\text{NO}_2^-\\text{(aq)}$; **(a)(ii)** $0.562\\ \\text{mol dm}^{-3}$; **(a)(iii)** $+3$; **(b)(i)** IUPAC systematic naming based on structure; **(b)(ii)** carboxyl and phenyl ring; **(b)(iii)** butanoic acid ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{COOH}$); **(c)(i)** increases rate by lowering $E_{\\text{a}}$ via an alternative pathway; **(c)(ii)** UV light; **(c)(iii)** $\\text{S}_{\\text{N}}2$ mechanism with $\\text{HO}^-$ attack, transition state $[\\text{Cl}\\cdots\\text{C}\\cdots\\text{OH}]^-$, products $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{Cl}^-$; **(c)(iv)** $3$ signals ($0.9\\text{–}1.0$, $3.3\\text{–}3.7$, $1.0\\text{–}6.0\\ \\text{ppm}$), integration $3:2:1$, triplet, quartet, broad singlet; **(d)(i)** $-663\\ \\text{kJ mol}^{-1}$; **(d)(ii)** bond enthalpies are averages / for gases rather than liquids; **(d)(iii)** $-480\\ \\text{kJ mol}^{-1}$; **(d)(iv)** $8\\ \\text{J K}^{-1}\\text{ mol}^{-1}$; **(d)(v)** $-6.4\\ \\text{kJ mol}^{-1}$; **(d)(vi)** spontaneity increases; **(d)(vii)** curves converging to equal rate; **(d)(viii)** $10.10$; **(e)(i)** $4.0$; **(e)(ii)** insufficient time to reach equilibrium; **(e)(iii)** reaction quotient ($Q$); **(f)(i)–(ii)** Maxwell–Boltzmann curves at $60\\ {}^\\circ\\text{C}$ and room temperature with $(E_{\\text{a}})_{\\text{catalysed}} < (E_{\\text{a}})_{\\text{uncatalysed}}$; **(g)** $49.21\\%$",
-  "msNotes": "In (a)(ii), award [3] for correct final answer. In (a)(iii), accept (III); do not accept 3+ or 3. In (b)(ii), do not accept carboxylic acid / benzene / aromatic ring. In (b)(iii), accept any valid non-ester isomer of C4H8O2; do not accept molecular formula for M1. In (c)(ii), accept sunlight or heat; do not accept light alone. In (c)(iii), accept curly arrow from C-Cl bond to Cl either in chloroethane or in the transition state; award [3 max] for SN1; do not award M3 if an OH---C connection is drawn in the wrong place. In (c)(iv), accept shifts and splitting patterns in any order. In (d)(i), award [2 max] for +663 kJ mol^-1. In (d)(iii), award [1] for +480 kJ mol^-1. In (d)(v)-(vi), if -10 J K^-1 mol^-1 is carried forward from (d)(iv), ΔGθ = -1.0 kJ mol^-1 and spontaneity decreases with temperature. In (d)(vii), do not accept reactants/products or formulas in place of forward/reverse. In (d)(viii), if -8.5 kJ mol^-1 is used, K = 21.58. In (f)(ii), do not award mark if curve crosses x-axis or rises above the 60 °C curve at high energy.",
-  "level": "HL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "November",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 3,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ1 November 2025.pdf",
-  "pdfPage": 8,
-  "msFile": "IB Chemistry HL Paper 2 TZ1 November 2025 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2025 November P2 TZ1 (HL) · Q3",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 25,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 48,
-  "questionType": "extended"
- },
- {
-  "id": "chem-hl-2025-November-P2-TZ1-Q4",
-  "subtopic": "S3.2",
-  "archetype": "Spectroscopic Identification (MS, IR, 1H NMR & IHD)",
-  "difficulty": "Hard",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q4_p17_fig1.png",
-   "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q4_p18_fig1.png"
-  ],
-  "statementLatex": "Another ester was made following a similar reaction sequence.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "(a) The infrared spectrum of the final product is shown in the first diagram.\n\n(i) Deduce the identity of two peaks that confirm the product is an ester. Use section 20 of the data booklet.\n\nPeak 1 wavenumber: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ bond: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\nPeak 2 wavenumber: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ bond: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_"
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Deduce the absorption ranges and the bond(s) responsible for these absorptions that would be present in the IR spectra of alcohols and the carboxylic acids but not in the IR spectrum in part (a). Use section 20 of the data booklet."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "(b) The mass spectrum shows a molecular ion peak with $m/z\\ 102$.\n\n(i) Deduce the molecular formula of this ester if it contains no multiple $\\text{C–C}$ bonds or rings. Use section 7 of the data booklet."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "The high-resolution $^1\\text{H}$ NMR spectrum of the ester is shown in the second diagram. The integration is indicated above the signals on the trace.\n\n(ii) Deduce the identity of the ester. Use section 21 on the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Identify the ester IR absorptions",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "From section 20 of the data booklet and the IR spectrum in the first diagram, an ester is confirmed by the presence of both a carbonyl group and a carbon-oxygen single bond:\n\n- **Peak 1 wavenumber:** $1700 - 1750\\ \\text{cm}^{-1}$ **AND** **bond:** $\\text{C=O}$ (carbonyl)\n- **Peak 2 wavenumber:** $1050 - 1410\\ \\text{cm}^{-1}$ **AND** **bond:** $\\text{C–O}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Identify absent O–H absorptions",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Alcohols and carboxylic acids contain hydroxyl groups whose hydrogen-bonded $\\text{O–H}$ stretching absorptions (section 20 of the data booklet) are absent from the ester spectrum:\n\n- $3200 - 3600\\ \\text{cm}^{-1}$ (alcohol $\\text{O–H}$) **AND** $2500 - 3000\\ \\text{cm}^{-1}$ (carboxylic acid $\\text{O–H}$)\n- **AND** (hydrogen bonded) $\\text{O–H}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Deduce the molecular formula from m/z 102",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "An ester functional group ($-\\text{COO}-$) contains $2$ oxygen atoms, with total atomic mass $2 \\times 16 = 32$ (from section 7 of the data booklet). Subtracting the mass of the two oxygen atoms from the molecular ion mass gives the mass of carbon and hydrogen:\n\n$$102 - 32 = 70$$\n\nSince the ester contains one $\\text{C=O}$ double bond and no multiple $\\text{C–C}$ bonds or rings, its general formula is $\\text{C}_n\\text{H}_{2n}\\text{O}_2$, so $12n + 2n = 14n = 70 \\implies n = 5$.\n\nTherefore, the molecular formula is $\\text{C}_5\\text{H}_{10}\\text{O}_2$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Deduce the ester structure from the 1H NMR spectrum",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "The $^1\\text{H}$ NMR spectrum in the second diagram shows four distinct proton environments in an integration ratio of $2:2:3:3$:\n\n- Quartet at $\\approx 4.0\\ \\text{ppm}$ (integration $2$) and triplet at $\\approx 1.2\\ \\text{ppm}$ (integration $3$): indicates an $-\\text{OCH}_2\\text{CH}_3$ (ethyl) group attached to the ester oxygen.\n- Quartet at $\\approx 2.4\\ \\text{ppm}$ (integration $2$) and triplet at $\\approx 1.1\\ \\text{ppm}$ (integration $3$): indicates a $\\text{CH}_3\\text{CH}_2\\text{C(=O)}-$ (propanoyl) group.\n\nCombining these fragments gives **ethyl propanoate**, $\\text{CH}_3\\text{CH}_2\\text{COOCH}_2\\text{CH}_3$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** Peak 1: $1700 - 1750\\ \\text{cm}^{-1}$, $\\text{C=O}$ (carbonyl); Peak 2: $1050 - 1410\\ \\text{cm}^{-1}$, $\\text{C–O}$.\n\n**(a)(ii)** $3200 - 3600\\ \\text{cm}^{-1}$ and $2500 - 3000\\ \\text{cm}^{-1}$, (hydrogen bonded) $\\text{O–H}$.\n\n**(b)(i)** $\\text{C}_5\\text{H}_{10}\\text{O}_2$.\n\n**(b)(ii)** Ethyl propanoate ($\\text{CH}_3\\text{CH}_2\\text{COOCH}_2\\text{CH}_3$).",
-  "msNotes": "**(a)(i)** Allow word descriptions for the bonds (e.g., \"carbon oxygen double bond\"). Accept any order. Accept any value in the given range.\n\n**(b)(i)** Any calculation that demonstrates $2$ $\\text{O}$ atoms present is credited for M1. Award [2] for correct final formula; allow any representation of the structure.\n\n**(b)(ii)** Allow any correct structural representation of the ester.",
-  "level": "HL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "November",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 4,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ1 November 2025.pdf",
-  "pdfPage": 17,
-  "msFile": "IB Chemistry HL Paper 2 TZ1 November 2025 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2025 November P2 TZ1 (HL) · Q4",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 25,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 6,
-  "questionType": "short"
- },
- {
-  "id": "chem-hl-2025-November-P2-TZ1-Q5",
-  "subtopic": "R3.2",
-  "archetype": "Voltaic Cells, Standard Electrode Potentials & Electrolysis",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q5_p19_fig1.png"
-  ],
-  "statementLatex": "Transition elements are known for having multiple oxidation states, forming coloured compounds and acting as catalysts. The existence of variable oxidation states means many are used in rechargeable batteries, also known as secondary cells.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "A common rechargeable battery is the nickel-cadmium, NiCd, battery where the two reactions during discharge are as follows.\n\n$$\\text{Cd(s)} + 2\\text{OH}^-\\text{(aq)} \\rightleftharpoons \\text{Cd(OH)}_2\\text{(s)} + 2\\text{e}^-$$\n\n$$2\\text{NiO(OH)(s)} + 2\\text{H}_2\\text{O(l)} + 2\\text{e}^- \\rightleftharpoons 2\\text{Ni(OH)}_2\\text{(s)} + 2\\text{OH}^-\\text{(aq)}$$\n\nDeduce the overall cell equation."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 3,
-    "promptLatex": "Simple cells rely on differences in standard electrode potential values between different elements and their ions. The diagram shows an incomplete setup for measuring a cell potential between $\\text{Mn}^{2+}\\text{(aq)}/\\text{Mn}$ and $\\text{Ni}^{2+}\\text{(aq)}/\\text{Ni}$ half-cells.\n\nDraw the missing components and fully label the diagram to show how the cell potential can be measured."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 1,
-    "promptLatex": "Calculate the standard cell potential, $E^\\circ_{\\text{cell}}$, for this cell. Use section 19 of the data booklet."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "A different combination of half-cells produced a calculated value of Gibbs energy change, $\\Delta G^\\circ$, of $-570.3\\ \\text{kJ mol}^{-1}$. The cell involved the transfer of one electron between the electrodes.\n\nDeduce the half-cells involved in this battery. Use sections 1, 2 and 19 of the data booklet."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Chromium, $\\text{Cr}$, is a transition metal that produces a shiny surface and is used in the automobile industry. The chromium is deposited onto a base metal in an electrolytic cell.\n\nAnnotate the table, with ticks, to show the direction and place of movement of the species shown.\n\n| Species | Direction: Towards cathode | Direction: Towards anode | Place: In the wires | Place: Through the electrolyte |\n| :--- | :---: | :---: | :---: | :---: |\n| Electrons | | | | |\n| $\\text{Cr}^{3+}$ ions | | | | |"
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Combine the two half-equations",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Add the oxidation and reduction half-equations together. Both involve $2\\text{e}^-$ and $2\\text{OH}^-\\text{(aq)}$ on opposite sides, so these cancel out:\n\n$$2\\text{NiO(OH)(s)} + 2\\text{H}_2\\text{O(l)} + \\text{Cd(s)} \\rightarrow \\text{Cd(OH)}_2\\text{(s)} + 2\\text{Ni(OH)}_2\\text{(s)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Complete and label the voltaic cell diagram",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
-    ],
-    "contentLatex": "- **M1 (Salt bridge):** Draw a salt bridge connecting the two beakers so that both ends dip into the solutions, and label it as the **salt bridge**.\n- **M2 (External circuit):** Draw wires connected to both electrodes with a **voltmeter** (labelled $\\text{V}$ or voltmeter) in the external circuit.\n- **M3 (Electrodes and electrolyte ions):** From Section 19 of the data booklet, $E^\\circ(\\text{Mn}^{2+}/\\text{Mn}) = -1.18\\ \\text{V}$ and $E^\\circ(\\text{Ni}^{2+}/\\text{Ni}) = -0.26\\ \\text{V}$. Since $\\text{Mn}^{2+}/\\text{Mn}$ has the more negative reduction potential, $\\text{Mn}$ is oxidized at the anode and $\\text{Ni}^{2+}$ is reduced at the cathode. Label the **Anode** (left) electrode as $\\text{Mn}$ and its solution as $\\text{Mn}^{2+}\\text{(aq)}$; label the **Cathode** (right) electrode as $\\text{Ni}$ and its solution as $\\text{Ni}^{2+}\\text{(aq)}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Calculate the standard cell potential",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Using the standard electrode potentials from Section 19 of the data booklet:\n\n$$E^\\circ_{\\text{cell}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}} = (-0.26\\ \\text{V}) - (-1.18\\ \\text{V}) = 0.92\\ \\text{V}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Convert Gibbs energy to joules and calculate the cell potential",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Using $\\Delta G^\\circ = -nFE^\\circ_{\\text{cell}}$ (Section 1 of the data booklet) with $n = 1$, $F = 96500\\ \\text{C mol}^{-1}$ (Section 2), and $\\Delta G^\\circ = -570.3\\ \\text{kJ mol}^{-1} = -570300\\ \\text{J mol}^{-1}$:\n\n$$-570300 = -1 \\times 96500 \\times E^\\circ_{\\text{cell}}$$\n\n$$E^\\circ_{\\text{cell}} = \\frac{570300}{96500} = 5.91\\ \\text{V}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Identify the two half-cells from Section 19",
-    "marks": [
-     "M3"
-    ],
-    "contentLatex": "Find two one-electron half-cells in Section 19 whose reduction potentials differ by $5.91\\ \\text{V}$:\n- $E^\\circ(\\text{F}_2/\\text{F}^-) = +2.87\\ \\text{V}$\n- $E^\\circ(\\text{Li}^+/\\text{Li}) = -3.04\\ \\text{V}$\n\n$$E^\\circ_{\\text{cell}} = 2.87 - (-3.04) = 5.91\\ \\text{V}$$\n\nThe two half-cells involved are:\n\n$$\\frac{1}{2}\\text{F}_2 + \\text{e}^- \\rightleftharpoons \\text{F}^- \\quad \\text{and} \\quad \\text{Li} \\rightleftharpoons \\text{Li}^+ + \\text{e}^-$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Determine direction and place of movement in an electrolytic cell",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "In an electrolytic cell, reduction occurs at the cathode ($\\text{Cr}^{3+}\\text{(aq)} + 3\\text{e}^- \\rightarrow \\text{Cr(s)}$). Therefore, electrons flow through the external wires towards the cathode, and $\\text{Cr}^{3+}$ cations migrate through the electrolyte towards the cathode:\n\n| Species | Direction: Towards cathode | Direction: Towards anode | Place: In the wires | Place: Through the electrolyte |\n| :--- | :---: | :---: | :---: | :---: |\n| Electrons | Tick | | Tick | |\n| $\\text{Cr}^{3+}$ ions | Tick | | | Tick |",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** $2\\text{NiO(OH)(s)} + 2\\text{H}_2\\text{O(l)} + \\text{Cd(s)} \\rightarrow \\text{Cd(OH)}_2\\text{(s)} + 2\\text{Ni(OH)}_2\\text{(s)}$\n\n**(a)(ii)** Salt bridge dipping into both solutions; voltmeter connected by wires to both electrodes; anode labelled $\\text{Mn}$ in $\\text{Mn}^{2+}\\text{(aq)}$ and cathode labelled $\\text{Ni}$ in $\\text{Ni}^{2+}\\text{(aq)}$.\n\n**(a)(iii)** $0.92\\ \\text{V}$\n\n**(b)** $E^\\circ_{\\text{cell}} = 5.91\\ \\text{V}$; half-cells are $\\frac{1}{2}\\text{F}_2 + \\text{e}^- \\rightleftharpoons \\text{F}^-$ and $\\text{Li} \\rightleftharpoons \\text{Li}^+ + \\text{e}^-$.\n\n**(c)** Electrons: towards cathode, in the wires. $\\text{Cr}^{3+}$ ions: towards cathode, through the electrolyte.",
-  "msNotes": "(a)(i) Accept equilibrium arrows.\n(a)(ii) Ignore any electron flow or standard conditions. Salt bridge must be in contact with the solutions for M1. Wires must be connected for M2.\n(b) Award [3] if correct half-cells are identified and evidence of a calculation is seen. M1 is for conversion to J and correct value of n; M2 is for 5.91 V; accept named half-cells or cell notation for M3.\n(c) Any two correct ticks award [1]; all four correct ticks award [2].",
-  "level": "HL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "November",
-  "paper": "P2",
-  "tz": "TZ1",
-  "qnum": 5,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ1 November 2025.pdf",
-  "pdfPage": 19,
-  "msFile": "IB Chemistry HL Paper 2 TZ1 November 2025 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2025 November P2 TZ1 (HL) · Q5",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 28,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 10,
-  "questionType": "extended"
- }
+  {
+    "id": "chem-hl-2025-November-P1B-TZ1-Q1",
+    "subtopic": "R3.1",
+    "secondarySubtopics": [
+      "S1.4"
+    ],
+    "archetype": "Ka/Kb Calculations, pH Curves, Indicators & Buffer Solutions",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2025-November-P1B-TZ1_Q1_p3_fig1.png"
+    ],
+    "statementLatex": "A student needed to make $500.0\\ \\text{cm}^3$ of a $0.2500\\ \\text{mol dm}^{-3}$ solution of sodium hydroxide, $\\text{NaOH}$, from the solid for a titration.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Calculate the mass of sodium hydroxide needed."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Describe the process of preparing a standard solution from a solid using a volumetric flask."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "A $10.00\\ \\text{cm}^3$ sample of the sodium hydroxide solution was titrated with $0.2000\\ \\text{mol dm}^{-3}$ solution of hydrochloric acid, $\\text{HCl(aq)}$. The initial and final burette readings are shown in the diagram.\n\nDetermine the actual concentration of the sodium hydroxide solution for this titration trial. Record the initial and final volume in the data table to the correct number of significant figures.\n\n| | NaOH trial |\n| --- | --- |\n| Initial volume / $\\text{cm}^3$ | |\n| Final volume / $\\text{cm}^3$ | |\n| Volume used / $\\text{cm}^3$ | |"
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Calculate the percentage error for the concentration of the sodium hydroxide based on the calculation from (c) and the intended value of $0.2500\\ \\text{mol dm}^{-3}$.\n\nIf you did not determine a concentration value for (c) use $0.2155\\ \\text{mol dm}^{-3}$ although this is not the correct answer."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "Explain why the sodium hydroxide solution must be standardized. Assume there are no systematic errors."
+      },
+      {
+        "label": "(f)(i)",
+        "marks": 1,
+        "promptLatex": "The standardized sodium hydroxide solution from (c) was used to titrate a propanoic acid solution of unknown concentration.\n\nCalculate the concentration of the propanoic acid if $15.00\\ \\text{cm}^3$ of its solution was neutralized with $20.00\\ \\text{cm}^3$ of standardized sodium hydroxide.\n\nIf you did not determine the concentration of sodium hydroxide in part (c), use $0.2155\\ \\text{mol dm}^{-3}$ although this is not the correct answer."
+      },
+      {
+        "label": "(f)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine the pH of the propanoic acid from (f)(i). Propanoic acid has a $\\text{p}K_\\text{a}$ of $4.87$.\n\nIf you did not determine a concentration for the propanoic acid in (f)(i) use $0.2755\\ \\text{mol dm}^{-3}$ although this is not the correct answer."
+      },
+      {
+        "label": "(f)(iii)",
+        "marks": 3,
+        "promptLatex": "Evaluate the use of an indicator versus a pH probe to determine the end point of the titration of propanoic acid with sodium hydroxide."
+      },
+      {
+        "label": "(f)(iv)",
+        "marks": 1,
+        "promptLatex": "State the name of an indicator which could be used for the titration of propanoic acid with sodium hydroxide using section 18 of the data booklet."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate Mass of NaOH",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Convert volume to $\\text{dm}^3$ ($500.0\\ \\text{cm}^3 = 0.5000\\ \\text{dm}^3$) and multiply by concentration and molar mass ($M(\\text{NaOH}) = 40.00\\ \\text{g mol}^{-1}$):\n\n$$m(\\text{NaOH}) = 0.5000\\ \\text{dm}^3 \\times 0.2500\\ \\text{mol dm}^{-3} \\times 40.00\\ \\text{g mol}^{-1} = 5.000\\ \\text{g}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Procedure for Preparing a Standard Solution",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "Any three of the following four points (distilled/deionized/pure water must be mentioned at least once):\n\n- Fully dissolve the $\\text{NaOH}$ solid in distilled/deionized/pure water (in a beaker).\n- Transfer the solution with washings (rinsings) into the volumetric flask.\n- Fill up to the graduation line/mark with distilled/deionized/pure water.\n- Stopper the flask and invert several times / shake / homogenize the solution.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Record Burette Readings and Calculate Concentration",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** Read the bottom of the meniscus in the diagram to two decimal places (nearest $0.05\\ \\text{cm}^3$):\n\n| | NaOH trial 1 |\n| --- | --- |\n| Initial volume / $\\text{cm}^3$ | $10.15$ |\n| Final volume / $\\text{cm}^3$ | $22.60$ |\n| Volume used / $\\text{cm}^3$ | $12.45$ |\n\n**M2:** Since $\\text{NaOH}$ and $\\text{HCl}$ react in a $1:1$ molar ratio ($\\text{NaOH(aq)} + \\text{HCl(aq)} \\rightarrow \\text{NaCl(aq)} + \\text{H}_2\\text{O(l)}$):\n\n$$[\\text{NaOH}] = \\frac{12.45\\ \\text{cm}^3 \\times 0.2000\\ \\text{mol dm}^{-3}}{10.00\\ \\text{cm}^3} = 0.2490\\ \\text{mol dm}^{-3}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Calculate Percentage Error",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Use the experimental concentration from (c) and the intended value of $0.2500\\ \\text{mol dm}^{-3}$:\n\n$$\\text{Percentage error} = \\left|\\frac{0.2490 - 0.2500}{0.2500}\\right| \\times 100 = 0.4000\\%$$\n\n(If $0.2155\\ \\text{mol dm}^{-3}$ is used instead, the percentage error is $\\left|\\frac{0.2155 - 0.2500}{0.2500}\\right| \\times 100 = 13.80\\%$.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Explain Need for Standardization",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** Solid $\\text{NaOH}$ is hygroscopic and absorbs water/moisture from the air (or reacts with / absorbs $\\text{CO}_2$ from the air).\n\n**M2:** Therefore, the actual concentration cannot be accurately determined from the measured mass of $\\text{NaOH}$ alone (titration is needed to confirm the actual concentration).",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(i)",
+        "title": "Calculate Concentration of Propanoic Acid",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Propanoic acid ($\\text{CH}_3\\text{CH}_2\\text{COOH}$) is monoprotic and reacts in a $1:1$ molar ratio with $\\text{NaOH}$:\n\n$$[\\text{CH}_3\\text{CH}_2\\text{COOH}] = \\frac{20.00\\ \\text{cm}^3 \\times 0.2490\\ \\text{mol dm}^{-3}}{15.00\\ \\text{cm}^3} = 0.3320\\ \\text{mol dm}^{-3}$$\n\n(If $0.2155\\ \\text{mol dm}^{-3}$ is used, $[\\text{CH}_3\\text{CH}_2\\text{COOH}] = 0.2873\\ \\text{mol dm}^{-3}$.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(ii)",
+        "title": "Determine pH of Weak Acid",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** Calculate $K_\\text{a} = 10^{-\\text{p}K_\\text{a}} = 10^{-4.87} = 1.35 \\times 10^{-5}$ and solve for $[\\text{H}^+]$ using the weak acid approximation $[\\text{H}^+] = \\sqrt{K_\\text{a} \\times [\\text{HA}]}$:\n\n$$[\\text{H}^+] = \\sqrt{0.3320 \\times 1.35 \\times 10^{-5}} = 2.12 \\times 10^{-3}\\ \\text{mol dm}^{-3}$$\n\n**M2:** Calculate $\\text{pH}$:\n\n$$\\text{pH} = -\\log_{10}(2.12 \\times 10^{-3}) = 2.67$$\n\n(If $0.2755\\ \\text{mol dm}^{-3}$ is used, $[\\text{H}^+] = 1.93 \\times 10^{-3}\\ \\text{mol dm}^{-3}$ and $\\text{pH} = 2.71$.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(iii)",
+        "title": "Evaluate Indicator vs pH Probe",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "Any three of the following evaluative points (converse statements about indicators are equally valid):\n\n- A pH probe provides more accurate/precise values than an indicator.\n- A pH probe avoids personal judgement of a colour change.\n- A pH probe works for a full range of equivalence points / provides continuous monitoring so a titration curve can be plotted.\n- A pH probe does not chemically add anything to the reaction system and can be reused for many trials.\n- However, a pH probe must be calibrated before use, can drift or become less sensitive over time, and is less convenient.\n- A pH probe is more fragile and more expensive than an indicator.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(iv)",
+        "title": "Select Suitable Indicator",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Because propanoic acid (weak acid) is titrated with sodium hydroxide (strong base), the equivalence point is basic ($\\text{pH} > 7$). From section 18 of the data booklet, a suitable indicator with a colour change range in the basic region is **phenolphthalein** (or **phenol red**).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** $5.000\\ \\text{g}$ | **(b)** Dissolve in distilled water, transfer with washings to volumetric flask, fill to mark, stopper and invert to homogenize | **(c)** Initial: $10.15\\ \\text{cm}^3$, Final: $22.60\\ \\text{cm}^3$, Used: $12.45\\ \\text{cm}^3$; $[\\text{NaOH}] = 0.2490\\ \\text{mol dm}^{-3}$ | **(d)** $0.4000\\%$ | **(e)** $\\text{NaOH}$ absorbs moisture/$\\text{CO}_2$ from air so mass does not give accurate concentration | **(f)(i)** $0.3320\\ \\text{mol dm}^{-3}$ | **(f)(ii)** $\\text{pH} = 2.67$ | **(f)(iii)** Any 3 valid comparison points (accuracy, subjectivity, calibration/drift, cost/fragility, continuous curve, reusability) | **(f)(iv)** phenolphthalein (or phenol red)",
+    "msNotes": "Part (b): Penalize [1] mark if distilled/deionized/pure water is not mentioned once; do not accept 'stir' for 'mix' for M4; do not award marks for preparation by dilution. Part (c): Do not award M1 unless all three table values have the correct number of significant figures (2 d.p.); apply ECF from M1 to M2. Part (d): Award [1] for 13.80% if 0.2155 mol dm^-3 is used. Part (e): Do not accept 'to ensure same concentration of NaOH throughout experiment' for M2. Part (f)(i): Accept 0.2873 mol dm^-3 if 0.2155 mol dm^-3 is used. Part (f)(ii): Accept [H+] = 1.93 x 10^-3 mol dm^-3 for [1] or pH = 2.71 for [2] if 0.2755 mol dm^-3 is used. Part (f)(iii): Do not accept 'indicator can be incorrect for end point'.",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P1B",
+    "tz": "TZ1",
+    "qnum": 1,
+    "pdfFile": "IB Chemistry HL Paper 1B TZ1 November 2025.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Chemistry HL Paper 1B TZ1 November 2025 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2025 November P1B TZ1 (HL) · Q1",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "A",
+    "topic": 28,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 16,
+    "questionType": "data",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-hl-2025-November-P1B-TZ1-Q2",
+    "subtopic": "R1.1",
+    "archetype": "Calorimetry, Enthalpy Profiles & Standard Enthalpy Changes",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "A student was asked to identify an unknown metal with a mass of $1.28\\ \\text{g}$ using calorimetry. The metal was placed in beaker **A** with boiling water at $100.00\\ {}^\\circ\\text{C}$ until the metal reached the same temperature as the water. The metal was then quickly transferred to beaker **B** with $5.65\\ \\text{g}$ of water which had an initial temperature of $25.00\\ {}^\\circ\\text{C}$. The final temperature of the water in beaker **B** and the metal was $26.77\\ {}^\\circ\\text{C}$.\n\n| Data for unknown metal sample | |\n| :--- | :---: |\n| Mass of unknown metal / $\\text{g}$ | $1.28$ |\n| Initial temperature of metal / ${}^\\circ\\text{C}$ | $100.00$ |\n| Mass of cool water in beaker **B** / $\\text{g}$ | $5.65$ |\n| Initial temperature of water in beaker **B** / ${}^\\circ\\text{C}$ | $25.00$ |\n| Final temperature of water in beaker **B** and metal / ${}^\\circ\\text{C}$ | $26.77$ |",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Determine the amount of energy transferred from the metal to the water in beaker **B** using sections 1 and 2 of the data booklet."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Determine the specific heat capacity of the metal assuming the heat absorbed by the water in beaker **B** in (a) is equal to the heat released by the metal.\n\nUse section 1 of the data booklet.\n\nIf you did not get an answer to (a) use $40.5\\ \\text{J}$ although this is not the correct answer."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "State the name of the unknown metal using the table.\n\n| Metal | Specific heat capacity ($\\text{J g}^{-1}\\text{ K}^{-1}$) |\n| :--- | :---: |\n| Lead | $0.129$ |\n| Silver | $0.235$ |\n| Iron | $0.449$ |\n| Aluminium | $0.897$ |"
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Deduce **two** sources of systematic error for this experiment based on the results."
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "State another physical property that could be used to identify the metal without damaging the sample."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate temperature change of water in beaker B",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Calculate the temperature rise of the cool water in beaker **B**:\n$$\\Delta T_{\\text{water}} = 26.77\\ {}^\\circ\\text{C} - 25.00\\ {}^\\circ\\text{C} = 1.77\\ {}^\\circ\\text{C} = 1.77\\ \\text{K}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Calculate energy transferred to the water",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Use $q = mc\\Delta T$ (section 1) with the specific heat capacity of water $c = 4.18\\ \\text{J g}^{-1}\\text{ K}^{-1}$ (section 2):\n$$q = 5.65\\ \\text{g} \\times 4.18\\ \\text{J g}^{-1}\\text{ K}^{-1} \\times 1.77\\ \\text{K} = 41.8\\ \\text{J}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate temperature change of the metal",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Calculate the temperature change of the unknown metal:\n$$\\Delta T_{\\text{metal}} = 26.77\\ {}^\\circ\\text{C} - 100.00\\ {}^\\circ\\text{C} = -73.23\\ {}^\\circ\\text{C} = -73.23\\ \\text{K}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Determine specific heat capacity of the metal",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Since heat released by the metal equals heat absorbed by the water, $q_{\\text{metal}} = -41.8\\ \\text{J}$. Rearrange $q = mc\\Delta T$ to solve for $c_{\\text{metal}}$:\n$$c_{\\text{metal}} = \\frac{-41.8\\ \\text{J}}{1.28\\ \\text{g} \\times (-73.23\\ \\text{K})} = 0.446\\ \\text{J g}^{-1}\\text{ K}^{-1}$$\n\n(If using the given value $40.5\\ \\text{J}$: $c_{\\text{metal}} = \\frac{-40.5\\ \\text{J}}{1.28\\ \\text{g} \\times (-73.23\\ \\text{K})} = 0.432\\ \\text{J g}^{-1}\\text{ K}^{-1}$.)",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Identify the unknown metal",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Comparing the experimental specific heat capacity ($0.446\\ \\text{J g}^{-1}\\text{ K}^{-1}$) to the table values, the closest match is **iron** ($0.449\\ \\text{J g}^{-1}\\text{ K}^{-1}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Deduce two sources of systematic error",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "The experimental value ($0.446\\ \\text{J g}^{-1}\\text{ K}^{-1}$) is lower than the literature value for iron ($0.449\\ \\text{J g}^{-1}\\text{ K}^{-1}$), indicating less heat reached the water in beaker **B** than expected. Any **two** of the following systematic errors explain this:\n- Loss of heat from the metal during transfer from beaker **A** to beaker **B**.\n- Loss of heat from (or lack of insulation for) beaker **B** / the second calorimeter to the surroundings.\n- Water evaporating from beaker **B** / the second calorimeter during the metal transfer.\n- Not accounting for the heat absorbed by (or heat capacity of) beaker **B** / the second calorimeter.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "State a non-destructive identifying physical property",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Any **one** of the following physical properties can identify the metal without damaging the sample:\n- **Density**\n- **Electrical conductivity** or **thermal conductivity**\n- **Hardness**",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** $41.8\\ \\text{J}$  \n**(b)** $0.446\\ \\text{J g}^{-1}\\text{ K}^{-1}$  \n**(c)** Iron  \n**(d)** Any two of: heat loss from metal during transfer; heat loss from beaker **B** to surroundings (no insulation); water evaporation from beaker **B** during transfer; heat absorbed by beaker **B** not accounted for  \n**(e)** Density (or electrical/thermal conductivity, or hardness)",
+    "msNotes": "**(a)** Award [2] for correct final answer.\n**(b)** Award [2] for correct final answer. Award [2] if $40.5\\ \\text{J}$ is used and answer is $0.432\\ \\text{J g}^{-1}\\text{ K}^{-1}$. Award [1] max for $-0.446\\ \\text{J g}^{-1}\\text{ K}^{-1}$.\n**(d)** Accept \"water mass very small\" or \"distilled/deionized/pure water not used\". Do not penalize failing to identify beaker more than once. Do not accept \"metal may have oxidized\", \"water transferred with metal\" (as this would give the opposite result), or \"heat loss\" alone.\n**(e)** Accept \"magnetic\" properties. Accept \"strength\" for hardness. Ignore any other physical property.",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P1B",
+    "tz": "TZ1",
+    "qnum": 2,
+    "pdfFile": "IB Chemistry HL Paper 1B TZ1 November 2025.pdf",
+    "pdfPage": 6,
+    "msFile": "IB Chemistry HL Paper 1B TZ1 November 2025 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2025 November P1B TZ1 (HL) · Q2",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "A",
+    "topic": 26,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 8,
+    "questionType": "data",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-hl-2025-November-P1B-TZ1-Q3",
+    "subtopic": "S1.1",
+    "archetype": "Particulate Nature of Matter, Mixtures & Separation Techniques",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2025-November-P1B-TZ1_Q3_p8_fig1.png"
+    ],
+    "statementLatex": "A student wanted to determine what colour inks were mixed to produce black ink and their relative polarities using paper chromatography. The student decided to use two different solvent systems for the separation, both a mixture of propan-2-ol and water.\n\nSystem 1 was 20% propan-2-ol and system 2 was 80% propan-2-ol, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Chromatography chambers are sealed while the solvent is moving up the paper.\n\nExplain why it is important to seal the chamber for proper experimental design."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Explain why it is important to keep the start line horizontal and above the solvent level when running the chromatograph."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Calculate the retardation factor, $R_{\\text{F}}$, of the red ink in both chromatograms.\n\n| Substances | $R_{\\text{F}}$ values |\n| --- | --- |\n| Red ink separated with 20% propan-2-ol | |\n| Red ink separated with 80% propan-2-ol | |"
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Deduce, with a reason, which coloured ink is more polar, red or blue."
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "The student hypothesized there were more than four coloured inks in the mixture.\n\nSuggest how the student could modify this chromatography experiment to evaluate the hypothesis."
+      },
+      {
+        "label": "(f)",
+        "marks": 2,
+        "promptLatex": "Explain how the separation of inks is achieved using paper chromatography."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Purpose of sealing the chromatography chamber",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** To saturate the chamber (and chromatogram) with solvent vapour.\n\n**M2:** This prevents evaporation of the solvent (propan-2-ol/alcohol) before completion of the experiment, OR maintains the solvent composition/ratio.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Orientation and position of the start line",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Horizontal start line (M1):** Prevents an angled solvent front for improved separation, OR ensures the solvent moves vertically/straight up the paper at the same rate giving the best separation.\n\n**Above the solvent level (M2):** Prevents the solute/sample/ink from dissolving directly into the bulk solvent (which would cause irregular/unpredictable movement).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Calculating Rf values for the red ink",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Using $R_{\\text{F}} = \\frac{\\text{distance travelled by ink spot}}{\\text{distance travelled by solvent front}}$ measured from the start line (at approximately $1.2\\ \\text{cm}$):\n\n- **20% propan-2-ol (M1):** The red ink moves from $1.2\\ \\text{cm}$ to $\\approx 11.2\\ \\text{cm}$ ($\\Delta d \\approx 10.0\\ \\text{cm}$) and the solvent front moves to $\\approx 18.9\\ \\text{cm}$ ($\\Delta d \\approx 17.7\\ \\text{cm}$), giving $R_{\\text{F}} = 0.566$.\n- **80% propan-2-ol (M2):** The red ink moves from $1.2\\ \\text{cm}$ to $\\approx 8.0\\ \\text{cm}$ ($\\Delta d \\approx 6.8\\ \\text{cm}$) and the solvent front moves to $\\approx 16.3\\ \\text{cm}$ ($\\Delta d \\approx 15.1\\ \\text{cm}$), giving $R_{\\text{F}} = 0.451$.\n\n| Substances | $R_{\\text{F}}$ values |\n| --- | --- |\n| Red ink separated with 20% propan-2-ol | $0.566$ |\n| Red ink separated with 80% propan-2-ol | $0.451$ |",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Comparing polarity of red and blue inks",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** **Blue** is more polar, because it travels further than red with the higher concentration of water (lower concentration of propan-2-ol), OR travels less than red with the lower concentration of water (higher concentration of propan-2-ol).\n\n**M2:** A higher concentration water mixture is more polar (OR a higher concentration propan-2-ol mixture is less polar), so the more polar blue ink has a greater affinity for the more polar mobile phase.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Modifying the experiment to test for additional components",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Any one of the following modifications (**M1**):\n- Try a different solvent or solvent system.\n- Run a 2D chromatogram (turn the chromatogram $90{}^\\circ$ and run it again).\n- Run the chromatogram on longer paper (for a longer time).\n- Run the separation using silica gel / thin layer chromatography (TLC).",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Mechanism of separation in paper chromatography",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** Separation occurs through a continuous cycle of adsorption and desorption/dissolution (OR the ink/solute moves when dissolved in the solvent and does not move when adsorbed on the paper).\n\n**M2:** The different inks have different attractions to the mobile phase and stationary phase (OR separate based on their different solubilities/affinities for the two phases, OR based on differences in polarities/polar attractions).",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Saturates the chamber with solvent vapour; prevents evaporation of the solvent (or maintains the solvent composition/ratio).\n\n**(b)** Horizontal line: ensures the solvent moves straight up the paper at the same rate (prevents an angled solvent front). Above solvent level: prevents the ink from dissolving directly into the solvent.\n\n**(c)** $R_{\\text{F}}$ (20% propan-2-ol) $= 0.566$ (accept $0.530\\text{–}0.580$); $R_{\\text{F}}$ (80% propan-2-ol) $= 0.451$ (accept $0.430\\text{–}0.480$).\n\n**(d)** **Blue** is more polar because it travels further in the more polar solvent mixture (higher water / lower propan-2-ol concentration) and less in the less polar mixture.\n\n**(e)** Any one of: use a different solvent/solvent system; run a 2D chromatogram (rotate $90{}^\\circ$ and run again); use longer paper; or use TLC/silica gel.\n\n**(f)** Continuous cycle of adsorption and desorption/dissolution, where different inks have different attractions/affinities (or polarities/solubilities) for the mobile and stationary phases.",
+    "msNotes": "General markscheme notes by part:\n- **(a):** Accept \"affects/increases distance the solvent travels\" for M1. Award [1] for descriptions of safety precautions due to volatile solvents for M2. Do not accept \"moisture/water absorbed from air (on paper) changes concentration of propan-2-ol\" for M2.\n- **(b):** Accept \"more consistent separation/solvent front distance/$R_{\\text{F}}$ values\" or \"accurately measure distance travelled by dots/solvent\" for M1. Award \"ink spot wouldn't move\" or \"chromatogram would be blank\" for M2.\n- **(c):** Accept $0.530\\text{–}0.580$ for M1 (20% propan-2-ol). Accept $0.430\\text{–}0.480$ for M2 (80% propan-2-ol).\n- **(e):** 1 mark max.\n- **(f):** Allow answers in terms of an equilibrium/partitioning for M1.",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P1B",
+    "tz": "TZ1",
+    "qnum": 3,
+    "pdfFile": "IB Chemistry HL Paper 1B TZ1 November 2025.pdf",
+    "pdfPage": 8,
+    "msFile": "IB Chemistry HL Paper 1B TZ1 November 2025 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2025 November P1B TZ1 (HL) · Q3",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "A",
+    "topic": 23,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 11,
+    "questionType": "data",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-hl-2025-November-P2-TZ1-Q1",
+    "subtopic": "S1.3",
+    "secondarySubtopics": [
+      "S1.4",
+      "S2.2"
+    ],
+    "archetype": "Electron Configurations, Sublevels & Ionization Energy Trends",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q1_p3_fig1.png"
+    ],
+    "statementLatex": "Phosphorus is an element that is an essential part of the biological molecules involved in both respiration and photosynthesis.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Draw the orbital diagram of the phosphorus atom in the ground state by adding, filling and labelling the orbitals shown in the diagram. Use section 7 of the data booklet."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Sketch the shapes of two different orbital types in the second energy level on the axes shown in the diagram and label each orbital."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "Explain why the first ionization energy decreases as you descend group 15 from nitrogen to bismuth."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 2,
+        "promptLatex": "Determine the frequency of electromagnetic radiation, in $\\text{s}^{-1}$, equivalent to the first ionization energy of phosphorus. Use sections 1, 2 and 9 of the data booklet."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "$7.75\\ \\text{g}$ of phosphorus was combusted in a limited supply of oxygen, and the mass of the oxide produced was $13.75\\ \\text{g}$.\n\nCalculate the number of atoms in $7.75\\ \\text{g}$ of phosphorus. Use sections 2 and 7 of the data booklet."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "Determine the empirical formula of the oxide formed, showing your working. Use section 7 of the data booklet."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "The $M_r$ of the oxide formed in (b)(ii) was known to be $219.88\\ \\text{g mol}^{-1}$.\n\nDetermine the molecular formula of the oxide formed, showing your working. Use section 7 of the data booklet."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 2,
+        "promptLatex": "This oxide of phosphorus has a melting point of $296.9\\ \\text{K}$.\n\nOutline, with reference to structure and bonding, the reasons why the melting point of this oxide is low."
+      },
+      {
+        "label": "(b)(v)",
+        "marks": 2,
+        "promptLatex": "Describe the nature of the bond between oxygen and phosphorus. Use sections 9 and 17 of the data booklet."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "Phosphorus has two chlorides, phosphorus(III) chloride, $\\text{PCl}_3$, and phosphorus(V) chloride, $\\text{PCl}_5$.\n\nDeduce the Lewis formula of $\\text{PCl}_3$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Deduce the molecular geometry of $\\text{PCl}_3$ and $\\text{PCl}_5$."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 1,
+        "promptLatex": "Suggest a value for the bond angle in $\\text{PCl}_3$."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Orbital diagram of ground-state phosphorus",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "From section 7 of the data booklet, phosphorus ($Z = 15$) has $15$ electrons with configuration $1\\text{s}^2\\ 2\\text{s}^2\\ 2\\text{p}^6\\ 3\\text{s}^2\\ 3\\text{p}^3$.\n\n- **Labels (M1):** Add three boxes for $2\\text{p}$ above $2\\text{s}$, one box for $3\\text{s}$ above $2\\text{p}$, and three boxes for $3\\text{p}$ above $3\\text{s}$ (with the $3\\text{rd}$ shell orbitals placed higher in energy than the $2\\text{nd}$ shell).\n- **Electron filling (M2):** Fill $1\\text{s}$, $2\\text{s}$, all three $2\\text{p}$ boxes, and $3\\text{s}$ with paired opposite-spin arrows ($\\uparrow\\downarrow$), and place three parallel single-spin arrows ($\\uparrow\\ \\uparrow\\ \\uparrow$) in the three $3\\text{p}$ boxes following Hund's rule:\n  - $3\\text{p}$: $[\\uparrow]\\ [\\uparrow]\\ [\\uparrow]$\n  - $3\\text{s}$: $[\\uparrow\\downarrow]$\n  - $2\\text{p}$: $[\\uparrow\\downarrow]\\ [\\uparrow\\downarrow]\\ [\\uparrow\\downarrow]$\n  - $2\\text{s}$: $[\\uparrow\\downarrow]$\n  - $1\\text{s}$: $[\\uparrow\\downarrow]$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Shapes of orbitals in the second energy level",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **s-orbital (M1):** Sketch a sphere (circle centred at the origin of the $x, y, z$ axes) and label it **s-orbital** (or $2\\text{s}$ orbital).\n- **p-orbital (M2):** Sketch a dumbbell shape with two lobes aligned along one of the three axes ($x$, $y$, or $z$) with the node at the origin, and label it **p-orbital** (or $2\\text{p}$ orbital).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Trend in first ionization energy down group 15",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **Distance / energy level (M1):** The outer electron is removed from a higher orbital / shell / energy level, so it is further away from the nucleus.\n- **Shielding / attraction (M2):** There is greater shielding by inner electron shells, resulting in a lower electrostatic attractive force between the nucleus and the outer electron.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Frequency equivalent to the first ionization energy of P",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "From section 9 of the data booklet, the first ionization energy of phosphorus is $1012\\ \\text{kJ mol}^{-1} = 1.012 \\times 10^6\\ \\text{J mol}^{-1}$.\n\n- **Energy per atom (M1):** Using Avogadro's constant $N_A = 6.02 \\times 10^{23}\\ \\text{mol}^{-1}$ (section 2):\n$$E = \\frac{1.012 \\times 10^6\\ \\text{J mol}^{-1}}{6.02 \\times 10^{23}\\ \\text{mol}^{-1}} = 1.68 \\times 10^{-18}\\ \\text{J}$$\n\n- **Frequency (M2):** Using $E = h\\nu$ with $h = 6.63 \\times 10^{-34}\\ \\text{J s}$ (sections 1 and 2):\n$$\\nu = \\frac{E}{h} = \\frac{1.68 \\times 10^{-18}\\ \\text{J}}{6.63 \\times 10^{-34}\\ \\text{J s}} = 2.54 \\times 10^{15}\\ \\text{s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Number of atoms in 7.75 g of phosphorus",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Using $A_r(\\text{P}) = 30.97$ (section 7) and $N_A = 6.02 \\times 10^{23}\\ \\text{mol}^{-1}$ (section 2):\n$$N = \\left(\\frac{7.75\\ \\text{g}}{30.97\\ \\text{g mol}^{-1}}\\right) \\times 6.02 \\times 10^{23}\\ \\text{mol}^{-1} = 1.51 \\times 10^{23}\\ \\text{atoms}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Empirical formula of the phosphorus oxide",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "Mass of oxygen combined with phosphorus $= 13.75\\ \\text{g} - 7.75\\ \\text{g} = 6.00\\ \\text{g}$.\n\n- **Moles of each element (M1):**\n$$n(\\text{P}) = \\frac{7.75}{30.97} = 0.250\\ \\text{mol} \\quad \\text{and} \\quad n(\\text{O}) = \\frac{6.00}{16.00} = 0.375\\ \\text{mol}$$\n\n- **Simplest mole ratio (M2):**\n$$\\frac{n(\\text{O})}{n(\\text{P})} = \\frac{0.375}{0.250} = 1.5$$\nMultiplying the $1 : 1.5$ ratio by $2$ gives the whole-number ratio $2 : 3$.\n\n- **Empirical formula (M3):** $\\text{P}_2\\text{O}_3$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Molecular formula of the phosphorus oxide",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Calculate the empirical formula mass of $\\text{P}_2\\text{O}_3$:\n$$M_{\\text{empirical}} = 2(30.97) + 3(16.00) = 109.94\\ \\text{g mol}^{-1}$$\nDivide the molar mass by the empirical formula mass:\n$$\\frac{219.88}{109.94} = 2$$\nTherefore, the molecular formula is $\\text{P}_4\\text{O}_6$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Reason for low melting point of P4O6",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **Structure and bonding (M1):** $\\text{P}_4\\text{O}_6$ has a simple / molecular (and polar) covalent structure.\n- **Intermolecular forces (M2):** The London dispersion forces / dipole-dipole forces / intermolecular forces between molecules are weak, so little thermal energy is needed to overcome them.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(v)",
+        "title": "Nature of the P-O bond from electronegativity values",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "From section 9 of the data booklet, $\\chi(\\text{O}) = 3.4$ and $\\chi(\\text{P}) = 2.2$.\n\n- **Electronegativity difference and average (M1):**\n$$\\Delta\\chi = 3.4 - 2.2 = 1.2 \\quad \\text{and} \\quad \\bar{\\chi} = \\frac{3.4 + 2.2}{2} = 2.8$$\n\n- **Bond classification (M2):** Plotting $(\\bar{\\chi}, \\Delta\\chi) = (2.8, 1.2)$ on the bonding triangle in section 17 shows the $\\text{P--O}$ bond is **polar covalent**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Lewis formula of PCl3",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Phosphorus ($5$ valence electrons) forms three single covalent bonds to three chlorine atoms ($3 \\times 7 = 21$ valence electrons), giving $26$ valence electrons in total:\n- Central $\\text{P}$ atom with **three single bonds** to the three $\\text{Cl}$ atoms and **one lone pair** on $\\text{P}$.\n- Each $\\text{Cl}$ atom has **three lone pairs** to complete its octet (any combination of lines and dots/crosses for electron pairs is accepted).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Molecular geometries of PCl3 and PCl5",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **$\\text{PCl}_3$ (M1):** $4$ electron domains ($3$ bonding pairs, $1$ lone pair) $\\rightarrow$ **trigonal pyramid** (trigonal pyramidal).\n- **$\\text{PCl}_5$ (M2):** $5$ electron domains ($5$ bonding pairs, $0$ lone pairs) $\\rightarrow$ **trigonal bipyramid** (trigonal bipyramidal).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Bond angle in PCl3",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Because lone pair-bonding pair repulsion is greater than bonding pair-bonding pair repulsion, the $\\text{Cl--P--Cl}$ bond angle is compressed below the tetrahedral angle ($109.5{}^\\circ$):\n$$107{}^\\circ\\text{--}100{}^\\circ$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** $1\\text{s}^2\\ 2\\text{s}^2\\ 2\\text{p}^6\\ 3\\text{s}^2\\ 3\\text{p}^3$ orbital box diagram with paired spins in $1\\text{s}, 2\\text{s}, 2\\text{p}, 3\\text{s}$ and three parallel unpaired electrons in $3\\text{p}$ \n**(a)(ii)** Sphere labelled **s-orbital** and axial dumbbell labelled **p-orbital** \n**(a)(iii)** Outer electron is in a higher energy level / further from the nucleus, with greater shielding / lower attractive force \n**(a)(iv)** $2.54 \\times 10^{15}\\ \\text{s}^{-1}$ \n**(b)(i)** $1.51 \\times 10^{23}$ atoms \n**(b)(ii)** $\\text{P}_2\\text{O}_3$ \n**(b)(iii)** $\\text{P}_4\\text{O}_6$ \n**(b)(iv)** Simple molecular covalent substance with weak intermolecular forces (London dispersion / dipole-dipole) \n**(b)(v)** $\\Delta\\chi = 1.2$, $\\bar{\\chi} = 2.8$; polar covalent \n**(c)(i)** Central $\\text{P}$ with one lone pair single-bonded to three $\\text{Cl}$ atoms, each $\\text{Cl}$ having three lone pairs \n**(c)(ii)** $\\text{PCl}_3$: trigonal pyramid; $\\text{PCl}_5$: trigonal bipyramid \n**(c)(iii)** $107{}^\\circ\\text{--}100{}^\\circ$",
+    "msNotes": "(a)(i) 3rd shell orbitals must be drawn higher in energy than 2nd shell orbitals for M2. (a)(ii) The p-orbital must be aligned with any of the three axes and the node must be at or close to the origin. (a)(iii) Do not accept increase in atomic radius on its own for M1. (a)(iv) Award [2] for the correct final answer. (b)(ii) Award [1] for P2O3 if no working is shown. (b)(iii) Working must be shown. (c)(i) Accept any combination of lines and dots/crosses to represent electron pairs. (c)(iii) Actual bond angle in PCl3 is 100.3 degrees; accept any value in the range 100-107 degrees.",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 1,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ1 November 2025.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Chemistry HL Paper 2 TZ1 November 2025 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2025 November P2 TZ1 (HL) · Q1",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 23,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 21,
+    "questionType": "extended",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-hl-2025-November-P2-TZ1-Q2",
+    "subtopic": "S2.2",
+    "archetype": "Intermolecular Forces, Resonance & Hybridization",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q2_p7_fig1.png"
+    ],
+    "statementLatex": "Styrene has the chemical formula $\\text{C}_8\\text{H}_8$ and can be represented by the structures shown in the diagram (Structure A and Structure B). Structure A is the usual representation of styrene.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Describe what the circle represents in terms of bonding."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The Styrene molecule is a derivative of benzene.\n\nState both a chemical and physical reason structure A is a better representation of benzene."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Styrene can undergo polymerization.\n\nDraw the structure of the polymer chain. Show three repeating units and state the type of polymerization that occurs."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Meaning of the circle in benzene",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The circle represents a delocalised (cloud of) $\\pi$ electrons (or delocalised $\\pi$ bonds) shared equally around the six carbon atoms of the ring.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Chemical reason favouring Structure A",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Chemical reason (any one of the following):**\n- Benzene does not (easily) undergo (electrophilic) addition reactions.\n- Benzene undergoes electrophilic substitution reactions.\n- The enthalpy of hydrogenation of benzene is not $3\\times$ that of cyclohexene (it is less exothermic than $3\\times$ that of cyclohexene).\n- All $\\text{C}-\\text{C}$ bond energies in the ring are the same.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Physical reason favouring Structure A",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "**Physical reason (any one of the following):**\n- All carbon-carbon bond lengths in the ring are the same (intermediate between single and double bonds).\n- All bond angles in the ring are the same (or the benzene ring is planar).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Structure of polystyrene (three repeating units)",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Break the $\\text{C}=\\text{C}$ double bond of the vinyl group in three styrene monomers and link them into a saturated six-carbon backbone with continuation bonds at both ends:\n\n$$-\\text{CH}(\\text{C}_6\\text{H}_5)-\\text{CH}_2-\\text{CH}(\\text{C}_6\\text{H}_5)-\\text{CH}_2-\\text{CH}(\\text{C}_6\\text{H}_5)-\\text{CH}_2-$$\n\nWhen drawn as a full structural formula, show a chain of six $\\text{C}$ atoms joined by single bonds with open continuation bonds on the two terminal carbons, a phenyl ring ($-\\text{C}_6\\text{H}_5$, drawn with either a circle or alternating double bonds) attached to carbons 1, 3, and 5 (on either side of the backbone), and $\\text{H}$ atoms filling all remaining valences.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Type of polymerization",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "The reaction is **addition (polymerization)**, as the monomers join across their $\\text{C}=\\text{C}$ double bonds without the loss of any small molecules.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)** Delocalised (cloud of) $\\pi$ electrons / $\\pi$ bonds.\n\n**(b)** **Chemical:** e.g. undergoes electrophilic substitution rather than (electrophilic) addition (or enthalpy of hydrogenation is less exothermic than $3\\times$ that of cyclohexene / all $\\text{C}-\\text{C}$ bond energies are the same). **Physical:** all bond lengths are the same (or all bond angles are the same / molecule is planar).\n\n**(c)** Three repeating units $-\\text{CH}(\\text{C}_6\\text{H}_5)-\\text{CH}_2-\\text{CH}(\\text{C}_6\\text{H}_5)-\\text{CH}_2-\\text{CH}(\\text{C}_6\\text{H}_5)-\\text{CH}_2-$ with continuation bonds shown at both ends; **addition polymerization**.",
+    "msNotes": "For (a), $\\pi$/pi electrons or bonds must be mentioned; accept answers describing a resonance structure. For (b), award [1 max] for each property, and award [1 max] if the chemical and physical properties are reversed. For (c), accept either representation for the benzene ring, accept phenyl rings on either side of the polymer backbone, and both the correct structure and continuation bonds are required for the structure mark.",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 2,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ1 November 2025.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Chemistry HL Paper 2 TZ1 November 2025 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2025 November P2 TZ1 (HL) · Q2",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 24,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 5,
+    "questionType": "short",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-hl-2025-November-P2-TZ1-Q3",
+    "subtopic": "S3.2",
+    "secondarySubtopics": [
+      "R1.1",
+      "R1.2",
+      "R1.4",
+      "R2.1",
+      "R2.2",
+      "R2.3",
+      "R3.1",
+      "R3.2",
+      "R3.3",
+      "R3.4"
+    ],
+    "archetype": "Functional Groups, IUPAC Nomenclature & Structural/Stereoisomerism",
+    "difficulty": "Hard",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q3_p9_fig1.png",
+      "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q3_p14_fig1.png",
+      "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q3_p16_fig1.png"
+    ],
+    "statementLatex": "Nitrous acid, $\\text{HNO}_2$, is a weak acid which can be used to make acidic buffers.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "A $1.00\\ \\text{mol dm}^{-3}$ solution of nitrous acid was prepared. This solution contains two conjugate acid–base pairs.\n\nState the formulas of the conjugate acid and conjugate base in each pair."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "This $1.00\\ \\text{mol dm}^{-3}$ solution of nitrous acid was used to prepare a buffer with $\\text{pH}\\ 3.00$.\n\nCalculate the concentration of the conjugate base of nitrous acid required to make this buffer. The $\\text{p}K_{\\text{a}}$ of nitrous acid is $3.25$."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "State the oxidation state of nitrogen in nitrous acid, $\\text{HNO}_2$."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Picric acid, carbolic acid and aspirin are trivial names of chemical substances. They can cause misunderstanding when communicating information internationally.\n\nOutline how modern chemists have improved communication when naming chemical substances."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The molecule of aspirin, shown in the diagram, contains an ester functional group.\n\nState the names of the other two functional groups."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Ethyl ethanoate, $\\text{C}_4\\text{H}_8\\text{O}_2$ ($\\text{CH}_3\\text{CO}_2\\text{CH}_2\\text{CH}_3$), is another ester.\n\nDeduce the structure and name for a functional group isomer of ethyl ethanoate."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "A catalyst, usually concentrated sulfuric acid, $\\text{H}_2\\text{SO}_4$, is used in the manufacture of this ester.\n\nExplain the action of a catalyst."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Ethyl ethanoate can be produced by the reaction of ethanol with ethanoic acid. Both reactants can be synthesized from ethane through a series of reactions, the first of which is shown.\n\n$$\\text{C}_2\\text{H}_6\\text{(g)} + \\text{Cl}_2\\text{(g)} \\rightarrow \\text{C}_2\\text{H}_5\\text{Cl(g)} + \\text{HCl(g)}$$\n\nThe first step in this reaction, initiation, is given by the following equation.\n\n$$\\text{Cl}_2 \\rightarrow 2\\text{Cl}\\cdot$$\n\nState an essential condition for this reaction."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 4,
+        "promptLatex": "Chloroethane is then converted into ethanol using aqueous potassium hydroxide, $\\text{KOH(aq)}$.\n\nExplain, using curly arrows, the mechanism of this reaction."
+      },
+      {
+        "label": "(c)(iv)",
+        "marks": 4,
+        "promptLatex": "Deduce the features of a high-resolution $^1\\text{H}$ NMR spectrum of ethanol, including the number of signals, their expected chemical shifts, integration traces and the splitting patterns."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 3,
+        "promptLatex": "The overall reaction for the synthesis of ethyl ethanoate from ethane is:\n\n$$2\\text{C}_2\\text{H}_6\\text{(g)} + \\text{Cl}_2\\text{(g)} + \\frac{3}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{C}_4\\text{H}_8\\text{O}_2\\text{(g)} + 2\\text{HCl(g)} + \\text{H}_2\\text{O(g)}$$\n\nCalculate the enthalpy change for the reaction, $\\Delta H$. Use section 12 of the data booklet."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "One student used bond enthalpy data and correctly calculated the enthalpy change for the reaction between ethanol and ethanoic acid as $0\\ \\text{kJ mol}^{-1}$. Another student used enthalpy of formation data and correctly calculated the enthalpy change for the same reaction as $-4\\ \\text{kJ mol}^{-1}$.\n\n$$\\text{C}_2\\text{H}_6\\text{O(l)} + \\text{C}_2\\text{H}_4\\text{O}_2\\text{(l)} \\rightleftharpoons \\text{C}_4\\text{H}_8\\text{O}_2\\text{(l)} + \\text{H}_2\\text{O(l)}$$\n\nExplain how the two students can carry out a calculation for the same reaction and obtain different results when both calculations are correct."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 2,
+        "promptLatex": "Calculate the standard enthalpy change of formation, $\\Delta H^\\theta_{\\text{f}}$, in $\\text{kJ mol}^{-1}$, of ethyl ethanoate, $\\text{C}_4\\text{H}_8\\text{O}_2$. Use sections 1 and 13 of the data booklet and the value of $-4\\ \\text{kJ mol}^{-1}$ for the standard enthalpy change of reaction, $\\Delta H^\\theta_{\\text{r}}$."
+      },
+      {
+        "label": "(d)(iv)",
+        "marks": 1,
+        "promptLatex": "Calculate the standard entropy change, $\\Delta S^\\theta_{\\text{r}}$, in $\\text{J K}^{-1}\\text{ mol}^{-1}$, for this reaction. Use section 13 of the data booklet and $S^\\theta$ of ethyl ethanoate $= 259\\ \\text{J K}^{-1}\\text{ mol}^{-1}$."
+      },
+      {
+        "label": "(d)(v)",
+        "marks": 2,
+        "promptLatex": "Calculate the Gibbs energy change, $\\Delta G^\\theta$ in $\\text{kJ mol}^{-1}$, for this reaction under standard conditions. Use the value of $-4\\ \\text{kJ mol}^{-1}$ for $\\Delta H^\\theta_{\\text{r}}$ and your answer from (d)(iv). If you did not obtain an answer for (d)(iv) use $-10\\ \\text{J K}^{-1}\\text{ mol}^{-1}$, although this is not the correct answer. Use sections 1 and 4 of the data booklet."
+      },
+      {
+        "label": "(d)(vi)",
+        "marks": 2,
+        "promptLatex": "Explain the effect, if any, on the spontaneity of this reaction if the temperature was increased. Use section 1 of the data booklet."
+      },
+      {
+        "label": "(d)(vii)",
+        "marks": 2,
+        "promptLatex": "The progress of the reaction was followed until equilibrium was reached.\n\nSketch a graph on the axes shown in the diagram showing how the rates of the forward and reverse reactions change from the beginning of the reaction, until equilibrium has been reached."
+      },
+      {
+        "label": "(d)(viii)",
+        "marks": 2,
+        "promptLatex": "Determine the value of the equilibrium constant of this reaction at $60\\ {}^\\circ\\text{C}$. Use sections 1 and 2 of the data booklet and your answer to (d)(v). If you did not obtain an answer to (d)(v) use $\\Delta G^\\theta = -8.5\\ \\text{kJ mol}^{-1}$ although this is not the correct answer."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 3,
+        "promptLatex": "A student attempted to confirm the value for $K$ obtained in (d)(viii).\n\n$0.6$ moles each of ethanol and ethanoic acid reacted in the presence of an acid catalyst. The volume remained constant. After $10$ minutes, $0.2$ moles of ethanoic acid remained in the reaction mixture.\n\n$$K = \\frac{[\\text{C}_4\\text{H}_8\\text{O}_2][\\text{H}_2\\text{O}]}{[\\text{C}_2\\text{H}_6\\text{O}][\\text{C}_2\\text{H}_4\\text{O}_2]}$$\n\nDetermine the student's experimental value of $K$ under these conditions."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 1,
+        "promptLatex": "Suggest a reason for the difference between the value of the equilibrium constant, $K$, determined from experimental values in (e)(i) and the correct value calculated for $K$, in (d)(viii).\n\nIf you did not obtain values for these, use $7.15$ for (d)(viii) and $3.75$ for (e)(i), although these are not the correct values."
+      },
+      {
+        "label": "(e)(iii)",
+        "marks": 1,
+        "promptLatex": "State the correct name for the value determined in (e)(i)."
+      },
+      {
+        "label": "(f)(i)",
+        "marks": 2,
+        "promptLatex": "Sketch the Maxwell–Boltzmann energy distribution curve for this reaction at $60\\ {}^\\circ\\text{C}$ on the axes shown in the diagram. Label the activation energy with and without a catalyst on the diagram."
+      },
+      {
+        "label": "(f)(ii)",
+        "marks": 1,
+        "promptLatex": "Sketch and label the second Maxwell–Boltzmann curve for the same reaction at room temperature, on the axes given in part (f)(i)."
+      },
+      {
+        "label": "(g)",
+        "marks": 2,
+        "promptLatex": "Calculate the atom economy for the synthesis of ethyl ethanoate by the reaction below. Use sections 1 and 7 of the data booklet.\n\n$$2\\text{C}_2\\text{H}_6\\text{(g)} + \\text{Cl}_2\\text{(g)} + \\frac{3}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{C}_4\\text{H}_8\\text{O}_2\\text{(l)} + 2\\text{HCl(aq)} + \\text{H}_2\\text{O(l)}$$"
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Identify the two conjugate acid–base pairs",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "In aqueous nitrous acid, the equilibrium is $\\text{HNO}_2\\text{(aq)} + \\text{H}_2\\text{O(l)} \\rightleftharpoons \\text{H}_3\\text{O}^+\\text{(aq)} + \\text{NO}_2^-\\text{(aq)}$.\n\n- **Pair 1:** Conjugate acid $\\text{H}_3\\text{O}^+\\text{(aq)}$ **AND** conjugate base $\\text{H}_2\\text{O(l)}$\n- **Pair 2:** Conjugate acid $\\text{HNO}_2\\text{(aq)}$ **AND** conjugate base $\\text{NO}_2^-\\text{(aq)}$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Calculate the conjugate base concentration for the buffer",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "**Method 1 (via $K_{\\text{a}}$):**\n\n$$K_{\\text{a}} = 10^{-\\text{p}K_{\\text{a}}} = 10^{-3.25} = 5.62 \\times 10^{-4}$$\n\n$$[\\text{H}^+] = 10^{-\\text{pH}} = 10^{-3.00} = 0.001\\ \\text{mol dm}^{-3}$$\n\n$$[\\text{A}^-] = \\frac{K_{\\text{a}}[\\text{HA}]}{[\\text{H}^+]} = \\frac{5.62 \\times 10^{-4} \\times 1.00}{0.001} = 0.562\\ \\text{mol dm}^{-3}$$\n\n**Alternative method (Henderson–Hasselbalch equation):**\n\n$$\\text{pH} = \\text{p}K_{\\text{a}} + \\log_{10}\\left(\\frac{[\\text{salt}]}{[\\text{acid}]}\\right)$$\n\n$$\\log_{10}\\left(\\frac{[\\text{salt}]}{[\\text{acid}]}\\right) = 3.00 - 3.25 = -0.25 \\implies \\frac{[\\text{salt}]}{[\\text{acid}]} = 10^{-0.25} = 0.562$$\n\n$$[\\text{A}^-] = 0.562 \\times 1.00 = 0.562\\ \\text{mol dm}^{-3}$$",
+        "gdcTip": "Keep full precision for $10^{-3.25}$ ($5.6234 \\times 10^{-4}$) before rounding the final concentration to 3 significant figures."
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "State the oxidation state of nitrogen in HNO2",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Assigning $\\text{H} = +1$ and $\\text{O} = -2$ in neutral $\\text{HNO}_2$: $(+1) + x + 2(-2) = 0 \\implies x = +3$.\n\nOxidation state of nitrogen: **$+3$**",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Outline IUPAC systematic naming",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- Chemists use **IUPAC** (an international system to name substances / systematic naming).\n- Names are **based on their structure** (following agreed rules based on molecular structure).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Identify the other two functional groups in aspirin",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "From the structure of aspirin shown in the diagram, apart from the ester group, the two functional groups are:\n\n- **carboxyl**\n- **phenyl** (ring)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Deduce a functional group isomer of ethyl ethanoate",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "A carboxylic acid with molecular formula $\\text{C}_4\\text{H}_8\\text{O}_2$ is a functional group isomer of ethyl ethanoate:\n\n- **Structure:** $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{COOH}$ (drawn as a full structural or skeletal formula showing the four-carbon chain and $-\\text{COOH}$ group)\n- **Name:** **butanoic acid**\n\n*(Any other valid non-ester structural isomer of $\\text{C}_4\\text{H}_8\\text{O}_2$, such as $2$-methylpropanoic acid, is also acceptable.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Explain the action of a catalyst",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- A catalyst **increases the rate of reaction**.\n- It **lowers the activation energy** by providing an **alternative/lower energy pathway**, so a **greater number of particles have energy greater than the activation energy**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "State an essential condition for initiation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Homolytic fission of $\\text{Cl}_2$ requires **ultraviolet / UV (light)** *(or sunlight / heat)*.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Explain the SN2 nucleophilic substitution mechanism",
+        "marks": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "contentLatex": "Chloroethane undergoes an $\\text{S}_{\\text{N}}2$ nucleophilic substitution with hydroxide ions:\n\n$$\\text{Cl}-\\text{CH}_2(\\text{CH}_3) + \\text{:OH}^- \\longrightarrow \\left[\\text{Cl}\\cdots\\text{CH}_2(\\text{CH}_3)\\cdots\\text{OH}\\right]^- \\longrightarrow \\text{CH}_3\\text{CH}_2\\text{OH} + \\text{Cl}^-$$\n\n- **M1:** Curly arrow going from the lone pair/negative charge on $\\text{O}$ in $\\text{HO}^-$ to the $\\text{C}$ atom bonded to $\\text{Cl}$.\n- **M2:** Curly arrow from the $\\text{C}-\\text{Cl}$ bond to $\\text{Cl}$.\n- **M3:** Transition state enclosed in square brackets showing an overall **negative charge** AND **partial bonds** ($\\text{Cl}\\cdots\\text{C}\\cdots\\text{OH}$).\n- **M4:** Formation of organic product $\\text{CH}_3\\text{CH}_2\\text{OH}$ **AND** $\\text{Cl}^-$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iv)",
+        "title": "Deduce the 1H NMR spectrum features of ethanol",
+        "marks": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "contentLatex": "Ethanol ($\\text{CH}_3\\text{CH}_2\\text{OH}$) has three distinct proton environments:\n\n- **Number of signals:** $3$\n- **Chemical shift (ppm) range of each signal:**\n  - $-\\text{CH}_3$: $0.9\\text{–}1.0\\ \\text{ppm}$\n  - $-\\text{CH}_2-$: $3.3\\text{–}3.7\\ \\text{ppm}$\n  - $-\\text{OH}$: $1.0\\text{–}6.0\\ \\text{ppm}$\n- **Integration traces:** $3$ ($-\\text{CH}_3$) **AND** $2$ ($-\\text{CH}_2-$) **AND** $1$ ($-\\text{OH}$)\n- **Splitting pattern expected:**\n  - $-\\text{CH}_3$: **triplet** / $3$\n  - $-\\text{CH}_2-$: **quartet** / quadruplet / $4$ / multiplet\n  - $-\\text{OH}$: **(broad) singlet** / $1$ *(or triplet / $3$ if pure/dry)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Calculate ΔH using bond enthalpies",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "**Alternative 1 (only bonds broken and formed):**\n\n- **Bonds broken:** $\\frac{3}{2}(\\text{O}=\\text{O}) + 4(\\text{C}-\\text{H}) + (\\text{Cl}-\\text{Cl})$\n  $$= 1.5(498) + 4(414) + 242 = 2645\\ \\text{kJ mol}^{-1}$$\n- **Bonds formed:** $(\\text{C}=\\text{O}) + 2(\\text{C}-\\text{O}) + 2(\\text{H}-\\text{O}) + 2(\\text{H}-\\text{Cl})$\n  $$= 804 + 2(358) + 2(463) + 2(431) = 3308\\ \\text{kJ mol}^{-1}$$\n- **Enthalpy change:**\n  $$\\Delta H = \\sum \\text{bonds broken} - \\sum \\text{bonds formed} = 2645 - 3308 = -663\\ \\text{kJ mol}^{-1}$$\n\n**Alternative 2 (breaking and forming all bonds):**\n\n- **Bonds broken:** $12(414) + 2(346) + 242 + 1.5(498) = 6649\\ \\text{kJ mol}^{-1}$\n- **Bonds formed:** $8(414) + 804 + 2(358) + 2(346) + 2(431) + 2(463) = 7312\\ \\text{kJ mol}^{-1}$\n- **Enthalpy change:** $\\Delta H = 6649 - 7312 = -663\\ \\text{kJ mol}^{-1}$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Explain the difference between bond enthalpy and ΔHf calculations",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Any one of the following explanations:\n\n- **Bond enthalpy values are averages** / not specific to this reaction.\n- **OR** **Bond enthalpies apply to gases**, whereas this reaction involves **liquids**.\n- **OR** The second set of data ($\\Delta H^\\theta_{\\text{f}}$) was **specific to the reaction** (including the liquid states).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Calculate the standard enthalpy of formation of ethyl ethanoate",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Using $\\Delta H^\\theta_{\\text{r}} = \\sum \\Delta H^\\theta_{\\text{f}}(\\text{products}) - \\sum \\Delta H^\\theta_{\\text{f}}(\\text{reactants})$ and section 13 of the data booklet ($\\Delta H^\\theta_{\\text{f}}[\\text{H}_2\\text{O(l)}] = -286$, $\\Delta H^\\theta_{\\text{f}}[\\text{C}_2\\text{H}_6\\text{O(l)}] = -278$, $\\Delta H^\\theta_{\\text{f}}[\\text{C}_2\\text{H}_4\\text{O}_2\\text{(l)}] = -484\\ \\text{kJ mol}^{-1}$):\n\n$$-4 = \\Delta H^\\theta_{\\text{f}}(\\text{ester}) + (-286) - (-278 + (-484))$$\n\n$$\\Delta H^\\theta_{\\text{f}}(\\text{ester}) = -4 + 286 - 278 - 484 = -480\\ \\text{kJ mol}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iv)",
+        "title": "Calculate the standard entropy change ΔSθr",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Using $\\Delta S^\\theta_{\\text{r}} = \\sum S^\\theta(\\text{products}) - \\sum S^\\theta(\\text{reactants})$ with $S^\\theta[\\text{H}_2\\text{O(l)}] = 70$, $S^\\theta[\\text{C}_2\\text{H}_6\\text{O(l)}] = 161$, and $S^\\theta[\\text{C}_2\\text{H}_4\\text{O}_2\\text{(l)}] = 160\\ \\text{J K}^{-1}\\text{ mol}^{-1}$:\n\n$$\\Delta S^\\theta_{\\text{r}} = 70 + 259 - (161 + 160) = 8\\ \\text{J K}^{-1}\\text{ mol}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(v)",
+        "title": "Calculate ΔGθ under standard conditions",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **Convert to common units:** $\\Delta S^\\theta_{\\text{r}} = 8\\ \\text{J K}^{-1}\\text{ mol}^{-1} = 0.008\\ \\text{kJ K}^{-1}\\text{ mol}^{-1}$, and standard temperature $T = 298\\ \\text{K}$.\n- **Calculate $\\Delta G^\\theta$:**\n  $$\\Delta G^\\theta = \\Delta H^\\theta - T\\Delta S^\\theta = -4\\ \\text{kJ mol}^{-1} - (298\\ \\text{K} \\times 0.008\\ \\text{kJ K}^{-1}\\text{ mol}^{-1}) = -6.4\\ \\text{kJ mol}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(vi)",
+        "title": "Explain the effect of increasing temperature on spontaneity",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Since $\\Delta G = \\Delta H - T\\Delta S$ and $\\Delta S^\\theta_{\\text{r}} = +8\\ \\text{J K}^{-1}\\text{ mol}^{-1} > 0$:\n\n- The $-T\\Delta S$ term becomes **more negative**, so $\\Delta G$ becomes **more negative**.\n- Therefore, there is an **increase in spontaneity** (feasibility) as temperature is increased.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(vii)",
+        "title": "Sketch rate vs time graph for forward and reverse reactions",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "On the axes provided in the diagram:\n\n- **Shape and endpoint:** Two curves (or straight lines from their starting points) approaching each other and **finishing at the same horizontal rate** once equilibrium is reached.\n- **Labels:** The **top line** (starting at a positive rate and decreasing) is labelled **forward reaction**, and the **lower line** (starting at zero and increasing) is labelled **reverse reaction**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(viii)",
+        "title": "Determine the equilibrium constant K at 60 °C",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Convert temperature to Kelvin: $T = 60 + 273 = 333\\ \\text{K}$, and $\\Delta G^\\theta = -6400\\ \\text{J mol}^{-1}$. Using $\\Delta G^\\theta = -RT\\ln K$:\n\n$$\\ln K = \\frac{\\Delta G^\\theta}{-RT} = \\frac{-6400\\ \\text{J mol}^{-1}}{-8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1} \\times 333\\ \\text{K}} = 2.313$$\n\n$$K = e^{2.313} = 10.10$$",
+        "gdcTip": "Remember to convert $\\Delta G^\\theta$ from $\\text{kJ mol}^{-1}$ to $\\text{J mol}^{-1}$ ($\\times 1000$) to match $R = 8.31\\ \\text{J K}^{-1}\\text{ mol}^{-1}$, and convert $60\\ {}^\\circ\\text{C}$ to $333\\ \\text{K}$."
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Determine the student's experimental value of K",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "Since $0.6\\ \\text{mol}$ of ethanoic acid initially reacted and $0.2\\ \\text{mol}$ remained, $0.4\\ \\text{mol}$ reacted. By $1:1:1:1$ stoichiometry:\n\n- **Moles after 10 minutes:**\n  - ethanol $= 0.6 - 0.4 = 0.2\\ \\text{mol}$\n  - ethanoic acid $= 0.2\\ \\text{mol}$\n  - ethyl ethanoate $= 0.4\\ \\text{mol}$\n  - water $= 0.4\\ \\text{mol}$\n- **Substitute into the expression** (volume $V$ cancels because there are equal moles on numerator and denominator):\n  $$K = \\frac{0.4^2}{0.2^2} = \\frac{0.16}{0.04} = 4.0$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Suggest a reason for the difference in K values",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "The experimental value in (e)(i) is lower than the theoretical value in (d)(viii) because **insufficient time was given for equilibrium to be reached**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(iii)",
+        "title": "State the name of the value determined in (e)(i)",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "The value determined before equilibrium is reached is the **reaction quotient** ($Q$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(i)",
+        "title": "Sketch and label the Maxwell–Boltzmann curve at 60 °C",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "On the axes provided in the diagram:\n\n- **Curve:** Asymmetric bell-shaped curve **starting at the origin** $(0, 0)$ and approaching the $x$-axis asymptotically at high kinetic energy **without touching the $x$-axis**.\n- **Activation energies:** Two vertical lines/labels on the kinetic energy ($x$) axis with **$(E_{\\text{a}})_{\\text{catalysed}} < (E_{\\text{a}})_{\\text{uncatalysed}}$**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)(ii)",
+        "title": "Sketch and label the Maxwell–Boltzmann curve at room temperature",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "On the same axes as part (f)(i), draw and label a second curve (room temperature) starting at the origin with its **peak higher AND shifted to the left**, crossing the $60\\ {}^\\circ\\text{C}$ curve and **decreasing below it at high kinetic energy** (without touching the $x$-axis).",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)",
+        "title": "Calculate the atom economy for ethyl ethanoate synthesis",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Using data booklet molar masses ($\\text{C} = 12.01$, $\\text{H} = 1.01$, $\\text{O} = 16.00$, $\\text{Cl} = 35.45\\ \\text{g mol}^{-1}$):\n\n- **Molar mass of desired product ($\\text{C}_4\\text{H}_8\\text{O}_2$):**\n  $$4(12.01) + 8(1.01) + 2(16.00) = 88.12\\ \\text{g mol}^{-1}$$\n- **Total molar mass of reactants ($2\\text{C}_2\\text{H}_6 + \\text{Cl}_2 + \\frac{3}{2}\\text{O}_2$):**\n  $$2(30.08) + 70.90 + 1.5(32.00) = 179.06\\ \\text{g mol}^{-1}$$\n- **Atom economy:**\n  $$\\text{Atom economy} = \\frac{88.12}{179.06} \\times 100\\% = 49.21\\%$$",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** $\\text{H}_3\\text{O}^+\\text{(aq)} / \\text{H}_2\\text{O(l)}$ and $\\text{HNO}_2\\text{(aq)} / \\text{NO}_2^-\\text{(aq)}$; **(a)(ii)** $0.562\\ \\text{mol dm}^{-3}$; **(a)(iii)** $+3$; **(b)(i)** IUPAC systematic naming based on structure; **(b)(ii)** carboxyl and phenyl ring; **(b)(iii)** butanoic acid ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{COOH}$); **(c)(i)** increases rate by lowering $E_{\\text{a}}$ via an alternative pathway; **(c)(ii)** UV light; **(c)(iii)** $\\text{S}_{\\text{N}}2$ mechanism with $\\text{HO}^-$ attack, transition state $[\\text{Cl}\\cdots\\text{C}\\cdots\\text{OH}]^-$, products $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{Cl}^-$; **(c)(iv)** $3$ signals ($0.9\\text{–}1.0$, $3.3\\text{–}3.7$, $1.0\\text{–}6.0\\ \\text{ppm}$), integration $3:2:1$, triplet, quartet, broad singlet; **(d)(i)** $-663\\ \\text{kJ mol}^{-1}$; **(d)(ii)** bond enthalpies are averages / for gases rather than liquids; **(d)(iii)** $-480\\ \\text{kJ mol}^{-1}$; **(d)(iv)** $8\\ \\text{J K}^{-1}\\text{ mol}^{-1}$; **(d)(v)** $-6.4\\ \\text{kJ mol}^{-1}$; **(d)(vi)** spontaneity increases; **(d)(vii)** curves converging to equal rate; **(d)(viii)** $10.10$; **(e)(i)** $4.0$; **(e)(ii)** insufficient time to reach equilibrium; **(e)(iii)** reaction quotient ($Q$); **(f)(i)–(ii)** Maxwell–Boltzmann curves at $60\\ {}^\\circ\\text{C}$ and room temperature with $(E_{\\text{a}})_{\\text{catalysed}} < (E_{\\text{a}})_{\\text{uncatalysed}}$; **(g)** $49.21\\%$",
+    "msNotes": "In (a)(ii), award [3] for correct final answer. In (a)(iii), accept (III); do not accept 3+ or 3. In (b)(ii), do not accept carboxylic acid / benzene / aromatic ring. In (b)(iii), accept any valid non-ester isomer of C4H8O2; do not accept molecular formula for M1. In (c)(ii), accept sunlight or heat; do not accept light alone. In (c)(iii), accept curly arrow from C-Cl bond to Cl either in chloroethane or in the transition state; award [3 max] for SN1; do not award M3 if an OH---C connection is drawn in the wrong place. In (c)(iv), accept shifts and splitting patterns in any order. In (d)(i), award [2 max] for +663 kJ mol^-1. In (d)(iii), award [1] for +480 kJ mol^-1. In (d)(v)-(vi), if -10 J K^-1 mol^-1 is carried forward from (d)(iv), ΔGθ = -1.0 kJ mol^-1 and spontaneity decreases with temperature. In (d)(vii), do not accept reactants/products or formulas in place of forward/reverse. In (d)(viii), if -8.5 kJ mol^-1 is used, K = 21.58. In (f)(ii), do not award mark if curve crosses x-axis or rises above the 60 °C curve at high energy.",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 3,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ1 November 2025.pdf",
+    "pdfPage": 8,
+    "msFile": "IB Chemistry HL Paper 2 TZ1 November 2025 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2025 November P2 TZ1 (HL) · Q3",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 25,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 48,
+    "questionType": "extended",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-hl-2025-November-P2-TZ1-Q4",
+    "subtopic": "S3.2",
+    "archetype": "Spectroscopic Identification (MS, IR, 1H NMR & IHD)",
+    "difficulty": "Hard",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q4_p17_fig1.png",
+      "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q4_p18_fig1.png"
+    ],
+    "statementLatex": "Another ester was made following a similar reaction sequence.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "(a) The infrared spectrum of the final product is shown in the first diagram.\n\n(i) Deduce the identity of two peaks that confirm the product is an ester. Use section 20 of the data booklet.\n\nPeak 1 wavenumber: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ bond: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\nPeak 2 wavenumber: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ bond: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_"
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Deduce the absorption ranges and the bond(s) responsible for these absorptions that would be present in the IR spectra of alcohols and the carboxylic acids but not in the IR spectrum in part (a). Use section 20 of the data booklet."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "(b) The mass spectrum shows a molecular ion peak with $m/z\\ 102$.\n\n(i) Deduce the molecular formula of this ester if it contains no multiple $\\text{C–C}$ bonds or rings. Use section 7 of the data booklet."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "The high-resolution $^1\\text{H}$ NMR spectrum of the ester is shown in the second diagram. The integration is indicated above the signals on the trace.\n\n(ii) Deduce the identity of the ester. Use section 21 on the data booklet."
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Identify the ester IR absorptions",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "From section 20 of the data booklet and the IR spectrum in the first diagram, an ester is confirmed by the presence of both a carbonyl group and a carbon-oxygen single bond:\n\n- **Peak 1 wavenumber:** $1700 - 1750\\ \\text{cm}^{-1}$ **AND** **bond:** $\\text{C=O}$ (carbonyl)\n- **Peak 2 wavenumber:** $1050 - 1410\\ \\text{cm}^{-1}$ **AND** **bond:** $\\text{C–O}$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Identify absent O–H absorptions",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Alcohols and carboxylic acids contain hydroxyl groups whose hydrogen-bonded $\\text{O–H}$ stretching absorptions (section 20 of the data booklet) are absent from the ester spectrum:\n\n- $3200 - 3600\\ \\text{cm}^{-1}$ (alcohol $\\text{O–H}$) **AND** $2500 - 3000\\ \\text{cm}^{-1}$ (carboxylic acid $\\text{O–H}$)\n- **AND** (hydrogen bonded) $\\text{O–H}$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Deduce the molecular formula from m/z 102",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "An ester functional group ($-\\text{COO}-$) contains $2$ oxygen atoms, with total atomic mass $2 \\times 16 = 32$ (from section 7 of the data booklet). Subtracting the mass of the two oxygen atoms from the molecular ion mass gives the mass of carbon and hydrogen:\n\n$$102 - 32 = 70$$\n\nSince the ester contains one $\\text{C=O}$ double bond and no multiple $\\text{C–C}$ bonds or rings, its general formula is $\\text{C}_n\\text{H}_{2n}\\text{O}_2$, so $12n + 2n = 14n = 70 \\implies n = 5$.\n\nTherefore, the molecular formula is $\\text{C}_5\\text{H}_{10}\\text{O}_2$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Deduce the ester structure from the 1H NMR spectrum",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The $^1\\text{H}$ NMR spectrum in the second diagram shows four distinct proton environments in an integration ratio of $2:2:3:3$:\n\n- Quartet at $\\approx 4.0\\ \\text{ppm}$ (integration $2$) and triplet at $\\approx 1.2\\ \\text{ppm}$ (integration $3$): indicates an $-\\text{OCH}_2\\text{CH}_3$ (ethyl) group attached to the ester oxygen.\n- Quartet at $\\approx 2.4\\ \\text{ppm}$ (integration $2$) and triplet at $\\approx 1.1\\ \\text{ppm}$ (integration $3$): indicates a $\\text{CH}_3\\text{CH}_2\\text{C(=O)}-$ (propanoyl) group.\n\nCombining these fragments gives **ethyl propanoate**, $\\text{CH}_3\\text{CH}_2\\text{COOCH}_2\\text{CH}_3$.",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** Peak 1: $1700 - 1750\\ \\text{cm}^{-1}$, $\\text{C=O}$ (carbonyl); Peak 2: $1050 - 1410\\ \\text{cm}^{-1}$, $\\text{C–O}$.\n\n**(a)(ii)** $3200 - 3600\\ \\text{cm}^{-1}$ and $2500 - 3000\\ \\text{cm}^{-1}$, (hydrogen bonded) $\\text{O–H}$.\n\n**(b)(i)** $\\text{C}_5\\text{H}_{10}\\text{O}_2$.\n\n**(b)(ii)** Ethyl propanoate ($\\text{CH}_3\\text{CH}_2\\text{COOCH}_2\\text{CH}_3$).",
+    "msNotes": "**(a)(i)** Allow word descriptions for the bonds (e.g., \"carbon oxygen double bond\"). Accept any order. Accept any value in the given range.\n\n**(b)(i)** Any calculation that demonstrates $2$ $\\text{O}$ atoms present is credited for M1. Award [2] for correct final formula; allow any representation of the structure.\n\n**(b)(ii)** Allow any correct structural representation of the ester.",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 4,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ1 November 2025.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Chemistry HL Paper 2 TZ1 November 2025 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2025 November P2 TZ1 (HL) · Q4",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 25,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 6,
+    "questionType": "short",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "chem-hl-2025-November-P2-TZ1-Q5",
+    "subtopic": "R3.2",
+    "archetype": "Voltaic Cells, Standard Electrode Potentials & Electrolysis",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2025-November-P2-TZ1_Q5_p19_fig1.png"
+    ],
+    "statementLatex": "Transition elements are known for having multiple oxidation states, forming coloured compounds and acting as catalysts. The existence of variable oxidation states means many are used in rechargeable batteries, also known as secondary cells.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "A common rechargeable battery is the nickel-cadmium, NiCd, battery where the two reactions during discharge are as follows.\n\n$$\\text{Cd(s)} + 2\\text{OH}^-\\text{(aq)} \\rightleftharpoons \\text{Cd(OH)}_2\\text{(s)} + 2\\text{e}^-$$\n\n$$2\\text{NiO(OH)(s)} + 2\\text{H}_2\\text{O(l)} + 2\\text{e}^- \\rightleftharpoons 2\\text{Ni(OH)}_2\\text{(s)} + 2\\text{OH}^-\\text{(aq)}$$\n\nDeduce the overall cell equation."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 3,
+        "promptLatex": "Simple cells rely on differences in standard electrode potential values between different elements and their ions. The diagram shows an incomplete setup for measuring a cell potential between $\\text{Mn}^{2+}\\text{(aq)}/\\text{Mn}$ and $\\text{Ni}^{2+}\\text{(aq)}/\\text{Ni}$ half-cells.\n\nDraw the missing components and fully label the diagram to show how the cell potential can be measured."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Calculate the standard cell potential, $E^\\circ_{\\text{cell}}$, for this cell. Use section 19 of the data booklet."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "A different combination of half-cells produced a calculated value of Gibbs energy change, $\\Delta G^\\circ$, of $-570.3\\ \\text{kJ mol}^{-1}$. The cell involved the transfer of one electron between the electrodes.\n\nDeduce the half-cells involved in this battery. Use sections 1, 2 and 19 of the data booklet."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Chromium, $\\text{Cr}$, is a transition metal that produces a shiny surface and is used in the automobile industry. The chromium is deposited onto a base metal in an electrolytic cell.\n\nAnnotate the table, with ticks, to show the direction and place of movement of the species shown.\n\n| Species | Direction: Towards cathode | Direction: Towards anode | Place: In the wires | Place: Through the electrolyte |\n| :--- | :---: | :---: | :---: | :---: |\n| Electrons | | | | |\n| $\\text{Cr}^{3+}$ ions | | | | |"
+      }
+    ],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Combine the two half-equations",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Add the oxidation and reduction half-equations together. Both involve $2\\text{e}^-$ and $2\\text{OH}^-\\text{(aq)}$ on opposite sides, so these cancel out:\n\n$$2\\text{NiO(OH)(s)} + 2\\text{H}_2\\text{O(l)} + \\text{Cd(s)} \\rightarrow \\text{Cd(OH)}_2\\text{(s)} + 2\\text{Ni(OH)}_2\\text{(s)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Complete and label the voltaic cell diagram",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "- **M1 (Salt bridge):** Draw a salt bridge connecting the two beakers so that both ends dip into the solutions, and label it as the **salt bridge**.\n- **M2 (External circuit):** Draw wires connected to both electrodes with a **voltmeter** (labelled $\\text{V}$ or voltmeter) in the external circuit.\n- **M3 (Electrodes and electrolyte ions):** From Section 19 of the data booklet, $E^\\circ(\\text{Mn}^{2+}/\\text{Mn}) = -1.18\\ \\text{V}$ and $E^\\circ(\\text{Ni}^{2+}/\\text{Ni}) = -0.26\\ \\text{V}$. Since $\\text{Mn}^{2+}/\\text{Mn}$ has the more negative reduction potential, $\\text{Mn}$ is oxidized at the anode and $\\text{Ni}^{2+}$ is reduced at the cathode. Label the **Anode** (left) electrode as $\\text{Mn}$ and its solution as $\\text{Mn}^{2+}\\text{(aq)}$; label the **Cathode** (right) electrode as $\\text{Ni}$ and its solution as $\\text{Ni}^{2+}\\text{(aq)}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Calculate the standard cell potential",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Using the standard electrode potentials from Section 19 of the data booklet:\n\n$$E^\\circ_{\\text{cell}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}} = (-0.26\\ \\text{V}) - (-1.18\\ \\text{V}) = 0.92\\ \\text{V}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Convert Gibbs energy to joules and calculate the cell potential",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Using $\\Delta G^\\circ = -nFE^\\circ_{\\text{cell}}$ (Section 1 of the data booklet) with $n = 1$, $F = 96500\\ \\text{C mol}^{-1}$ (Section 2), and $\\Delta G^\\circ = -570.3\\ \\text{kJ mol}^{-1} = -570300\\ \\text{J mol}^{-1}$:\n\n$$-570300 = -1 \\times 96500 \\times E^\\circ_{\\text{cell}}$$\n\n$$E^\\circ_{\\text{cell}} = \\frac{570300}{96500} = 5.91\\ \\text{V}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Identify the two half-cells from Section 19",
+        "marks": [
+          "M3"
+        ],
+        "contentLatex": "Find two one-electron half-cells in Section 19 whose reduction potentials differ by $5.91\\ \\text{V}$:\n- $E^\\circ(\\text{F}_2/\\text{F}^-) = +2.87\\ \\text{V}$\n- $E^\\circ(\\text{Li}^+/\\text{Li}) = -3.04\\ \\text{V}$\n\n$$E^\\circ_{\\text{cell}} = 2.87 - (-3.04) = 5.91\\ \\text{V}$$\n\nThe two half-cells involved are:\n\n$$\\frac{1}{2}\\text{F}_2 + \\text{e}^- \\rightleftharpoons \\text{F}^- \\quad \\text{and} \\quad \\text{Li} \\rightleftharpoons \\text{Li}^+ + \\text{e}^-$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Determine direction and place of movement in an electrolytic cell",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "In an electrolytic cell, reduction occurs at the cathode ($\\text{Cr}^{3+}\\text{(aq)} + 3\\text{e}^- \\rightarrow \\text{Cr(s)}$). Therefore, electrons flow through the external wires towards the cathode, and $\\text{Cr}^{3+}$ cations migrate through the electrolyte towards the cathode:\n\n| Species | Direction: Towards cathode | Direction: Towards anode | Place: In the wires | Place: Through the electrolyte |\n| :--- | :---: | :---: | :---: | :---: |\n| Electrons | Tick | | Tick | |\n| $\\text{Cr}^{3+}$ ions | Tick | | | Tick |",
+        "gdcTip": null
+      }
+    ],
+    "finalAnswerLatex": "**(a)(i)** $2\\text{NiO(OH)(s)} + 2\\text{H}_2\\text{O(l)} + \\text{Cd(s)} \\rightarrow \\text{Cd(OH)}_2\\text{(s)} + 2\\text{Ni(OH)}_2\\text{(s)}$\n\n**(a)(ii)** Salt bridge dipping into both solutions; voltmeter connected by wires to both electrodes; anode labelled $\\text{Mn}$ in $\\text{Mn}^{2+}\\text{(aq)}$ and cathode labelled $\\text{Ni}$ in $\\text{Ni}^{2+}\\text{(aq)}$.\n\n**(a)(iii)** $0.92\\ \\text{V}$\n\n**(b)** $E^\\circ_{\\text{cell}} = 5.91\\ \\text{V}$; half-cells are $\\frac{1}{2}\\text{F}_2 + \\text{e}^- \\rightleftharpoons \\text{F}^-$ and $\\text{Li} \\rightleftharpoons \\text{Li}^+ + \\text{e}^-$.\n\n**(c)** Electrons: towards cathode, in the wires. $\\text{Cr}^{3+}$ ions: towards cathode, through the electrolyte.",
+    "msNotes": "(a)(i) Accept equilibrium arrows.\n(a)(ii) Ignore any electron flow or standard conditions. Salt bridge must be in contact with the solutions for M1. Wires must be connected for M2.\n(b) Award [3] if correct half-cells are identified and evidence of a calculation is seen. M1 is for conversion to J and correct value of n; M2 is for 5.91 V; accept named half-cells or cell notation for M3.\n(c) Any two correct ticks award [1]; all four correct ticks award [2].",
+    "level": "HL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "November",
+    "paper": "P2",
+    "tz": "TZ1",
+    "qnum": 5,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ1 November 2025.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Chemistry HL Paper 2 TZ1 November 2025 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2025 November P2 TZ1 (HL) · Q5",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 28,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 10,
+    "questionType": "extended",
+    "syllabus2025Fit": "native"
+  }
 ]

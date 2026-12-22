@@ -1,1093 +1,1112 @@
 [
- {
-  "id": "chem-hl-2021-May-P2-TZ2-Q1",
-  "subtopic": "15.2",
-  "secondarySubtopics": [
-   "1.3",
-   "5.1",
-   "6.1",
-   "8.3",
-   "8.5"
-  ],
-  "archetype": "Entropy Changes (Delta S) & Gibbs Free Energy (Delta G)",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q1_p3_fig1.png",
-   "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q1_p4_fig1.png"
-  ],
-  "statementLatex": "Limestone can be converted into a variety of useful commercial products through the lime cycle, as shown in the diagram. Limestone contains high percentages of calcium carbonate, $\\text{CaCO}_3$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Calcium carbonate is heated to produce calcium oxide, $\\text{CaO}$.\n\n$$\\text{CaCO}_3\\text{(s)} \\rightarrow \\text{CaO(s)} + \\text{CO}_2\\text{(g)}$$\n\nCalculate the volume of carbon dioxide produced at STP when $555\\text{ g}$ of calcium carbonate decomposes. Use sections 2 and 6 of the data booklet."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "Thermodynamic data for the decomposition of calcium carbonate is given.\n\n| Substance | $\\Delta H_{\\text{f}}^\\circ / \\text{kJ mol}^{-1}$ | $S^\\circ / \\text{J K}^{-1}\\text{ mol}^{-1}$ |\n| :--- | :--- | :--- |\n| $\\text{CaCO}_3\\text{(s)}$ | $-1207$ | $93$ |\n| $\\text{CaO(s)}$ | $-635$ | $40$ |\n| $\\text{CO}_2\\text{(g)}$ | $-393.5$ | $214$ |\n\nCalculate the enthalpy change of reaction, $\\Delta H$, in $\\text{kJ}$, for the decomposition of calcium carbonate."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Calculate the change in entropy, $\\Delta S$, in $\\text{J K}^{-1}$, for the decomposition of calcium carbonate."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 2,
-    "promptLatex": "Determine the temperature, in $\\text{K}$, at which the decomposition of calcium carbonate becomes spontaneous, using b(i), b(ii) and section 1 of the data booklet.\n\n(If you do not have answers for b(i) and b(ii), use $\\Delta H = 190\\text{ kJ}$ and $\\Delta S = 180\\text{ J K}^{-1}$, but these are not the correct answers.)"
-   },
-   {
-    "label": "(b)(iv)",
-    "marks": 3,
-    "promptLatex": "Sketch an energy profile for the decomposition of calcium carbonate based on your answer to b(i), labelling the axes and activation energy, $E_{\\text{a}}$ (on the axes provided in the diagram)."
-   },
-   {
-    "label": "(b)(v)",
-    "marks": 1,
-    "promptLatex": "State how adding a catalyst to the reaction would impact the enthalpy change of reaction, $\\Delta H$, and the activation energy, $E_{\\text{a}}$."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 1,
-    "promptLatex": "The second step of the lime cycle produces calcium hydroxide, $\\text{Ca(OH)}_2$.\n\nWrite the equation for the reaction of $\\text{Ca(OH)}_2\\text{(aq)}$ with hydrochloric acid, $\\text{HCl(aq)}$."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 2,
-    "promptLatex": "Determine the volume, in $\\text{dm}^3$, of $0.015\\text{ mol dm}^{-3}$ calcium hydroxide solution needed to neutralize $35.0\\text{ cm}^3$ of $0.025\\text{ mol dm}^{-3}\\ \\text{HCl(aq)}$."
-   },
-   {
-    "label": "(c)(iii)",
-    "marks": 2,
-    "promptLatex": "Saturated calcium hydroxide solution is used to test for carbon dioxide. Calculate the pH of a $2.33 \\times 10^{-2}\\text{ mol dm}^{-3}$ solution of calcium hydroxide, a strong base."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 2,
-    "promptLatex": "Calcium hydroxide reacts with carbon dioxide to reform calcium carbonate.\n\n$$\\text{Ca(OH)}_2\\text{(aq)} + \\text{CO}_2\\text{(g)} \\rightarrow \\text{CaCO}_3\\text{(s)} + \\text{H}_2\\text{O(l)}$$\n\nDetermine the mass, in $\\text{g}$, of $\\text{CaCO}_3\\text{(s)}$ produced by reacting $2.41\\text{ dm}^3$ of $2.33 \\times 10^{-2}\\text{ mol dm}^{-3}$ of $\\text{Ca(OH)}_2\\text{(aq)}$ with $0.750\\text{ dm}^3$ of $\\text{CO}_2\\text{(g)}$ at STP."
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 1,
-    "promptLatex": "$2.85\\text{ g}$ of $\\text{CaCO}_3$ was collected in the experiment in d(i). Calculate the percentage yield of $\\text{CaCO}_3$.\n\n(If you did not obtain an answer to d(i), use $4.00\\text{ g}$, but this is not the correct value.)"
-   },
-   {
-    "label": "(e)",
-    "marks": 1,
-    "promptLatex": "Outline how **one** calcium compound in the lime cycle can reduce a problem caused by acid deposition."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Calculate moles of calcium carbonate",
-    "marks": [
-     "M1"
+  {
+    "id": "chem-hl-2021-May-P2-TZ2-Q1",
+    "subtopic": "R1.4",
+    "archetype": "Entropy Changes (Delta S), Gibbs Free Energy (Delta G) & Spontaneity",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q1_p3_fig1.png",
+      "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q1_p4_fig1.png"
     ],
-    "contentLatex": "Use the molar mass of $\\text{CaCO}_3$ from section 6 of the data booklet ($M = 100.09\\text{ g mol}^{-1}$):\n\n$$n_{\\text{CaCO}_3} = \\frac{555\\text{ g}}{100.09\\text{ g mol}^{-1}} = 5.55\\text{ mol}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Calculate volume of carbon dioxide at STP",
-    "marks": [
-     "M2"
+    "statementLatex": "Limestone can be converted into a variety of useful commercial products through the lime cycle, as shown in the diagram. Limestone contains high percentages of calcium carbonate, $\\text{CaCO}_3$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calcium carbonate is heated to produce calcium oxide, $\\text{CaO}$.\n\n$$\\text{CaCO}_3\\text{(s)} \\rightarrow \\text{CaO(s)} + \\text{CO}_2\\text{(g)}$$\n\nCalculate the volume of carbon dioxide produced at STP when $555\\text{ g}$ of calcium carbonate decomposes. Use sections 2 and 6 of the data booklet."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Thermodynamic data for the decomposition of calcium carbonate is given.\n\n| Substance | $\\Delta H_{\\text{f}}^\\circ / \\text{kJ mol}^{-1}$ | $S^\\circ / \\text{J K}^{-1}\\text{ mol}^{-1}$ |\n| :--- | :--- | :--- |\n| $\\text{CaCO}_3\\text{(s)}$ | $-1207$ | $93$ |\n| $\\text{CaO(s)}$ | $-635$ | $40$ |\n| $\\text{CO}_2\\text{(g)}$ | $-393.5$ | $214$ |\n\nCalculate the enthalpy change of reaction, $\\Delta H$, in $\\text{kJ}$, for the decomposition of calcium carbonate."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the change in entropy, $\\Delta S$, in $\\text{J K}^{-1}$, for the decomposition of calcium carbonate."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Determine the temperature, in $\\text{K}$, at which the decomposition of calcium carbonate becomes spontaneous, using b(i), b(ii) and section 1 of the data booklet.\n\n(If you do not have answers for b(i) and b(ii), use $\\Delta H = 190\\text{ kJ}$ and $\\Delta S = 180\\text{ J K}^{-1}$, but these are not the correct answers.)"
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 3,
+        "promptLatex": "Sketch an energy profile for the decomposition of calcium carbonate based on your answer to b(i), labelling the axes and activation energy, $E_{\\text{a}}$ (on the axes provided in the diagram)."
+      },
+      {
+        "label": "(b)(v)",
+        "marks": 1,
+        "promptLatex": "State how adding a catalyst to the reaction would impact the enthalpy change of reaction, $\\Delta H$, and the activation energy, $E_{\\text{a}}$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "The second step of the lime cycle produces calcium hydroxide, $\\text{Ca(OH)}_2$.\n\nWrite the equation for the reaction of $\\text{Ca(OH)}_2\\text{(aq)}$ with hydrochloric acid, $\\text{HCl(aq)}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "Determine the volume, in $\\text{dm}^3$, of $0.015\\text{ mol dm}^{-3}$ calcium hydroxide solution needed to neutralize $35.0\\text{ cm}^3$ of $0.025\\text{ mol dm}^{-3}\\ \\text{HCl(aq)}$."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "Saturated calcium hydroxide solution is used to test for carbon dioxide. Calculate the pH of a $2.33 \\times 10^{-2}\\text{ mol dm}^{-3}$ solution of calcium hydroxide, a strong base."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "Calcium hydroxide reacts with carbon dioxide to reform calcium carbonate.\n\n$$\\text{Ca(OH)}_2\\text{(aq)} + \\text{CO}_2\\text{(g)} \\rightarrow \\text{CaCO}_3\\text{(s)} + \\text{H}_2\\text{O(l)}$$\n\nDetermine the mass, in $\\text{g}$, of $\\text{CaCO}_3\\text{(s)}$ produced by reacting $2.41\\text{ dm}^3$ of $2.33 \\times 10^{-2}\\text{ mol dm}^{-3}$ of $\\text{Ca(OH)}_2\\text{(aq)}$ with $0.750\\text{ dm}^3$ of $\\text{CO}_2\\text{(g)}$ at STP."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "$2.85\\text{ g}$ of $\\text{CaCO}_3$ was collected in the experiment in d(i). Calculate the percentage yield of $\\text{CaCO}_3$.\n\n(If you did not obtain an answer to d(i), use $4.00\\text{ g}$, but this is not the correct value.)"
+      },
+      {
+        "label": "(e)",
+        "marks": 1,
+        "promptLatex": "Outline how **one** calcium compound in the lime cycle can reduce a problem caused by acid deposition."
+      }
     ],
-    "contentLatex": "From the $1:1$ stoichiometry, $n_{\\text{CO}_2} = 5.55\\text{ mol}$. Using the molar volume of an ideal gas at STP ($22.7\\text{ dm}^3\\text{ mol}^{-1}$) from section 2 of the data booklet:\n\n$$V = 5.55\\text{ mol} \\times 22.7\\text{ dm}^3\\text{ mol}^{-1} = 126\\text{ dm}^3$$",
-    "gdcTip": "Keep full calculator precision from $555 / 100.09 = 5.5450\\ldots$ before multiplying by $22.7$ ($125.87\\ldots \\approx 126\\text{ dm}^3$)."
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Set up enthalpy of reaction from enthalpies of formation",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Calculate moles of calcium carbonate",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Use the molar mass of $\\text{CaCO}_3$ from section 6 of the data booklet ($M = 100.09\\text{ g mol}^{-1}$):\n\n$$n_{\\text{CaCO}_3} = \\frac{555\\text{ g}}{100.09\\text{ g mol}^{-1}} = 5.55\\text{ mol}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Calculate volume of carbon dioxide at STP",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "From the $1:1$ stoichiometry, $n_{\\text{CO}_2} = 5.55\\text{ mol}$. Using the molar volume of an ideal gas at STP ($22.7\\text{ dm}^3\\text{ mol}^{-1}$) from section 2 of the data booklet:\n\n$$V = 5.55\\text{ mol} \\times 22.7\\text{ dm}^3\\text{ mol}^{-1} = 126\\text{ dm}^3$$",
+        "gdcTip": "Keep full calculator precision from $555 / 100.09 = 5.5450\\ldots$ before multiplying by $22.7$ ($125.87\\ldots \\approx 126\\text{ dm}^3$)."
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Set up enthalpy of reaction from enthalpies of formation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Apply $\\Delta H = \\sum \\Delta H_{\\text{f}}^\\circ(\\text{products}) - \\sum \\Delta H_{\\text{f}}^\\circ(\\text{reactants})$:\n\n$$\\Delta H = (-635\\text{ kJ} - 393.5\\text{ kJ}) - (-1207\\text{ kJ})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Evaluate enthalpy change",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "$$\\Delta H = -1028.5\\text{ kJ} + 1207\\text{ kJ} = +178.5\\text{ kJ} \\approx +179\\text{ kJ}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Calculate entropy change of reaction",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Apply $\\Delta S = \\sum S^\\circ(\\text{products}) - \\sum S^\\circ(\\text{reactants})$:\n\n$$\\Delta S = (40\\text{ J K}^{-1} + 214\\text{ J K}^{-1}) - (93\\text{ J K}^{-1}) = 161\\text{ J K}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "State spontaneity condition",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Using $\\Delta G = \\Delta H - T\\Delta S$ from section 1 of the data booklet, a reaction is spontaneous when $\\Delta G < 0$:\n\n$$\\Delta H - T\\Delta S < 0 \\implies \\Delta H < T\\Delta S$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Solve for threshold temperature",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Convert $\\Delta S$ into $\\text{kJ K}^{-1}$ ($161\\text{ J K}^{-1} = 0.161\\text{ kJ K}^{-1}$) so units match $\\Delta H$:\n\n$$T > \\frac{179\\text{ kJ}}{0.161\\text{ kJ K}^{-1}} = 1112\\text{ K}$$",
+        "gdcTip": "Using unrounded $\\Delta H = 178.5\\text{ kJ}$ gives $1109\\text{ K}$, whereas $179\\text{ kJ}$ gives $1112\\text{ K}$."
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Draw endothermic profile and label axes and activation energy",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "1. **M1 (Endothermic profile):** Draw a reaction curve starting at a lower energy level for reactants ($\\text{CaCO}_3\\text{(s)}$), rising through a maximum (transition state), and finishing at a higher energy level for products ($\\text{CaO(s)} + \\text{CO}_2\\text{(g)}$), since $\\Delta H > 0$.\n2. **M2 (Axes):** Label the horizontal $x$-axis as **progress of reaction** (or **extent of reaction** / **reaction coordinate** / **reaction pathway**) and the vertical $y$-axis as **potential energy** (or **energy** / **enthalpy**).\n3. **M3 (Activation energy):** Draw a vertical double-headed arrow (or upward arrow) from the reactant energy level up to the peak of the curve and label it **activation energy / $E_{\\text{a}}$**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(v)",
+        "title": "State effect of a catalyst",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "$\\Delta H$ remains the **same** AND $E_{\\text{a}}$ is **lower** (decreased).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Write balanced neutralization equation",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "$$\\text{Ca(OH)}_2\\text{(aq)} + 2\\text{HCl(aq)} \\rightarrow 2\\text{H}_2\\text{O(l)} + \\text{CaCl}_2\\text{(aq)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Find moles of acid and base",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Convert volume of $\\text{HCl(aq)}$ to $\\text{dm}^3$ ($35.0\\text{ cm}^3 = 0.0350\\text{ dm}^3$):\n\n$$n_{\\text{HCl}} = 0.0350\\text{ dm}^3 \\times 0.025\\text{ mol dm}^{-3} = 0.00088\\text{ mol}$$\n\nFrom the $1:2$ mole ratio in (c)(i):\n\n$$n_{\\text{Ca(OH)}_2} = \\frac{1}{2}n_{\\text{HCl}} = 0.00044\\text{ mol}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Calculate volume of calcium hydroxide solution",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "$$V = \\frac{\\frac{1}{2} \\times 0.00088\\text{ mol}}{0.015\\text{ mol dm}^{-3}} = 0.029\\text{ dm}^3$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Determine hydroxide ion concentration",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "$\\text{Ca(OH)}_2$ dissociates completely to produce $2\\text{ OH}^-$ ions per formula unit:\n\n$$[\\text{OH}^-] = 2 \\times 2.33 \\times 10^{-2}\\text{ mol dm}^{-3} = 0.0466\\text{ mol dm}^{-3}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "Calculate pH",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "**Alternative 1 (via $K_{\\text{w}}$ and $[\\text{H}^+]$):**\n\n$$[\\text{H}^+] = \\frac{1.00 \\times 10^{-14}}{0.0466} = 2.15 \\times 10^{-13}\\text{ mol dm}^{-3}$$\n\n$$\\text{pH} = -\\log(2.15 \\times 10^{-13}) = 12.668$$\n\n**Alternative 2 (via $\\text{pOH}$):**\n\n$$\\text{pOH} = -\\log(0.0466) = 1.332$$\n\n$$\\text{pH} = 14.000 - 1.332 = 12.668$$",
+        "gdcTip": "Remember to match significant figures: a concentration with 3 sig figs gives a pH with 3 decimal places ($12.668$)."
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Calculate moles of both reactants",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "$$n_{\\text{Ca(OH)}_2} = 2.41\\text{ dm}^3 \\times 2.33 \\times 10^{-2}\\text{ mol dm}^{-3} = 0.0562\\text{ mol}$$\n\n$$n_{\\text{CO}_2} = \\frac{0.750\\text{ dm}^3}{22.7\\text{ dm}^3\\text{ mol}^{-1}} = 0.0330\\text{ mol}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Identify limiting reactant and calculate mass of calcium carbonate",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Since the mole ratio of $\\text{Ca(OH)}_2 : \\text{CO}_2$ is $1:1$ and $0.0330 < 0.0562$, $\\text{CO}_2$ is the limiting reactant. Therefore $n_{\\text{CaCO}_3} = 0.0330\\text{ mol}$:\n\n$$m_{\\text{CaCO}_3} = 0.0330\\text{ mol} \\times 100.09\\text{ g mol}^{-1} = 3.30\\text{ g}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Calculate percentage yield",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "$$\\text{Percentage yield} = \\frac{2.85\\text{ g}}{3.30\\text{ g}} \\times 100 = 86.4\\%$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Describe use of a calcium compound against acid deposition",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Add $\\text{Ca(OH)}_2$, $\\text{CaCO}_3$, or $\\text{CaO}$ to acidic water, rivers, lakes, or soil to neutralize excess acidity (liming).\n\n**OR** use $\\text{Ca(OH)}_2$, $\\text{CaCO}_3$, or $\\text{CaO}$ in flue-gas scrubbers to remove acidic gases (such as $\\text{SO}_2$) and prevent the release of acidic pollution.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Apply $\\Delta H = \\sum \\Delta H_{\\text{f}}^\\circ(\\text{products}) - \\sum \\Delta H_{\\text{f}}^\\circ(\\text{reactants})$:\n\n$$\\Delta H = (-635\\text{ kJ} - 393.5\\text{ kJ}) - (-1207\\text{ kJ})$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Evaluate enthalpy change",
-    "marks": [
-     "M2"
+    "finalAnswerLatex": "**(a)** $126\\text{ dm}^3$; **(b)(i)** $+179\\text{ kJ}$; **(b)(ii)** $161\\text{ J K}^{-1}$; **(b)(iii)** $1112\\text{ K}$; **(b)(iv)** Endothermic energy profile with labelled axes and $E_{\\text{a}}$; **(b)(v)** $\\Delta H$ same, $E_{\\text{a}}$ lower; **(c)(i)** $\\text{Ca(OH)}_2\\text{(aq)} + 2\\text{HCl(aq)} \\rightarrow 2\\text{H}_2\\text{O(l)} + \\text{CaCl}_2\\text{(aq)}$; **(c)(ii)** $0.029\\text{ dm}^3$; **(c)(iii)** $\\text{pH} = 12.668$; **(d)(i)** $3.30\\text{ g}$; **(d)(ii)** $86.4\\%$; **(e)** Add $\\text{Ca(OH)}_2/\\text{CaCO}_3/\\text{CaO}$ to acidic lakes/soil (or use in scrubbers).",
+    "msNotes": "Part (a): Accept $pV = nRT$ with $p = 100\\text{ kPa}$ ($126\\text{ dm}^3$) or $101.3\\text{ kPa}$ ($125\\text{ dm}^3$); do not penalize $22.4\\text{ dm}^3\\text{ mol}^{-1}$ ($124\\text{ dm}^3$). Part (b)(i): Award [1 max] for $-179\\text{ kJ}$; award [2] for $990\\text{--}993\\text{ kJ}$ if multiplied by $5.55\\text{ mol}$. Part (b)(ii): Award [1] for $894\\text{ J K}^{-1}$ (or $894\\text{ J mol}^{-1}\\text{ K}^{-1}$ as written on MS) if multiplied by $5.55\\text{ mol}$. Part (b)(iii): Accept $1056\\text{ K}$ if both given fallback values ($190\\text{ kJ}$ and $180\\text{ J K}^{-1}$) are used; do not award M2 for any negative $T$ value. Part (b)(iv): Do not accept \"time\" for the $x$-axis. Part (c)(ii): Award [1 max] for $0.058\\text{ dm}^3$. Part (c)(iii): Award [1 max] for $\\text{pH} = 12.367$. Part (d)(i): Only award ECF for M2 if the limiting reagent is used; accept $3.30\\text{--}3.35\\text{ g}$. Part (d)(ii): Accept $86.1\\text{--}86.4\\%$; accept $71.3\\%$ if the fallback value $4.00\\text{ g}$ is used. Part (e): Accept any correct name for $\\text{Ca(OH)}_2$, $\\text{CaCO}_3$, or $\\text{CaO}$.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 1,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2021 May P2 TZ2 (HL) · Q1",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 26,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 20,
+    "questionType": "extended",
+    "legacyTopic": 15,
+    "legacySubtopic": "15.2",
+    "legacyArchetype": "Entropy Changes (Delta S) & Gibbs Free Energy (Delta G)",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9174
+  },
+  {
+    "id": "chem-hl-2021-May-P2-TZ2-Q2",
+    "subtopic": "S3.1",
+    "secondarySubtopics": [
+      "S2.2",
+      "S1.3"
     ],
-    "contentLatex": "$$\\Delta H = -1028.5\\text{ kJ} + 1207\\text{ kJ} = +178.5\\text{ kJ} \\approx +179\\text{ kJ}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Calculate entropy change of reaction",
-    "marks": [
-     "M1"
+    "archetype": "Periodic Trends: Radii, Ionization Energy, Electronegativity & Oxides",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "The properties of elements can be predicted from their position in the periodic table.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Explain why $\\text{Si}$ has a smaller atomic radius than $\\text{Al}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain why the first ionization energy of sulfur is lower than that of phosphorus."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "State the condensed electron configurations for $\\text{Cr}$ and $\\text{Cr}^{3+}$.\n\n$\\text{Cr}$:\n\n$\\text{Cr}^{3+}$:"
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 3,
+        "promptLatex": "Describe metallic bonding and how it contributes to electrical conductivity."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "Deduce, giving a reason, which complex ion $[\\text{Cr(CN)}_6]^{3-}$ or $[\\text{Cr(OH)}_6]^{3-}$ absorbs higher energy light. Use section 15 of the data booklet."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 1,
+        "promptLatex": "$[\\text{Cr(OH)}_6]^{3-}$ forms a green solution. Estimate a wavelength of light absorbed by this complex, using section 17 of the data booklet."
+      },
+      {
+        "label": "(c)",
+        "marks": 4,
+        "promptLatex": "Deduce the Lewis (electron dot) structure and molecular geometry of sulfur tetrafluoride, $\\text{SF}_4$, and sulfur dichloride, $\\text{SCl}_2$.\n\n| Species | $\\text{SF}_4$ | $\\text{SCl}_2$ |\n| :--- | :---: | :---: |\n| Lewis structure | | |\n| Molecular geometry | | |"
+      },
+      {
+        "label": "(d)",
+        "marks": 3,
+        "promptLatex": "Suggest, giving reasons, the relative volatilities of $\\text{SCl}_2$ and $\\text{H}_2\\text{O}$."
+      }
     ],
-    "contentLatex": "Apply $\\Delta S = \\sum S^\\circ(\\text{products}) - \\sum S^\\circ(\\text{reactants})$:\n\n$$\\Delta S = (40\\text{ J K}^{-1} + 214\\text{ J K}^{-1}) - (93\\text{ J K}^{-1}) = 161\\text{ J K}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "State spontaneity condition",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Compare nuclear charge and shielding across Period 3",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **M1:** Nuclear charge (number of protons / $Z$ / $Z_{\\text{eff}}$) increases from $\\text{Al}$ to $\\text{Si}$ (causing a stronger electrostatic pull on the outer electrons).\n- **M2:** Both elements have the same number of electron shells (same outer energy level / similar shielding), so the outer electrons are pulled closer to the nucleus in $\\text{Si}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Compare 3p sub-level electron pairing in P and S",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **M1:** $\\text{P}$ has three unpaired electrons in the $3\\text{p}$ sub-level, whereas $\\text{S}$ has one full $3\\text{p}$ orbital (and two $3\\text{p}$ orbitals with unpaired electrons). Alternatively: $\\text{P}: [\\text{Ne}]3\\text{s}^2 3\\text{p}_x^1 3\\text{p}_y^1 3\\text{p}_z^1$ and $\\text{S}: [\\text{Ne}]3\\text{s}^2 3\\text{p}_x^2 3\\text{p}_y^1 3\\text{p}_z^1$.\n- **M2:** There is greater electron–electron repulsion between the paired electrons in the $3\\text{p}$ orbital in sulfur (making an electron easier to remove).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Write condensed electron configurations for Cr and Cr3+",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **M1:** $\\text{Cr}$: $[\\text{Ar}]\\ 4\\text{s}^1 3\\text{d}^5$ (or $[\\text{Ar}]\\ 3\\text{d}^5 4\\text{s}^1$)\n- **M2:** $\\text{Cr}^{3+}$: $[\\text{Ar}]\\ 3\\text{d}^3$ (or $[\\text{Ar}]\\ 3\\text{d}^3 4\\text{s}^0$)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Describe metallic bonding and electrical conductivity",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "- **M1:** Electrostatic attraction\n- **M2:** between (a lattice of) cations / positive (metal) ions AND (a sea of) delocalized electrons.\n- **M3:** Mobile electrons are responsible for electrical conductivity (or electrons move when a voltage / potential difference / electric field is applied).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Compare d-orbital splitting using the spectrochemical series",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "- **M1:** $[\\text{Cr(CN)}_6]^{3-}$ absorbs higher energy light because $\\text{CN}^-$ causes larger splitting in the d-orbitals compared to $\\text{OH}^-$ (or $\\text{CN}^-$ is associated with a higher $\\Delta$ / crystal field splitting energy / energy difference in the spectrochemical series compared to $\\text{OH}^-$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Estimate absorbed wavelength from the complementary colour",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "- **M1:** Green is complementary to red in the colour wheel (section 17 of the data booklet), so the absorbed wavelength is any value or range between $647\\ \\text{nm}$ and $700\\ \\text{nm}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Deduce Lewis structures and molecular geometries of SF4 and SCl2",
+        "marks": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "contentLatex": "- **M1 ($\text{SF}_4$ Lewis structure):** Central $\\text{S}$ atom bonded by single covalent bonds to four $\\text{F}$ atoms, with **one lone pair** on $\\text{S}$ and **three lone pairs** on each $\\text{F}$ atom ($34$ valence electrons total: $6 + 4 \\times 7 = 34$).\n- **M2 ($\\text{SCl}_2$ Lewis structure):** Central $\\text{S}$ atom bonded by single covalent bonds to two $\\text{Cl}$ atoms, with **two lone pairs** on $\\text{S}$ and **three lone pairs** on each $\\text{Cl}$ atom ($20$ valence electrons total: $6 + 2 \\times 7 = 20$).\n- **M3 ($\\text{SF}_4$ molecular geometry):** Seesaw (or sawhorse) — derived from $5$ electron domains ($4$ bonding, $1$ lone pair) around $\\text{S}$ (trigonal bipyramidal electron domain geometry).\n- **M4 ($\\text{SCl}_2$ molecular geometry):** Bent / V-shaped / angular — derived from $4$ electron domains ($2$ bonding, $2$ lone pairs) around $\\text{S}$ (tetrahedral electron domain geometry).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Compare intermolecular forces and relative volatilities of SCl2 and H2O",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "- **M1:** $\\text{H}_2\\text{O}$ forms hydrogen bonding (while $\\text{SCl}_2$ does not).\n- **M2:** $\\text{SCl}_2$ has (much) stronger London / dispersion / (instantaneous) induced dipole–induced dipole forces (due to its larger molar mass / electron density).\n- **M3 (Alternative 1):** $\\text{H}_2\\text{O}$ is less volatile AND hydrogen bonding is stronger (than dipole–dipole and dispersion forces in $\\text{SCl}_2$). **OR (Alternative 2):** $\\text{SCl}_2$ is less volatile AND the effect of dispersion forces (could be) greater than hydrogen bonding.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Using $\\Delta G = \\Delta H - T\\Delta S$ from section 1 of the data booklet, a reaction is spontaneous when $\\Delta G < 0$:\n\n$$\\Delta H - T\\Delta S < 0 \\implies \\Delta H < T\\Delta S$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Solve for threshold temperature",
-    "marks": [
-     "M2"
+    "finalAnswerLatex": "**(a)(i)** Nuclear charge increases across Period 3 while shielding / number of shells stays the same, pulling outer electrons closer in $\\text{Si}$.\n\n**(a)(ii)** $\\text{P}$ has three unpaired $3\\text{p}$ electrons whereas $\\text{S}$ has one paired $3\\text{p}$ orbital; electron–electron repulsion in the paired orbital makes an electron easier to remove from $\\text{S}$.\n\n**(b)(i)** $\\text{Cr}$: $[\\text{Ar}]\\ 4\\text{s}^1 3\\text{d}^5$; $\\text{Cr}^{3+}$: $[\\text{Ar}]\\ 3\\text{d}^3$.\n\n**(b)(ii)** Electrostatic attraction between a lattice of positive metal ions (cations) and a sea of delocalized electrons; the mobile electrons move when a potential difference is applied.\n\n**(b)(iii)** $[\\text{Cr(CN)}_6]^{3-}$, because $\\text{CN}^-$ causes greater d-orbital splitting ($\\Delta$) than $\\text{OH}^-$.\n\n**(b)(iv)** Any value or range between $647\\ \\text{nm}$ and $700\\ \\text{nm}$.\n\n**(c)** $\\text{SF}_4$: $\\text{S}$ with $4$ $\\text{S–F}$ single bonds, $1$ lone pair on $\\text{S}$, $3$ lone pairs on each $\\text{F}$; molecular geometry is **seesaw** (sawhorse). $\\text{SCl}_2$: $\\text{S}$ with $2$ $\\text{S–Cl}$ single bonds, $2$ lone pairs on $\\text{S}$, $3$ lone pairs on each $\\text{Cl}$; molecular geometry is **bent / V-shaped / angular**.\n\n**(d)** $\\text{H}_2\\text{O}$ has hydrogen bonding whereas $\\text{SCl}_2$ has stronger London dispersion forces; therefore either $\\text{H}_2\\text{O}$ is less volatile (hydrogen bonding stronger) or $\\text{SCl}_2$ is less volatile (dispersion forces greater than hydrogen bonding).",
+    "msNotes": "Part (a)(ii): Accept orbital diagrams for the $3\\text{p}$ sub-level for M1 (ignore other orbitals/sub-levels). Accept \"removing an electron from $\\text{S}$ gives a more stable half-filled sub-level\" for M2.\nPart (b)(i): Award [1 max] for two correct full electron configurations ($1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^6 4\\text{s}^1 3\\text{d}^5$ and $1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^6 3\\text{d}^3$), or [1 max] for $4\\text{s}^1 3\\text{d}^5$ and $3\\text{d}^3$ without $[\\text{Ar}]$.\nPart (b)(ii): Do not accept \"nuclei\" for \"cations/positive ions\" in M2. Accept \"mobile/free\" for \"delocalized\" in M2. Accept \"electrons move when connected to a cell/battery/power supply\" or \"electrons move when connected in a circuit\" for M3.\nPart (b)(iii): Accept \"$[\\text{Cr(CN)}_6]^{3-}$ AND $\\text{CN}^-$ is a strong field ligand\".\nPart (c): Structures do not have to be 3-D. Penalize missing lone pairs on halogens once only. Accept any combination of dots, lines, or crosses for bonds/lone pairs. Accept \"non-linear\" for $\\text{SCl}_2$ molecular geometry. Award [1] for two correct electron domain geometries (trigonal bipyramidal for $\\text{SF}_4$ and tetrahedral for $\\text{SCl}_2$).\nPart (d): Ignore reference to Van der Waals forces. Accept \"$\\text{SCl}_2$ has (much) larger molar mass / electron density\" for M2. Both Alternative 1 ($\\text{H}_2\\text{O}$ less volatile) and Alternative 2 ($\\text{SCl}_2$ less volatile) are credited for M3 if correctly justified.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 2,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2021 May P2 TZ2 (HL) · Q2",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 25,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 18,
+    "questionType": "extended",
+    "legacyTopic": 3,
+    "legacySubtopic": "3.2",
+    "legacyArchetype": "Atomic & Ionic Radius, Ionization Energy & Electronegativity",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "chem-hl-2021-May-P2-TZ2-Q3",
+    "subtopic": "R3.2",
+    "archetype": "Voltaic Cells, Standard Electrode Potentials & Electrolysis",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q3_p11_fig1.png"
     ],
-    "contentLatex": "Convert $\\Delta S$ into $\\text{kJ K}^{-1}$ ($161\\text{ J K}^{-1} = 0.161\\text{ kJ K}^{-1}$) so units match $\\Delta H$:\n\n$$T > \\frac{179\\text{ kJ}}{0.161\\text{ kJ K}^{-1}} = 1112\\text{ K}$$",
-    "gdcTip": "Using unrounded $\\Delta H = 178.5\\text{ kJ}$ gives $1109\\text{ K}$, whereas $179\\text{ kJ}$ gives $1112\\text{ K}$."
-   },
-   {
-    "part": "(b)(iv)",
-    "title": "Draw endothermic profile and label axes and activation energy",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
+    "statementLatex": "Oxidation and reduction reactions can have a variety of commercial uses.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 3,
+        "promptLatex": "A student decides to build a voltaic cell consisting of an aluminium electrode, $\\text{Al(s)}$, a tin electrode, $\\text{Sn(s)}$, and solutions of aluminium nitrate, $\\text{Al(NO}_3)_3\\text{(aq)}$ and tin(II) nitrate, $\\text{Sn(NO}_3)_2\\text{(aq)}$.\n\nElectron flow is represented on the diagram.\n\nLabel each line in the diagram using section 25 of the data booklet."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Write the equation for the expected overall chemical reaction in (a)."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Calculate the cell potential using section 24 of the data booklet."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Calculate the Gibbs free energy change, $\\Delta G^\\ominus$, in $\\text{kJ}$, for the cell, using section 1 of the data booklet."
+      }
     ],
-    "contentLatex": "1. **M1 (Endothermic profile):** Draw a reaction curve starting at a lower energy level for reactants ($\\text{CaCO}_3\\text{(s)}$), rising through a maximum (transition state), and finishing at a higher energy level for products ($\\text{CaO(s)} + \\text{CO}_2\\text{(g)}$), since $\\Delta H > 0$.\n2. **M2 (Axes):** Label the horizontal $x$-axis as **progress of reaction** (or **extent of reaction** / **reaction coordinate** / **reaction pathway**) and the vertical $y$-axis as **potential energy** (or **energy** / **enthalpy**).\n3. **M3 (Activation energy):** Draw a vertical double-headed arrow (or upward arrow) from the reactant energy level up to the peak of the curve and label it **activation energy / $E_{\\text{a}}$**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(v)",
-    "title": "State effect of a catalyst",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Determine electron flow and label the left half-cell (anode)",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From section 25 (activity series) of the data booklet, aluminium is more reactive than tin, so $\\text{Al}$ is oxidized (loses electrons) and electrons flow from the left electrode to the right electrode as shown in the diagram.\n\n- **Left electrode:** $\\text{Al}$ / aluminium (electrode)\n- **Left solution:** aluminium nitrate / $\\text{Al(NO}_3)_3\\text{(aq)}$ / $\\text{Al}^{3+}\\text{(aq)}$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Label the right half-cell (cathode) and cell components",
+        "marks": [
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- **Right electrode:** $\\text{Sn}$ / tin (electrode) (**MP2**)\n- **Right solution:** tin(II) nitrate / $\\text{Sn(NO}_3)_2\\text{(aq)}$ / $\\text{Sn}^{2+}\\text{(aq)}$ (**MP2**)\n- **Top circuit component:** voltmeter / $\\text{V}$ / lightbulb (**MP3**)\n- **Bottom U-tube:** salt bridge (**MP3**)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Write the overall redox equation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Aluminium is oxidized ($\\text{Al(s)} \\rightarrow \\text{Al}^{3+}\\text{(aq)} + 3\\text{e}^-$) and tin(II) ions are reduced ($\\text{Sn}^{2+}\\text{(aq)} + 2\\text{e}^- \\rightarrow \\text{Sn(s)}$). Balancing the electrons transferred ($6\\text{e}^-$):\n\n$$3\\text{Sn}^{2+}\\text{(aq)} + 2\\text{Al(s)} \\rightarrow 3\\text{Sn(s)} + 2\\text{Al}^{3+}\\text{(aq)}$$\n\n*(Alternatively: $3\\text{Sn(NO}_3)_2\\text{(aq)} + 2\\text{Al(s)} \\rightarrow 3\\text{Sn(s)} + 2\\text{Al(NO}_3)_3\\text{(aq)}$)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Calculate the standard cell potential",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From section 24 of the data booklet:\n- $E^\\ominus(\\text{Al}^{3+}/\\text{Al}) = -1.66\\text{ V}$ (oxidation potential $= +1.66\\text{ V}$)\n- $E^\\ominus(\\text{Sn}^{2+}/\\text{Sn}) = -0.14\\text{ V}$\n\n$$E^\\ominus_{\\text{cell}} = E^\\ominus_{\\text{reduction}} - E^\\ominus_{\\text{oxidation}} = -0.14 - (-1.66) = +1.52\\text{ V}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Determine the number of electrons transferred and calculate $\\Delta G^\\ominus$ in $\\text{J}$",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From the balanced equation in (b), $n = 6$ moles of electrons are transferred. Using $F = 9.65 \\times 10^4\\text{ C mol}^{-1}$ from section 1 of the data booklet:\n\n$$\\Delta G^\\ominus = -nFE^\\ominus = -6 \\times 9.65 \\times 10^4 \\times 1.52 = -880080\\text{ J mol}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Convert $\\Delta G^\\ominus$ to $\\text{kJ}$",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "Divide by $1000$ to convert from $\\text{J}$ to $\\text{kJ}$:\n\n$$\\Delta G^\\ominus = \\frac{-880080}{1000} = -880\\text{ kJ}$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "$\\Delta H$ remains the **same** AND $E_{\\text{a}}$ is **lower** (decreased).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Write balanced neutralization equation",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)** Left: $\\text{Al}$ electrode and $\\text{Al(NO}_3)_3$ solution; Right: $\\text{Sn}$ electrode and $\\text{Sn(NO}_3)_2$ solution; Top: voltmeter (or lightbulb); Bottom: salt bridge.\n**(b)** $3\\text{Sn}^{2+}\\text{(aq)} + 2\\text{Al(s)} \\rightarrow 3\\text{Sn(s)} + 2\\text{Al}^{3+}\\text{(aq)}$\n**(c)** $+1.52\\text{ V}$\n**(d)** $-880\\text{ kJ}$",
+    "msNotes": "(a) Award [1] if M1 and M2 are reversed. Award [1] for two correctly labelled solutions OR two correctly labelled electrodes for M1 and M2. Accept a specific salt for \"salt bridge\". Accept other circuit components such as ammeter/A, fan, buzzer, resistor/heating element/R/$\\Omega$.\n(b) If half-cells are reversed in (a) then the equation must be reversed to award the mark. Do not penalize equilibrium arrows.\n(c) Calculation must be consistent with equation given in (b).\n(d) Award [1] for \"+880\" (or \"880\"). Award [2] for correct final answer.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 3,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2021 May P2 TZ2 (HL) · Q3",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 28,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 7,
+    "questionType": "short",
+    "legacyTopic": 19,
+    "legacySubtopic": "19.1",
+    "legacyArchetype": "Standard Electrode Potentials, Cell Voltage & Delta G = -nFE",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9887
+  },
+  {
+    "id": "chem-hl-2021-May-P2-TZ2-Q4",
+    "subtopic": "R3.4",
+    "archetype": "Nucleophilic Substitution (SN1/SN2), Electrophilic Addition & Substitution",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q4_p12_fig1.png",
+      "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q4_p14_fig1.png",
+      "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q4_p15_fig1.png",
+      "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q4_p16_fig1.png",
+      "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q4_p17_fig1.png"
     ],
-    "contentLatex": "$$\\text{Ca(OH)}_2\\text{(aq)} + 2\\text{HCl(aq)} \\rightarrow 2\\text{H}_2\\text{O(l)} + \\text{CaCl}_2\\text{(aq)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Find moles of acid and base",
-    "marks": [
-     "M1"
+    "statementLatex": "Organic chemistry can be used to synthesize a variety of products.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Several compounds can be synthesized from but-2-ene. Draw the structure of the final product for each of the following chemical reactions:\n\n1. $\\text{H}_3\\text{C}-\\text{CH}=\\text{CH}-\\text{CH}_3 \\xrightarrow{+\\text{H}_2\\text{O},\\ \\text{H}^+}$\n2. $\\text{H}_3\\text{C}-\\text{CH}=\\text{CH}-\\text{CH}_3 \\xrightarrow{+\\text{H}_2,\\ \\text{Pt}}$"
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "Determine the change in enthalpy, $\\Delta H$, for the combustion of but-2-ene, using section 11 of the data booklet.\n\n$$\\text{CH}_3\\text{CH}=\\text{CHCH}_3\\text{(g)} + 6\\text{O}_2\\text{(g)} \\rightarrow 4\\text{CO}_2\\text{(g)} + 4\\text{H}_2\\text{O(g)}$$"
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "State the hybridization of the carbon **I** and **II** atoms in but-2-ene shown in the diagram.\n\n| Carbon | **I** | **II** |\n| :--- | :--- | :--- |\n| Hybridization | | |"
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Draw diagrams to show how sigma ($\\sigma$) and pi ($\\pi$) bonds are formed between atoms."
+      },
+      {
+        "label": "(e)",
+        "marks": 3,
+        "promptLatex": "Sketch the mechanism for the reaction of 2-methylbut-2-ene, $(\\text{H}_3\\text{C})_2\\text{C}=\\text{CH}-\\text{CH}_3$, with hydrogen bromide using curly arrows."
+      },
+      {
+        "label": "(f)",
+        "marks": 2,
+        "promptLatex": "Explain why the major organic product is 2-bromo-2-methylbutane and not 2-bromo-3-methylbutane."
+      },
+      {
+        "label": "(g)(i)",
+        "marks": 2,
+        "promptLatex": "Combustion analysis of an unknown organic compound indicated that it contained only carbon, hydrogen and oxygen.\n\nDeduce two features of this molecule that can be obtained from the mass spectrum shown in the diagram (at $m/z\\ 58$ and $m/z\\ 43$). Use section 28 of the data booklet."
+      },
+      {
+        "label": "(g)(ii)",
+        "marks": 1,
+        "promptLatex": "Identify the bond responsible for the absorption at **A** in the infrared spectrum shown in the diagram. Use section 26 of the data booklet."
+      },
+      {
+        "label": "(g)(iii)",
+        "marks": 2,
+        "promptLatex": "Deduce the identity of the unknown compound using the previous information, the $^1\\text{H}$ NMR spectrum shown in the diagram, and section 27 of the data booklet. State the information deduced from the $^1\\text{H}$ NMR spectrum and identify the compound."
+      },
+      {
+        "label": "(h)(i)",
+        "marks": 1,
+        "promptLatex": "Draw the stereoisomers of butan-2-ol using wedge-dash type representations."
+      },
+      {
+        "label": "(h)(ii)",
+        "marks": 2,
+        "promptLatex": "Outline how two enantiomers can be distinguished using a polarimeter."
+      }
     ],
-    "contentLatex": "Convert volume of $\\text{HCl(aq)}$ to $\\text{dm}^3$ ($35.0\\text{ cm}^3 = 0.0350\\text{ dm}^3$):\n\n$$n_{\\text{HCl}} = 0.0350\\text{ dm}^3 \\times 0.025\\text{ mol dm}^{-3} = 0.00088\\text{ mol}$$\n\nFrom the $1:2$ mole ratio in (c)(i):\n\n$$n_{\\text{Ca(OH)}_2} = \\frac{1}{2}n_{\\text{HCl}} = 0.00044\\text{ mol}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Calculate volume of calcium hydroxide solution",
-    "marks": [
-     "M2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Products of Hydration and Hydrogenation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "1. **Hydration ($+\\text{H}_2\\text{O} / \\text{H}^+$):** Electrophilic addition of water across the double bond produces **butan-2-ol**: $\\text{CH}_3\\text{CH(OH)CH}_2\\text{CH}_3$ (displayed formula showing all $\\text{C}-\\text{H}$, $\\text{C}-\\text{C}$, $\\text{C}-\\text{O}$, and $\\text{O}-\\text{H}$ bonds).\n2. **Hydrogenation ($+\\text{H}_2 / \\text{Pt}$):** Addition of hydrogen across the double bond produces **butane**: $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_3$ (displayed formula showing all $\\text{C}-\\text{H}$ and $\\text{C}-\\text{C}$ bonds).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Enthalpy of Combustion from Bond Enthalpies",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Using section 11 of the data booklet:\n- **Bonds broken** (reactants: $1\\ \\text{CH}_3\\text{CH}=\\text{CHCH}_3 + 6\\ \\text{O}_2$):\n$$2(\\text{C}-\\text{C}) + 1(\\text{C}=\\text{C}) + 8(\\text{C}-\\text{H}) + 6(\\text{O}=\\text{O})$$\n$$= 2(346) + 1(614) + 8(414) + 6(498) = 7606\\ \\text{kJ}$$\n- **Bonds formed** (products: $4\\ \\text{CO}_2 + 4\\ \\text{H}_2\\text{O}$):\n$$8(\\text{C}=\\text{O}) + 8(\\text{O}-\\text{H}) = 8(804) + 8(463) = 10\\,136\\ \\text{kJ}$$\n- **Enthalpy change:**\n$$\\Delta H = \\sum E(\\text{bonds broken}) - \\sum E(\\text{bonds formed}) = 7606\\ \\text{kJ} - 10\\,136\\ \\text{kJ} = -2530\\ \\text{kJ}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Hybridization of Carbon Atoms",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "- Carbon **I** ($\\text{H}_3\\text{C}-$, four single $\\sigma$ bonds / four electron domains): **$sp^3$**\n- Carbon **II** ($-\\text{CH}=$, one double bond and two single bonds / three electron domains): **$sp^2$**",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Diagrams of Sigma and Pi Bond Formation",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Sigma ($\\sigma$) bond:** Draw two atomic or hybridized orbitals (e.g., $s$–$s$, $s$–$p$, $p$–$p$, or $sp^n$–$sp^n$) overlapping **end-to-end (head-on / directly)**, with electron density concentrated along the internuclear axis between the two nuclei.\n- **Pi ($\\pi$) bond:** Draw two parallel unhybridized $p$ orbitals overlapping **sideways (laterally)**, with electron density concentrated above and below the plane of the internuclear bond axis.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Electrophilic Addition Mechanism",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "1. **Step 1 (Protonation of alkene):** Draw a curly arrow from the $\\text{C}=\\text{C}$ double bond of $(\\text{H}_3\\text{C})_2\\text{C}=\\text{CH}-\\text{CH}_3$ to the $\\text{H}$ atom of $\\text{H}-\\text{Br}$, **and** a curly arrow from the $\\text{H}-\\text{Br}$ bond to the $\\text{Br}$ atom showing $\\text{Br}^-$ leaving.\n2. **Carbocation intermediate:** Show the resulting carbocation intermediate—either the tertiary carbocation $\\text{H}_3\\text{C}-\\text{C}^+(\\text{CH}_3)-\\text{CH}_2-\\text{CH}_3$ (major pathway) or the secondary carbocation $\\text{H}_3\\text{C}-\\text{CH}(\\text{CH}_3)-\\text{C}^+\\text{H}-\\text{CH}_3$—together with the bromide ion $\\text{Br}^-$.\n3. **Step 2 (Nucleophilic attack):** Draw a curly arrow from a lone pair or the negative charge on $\\text{Br}^-$ to the positively charged carbon ($\\text{C}^+$) of the carbocation intermediate to form the bromoalkane product.",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Stability of the Carbocation Intermediate",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Forming 2-bromo-2-methylbutane proceeds through a **more stable tertiary carbocation** intermediate (whereas forming 2-bromo-3-methylbutane proceeds through a less stable secondary carbocation intermediate).\n- The tertiary carbocation intermediate is more stable due to the greater **positive inductive (electron-releasing) effect** of the extra alkyl / methyl ($-\\text{R}$ / $-\\text{CH}_3$) group (three alkyl groups bonded to $\\text{C}^+$ compared with two).",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(i)",
+        "title": "Deductions from the Mass Spectrum",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **$m/z\\ 58$:** Represents the molecular ion peak, showing that the molar mass / relative molecular mass ($M_r$) is **$58\\ \\text{g mol}^{-1}$** (or $58$).\n- **$m/z\\ 43$:** Shows the loss of a **methyl ($\\text{CH}_3$, $M_r = 15$) fragment** ($58 - 15 = 43$), or the presence of a **$\\text{COCH}_3^+$** (or $\\text{C}_2\\text{H}_3\\text{O}^+$ / $\\text{C}_3\\text{H}_7^+$) fragment ion.",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(ii)",
+        "title": "Infrared Spectrum Absorption Assignment",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The strong, sharp absorption **A** near $1715\\ \\text{cm}^{-1}$ corresponds to a **$\\text{C}=\\text{O}$** (carbonyl) bond (section 26 of the data booklet: $1700$–$1750\\ \\text{cm}^{-1}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(g)(iii)",
+        "title": "NMR Interpretation and Compound Identification",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Information deduced from $^1\\text{H}$ NMR:** The single peak (one signal) indicates **one hydrogen environment** (one type of hydrogen / a symmetrical structure), and its chemical shift at $\\approx 2.2\\ \\text{ppm}$ indicates hydrogens on a carbon adjacent to a carbonyl group ($\\text{R}-\\text{CO}-\\text{CH}_3$ or $\\text{R}-\\text{CO}-\\text{CH}_2-$).\n- **Compound:** **propanone** ($\\text{CH}_3\\text{COCH}_3$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(h)(i)",
+        "title": "3D Wedge-Dash Representations of Butan-2-ol Enantiomers",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw both non-superimposable tetrahedral mirror images around the chiral carbon atom of butan-2-ol, using solid wedges and dashed wedges for the bonds out of and into the plane. For example:\n- **Enantiomer 1:** Central $\\text{C}$ bonded to $-\\text{OH}$ (in-plane up), $-\\text{CH}_3$ (in-plane down-right), $-\\text{H}$ (dashed wedge), and $-\\text{CH}_2\\text{CH}_3$ (solid wedge).\n- **Enantiomer 2:** Mirror image of Enantiomer 1, with $-\\text{OH}$ (in-plane up), $-\\text{CH}_3$ (in-plane down-left), $-\\text{H}$ (dashed wedge), and $-\\text{CH}_2\\text{CH}_3$ (solid wedge).",
+        "gdcTip": null
+      },
+      {
+        "part": "(h)(ii)",
+        "title": "Distinguishing Enantiomers Using a Polarimeter",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Enantiomers (optical isomers) **rotate the plane of plane-polarized light**.\n- Pure samples of the two enantiomers rotate the plane by **equal degrees (angles/amounts)** and in **opposite directions** (one clockwise, the other anticlockwise).",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "$$V = \\frac{\\frac{1}{2} \\times 0.00088\\text{ mol}}{0.015\\text{ mol dm}^{-3}} = 0.029\\text{ dm}^3$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(iii)",
-    "title": "Determine hydroxide ion concentration",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)** Hydration product: butan-2-ol ($\\text{CH}_3\\text{CH(OH)CH}_2\\text{CH}_3$); Hydrogenation product: butane ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_3$)\n\n**(b)** $\\Delta H = -2530\\ \\text{kJ}$\n\n**(c)** Carbon I: $sp^3$; Carbon II: $sp^2$\n\n**(d)** $\\sigma$ bond: end-to-end orbital overlap along the internuclear axis; $\\pi$ bond: sideways overlap of parallel $p$ orbitals above and below the bond axis\n\n**(e)** Two-step electrophilic addition mechanism via a carbocation intermediate with curly arrows from $\\text{C}=\\text{C}$ to $\\text{H}$, $\\text{H}-\\text{Br}$ to $\\text{Br}$, and $\\text{Br}^-$ to $\\text{C}^+$\n\n**(f)** Proceeds via a more stable tertiary carbocation due to the greater positive inductive effect of three alkyl groups\n\n**(g)(i)** $m/z\\ 58$: $M_r = 58\\ \\text{g mol}^{-1}$; $m/z\\ 43$: loss of $\\text{CH}_3$ fragment / $\\text{COCH}_3^+$ fragment\n\n**(g)(ii)** $\\text{C}=\\text{O}$\n\n**(g)(iii)** One $^1\\text{H}$ environment / symmetrical structure (at $\\approx 2.2\\ \\text{ppm}$); compound is **propanone** ($\\text{CH}_3\\text{COCH}_3$)\n\n**(h)(i)** Pair of tetrahedral wedge-dash mirror-image structures of butan-2-ol\n\n**(h)(ii)** Rotate the plane of plane-polarized light by equal angles in opposite directions",
+    "msNotes": "In **(a)**, missing hydrogens in displayed structural formulas are penalized once only; condensed structural formulas ($\\text{CH}_3\\text{CH(OH)CH}_2\\text{CH}_3$ / $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_3$) or skeletal structures are accepted. In **(b)**, award [3] for correct final answer and [2 max] for $+2530\\ \\text{kJ}$. In **(e)**, either the secondary or tertiary carbocation pathway is accepted; incorrect bond connectivity (e.g., $-\\text{CH}-\\text{H}_3\\text{C}$ or $-\\text{CH}_3\\text{C}$) is penalized once only in the paper. In **(f)**, do not award marks for quoting Markovnikov's rule without an explanation. In **(g)(i)**, do not penalize missing charges on fragments; accept molecular ion peak $\\text{CH}_3\\text{COCH}_3^+$ / $\\text{C}_3\\text{H}_6\\text{O}^+$ for $m/z\\ 58$ and any $\\text{C}_2\\text{H}_3\\text{O}^+$ or $\\text{CH}_3\\text{CH}_2\\text{CH}_2^+$ / $\\text{C}_3\\text{H}_7^+$ fragment for $m/z\\ 43$. In **(g)(ii)**, accept \"carbonyl\" or $\\text{C}=\\text{C}$ (per markscheme note). In **(g)(iii)**, accept \"one type of hydrogen\". In **(h)(ii)**, accept \"optical isomers\" for \"enantiomers\".",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 4,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 12,
+    "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2021 May P2 TZ2 (HL) · Q4",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 28,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 21,
+    "questionType": "extended",
+    "legacyTopic": 10,
+    "legacySubtopic": "10.2",
+    "legacyArchetype": "Alkanes, Alkenes & Free-Radical/Addition Reactions",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.7099
+  },
+  {
+    "id": "chem-hl-2021-May-P2-TZ2-Q5",
+    "subtopic": "R3.1",
+    "secondarySubtopics": [
+      "R1.1",
+      "R3.2"
     ],
-    "contentLatex": "$\\text{Ca(OH)}_2$ dissociates completely to produce $2\\text{ OH}^-$ ions per formula unit:\n\n$$[\\text{OH}^-] = 2 \\times 2.33 \\times 10^{-2}\\text{ mol dm}^{-3} = 0.0466\\text{ mol dm}^{-3}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(iii)",
-    "title": "Calculate pH",
-    "marks": [
-     "M2"
+    "archetype": "Ka/Kb Calculations, pH Curves, Indicators & Buffer Solutions",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q5_p19_fig1.png"
     ],
-    "contentLatex": "**Alternative 1 (via $K_{\\text{w}}$ and $[\\text{H}^+]$):**\n\n$$[\\text{H}^+] = \\frac{1.00 \\times 10^{-14}}{0.0466} = 2.15 \\times 10^{-13}\\text{ mol dm}^{-3}$$\n\n$$\\text{pH} = -\\log(2.15 \\times 10^{-13}) = 12.668$$\n\n**Alternative 2 (via $\\text{pOH}$):**\n\n$$\\text{pOH} = -\\log(0.0466) = 1.332$$\n\n$$\\text{pH} = 14.000 - 1.332 = 12.668$$",
-    "gdcTip": "Remember to match significant figures: a concentration with 3 sig figs gives a pH with 3 decimal places ($12.668$)."
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Calculate moles of both reactants",
-    "marks": [
-     "M1"
+    "statementLatex": "Ethanol and methanoic acid are important industrial products.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Ethanol is used as a fuel.\n\nWrite the chemical equation for the complete combustion of ethanol."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Deduce the change in enthalpy, $\\Delta H$, in $\\text{kJ}$, when $56.00\\ \\text{g}$ of ethanol is burned. Use section 13 in the data booklet."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Oxidation of ethanol with potassium dichromate, $\\text{K}_2\\text{Cr}_2\\text{O}_7$, can form two different organic products. Determine the names of the organic products and the methods used to isolate them."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Write the equation and name the organic product when ethanol reacts with methanoic acid."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "Sketch the titration curve of methanoic acid with sodium hydroxide on the axes in the diagram, showing how you would determine methanoic acid $\\text{p}K_\\text{a}$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "Identify an indicator that could be used for the titration in 5(d)(i), using section 22 of the data booklet."
+      },
+      {
+        "label": "(e)",
+        "marks": 2,
+        "promptLatex": "Determine the concentration of methanoic acid in a solution of $\\text{pH} = 4.12$. Use section 21 of the data booklet."
+      },
+      {
+        "label": "(f)",
+        "marks": 2,
+        "promptLatex": "Identify if aqueous solutions of the following salts are acidic, basic, or neutral.\n\n- Sodium methanoate\n- Ammonium chloride\n- Sodium nitrate"
+      }
     ],
-    "contentLatex": "$$n_{\\text{Ca(OH)}_2} = 2.41\\text{ dm}^3 \\times 2.33 \\times 10^{-2}\\text{ mol dm}^{-3} = 0.0562\\text{ mol}$$\n\n$$n_{\\text{CO}_2} = \\frac{0.750\\text{ dm}^3}{22.7\\text{ dm}^3\\text{ mol}^{-1}} = 0.0330\\text{ mol}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Identify limiting reactant and calculate mass of calcium carbonate",
-    "marks": [
-     "M2"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Complete combustion equation of ethanol",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Complete combustion of ethanol in oxygen produces carbon dioxide and water:\n$$\\text{CH}_3\\text{CH}_2\\text{OH(l)} + 3\\text{O}_2\\text{(g)} \\rightarrow 2\\text{CO}_2\\text{(g)} + 3\\text{H}_2\\text{O(g)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Amount of ethanol and enthalpy change",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**M1:** Calculate the amount in moles of ethanol using $M(\\text{CH}_3\\text{CH}_2\\text{OH}) = 46.08\\ \\text{g mol}^{-1}$:\n$$n = \\frac{56.00\\ \\text{g}}{46.08\\ \\text{g mol}^{-1}} = 1.215\\ \\text{mol}$$\n\n**M2:** From section 13 of the data booklet, the standard enthalpy of combustion of ethanol is $\\Delta H_c^\\circ = -1367\\ \\text{kJ mol}^{-1}$:\n$$\\Delta H = 1.215\\ \\text{mol} \\times (-1367\\ \\text{kJ mol}^{-1}) = -1661\\ \\text{kJ}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Oxidation products of ethanol and isolation methods",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Ethanol is a primary alcohol that undergoes two-stage oxidation with acidified potassium dichromate:\n- **M1:** Partial oxidation gives **ethanal**, isolated by **distillation** (removing the lower-boiling aldehyde before further oxidation).\n- **M2:** Complete oxidation gives **ethanoic acid**, carried out under **reflux** (followed by distillation to isolate the product).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Esterification equation and product name",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **M1 (Equation):**\n$$\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{HCOOH} \\rightleftharpoons \\text{HCOOCH}_2\\text{CH}_3 + \\text{H}_2\\text{O}$$\n- **M2 (Product name):** **ethyl methanoate**",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Weak acid–strong base titration curve and determining pKa",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- **M1:** Sketch an **increasing S-shaped $\\text{pH}$ curve** on the diagram with a buffer region at $\\text{pH} < 7$, a steep vertical rise centred at the volume at equivalence $V_\\text{e}$ where the **equivalence point is at $\\text{pH} > 7$**, and a final plateau at high $\\text{pH}$.\n- **M2:** Indicate **$\\text{p}K_\\text{a}$ as the $\\text{pH}$ at half-neutralization / half-equivalence** ($\\frac{1}{2}V_\\text{e}$), shown by drawing a vertical line from half the equivalence volume to the curve and reading across to the $\\text{pH}$ axis.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Suitable acid–base indicator",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Because the equivalence point occurs in the basic region ($\\text{pH} > 7$), choose an indicator from section 22 of the data booklet whose $\\text{p}K_\\text{a}$ / colour-change range lies within the steep vertical section above $\\text{pH}\\ 7$:\n- **phenolphthalein** (range $8.3 - 10.0$) **OR** **phenol red** (range $6.8 - 8.4$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)",
+        "title": "Concentration of methanoic acid from pH and pKa",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "From section 21 of the data booklet, $\\text{p}K_\\text{a}(\\text{HCOOH}) = 3.75$ (so $K_\\text{a} = 10^{-3.75}$). At $\\text{pH} = 4.12$, $[\\text{H}^+] = [\\text{HCOO}^-] = 10^{-4.12}\\ \\text{mol dm}^{-3}$.\n\n**Alternative 1 (using $K_\\text{a}$ expression):**\n- **M1:** $$K_\\text{a} = \\frac{[\\text{H}^+][\\text{HCOO}^-]}{[\\text{HCOOH}]} \\implies [\\text{HCOOH}] = \\frac{(10^{-4.12})^2}{10^{-3.75}}$$\n- **M2:** $$[\\text{HCOOH}] = 3.24 \\times 10^{-5}\\ \\text{mol dm}^{-3}$$\n\n**Alternative 2 (using Henderson–Hasselbalch equation):**\n- **M1:** $$\\text{pH} = \\text{p}K_\\text{a} + \\log\\frac{[\\text{HCOO}^-]}{[\\text{HCOOH}]} \\implies 4.12 = 3.75 + \\log\\frac{10^{-4.12}}{[\\text{HCOOH}]}$$\n- **M2:** $$[\\text{HCOOH}] = 3.24 \\times 10^{-5}\\ \\text{mol dm}^{-3}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(f)",
+        "title": "Acid–base nature of aqueous salt solutions",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Identify the strength of the parent acid and base for each salt:\n- **Sodium methanoate** ($\\text{HCOONa}$, from strong base $\\text{NaOH}$ and weak acid $\\text{HCOOH}$): **basic**\n- **Ammonium chloride** ($\\text{NH}_4\\text{Cl}$, from weak base $\\text{NH}_3$ and strong acid $\\text{HCl}$): **acidic**\n- **Sodium nitrate** ($\\text{NaNO}_3$, from strong base $\\text{NaOH}$ and strong acid $\\text{HNO}_3$): **neutral**",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Since the mole ratio of $\\text{Ca(OH)}_2 : \\text{CO}_2$ is $1:1$ and $0.0330 < 0.0562$, $\\text{CO}_2$ is the limiting reactant. Therefore $n_{\\text{CaCO}_3} = 0.0330\\text{ mol}$:\n\n$$m_{\\text{CaCO}_3} = 0.0330\\text{ mol} \\times 100.09\\text{ g mol}^{-1} = 3.30\\text{ g}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Calculate percentage yield",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)(i)** $\\text{CH}_3\\text{CH}_2\\text{OH(l)} + 3\\text{O}_2\\text{(g)} \\rightarrow 2\\text{CO}_2\\text{(g)} + 3\\text{H}_2\\text{O(g)}$; **(a)(ii)** $-1661\\ \\text{kJ}$; **(b)** ethanal (distillation) and ethanoic acid (reflux followed by distillation); **(c)** $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{HCOOH} \\rightleftharpoons \\text{HCOOCH}_2\\text{CH}_3 + \\text{H}_2\\text{O}$, ethyl methanoate; **(d)(i)** increasing S-shaped curve with buffer region at $\\text{pH} < 7$, equivalence at $\\text{pH} > 7$, and $\\text{p}K_\\text{a}$ equal to $\\text{pH}$ at half-equivalence; **(d)(ii)** phenolphthalein or phenol red; **(e)** $3.24 \\times 10^{-5}\\ \\text{mol dm}^{-3}$; **(f)** sodium methanoate: basic, ammonium chloride: acidic, sodium nitrate: neutral.",
+    "msNotes": "Part (a)(ii): Award [2] for correct final answer; award [1 max] for $(+)1661\\ \\text{kJ}$. Part (b): Award [1] for both products OR both methods. Part (c): Accept equation without equilibrium arrows; accept equation with molecular formulas ($\\text{C}_2\\text{H}_6\\text{O} + \\text{CH}_2\\text{O}_2 \\rightleftharpoons \\text{C}_3\\text{H}_6\\text{O}_2 + \\text{H}_2\\text{O}$) only if product name is correct. Part (d)(i): M1 titration curve must show buffer region at $\\text{pH} < 7$ and equivalence at $\\text{pH} > 7$; ignore other parts of the curve (i.e., before buffer region); accept curve starting from where two axes meet as $\\text{pH}$ scale is not specified. Part (e): Award [2] for correct final answer. Part (f): Award [2] for three correct; award [1] for two correct.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 5,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 18,
+    "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2021 May P2 TZ2 (HL) · Q5",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 28,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 14,
+    "questionType": "extended",
+    "legacyTopic": 10,
+    "legacySubtopic": "10.2",
+    "legacyArchetype": "Alcohol Oxidation, Esterification & Benzene Substitution",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "chem-hl-2021-May-P2-TZ2-Q6",
+    "subtopic": "R2.2",
+    "archetype": "Rate Equations, Reaction Mechanisms & Arrhenius Equation",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Bromate and bromide ions react in acidic aqueous solution.\n\n$$\\text{BrO}_3^-\\text{(aq)} + 5\\text{Br}^-\\text{(aq)} + 6\\text{H}^+\\text{(aq)} \\rightarrow 3\\text{Br}_2\\text{(l)} + 3\\text{H}_2\\text{O(l)}$$\n\nThe following rate data was collected.\n\n| Experiment | $[\\text{BrO}_3^-]\\ /\\ \\text{mol dm}^{-3}$ | $[\\text{Br}^-]\\ /\\ \\text{mol dm}^{-3}$ | $[\\text{H}^+]\\ /\\ \\text{mol dm}^{-3}$ | Initial rate / $\\text{mol dm}^{-3}\\text{ s}^{-1}$ |\n| :--- | :---: | :---: | :---: | :---: |\n| 1 | $0.10$ | $0.10$ | $0.10$ | $8.0 \\times 10^{-4}$ |\n| 2 | $0.20$ | $0.10$ | $0.10$ | $1.6 \\times 10^{-3}$ |\n| 3 | $0.20$ | $0.20$ | $0.10$ | $3.2 \\times 10^{-3}$ |\n| 4 | $0.10$ | $0.10$ | $0.20$ | $3.2 \\times 10^{-3}$ |",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Determine the rate expression for the reaction.\n\nOrder of reaction with respect to $\\text{BrO}_3^-$:\n\nOrder of reaction with respect to $\\text{Br}^-$:\n\nOrder of reaction with respect to $\\text{H}^+$:\n\nRate expression:"
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Determine the value and unit of the rate constant using the rate expression in (a)."
+      }
     ],
-    "contentLatex": "$$\\text{Percentage yield} = \\frac{2.85\\text{ g}}{3.30\\text{ g}} \\times 100 = 86.4\\%$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Describe use of a calcium compound against acid deposition",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Determine individual reaction orders",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Compare pairs of experiments where only one reactant concentration changes:\n\n- **For $\\text{BrO}_3^-$ (Experiments 1 and 2):** $[\\text{Br}^-]$ and $[\\text{H}^+]$ are constant. Doubling $[\\text{BrO}_3^-]$ from $0.10$ to $0.20\\ \\text{mol dm}^{-3}$ doubles the initial rate from $8.0 \\times 10^{-4}$ to $1.6 \\times 10^{-3}\\ \\text{mol dm}^{-3}\\text{ s}^{-1}$. Thus, the order with respect to $\\text{BrO}_3^-$ is **$1$ (first)**.\n- **For $\\text{Br}^-$ (Experiments 2 and 3):** $[\\text{BrO}_3^-]$ and $[\\text{H}^+]$ are constant. Doubling $[\\text{Br}^-]$ from $0.10$ to $0.20\\ \\text{mol dm}^{-3}$ doubles the initial rate from $1.6 \\times 10^{-3}$ to $3.2 \\times 10^{-3}\\ \\text{mol dm}^{-3}\\text{ s}^{-1}$. Thus, the order with respect to $\\text{Br}^-$ is **$1$ (first)**.\n- **For $\\text{H}^+$ (Experiments 1 and 4):** $[\\text{BrO}_3^-]$ and $[\\text{Br}^-]$ are constant. Doubling $[\\text{H}^+]$ from $0.10$ to $0.20\\ \\text{mol dm}^{-3}$ quadruples the initial rate from $8.0 \\times 10^{-4}$ to $3.2 \\times 10^{-3}\\ \\text{mol dm}^{-3}\\text{ s}^{-1}$ ($2^2 = 4$). Thus, the order with respect to $\\text{H}^+$ is **$2$ (second)**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Write the rate expression",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Combine the rate constant $k$ and the concentration terms raised to their respective orders using square brackets:\n\n$$\\text{Rate} = k[\\text{BrO}_3^-][\\text{Br}^-][\\text{H}^+]^2$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate the numerical value of $k$",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Rearrange the rate expression for $k$ and substitute data from Experiment 1:\n\n$$k = \\frac{\\text{Rate}}{[\\text{BrO}_3^-][\\text{Br}^-][\\text{H}^+]^2} = \\frac{8.0 \\times 10^{-4}}{0.10 \\times 0.10 \\times (0.10)^2} = \\frac{8.0 \\times 10^{-4}}{1.0 \\times 10^{-4}} = 8.0$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Determine the unit of $k$",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Substitute the units into the rearranged rate expression (overall order $= 1 + 1 + 2 = 4$):\n\n$$\\text{Unit of } k = \\frac{\\text{mol dm}^{-3}\\text{ s}^{-1}}{(\\text{mol dm}^{-3})(\\text{mol dm}^{-3})(\\text{mol dm}^{-3})^2} = \\frac{\\text{mol dm}^{-3}\\text{ s}^{-1}}{\\text{mol}^4\\text{ dm}^{-12}} = \\text{mol}^{-3}\\text{ dm}^9\\text{ s}^{-1}$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Add $\\text{Ca(OH)}_2$, $\\text{CaCO}_3$, or $\\text{CaO}$ to acidic water, rivers, lakes, or soil to neutralize excess acidity (liming).\n\n**OR** use $\\text{Ca(OH)}_2$, $\\text{CaCO}_3$, or $\\text{CaO}$ in flue-gas scrubbers to remove acidic gases (such as $\\text{SO}_2$) and prevent the release of acidic pollution.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $126\\text{ dm}^3$; **(b)(i)** $+179\\text{ kJ}$; **(b)(ii)** $161\\text{ J K}^{-1}$; **(b)(iii)** $1112\\text{ K}$; **(b)(iv)** Endothermic energy profile with labelled axes and $E_{\\text{a}}$; **(b)(v)** $\\Delta H$ same, $E_{\\text{a}}$ lower; **(c)(i)** $\\text{Ca(OH)}_2\\text{(aq)} + 2\\text{HCl(aq)} \\rightarrow 2\\text{H}_2\\text{O(l)} + \\text{CaCl}_2\\text{(aq)}$; **(c)(ii)** $0.029\\text{ dm}^3$; **(c)(iii)** $\\text{pH} = 12.668$; **(d)(i)** $3.30\\text{ g}$; **(d)(ii)** $86.4\\%$; **(e)** Add $\\text{Ca(OH)}_2/\\text{CaCO}_3/\\text{CaO}$ to acidic lakes/soil (or use in scrubbers).",
-  "msNotes": "Part (a): Accept $pV = nRT$ with $p = 100\\text{ kPa}$ ($126\\text{ dm}^3$) or $101.3\\text{ kPa}$ ($125\\text{ dm}^3$); do not penalize $22.4\\text{ dm}^3\\text{ mol}^{-1}$ ($124\\text{ dm}^3$). Part (b)(i): Award [1 max] for $-179\\text{ kJ}$; award [2] for $990\\text{--}993\\text{ kJ}$ if multiplied by $5.55\\text{ mol}$. Part (b)(ii): Award [1] for $894\\text{ J K}^{-1}$ (or $894\\text{ J mol}^{-1}\\text{ K}^{-1}$ as written on MS) if multiplied by $5.55\\text{ mol}$. Part (b)(iii): Accept $1056\\text{ K}$ if both given fallback values ($190\\text{ kJ}$ and $180\\text{ J K}^{-1}$) are used; do not award M2 for any negative $T$ value. Part (b)(iv): Do not accept \"time\" for the $x$-axis. Part (c)(ii): Award [1 max] for $0.058\\text{ dm}^3$. Part (c)(iii): Award [1 max] for $\\text{pH} = 12.367$. Part (d)(i): Only award ECF for M2 if the limiting reagent is used; accept $3.30\\text{--}3.35\\text{ g}$. Part (d)(ii): Accept $86.1\\text{--}86.4\\%$; accept $71.3\\%$ if the fallback value $4.00\\text{ g}$ is used. Part (e): Accept any correct name for $\\text{Ca(OH)}_2$, $\\text{CaCO}_3$, or $\\text{CaO}$.",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 1,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
-  "pdfPage": 3,
-  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2021 May P2 TZ2 (HL) · Q1",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 15,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 20,
-  "questionType": "extended"
- },
- {
-  "id": "chem-hl-2021-May-P2-TZ2-Q2",
-  "subtopic": "3.2",
-  "secondarySubtopics": [
-   "2.2",
-   "4.3",
-   "4.4",
-   "4.5",
-   "13.1",
-   "13.2",
-   "14.1"
-  ],
-  "archetype": "Atomic & Ionic Radius, Ionization Energy & Electronegativity",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "The properties of elements can be predicted from their position in the periodic table.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Explain why $\\text{Si}$ has a smaller atomic radius than $\\text{Al}$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Explain why the first ionization energy of sulfur is lower than that of phosphorus."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "State the condensed electron configurations for $\\text{Cr}$ and $\\text{Cr}^{3+}$.\n\n$\\text{Cr}$:\n\n$\\text{Cr}^{3+}$:"
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 3,
-    "promptLatex": "Describe metallic bonding and how it contributes to electrical conductivity."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 1,
-    "promptLatex": "Deduce, giving a reason, which complex ion $[\\text{Cr(CN)}_6]^{3-}$ or $[\\text{Cr(OH)}_6]^{3-}$ absorbs higher energy light. Use section 15 of the data booklet."
-   },
-   {
-    "label": "(b)(iv)",
-    "marks": 1,
-    "promptLatex": "$[\\text{Cr(OH)}_6]^{3-}$ forms a green solution. Estimate a wavelength of light absorbed by this complex, using section 17 of the data booklet."
-   },
-   {
-    "label": "(c)",
+    "finalAnswerLatex": "**(a)** Order with respect to $\\text{BrO}_3^-$: **$1$ (first)**; $\\text{Br}^-$: **$1$ (first)**; $\\text{H}^+$: **$2$ (second)**; Rate expression: **$\\text{Rate} = k[\\text{BrO}_3^-][\\text{Br}^-][\\text{H}^+]^2$**\n\n**(b)** **$k = 8.0\\ \\text{mol}^{-3}\\text{ dm}^9\\text{ s}^{-1}$**",
+    "msNotes": "Part (a) M1 requires all three orders to be correct ($\\text{BrO}_3^-$: 1/first AND $\\text{Br}^-$: 1/first AND $\\text{H}^+$: 2/second). Part (a) M2: Square brackets are required for the mark; \"Rate =\" is optional.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 6,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2021 May P2 TZ2 (HL) · Q6",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 27,
+    "hasDiagram": false,
+    "options": [],
     "marks": 4,
-    "promptLatex": "Deduce the Lewis (electron dot) structure and molecular geometry of sulfur tetrafluoride, $\\text{SF}_4$, and sulfur dichloride, $\\text{SCl}_2$.\n\n| Species | $\\text{SF}_4$ | $\\text{SCl}_2$ |\n| :--- | :---: | :---: |\n| Lewis structure | | |\n| Molecular geometry | | |"
-   },
-   {
-    "label": "(d)",
-    "marks": 3,
-    "promptLatex": "Suggest, giving reasons, the relative volatilities of $\\text{SCl}_2$ and $\\text{H}_2\\text{O}$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Compare nuclear charge and shielding across Period 3",
-    "marks": [
-     "M1",
-     "M2"
+    "questionType": "short",
+    "legacyTopic": 16,
+    "legacySubtopic": "16.1",
+    "legacyArchetype": "Rate Expressions, Orders of Reaction & Initial Rates",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.997
+  },
+  {
+    "id": "chem-hl-2021-May-P2-TZ2-Q7",
+    "subtopic": "R2.3",
+    "archetype": "Equilibrium Constant Calculations (Kc) & Delta G = -RT ln K",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Consider the following equilibrium reaction:\n\n$$2\\text{SO}_2\\text{(g)} + \\text{O}_2\\text{(g)} \\rightleftharpoons 2\\text{SO}_3\\text{(g)}$$",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State the equilibrium constant expression, $K_c$, for the reaction above."
+      },
+      {
+        "label": "(b)",
+        "marks": 3,
+        "promptLatex": "State and explain how the equilibrium would be affected by increasing the volume of the reaction container at a constant temperature."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "$\\text{SO}_2\\text{(g)}$, $\\text{O}_2\\text{(g)}$ and $\\text{SO}_3\\text{(g)}$ are mixed and allowed to reach equilibrium at $600\\ {}^\\circ\\text{C}$.\n\n| | $\\text{SO}_2$ | $\\text{O}_2$ | $\\text{SO}_3$ |\n| :--- | :---: | :---: | :---: |\n| Initial concentration / $\\text{mol dm}^{-3}$ | $2.00$ | $1.50$ | $3.00$ |\n| Equilibrium concentration / $\\text{mol dm}^{-3}$ | $1.50$ | | |\n\nDetermine the value of $K_c$ at $600\\ {}^\\circ\\text{C}$."
+      }
     ],
-    "contentLatex": "- **M1:** Nuclear charge (number of protons / $Z$ / $Z_{\\text{eff}}$) increases from $\\text{Al}$ to $\\text{Si}$ (causing a stronger electrostatic pull on the outer electrons).\n- **M2:** Both elements have the same number of electron shells (same outer energy level / similar shielding), so the outer electrons are pulled closer to the nucleus in $\\text{Si}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Compare 3p sub-level electron pairing in P and S",
-    "marks": [
-     "M1",
-     "M2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Write the equilibrium constant expression",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "The equilibrium constant expression $K_c$ places the equilibrium molar concentrations of the products in the numerator and the reactants in the denominator, each raised to the power of its stoichiometric coefficient:\n\n$$K_c = \\frac{[\\text{SO}_3]^2}{[\\text{SO}_2]^2[\\text{O}_2]}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Apply Le Chatelier's principle to a volume increase",
+        "marks": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "contentLatex": "- Increasing the volume of the container at constant temperature causes the **pressure to decrease** (M1).\n- To oppose this change, the **reaction shifts to the side with more moles (or molecules) of gas** (M2).\n- Since there are $3\\text{ mol}$ of gas on the reactant side ($2\\text{SO}_2 + \\text{O}_2$) compared to $2\\text{ mol}$ of gas on the product side ($2\\text{SO}_3$), the **reaction shifts to the left (towards the reactants)** (M3).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Determine the missing equilibrium concentrations",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Calculate the change in concentration of $\\text{SO}_2$:\n\n$$\\Delta [\\text{SO}_2] = 1.50 - 2.00 = -0.50\\ \\text{mol dm}^{-3}$$\n\nUsing the $2:1:2$ molar stoichiometry from $2\\text{SO}_2\\text{(g)} + \\text{O}_2\\text{(g)} \\rightleftharpoons 2\\text{SO}_3\\text{(g)}$:\n\n$$[\\text{O}_2]_{\\text{eq}} = 1.50 - \\frac{1}{2}(0.50) = 1.25\\ \\text{mol dm}^{-3}$$\n\n$$[\\text{SO}_3]_{\\text{eq}} = 3.00 + 0.50 = 3.50\\ \\text{mol dm}^{-3}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Substitute into the Kc expression",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Substitute the equilibrium concentrations into the $K_c$ expression:\n\n$$K_c = \\frac{[3.50]^2}{[1.50]^2[1.25]} = \\frac{12.25}{2.8125} = 4.36$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "- **M1:** $\\text{P}$ has three unpaired electrons in the $3\\text{p}$ sub-level, whereas $\\text{S}$ has one full $3\\text{p}$ orbital (and two $3\\text{p}$ orbitals with unpaired electrons). Alternatively: $\\text{P}: [\\text{Ne}]3\\text{s}^2 3\\text{p}_x^1 3\\text{p}_y^1 3\\text{p}_z^1$ and $\\text{S}: [\\text{Ne}]3\\text{s}^2 3\\text{p}_x^2 3\\text{p}_y^1 3\\text{p}_z^1$.\n- **M2:** There is greater electron–electron repulsion between the paired electrons in the $3\\text{p}$ orbital in sulfur (making an electron easier to remove).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Write condensed electron configurations for Cr and Cr3+",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- **M1:** $\\text{Cr}$: $[\\text{Ar}]\\ 4\\text{s}^1 3\\text{d}^5$ (or $[\\text{Ar}]\\ 3\\text{d}^5 4\\text{s}^1$)\n- **M2:** $\\text{Cr}^{3+}$: $[\\text{Ar}]\\ 3\\text{d}^3$ (or $[\\text{Ar}]\\ 3\\text{d}^3 4\\text{s}^0$)",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Describe metallic bonding and electrical conductivity",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
-    ],
-    "contentLatex": "- **M1:** Electrostatic attraction\n- **M2:** between (a lattice of) cations / positive (metal) ions AND (a sea of) delocalized electrons.\n- **M3:** Mobile electrons are responsible for electrical conductivity (or electrons move when a voltage / potential difference / electric field is applied).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Compare d-orbital splitting using the spectrochemical series",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "- **M1:** $[\\text{Cr(CN)}_6]^{3-}$ absorbs higher energy light because $\\text{CN}^-$ causes larger splitting in the d-orbitals compared to $\\text{OH}^-$ (or $\\text{CN}^-$ is associated with a higher $\\Delta$ / crystal field splitting energy / energy difference in the spectrochemical series compared to $\\text{OH}^-$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iv)",
-    "title": "Estimate absorbed wavelength from the complementary colour",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "- **M1:** Green is complementary to red in the colour wheel (section 17 of the data booklet), so the absorbed wavelength is any value or range between $647\\ \\text{nm}$ and $700\\ \\text{nm}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Deduce Lewis structures and molecular geometries of SF4 and SCl2",
-    "marks": [
-     "M1",
-     "M2",
-     "M3",
-     "M4"
-    ],
-    "contentLatex": "- **M1 ($\text{SF}_4$ Lewis structure):** Central $\\text{S}$ atom bonded by single covalent bonds to four $\\text{F}$ atoms, with **one lone pair** on $\\text{S}$ and **three lone pairs** on each $\\text{F}$ atom ($34$ valence electrons total: $6 + 4 \\times 7 = 34$).\n- **M2 ($\\text{SCl}_2$ Lewis structure):** Central $\\text{S}$ atom bonded by single covalent bonds to two $\\text{Cl}$ atoms, with **two lone pairs** on $\\text{S}$ and **three lone pairs** on each $\\text{Cl}$ atom ($20$ valence electrons total: $6 + 2 \\times 7 = 20$).\n- **M3 ($\\text{SF}_4$ molecular geometry):** Seesaw (or sawhorse) — derived from $5$ electron domains ($4$ bonding, $1$ lone pair) around $\\text{S}$ (trigonal bipyramidal electron domain geometry).\n- **M4 ($\\text{SCl}_2$ molecular geometry):** Bent / V-shaped / angular — derived from $4$ electron domains ($2$ bonding, $2$ lone pairs) around $\\text{S}$ (tetrahedral electron domain geometry).",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Compare intermolecular forces and relative volatilities of SCl2 and H2O",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
-    ],
-    "contentLatex": "- **M1:** $\\text{H}_2\\text{O}$ forms hydrogen bonding (while $\\text{SCl}_2$ does not).\n- **M2:** $\\text{SCl}_2$ has (much) stronger London / dispersion / (instantaneous) induced dipole–induced dipole forces (due to its larger molar mass / electron density).\n- **M3 (Alternative 1):** $\\text{H}_2\\text{O}$ is less volatile AND hydrogen bonding is stronger (than dipole–dipole and dispersion forces in $\\text{SCl}_2$). **OR (Alternative 2):** $\\text{SCl}_2$ is less volatile AND the effect of dispersion forces (could be) greater than hydrogen bonding.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** Nuclear charge increases across Period 3 while shielding / number of shells stays the same, pulling outer electrons closer in $\\text{Si}$.\n\n**(a)(ii)** $\\text{P}$ has three unpaired $3\\text{p}$ electrons whereas $\\text{S}$ has one paired $3\\text{p}$ orbital; electron–electron repulsion in the paired orbital makes an electron easier to remove from $\\text{S}$.\n\n**(b)(i)** $\\text{Cr}$: $[\\text{Ar}]\\ 4\\text{s}^1 3\\text{d}^5$; $\\text{Cr}^{3+}$: $[\\text{Ar}]\\ 3\\text{d}^3$.\n\n**(b)(ii)** Electrostatic attraction between a lattice of positive metal ions (cations) and a sea of delocalized electrons; the mobile electrons move when a potential difference is applied.\n\n**(b)(iii)** $[\\text{Cr(CN)}_6]^{3-}$, because $\\text{CN}^-$ causes greater d-orbital splitting ($\\Delta$) than $\\text{OH}^-$.\n\n**(b)(iv)** Any value or range between $647\\ \\text{nm}$ and $700\\ \\text{nm}$.\n\n**(c)** $\\text{SF}_4$: $\\text{S}$ with $4$ $\\text{S–F}$ single bonds, $1$ lone pair on $\\text{S}$, $3$ lone pairs on each $\\text{F}$; molecular geometry is **seesaw** (sawhorse). $\\text{SCl}_2$: $\\text{S}$ with $2$ $\\text{S–Cl}$ single bonds, $2$ lone pairs on $\\text{S}$, $3$ lone pairs on each $\\text{Cl}$; molecular geometry is **bent / V-shaped / angular**.\n\n**(d)** $\\text{H}_2\\text{O}$ has hydrogen bonding whereas $\\text{SCl}_2$ has stronger London dispersion forces; therefore either $\\text{H}_2\\text{O}$ is less volatile (hydrogen bonding stronger) or $\\text{SCl}_2$ is less volatile (dispersion forces greater than hydrogen bonding).",
-  "msNotes": "Part (a)(ii): Accept orbital diagrams for the $3\\text{p}$ sub-level for M1 (ignore other orbitals/sub-levels). Accept \"removing an electron from $\\text{S}$ gives a more stable half-filled sub-level\" for M2.\nPart (b)(i): Award [1 max] for two correct full electron configurations ($1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^6 4\\text{s}^1 3\\text{d}^5$ and $1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^6 3\\text{d}^3$), or [1 max] for $4\\text{s}^1 3\\text{d}^5$ and $3\\text{d}^3$ without $[\\text{Ar}]$.\nPart (b)(ii): Do not accept \"nuclei\" for \"cations/positive ions\" in M2. Accept \"mobile/free\" for \"delocalized\" in M2. Accept \"electrons move when connected to a cell/battery/power supply\" or \"electrons move when connected in a circuit\" for M3.\nPart (b)(iii): Accept \"$[\\text{Cr(CN)}_6]^{3-}$ AND $\\text{CN}^-$ is a strong field ligand\".\nPart (c): Structures do not have to be 3-D. Penalize missing lone pairs on halogens once only. Accept any combination of dots, lines, or crosses for bonds/lone pairs. Accept \"non-linear\" for $\\text{SCl}_2$ molecular geometry. Award [1] for two correct electron domain geometries (trigonal bipyramidal for $\\text{SF}_4$ and tetrahedral for $\\text{SCl}_2$).\nPart (d): Ignore reference to Van der Waals forces. Accept \"$\\text{SCl}_2$ has (much) larger molar mass / electron density\" for M2. Both Alternative 1 ($\\text{H}_2\\text{O}$ less volatile) and Alternative 2 ($\\text{SCl}_2$ less volatile) are credited for M3 if correctly justified.",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 2,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
-  "pdfPage": 7,
-  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2021 May P2 TZ2 (HL) · Q2",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 3,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 18,
-  "questionType": "extended"
- },
- {
-  "id": "chem-hl-2021-May-P2-TZ2-Q3",
-  "subtopic": "19.1",
-  "secondarySubtopics": [
-   "9.2"
-  ],
-  "archetype": "Standard Electrode Potentials, Cell Voltage & Delta G = -nFE",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q3_p11_fig1.png"
-  ],
-  "statementLatex": "Oxidation and reduction reactions can have a variety of commercial uses.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 3,
-    "promptLatex": "A student decides to build a voltaic cell consisting of an aluminium electrode, $\\text{Al(s)}$, a tin electrode, $\\text{Sn(s)}$, and solutions of aluminium nitrate, $\\text{Al(NO}_3)_3\\text{(aq)}$ and tin(II) nitrate, $\\text{Sn(NO}_3)_2\\text{(aq)}$.\n\nElectron flow is represented on the diagram.\n\nLabel each line in the diagram using section 25 of the data booklet."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Write the equation for the expected overall chemical reaction in (a)."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "Calculate the cell potential using section 24 of the data booklet."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Calculate the Gibbs free energy change, $\\Delta G^\\ominus$, in $\\text{kJ}$, for the cell, using section 1 of the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Determine electron flow and label the left half-cell (anode)",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "From section 25 (activity series) of the data booklet, aluminium is more reactive than tin, so $\\text{Al}$ is oxidized (loses electrons) and electrons flow from the left electrode to the right electrode as shown in the diagram.\n\n- **Left electrode:** $\\text{Al}$ / aluminium (electrode)\n- **Left solution:** aluminium nitrate / $\\text{Al(NO}_3)_3\\text{(aq)}$ / $\\text{Al}^{3+}\\text{(aq)}$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Label the right half-cell (cathode) and cell components",
-    "marks": [
-     "MP2",
-     "MP3"
-    ],
-    "contentLatex": "- **Right electrode:** $\\text{Sn}$ / tin (electrode) (**MP2**)\n- **Right solution:** tin(II) nitrate / $\\text{Sn(NO}_3)_2\\text{(aq)}$ / $\\text{Sn}^{2+}\\text{(aq)}$ (**MP2**)\n- **Top circuit component:** voltmeter / $\\text{V}$ / lightbulb (**MP3**)\n- **Bottom U-tube:** salt bridge (**MP3**)",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Write the overall redox equation",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Aluminium is oxidized ($\\text{Al(s)} \\rightarrow \\text{Al}^{3+}\\text{(aq)} + 3\\text{e}^-$) and tin(II) ions are reduced ($\\text{Sn}^{2+}\\text{(aq)} + 2\\text{e}^- \\rightarrow \\text{Sn(s)}$). Balancing the electrons transferred ($6\\text{e}^-$):\n\n$$3\\text{Sn}^{2+}\\text{(aq)} + 2\\text{Al(s)} \\rightarrow 3\\text{Sn(s)} + 2\\text{Al}^{3+}\\text{(aq)}$$\n\n*(Alternatively: $3\\text{Sn(NO}_3)_2\\text{(aq)} + 2\\text{Al(s)} \\rightarrow 3\\text{Sn(s)} + 2\\text{Al(NO}_3)_3\\text{(aq)}$)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Calculate the standard cell potential",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "From section 24 of the data booklet:\n- $E^\\ominus(\\text{Al}^{3+}/\\text{Al}) = -1.66\\text{ V}$ (oxidation potential $= +1.66\\text{ V}$)\n- $E^\\ominus(\\text{Sn}^{2+}/\\text{Sn}) = -0.14\\text{ V}$\n\n$$E^\\ominus_{\\text{cell}} = E^\\ominus_{\\text{reduction}} - E^\\ominus_{\\text{oxidation}} = -0.14 - (-1.66) = +1.52\\text{ V}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Determine the number of electrons transferred and calculate $\\Delta G^\\ominus$ in $\\text{J}$",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "From the balanced equation in (b), $n = 6$ moles of electrons are transferred. Using $F = 9.65 \\times 10^4\\text{ C mol}^{-1}$ from section 1 of the data booklet:\n\n$$\\Delta G^\\ominus = -nFE^\\ominus = -6 \\times 9.65 \\times 10^4 \\times 1.52 = -880080\\text{ J mol}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Convert $\\Delta G^\\ominus$ to $\\text{kJ}$",
-    "marks": [
-     "MP2"
-    ],
-    "contentLatex": "Divide by $1000$ to convert from $\\text{J}$ to $\\text{kJ}$:\n\n$$\\Delta G^\\ominus = \\frac{-880080}{1000} = -880\\text{ kJ}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Left: $\\text{Al}$ electrode and $\\text{Al(NO}_3)_3$ solution; Right: $\\text{Sn}$ electrode and $\\text{Sn(NO}_3)_2$ solution; Top: voltmeter (or lightbulb); Bottom: salt bridge.\n**(b)** $3\\text{Sn}^{2+}\\text{(aq)} + 2\\text{Al(s)} \\rightarrow 3\\text{Sn(s)} + 2\\text{Al}^{3+}\\text{(aq)}$\n**(c)** $+1.52\\text{ V}$\n**(d)** $-880\\text{ kJ}$",
-  "msNotes": "(a) Award [1] if M1 and M2 are reversed. Award [1] for two correctly labelled solutions OR two correctly labelled electrodes for M1 and M2. Accept a specific salt for \"salt bridge\". Accept other circuit components such as ammeter/A, fan, buzzer, resistor/heating element/R/$\\Omega$.\n(b) If half-cells are reversed in (a) then the equation must be reversed to award the mark. Do not penalize equilibrium arrows.\n(c) Calculation must be consistent with equation given in (b).\n(d) Award [1] for \"+880\" (or \"880\"). Award [2] for correct final answer.",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 3,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
-  "pdfPage": 11,
-  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2021 May P2 TZ2 (HL) · Q3",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 19,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 7,
-  "questionType": "short"
- },
- {
-  "id": "chem-hl-2021-May-P2-TZ2-Q4",
-  "subtopic": "10.2",
-  "secondarySubtopics": [
-   "5.3",
-   "11.3",
-   "14.2",
-   "20.1",
-   "20.3"
-  ],
-  "archetype": "Alkanes, Alkenes & Free-Radical/Addition Reactions",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q4_p12_fig1.png",
-   "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q4_p14_fig1.png",
-   "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q4_p15_fig1.png",
-   "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q4_p16_fig1.png",
-   "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q4_p17_fig1.png"
-  ],
-  "statementLatex": "Organic chemistry can be used to synthesize a variety of products.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Several compounds can be synthesized from but-2-ene. Draw the structure of the final product for each of the following chemical reactions:\n\n1. $\\text{H}_3\\text{C}-\\text{CH}=\\text{CH}-\\text{CH}_3 \\xrightarrow{+\\text{H}_2\\text{O},\\ \\text{H}^+}$\n2. $\\text{H}_3\\text{C}-\\text{CH}=\\text{CH}-\\text{CH}_3 \\xrightarrow{+\\text{H}_2,\\ \\text{Pt}}$"
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "Determine the change in enthalpy, $\\Delta H$, for the combustion of but-2-ene, using section 11 of the data booklet.\n\n$$\\text{CH}_3\\text{CH}=\\text{CHCH}_3\\text{(g)} + 6\\text{O}_2\\text{(g)} \\rightarrow 4\\text{CO}_2\\text{(g)} + 4\\text{H}_2\\text{O(g)}$$"
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "State the hybridization of the carbon **I** and **II** atoms in but-2-ene shown in the diagram.\n\n| Carbon | **I** | **II** |\n| :--- | :--- | :--- |\n| Hybridization | | |"
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Draw diagrams to show how sigma ($\\sigma$) and pi ($\\pi$) bonds are formed between atoms."
-   },
-   {
-    "label": "(e)",
-    "marks": 3,
-    "promptLatex": "Sketch the mechanism for the reaction of 2-methylbut-2-ene, $(\\text{H}_3\\text{C})_2\\text{C}=\\text{CH}-\\text{CH}_3$, with hydrogen bromide using curly arrows."
-   },
-   {
-    "label": "(f)",
-    "marks": 2,
-    "promptLatex": "Explain why the major organic product is 2-bromo-2-methylbutane and not 2-bromo-3-methylbutane."
-   },
-   {
-    "label": "(g)(i)",
-    "marks": 2,
-    "promptLatex": "Combustion analysis of an unknown organic compound indicated that it contained only carbon, hydrogen and oxygen.\n\nDeduce two features of this molecule that can be obtained from the mass spectrum shown in the diagram (at $m/z\\ 58$ and $m/z\\ 43$). Use section 28 of the data booklet."
-   },
-   {
-    "label": "(g)(ii)",
-    "marks": 1,
-    "promptLatex": "Identify the bond responsible for the absorption at **A** in the infrared spectrum shown in the diagram. Use section 26 of the data booklet."
-   },
-   {
-    "label": "(g)(iii)",
-    "marks": 2,
-    "promptLatex": "Deduce the identity of the unknown compound using the previous information, the $^1\\text{H}$ NMR spectrum shown in the diagram, and section 27 of the data booklet. State the information deduced from the $^1\\text{H}$ NMR spectrum and identify the compound."
-   },
-   {
-    "label": "(h)(i)",
-    "marks": 1,
-    "promptLatex": "Draw the stereoisomers of butan-2-ol using wedge-dash type representations."
-   },
-   {
-    "label": "(h)(ii)",
-    "marks": 2,
-    "promptLatex": "Outline how two enantiomers can be distinguished using a polarimeter."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Products of Hydration and Hydrogenation",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "1. **Hydration ($+\\text{H}_2\\text{O} / \\text{H}^+$):** Electrophilic addition of water across the double bond produces **butan-2-ol**: $\\text{CH}_3\\text{CH(OH)CH}_2\\text{CH}_3$ (displayed formula showing all $\\text{C}-\\text{H}$, $\\text{C}-\\text{C}$, $\\text{C}-\\text{O}$, and $\\text{O}-\\text{H}$ bonds).\n2. **Hydrogenation ($+\\text{H}_2 / \\text{Pt}$):** Addition of hydrogen across the double bond produces **butane**: $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_3$ (displayed formula showing all $\\text{C}-\\text{H}$ and $\\text{C}-\\text{C}$ bonds).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Enthalpy of Combustion from Bond Enthalpies",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
-    ],
-    "contentLatex": "Using section 11 of the data booklet:\n- **Bonds broken** (reactants: $1\\ \\text{CH}_3\\text{CH}=\\text{CHCH}_3 + 6\\ \\text{O}_2$):\n$$2(\\text{C}-\\text{C}) + 1(\\text{C}=\\text{C}) + 8(\\text{C}-\\text{H}) + 6(\\text{O}=\\text{O})$$\n$$= 2(346) + 1(614) + 8(414) + 6(498) = 7606\\ \\text{kJ}$$\n- **Bonds formed** (products: $4\\ \\text{CO}_2 + 4\\ \\text{H}_2\\text{O}$):\n$$8(\\text{C}=\\text{O}) + 8(\\text{O}-\\text{H}) = 8(804) + 8(463) = 10\\,136\\ \\text{kJ}$$\n- **Enthalpy change:**\n$$\\Delta H = \\sum E(\\text{bonds broken}) - \\sum E(\\text{bonds formed}) = 7606\\ \\text{kJ} - 10\\,136\\ \\text{kJ} = -2530\\ \\text{kJ}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Hybridization of Carbon Atoms",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "- Carbon **I** ($\\text{H}_3\\text{C}-$, four single $\\sigma$ bonds / four electron domains): **$sp^3$**\n- Carbon **II** ($-\\text{CH}=$, one double bond and two single bonds / three electron domains): **$sp^2$**",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Diagrams of Sigma and Pi Bond Formation",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- **Sigma ($\\sigma$) bond:** Draw two atomic or hybridized orbitals (e.g., $s$–$s$, $s$–$p$, $p$–$p$, or $sp^n$–$sp^n$) overlapping **end-to-end (head-on / directly)**, with electron density concentrated along the internuclear axis between the two nuclei.\n- **Pi ($\\pi$) bond:** Draw two parallel unhybridized $p$ orbitals overlapping **sideways (laterally)**, with electron density concentrated above and below the plane of the internuclear bond axis.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Electrophilic Addition Mechanism",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
-    ],
-    "contentLatex": "1. **Step 1 (Protonation of alkene):** Draw a curly arrow from the $\\text{C}=\\text{C}$ double bond of $(\\text{H}_3\\text{C})_2\\text{C}=\\text{CH}-\\text{CH}_3$ to the $\\text{H}$ atom of $\\text{H}-\\text{Br}$, **and** a curly arrow from the $\\text{H}-\\text{Br}$ bond to the $\\text{Br}$ atom showing $\\text{Br}^-$ leaving.\n2. **Carbocation intermediate:** Show the resulting carbocation intermediate—either the tertiary carbocation $\\text{H}_3\\text{C}-\\text{C}^+(\\text{CH}_3)-\\text{CH}_2-\\text{CH}_3$ (major pathway) or the secondary carbocation $\\text{H}_3\\text{C}-\\text{CH}(\\text{CH}_3)-\\text{C}^+\\text{H}-\\text{CH}_3$—together with the bromide ion $\\text{Br}^-$.\n3. **Step 2 (Nucleophilic attack):** Draw a curly arrow from a lone pair or the negative charge on $\\text{Br}^-$ to the positively charged carbon ($\\text{C}^+$) of the carbocation intermediate to form the bromoalkane product.",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Stability of the Carbocation Intermediate",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- Forming 2-bromo-2-methylbutane proceeds through a **more stable tertiary carbocation** intermediate (whereas forming 2-bromo-3-methylbutane proceeds through a less stable secondary carbocation intermediate).\n- The tertiary carbocation intermediate is more stable due to the greater **positive inductive (electron-releasing) effect** of the extra alkyl / methyl ($-\\text{R}$ / $-\\text{CH}_3$) group (three alkyl groups bonded to $\\text{C}^+$ compared with two).",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(i)",
-    "title": "Deductions from the Mass Spectrum",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- **$m/z\\ 58$:** Represents the molecular ion peak, showing that the molar mass / relative molecular mass ($M_r$) is **$58\\ \\text{g mol}^{-1}$** (or $58$).\n- **$m/z\\ 43$:** Shows the loss of a **methyl ($\\text{CH}_3$, $M_r = 15$) fragment** ($58 - 15 = 43$), or the presence of a **$\\text{COCH}_3^+$** (or $\\text{C}_2\\text{H}_3\\text{O}^+$ / $\\text{C}_3\\text{H}_7^+$) fragment ion.",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(ii)",
-    "title": "Infrared Spectrum Absorption Assignment",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "The strong, sharp absorption **A** near $1715\\ \\text{cm}^{-1}$ corresponds to a **$\\text{C}=\\text{O}$** (carbonyl) bond (section 26 of the data booklet: $1700$–$1750\\ \\text{cm}^{-1}$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(g)(iii)",
-    "title": "NMR Interpretation and Compound Identification",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- **Information deduced from $^1\\text{H}$ NMR:** The single peak (one signal) indicates **one hydrogen environment** (one type of hydrogen / a symmetrical structure), and its chemical shift at $\\approx 2.2\\ \\text{ppm}$ indicates hydrogens on a carbon adjacent to a carbonyl group ($\\text{R}-\\text{CO}-\\text{CH}_3$ or $\\text{R}-\\text{CO}-\\text{CH}_2-$).\n- **Compound:** **propanone** ($\\text{CH}_3\\text{COCH}_3$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(h)(i)",
-    "title": "3D Wedge-Dash Representations of Butan-2-ol Enantiomers",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Draw both non-superimposable tetrahedral mirror images around the chiral carbon atom of butan-2-ol, using solid wedges and dashed wedges for the bonds out of and into the plane. For example:\n- **Enantiomer 1:** Central $\\text{C}$ bonded to $-\\text{OH}$ (in-plane up), $-\\text{CH}_3$ (in-plane down-right), $-\\text{H}$ (dashed wedge), and $-\\text{CH}_2\\text{CH}_3$ (solid wedge).\n- **Enantiomer 2:** Mirror image of Enantiomer 1, with $-\\text{OH}$ (in-plane up), $-\\text{CH}_3$ (in-plane down-left), $-\\text{H}$ (dashed wedge), and $-\\text{CH}_2\\text{CH}_3$ (solid wedge).",
-    "gdcTip": null
-   },
-   {
-    "part": "(h)(ii)",
-    "title": "Distinguishing Enantiomers Using a Polarimeter",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- Enantiomers (optical isomers) **rotate the plane of plane-polarized light**.\n- Pure samples of the two enantiomers rotate the plane by **equal degrees (angles/amounts)** and in **opposite directions** (one clockwise, the other anticlockwise).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Hydration product: butan-2-ol ($\\text{CH}_3\\text{CH(OH)CH}_2\\text{CH}_3$); Hydrogenation product: butane ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_3$)\n\n**(b)** $\\Delta H = -2530\\ \\text{kJ}$\n\n**(c)** Carbon I: $sp^3$; Carbon II: $sp^2$\n\n**(d)** $\\sigma$ bond: end-to-end orbital overlap along the internuclear axis; $\\pi$ bond: sideways overlap of parallel $p$ orbitals above and below the bond axis\n\n**(e)** Two-step electrophilic addition mechanism via a carbocation intermediate with curly arrows from $\\text{C}=\\text{C}$ to $\\text{H}$, $\\text{H}-\\text{Br}$ to $\\text{Br}$, and $\\text{Br}^-$ to $\\text{C}^+$\n\n**(f)** Proceeds via a more stable tertiary carbocation due to the greater positive inductive effect of three alkyl groups\n\n**(g)(i)** $m/z\\ 58$: $M_r = 58\\ \\text{g mol}^{-1}$; $m/z\\ 43$: loss of $\\text{CH}_3$ fragment / $\\text{COCH}_3^+$ fragment\n\n**(g)(ii)** $\\text{C}=\\text{O}$\n\n**(g)(iii)** One $^1\\text{H}$ environment / symmetrical structure (at $\\approx 2.2\\ \\text{ppm}$); compound is **propanone** ($\\text{CH}_3\\text{COCH}_3$)\n\n**(h)(i)** Pair of tetrahedral wedge-dash mirror-image structures of butan-2-ol\n\n**(h)(ii)** Rotate the plane of plane-polarized light by equal angles in opposite directions",
-  "msNotes": "In **(a)**, missing hydrogens in displayed structural formulas are penalized once only; condensed structural formulas ($\\text{CH}_3\\text{CH(OH)CH}_2\\text{CH}_3$ / $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_3$) or skeletal structures are accepted. In **(b)**, award [3] for correct final answer and [2 max] for $+2530\\ \\text{kJ}$. In **(e)**, either the secondary or tertiary carbocation pathway is accepted; incorrect bond connectivity (e.g., $-\\text{CH}-\\text{H}_3\\text{C}$ or $-\\text{CH}_3\\text{C}$) is penalized once only in the paper. In **(f)**, do not award marks for quoting Markovnikov's rule without an explanation. In **(g)(i)**, do not penalize missing charges on fragments; accept molecular ion peak $\\text{CH}_3\\text{COCH}_3^+$ / $\\text{C}_3\\text{H}_6\\text{O}^+$ for $m/z\\ 58$ and any $\\text{C}_2\\text{H}_3\\text{O}^+$ or $\\text{CH}_3\\text{CH}_2\\text{CH}_2^+$ / $\\text{C}_3\\text{H}_7^+$ fragment for $m/z\\ 43$. In **(g)(ii)**, accept \"carbonyl\" or $\\text{C}=\\text{C}$ (per markscheme note). In **(g)(iii)**, accept \"one type of hydrogen\". In **(h)(ii)**, accept \"optical isomers\" for \"enantiomers\".",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 4,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
-  "pdfPage": 12,
-  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2021 May P2 TZ2 (HL) · Q4",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 10,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 21,
-  "questionType": "extended"
- },
- {
-  "id": "chem-hl-2021-May-P2-TZ2-Q5",
-  "subtopic": "10.2",
-  "secondarySubtopics": [
-   "5.1",
-   "18.2",
-   "18.3"
-  ],
-  "archetype": "Alcohol Oxidation, Esterification & Benzene Substitution",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-hl-2021-May-P2-TZ2_Q5_p19_fig1.png"
-  ],
-  "statementLatex": "Ethanol and methanoic acid are important industrial products.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "Ethanol is used as a fuel.\n\nWrite the chemical equation for the complete combustion of ethanol."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Deduce the change in enthalpy, $\\Delta H$, in $\\text{kJ}$, when $56.00\\ \\text{g}$ of ethanol is burned. Use section 13 in the data booklet."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Oxidation of ethanol with potassium dichromate, $\\text{K}_2\\text{Cr}_2\\text{O}_7$, can form two different organic products. Determine the names of the organic products and the methods used to isolate them."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Write the equation and name the organic product when ethanol reacts with methanoic acid."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 2,
-    "promptLatex": "Sketch the titration curve of methanoic acid with sodium hydroxide on the axes in the diagram, showing how you would determine methanoic acid $\\text{p}K_\\text{a}$."
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 1,
-    "promptLatex": "Identify an indicator that could be used for the titration in 5(d)(i), using section 22 of the data booklet."
-   },
-   {
-    "label": "(e)",
-    "marks": 2,
-    "promptLatex": "Determine the concentration of methanoic acid in a solution of $\\text{pH} = 4.12$. Use section 21 of the data booklet."
-   },
-   {
-    "label": "(f)",
-    "marks": 2,
-    "promptLatex": "Identify if aqueous solutions of the following salts are acidic, basic, or neutral.\n\n- Sodium methanoate\n- Ammonium chloride\n- Sodium nitrate"
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Complete combustion equation of ethanol",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Complete combustion of ethanol in oxygen produces carbon dioxide and water:\n$$\\text{CH}_3\\text{CH}_2\\text{OH(l)} + 3\\text{O}_2\\text{(g)} \\rightarrow 2\\text{CO}_2\\text{(g)} + 3\\text{H}_2\\text{O(g)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Amount of ethanol and enthalpy change",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**M1:** Calculate the amount in moles of ethanol using $M(\\text{CH}_3\\text{CH}_2\\text{OH}) = 46.08\\ \\text{g mol}^{-1}$:\n$$n = \\frac{56.00\\ \\text{g}}{46.08\\ \\text{g mol}^{-1}} = 1.215\\ \\text{mol}$$\n\n**M2:** From section 13 of the data booklet, the standard enthalpy of combustion of ethanol is $\\Delta H_c^\\circ = -1367\\ \\text{kJ mol}^{-1}$:\n$$\\Delta H = 1.215\\ \\text{mol} \\times (-1367\\ \\text{kJ mol}^{-1}) = -1661\\ \\text{kJ}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Oxidation products of ethanol and isolation methods",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Ethanol is a primary alcohol that undergoes two-stage oxidation with acidified potassium dichromate:\n- **M1:** Partial oxidation gives **ethanal**, isolated by **distillation** (removing the lower-boiling aldehyde before further oxidation).\n- **M2:** Complete oxidation gives **ethanoic acid**, carried out under **reflux** (followed by distillation to isolate the product).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Esterification equation and product name",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- **M1 (Equation):**\n$$\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{HCOOH} \\rightleftharpoons \\text{HCOOCH}_2\\text{CH}_3 + \\text{H}_2\\text{O}$$\n- **M2 (Product name):** **ethyl methanoate**",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Weak acid–strong base titration curve and determining pKa",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- **M1:** Sketch an **increasing S-shaped $\\text{pH}$ curve** on the diagram with a buffer region at $\\text{pH} < 7$, a steep vertical rise centred at the volume at equivalence $V_\\text{e}$ where the **equivalence point is at $\\text{pH} > 7$**, and a final plateau at high $\\text{pH}$.\n- **M2:** Indicate **$\\text{p}K_\\text{a}$ as the $\\text{pH}$ at half-neutralization / half-equivalence** ($\\frac{1}{2}V_\\text{e}$), shown by drawing a vertical line from half the equivalence volume to the curve and reading across to the $\\text{pH}$ axis.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Suitable acid–base indicator",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Because the equivalence point occurs in the basic region ($\\text{pH} > 7$), choose an indicator from section 22 of the data booklet whose $\\text{p}K_\\text{a}$ / colour-change range lies within the steep vertical section above $\\text{pH}\\ 7$:\n- **phenolphthalein** (range $8.3 - 10.0$) **OR** **phenol red** (range $6.8 - 8.4$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)",
-    "title": "Concentration of methanoic acid from pH and pKa",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "From section 21 of the data booklet, $\\text{p}K_\\text{a}(\\text{HCOOH}) = 3.75$ (so $K_\\text{a} = 10^{-3.75}$). At $\\text{pH} = 4.12$, $[\\text{H}^+] = [\\text{HCOO}^-] = 10^{-4.12}\\ \\text{mol dm}^{-3}$.\n\n**Alternative 1 (using $K_\\text{a}$ expression):**\n- **M1:** $$K_\\text{a} = \\frac{[\\text{H}^+][\\text{HCOO}^-]}{[\\text{HCOOH}]} \\implies [\\text{HCOOH}] = \\frac{(10^{-4.12})^2}{10^{-3.75}}$$\n- **M2:** $$[\\text{HCOOH}] = 3.24 \\times 10^{-5}\\ \\text{mol dm}^{-3}$$\n\n**Alternative 2 (using Henderson–Hasselbalch equation):**\n- **M1:** $$\\text{pH} = \\text{p}K_\\text{a} + \\log\\frac{[\\text{HCOO}^-]}{[\\text{HCOOH}]} \\implies 4.12 = 3.75 + \\log\\frac{10^{-4.12}}{[\\text{HCOOH}]}$$\n- **M2:** $$[\\text{HCOOH}] = 3.24 \\times 10^{-5}\\ \\text{mol dm}^{-3}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(f)",
-    "title": "Acid–base nature of aqueous salt solutions",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Identify the strength of the parent acid and base for each salt:\n- **Sodium methanoate** ($\\text{HCOONa}$, from strong base $\\text{NaOH}$ and weak acid $\\text{HCOOH}$): **basic**\n- **Ammonium chloride** ($\\text{NH}_4\\text{Cl}$, from weak base $\\text{NH}_3$ and strong acid $\\text{HCl}$): **acidic**\n- **Sodium nitrate** ($\\text{NaNO}_3$, from strong base $\\text{NaOH}$ and strong acid $\\text{HNO}_3$): **neutral**",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** $\\text{CH}_3\\text{CH}_2\\text{OH(l)} + 3\\text{O}_2\\text{(g)} \\rightarrow 2\\text{CO}_2\\text{(g)} + 3\\text{H}_2\\text{O(g)}$; **(a)(ii)** $-1661\\ \\text{kJ}$; **(b)** ethanal (distillation) and ethanoic acid (reflux followed by distillation); **(c)** $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{HCOOH} \\rightleftharpoons \\text{HCOOCH}_2\\text{CH}_3 + \\text{H}_2\\text{O}$, ethyl methanoate; **(d)(i)** increasing S-shaped curve with buffer region at $\\text{pH} < 7$, equivalence at $\\text{pH} > 7$, and $\\text{p}K_\\text{a}$ equal to $\\text{pH}$ at half-equivalence; **(d)(ii)** phenolphthalein or phenol red; **(e)** $3.24 \\times 10^{-5}\\ \\text{mol dm}^{-3}$; **(f)** sodium methanoate: basic, ammonium chloride: acidic, sodium nitrate: neutral.",
-  "msNotes": "Part (a)(ii): Award [2] for correct final answer; award [1 max] for $(+)1661\\ \\text{kJ}$. Part (b): Award [1] for both products OR both methods. Part (c): Accept equation without equilibrium arrows; accept equation with molecular formulas ($\\text{C}_2\\text{H}_6\\text{O} + \\text{CH}_2\\text{O}_2 \\rightleftharpoons \\text{C}_3\\text{H}_6\\text{O}_2 + \\text{H}_2\\text{O}$) only if product name is correct. Part (d)(i): M1 titration curve must show buffer region at $\\text{pH} < 7$ and equivalence at $\\text{pH} > 7$; ignore other parts of the curve (i.e., before buffer region); accept curve starting from where two axes meet as $\\text{pH}$ scale is not specified. Part (e): Award [2] for correct final answer. Part (f): Award [2] for three correct; award [1] for two correct.",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 5,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
-  "pdfPage": 18,
-  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2021 May P2 TZ2 (HL) · Q5",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 10,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 14,
-  "questionType": "extended"
- },
- {
-  "id": "chem-hl-2021-May-P2-TZ2-Q6",
-  "subtopic": "16.1",
-  "archetype": "Rate Expressions, Orders of Reaction & Initial Rates",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "Bromate and bromide ions react in acidic aqueous solution.\n\n$$\\text{BrO}_3^-\\text{(aq)} + 5\\text{Br}^-\\text{(aq)} + 6\\text{H}^+\\text{(aq)} \\rightarrow 3\\text{Br}_2\\text{(l)} + 3\\text{H}_2\\text{O(l)}$$\n\nThe following rate data was collected.\n\n| Experiment | $[\\text{BrO}_3^-]\\ /\\ \\text{mol dm}^{-3}$ | $[\\text{Br}^-]\\ /\\ \\text{mol dm}^{-3}$ | $[\\text{H}^+]\\ /\\ \\text{mol dm}^{-3}$ | Initial rate / $\\text{mol dm}^{-3}\\text{ s}^{-1}$ |\n| :--- | :---: | :---: | :---: | :---: |\n| 1 | $0.10$ | $0.10$ | $0.10$ | $8.0 \\times 10^{-4}$ |\n| 2 | $0.20$ | $0.10$ | $0.10$ | $1.6 \\times 10^{-3}$ |\n| 3 | $0.20$ | $0.20$ | $0.10$ | $3.2 \\times 10^{-3}$ |\n| 4 | $0.10$ | $0.10$ | $0.20$ | $3.2 \\times 10^{-3}$ |",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Determine the rate expression for the reaction.\n\nOrder of reaction with respect to $\\text{BrO}_3^-$:\n\nOrder of reaction with respect to $\\text{Br}^-$:\n\nOrder of reaction with respect to $\\text{H}^+$:\n\nRate expression:"
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Determine the value and unit of the rate constant using the rate expression in (a)."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Determine individual reaction orders",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Compare pairs of experiments where only one reactant concentration changes:\n\n- **For $\\text{BrO}_3^-$ (Experiments 1 and 2):** $[\\text{Br}^-]$ and $[\\text{H}^+]$ are constant. Doubling $[\\text{BrO}_3^-]$ from $0.10$ to $0.20\\ \\text{mol dm}^{-3}$ doubles the initial rate from $8.0 \\times 10^{-4}$ to $1.6 \\times 10^{-3}\\ \\text{mol dm}^{-3}\\text{ s}^{-1}$. Thus, the order with respect to $\\text{BrO}_3^-$ is **$1$ (first)**.\n- **For $\\text{Br}^-$ (Experiments 2 and 3):** $[\\text{BrO}_3^-]$ and $[\\text{H}^+]$ are constant. Doubling $[\\text{Br}^-]$ from $0.10$ to $0.20\\ \\text{mol dm}^{-3}$ doubles the initial rate from $1.6 \\times 10^{-3}$ to $3.2 \\times 10^{-3}\\ \\text{mol dm}^{-3}\\text{ s}^{-1}$. Thus, the order with respect to $\\text{Br}^-$ is **$1$ (first)**.\n- **For $\\text{H}^+$ (Experiments 1 and 4):** $[\\text{BrO}_3^-]$ and $[\\text{Br}^-]$ are constant. Doubling $[\\text{H}^+]$ from $0.10$ to $0.20\\ \\text{mol dm}^{-3}$ quadruples the initial rate from $8.0 \\times 10^{-4}$ to $3.2 \\times 10^{-3}\\ \\text{mol dm}^{-3}\\text{ s}^{-1}$ ($2^2 = 4$). Thus, the order with respect to $\\text{H}^+$ is **$2$ (second)**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Write the rate expression",
-    "marks": [
-     "M2"
-    ],
-    "contentLatex": "Combine the rate constant $k$ and the concentration terms raised to their respective orders using square brackets:\n\n$$\\text{Rate} = k[\\text{BrO}_3^-][\\text{Br}^-][\\text{H}^+]^2$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Calculate the numerical value of $k$",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Rearrange the rate expression for $k$ and substitute data from Experiment 1:\n\n$$k = \\frac{\\text{Rate}}{[\\text{BrO}_3^-][\\text{Br}^-][\\text{H}^+]^2} = \\frac{8.0 \\times 10^{-4}}{0.10 \\times 0.10 \\times (0.10)^2} = \\frac{8.0 \\times 10^{-4}}{1.0 \\times 10^{-4}} = 8.0$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Determine the unit of $k$",
-    "marks": [
-     "M2"
-    ],
-    "contentLatex": "Substitute the units into the rearranged rate expression (overall order $= 1 + 1 + 2 = 4$):\n\n$$\\text{Unit of } k = \\frac{\\text{mol dm}^{-3}\\text{ s}^{-1}}{(\\text{mol dm}^{-3})(\\text{mol dm}^{-3})(\\text{mol dm}^{-3})^2} = \\frac{\\text{mol dm}^{-3}\\text{ s}^{-1}}{\\text{mol}^4\\text{ dm}^{-12}} = \\text{mol}^{-3}\\text{ dm}^9\\text{ s}^{-1}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Order with respect to $\\text{BrO}_3^-$: **$1$ (first)**; $\\text{Br}^-$: **$1$ (first)**; $\\text{H}^+$: **$2$ (second)**; Rate expression: **$\\text{Rate} = k[\\text{BrO}_3^-][\\text{Br}^-][\\text{H}^+]^2$**\n\n**(b)** **$k = 8.0\\ \\text{mol}^{-3}\\text{ dm}^9\\text{ s}^{-1}$**",
-  "msNotes": "Part (a) M1 requires all three orders to be correct ($\\text{BrO}_3^-$: 1/first AND $\\text{Br}^-$: 1/first AND $\\text{H}^+$: 2/second). Part (a) M2: Square brackets are required for the mark; \"Rate =\" is optional.",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 6,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
-  "pdfPage": 21,
-  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2021 May P2 TZ2 (HL) · Q6",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 16,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 4,
-  "questionType": "short"
- },
- {
-  "id": "chem-hl-2021-May-P2-TZ2-Q7",
-  "subtopic": "7.1",
-  "archetype": "Equilibrium Constant Kc & Reaction Quotient Q",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "Consider the following equilibrium reaction:\n\n$$2\\text{SO}_2\\text{(g)} + \\text{O}_2\\text{(g)} \\rightleftharpoons 2\\text{SO}_3\\text{(g)}$$",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "State the equilibrium constant expression, $K_c$, for the reaction above."
-   },
-   {
-    "label": "(b)",
-    "marks": 3,
-    "promptLatex": "State and explain how the equilibrium would be affected by increasing the volume of the reaction container at a constant temperature."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "$\\text{SO}_2\\text{(g)}$, $\\text{O}_2\\text{(g)}$ and $\\text{SO}_3\\text{(g)}$ are mixed and allowed to reach equilibrium at $600\\ {}^\\circ\\text{C}$.\n\n| | $\\text{SO}_2$ | $\\text{O}_2$ | $\\text{SO}_3$ |\n| :--- | :---: | :---: | :---: |\n| Initial concentration / $\\text{mol dm}^{-3}$ | $2.00$ | $1.50$ | $3.00$ |\n| Equilibrium concentration / $\\text{mol dm}^{-3}$ | $1.50$ | | |\n\nDetermine the value of $K_c$ at $600\\ {}^\\circ\\text{C}$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Write the equilibrium constant expression",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "The equilibrium constant expression $K_c$ places the equilibrium molar concentrations of the products in the numerator and the reactants in the denominator, each raised to the power of its stoichiometric coefficient:\n\n$$K_c = \\frac{[\\text{SO}_3]^2}{[\\text{SO}_2]^2[\\text{O}_2]}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Apply Le Chatelier's principle to a volume increase",
-    "marks": [
-     "M1",
-     "M2",
-     "M3"
-    ],
-    "contentLatex": "- Increasing the volume of the container at constant temperature causes the **pressure to decrease** (M1).\n- To oppose this change, the **reaction shifts to the side with more moles (or molecules) of gas** (M2).\n- Since there are $3\\text{ mol}$ of gas on the reactant side ($2\\text{SO}_2 + \\text{O}_2$) compared to $2\\text{ mol}$ of gas on the product side ($2\\text{SO}_3$), the **reaction shifts to the left (towards the reactants)** (M3).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Determine the missing equilibrium concentrations",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Calculate the change in concentration of $\\text{SO}_2$:\n\n$$\\Delta [\\text{SO}_2] = 1.50 - 2.00 = -0.50\\ \\text{mol dm}^{-3}$$\n\nUsing the $2:1:2$ molar stoichiometry from $2\\text{SO}_2\\text{(g)} + \\text{O}_2\\text{(g)} \\rightleftharpoons 2\\text{SO}_3\\text{(g)}$:\n\n$$[\\text{O}_2]_{\\text{eq}} = 1.50 - \\frac{1}{2}(0.50) = 1.25\\ \\text{mol dm}^{-3}$$\n\n$$[\\text{SO}_3]_{\\text{eq}} = 3.00 + 0.50 = 3.50\\ \\text{mol dm}^{-3}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Substitute into the Kc expression",
-    "marks": [
-     "M2"
-    ],
-    "contentLatex": "Substitute the equilibrium concentrations into the $K_c$ expression:\n\n$$K_c = \\frac{[3.50]^2}{[1.50]^2[1.25]} = \\frac{12.25}{2.8125} = 4.36$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $K_c = \\frac{[\\text{SO}_3]^2}{[\\text{SO}_2]^2[\\text{O}_2]}$\n**(b)** The equilibrium shifts to the left (towards the reactants) because increasing the volume decreases the pressure, and the system opposes this by shifting to the side with more moles of gas.\n**(c)** $K_c = 4.36$",
-  "msNotes": "Part (a): Square brackets are required for the mark. Part (b): Award M3 only if M1 OR M2 is awarded. Part (c): Award [2] for the correct final answer (4.36).",
-  "level": "HL",
-  "syllabus": "2016",
-  "year": 2021,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ2",
-  "qnum": 7,
-  "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
-  "pdfPage": 22,
-  "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2021 May P2 TZ2 (HL) · Q7",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 7,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 6,
-  "questionType": "short"
- }
+    "finalAnswerLatex": "**(a)** $K_c = \\frac{[\\text{SO}_3]^2}{[\\text{SO}_2]^2[\\text{O}_2]}$\n**(b)** The equilibrium shifts to the left (towards the reactants) because increasing the volume decreases the pressure, and the system opposes this by shifting to the side with more moles of gas.\n**(c)** $K_c = 4.36$",
+    "msNotes": "Part (a): Square brackets are required for the mark. Part (b): Award M3 only if M1 OR M2 is awarded. Part (c): Award [2] for the correct final answer (4.36).",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2021,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ2",
+    "qnum": 7,
+    "pdfFile": "IB Chemistry HL Paper 2 TZ2 May 2021.pdf",
+    "pdfPage": 22,
+    "msFile": "IB Chemistry HL Paper 2 TZ2 May 2021 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2021 May P2 TZ2 (HL) · Q7",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 27,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 6,
+    "questionType": "short",
+    "legacyTopic": 7,
+    "legacySubtopic": "7.1",
+    "legacyArchetype": "Equilibrium Constant Kc & Reaction Quotient Q",
+    "legacyLevel": "HL",
+    "syllabus2025Fit": "direct",
+    "remapConfidence": 0.9923
+  }
 ]

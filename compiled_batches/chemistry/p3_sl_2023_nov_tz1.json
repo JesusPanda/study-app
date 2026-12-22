@@ -1,1503 +1,1594 @@
 [
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q1",
-  "subtopic": "11.2",
-  "secondarySubtopics": [
-   "11.1",
-   "9.1"
-  ],
-  "archetype": "Graphical Techniques, Gradients & Experimental Data Analysis",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q1_p3_fig1.png",
-   "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q1_p5_fig1.png"
-  ],
-  "statementLatex": "Pasteurization is used to eliminate pathogenic bacteria. The concentration of vitamin C was monitored over a period of time in pasteurized and unpasteurized orange juice, as shown in the graph.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "Identify the dependent variable represented in the graph."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Calculate the decrease in the concentration of vitamin C, in $\\mu\\text{g cm}^{-3}$, caused by pasteurization."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 1,
-    "promptLatex": "Calculate the average rate of decrease of vitamin C concentration for pasteurized juice, in $\\mu\\text{g cm}^{-3}\\text{ day}^{-1}$, for the first $56$ days."
-   },
-   {
-    "label": "(a)(iv)",
-    "marks": 1,
-    "promptLatex": "Deduce, referring to the graph, whether pasteurization affects the rate of change of vitamin C concentration during storage of orange juice."
-   },
-   {
-    "label": "(a)(v)",
-    "marks": 1,
-    "promptLatex": "The absolute uncertainty in each vitamin C concentration measurement was $\\pm 2\\ \\mu\\text{g cm}^{-3}$. Deduce, with a reason, whether the concentration of vitamin C in pasteurized or unpasteurized orange juice has a larger percentage uncertainty."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "UV treatment is an alternative to pasteurization that minimizes loss of nutritional components.\n\nDeduce the type of electromagnetic radiation absorbed in the absorption spectrum of vitamin C shown in the diagram. Use section 3 of the data booklet."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Suggest why the use of UV light is not effective for the elimination of pathogenic bacteria in orange juice."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 2,
-    "promptLatex": "Identify **two** ways to decrease the rate of change of vitamin C concentration due to oxidation during the storage of orange juice."
-   },
-   {
-    "label": "(b)(iv)",
-    "marks": 1,
-    "promptLatex": "Vitamin C is easily oxidized. Outline why this makes vitamin C a good antioxidant."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "The concentration of vitamin C and pH of different fruits were measured.\n\n| Fruit | Concentration of vitamin C / $\\text{mg dm}^{-3}$ | pH |\n| :--- | :---: | :---: |\n| Watermelon | 29 | 5.07 |\n| Banana | 46 | 5.05 |\n| Apple | 69 | 4.18 |\n| Pineapple | 139 | 3.51 |\n| Orange | 185 | 4.25 |\n\nDeduce, with a reason, whether the data show a correlation between concentration of vitamin C and pH."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 1,
-    "promptLatex": "The concentration of vitamin C (ascorbic acid) can be measured by performing a redox titration using acidified iodate, $\\text{IO}_3^-$, and iodide ions. Starch reacts with excess iodine once the vitamin C is consumed to produce a dark-blue complex.\n\nReaction 1: $\\text{IO}_3^-\\text{(aq)} + 5\\text{I}^-\\text{(aq)} + 6\\text{H}^+\\text{(aq)} \\rightarrow 3\\text{I}_2\\text{(aq)} + 3\\text{H}_2\\text{O(l)}$\n\nReaction 2: $\\text{ascorbic acid(aq)} + \\text{I}_2\\text{(aq)} \\rightarrow 2\\text{I}^-\\text{(aq)} + \\text{dehydroascorbic acid(aq)}$\n\nIdentify the oxidizing agent in reaction 1."
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 1,
-    "promptLatex": "The student recorded the end point and then noticed the blue colour in the conical flask disappeared. Suggest why this occurred."
-   },
-   {
-    "label": "(d)(iii)",
-    "marks": 1,
-    "promptLatex": "State the effect the recorded end point has on the value of the calculated concentration of vitamin C."
-   },
-   {
-    "label": "(d)(iv)",
-    "marks": 1,
-    "promptLatex": "Suggest why this method cannot be used to measure the concentration of vitamin C in blueberry juice."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Identify the dependent variable",
-    "marks": [
-     "M1"
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q1",
+    "subtopic": "T.1",
+    "secondarySubtopics": [
+      "R2.2",
+      "R3.2"
     ],
-    "contentLatex": "The dependent variable is plotted on the vertical ($y$) axis: **concentration (of vitamin C)**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Calculate decrease caused by pasteurization",
-    "marks": [
-     "M1"
+    "archetype": "Uncertainties, Measurement & Graphical Data Analysis",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q1_p3_fig1.png",
+      "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q1_p5_fig1.png"
     ],
-    "contentLatex": "Read the initial ($t = 0\\text{ days}$) concentrations from the graph:\n- Unpasteurized orange juice: $430\\ \\mu\\text{g cm}^{-3}$\n- Pasteurized orange juice: $243\\ \\mu\\text{g cm}^{-3}$\n\n$$\\text{Decrease} = 430 - 243 = 187\\ \\mu\\text{g cm}^{-3}$$\n\n*(Values in the range $180\\text{–}200\\ \\mu\\text{g cm}^{-3}$ are accepted.)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Calculate average rate of decrease",
-    "marks": [
-     "M1"
+    "statementLatex": "Pasteurization is used to eliminate pathogenic bacteria. The concentration of vitamin C was monitored over a period of time in pasteurized and unpasteurized orange juice, as shown in the graph.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Identify the dependent variable represented in the graph."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the decrease in the concentration of vitamin C, in $\\mu\\text{g cm}^{-3}$, caused by pasteurization."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 1,
+        "promptLatex": "Calculate the average rate of decrease of vitamin C concentration for pasteurized juice, in $\\mu\\text{g cm}^{-3}\\text{ day}^{-1}$, for the first $56$ days."
+      },
+      {
+        "label": "(a)(iv)",
+        "marks": 1,
+        "promptLatex": "Deduce, referring to the graph, whether pasteurization affects the rate of change of vitamin C concentration during storage of orange juice."
+      },
+      {
+        "label": "(a)(v)",
+        "marks": 1,
+        "promptLatex": "The absolute uncertainty in each vitamin C concentration measurement was $\\pm 2\\ \\mu\\text{g cm}^{-3}$. Deduce, with a reason, whether the concentration of vitamin C in pasteurized or unpasteurized orange juice has a larger percentage uncertainty."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "UV treatment is an alternative to pasteurization that minimizes loss of nutritional components.\n\nDeduce the type of electromagnetic radiation absorbed in the absorption spectrum of vitamin C shown in the diagram. Use section 3 of the data booklet."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Suggest why the use of UV light is not effective for the elimination of pathogenic bacteria in orange juice."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 2,
+        "promptLatex": "Identify **two** ways to decrease the rate of change of vitamin C concentration due to oxidation during the storage of orange juice."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 1,
+        "promptLatex": "Vitamin C is easily oxidized. Outline why this makes vitamin C a good antioxidant."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "The concentration of vitamin C and pH of different fruits were measured.\n\n| Fruit | Concentration of vitamin C / $\\text{mg dm}^{-3}$ | pH |\n| :--- | :---: | :---: |\n| Watermelon | 29 | 5.07 |\n| Banana | 46 | 5.05 |\n| Apple | 69 | 4.18 |\n| Pineapple | 139 | 3.51 |\n| Orange | 185 | 4.25 |\n\nDeduce, with a reason, whether the data show a correlation between concentration of vitamin C and pH."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "The concentration of vitamin C (ascorbic acid) can be measured by performing a redox titration using acidified iodate, $\\text{IO}_3^-$, and iodide ions. Starch reacts with excess iodine once the vitamin C is consumed to produce a dark-blue complex.\n\nReaction 1: $\\text{IO}_3^-\\text{(aq)} + 5\\text{I}^-\\text{(aq)} + 6\\text{H}^+\\text{(aq)} \\rightarrow 3\\text{I}_2\\text{(aq)} + 3\\text{H}_2\\text{O(l)}$\n\nReaction 2: $\\text{ascorbic acid(aq)} + \\text{I}_2\\text{(aq)} \\rightarrow 2\\text{I}^-\\text{(aq)} + \\text{dehydroascorbic acid(aq)}$\n\nIdentify the oxidizing agent in reaction 1."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "The student recorded the end point and then noticed the blue colour in the conical flask disappeared. Suggest why this occurred."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 1,
+        "promptLatex": "State the effect the recorded end point has on the value of the calculated concentration of vitamin C."
+      },
+      {
+        "label": "(d)(iv)",
+        "marks": 1,
+        "promptLatex": "Suggest why this method cannot be used to measure the concentration of vitamin C in blueberry juice."
+      }
     ],
-    "contentLatex": "Read the concentration of vitamin C in pasteurized juice at $t = 0\\text{ days}$ ($\\approx 245\\ \\mu\\text{g cm}^{-3}$) and at $t = 56\\text{ days}$ ($\\approx 205\\ \\mu\\text{g cm}^{-3}$):\n\n$$\\text{Average rate} = \\frac{245 - 205}{56} = \\frac{40\\ \\mu\\text{g cm}^{-3}}{56\\text{ days}} \\approx 0.71\\ \\mu\\text{g cm}^{-3}\\text{ day}^{-1}$$\n\n*(Values in the range $0.62\\text{–}0.73\\ \\mu\\text{g cm}^{-3}\\text{ day}^{-1}$ are accepted.)*",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iv)",
-    "title": "Compare rates of change from the graph",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Identify the dependent variable",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "The dependent variable is plotted on the vertical ($y$) axis: **concentration (of vitamin C)**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Calculate decrease caused by pasteurization",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Read the initial ($t = 0\\text{ days}$) concentrations from the graph:\n- Unpasteurized orange juice: $430\\ \\mu\\text{g cm}^{-3}$\n- Pasteurized orange juice: $243\\ \\mu\\text{g cm}^{-3}$\n\n$$\\text{Decrease} = 430 - 243 = 187\\ \\mu\\text{g cm}^{-3}$$\n\n*(Values in the range $180\\text{–}200\\ \\mu\\text{g cm}^{-3}$ are accepted.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Calculate average rate of decrease",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Read the concentration of vitamin C in pasteurized juice at $t = 0\\text{ days}$ ($\\approx 245\\ \\mu\\text{g cm}^{-3}$) and at $t = 56\\text{ days}$ ($\\approx 205\\ \\mu\\text{g cm}^{-3}$):\n\n$$\\text{Average rate} = \\frac{245 - 205}{56} = \\frac{40\\ \\mu\\text{g cm}^{-3}}{56\\text{ days}} \\approx 0.71\\ \\mu\\text{g cm}^{-3}\\text{ day}^{-1}$$\n\n*(Values in the range $0.62\\text{–}0.73\\ \\mu\\text{g cm}^{-3}\\text{ day}^{-1}$ are accepted.)*",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iv)",
+        "title": "Compare rates of change from the graph",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**No**, because the (average) gradients of both lines are approximately the same (both lose about $35\\text{–}40\\ \\mu\\text{g cm}^{-3}$ over the $56\\text{-day}$ period, giving the same concentration change over time).\n\n*Alternative accepted response:* **Yes**, pasteurized juice shows a slightly different/lower concentration change (slightly lower rate) over the same time period.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(v)",
+        "title": "Compare percentage uncertainties",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "$$\\text{Percentage uncertainty} = \\frac{\\text{absolute uncertainty}}{\\text{measured value}} \\times 100\\%$$\n\n**Pasteurized** orange juice has a larger percentage uncertainty because the same absolute uncertainty ($\\pm 2\\ \\mu\\text{g cm}^{-3}$) is divided by a smaller concentration value.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Identify region of electromagnetic spectrum",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "From the absorption spectrum, vitamin C absorbs strongly at wavelengths between $220\\text{ nm}$ and $300\\text{ nm}$ (peak near $245\\text{ nm}$). According to section 3 of the data booklet, wavelengths below $400\\text{ nm}$ correspond to **UV / ultraviolet** radiation.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Explain limitation of UV light in orange juice",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "UV light does not effectively reach the pathogens because it is **absorbed by other chemicals** present in orange juice (such as vitamin C, sugars, other vitamins, aromatic rings, or suspended particles).\n\n*Alternative accepted reasons:*\n- The absorption coefficient is affected by the **turbidity** (opacity/fibre and oils) of the juice, preventing UV penetration.\n- **Viscosity/density** varies, affecting the depth of light penetration.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Identify two ways to reduce oxidation during storage",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Any **two** of the following methods:\n1. Store at a **lower temperature** (refrigeration).\n2. **Seal under vacuum** / store in a sealed container / exclude air or oxygen / store under an inert gas (protective atmosphere).\n3. **Add an antioxidant** (or reducing agent).\n4. **Store in dark bottles** / limit exposure to UV or visible light.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Explain why vitamin C is a good antioxidant",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Because vitamin C is easily oxidized, it is **oxidized preferentially** (to cells, DNA, living tissue, or other nutrients). Equivalently, it acts as a (powerful) **reducing agent** / **donates electrons more easily** / **removes free radicals** as an electron donor.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Assess correlation between vitamin C concentration and pH",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**Yes**, there is a moderate negative correlation (Pearson correlation coefficient $r = -0.7$, or noting that **orange is an outlier** among the remaining fruits where pH decreases as vitamin C concentration increases).\n\n*Alternative accepted response:* **No**, because orange has the greatest concentration of vitamin C ($185\\text{ mg dm}^{-3}$) yet an intermediate pH ($4.25$).",
+        "gdcTip": "Enter the five $(x, y)$ pairs into lists and run linear regression ($\\text{LinReg}$) to obtain the correlation coefficient $r \\approx -0.70$."
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Identify the oxidizing agent in reaction 1",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "In $\\text{IO}_3^-$, the oxidation state of iodine is $+5$, and in $\\text{I}_2$ it is $0$. Since iodine in $\\text{IO}_3^-$ is reduced, the oxidizing agent is **iodate / $\\text{IO}_3^-\\text{(aq)}$**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Explain disappearance of the blue colour",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "The **equivalence point had not yet been reached** (excess ascorbic acid remained to reduce the $\\text{I}_2$ back to $\\text{I}^-$), **or** the reaction between iodine and ascorbic acid is **slow / incomplete**, **or** **stirring was not sufficient**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "State effect on calculated vitamin C concentration",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Since the recorded end point volume is lower than the true equivalence volume (not all vitamin C had reacted), the calculated concentration of vitamin C will be **lower / decreased**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iv)",
+        "title": "Explain why method fails for blueberry juice",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Blueberry juice is dark blue/purple (the **same colour** as the starch–iodine complex), so the **end point colour change is obscured** and cannot be detected visually.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "**No**, because the (average) gradients of both lines are approximately the same (both lose about $35\\text{–}40\\ \\mu\\text{g cm}^{-3}$ over the $56\\text{-day}$ period, giving the same concentration change over time).\n\n*Alternative accepted response:* **Yes**, pasteurized juice shows a slightly different/lower concentration change (slightly lower rate) over the same time period.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(v)",
-    "title": "Compare percentage uncertainties",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "(a)(i) Concentration of vitamin C; (a)(ii) $187\\ \\mu\\text{g cm}^{-3}$; (a)(iii) $0.71\\ \\mu\\text{g cm}^{-3}\\text{ day}^{-1}$; (a)(iv) No, same average gradient/concentration change; (a)(v) Pasteurized (same absolute uncertainty divided by smaller value); (b)(i) UV / ultraviolet; (b)(ii) Absorbed by other chemicals / suspended particles in the juice; (b)(iii) Any two of: lower temperature, exclude oxygen/seal under vacuum or inert gas, add antioxidant, store in dark bottles; (b)(iv) Oxidized preferentially / strong reducing agent / donates electrons easily; (c) Yes ($r = -0.7$, or orange is an outlier) OR No (orange has highest concentration and intermediate pH); (d)(i) $\\text{IO}_3^-\\text{(aq)}$; (d)(ii) Equivalence point not reached / slow reaction / insufficient stirring; (d)(iii) Lower / decrease; (d)(iv) End point colour obscured by blueberry juice.",
+    "msNotes": "(a)(i) Do not accept 'vitamin C' alone or 'pasteurization'. (a)(ii) Accept $180\\text{–}200\\ \\mu\\text{g cm}^{-3}$. (a)(iii) Accept $0.62\\text{–}0.73\\ \\mu\\text{g cm}^{-3}\\text{ day}^{-1}$; ignore negative sign. (a)(iv) Accept 'yes AND a mention of the slightly different concentration for the same time period / slightly lower or different rate' or 'no AND same trend'. (a)(v) Accept numerical examples, converse argument, and 'error' for 'uncertainty'. (b)(ii) Accept 'orange juice is not transparent as it contains fibre and oils, hence UV will not penetrate it'; do not accept 'UV waves too small to eliminate bacteria' or arguments about other wavelengths. (b)(iii) Accept 'pasteurize' if (a)(iv) was answered 'yes'; accept specific named antioxidants/reducing agents; do not accept 'adding additives' alone. (b)(iv) Do not accept 'reacts with oxidizing agents' or 'reacts with oxygen' alone, nor acid-base explanations. (c) Accept yes/no with any valid mathematical or qualitative reason from the data; do not accept 'negative/weak/moderate/strong correlation' alone or 'correlation coefficient is $-0.7$ and therefore weak'. (d)(ii) Accept 'iodine evaporated'; do not accept 'iodine oxidized' or '$\\text{I}_2$ turned to $2\\text{I}^-$' without context. (d)(iii) Accept proportional statements relating end point volume to calculated concentration; do not accept general definitions of an end point. (d)(iv) Do not accept 'cannot determine end point' without reference to colour.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 1,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q1",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "A",
+    "topic": 29,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 15,
+    "questionType": "data",
+    "legacyTopic": 11,
+    "legacySubtopic": "11.2",
+    "legacyArchetype": "Graphical Techniques, Gradients & Experimental Data Analysis",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "tools",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q2",
+    "subtopic": "Opt A",
+    "archetype": "Materials Classification, Bonding Triangles & Metals/ICP-OES",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Sodium hydride forms a crystalline lattice.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Estimate the percent ionic character of this compound using sections 8 and 29 of the data booklet."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Deduce, giving a reason, whether sodium hydride could be classified as a Brønsted–Lowry acid or a Brønsted–Lowry base."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Materials with high ion-exchange capacity, such as zeolites, can be used to soften water by replacing calcium ions with sodium ions. Outline two reasons for using zeolites for ion exchange."
+      }
     ],
-    "contentLatex": "$$\\text{Percentage uncertainty} = \\frac{\\text{absolute uncertainty}}{\\text{measured value}} \\times 100\\%$$\n\n**Pasteurized** orange juice has a larger percentage uncertainty because the same absolute uncertainty ($\\pm 2\\ \\mu\\text{g cm}^{-3}$) is divided by a smaller concentration value.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Identify region of electromagnetic spectrum",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Estimate percent ionic character",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Using Section 8 of the Data Booklet, the electronegativity values are $\\chi(\\text{Na}) = 0.9$ and $\\chi(\\text{H}) = 2.2$.\n\n$$\\Delta\\chi = 2.2 - 0.9 = 1.3$$\n\nUsing the bonding triangle / percent ionic character plot in Section 29 for $\\Delta\\chi = 1.3$:\n$$\\text{\\% ionic character} = 40\\%$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Classify as acid or base",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Sodium hydride is a Brønsted–Lowry **base** because the hydride ion ($\\text{H}^-$) acts as a proton/$\\text{H}^+$ acceptor (e.g. $\\text{H}^- + \\text{H}_2\\text{O} \\rightarrow \\text{H}_2 + \\text{OH}^-$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Reasons for using zeolites",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any two of:\n* large surface area\n* cage-like structure / porous framework\n* inexpensive\n* plentiful\n* higher selectivity for calcium ions over sodium ions\n* non-toxic",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "From the absorption spectrum, vitamin C absorbs strongly at wavelengths between $220\\text{ nm}$ and $300\\text{ nm}$ (peak near $245\\text{ nm}$). According to section 3 of the data booklet, wavelengths below $400\\text{ nm}$ correspond to **UV / ultraviolet** radiation.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Explain limitation of UV light in orange juice",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "UV light does not effectively reach the pathogens because it is **absorbed by other chemicals** present in orange juice (such as vitamin C, sugars, other vitamins, aromatic rings, or suspended particles).\n\n*Alternative accepted reasons:*\n- The absorption coefficient is affected by the **turbidity** (opacity/fibre and oils) of the juice, preventing UV penetration.\n- **Viscosity/density** varies, affecting the depth of light penetration.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Identify two ways to reduce oxidation during storage",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Any **two** of the following methods:\n1. Store at a **lower temperature** (refrigeration).\n2. **Seal under vacuum** / store in a sealed container / exclude air or oxygen / store under an inert gas (protective atmosphere).\n3. **Add an antioxidant** (or reducing agent).\n4. **Store in dark bottles** / limit exposure to UV or visible light.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iv)",
-    "title": "Explain why vitamin C is a good antioxidant",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Because vitamin C is easily oxidized, it is **oxidized preferentially** (to cells, DNA, living tissue, or other nutrients). Equivalently, it acts as a (powerful) **reducing agent** / **donates electrons more easily** / **removes free radicals** as an electron donor.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Assess correlation between vitamin C concentration and pH",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "**Yes**, there is a moderate negative correlation (Pearson correlation coefficient $r = -0.7$, or noting that **orange is an outlier** among the remaining fruits where pH decreases as vitamin C concentration increases).\n\n*Alternative accepted response:* **No**, because orange has the greatest concentration of vitamin C ($185\\text{ mg dm}^{-3}$) yet an intermediate pH ($4.25$).",
-    "gdcTip": "Enter the five $(x, y)$ pairs into lists and run linear regression ($\\text{LinReg}$) to obtain the correlation coefficient $r \\approx -0.70$."
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Identify the oxidizing agent in reaction 1",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "In $\\text{IO}_3^-$, the oxidation state of iodine is $+5$, and in $\\text{I}_2$ it is $0$. Since iodine in $\\text{IO}_3^-$ is reduced, the oxidizing agent is **iodate / $\\text{IO}_3^-\\text{(aq)}$**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Explain disappearance of the blue colour",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "The **equivalence point had not yet been reached** (excess ascorbic acid remained to reduce the $\\text{I}_2$ back to $\\text{I}^-$), **or** the reaction between iodine and ascorbic acid is **slow / incomplete**, **or** **stirring was not sufficient**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(iii)",
-    "title": "State effect on calculated vitamin C concentration",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Since the recorded end point volume is lower than the true equivalence volume (not all vitamin C had reacted), the calculated concentration of vitamin C will be **lower / decreased**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(iv)",
-    "title": "Explain why method fails for blueberry juice",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Blueberry juice is dark blue/purple (the **same colour** as the starch–iodine complex), so the **end point colour change is obscured** and cannot be detected visually.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) Concentration of vitamin C; (a)(ii) $187\\ \\mu\\text{g cm}^{-3}$; (a)(iii) $0.71\\ \\mu\\text{g cm}^{-3}\\text{ day}^{-1}$; (a)(iv) No, same average gradient/concentration change; (a)(v) Pasteurized (same absolute uncertainty divided by smaller value); (b)(i) UV / ultraviolet; (b)(ii) Absorbed by other chemicals / suspended particles in the juice; (b)(iii) Any two of: lower temperature, exclude oxygen/seal under vacuum or inert gas, add antioxidant, store in dark bottles; (b)(iv) Oxidized preferentially / strong reducing agent / donates electrons easily; (c) Yes ($r = -0.7$, or orange is an outlier) OR No (orange has highest concentration and intermediate pH); (d)(i) $\\text{IO}_3^-\\text{(aq)}$; (d)(ii) Equivalence point not reached / slow reaction / insufficient stirring; (d)(iii) Lower / decrease; (d)(iv) End point colour obscured by blueberry juice.",
-  "msNotes": "(a)(i) Do not accept 'vitamin C' alone or 'pasteurization'. (a)(ii) Accept $180\\text{–}200\\ \\mu\\text{g cm}^{-3}$. (a)(iii) Accept $0.62\\text{–}0.73\\ \\mu\\text{g cm}^{-3}\\text{ day}^{-1}$; ignore negative sign. (a)(iv) Accept 'yes AND a mention of the slightly different concentration for the same time period / slightly lower or different rate' or 'no AND same trend'. (a)(v) Accept numerical examples, converse argument, and 'error' for 'uncertainty'. (b)(ii) Accept 'orange juice is not transparent as it contains fibre and oils, hence UV will not penetrate it'; do not accept 'UV waves too small to eliminate bacteria' or arguments about other wavelengths. (b)(iii) Accept 'pasteurize' if (a)(iv) was answered 'yes'; accept specific named antioxidants/reducing agents; do not accept 'adding additives' alone. (b)(iv) Do not accept 'reacts with oxidizing agents' or 'reacts with oxygen' alone, nor acid-base explanations. (c) Accept yes/no with any valid mathematical or qualitative reason from the data; do not accept 'negative/weak/moderate/strong correlation' alone or 'correlation coefficient is $-0.7$ and therefore weak'. (d)(ii) Accept 'iodine evaporated'; do not accept 'iodine oxidized' or '$\\text{I}_2$ turned to $2\\text{I}^-$' without context. (d)(iii) Accept proportional statements relating end point volume to calculated concentration; do not accept general definitions of an end point. (d)(iv) Do not accept 'cannot determine end point' without reference to colour.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 1,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 3,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q1",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "A",
-  "topic": 11,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 15,
-  "questionType": "data"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q2",
-  "subtopic": "Opt A",
-  "archetype": "Materials Classification, Bonding Triangles & Metals/ICP-OES",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "Sodium hydride forms a crystalline lattice.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Estimate the percent ionic character of this compound using sections 8 and 29 of the data booklet."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Deduce, giving a reason, whether sodium hydride could be classified as a Brønsted–Lowry acid or a Brønsted–Lowry base."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Materials with high ion-exchange capacity, such as zeolites, can be used to soften water by replacing calcium ions with sodium ions. Outline two reasons for using zeolites for ion exchange."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Estimate percent ionic character",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Using Section 8 of the Data Booklet, the electronegativity values are $\\chi(\\text{Na}) = 0.9$ and $\\chi(\\text{H}) = 2.2$.\n\n$$\\Delta\\chi = 2.2 - 0.9 = 1.3$$\n\nUsing the bonding triangle / percent ionic character plot in Section 29 for $\\Delta\\chi = 1.3$:\n$$\\text{\\% ionic character} = 40\\%$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Classify as acid or base",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Sodium hydride is a Brønsted–Lowry **base** because the hydride ion ($\\text{H}^-$) acts as a proton/$\\text{H}^+$ acceptor (e.g. $\\text{H}^- + \\text{H}_2\\text{O} \\rightarrow \\text{H}_2 + \\text{OH}^-$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Reasons for using zeolites",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "Any two of:\n* large surface area\n* cage-like structure / porous framework\n* inexpensive\n* plentiful\n* higher selectivity for calcium ions over sodium ions\n* non-toxic",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** $40\\%$\n**(b)** Base, because the hydride ion is a proton ($\\text{H}^+$) acceptor.\n**(c)** Any two of: large surface area, cage-like structure, inexpensive, plentiful, high selectivity for $\\text{Ca}^{2+}$, non-toxic.",
-  "msNotes": "(a) Accept range 34–44%.\n(b) Accept appropriate chemical equation showing proton acceptance by hydride (e.g., $\\text{NaH} + \\text{H}_2\\text{O} \\rightarrow \\text{NaOH} + \\text{H}_2$).\n(c) Do not accept \"environmentally friendly\" alone.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 2,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 8,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q2",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 4,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q3",
-  "subtopic": "Opt A",
-  "archetype": "Catalysts, Liquid Crystals & Polymers",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q3_p9_fig1.png"
-  ],
-  "statementLatex": "Properties of materials are dependent upon their chemical structure.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Outline why polar molecules can exhibit liquid crystal behaviour."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Suggest why double walled carbon nanotubes (shown in the diagram) are excellent conductors of heat along the tube but poor conductors across the width of the tube.\n\nGood conductors along the length of the tube:\n\nPoor conductors across the width of the tube:"
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "Outline how an inductively coupled plasma (ICP) torch converts argon into plasma."
-   },
-   {
-    "label": "(d)(i)",
+    "finalAnswerLatex": "**(a)** $40\\%$\n**(b)** Base, because the hydride ion is a proton ($\\text{H}^+$) acceptor.\n**(c)** Any two of: large surface area, cage-like structure, inexpensive, plentiful, high selectivity for $\\text{Ca}^{2+}$, non-toxic.",
+    "msNotes": "(a) Accept range 34–44%.\n(b) Accept appropriate chemical equation showing proton acceptance by hydride (e.g., $\\text{NaH} + \\text{H}_2\\text{O} \\rightarrow \\text{NaOH} + \\text{H}_2$).\n(c) Do not accept \"environmentally friendly\" alone.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 2,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 8,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q2",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
     "marks": 4,
-    "promptLatex": "Contrast the physical properties of polymers with extensive covalently bonded cross-links to polymers which only have a few of these links, giving an example of each.\n\n| | Physical properties | Example |\n| :--- | :--- | :--- |\n| **Extensive covalent cross-links:** | | |\n| **Few covalent cross-links:** | | |"
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 1,
-    "promptLatex": "Making new plastics from recycling material is energy intensive. State **two** essential recycling processes that involve using energy."
-   },
-   {
-    "label": "(d)(iii)",
-    "marks": 1,
-    "promptLatex": "Suggest **one** Resin Identification Code (RIC) for a non-recyclable plastic, with a reason for it not being recycled. Use section 30 of the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Response of polar liquid crystal molecules to an electric field",
-    "marks": [
-     "MP1",
-     "MP2"
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Materials Classification, Bonding Triangles & Metals/ICP-OES",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "S2.4",
+      "R3.1"
+    ]
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q3",
+    "subtopic": "Opt A",
+    "archetype": "Catalysts, Liquid Crystals & Polymers",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q3_p9_fig1.png"
     ],
-    "contentLatex": "- **(dipole)** influenced by an **(external)** electric field **[1]**\n- change orientation **[1]**",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Directional thermal conductivity in double-walled carbon nanotubes",
-    "marks": [
-     "MP1",
-     "MP2"
+    "statementLatex": "Properties of materials are dependent upon their chemical structure.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Outline why polar molecules can exhibit liquid crystal behaviour."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Suggest why double walled carbon nanotubes (shown in the diagram) are excellent conductors of heat along the tube but poor conductors across the width of the tube.\n\nGood conductors along the length of the tube:\n\nPoor conductors across the width of the tube:"
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "Outline how an inductively coupled plasma (ICP) torch converts argon into plasma."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 4,
+        "promptLatex": "Contrast the physical properties of polymers with extensive covalently bonded cross-links to polymers which only have a few of these links, giving an example of each.\n\n| | Physical properties | Example |\n| :--- | :--- | :--- |\n| **Extensive covalent cross-links:** | | |\n| **Few covalent cross-links:** | | |"
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 1,
+        "promptLatex": "Making new plastics from recycling material is energy intensive. State **two** essential recycling processes that involve using energy."
+      },
+      {
+        "label": "(d)(iii)",
+        "marks": 1,
+        "promptLatex": "Suggest **one** Resin Identification Code (RIC) for a non-recyclable plastic, with a reason for it not being recycled. Use section 30 of the data booklet."
+      }
     ],
-    "contentLatex": "- **Good conductors along the tube:** $\\pi$/delocalized electrons move freely **(within electron cloud along tube)** OR atoms bonded / in contact **[1]**\n- **Poor conductors across the width of the tube:** $\\pi$/delocalized electrons / electron cloud does not extend across walls/tubes OR atoms not bonded **[1]**",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Formation of argon plasma in an ICP torch",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Response of polar liquid crystal molecules to an electric field",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **(dipole)** influenced by an **(external)** electric field **[1]**\n- change orientation **[1]**",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Directional thermal conductivity in double-walled carbon nanotubes",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- **Good conductors along the tube:** $\\pi$/delocalized electrons move freely **(within electron cloud along tube)** OR atoms bonded / in contact **[1]**\n- **Poor conductors across the width of the tube:** $\\pi$/delocalized electrons / electron cloud does not extend across walls/tubes OR atoms not bonded **[1]**",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Formation of argon plasma in an ICP torch",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Any three of the following points (**3 max**):\n- spark **[1]**\n- **(produces some)** free $\\text{e}^-$ AND $\\text{Ar}^+$ **(gaseous ions)** **[1]**\n- charged particles oscillate back and forth **[1]**\n- using alternating / high frequency current OR **(oscillating)** electromagnetic / magnetic field OR high frequency radiowaves **[1]**\n- collisions create more plasma / $\\text{Ar}^+$ and $\\text{e}^-$ **[1]**",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Comparison of polymers with extensive vs. few covalent cross-links",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3",
+          "MP4"
+        ],
+        "contentLatex": "| | Physical properties | Example |\n| :--- | :--- | :--- |\n| **Extensive covalent cross-links:** | hard / rigid / high melting point / cannot be reshaped / more brittle / higher heat resistance **[1]** | **(thermoset)** Bakelite / HDPE / epoxies / polyurethane **[1]** |\n| **Few covalent cross-links:** | flexible / able to return to shape / can be recycled **[1]** | **(thermoplastics)** rubber / PVC / polystyrene / nylon / polypropene / polyethene **[1]** |",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Energy-intensive plastic recycling processes",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "State any two processes such as **melting** and **washing** (the markscheme awards **1 max** for any of the following):\n- transport\n- melting\n- washing\n- drying\n- contaminant removal / sorting\n- separation",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(iii)",
+        "title": "Resin Identification Code (RIC) and reason for non-recyclability",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any **one** of the following (**1 mark**):\n- **3** AND contains hazardous chemicals / chlorine\n- **4** AND single use plastic bags clog recycling machinery\n- **6** AND difficult to melt / breaks down / energy intensive\n- **7** AND can be mixture / does not melt",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Any three of the following points (**3 max**):\n- spark **[1]**\n- **(produces some)** free $\\text{e}^-$ AND $\\text{Ar}^+$ **(gaseous ions)** **[1]**\n- charged particles oscillate back and forth **[1]**\n- using alternating / high frequency current OR **(oscillating)** electromagnetic / magnetic field OR high frequency radiowaves **[1]**\n- collisions create more plasma / $\\text{Ar}^+$ and $\\text{e}^-$ **[1]**",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Comparison of polymers with extensive vs. few covalent cross-links",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3",
-     "MP4"
+    "finalAnswerLatex": "**(a)** Dipoles are influenced by an external electric field and change orientation.\n\n**(b)** Along the tube: delocalized $\\pi$ electrons move freely (or atoms are bonded); across the width: electron cloud does not extend across walls (or atoms are not bonded).\n\n**(c)** A spark generates free $\\text{e}^-$ and $\\text{Ar}^+$ ions, which oscillate under a high-frequency alternating/electromagnetic field and collide with argon atoms to form more plasma.\n\n**(d)(i)** Extensive cross-links: hard/rigid/cannot be reshaped (e.g. Bakelite/epoxies); Few cross-links: flexible/able to return to shape/recyclable (e.g. PVC/polyethene/rubber).\n\n**(d)(ii)** E.g. melting and washing (or transport, drying, sorting/contaminant removal, separation).\n\n**(d)(iii)** E.g. RIC **3** (contains hazardous chemicals/chlorine), **4** (single-use bags clog machinery), **6** (difficult to melt/energy intensive), or **7** (mixture/does not melt).",
+    "msNotes": "For (c), 3 marks maximum from any three listed points. For (d)(i), accept any correct example (e.g., billiard balls for thermoset), accept \"resins\" for thermoset, accept \"polyester\" for either thermoset or thermoplastic for both, and do not accept the same physical property argument for both (e.g. higher melting point for thermoset, lower melting point for thermoplastics). For (d)(ii), 1 mark max for any of the listed processes. For (d)(iii), accept \"expense involved\" as a reason for any of the stated RICs, accept any specific valid example, and accept \"7 AND can represent a wide variety of plastics\" only if a specific plastic and issue are stated.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 3,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q3",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 13,
+    "questionType": "extended",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Catalysts, Liquid Crystals & Polymers",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9134
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q4",
+    "subtopic": "R3.2",
+    "archetype": "Voltaic Cells, Standard Electrode Potentials & Electrolysis",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q4_p11_fig1.png"
     ],
-    "contentLatex": "| | Physical properties | Example |\n| :--- | :--- | :--- |\n| **Extensive covalent cross-links:** | hard / rigid / high melting point / cannot be reshaped / more brittle / higher heat resistance **[1]** | **(thermoset)** Bakelite / HDPE / epoxies / polyurethane **[1]** |\n| **Few covalent cross-links:** | flexible / able to return to shape / can be recycled **[1]** | **(thermoplastics)** rubber / PVC / polystyrene / nylon / polypropene / polyethene **[1]** |",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Energy-intensive plastic recycling processes",
-    "marks": [
-     "MP1"
+    "statementLatex": "Copper can be obtained by electrolysis.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "An experiment to calculate Faraday's constant ($F$) was performed by electrolysing a solution of copper(II) sulfate using pure copper electrodes, as shown in the diagram. A charge of $900.0\\ \\text{C}$ was passed through the cell resulting in a mass loss of $0.296\\ \\text{g}$ at the anode.\n\nSuggest why mass gained at the cathode is a less accurate measure of electrolysed copper than mass loss at the anode."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Calculate a value for Faraday's constant from this experiment."
+      }
     ],
-    "contentLatex": "State any two processes such as **melting** and **washing** (the markscheme awards **1 max** for any of the following):\n- transport\n- melting\n- washing\n- drying\n- contaminant removal / sorting\n- separation",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(iii)",
-    "title": "Resin Identification Code (RIC) and reason for non-recyclability",
-    "marks": [
-     "MP1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Identify source of error at the cathode",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Deposited copper, $\\text{Cu(s)}$, may be lost when drying the cathode.\n\n**OR**\n\nDeposited copper, $\\text{Cu(s)}$, falls from the cathode to the bottom of the beaker during electrolysis.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate moles of copper and moles of electrons",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Calculate the amount of copper lost at the anode using its molar mass ($63.55\\ \\text{g mol}^{-1}$):\n$$n(\\text{Cu}) = \\frac{0.296\\ \\text{g}}{63.55\\ \\text{g mol}^{-1}} = 4.66 \\times 10^{-3}\\ \\text{mol Cu}$$\n\nSince $\\text{Cu(s)} \\rightarrow \\text{Cu}^{2+}\\text{(aq)} + 2\\text{e}^-$, there are $2\\ \\text{mol e}^-$ for every mole of $\\text{Cu}$:\n$$n(\\text{e}^-) = 2 \\times 4.66 \\times 10^{-3}\\ \\text{mol} = 9.32 \\times 10^{-3}\\ \\text{mol e}^-$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate Faraday's constant",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "Divide the total charge passed by the moles of electrons transferred:\n$$F = \\frac{900.0\\ \\text{C}}{9.32 \\times 10^{-3}\\ \\text{mol e}^-} = 96\\,600\\ \\text{C mol}^{-1}\\ (\\text{or } 9.66 \\times 10^4\\ \\text{C mol}^{-1})$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Any **one** of the following (**1 mark**):\n- **3** AND contains hazardous chemicals / chlorine\n- **4** AND single use plastic bags clog recycling machinery\n- **6** AND difficult to melt / breaks down / energy intensive\n- **7** AND can be mixture / does not melt",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Dipoles are influenced by an external electric field and change orientation.\n\n**(b)** Along the tube: delocalized $\\pi$ electrons move freely (or atoms are bonded); across the width: electron cloud does not extend across walls (or atoms are not bonded).\n\n**(c)** A spark generates free $\\text{e}^-$ and $\\text{Ar}^+$ ions, which oscillate under a high-frequency alternating/electromagnetic field and collide with argon atoms to form more plasma.\n\n**(d)(i)** Extensive cross-links: hard/rigid/cannot be reshaped (e.g. Bakelite/epoxies); Few cross-links: flexible/able to return to shape/recyclable (e.g. PVC/polyethene/rubber).\n\n**(d)(ii)** E.g. melting and washing (or transport, drying, sorting/contaminant removal, separation).\n\n**(d)(iii)** E.g. RIC **3** (contains hazardous chemicals/chlorine), **4** (single-use bags clog machinery), **6** (difficult to melt/energy intensive), or **7** (mixture/does not melt).",
-  "msNotes": "For (c), 3 marks maximum from any three listed points. For (d)(i), accept any correct example (e.g., billiard balls for thermoset), accept \"resins\" for thermoset, accept \"polyester\" for either thermoset or thermoplastic for both, and do not accept the same physical property argument for both (e.g. higher melting point for thermoset, lower melting point for thermoplastics). For (d)(ii), 1 mark max for any of the listed processes. For (d)(iii), accept \"expense involved\" as a reason for any of the stated RICs, accept any specific valid example, and accept \"7 AND can represent a wide variety of plastics\" only if a specific plastic and issue are stated.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 3,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 9,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q3",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 13,
-  "questionType": "extended"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q4",
-  "subtopic": "Opt A",
-  "archetype": "Materials Classification, Bonding Triangles & Metals/ICP-OES",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q4_p11_fig1.png"
-  ],
-  "statementLatex": "Copper can be obtained by electrolysis.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "An experiment to calculate Faraday's constant ($F$) was performed by electrolysing a solution of copper(II) sulfate using pure copper electrodes, as shown in the diagram. A charge of $900.0\\ \\text{C}$ was passed through the cell resulting in a mass loss of $0.296\\ \\text{g}$ at the anode.\n\nSuggest why mass gained at the cathode is a less accurate measure of electrolysed copper than mass loss at the anode."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Calculate a value for Faraday's constant from this experiment."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Identify source of error at the cathode",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Deposited copper, $\\text{Cu(s)}$, may be lost when drying the cathode.\n\n**OR**\n\nDeposited copper, $\\text{Cu(s)}$, falls from the cathode to the bottom of the beaker during electrolysis.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Calculate moles of copper and moles of electrons",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Calculate the amount of copper lost at the anode using its molar mass ($63.55\\ \\text{g mol}^{-1}$):\n$$n(\\text{Cu}) = \\frac{0.296\\ \\text{g}}{63.55\\ \\text{g mol}^{-1}} = 4.66 \\times 10^{-3}\\ \\text{mol Cu}$$\n\nSince $\\text{Cu(s)} \\rightarrow \\text{Cu}^{2+}\\text{(aq)} + 2\\text{e}^-$, there are $2\\ \\text{mol e}^-$ for every mole of $\\text{Cu}$:\n$$n(\\text{e}^-) = 2 \\times 4.66 \\times 10^{-3}\\ \\text{mol} = 9.32 \\times 10^{-3}\\ \\text{mol e}^-$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Calculate Faraday's constant",
-    "marks": [
-     "MP2"
-    ],
-    "contentLatex": "Divide the total charge passed by the moles of electrons transferred:\n$$F = \\frac{900.0\\ \\text{C}}{9.32 \\times 10^{-3}\\ \\text{mol e}^-} = 96\\,600\\ \\text{C mol}^{-1}\\ (\\text{or } 9.66 \\times 10^4\\ \\text{C mol}^{-1})$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Copper ($\\text{Cu(s)}$) is lost when drying the cathode **or** copper ($\\text{Cu(s)}$) falls from the cathode to the bottom of the beaker during electrolysis.\n\n**(b)** $96\\,600\\ \\text{C mol}^{-1}$ (or $9.66 \\times 10^4\\ \\text{C mol}^{-1}$)",
-  "msNotes": "Part (a): Answer must specify the cathode (electrode).\n\nPart (b): Accept $96\\,613\\ \\text{C mol}^{-1}$ (from unrounded intermediate values). Do not accept $96\\,500\\ \\text{C mol}^{-1}$ (the data booklet value). Award [2] for the correct final answer.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 4,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 11,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q4",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 3,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q5",
-  "subtopic": "Opt B",
-  "archetype": "Proteins, Enzymes & Amino Acid Electrophoresis/Buffers",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "A variety of methods are used to analyse proteins.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "State the type of bonding involved in the primary level of protein structure."
-   },
-   {
-    "label": "(b)(i)",
+    "finalAnswerLatex": "**(a)** Copper ($\\text{Cu(s)}$) is lost when drying the cathode **or** copper ($\\text{Cu(s)}$) falls from the cathode to the bottom of the beaker during electrolysis.\n\n**(b)** $96\\,600\\ \\text{C mol}^{-1}$ (or $9.66 \\times 10^4\\ \\text{C mol}^{-1}$)",
+    "msNotes": "Part (a): Answer must specify the cathode (electrode).\n\nPart (b): Accept $96\\,613\\ \\text{C mol}^{-1}$ (from unrounded intermediate values). Do not accept $96\\,500\\ \\text{C mol}^{-1}$ (the data booklet value). Award [2] for the correct final answer.",
+    "level": "HL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 4,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q4",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 28,
+    "hasDiagram": true,
+    "options": [],
     "marks": 3,
-    "promptLatex": "Outline how to use paper chromatography to identify the composition of amino acids in a polypeptide."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Isoleucine was identified as one of the amino acids. Draw the structure of the predominant form of this amino acid at $\\text{pH} = 4.50$. Use section 33 of the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Bonding in Primary Protein Structure",
-    "marks": [
-     "MP1"
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt A",
+    "legacyArchetype": "Materials Classification, Bonding Triangles & Metals/ICP-OES",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95,
+    "secondarySubtopics": [
+      "S1.4"
+    ]
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q5",
+    "subtopic": "Opt B",
+    "archetype": "Proteins, Enzymes & Amino Acid Electrophoresis/Buffers",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "A variety of methods are used to analyse proteins.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State the type of bonding involved in the primary level of protein structure."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 3,
+        "promptLatex": "Outline how to use paper chromatography to identify the composition of amino acids in a polypeptide."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Isoleucine was identified as one of the amino acids. Draw the structure of the predominant form of this amino acid at $\\text{pH} = 4.50$. Use section 33 of the data booklet."
+      }
     ],
-    "contentLatex": "The primary structure of a protein refers to the linear sequence of amino acids linked together by **covalent** bonding (specifically **peptide** bonds / **amide** bonds).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Identifying Amino Acids by Paper Chromatography",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Bonding in Primary Protein Structure",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The primary structure of a protein refers to the linear sequence of amino acids linked together by **covalent** bonding (specifically **peptide** bonds / **amide** bonds).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Identifying Amino Acids by Paper Chromatography",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "Any three of the following five points are credited:\n- **Hydrolysis:** Break down / hydrolyse the polypeptide into its constituent amino acids (using $\\text{HCl}$).\n- **Application & elution:** Spot the sample on chromatography paper (stationary phase) and allow the solvent (mobile phase) to move up the paper (or describe continuous cycles of adsorption and desorption / dissolution, where the analyte moves when in the solvent and does not move when on the paper).\n- **Separation principle:** Components in the mixture have different attractions to the mobile phase and the stationary phase/paper (or amino acids are separated based on their solubilities in / affinity to the two phases, or based on their polarities / polar attractions / molar masses).\n- **Visualisation:** Develop the chromatogram with ninhydrin (or another reagent/locating agent), or identify the spots using ultraviolet (UV) light.\n- **Identification:** Calculate the $R_f$ (retention factor) of each spot, or compare the $R_f$ (retention factor) values to known standard values.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Predominant Structure of Isoleucine at pH 4.50",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From section 33 of the data booklet, the isoelectric point ($\\text{pI}$) of isoleucine is $6.02$. Since $\\text{pH} = 4.50 < \\text{pI}$, the amino group is protonated ($-\\text{NH}_3^+$) and the carboxylic acid group remains protonated ($-\\text{COOH}$), giving the cationic form with the positive charge on nitrogen:\n\n$$\\begin{array}{rcl}\n\\text{H}_3\\overset{+}{\\text{N}}- & \\text{CH} & -\\text{COOH} \\\\\n & \\vert & \\\\\n\\text{H}_3\\text{C}- & \\text{CH} & -\\text{CH}_2-\\text{CH}_3\n\\end{array}$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Any three of the following five points are credited:\n- **Hydrolysis:** Break down / hydrolyse the polypeptide into its constituent amino acids (using $\\text{HCl}$).\n- **Application & elution:** Spot the sample on chromatography paper (stationary phase) and allow the solvent (mobile phase) to move up the paper (or describe continuous cycles of adsorption and desorption / dissolution, where the analyte moves when in the solvent and does not move when on the paper).\n- **Separation principle:** Components in the mixture have different attractions to the mobile phase and the stationary phase/paper (or amino acids are separated based on their solubilities in / affinity to the two phases, or based on their polarities / polar attractions / molar masses).\n- **Visualisation:** Develop the chromatogram with ninhydrin (or another reagent/locating agent), or identify the spots using ultraviolet (UV) light.\n- **Identification:** Calculate the $R_f$ (retention factor) of each spot, or compare the $R_f$ (retention factor) values to known standard values.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Predominant Structure of Isoleucine at pH 4.50",
-    "marks": [
-     "MP1"
+    "finalAnswerLatex": "**(a)** Covalent bonding / peptide bond / amide bond.\n\n**(b)(i)** Hydrolyse the polypeptide to amino acids (using $\\text{HCl}$); spot onto paper and elute with solvent so components separate according to differing attractions/solubilities between the mobile and stationary phases; visualise with ninhydrin (or UV light) and calculate/compare $R_f$ (retention factor) values to known standards.\n\n**(b)(ii)** Cationic form of isoleucine: $\\text{H}_3\\overset{+}{\\text{N}}-\\text{CH}(\\text{COOH})-\\text{CH}(\\text{CH}_3)\\text{CH}_2\\text{CH}_3$ (with the positive charge on $\\text{N}$).",
+    "msNotes": "**(a)** Do not accept \"amino acid sequence\". **(b)(i)** No marks awarded for separation based on electrophoresis; $R_f$ / retention factor must be stated explicitly. **(b)(ii)** Positive charge **must** be on $\\text{N}$ for the mark. Penalize incorrect bond connectivity or missing hydrogens once only in Option B.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 5,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 14,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q5",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 5,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Proteins, Enzymes & Amino Acid Electrophoresis/Buffers",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9646
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q6",
+    "subtopic": "Opt B",
+    "archetype": "Lipids, Carbohydrates & Vitamins",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q6_p15_fig1.png"
     ],
-    "contentLatex": "From section 33 of the data booklet, the isoelectric point ($\\text{pI}$) of isoleucine is $6.02$. Since $\\text{pH} = 4.50 < \\text{pI}$, the amino group is protonated ($-\\text{NH}_3^+$) and the carboxylic acid group remains protonated ($-\\text{COOH}$), giving the cationic form with the positive charge on nitrogen:\n\n$$\\begin{array}{rcl}\n\\text{H}_3\\overset{+}{\\text{N}}- & \\text{CH} & -\\text{COOH} \\\\\n & \\vert & \\\\\n\\text{H}_3\\text{C}- & \\text{CH} & -\\text{CH}_2-\\text{CH}_3\n\\end{array}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Covalent bonding / peptide bond / amide bond.\n\n**(b)(i)** Hydrolyse the polypeptide to amino acids (using $\\text{HCl}$); spot onto paper and elute with solvent so components separate according to differing attractions/solubilities between the mobile and stationary phases; visualise with ninhydrin (or UV light) and calculate/compare $R_f$ (retention factor) values to known standards.\n\n**(b)(ii)** Cationic form of isoleucine: $\\text{H}_3\\overset{+}{\\text{N}}-\\text{CH}(\\text{COOH})-\\text{CH}(\\text{CH}_3)\\text{CH}_2\\text{CH}_3$ (with the positive charge on $\\text{N}$).",
-  "msNotes": "**(a)** Do not accept \"amino acid sequence\". **(b)(i)** No marks awarded for separation based on electrophoresis; $R_f$ / retention factor must be stated explicitly. **(b)(ii)** Positive charge **must** be on $\\text{N}$ for the mark. Penalize incorrect bond connectivity or missing hydrogens once only in Option B.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 5,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 14,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q5",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 5,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q6",
-  "subtopic": "Opt B",
-  "archetype": "Lipids, Carbohydrates & Vitamins",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q6_p15_fig1.png"
-  ],
-  "statementLatex": "Phosphatidylserine is an example of a phospholipid.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Phosphatidylserine may be formed from propane-1,2,3-triol, $2$ oleic acid molecules, phosphoric acid and the serine anion:\n\n$$\\text{HOCH}_2\\text{CH(OH)CH}_2\\text{OH} + 2\\text{C}_{17}\\text{H}_{33}\\text{COOH} + \\text{H}_3\\text{PO}_4 + \\text{HOCH}_2\\text{CH(NH}_2\\text{)COO}^- \\rightarrow 4\\text{H}_2\\text{O} + \\text{phosphatidylserine}$$\n\nUsing the glycerol backbone template shown in the diagram, sketch the structural formula of phosphatidylserine."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Phosphatidylserine can be composed of different fatty acids such as stearic acid and linoleic acid.\n\nPredict, giving **two** reasons, which of these fatty acids would have a higher melting point. Use section 34 of the data booklet."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Contrast the processes of hydrolytic and oxidative rancidity in fats with respect to the site of reactivity and conditions, other than temperature, that favour reaction.\n\n| | Hydrolytic rancidity | Oxidative rancidity |\n| :--- | :--- | :--- |\n| Site of reactivity: | | |\n| Conditions that favour reaction: | | |"
-   },
-   {
-    "label": "(d)",
-    "marks": 1,
-    "promptLatex": "State **one** function of lipids in the body."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Form the two fatty acid ester groups",
-    "marks": [
-     "M1"
+    "statementLatex": "Phosphatidylserine is an example of a phospholipid.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Phosphatidylserine may be formed from propane-1,2,3-triol, $2$ oleic acid molecules, phosphoric acid and the serine anion:\n\n$$\\text{HOCH}_2\\text{CH(OH)CH}_2\\text{OH} + 2\\text{C}_{17}\\text{H}_{33}\\text{COOH} + \\text{H}_3\\text{PO}_4 + \\text{HOCH}_2\\text{CH(NH}_2\\text{)COO}^- \\rightarrow 4\\text{H}_2\\text{O} + \\text{phosphatidylserine}$$\n\nUsing the glycerol backbone template shown in the diagram, sketch the structural formula of phosphatidylserine."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Phosphatidylserine can be composed of different fatty acids such as stearic acid and linoleic acid.\n\nPredict, giving **two** reasons, which of these fatty acids would have a higher melting point. Use section 34 of the data booklet."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Contrast the processes of hydrolytic and oxidative rancidity in fats with respect to the site of reactivity and conditions, other than temperature, that favour reaction.\n\n| | Hydrolytic rancidity | Oxidative rancidity |\n| :--- | :--- | :--- |\n| Site of reactivity: | | |\n| Conditions that favour reaction: | | |"
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "State **one** function of lipids in the body."
+      }
     ],
-    "contentLatex": "Two of the $-\\text{OH}$ groups on the glycerol (propane-1,2,3-triol) backbone undergo condensation with the two oleic acid molecules ($\\text{C}_{17}\\text{H}_{33}\\text{COOH}$), forming two ester linkages ($-\\text{O}-\\text{C(=O)}-\\text{C}_{17}\\text{H}_{33}$) and releasing $2\\text{H}_2\\text{O}$.\n\nFor example, at the top ($\\text{H}_2\\text{C}-$) and centre ($\\text{HC}-$) positions of the glycerol backbone:\n$$\\text{H}_2\\text{C}-\\text{O}-\\text{C(=O)}-\\text{C}_{17}\\text{H}_{33}$$\n$$\\text{HC}-\\text{O}-\\text{C(=O)}-\\text{C}_{17}\\text{H}_{33}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)",
-    "title": "Form the phosphodiester linkage with serine",
-    "marks": [
-     "M2"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Form the two fatty acid ester groups",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Two of the $-\\text{OH}$ groups on the glycerol (propane-1,2,3-triol) backbone undergo condensation with the two oleic acid molecules ($\\text{C}_{17}\\text{H}_{33}\\text{COOH}$), forming two ester linkages ($-\\text{O}-\\text{C(=O)}-\\text{C}_{17}\\text{H}_{33}$) and releasing $2\\text{H}_2\\text{O}$.\n\nFor example, at the top ($\\text{H}_2\\text{C}-$) and centre ($\\text{HC}-$) positions of the glycerol backbone:\n$$\\text{H}_2\\text{C}-\\text{O}-\\text{C(=O)}-\\text{C}_{17}\\text{H}_{33}$$\n$$\\text{HC}-\\text{O}-\\text{C(=O)}-\\text{C}_{17}\\text{H}_{33}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)",
+        "title": "Form the phosphodiester linkage with serine",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "The remaining $-\\text{OH}$ group on the glycerol backbone condenses with phosphoric acid ($\\text{H}_3\\text{PO}_4$), which in turn condenses with the $-\\text{OH}$ group of the serine anion ($\\text{HOCH}_2\\text{CH(NH}_2\\text{)COO}^-$), forming a phosphodiester linkage and releasing $2\\text{H}_2\\text{O}$.\n\nAt the third glycerol position ($\\text{H}_2\\text{C}-$):\n$$\\text{H}_2\\text{C}-\\text{O}-\\text{P(=O)(O}^-)-\\text{O}-\\text{CH}_2\\text{CH(NH}_2\\text{)COO}^-$$\n\nThe three glycerol carbons ($\text{H}_2\\text{C}-\\text{CH}-\\text{CH}_2$) remain linked vertically down the backbone (note that the phosphodiester group may alternatively be drawn at the top or centre position).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Identify the fatty acid with higher melting point and intermolecular forces",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "From section 34 of the data booklet, stearic acid ($\\text{CH}_3(\\text{CH}_2)_{16}\\text{COOH}$) is saturated whereas linoleic acid ($\\text{CH}_3(\\text{CH}_2)_4\\text{CH=CHCH}_2\\text{CH=CH}(\\text{CH}_2)_7\\text{COOH}$) is polyunsaturated.\n\n**Stearic acid** has the higher melting point because it has **stronger London (dispersion) / (instantaneous) induced dipole-induced dipole forces** between its molecules (also accepted: stronger intermolecular / van der Waals forces).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Explain the structural reason for stronger dispersion forces",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Stearic acid is **saturated** (has no $\\text{C=C}$ double bonds), so there are **no kinks in the hydrocarbon chain** and the **molecules can pack closer together** (resulting in greater surface area contact between adjacent chains).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Contrast hydrolytic and oxidative rancidity",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Complete the comparison table as follows ([1] for any two correct entries, [2] for all four correct entries):\n\n| | Hydrolytic rancidity | Oxidative rancidity |\n| :--- | :--- | :--- |\n| **Site of reactivity** | Ester (group) / $-\\text{OCO}-$ | $\\text{C=C}$ / carbon-to-carbon double bond / alkene |\n| **Conditions that favour reaction** | (High) moisture **or** acid (conditions) **or** enzymes / lipases / bacteria | Ultraviolet / UV / light **or** metal ions **or** $\\text{O}_2$ / oxygen / air |",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "State a biological function of lipids",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Any **one** of the following functions:\n- Structural components of cell membranes\n- Energy storage\n- Thermal insulation\n- Electrical insulation\n- Transporters of lipid-soluble vitamins\n- Hormones",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "The remaining $-\\text{OH}$ group on the glycerol backbone condenses with phosphoric acid ($\\text{H}_3\\text{PO}_4$), which in turn condenses with the $-\\text{OH}$ group of the serine anion ($\\text{HOCH}_2\\text{CH(NH}_2\\text{)COO}^-$), forming a phosphodiester linkage and releasing $2\\text{H}_2\\text{O}$.\n\nAt the third glycerol position ($\\text{H}_2\\text{C}-$):\n$$\\text{H}_2\\text{C}-\\text{O}-\\text{P(=O)(O}^-)-\\text{O}-\\text{CH}_2\\text{CH(NH}_2\\text{)COO}^-$$\n\nThe three glycerol carbons ($\text{H}_2\\text{C}-\\text{CH}-\\text{CH}_2$) remain linked vertically down the backbone (note that the phosphodiester group may alternatively be drawn at the top or centre position).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Identify the fatty acid with higher melting point and intermolecular forces",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)** Glycerol backbone bearing two oleate ester groups ($-\\text{O}-\\text{C(=O)}-\\text{C}_{17}\\text{H}_{33}$) and one phosphodiester-serine group ($-\\text{O}-\\text{P(=O)(O}^-)-\\text{O}-\\text{CH}_2\\text{CH(NH}_2\\text{)COO}^-$).\n\n**(b)** **Stearic acid** has the higher melting point because it has stronger London dispersion (induced dipole-induced dipole) forces due to being saturated (no $\\text{C=C}$ bonds / no kinks in the chain), allowing molecules to pack closer together.\n\n**(c)** Hydrolytic: ester group ($-\\text{OCO}-$); favoured by moisture / acid / enzymes (lipases) / bacteria. Oxidative: $\\text{C=C}$ double bond; favoured by UV light / metal ions / $\\text{O}_2$ (air).\n\n**(d)** Energy storage (or structural components of cell membranes / thermal insulation / electrical insulation / transporters of lipid-soluble vitamins / hormones).",
+    "msNotes": "For (a): Accept protonated phosphate or protonated serine ($-\\text{NH}_3^+$ / $-\\text{COOH}$); accept phosphodiester located in the top or centre position; penalize incorrect bond connectivity or missing hydrogens once only in Option B; do not accept $\\text{R}$ unless specifically identified. For (b): Accept \"stearic acid AND stronger intermolecular/van der Waals/vdW forces\" for M1; accept \"greater surface area/electron density\" for M2; do not accept \"no double bond\" alone; do not accept arguments based on size/molar mass/molecular mass; do not award ECF for linoleic acid in M2. For (c): Award [1] for any two correct answers, [2] for all four correct; do not accept \"temperature change/heat\" as a condition; do not accept \"double bond\" alone for site of oxidative rancidity; do not accept \"enzymes\" for oxidative rancidity.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 6,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 15,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q6",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 7,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Lipids, Carbohydrates & Vitamins",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9903
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q7",
+    "subtopic": "Opt B",
+    "archetype": "Lipids, Carbohydrates & Vitamins",
+    "difficulty": "Easy",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q7_p17_fig1.png",
+      "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q7_p17_fig2.png"
     ],
-    "contentLatex": "From section 34 of the data booklet, stearic acid ($\\text{CH}_3(\\text{CH}_2)_{16}\\text{COOH}$) is saturated whereas linoleic acid ($\\text{CH}_3(\\text{CH}_2)_4\\text{CH=CHCH}_2\\text{CH=CH}(\\text{CH}_2)_7\\text{COOH}$) is polyunsaturated.\n\n**Stearic acid** has the higher melting point because it has **stronger London (dispersion) / (instantaneous) induced dipole-induced dipole forces** between its molecules (also accepted: stronger intermolecular / van der Waals forces).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Explain the structural reason for stronger dispersion forces",
-    "marks": [
-     "M2"
+    "statementLatex": "Lactose is the main disaccharide in milk.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Lactose is composed of galactose and glucose (as shown in the diagram).\n\nDraw the structure of lactose."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "State the type of bond and reaction that forms the disaccharide."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Milk is fortified with vitamin D. State a disease related to vitamin D deficiency."
+      }
     ],
-    "contentLatex": "Stearic acid is **saturated** (has no $\\text{C=C}$ double bonds), so there are **no kinks in the hydrocarbon chain** and the **molecules can pack closer together** (resulting in greater surface area contact between adjacent chains).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Contrast hydrolytic and oxidative rancidity",
-    "marks": [
-     "M1",
-     "M2"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Form the glycosidic link between C1 of galactose and C4 of glucose",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Condense the $\\text{-OH}$ group on $\\text{C1}$ of galactose (right-hand carbon of the left ring) with the $\\text{-OH}$ group on $\\text{C4}$ of glucose (left-hand carbon of the right ring) by removing $\\text{H}_2\\text{O}$ to form a $\\text{C–O–C}$ glycosidic link connecting the two rings in the diagram.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(i)",
+        "title": "Complete all substituents and bond orientations on both rings",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "Draw all remaining atoms and groups with the correct connectivity and orientation on both six-membered rings:\n- **Galactose ring (left):** $\\text{C5}$ has $\\text{CH}_2\\text{OH}$ up and $\\text{H}$ down; $\\text{C4}$ has $\\text{OH}$ up and $\\text{H}$ down; $\\text{C3}$ has $\\text{OH}$ up and $\\text{H}$ down; $\\text{C2}$ has $\\text{H}$ up and $\\text{OH}$ down; $\\text{C1}$ is bonded to the bridging $\\text{–O–}$ and has $\\text{H}$ down.\n- **Glucose ring (right):** $\\text{C5}$ has $\\text{CH}_2\\text{OH}$ up and $\\text{H}$ down; $\\text{C4}$ is bonded to the bridging $\\text{–O–}$ and has $\\text{H}$ up; $\\text{C3}$ has $\\text{OH}$ up and $\\text{H}$ down; $\\text{C2}$ has $\\text{H}$ up and $\\text{OH}$ down; $\\text{C1}$ has $\\text{H}$ up and $\\text{OH}$ down.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Identify the type of bond",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "**Type of bond:** $(1,4\\text{-})$ glycosidic (bond).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Identify the type of reaction",
+        "marks": [
+          "M2"
+        ],
+        "contentLatex": "**Type of reaction:** condensation (reaction).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "State a vitamin D deficiency disease",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Vitamin D deficiency leads to impaired calcium absorption and bone mineralization, causing **rickets** (or **osteoporosis** / **weak bones** / **osteomalacia**).",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Complete the comparison table as follows ([1] for any two correct entries, [2] for all four correct entries):\n\n| | Hydrolytic rancidity | Oxidative rancidity |\n| :--- | :--- | :--- |\n| **Site of reactivity** | Ester (group) / $-\\text{OCO}-$ | $\\text{C=C}$ / carbon-to-carbon double bond / alkene |\n| **Conditions that favour reaction** | (High) moisture **or** acid (conditions) **or** enzymes / lipases / bacteria | Ultraviolet / UV / light **or** metal ions **or** $\\text{O}_2$ / oxygen / air |",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "State a biological function of lipids",
-    "marks": [
-     "M1"
+    "finalAnswerLatex": "**(a)(i)** Two Haworth rings joined by a $\\text{C1–O–C4}$ glycosidic link between galactose (left) and glucose (right), with all $\\text{H}$, $\\text{OH}$, and $\\text{CH}_2\\text{OH}$ groups in their correct orientations.\n\n**(a)(ii)** Type of bond: $(1,4\\text{-})$ glycosidic bond; Type of reaction: condensation reaction.\n\n**(b)** Rickets (or osteoporosis / weak bones / osteomalacia).",
+    "msNotes": "- **(a)(i):** M1 is scored for $\\text{C–O–C}$ in the glycosidic link. Do not penalize for the position of hydrogens in the glycosidic link. Penalize incorrect bond connectivity or missing hydrogens once only in Option B.\n- **(a)(ii):** Accept \"ether\" for M1 (type of bond).\n- **(b):** Accept rickets, osteoporosis, weak bones, or osteomalacia.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 7,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 17,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q7",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 5,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Lipids, Carbohydrates & Vitamins",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9946
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q8",
+    "subtopic": "Opt B",
+    "archetype": "Biochemistry & the Environment (Xenobiotics)",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Host–guest chemistry has been used for the removal of xenobiotics in the environment.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Outline what is meant by *xenobiotic*."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Compare the bonding of synthetic host molecules and enzymes to substrates."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Suggest a specific environmental application of host–guest chemistry."
+      }
     ],
-    "contentLatex": "Any **one** of the following functions:\n- Structural components of cell membranes\n- Energy storage\n- Thermal insulation\n- Electrical insulation\n- Transporters of lipid-soluble vitamins\n- Hormones",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Glycerol backbone bearing two oleate ester groups ($-\\text{O}-\\text{C(=O)}-\\text{C}_{17}\\text{H}_{33}$) and one phosphodiester-serine group ($-\\text{O}-\\text{P(=O)(O}^-)-\\text{O}-\\text{CH}_2\\text{CH(NH}_2\\text{)COO}^-$).\n\n**(b)** **Stearic acid** has the higher melting point because it has stronger London dispersion (induced dipole-induced dipole) forces due to being saturated (no $\\text{C=C}$ bonds / no kinks in the chain), allowing molecules to pack closer together.\n\n**(c)** Hydrolytic: ester group ($-\\text{OCO}-$); favoured by moisture / acid / enzymes (lipases) / bacteria. Oxidative: $\\text{C=C}$ double bond; favoured by UV light / metal ions / $\\text{O}_2$ (air).\n\n**(d)** Energy storage (or structural components of cell membranes / thermal insulation / electrical insulation / transporters of lipid-soluble vitamins / hormones).",
-  "msNotes": "For (a): Accept protonated phosphate or protonated serine ($-\\text{NH}_3^+$ / $-\\text{COOH}$); accept phosphodiester located in the top or centre position; penalize incorrect bond connectivity or missing hydrogens once only in Option B; do not accept $\\text{R}$ unless specifically identified. For (b): Accept \"stearic acid AND stronger intermolecular/van der Waals/vdW forces\" for M1; accept \"greater surface area/electron density\" for M2; do not accept \"no double bond\" alone; do not accept arguments based on size/molar mass/molecular mass; do not award ECF for linoleic acid in M2. For (c): Award [1] for any two correct answers, [2] for all four correct; do not accept \"temperature change/heat\" as a condition; do not accept \"double bond\" alone for site of oxidative rancidity; do not accept \"enzymes\" for oxidative rancidity.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 6,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 15,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q6",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 7,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q7",
-  "subtopic": "Opt B",
-  "archetype": "Lipids, Carbohydrates & Vitamins",
-  "difficulty": "Easy",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q7_p17_fig1.png",
-   "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q7_p17_fig2.png"
-  ],
-  "statementLatex": "Lactose is the main disaccharide in milk.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Lactose is composed of galactose and glucose (as shown in the diagram).\n\nDraw the structure of lactose."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "State the type of bond and reaction that forms the disaccharide."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Milk is fortified with vitamin D. State a disease related to vitamin D deficiency."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Form the glycosidic link between C1 of galactose and C4 of glucose",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Definition of Xenobiotic",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Chemicals found in an organism/environment/organic substances that are foreign/not normally present.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Comparison of Bonding",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any one of the following:\n* (both) selectively bind/bond\n* (both can) bond non-covalently\n* reversible",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Application of Host–Guest Chemistry",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any one specific environmental application:\n* removal of radioactive isotope/Cs-137/heavy metals\n* removal of aromatic amines\n* removal of N-nitroso compounds\n* removal of PCBs/polychlorinated biphenyls\n* removal of dioxins",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Condense the $\\text{-OH}$ group on $\\text{C1}$ of galactose (right-hand carbon of the left ring) with the $\\text{-OH}$ group on $\\text{C4}$ of glucose (left-hand carbon of the right ring) by removing $\\text{H}_2\\text{O}$ to form a $\\text{C–O–C}$ glycosidic link connecting the two rings in the diagram.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(i)",
-    "title": "Complete all substituents and bond orientations on both rings",
-    "marks": [
-     "M2"
+    "finalAnswerLatex": "",
+    "msNotes": "(a) Do not accept an answer based around the biomagnification of the xenobiotic.\n(b) Do not accept \"specifically bind\" as this is rare for synthetic host molecules.\n(c) Accept \"removal of radioactive caesium/material\" or \"removal of caesium\". Accept other reasonable examples. Do not accept \"removal of plastic\".",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 8,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 18,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q8",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 3,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt B",
+    "legacyArchetype": "Biochemistry & the Environment (Xenobiotics)",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9877
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q9",
+    "subtopic": "Opt C",
+    "archetype": "Nuclear Fusion, Fission & Binding Energy",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "The spontaneity of nuclear fission and fusion reactions can be explained by changes in nuclear binding energy.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State why the average binding energy per nucleon for the isotope ${}^{1}\\text{H}$ is zero."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Determine the energy released, in $\\text{MeV}$, when a helium-4 nucleus (${}^{4}\\text{He}$) is formed from deuteron (${}^{2}\\text{H}$) and triton (${}^{3}\\text{H}$). Use section 36 of the data booklet.\n\n$${}^{2}_{1}\\text{H} + {}^{3}_{1}\\text{H} \\rightarrow {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n}$$"
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "The average energy release in the fission of one atom of ${}^{235}\\text{U}$ is $193.4\\ \\text{MeV}$. Calculate the specific energy of ${}^{235}\\text{U}$ in $\\text{MJ}$ per gram.\n\n$1\\ \\text{MeV} = 1.60 \\times 10^{-19}\\ \\text{MJ}$."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Explain whether the energy density, in $\\text{MJ dm}^{-3}$, or specific energy, in $\\text{MJ kg}^{-1}$, of hydrogen has a higher value at standard conditions of temperature and pressure."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 1,
+        "promptLatex": "Write the nuclear alpha decay equation of ${}^{235}\\text{U}$ forming a helium-4 nucleus and a product with a much shorter half-life."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "The half-life of the product is $25.5\\ \\text{hours}$. Calculate the time taken, in hours, for $1.000\\ \\text{g}$ of the product to decay to $0.03125\\ \\text{g}$."
+      }
     ],
-    "contentLatex": "Draw all remaining atoms and groups with the correct connectivity and orientation on both six-membered rings:\n- **Galactose ring (left):** $\\text{C5}$ has $\\text{CH}_2\\text{OH}$ up and $\\text{H}$ down; $\\text{C4}$ has $\\text{OH}$ up and $\\text{H}$ down; $\\text{C3}$ has $\\text{OH}$ up and $\\text{H}$ down; $\\text{C2}$ has $\\text{H}$ up and $\\text{OH}$ down; $\\text{C1}$ is bonded to the bridging $\\text{–O–}$ and has $\\text{H}$ down.\n- **Glucose ring (right):** $\\text{C5}$ has $\\text{CH}_2\\text{OH}$ up and $\\text{H}$ down; $\\text{C4}$ is bonded to the bridging $\\text{–O–}$ and has $\\text{H}$ up; $\\text{C3}$ has $\\text{OH}$ up and $\\text{H}$ down; $\\text{C2}$ has $\\text{H}$ up and $\\text{OH}$ down; $\\text{C1}$ has $\\text{H}$ up and $\\text{OH}$ down.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Identify the type of bond",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Binding energy of hydrogen-1",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The ${}^{1}\\text{H}$ nucleus has **no bound nucleons** (it consists of only $1$ proton and $0$ neutrons, so there is no nuclear binding energy holding multiple nucleons together).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Determine total binding energy of reactants and products",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From section 36 of the data booklet, obtain the binding energy per nucleon (BEN) values for ${}^{4}\\text{He}$ ($\\approx 7.1\\ \\text{MeV}$), ${}^{2}\\text{H}$ ($\\approx 1.1\\ \\text{MeV}$), and ${}^{3}\\text{H}$ ($\\approx 2.8\\ \\text{MeV}$). Note that the free neutron (${}^{1}_{0}\\text{n}$) has zero binding energy:\n\n$$\\Delta E = 4 \\times \\text{BEN}({}^{4}\\text{He}) - \\left(2 \\times \\text{BEN}({}^{2}\\text{H}) + 3 \\times \\text{BEN}({}^{3}\\text{H})\\right)$$\n\n$$\\Delta E = 4 \\times 7.1\\ \\text{MeV} - (2 \\times 1.1\\ \\text{MeV} + 3 \\times 2.8\\ \\text{MeV})$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Calculate energy released",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "$$\\Delta E = 28.4 - 2.2 - 8.4 = 17.8\\ \\text{MeV}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Calculate specific energy of uranium-235",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Convert the energy released per atom from $\\text{MeV}$ to $\\text{MJ}$, multiply by Avogadro's constant ($6.02 \\times 10^{23}\\ \\text{mol}^{-1}$) to obtain the energy per mole, and divide by the molar mass ($235\\ \\text{g mol}^{-1}$):\n\n$$\\text{Specific energy} = \\frac{193.4\\ \\text{MeV} \\times 1.60 \\times 10^{-19}\\ \\text{MJ MeV}^{-1} \\times 6.02 \\times 10^{23}\\ \\text{mol}^{-1}}{235\\ \\text{g mol}^{-1}} = 7.93 \\times 10^{4}\\ \\text{MJ g}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Compare energy density and specific energy of hydrogen",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Specific energy** has the higher value because hydrogen has a very **low density** (a small mass of hydrogen gas occupies a very large volume at standard temperature and pressure).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Write the balanced alpha decay equation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Conserve mass number ($235 = 231 + 4$) and atomic number ($92 = 90 + 2$):\n\n$${}^{235}_{92}\\text{U} \\rightarrow {}^{231}_{90}\\text{Th} + {}^{4}_{2}\\text{He}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Find the number of half-lives (Alternative 1) or set up decay equation (Alternative 2)",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Alternative 1:** Determine the number of half-lives, $n$, required for $1.000\\ \\text{g}$ to decay to $0.03125\\ \\text{g}$:\n\n$$\\frac{1.000}{0.03125} = 32 = 2^n \\implies n = 5\\ \\text{half-lives}$$\n\n**Alternative 2:** Use the exponential decay formula:\n\n$$t = t_{1/2} \\times \\frac{\\ln\\left(\\frac{N_0}{N}\\right)}{\\ln 2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Calculate the total time taken",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1:**\n\n$$t = 25.5\\ \\text{hours} \\times 5 = 127.5\\ \\text{hours}$$\n\n**Alternative 2:**\n\n$$t = 25.5 \\times \\frac{\\ln\\left(\\frac{1.000}{0.03125}\\right)}{\\ln 2} = 127.5\\ \\text{hours}$$",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "**Type of bond:** $(1,4\\text{-})$ glycosidic (bond).",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Identify the type of reaction",
-    "marks": [
-     "M2"
+    "finalAnswerLatex": "**(a)** No bound nucleons (1 proton and 0 neutrons). **(b)** $17.8\\ \\text{MeV}$. **(c)(i)** $7.93 \\times 10^{4}\\ \\text{MJ g}^{-1}$. **(c)(ii)** Specific energy, due to low density (a small mass occupies a large volume). **(d)(i)** ${}^{235}_{92}\\text{U} \\rightarrow {}^{231}_{90}\\text{Th} + {}^{4}_{2}\\text{He}$. **(d)(ii)** $127.5\\ \\text{hours}$.",
+    "msNotes": "For (a), accept \"1/one proton AND 0/zero neutron\"; do not accept \"1/one proton\" OR \"0/zero neutron\" alone. For (b), accept answers in range $17.4\\text{–}18.2\\ \\text{MeV}$; award [2] for correct final answer; do not penalize a negative sign; award [1 max] for answers in range $2.9\\text{–}3.5\\ \\text{MeV}$ (from forgetting to multiply by the number of nucleons). For (c)(ii), do not accept \"specific energy AND gas/gaseous\" alone. For (d)(i), accept $\\alpha$ for the helium-4 species in the equation; do not penalize missing atomic numbers, but penalize incorrect atomic numbers. For (d)(ii), award [2] for the correct final answer.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 9,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 19,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q9",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 8,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Nuclear Fusion, Fission & Binding Energy",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9769
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q10",
+    "subtopic": "Opt C",
+    "archetype": "Global Warming, Electrochemistry, Batteries & Fuel Cells",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "statementLatex": "Many molecules interact with light.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 4,
+        "promptLatex": "Contrast, at the molecular level, how carbon dioxide and a coloured pigment, such as chlorophyll, interact with electromagnetic radiation."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Identify the range of wavelengths absorbed by carbon dioxide and chlorophyll. Use section 3 of the data booklet."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Upper atmosphere temperatures recorded by satellites are becoming lower over time.\n\nSuggest how greenhouse gases could be responsible for this trend."
+      }
     ],
-    "contentLatex": "**Type of reaction:** condensation (reaction).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "State a vitamin D deficiency disease",
-    "marks": [
-     "M1"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Molecular interaction with electromagnetic radiation",
+        "marks": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "contentLatex": "**Carbon dioxide:**\n- Absorbs infrared radiation (IR).\n- Causes bending, stretching, or vibration (of bonds).\n\n**Chlorophyll:**\n- Absorbs visible light.\n- Causes electron excitation, promotion, or release.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Wavelength ranges absorbed",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "- **Carbon dioxide:** $10^{-4}$ to $10^{-6}\\ \\text{m}$ (infrared region)\n- **Chlorophyll:** $400$ to $700\\ \\text{nm}$ (visible region)",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Effect of greenhouse gases on upper atmosphere temperature",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- Infrared (IR) radiation from Earth's surface is absorbed (by bonds of greenhouse gases) in the (lower) atmosphere.\n- Lower amounts (of re-radiated IR) reach the upper atmosphere.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Vitamin D deficiency leads to impaired calcium absorption and bone mineralization, causing **rickets** (or **osteoporosis** / **weak bones** / **osteomalacia**).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** Two Haworth rings joined by a $\\text{C1–O–C4}$ glycosidic link between galactose (left) and glucose (right), with all $\\text{H}$, $\\text{OH}$, and $\\text{CH}_2\\text{OH}$ groups in their correct orientations.\n\n**(a)(ii)** Type of bond: $(1,4\\text{-})$ glycosidic bond; Type of reaction: condensation reaction.\n\n**(b)** Rickets (or osteoporosis / weak bones / osteomalacia).",
-  "msNotes": "- **(a)(i):** M1 is scored for $\\text{C–O–C}$ in the glycosidic link. Do not penalize for the position of hydrogens in the glycosidic link. Penalize incorrect bond connectivity or missing hydrogens once only in Option B.\n- **(a)(ii):** Accept \"ether\" for M1 (type of bond).\n- **(b):** Accept rickets, osteoporosis, weak bones, or osteomalacia.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 7,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 17,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q7",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 5,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q8",
-  "subtopic": "Opt B",
-  "archetype": "Biochemistry & the Environment (Xenobiotics)",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "Host–guest chemistry has been used for the removal of xenobiotics in the environment.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Outline what is meant by *xenobiotic*."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Compare the bonding of synthetic host molecules and enzymes to substrates."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "Suggest a specific environmental application of host–guest chemistry."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Definition of Xenobiotic",
-    "marks": [
-     "MP1"
+    "finalAnswerLatex": "**(a)(i)** Carbon dioxide absorbs IR radiation causing bond bending/stretching/vibration; chlorophyll absorbs visible light causing electron excitation/promotion/release. **(a)(ii)** $\\text{CO}_2$: $10^{-4}$ to $10^{-6}\\ \\text{m}$; chlorophyll: $400$ to $700\\ \\text{nm}$. **(b)** Greenhouse gases in the lower atmosphere absorb IR radiation from Earth's surface, so less (re-radiated) IR reaches the upper atmosphere.",
+    "msNotes": "- **(a)(i):** Do not accept \"traps\" for \"absorbs\" (M1). Do not accept \"reflects (green) visible light\" for M3.\n- **(a)(ii):** Accept any range inside the given range. Accept Carbon dioxide: infrared/IR AND Chlorophyll: visible/Vis. Ignore incorrect or missing units.\n- **(b):** Do not accept \"heat\" for \"infrared/IR\" in M1. Do not accept \"greenhouse gases trap infrared/IR radiation\" alone for M1.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 10,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 21,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q10",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 7,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Global Warming, Electrochemistry, Batteries & Fuel Cells",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.7379
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q11",
+    "subtopic": "R1.3",
+    "archetype": "Combustion of Fuels, Biofuels & Energy Density",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "statementLatex": "Natural gas is a fossil fuel.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "State the chemical process by which fossil fuels were formed from biological compounds."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "State the main component of natural gas."
+      },
+      {
+        "label": "(c)",
+        "marks": 2,
+        "promptLatex": "Outline one advantage and one disadvantage, apart from cost, of using natural gas over other fossil fuels.\n\nAdvantage:\n\nDisadvantage:"
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "Suggest a reason why syngas, produced from coal or biomass gasification, may be considered a viable alternative to crude oil."
+      }
     ],
-    "contentLatex": "Chemicals found in an organism/environment/organic substances that are foreign/not normally present.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Comparison of Bonding",
-    "marks": [
-     "MP1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Chemical process of fossil fuel formation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Reduction **OR** loss of oxygen **OR** gain of hydrogen **OR** decomposition.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Main component of natural gas",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Methane / $\\text{CH}_4\\text{(g)}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Advantage of natural gas",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Advantage (any one of):**\n- cleaner combustion / less soot / ash\n- less $\\text{CO}_2$ per unit of heat\n- lower carbon footprint\n- higher specific energy\n- easy to transport / no need to store locally",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Disadvantage of natural gas",
+        "marks": [
+          "MP2"
+        ],
+        "contentLatex": "**Disadvantage (any one of):**\n- highly combustible / explosive\n- emits greenhouse gas / methane / $\\text{CH}_4$ if leaks occur\n- lower energy density\n- transported under pressure\n- difficult to detect leaks\n- odourless",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Viability of syngas as an alternative",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**Any one of:**\n- coal is more plentiful (than crude oil)\n- can be produced from a renewable source\n- can be carbon neutral\n- can undergo liquefaction to form octanes / liquid hydrocarbons\n- can be produced by gasification underground\n- coal gasification produces other usable products / slag\n- easy to capture/store (to not release $\\text{CO}_2$ to the atmosphere) / carbon capture as part of the process",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Any one of the following:\n* (both) selectively bind/bond\n* (both can) bond non-covalently\n* reversible",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Application of Host–Guest Chemistry",
-    "marks": [
-     "MP1"
+    "finalAnswerLatex": "",
+    "msNotes": "**Part (a):** Accept \"decomposition\".\n\n**Part (c):**\n- Do not accept converse of stated advantage for disadvantage.\n- Do not accept vague answers such as \"less pollution\" OR \"clean fuel\" OR \"less $\\text{CO}_2$ produced\" for Advantage, or \"hazardous\" for Disadvantage.\n\n**Part (d):** Accept \"easy to capture/store (to not release $\\text{CO}_2$ to the atmosphere)\" or \"carbon capture as part of the process\".",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 11,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 22,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q11",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 26,
+    "hasDiagram": false,
+    "options": [],
+    "marks": 5,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt C",
+    "legacyArchetype": "Energy Sources, Fossil Fuels & Octane Number",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "partial",
+    "remapConfidence": 0.95
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q12",
+    "subtopic": "Opt D",
+    "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q12_p23_fig1.png"
     ],
-    "contentLatex": "Any one specific environmental application:\n* removal of radioactive isotope/Cs-137/heavy metals\n* removal of aromatic amines\n* removal of N-nitroso compounds\n* removal of PCBs/polychlorinated biphenyls\n* removal of dioxins",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "",
-  "msNotes": "(a) Do not accept an answer based around the biomagnification of the xenobiotic.\n(b) Do not accept \"specifically bind\" as this is rare for synthetic host molecules.\n(c) Accept \"removal of radioactive caesium/material\" or \"removal of caesium\". Accept other reasonable examples. Do not accept \"removal of plastic\".",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 8,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 18,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q8",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 3,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q9",
-  "subtopic": "Opt C",
-  "archetype": "Nuclear Fusion, Fission & Binding Energy",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "The spontaneity of nuclear fission and fusion reactions can be explained by changes in nuclear binding energy.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "State why the average binding energy per nucleon for the isotope ${}^{1}\\text{H}$ is zero."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Determine the energy released, in $\\text{MeV}$, when a helium-4 nucleus (${}^{4}\\text{He}$) is formed from deuteron (${}^{2}\\text{H}$) and triton (${}^{3}\\text{H}$). Use section 36 of the data booklet.\n\n$${}^{2}_{1}\\text{H} + {}^{3}_{1}\\text{H} \\rightarrow {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n}$$"
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 1,
-    "promptLatex": "The average energy release in the fission of one atom of ${}^{235}\\text{U}$ is $193.4\\ \\text{MeV}$. Calculate the specific energy of ${}^{235}\\text{U}$ in $\\text{MJ}$ per gram.\n\n$1\\ \\text{MeV} = 1.60 \\times 10^{-19}\\ \\text{MJ}$."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "Explain whether the energy density, in $\\text{MJ dm}^{-3}$, or specific energy, in $\\text{MJ kg}^{-1}$, of hydrogen has a higher value at standard conditions of temperature and pressure."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 1,
-    "promptLatex": "Write the nuclear alpha decay equation of ${}^{235}\\text{U}$ forming a helium-4 nucleus and a product with a much shorter half-life."
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 2,
-    "promptLatex": "The half-life of the product is $25.5\\ \\text{hours}$. Calculate the time taken, in hours, for $1.000\\ \\text{g}$ of the product to decay to $0.03125\\ \\text{g}$."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Binding energy of hydrogen-1",
-    "marks": [
-     "MP1"
+    "statementLatex": "Aspirin and morphine are two analgesics.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "State the site and mode of action of aspirin."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "Aspirin is synthesized from salicylic acid. Discuss **two** ways in which the melting point of crystallized aspirin can indicate the presence of impurities."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Deduce the range of wavenumbers in the IR spectrum which would indicate that the impure aspirin contains salicylic acid (shown in the diagram). Use sections 26 and 37 of the data booklet."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Morphine can be administered both orally and intravenously.\n\nSuggest **one** reason why drugs administered orally have lower bioavailability than drugs administered intravenously."
+      },
+      {
+        "label": "(d)",
+        "marks": 2,
+        "promptLatex": "Morphine has a much greater affinity for the opioid receptor in the central nervous system compared to diamorphine.\n\nExplain why diamorphine is a more potent analgesic. Use section 37 of the data booklet."
+      }
     ],
-    "contentLatex": "The ${}^{1}\\text{H}$ nucleus has **no bound nucleons** (it consists of only $1$ proton and $0$ neutrons, so there is no nuclear binding energy holding multiple nucleons together).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Determine total binding energy of reactants and products",
-    "marks": [
-     "MP1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Site and mode of action of aspirin",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Site of action:** (at the) source or (site of) pain/injury.\n\n**Mode of action:** interferes with the production of substances that cause pain, swelling, or fever **OR** blocks the production/formation of prostaglandins **OR** cyclooxygenase (COX) enzyme inhibition.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Effect of impurities on melting point",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Impurities disrupt the crystal lattice of aspirin, causing two observable effects on the melting point:\n1. The sample (melts) over a (larger/wider) range of temperatures.\n2. The observed (melting point) is lower than the accepted value for pure aspirin.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Diagnostic IR absorption range for salicylic acid",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Comparing the structures in section 37, salicylic acid (shown in the diagram) contains a phenolic $-\\text{OH}$ group that is converted into an ester group in aspirin. From section 26 of the data booklet, the $\\text{O}-\\text{H}$ (alcohols/phenols) absorption occurs at:\n$$3200\\text{–}3600\\ \\text{cm}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Lower bioavailability of oral drugs",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "Drugs administered orally are broken down/metabolized in the digestive system (or liver, first-pass effect) **OR** not all (of the drug is) absorbed from the digestive system into the bloodstream.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Greater potency of diamorphine",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Any **two** of the following points:\n- Morphine has (two) hydroxyl ($-\\text{OH}$) (groups) **AND** diamorphine has (two) ester/ethanoate/acetate ($-\\text{OCOCH}_3$) (groups).\n- Morphine is more polar than diamorphine **OR** the hydroxyl groups in morphine are replaced with less polar/non-polar ester groups in diamorphine.\n- Morphine is (more) soluble in blood (plasma) **OR** diamorphine is (more) soluble in lipids / the non-polar environment of the central nervous system (CNS) than morphine.\n- Diamorphine crosses the blood–brain barrier (BBB) in greater concentration or more rapidly/easily.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "From section 36 of the data booklet, obtain the binding energy per nucleon (BEN) values for ${}^{4}\\text{He}$ ($\\approx 7.1\\ \\text{MeV}$), ${}^{2}\\text{H}$ ($\\approx 1.1\\ \\text{MeV}$), and ${}^{3}\\text{H}$ ($\\approx 2.8\\ \\text{MeV}$). Note that the free neutron (${}^{1}_{0}\\text{n}$) has zero binding energy:\n\n$$\\Delta E = 4 \\times \\text{BEN}({}^{4}\\text{He}) - \\left(2 \\times \\text{BEN}({}^{2}\\text{H}) + 3 \\times \\text{BEN}({}^{3}\\text{H})\\right)$$\n\n$$\\Delta E = 4 \\times 7.1\\ \\text{MeV} - (2 \\times 1.1\\ \\text{MeV} + 3 \\times 2.8\\ \\text{MeV})$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Calculate energy released",
-    "marks": [
-     "MP2"
+    "finalAnswerLatex": "**(a)** Site: (at the) site of pain/injury; Mode: inhibits cyclooxygenase (COX) / blocks prostaglandin production.\n\n**(b)(i)** Melts over a wider temperature range; observed melting point is lower than the accepted value.\n\n**(b)(ii)** $3200\\text{–}3600\\ \\text{cm}^{-1}$\n\n**(c)** Drugs are broken down/metabolized in the digestive system (or not all of the drug is absorbed).\n\n**(d)** Any two of: morphine has two hydroxyl groups whereas diamorphine has two ester/ethanoate groups; diamorphine is less polar than morphine; diamorphine is more lipid-soluble; diamorphine crosses the blood–brain barrier more rapidly / in greater concentration.",
+    "msNotes": "- **(b)(i):** Do not accept \"different than accepted value\" for M2; it must specify that the observed melting point is lower.\n- **(b)(ii):** Accept any value or range within $3200\\text{–}3600\\ \\text{cm}^{-1}$.\n- **(c):** Accept \"drugs not easily absorbed from digestive system\", \"oral drugs have slower absorption and distribution than IV drugs\", \"drugs affected by acid\", or \"pass through digestive system\". Do not accept \"IV administration has $100\\%$ bioavailability AND oral administration does not\" without stating a reason.\n- **(d):** Accept \"heroin\" for \"diamorphine\". Accept formulas. Accept \"hydroxy\" for \"hydroxyl\" (do not accept \"hydroxide\") and \"acyl\" for \"ester (groups)\". Do not accept just \"diamorphine is non-polar\" for M2. Accept \"morphine soluble in water (medium)\" for M3 and \"fats\" for \"lipid\". Do not accept \"diamorphine crosses blood–brain barrier/BBB\" alone without reference to rate or concentration.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 12,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 23,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q12",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 8,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9873
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q13",
+    "subtopic": "Opt D",
+    "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "statementLatex": "Excess stomach acid is a common health condition.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Explain how omeprazole regulates stomach pH."
+      },
+      {
+        "label": "(b)",
+        "marks": 1,
+        "promptLatex": "Write an equation for the reaction of a solution of sodium hydrogen carbonate with stomach acid, including state symbols."
+      },
+      {
+        "label": "(c)",
+        "marks": 1,
+        "promptLatex": "Predict, with a reason, whether the neutralization of acid by ranitidine in a titration is a reliable measure of its effectiveness in regulating stomach acid."
+      }
     ],
-    "contentLatex": "$$\\Delta E = 28.4 - 2.2 - 8.4 = 17.8\\ \\text{MeV}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Calculate specific energy of uranium-235",
-    "marks": [
-     "MP1"
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Mechanism of Action of Omeprazole",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Omeprazole regulates stomach pH by:\n- Inhibiting the secretion of stomach acid / $\\text{H}^+$ [1]\n- Binding (its active metabolites bind irreversibly) to the proton pump / $\\text{H}^+/\\text{K}^+\\text{-ATPase}$ enzyme system [1]",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Neutralization Equation",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$\\text{NaHCO}_3\\text{(aq)} + \\text{HCl(aq)} \\rightarrow \\text{H}_2\\text{O(l)} + \\text{CO}_2\\text{(g)} + \\text{NaCl(aq)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Evaluation of Titration for Ranitidine",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "**No**, because its mode of action is to inhibit acid production (rather than directly neutralizing excess stomach acid).",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Convert the energy released per atom from $\\text{MeV}$ to $\\text{MJ}$, multiply by Avogadro's constant ($6.02 \\times 10^{23}\\ \\text{mol}^{-1}$) to obtain the energy per mole, and divide by the molar mass ($235\\ \\text{g mol}^{-1}$):\n\n$$\\text{Specific energy} = \\frac{193.4\\ \\text{MeV} \\times 1.60 \\times 10^{-19}\\ \\text{MJ MeV}^{-1} \\times 6.02 \\times 10^{23}\\ \\text{mol}^{-1}}{235\\ \\text{g mol}^{-1}} = 7.93 \\times 10^{4}\\ \\text{MJ g}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Compare energy density and specific energy of hydrogen",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "**Specific energy** has the higher value because hydrogen has a very **low density** (a small mass of hydrogen gas occupies a very large volume at standard temperature and pressure).",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Write the balanced alpha decay equation",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Conserve mass number ($235 = 231 + 4$) and atomic number ($92 = 90 + 2$):\n\n$${}^{235}_{92}\\text{U} \\rightarrow {}^{231}_{90}\\text{Th} + {}^{4}_{2}\\text{He}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Find the number of half-lives (Alternative 1) or set up decay equation (Alternative 2)",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "**Alternative 1:** Determine the number of half-lives, $n$, required for $1.000\\ \\text{g}$ to decay to $0.03125\\ \\text{g}$:\n\n$$\\frac{1.000}{0.03125} = 32 = 2^n \\implies n = 5\\ \\text{half-lives}$$\n\n**Alternative 2:** Use the exponential decay formula:\n\n$$t = t_{1/2} \\times \\frac{\\ln\\left(\\frac{N_0}{N}\\right)}{\\ln 2}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Calculate the total time taken",
-    "marks": [
-     "MP2"
-    ],
-    "contentLatex": "**Alternative 1:**\n\n$$t = 25.5\\ \\text{hours} \\times 5 = 127.5\\ \\text{hours}$$\n\n**Alternative 2:**\n\n$$t = 25.5 \\times \\frac{\\ln\\left(\\frac{1.000}{0.03125}\\right)}{\\ln 2} = 127.5\\ \\text{hours}$$",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** No bound nucleons (1 proton and 0 neutrons). **(b)** $17.8\\ \\text{MeV}$. **(c)(i)** $7.93 \\times 10^{4}\\ \\text{MJ g}^{-1}$. **(c)(ii)** Specific energy, due to low density (a small mass occupies a large volume). **(d)(i)** ${}^{235}_{92}\\text{U} \\rightarrow {}^{231}_{90}\\text{Th} + {}^{4}_{2}\\text{He}$. **(d)(ii)** $127.5\\ \\text{hours}$.",
-  "msNotes": "For (a), accept \"1/one proton AND 0/zero neutron\"; do not accept \"1/one proton\" OR \"0/zero neutron\" alone. For (b), accept answers in range $17.4\\text{–}18.2\\ \\text{MeV}$; award [2] for correct final answer; do not penalize a negative sign; award [1 max] for answers in range $2.9\\text{–}3.5\\ \\text{MeV}$ (from forgetting to multiply by the number of nucleons). For (c)(ii), do not accept \"specific energy AND gas/gaseous\" alone. For (d)(i), accept $\\alpha$ for the helium-4 species in the equation; do not penalize missing atomic numbers, but penalize incorrect atomic numbers. For (d)(ii), award [2] for the correct final answer.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 9,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 19,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q9",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 8,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q10",
-  "subtopic": "Opt C",
-  "archetype": "Global Warming, Electrochemistry, Batteries & Fuel Cells",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "statementLatex": "Many molecules interact with light.",
-  "parts": [
-   {
-    "label": "(a)(i)",
+    "finalAnswerLatex": "",
+    "msNotes": "**Part (a):**\n- For MP2, accept \"PPI / proton pump inhibitor\" or \"specific $\\text{H}^+/\\text{K}^+\\text{-ATPase}$ inhibitor\".\n- Accept \"$\\text{H}^+/\\text{K}^+\\text{-ATPase}$\" for \"proton pump\".\n- Do **not** accept \"binds to $\\text{H}_2$/histamine receptors\" for MP2.\n\n**Part (b):**\n- Correct state symbols must be included.\n- Accept net ionic equation: $\\text{HCO}_3^-\\text{(aq)} + \\text{H}^+\\text{(aq)} \\rightarrow \\text{H}_2\\text{O(l)} + \\text{CO}_2\\text{(g)}$.\n- Accept \"$\\text{H}^+\\text{(aq)}$\" for \"$\\text{HCl(aq)}$\".\n- Do **not** accept \"$\\text{H}_2\\text{CO}_3\\text{(aq)}$\".\n\n**Part (c):**\n- Accept \"no AND [mode of action] does not neutralize acid\".\n- Do **not** accept answers that only describe binding to $\\text{H}_2$ receptors.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 13,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 25,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q13",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": false,
+    "options": [],
     "marks": 4,
-    "promptLatex": "Contrast, at the molecular level, how carbon dioxide and a coloured pigment, such as chlorophyll, interact with electromagnetic radiation."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Identify the range of wavelengths absorbed by carbon dioxide and chlorophyll. Use section 3 of the data booklet."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Upper atmosphere temperatures recorded by satellites are becoming lower over time.\n\nSuggest how greenhouse gases could be responsible for this trend."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Molecular interaction with electromagnetic radiation",
-    "marks": [
-     "M1",
-     "M2",
-     "M3",
-     "M4"
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9626
+  },
+  {
+    "id": "chem-sl-2023-November-P3-TZ1-Q14",
+    "subtopic": "Opt D",
+    "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q14_p26_fig1.png"
     ],
-    "contentLatex": "**Carbon dioxide:**\n- Absorbs infrared radiation (IR).\n- Causes bending, stretching, or vibration (of bonds).\n\n**Chlorophyll:**\n- Absorbs visible light.\n- Causes electron excitation, promotion, or release.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Wavelength ranges absorbed",
-    "marks": [
-     "M1"
+    "statementLatex": "Viruses and bacteria must be targeted in different ways.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "Describe how oseltamivir (Tamiflu) works as a preventative agent against flu viruses."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "The production of oseltamivir requires shikimic acid, a precursor originally obtained from star anise.\n\nComment on an advancement made in the production of shikimic acid and its importance in terms of green chemistry."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "State the name of the part of the core structure of penicillin circled in the diagram."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Describe the role of this structure in the action of penicillin against bacteria."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "State a consequence of bacteria gaining increased resistance to antibiotics."
+      }
     ],
-    "contentLatex": "- **Carbon dioxide:** $10^{-4}$ to $10^{-6}\\ \\text{m}$ (infrared region)\n- **Chlorophyll:** $400$ to $700\\ \\text{nm}$ (visible region)",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Effect of greenhouse gases on upper atmosphere temperature",
-    "marks": [
-     "M1",
-     "M2"
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Mechanism of action of oseltamivir (Tamiflu)",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "- Oseltamivir **inhibits/binds to neuraminidase** (an enzyme found on the surface of the influenza virus) **[M1]**.\n- This **prevents the virus from leaving the (host) cell** (thereby stopping the spread of infection to other cells) **[M2]**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Advancement in shikimic acid production and green chemistry importance",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "**Advancement (1 mark):**\n- **Genetic engineering of bacteria** (to produce shikimic acid) **OR** extraction/isolation of shikimic acid sourced from **pine needles** (or other plant sources) **OR** **suspension cultures of (Indian) sweetgum tree** **[M1]**.\n\n**Green chemistry importance (1 mark):**\n- Synthesis no longer depends on star anise, which is in **limited supply** **OR** produces **less waste / uses less energy / fewer (organic) solvents / fewer steps** **OR** **improves atom economy** **[M2]**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Identify the circled functional group",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "- The circled four-membered cyclic amide is the **beta-lactam (ring)** **[M1]**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Role of the beta-lactam ring in penicillin's antibacterial action",
+        "marks": [
+          "M1",
+          "M2"
+        ],
+        "contentLatex": "Any two of the following points for **2 marks max**:\n- The four-membered ring is **(sterically) strained** because its bond angles are approximately $90{}^\\circ$ instead of the normal $109.5{}^\\circ$ / $109{}^\\circ$ (tetrahedral) or $120{}^\\circ$ (trigonal planar) angles (or angles smaller than $109.5{}^\\circ$/$109{}^\\circ$/$120{}^\\circ$) **[M1]**.\n- As a result, the ring **breaks up / opens / reacts (easily)** (or the amido/amide group in the ring is **(highly) reactive**) **[M2]**.\n- It **(irreversibly) binds/bonds to the enzyme (transpeptidase)** **OR** **inhibits transpeptidase/the enzyme** (in bacteria) that produces cell walls **[M3]**.\n- This **prevents transpeptidase/the enzyme from catalyzing cross-linking** (in the bacterial cell wall) **OR** **weakens the bacterial cell wall** **[M4]**.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Consequence of antibiotic resistance",
+        "marks": [
+          "M1"
+        ],
+        "contentLatex": "- **Current medication becomes ineffective** **OR** **new antibiotics/drugs must be developed** **[M1]**.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "- Infrared (IR) radiation from Earth's surface is absorbed (by bonds of greenhouse gases) in the (lower) atmosphere.\n- Lower amounts (of re-radiated IR) reach the upper atmosphere.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** Carbon dioxide absorbs IR radiation causing bond bending/stretching/vibration; chlorophyll absorbs visible light causing electron excitation/promotion/release. **(a)(ii)** $\\text{CO}_2$: $10^{-4}$ to $10^{-6}\\ \\text{m}$; chlorophyll: $400$ to $700\\ \\text{nm}$. **(b)** Greenhouse gases in the lower atmosphere absorb IR radiation from Earth's surface, so less (re-radiated) IR reaches the upper atmosphere.",
-  "msNotes": "- **(a)(i):** Do not accept \"traps\" for \"absorbs\" (M1). Do not accept \"reflects (green) visible light\" for M3.\n- **(a)(ii):** Accept any range inside the given range. Accept Carbon dioxide: infrared/IR AND Chlorophyll: visible/Vis. Ignore incorrect or missing units.\n- **(b):** Do not accept \"heat\" for \"infrared/IR\" in M1. Do not accept \"greenhouse gases trap infrared/IR radiation\" alone for M1.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 10,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 21,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q10",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 7,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q11",
-  "subtopic": "Opt C",
-  "archetype": "Energy Sources, Fossil Fuels & Octane Number",
-  "difficulty": "Easy",
-  "diagramImages": [],
-  "statementLatex": "Natural gas is a fossil fuel.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "State the chemical process by which fossil fuels were formed from biological compounds."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "State the main component of natural gas."
-   },
-   {
-    "label": "(c)",
-    "marks": 2,
-    "promptLatex": "Outline one advantage and one disadvantage, apart from cost, of using natural gas over other fossil fuels.\n\nAdvantage:\n\nDisadvantage:"
-   },
-   {
-    "label": "(d)",
-    "marks": 1,
-    "promptLatex": "Suggest a reason why syngas, produced from coal or biomass gasification, may be considered a viable alternative to crude oil."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Chemical process of fossil fuel formation",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Reduction **OR** loss of oxygen **OR** gain of hydrogen **OR** decomposition.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Main component of natural gas",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Methane / $\\text{CH}_4\\text{(g)}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Advantage of natural gas",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "**Advantage (any one of):**\n- cleaner combustion / less soot / ash\n- less $\\text{CO}_2$ per unit of heat\n- lower carbon footprint\n- higher specific energy\n- easy to transport / no need to store locally",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Disadvantage of natural gas",
-    "marks": [
-     "MP2"
-    ],
-    "contentLatex": "**Disadvantage (any one of):**\n- highly combustible / explosive\n- emits greenhouse gas / methane / $\\text{CH}_4$ if leaks occur\n- lower energy density\n- transported under pressure\n- difficult to detect leaks\n- odourless",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Viability of syngas as an alternative",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "**Any one of:**\n- coal is more plentiful (than crude oil)\n- can be produced from a renewable source\n- can be carbon neutral\n- can undergo liquefaction to form octanes / liquid hydrocarbons\n- can be produced by gasification underground\n- coal gasification produces other usable products / slag\n- easy to capture/store (to not release $\\text{CO}_2$ to the atmosphere) / carbon capture as part of the process",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "",
-  "msNotes": "**Part (a):** Accept \"decomposition\".\n\n**Part (c):**\n- Do not accept converse of stated advantage for disadvantage.\n- Do not accept vague answers such as \"less pollution\" OR \"clean fuel\" OR \"less $\\text{CO}_2$ produced\" for Advantage, or \"hazardous\" for Disadvantage.\n\n**Part (d):** Accept \"easy to capture/store (to not release $\\text{CO}_2$ to the atmosphere)\" or \"carbon capture as part of the process\".",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 11,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 22,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q11",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 5,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q12",
-  "subtopic": "Opt D",
-  "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q12_p23_fig1.png"
-  ],
-  "statementLatex": "Aspirin and morphine are two analgesics.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "State the site and mode of action of aspirin."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "Aspirin is synthesized from salicylic acid. Discuss **two** ways in which the melting point of crystallized aspirin can indicate the presence of impurities."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Deduce the range of wavenumbers in the IR spectrum which would indicate that the impure aspirin contains salicylic acid (shown in the diagram). Use sections 26 and 37 of the data booklet."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "Morphine can be administered both orally and intravenously.\n\nSuggest **one** reason why drugs administered orally have lower bioavailability than drugs administered intravenously."
-   },
-   {
-    "label": "(d)",
-    "marks": 2,
-    "promptLatex": "Morphine has a much greater affinity for the opioid receptor in the central nervous system compared to diamorphine.\n\nExplain why diamorphine is a more potent analgesic. Use section 37 of the data booklet."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Site and mode of action of aspirin",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**Site of action:** (at the) source or (site of) pain/injury.\n\n**Mode of action:** interferes with the production of substances that cause pain, swelling, or fever **OR** blocks the production/formation of prostaglandins **OR** cyclooxygenase (COX) enzyme inhibition.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Effect of impurities on melting point",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Impurities disrupt the crystal lattice of aspirin, causing two observable effects on the melting point:\n1. The sample (melts) over a (larger/wider) range of temperatures.\n2. The observed (melting point) is lower than the accepted value for pure aspirin.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Diagnostic IR absorption range for salicylic acid",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Comparing the structures in section 37, salicylic acid (shown in the diagram) contains a phenolic $-\\text{OH}$ group that is converted into an ester group in aspirin. From section 26 of the data booklet, the $\\text{O}-\\text{H}$ (alcohols/phenols) absorption occurs at:\n$$3200\\text{–}3600\\ \\text{cm}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Lower bioavailability of oral drugs",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "Drugs administered orally are broken down/metabolized in the digestive system (or liver, first-pass effect) **OR** not all (of the drug is) absorbed from the digestive system into the bloodstream.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Greater potency of diamorphine",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Any **two** of the following points:\n- Morphine has (two) hydroxyl ($-\\text{OH}$) (groups) **AND** diamorphine has (two) ester/ethanoate/acetate ($-\\text{OCOCH}_3$) (groups).\n- Morphine is more polar than diamorphine **OR** the hydroxyl groups in morphine are replaced with less polar/non-polar ester groups in diamorphine.\n- Morphine is (more) soluble in blood (plasma) **OR** diamorphine is (more) soluble in lipids / the non-polar environment of the central nervous system (CNS) than morphine.\n- Diamorphine crosses the blood–brain barrier (BBB) in greater concentration or more rapidly/easily.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)** Site: (at the) site of pain/injury; Mode: inhibits cyclooxygenase (COX) / blocks prostaglandin production.\n\n**(b)(i)** Melts over a wider temperature range; observed melting point is lower than the accepted value.\n\n**(b)(ii)** $3200\\text{–}3600\\ \\text{cm}^{-1}$\n\n**(c)** Drugs are broken down/metabolized in the digestive system (or not all of the drug is absorbed).\n\n**(d)** Any two of: morphine has two hydroxyl groups whereas diamorphine has two ester/ethanoate groups; diamorphine is less polar than morphine; diamorphine is more lipid-soluble; diamorphine crosses the blood–brain barrier more rapidly / in greater concentration.",
-  "msNotes": "- **(b)(i):** Do not accept \"different than accepted value\" for M2; it must specify that the observed melting point is lower.\n- **(b)(ii):** Accept any value or range within $3200\\text{–}3600\\ \\text{cm}^{-1}$.\n- **(c):** Accept \"drugs not easily absorbed from digestive system\", \"oral drugs have slower absorption and distribution than IV drugs\", \"drugs affected by acid\", or \"pass through digestive system\". Do not accept \"IV administration has $100\\%$ bioavailability AND oral administration does not\" without stating a reason.\n- **(d):** Accept \"heroin\" for \"diamorphine\". Accept formulas. Accept \"hydroxy\" for \"hydroxyl\" (do not accept \"hydroxide\") and \"acyl\" for \"ester (groups)\". Do not accept just \"diamorphine is non-polar\" for M2. Accept \"morphine soluble in water (medium)\" for M3 and \"fats\" for \"lipid\". Do not accept \"diamorphine crosses blood–brain barrier/BBB\" alone without reference to rate or concentration.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 12,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 23,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q12",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 8,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q13",
-  "subtopic": "Opt D",
-  "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
-  "difficulty": "Easy",
-  "diagramImages": [],
-  "statementLatex": "Excess stomach acid is a common health condition.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Explain how omeprazole regulates stomach pH."
-   },
-   {
-    "label": "(b)",
-    "marks": 1,
-    "promptLatex": "Write an equation for the reaction of a solution of sodium hydrogen carbonate with stomach acid, including state symbols."
-   },
-   {
-    "label": "(c)",
-    "marks": 1,
-    "promptLatex": "Predict, with a reason, whether the neutralization of acid by ranitidine in a titration is a reliable measure of its effectiveness in regulating stomach acid."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Mechanism of Action of Omeprazole",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "Omeprazole regulates stomach pH by:\n- Inhibiting the secretion of stomach acid / $\\text{H}^+$ [1]\n- Binding (its active metabolites bind irreversibly) to the proton pump / $\\text{H}^+/\\text{K}^+\\text{-ATPase}$ enzyme system [1]",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Neutralization Equation",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "$$\\text{NaHCO}_3\\text{(aq)} + \\text{HCl(aq)} \\rightarrow \\text{H}_2\\text{O(l)} + \\text{CO}_2\\text{(g)} + \\text{NaCl(aq)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Evaluation of Titration for Ranitidine",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "**No**, because its mode of action is to inhibit acid production (rather than directly neutralizing excess stomach acid).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "",
-  "msNotes": "**Part (a):**\n- For MP2, accept \"PPI / proton pump inhibitor\" or \"specific $\\text{H}^+/\\text{K}^+\\text{-ATPase}$ inhibitor\".\n- Accept \"$\\text{H}^+/\\text{K}^+\\text{-ATPase}$\" for \"proton pump\".\n- Do **not** accept \"binds to $\\text{H}_2$/histamine receptors\" for MP2.\n\n**Part (b):**\n- Correct state symbols must be included.\n- Accept net ionic equation: $\\text{HCO}_3^-\\text{(aq)} + \\text{H}^+\\text{(aq)} \\rightarrow \\text{H}_2\\text{O(l)} + \\text{CO}_2\\text{(g)}$.\n- Accept \"$\\text{H}^+\\text{(aq)}$\" for \"$\\text{HCl(aq)}$\".\n- Do **not** accept \"$\\text{H}_2\\text{CO}_3\\text{(aq)}$\".\n\n**Part (c):**\n- Accept \"no AND [mode of action] does not neutralize acid\".\n- Do **not** accept answers that only describe binding to $\\text{H}_2$ receptors.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 13,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 25,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q13",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": false,
-  "options": [],
-  "marks": 4,
-  "questionType": "short"
- },
- {
-  "id": "chem-sl-2023-November-P3-TZ1-Q14",
-  "subtopic": "Opt D",
-  "archetype": "Opiates, pH Regulation of the Stomach & Antivirals",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/chemistry/chem-sl-2023-November-P3-TZ1_Q14_p26_fig1.png"
-  ],
-  "statementLatex": "Viruses and bacteria must be targeted in different ways.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "Describe how oseltamivir (Tamiflu) works as a preventative agent against flu viruses."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "The production of oseltamivir requires shikimic acid, a precursor originally obtained from star anise.\n\nComment on an advancement made in the production of shikimic acid and its importance in terms of green chemistry."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "State the name of the part of the core structure of penicillin circled in the diagram."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "Describe the role of this structure in the action of penicillin against bacteria."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 1,
-    "promptLatex": "State a consequence of bacteria gaining increased resistance to antibiotics."
-   }
-  ],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Mechanism of action of oseltamivir (Tamiflu)",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "- Oseltamivir **inhibits/binds to neuraminidase** (an enzyme found on the surface of the influenza virus) **[M1]**.\n- This **prevents the virus from leaving the (host) cell** (thereby stopping the spread of infection to other cells) **[M2]**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Advancement in shikimic acid production and green chemistry importance",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "**Advancement (1 mark):**\n- **Genetic engineering of bacteria** (to produce shikimic acid) **OR** extraction/isolation of shikimic acid sourced from **pine needles** (or other plant sources) **OR** **suspension cultures of (Indian) sweetgum tree** **[M1]**.\n\n**Green chemistry importance (1 mark):**\n- Synthesis no longer depends on star anise, which is in **limited supply** **OR** produces **less waste / uses less energy / fewer (organic) solvents / fewer steps** **OR** **improves atom economy** **[M2]**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Identify the circled functional group",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "- The circled four-membered cyclic amide is the **beta-lactam (ring)** **[M1]**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Role of the beta-lactam ring in penicillin's antibacterial action",
-    "marks": [
-     "M1",
-     "M2"
-    ],
-    "contentLatex": "Any two of the following points for **2 marks max**:\n- The four-membered ring is **(sterically) strained** because its bond angles are approximately $90{}^\\circ$ instead of the normal $109.5{}^\\circ$ / $109{}^\\circ$ (tetrahedral) or $120{}^\\circ$ (trigonal planar) angles (or angles smaller than $109.5{}^\\circ$/$109{}^\\circ$/$120{}^\\circ$) **[M1]**.\n- As a result, the ring **breaks up / opens / reacts (easily)** (or the amido/amide group in the ring is **(highly) reactive**) **[M2]**.\n- It **(irreversibly) binds/bonds to the enzyme (transpeptidase)** **OR** **inhibits transpeptidase/the enzyme** (in bacteria) that produces cell walls **[M3]**.\n- This **prevents transpeptidase/the enzyme from catalyzing cross-linking** (in the bacterial cell wall) **OR** **weakens the bacterial cell wall** **[M4]**.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Consequence of antibiotic resistance",
-    "marks": [
-     "M1"
-    ],
-    "contentLatex": "- **Current medication becomes ineffective** **OR** **new antibiotics/drugs must be developed** **[M1]**.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "**(a)(i)** Inhibits/binds neuraminidase; prevents virus from leaving the host cell.\n**(a)(ii)** Genetic engineering of bacteria (or sourcing from pine needles/Indian sweetgum tree cultures); avoids reliance on limited star anise supply (or reduces waste/energy/solvents/steps, or improves atom economy).\n**(b)(i)** Beta-lactam ring.\n**(b)(ii)** Ring is strained ($90{}^\\circ$ vs $109.5{}^\\circ$/$120{}^\\circ$), opens/reacts easily, irreversibly binds to/inhibits transpeptidase, and prevents cross-linking/weakens the bacterial cell wall (any two).\n**(b)(iii)** Current medication becomes ineffective / new antibiotics must be developed.",
-  "msNotes": "Part (a)(i): Accept \"enzyme\" for \"neuraminidase\". Do not penalize writing \"flu\" instead of \"virus\" since \"flu viruses\" is stated in the question. Do not award M2 if the response also states \"prevents virus from entering cell\".\nPart (a)(ii): Accept \"sourced from pine needles/other sources\" OR \"sourced from (Indian) sweetgum tree\".\nPart (b)(ii): Accept arguments using correct descriptions of hybridization for M1. Do not accept \"breaks/binds to cell walls\"—a reference to the enzyme is needed for alternatives 1 and 2 for M3. Do not accept \"cell membrane\" for \"cell wall\" in M3 or M4.\nPart (b)(iii): Accept \"creation of superbugs\". Do not accept answers related to health effects OR costs.",
-  "level": "SL",
-  "syllabus": "2016",
-  "year": 2023,
-  "session": "November",
-  "paper": "P3",
-  "tz": "TZ1",
-  "qnum": 14,
-  "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
-  "pdfPage": 25,
-  "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
-  "subject": "chemistry",
-  "sourceType": "past-paper",
-  "source": "2023 November P3 TZ1 (SL) · Q14",
-  "msAvailable": true,
-  "calculator": true,
-  "section": "B",
-  "topic": 22,
-  "hasDiagram": true,
-  "options": [],
-  "marks": 8,
-  "questionType": "short"
- }
+    "finalAnswerLatex": "**(a)(i)** Inhibits/binds neuraminidase; prevents virus from leaving the host cell.\n**(a)(ii)** Genetic engineering of bacteria (or sourcing from pine needles/Indian sweetgum tree cultures); avoids reliance on limited star anise supply (or reduces waste/energy/solvents/steps, or improves atom economy).\n**(b)(i)** Beta-lactam ring.\n**(b)(ii)** Ring is strained ($90{}^\\circ$ vs $109.5{}^\\circ$/$120{}^\\circ$), opens/reacts easily, irreversibly binds to/inhibits transpeptidase, and prevents cross-linking/weakens the bacterial cell wall (any two).\n**(b)(iii)** Current medication becomes ineffective / new antibiotics must be developed.",
+    "msNotes": "Part (a)(i): Accept \"enzyme\" for \"neuraminidase\". Do not penalize writing \"flu\" instead of \"virus\" since \"flu viruses\" is stated in the question. Do not award M2 if the response also states \"prevents virus from entering cell\".\nPart (a)(ii): Accept \"sourced from pine needles/other sources\" OR \"sourced from (Indian) sweetgum tree\".\nPart (b)(ii): Accept arguments using correct descriptions of hybridization for M1. Do not accept \"breaks/binds to cell walls\"—a reference to the enzyme is needed for alternatives 1 and 2 for M3. Do not accept \"cell membrane\" for \"cell wall\" in M3 or M4.\nPart (b)(iii): Accept \"creation of superbugs\". Do not accept answers related to health effects OR costs.",
+    "level": "SL",
+    "syllabus": "2016",
+    "year": 2023,
+    "session": "November",
+    "paper": "P3",
+    "tz": "TZ1",
+    "qnum": 14,
+    "pdfFile": "IB Chemistry SL Paper 3 TZ1 November 2023.pdf",
+    "pdfPage": 25,
+    "msFile": "IB Chemistry SL Paper 3 TZ1 November 2023 markscheme.pdf",
+    "subject": "chemistry",
+    "sourceType": "past-paper",
+    "source": "2023 November P3 TZ1 (SL) · Q14",
+    "msAvailable": true,
+    "calculator": true,
+    "section": "B",
+    "topic": 22,
+    "hasDiagram": true,
+    "options": [],
+    "marks": 8,
+    "questionType": "short",
+    "legacyTopic": 22,
+    "legacySubtopic": "Opt D",
+    "legacyArchetype": "Opiates, pH Regulation of the Stomach & Antivirals",
+    "legacyLevel": "SL",
+    "syllabus2025Fit": "retired",
+    "remapConfidence": 0.9894
+  }
 ]

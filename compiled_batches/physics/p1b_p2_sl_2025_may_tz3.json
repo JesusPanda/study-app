@@ -1,934 +1,942 @@
 [
- {
-  "id": "phys-sl-2025-May-P1B-TZ3-Q1",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "May",
-  "paper": "P1B",
-  "tz": "TZ3",
-  "qnum": 1,
-  "pdfFile": "IB Physics SL Paper 1B TZ3 May 2025.pdf",
-  "pdfPage": 3,
-  "msFile": "IB Physics SL Paper 1B TZ3 May 2025 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2025 May P1B TZ3 (SL) · Q1",
-  "section": "A",
-  "calculator": true,
-  "questionType": "data",
-  "marks": 13,
-  "topic": 14,
-  "subtopic": "A.2",
-  "secondarySubtopics": [
-   "B.3"
-  ],
-  "archetype": "Newton's Laws & Free-Body Diagrams",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/physics/phys-sl-2025-May-P1B-TZ3_Q1_p3_fig1.png",
-   "assets/pages/physics/phys-sl-2025-May-P1B-TZ3_Q1_p3_fig2.png",
-   "assets/pages/physics/phys-sl-2025-May-P1B-TZ3_Q1_p5_fig1.png"
-  ],
-  "hasDiagram": true,
-  "statementLatex": "A group of students uses pressurized air to move a piston that forces a nail into a block of wood. A gauge is used to measure the pressure $P$ of compressed air above atmospheric pressure. The nail enters the wood perpendicular to its surface.\n\nThe students use a ruler to measure the length of the nail which remains above the surface of the wood, as shown in the diagram. The depth of the nail inside the wood is $d$. All necessary length measurements are recorded using a ruler with uncertainty $\\pm 1\\ \\text{mm}$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Describe one consideration that must be made when placing the ruler to ensure that the length of the nail remaining above the surface of the wood is measured accurately."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "The students systematically increase the pressure and calculate $d$.\n\n| Pressure $P\\ /\\ \\text{kPa}$ | Nail depth in wood $d\\ /\\ \\text{m} \\times 10^{-3}$ |\n| :---: | :---: |\n| $50$ | $15$ |\n| $100$ | $21$ |\n| $150$ | $26$ |\n| $200$ | $30$ |\n| $250$ | $33$ |\n| $300$ | $37$ |\n\nState one variable that needs to be controlled when collecting the data."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "Outline how the students determined the value of $d$."
-   },
-   {
-    "label": "(b)(iii)",
-    "marks": 1,
-    "promptLatex": "State the absolute uncertainty of $d$."
-   },
-   {
-    "label": "(b)(iv)",
-    "marks": 2,
-    "promptLatex": "By using two sets of data in the table, show that the relationship between $d$ and $P$ is not directly proportional."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 1,
-    "promptLatex": "The students suggest the following relationship between $d$ and $P$:\n\n$$d = k\\sqrt{P}$$\n\nwhere $k$ is a constant. To verify the relationship, the variation of $d$ (vertical axis, in $\\text{m} \\times 10^{-3}$) with $\\sqrt{P}$ (horizontal axis, in $\\text{Pa}^{\\frac{1}{2}}$) is plotted on the graph. One data point is missing.\n\nDetermine the coordinates of the missing point using the original data set and plot it on the graph."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 3,
-    "promptLatex": "The percentage uncertainty in $P$ is $\\pm 8\\%$. Determine the uncertainty for $\\sqrt{P}$ when $d = 33\\ \\text{mm}$ and draw the uncertainty bar for this data point on the graph."
-   },
-   {
-    "label": "(c)(iii)",
-    "marks": 2,
-    "promptLatex": "The SI units of $k$ can be expressed as $\\text{kg}^{-\\frac{1}{2}}\\,\\text{m}^x\\,\\text{s}^y$. Determine the values of $x$ and $y$."
-   },
-   {
-    "label": "(d)",
-    "marks": 1,
-    "promptLatex": "The students collect only one value of $d$ for each value of $P$. Suggest why this is a poor method."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Ruler placement for accurate measurement",
-    "marks": [
-     "MP1"
+  {
+    "id": "phys-sl-2025-May-P1B-TZ3-Q1",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1B",
+    "tz": "TZ3",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 1B TZ3 May 2025.pdf",
+    "pdfPage": 3,
+    "msFile": "IB Physics SL Paper 1B TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P1B TZ3 (SL) · Q1",
+    "section": "A",
+    "calculator": true,
+    "questionType": "data",
+    "marks": 13,
+    "topic": 14,
+    "subtopic": "A.2",
+    "secondarySubtopics": [
+      "B.3"
     ],
-    "contentLatex": "Any **one** of:\n- Place the ruler perpendicular (vertical) to the surface of the wood.\n- Place the ruler near, parallel to, or aligned with the nail.\n- Compensate or allow for any zero error of the ruler.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Controlled variable",
-    "marks": [
-     "MP1"
+    "archetype": "Newton's Laws & Free-Body Diagrams",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-May-P1B-TZ3_Q1_p3_fig1.png",
+      "assets/pages/physics/phys-sl-2025-May-P1B-TZ3_Q1_p3_fig2.png",
+      "assets/pages/physics/phys-sl-2025-May-P1B-TZ3_Q1_p5_fig1.png"
     ],
-    "contentLatex": "Any **one** of:\n- Diameter, mass, length, type, sharpness, or surface of the nail.\n- Type, material, density, stability, or surface of the wood.\n- Rate at which, or time for which, the pressure is applied.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Determining depth inside the wood",
-    "marks": [
-     "MP1"
+    "hasDiagram": true,
+    "statementLatex": "A group of students uses pressurized air to move a piston that forces a nail into a block of wood. A gauge is used to measure the pressure $P$ of compressed air above atmospheric pressure. The nail enters the wood perpendicular to its surface.\n\nThe students use a ruler to measure the length of the nail which remains above the surface of the wood, as shown in the diagram. The depth of the nail inside the wood is $d$. All necessary length measurements are recorded using a ruler with uncertainty $\\pm 1\\ \\text{mm}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Describe one consideration that must be made when placing the ruler to ensure that the length of the nail remaining above the surface of the wood is measured accurately."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The students systematically increase the pressure and calculate $d$.\n\n| Pressure $P\\ /\\ \\text{kPa}$ | Nail depth in wood $d\\ /\\ \\text{m} \\times 10^{-3}$ |\n| :---: | :---: |\n| $50$ | $15$ |\n| $100$ | $21$ |\n| $150$ | $26$ |\n| $200$ | $30$ |\n| $250$ | $33$ |\n| $300$ | $37$ |\n\nState one variable that needs to be controlled when collecting the data."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "Outline how the students determined the value of $d$."
+      },
+      {
+        "label": "(b)(iii)",
+        "marks": 1,
+        "promptLatex": "State the absolute uncertainty of $d$."
+      },
+      {
+        "label": "(b)(iv)",
+        "marks": 2,
+        "promptLatex": "By using two sets of data in the table, show that the relationship between $d$ and $P$ is not directly proportional."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "The students suggest the following relationship between $d$ and $P$:\n\n$$d = k\\sqrt{P}$$\n\nwhere $k$ is a constant. To verify the relationship, the variation of $d$ (vertical axis, in $\\text{m} \\times 10^{-3}$) with $\\sqrt{P}$ (horizontal axis, in $\\text{Pa}^{\\frac{1}{2}}$) is plotted on the graph. One data point is missing.\n\nDetermine the coordinates of the missing point using the original data set and plot it on the graph."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 3,
+        "promptLatex": "The percentage uncertainty in $P$ is $\\pm 8\\%$. Determine the uncertainty for $\\sqrt{P}$ when $d = 33\\ \\text{mm}$ and draw the uncertainty bar for this data point on the graph."
+      },
+      {
+        "label": "(c)(iii)",
+        "marks": 2,
+        "promptLatex": "The SI units of $k$ can be expressed as $\\text{kg}^{-\\frac{1}{2}}\\,\\text{m}^x\\,\\text{s}^y$. Determine the values of $x$ and $y$."
+      },
+      {
+        "label": "(d)",
+        "marks": 1,
+        "promptLatex": "The students collect only one value of $d$ for each value of $P$. Suggest why this is a poor method."
+      }
     ],
-    "contentLatex": "Measure the total length of the nail and subtract the length remaining above the surface of the wood.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iii)",
-    "title": "Absolute uncertainty of $d$",
-    "marks": [
-     "MP1"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Ruler placement for accurate measurement",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any **one** of:\n- Place the ruler perpendicular (vertical) to the surface of the wood.\n- Place the ruler near, parallel to, or aligned with the nail.\n- Compensate or allow for any zero error of the ruler.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Controlled variable",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Any **one** of:\n- Diameter, mass, length, type, sharpness, or surface of the nail.\n- Type, material, density, stability, or surface of the wood.\n- Rate at which, or time for which, the pressure is applied.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Determining depth inside the wood",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Measure the total length of the nail and subtract the length remaining above the surface of the wood.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iii)",
+        "title": "Absolute uncertainty of $d$",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since $d$ is the difference of two ruler measurements each with uncertainty $\\pm 1\\ \\text{mm}$, add the absolute uncertainties: $\\Delta d = 1\\ \\text{mm} + 1\\ \\text{mm} = \\pm 2\\ \\text{mm}$ (or $\\pm 0.002\\ \\text{m}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(iv)",
+        "title": "Testing direct proportionality",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1 (ratio $k = P/d$):**\n- For $P = 50\\ \\text{kPa}$ and $d = 15\\ \\text{mm}$, $\\dfrac{P}{d} = \\dfrac{50}{15} = 3.3\\ \\text{kPa mm}^{-1}$.\n- Taking a second, non-adjacent pair, e.g., $P = 200\\ \\text{kPa}$ and $d = 30\\ \\text{mm}$, $\\dfrac{P}{d} = \\dfrac{200}{30} = 6.7\\ \\text{kPa mm}^{-1}$.\n- Since $3.3 \\neq 6.7$ (the ratios are different), $d$ is not directly proportional to $P$.\n\n**Alternative 2 (gradients/differences):**\n- Compare gradients $\\dfrac{\\Delta d}{\\Delta P}$ between two sets of points (e.g., from $50$ to $100\\ \\text{kPa}$, $\\Delta d = 6\\ \\text{mm}$; from $250$ to $300\\ \\text{kPa}$, $\\Delta d = 4\\ \\text{mm}$), showing they differ, or show that a straight line through two points does not pass through the origin.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Coordinates of the missing point",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "The plotted points correspond to $P = 50, 100, 150, 250, 300\\ \\text{kPa}$, so the missing point is $P = 200\\ \\text{kPa} = 2.00 \\times 10^5\\ \\text{Pa}$, where $d = 30\\ \\text{mm}$ ($30 \\times 10^{-3}\\ \\text{m}$).\n\n$$\\sqrt{P} = \\sqrt{200\\,000} \\approx 447\\ \\text{Pa}^{\\frac{1}{2}}$$\n\nPlot the point at $(447, 30)$ on the graph (just to the left of $450$ on the horizontal axis, at $30$ on the vertical axis).",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Uncertainty in $\\sqrt{P}$ at $d = 33\\ \\text{mm}$",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "When $d = 33\\ \\text{mm}$, $P = 250\\ \\text{kPa} = 250\\,000\\ \\text{Pa}$, so $\\sqrt{P} = \\sqrt{250\\,000} = 500\\ \\text{Pa}^{\\frac{1}{2}}$.\n\n**Alternative 1 (percentage uncertainty rule):**\n- Percentage uncertainty in $\\sqrt{P} = P^{1/2}$ is $\\dfrac{1}{2} \\times 8\\% = \\pm 4\\%$.\n- Absolute uncertainty in $\\sqrt{P}$ is $\\pm 0.04 \\times 500 = \\pm 20\\ \\text{Pa}^{\\frac{1}{2}}$.\n- Draw a horizontal uncertainty bar on the point $(500, 33)$ extending from $480$ to $520$ (two small grid divisions on either side).\n\n**Alternative 2 (max/min range):**\n- $\\Delta P = 0.08 \\times 250\\,000 = 20\\,000\\ \\text{Pa}$.\n- $\\Delta(\\sqrt{P}) = \\dfrac{\\sqrt{250\\,000 + 20\\,000} - \\sqrt{250\\,000 - 20\\,000}}{2} \\approx \\pm 20\\ \\text{Pa}^{\\frac{1}{2}}$, plotted from $480$ to $520$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(iii)",
+        "title": "SI base units of $k$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Since $k = \\dfrac{d}{\\sqrt{P}}$ and $1\\ \\text{Pa} = 1\\ \\text{N m}^{-2} = 1\\ \\text{kg m}^{-1}\\text{ s}^{-2}$:\n\n$$[k] = \\frac{\\text{m}}{(\\text{kg m}^{-1}\\text{ s}^{-2})^{1/2}} = \\frac{\\text{m}}{\\text{kg}^{1/2}\\,\\text{m}^{-1/2}\\,\\text{s}^{-1}} = \\text{kg}^{-\\frac{1}{2}}\\,\\text{m}^{\\frac{3}{2}}\\,\\text{s}^{1}$$\n\nComparing with $\\text{kg}^{-\\frac{1}{2}}\\,\\text{m}^x\\,\\text{s}^y$ gives $x = \\dfrac{3}{2}$ (or $1.5$) and $y = 1$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)",
+        "title": "Limitation of taking a single trial",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Collecting only one value does not account for random uncertainty/error, or for outliers and variations/inconsistencies in the wood or nails; repeating and averaging multiple trials would allow uncertainty to be evaluated and reduced.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Since $d$ is the difference of two ruler measurements each with uncertainty $\\pm 1\\ \\text{mm}$, add the absolute uncertainties: $\\Delta d = 1\\ \\text{mm} + 1\\ \\text{mm} = \\pm 2\\ \\text{mm}$ (or $\\pm 0.002\\ \\text{m}$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(iv)",
-    "title": "Testing direct proportionality",
-    "marks": [
-     "MP1",
-     "MP2"
+    "finalAnswerLatex": "(a) Place ruler perpendicular to wood surface (or aligned with nail / allow for zero error); (b)(i) nail diameter/mass/type or wood type/density or rate of pressure application; (b)(ii) total nail length minus length above wood; (b)(iii) $\\pm 2\\ \\text{mm}$; (b)(iv) ratio $P/d$ differs across non-adjacent pairs ($3.3 \\neq 6.7$); (c)(i) $(447, 30)$; (c)(ii) $\\pm 20\\ \\text{Pa}^{\\frac{1}{2}}$, horizontal error bar from $480$ to $520$; (c)(iii) $x = \\dfrac{3}{2}$, $y = 1$; (d) single trial does not account for random uncertainty or wood/nail variations",
+    "msNotes": "In (b)(i), do not award marks for references to temperature, atmospheric pressure, or changes to the piston. In (b)(ii), allow clearly identified symbols. In (b)(iii), units are not required and 0.002 is accepted. In (b)(iv), reciprocal values of k are allowed and using a != sign between two non-adjacent k values suffices as a conclusion. In (c)(i), plotted point must lie within 447 +/- 3. In (c)(ii), ECF is allowed for MP2 and MP3, with +/- 5 tolerance on each end of the plotted error bar.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-May-P1B-TZ3-Q2",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P1B",
+    "tz": "TZ3",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 1B TZ3 May 2025.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 1B TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P1B TZ3 (SL) · Q2",
+    "section": "A",
+    "calculator": true,
+    "questionType": "data",
+    "marks": 7,
+    "topic": 16,
+    "subtopic": "C.3",
+    "archetype": "Diffraction & Two-Source Interference",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-May-P1B-TZ3_Q2_p7_fig1.png"
     ],
-    "contentLatex": "**Alternative 1 (ratio $k = P/d$):**\n- For $P = 50\\ \\text{kPa}$ and $d = 15\\ \\text{mm}$, $\\dfrac{P}{d} = \\dfrac{50}{15} = 3.3\\ \\text{kPa mm}^{-1}$.\n- Taking a second, non-adjacent pair, e.g., $P = 200\\ \\text{kPa}$ and $d = 30\\ \\text{mm}$, $\\dfrac{P}{d} = \\dfrac{200}{30} = 6.7\\ \\text{kPa mm}^{-1}$.\n- Since $3.3 \\neq 6.7$ (the ratios are different), $d$ is not directly proportional to $P$.\n\n**Alternative 2 (gradients/differences):**\n- Compare gradients $\\dfrac{\\Delta d}{\\Delta P}$ between two sets of points (e.g., from $50$ to $100\\ \\text{kPa}$, $\\Delta d = 6\\ \\text{mm}$; from $250$ to $300\\ \\text{kPa}$, $\\Delta d = 4\\ \\text{mm}$), showing they differ, or show that a straight line through two points does not pass through the origin.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Coordinates of the missing point",
-    "marks": [
-     "MP1"
+    "hasDiagram": true,
+    "statementLatex": "Students set up a double slit experiment to determine the wavelength $\\lambda$ of monochromatic light. A light source is directed at a double slit with **variable** separation $d$. An interference pattern is formed on a screen at a fixed distance from the slits. The separation of the fringes is $s$.\n\nAt close range the pattern is shown as a set of constructive interference fringes in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Students use a ruler with millimetre intervals to measure $s$. Describe a method to determine $s$ such that its absolute uncertainty is reduced."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Discuss the effect on the fractional uncertainty in $s$ when using a smaller value of $d$."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 1,
+        "promptLatex": "To determine $\\lambda$ students plot a graph with $s$ on the vertical axis. State the variable that must be plotted on the horizontal axis to obtain a line of best fit that is straight."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 2,
+        "promptLatex": "The calculator value obtained from the graph gives $\\lambda = 611.089\\ \\text{nm}$ with a percentage uncertainty of $\\pm 5\\%$. Deduce how this value should be recorded in a conclusion, including the absolute uncertainty, to the appropriate number of significant digits."
+      }
     ],
-    "contentLatex": "The plotted points correspond to $P = 50, 100, 150, 250, 300\\ \\text{kPa}$, so the missing point is $P = 200\\ \\text{kPa} = 2.00 \\times 10^5\\ \\text{Pa}$, where $d = 30\\ \\text{mm}$ ($30 \\times 10^{-3}\\ \\text{m}$).\n\n$$\\sqrt{P} = \\sqrt{200\\,000} \\approx 447\\ \\text{Pa}^{\\frac{1}{2}}$$\n\nPlot the point at $(447, 30)$ on the graph (just to the left of $450$ on the horizontal axis, at $30$ on the vertical axis).",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Uncertainty in $\\sqrt{P}$ at $d = 33\\ \\text{mm}$",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Reducing absolute uncertainty in $s$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Measure the total distance across multiple constructive interference fringes (maxima).\n- Divide this measured distance by the number of fringe spacings (i.e., number of fringes minus $1$, or the number of minima between the measured maxima).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Effect of smaller $d$ on fractional uncertainty",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Since $s = \\dfrac{\\lambda D}{d}$, a smaller slit separation $d$ increases the fringe separation $s$.\n- With a fixed absolute uncertainty $\\Delta s$ from the ruler, the fractional (relative) uncertainty $\\dfrac{\\Delta s}{s}$ will decrease.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Horizontal axis variable for a straight line",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Since $s = (\\lambda D)\\,\\dfrac{1}{d}$ with $\\lambda$ and $D$ constant, plot $\\dfrac{1}{d}$ (or $\\dfrac{D}{d}$) on the horizontal axis.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Rounding wavelength and absolute uncertainty",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Absolute uncertainty: $\\Delta\\lambda = 0.05 \\times 611.089\\ \\text{nm} = 30.55\\ \\text{nm} \\approx \\pm 30\\ \\text{nm}$ (1 significant figure).\n- Round $\\lambda$ to the same decimal place (tens place) as the uncertainty: $\\lambda = (610 \\pm 30)\\ \\text{nm}$.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "When $d = 33\\ \\text{mm}$, $P = 250\\ \\text{kPa} = 250\\,000\\ \\text{Pa}$, so $\\sqrt{P} = \\sqrt{250\\,000} = 500\\ \\text{Pa}^{\\frac{1}{2}}$.\n\n**Alternative 1 (percentage uncertainty rule):**\n- Percentage uncertainty in $\\sqrt{P} = P^{1/2}$ is $\\dfrac{1}{2} \\times 8\\% = \\pm 4\\%$.\n- Absolute uncertainty in $\\sqrt{P}$ is $\\pm 0.04 \\times 500 = \\pm 20\\ \\text{Pa}^{\\frac{1}{2}}$.\n- Draw a horizontal uncertainty bar on the point $(500, 33)$ extending from $480$ to $520$ (two small grid divisions on either side).\n\n**Alternative 2 (max/min range):**\n- $\\Delta P = 0.08 \\times 250\\,000 = 20\\,000\\ \\text{Pa}$.\n- $\\Delta(\\sqrt{P}) = \\dfrac{\\sqrt{250\\,000 + 20\\,000} - \\sqrt{250\\,000 - 20\\,000}}{2} \\approx \\pm 20\\ \\text{Pa}^{\\frac{1}{2}}$, plotted from $480$ to $520$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(iii)",
-    "title": "SI base units of $k$",
-    "marks": [
-     "MP1",
-     "MP2"
+    "finalAnswerLatex": "(a) Measure distance across multiple maxima and divide by the number of fringe intervals; (b) smaller $d$ increases $s$, so fractional uncertainty in $s$ decreases; (c)(i) $\\dfrac{1}{d}$; (c)(ii) $\\lambda = (610 \\pm 30)\\ \\text{nm}$",
+    "msNotes": "In (a), do not accept answers that refer to changing the ruler to another measuring device. In (b), do not award MP2 without correct MP1 except when applying ECF from MP1. In (c)(i), allow D/d. In (c)(ii), MP1 is awarded for obtaining the uncertainty to any number of s.f., with ECF for rounding to matching s.f.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-May-P2-TZ3-Q1",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 1,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 4,
+    "msFile": "IB Physics SL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (SL) · Q1",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 14,
+    "subtopic": "A.2",
+    "secondarySubtopics": [
+      "A.3",
+      "A.1"
     ],
-    "contentLatex": "Since $k = \\dfrac{d}{\\sqrt{P}}$ and $1\\ \\text{Pa} = 1\\ \\text{N m}^{-2} = 1\\ \\text{kg m}^{-1}\\text{ s}^{-2}$:\n\n$$[k] = \\frac{\\text{m}}{(\\text{kg m}^{-1}\\text{ s}^{-2})^{1/2}} = \\frac{\\text{m}}{\\text{kg}^{1/2}\\,\\text{m}^{-1/2}\\,\\text{s}^{-1}} = \\text{kg}^{-\\frac{1}{2}}\\,\\text{m}^{\\frac{3}{2}}\\,\\text{s}^{1}$$\n\nComparing with $\\text{kg}^{-\\frac{1}{2}}\\,\\text{m}^x\\,\\text{s}^y$ gives $x = \\dfrac{3}{2}$ (or $1.5$) and $y = 1$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)",
-    "title": "Limitation of taking a single trial",
-    "marks": [
-     "MP1"
+    "archetype": "Friction, Equilibrium & Inclined Planes",
+    "difficulty": "Easy",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q1_p4_fig1.png"
     ],
-    "contentLatex": "Collecting only one value does not account for random uncertainty/error, or for outliers and variations/inconsistencies in the wood or nails; repeating and averaging multiple trials would allow uncertainty to be evaluated and reduced.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) Place ruler perpendicular to wood surface (or aligned with nail / allow for zero error); (b)(i) nail diameter/mass/type or wood type/density or rate of pressure application; (b)(ii) total nail length minus length above wood; (b)(iii) $\\pm 2\\ \\text{mm}$; (b)(iv) ratio $P/d$ differs across non-adjacent pairs ($3.3 \\neq 6.7$); (c)(i) $(447, 30)$; (c)(ii) $\\pm 20\\ \\text{Pa}^{\\frac{1}{2}}$, horizontal error bar from $480$ to $520$; (c)(iii) $x = \\dfrac{3}{2}$, $y = 1$; (d) single trial does not account for random uncertainty or wood/nail variations",
-  "msNotes": "In (b)(i), do not award marks for references to temperature, atmospheric pressure, or changes to the piston. In (b)(ii), allow clearly identified symbols. In (b)(iii), units are not required and 0.002 is accepted. In (b)(iv), reciprocal values of k are allowed and using a != sign between two non-adjacent k values suffices as a conclusion. In (c)(i), plotted point must lie within 447 +/- 3. In (c)(ii), ECF is allowed for MP2 and MP3, with +/- 5 tolerance on each end of the plotted error bar."
- },
- {
-  "id": "phys-sl-2025-May-P1B-TZ3-Q2",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "May",
-  "paper": "P1B",
-  "tz": "TZ3",
-  "qnum": 2,
-  "pdfFile": "IB Physics SL Paper 1B TZ3 May 2025.pdf",
-  "pdfPage": 7,
-  "msFile": "IB Physics SL Paper 1B TZ3 May 2025 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2025 May P1B TZ3 (SL) · Q2",
-  "section": "A",
-  "calculator": true,
-  "questionType": "data",
-  "marks": 7,
-  "topic": 16,
-  "subtopic": "C.3",
-  "archetype": "Diffraction & Two-Source Interference",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/physics/phys-sl-2025-May-P1B-TZ3_Q2_p7_fig1.png"
-  ],
-  "hasDiagram": true,
-  "statementLatex": "Students set up a double slit experiment to determine the wavelength $\\lambda$ of monochromatic light. A light source is directed at a double slit with **variable** separation $d$. An interference pattern is formed on a screen at a fixed distance from the slits. The separation of the fringes is $s$.\n\nAt close range the pattern is shown as a set of constructive interference fringes in the diagram.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Students use a ruler with millimetre intervals to measure $s$. Describe a method to determine $s$ such that its absolute uncertainty is reduced."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Discuss the effect on the fractional uncertainty in $s$ when using a smaller value of $d$."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 1,
-    "promptLatex": "To determine $\\lambda$ students plot a graph with $s$ on the vertical axis. State the variable that must be plotted on the horizontal axis to obtain a line of best fit that is straight."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 2,
-    "promptLatex": "The calculator value obtained from the graph gives $\\lambda = 611.089\\ \\text{nm}$ with a percentage uncertainty of $\\pm 5\\%$. Deduce how this value should be recorded in a conclusion, including the absolute uncertainty, to the appropriate number of significant digits."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Reducing absolute uncertainty in $s$",
-    "marks": [
-     "MP1",
-     "MP2"
+    "hasDiagram": true,
+    "statementLatex": "A box of mass $1.2\\ \\text{kg}$ is lying at rest on a surface. The coefficient of static friction between the box and the surface is $0.36$ and the coefficient of dynamic friction between the box and the surface is $0.28$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 1,
+        "promptLatex": "Outline why the coefficients of friction have no units."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "Show that the minimum force needed to accelerate the box is about $4\\ \\text{N}$."
+      },
+      {
+        "label": "(c)",
+        "marks": 3,
+        "promptLatex": "A force of $14.0\\ \\text{N}$ acts on the box for $0.35\\ \\text{m}$ as shown in the diagram. The force is then removed and the box continues to move. The box comes to rest after a further displacement $d$.\n\nDetermine $d$."
+      }
     ],
-    "contentLatex": "- Measure the total distance across multiple constructive interference fringes (maxima).\n- Divide this measured distance by the number of fringe spacings (i.e., number of fringes minus $1$, or the number of minima between the measured maxima).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Effect of smaller $d$ on fractional uncertainty",
-    "marks": [
-     "MP1",
-     "MP2"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Dimensionless nature of friction coefficient",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "A coefficient of friction is a ratio of two forces ($\\mu = \\dfrac{F_{\\text{f}}}{R}$ or $\\dfrac{F_{\\text{f}}}{N}$), so the units of force cancel out.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Minimum force to overcome static friction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Use the static friction coefficient $\\mu_{\\text{s}} = 0.36$:\n\n$$F_{\\text{s, max}} = \\mu_{\\text{s}} mg = 0.36 \\times 1.2 \\times 9.8 = 0.36 \\times 11.76 = 4.2\\ \\text{N} \\approx 4\\ \\text{N}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)",
+        "title": "Determining stopping distance $d$",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "**Alternative 1 (Work-energy):**\n- Dynamic friction: $F_{\\text{f}} = \\mu_{\\text{d}} mg = 0.28 \\times 1.2 \\times 9.8 = 3.29\\ \\text{N}$.\n- Net work done while the $14.0\\ \\text{N}$ force acts over $0.35\\ \\text{m}$: $W = (14.0 - 3.29) \\times 0.35 = 3.75\\ \\text{J}$.\n- This kinetic energy is dissipated by friction over distance $d$: $d = \\dfrac{3.75}{3.29} = 1.14\\ \\text{m}$ ($\\approx 1.1\\ \\text{m}$).\n\n**Alternative 2 (Kinematics):**\n- Acceleration during the $0.35\\ \\text{m}$ push: $a = \\dfrac{14.0 - 0.28 \\times 1.2 \\times 9.8}{1.2} = 8.92\\ \\text{m s}^{-2}$.\n- Speed after $0.35\\ \\text{m}$: $v = \\sqrt{2(8.92)(0.35)} = 2.50\\ \\text{m s}^{-1}$.\n- Distance to rest under deceleration $\\mu_{\\text{d}} g$: $d = \\dfrac{2.50^2}{2 \\times 0.28 \\times 9.8} = 1.14\\ \\text{m}$.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "- Since $s = \\dfrac{\\lambda D}{d}$, a smaller slit separation $d$ increases the fringe separation $s$.\n- With a fixed absolute uncertainty $\\Delta s$ from the ruler, the fractional (relative) uncertainty $\\dfrac{\\Delta s}{s}$ will decrease.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Horizontal axis variable for a straight line",
-    "marks": [
-     "MP1"
+    "finalAnswerLatex": "(a) Ratio of two forces, so units cancel; (b) $4.2\\ \\text{N}$; (c) $1.14\\ \\text{m}$",
+    "msNotes": "In (b), full substitution or an answer to 2 or more significant figures must be shown for MP2. In (c), ECF is allowed from MP1; marks are awarded from only one alternative method.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-May-P2-TZ3-Q2",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 2,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 5,
+    "msFile": "IB Physics SL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (SL) · Q2",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 6,
+    "topic": 16,
+    "subtopic": "C.5",
+    "secondarySubtopics": [
+      "C.2"
     ],
-    "contentLatex": "Since $s = (\\lambda D)\\,\\dfrac{1}{d}$ with $\\lambda$ and $D$ constant, plot $\\dfrac{1}{d}$ (or $\\dfrac{D}{d}$) on the horizontal axis.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Rounding wavelength and absolute uncertainty",
-    "marks": [
-     "MP1",
-     "MP2"
+    "archetype": "Doppler Effect",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q2_p5_fig1.png",
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q2_p5_fig2.png",
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q2_p6_fig1.png"
     ],
-    "contentLatex": "- Absolute uncertainty: $\\Delta\\lambda = 0.05 \\times 611.089\\ \\text{nm} = 30.55\\ \\text{nm} \\approx \\pm 30\\ \\text{nm}$ (1 significant figure).\n- Round $\\lambda$ to the same decimal place (tens place) as the uncertainty: $\\lambda = (610 \\pm 30)\\ \\text{nm}$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) Measure distance across multiple maxima and divide by the number of fringe intervals; (b) smaller $d$ increases $s$, so fractional uncertainty in $s$ decreases; (c)(i) $\\dfrac{1}{d}$; (c)(ii) $\\lambda = (610 \\pm 30)\\ \\text{nm}$",
-  "msNotes": "In (a), do not accept answers that refer to changing the ruler to another measuring device. In (b), do not award MP2 without correct MP1 except when applying ECF from MP1. In (c)(i), allow D/d. In (c)(ii), MP1 is awarded for obtaining the uncertainty to any number of s.f., with ECF for rounding to matching s.f."
- },
- {
-  "id": "phys-sl-2025-May-P2-TZ3-Q1",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 1,
-  "pdfFile": "IB Physics SL Paper 2 TZ3 May 2025.pdf",
-  "pdfPage": 4,
-  "msFile": "IB Physics SL Paper 2 TZ3 May 2025 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2025 May P2 TZ3 (SL) · Q1",
-  "section": "B",
-  "calculator": true,
-  "questionType": "short",
-  "marks": 6,
-  "topic": 14,
-  "subtopic": "A.2",
-  "secondarySubtopics": [
-   "A.3",
-   "A.1"
-  ],
-  "archetype": "Friction, Equilibrium & Inclined Planes",
-  "difficulty": "Easy",
-  "diagramImages": [
-   "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q1_p4_fig1.png"
-  ],
-  "hasDiagram": true,
-  "statementLatex": "A box of mass $1.2\\ \\text{kg}$ is lying at rest on a surface. The coefficient of static friction between the box and the surface is $0.36$ and the coefficient of dynamic friction between the box and the surface is $0.28$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 1,
-    "promptLatex": "Outline why the coefficients of friction have no units."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "Show that the minimum force needed to accelerate the box is about $4\\ \\text{N}$."
-   },
-   {
-    "label": "(c)",
-    "marks": 3,
-    "promptLatex": "A force of $14.0\\ \\text{N}$ acts on the box for $0.35\\ \\text{m}$ as shown in the diagram. The force is then removed and the box continues to move. The box comes to rest after a further displacement $d$.\n\nDetermine $d$."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Dimensionless nature of friction coefficient",
-    "marks": [
-     "MP1"
+    "hasDiagram": true,
+    "statementLatex": "Graph 1 shows the variation of particle displacement $d$ with position $x$ for a travelling sound wave.\n\nGraph 2 shows the variation of particle displacement $d$ with time $t$ for the same travelling sound wave.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 2,
+        "promptLatex": "State the wavelength and the period of the sound wave."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 1,
+        "promptLatex": "Calculate the speed of the sound wave."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The Doppler effect applies to both sound and light waves.\n\nA car is moving at constant velocity $v$ between two sources of sound as shown in the diagram. The sources emit sound at $440\\ \\text{Hz}$ and at $540\\ \\text{Hz}$. The driver hears both sounds at the same frequency.\n\nExplain which frequency is emitted by source A."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "The spectrum of light received from a galaxy shows a peak at a wavelength of $659.0\\ \\text{nm}$. The peak corresponds to an atomic transition in the hydrogen atom that emits a wavelength of $656.1\\ \\text{nm}$ when observed in a laboratory on Earth.\n\nCalculate the velocity of the galaxy with respect to Earth."
+      }
     ],
-    "contentLatex": "A coefficient of friction is a ratio of two forces ($\\mu = \\dfrac{F_{\\text{f}}}{R}$ or $\\dfrac{F_{\\text{f}}}{N}$), so the units of force cancel out.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Minimum force to overcome static friction",
-    "marks": [
-     "MP1",
-     "MP2"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Reading wavelength and period from the graphs",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- From Graph 1, $5$ full wavelengths span $3.4\\ \\text{m}$ (or $1$ cycle is just under $0.7\\ \\text{m}$), giving $\\lambda = 0.68\\ \\text{m}$ (accepted range $0.67\\text{–}0.70\\ \\text{m}$).\n- From Graph 2, one complete cycle takes $T = 0.002\\ \\text{s}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Calculating wave speed",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "$$v = \\frac{\\lambda}{T} = \\frac{0.68}{0.002} = 340\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Identifying the frequency of source A",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Source A emits **$440\\ \\text{Hz}$** because the car is moving towards source A, so the apparent wavelength decreases and the frequency heard by the driver from source A is higher (while the frequency heard from source B is lower).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Recessional speed of the galaxy",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Using the Doppler shift formula for light:\n\n$$\\frac{v}{c} = \\frac{\\Delta\\lambda}{\\lambda} = \\frac{659.0 \\times 10^{-9} - 656.1 \\times 10^{-9}}{656.1 \\times 10^{-9}} = 0.00442$$\n\n$$v = 0.00442 \\times 3.00 \\times 10^8 = 1.33 \\times 10^6\\ \\text{m s}^{-1}$$ (or $0.00442c$, moving away from Earth).",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Use the static friction coefficient $\\mu_{\\text{s}} = 0.36$:\n\n$$F_{\\text{s, max}} = \\mu_{\\text{s}} mg = 0.36 \\times 1.2 \\times 9.8 = 0.36 \\times 11.76 = 4.2\\ \\text{N} \\approx 4\\ \\text{N}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)",
-    "title": "Determining stopping distance $d$",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
+    "finalAnswerLatex": "(a)(i) $\\lambda = 0.68\\ \\text{m}$, $T = 0.002\\ \\text{s}$; (a)(ii) $340\\ \\text{m s}^{-1}$; (b)(i) $440\\ \\text{Hz}$; (b)(ii) $1.33 \\times 10^6\\ \\text{m s}^{-1}$ (or $0.00442c$)",
+    "msNotes": "In (a)(i), accept 0.67-0.70 m for wavelength. In (a)(ii), allow ECF from (a)(i) and accept 335-350 m s^-1.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-May-P2-TZ3-Q3",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 3,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 7,
+    "msFile": "IB Physics SL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (SL) · Q3",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 9,
+    "topic": 18,
+    "subtopic": "E.3",
+    "secondarySubtopics": [
+      "E.1",
+      "A.2"
     ],
-    "contentLatex": "**Alternative 1 (Work-energy):**\n- Dynamic friction: $F_{\\text{f}} = \\mu_{\\text{d}} mg = 0.28 \\times 1.2 \\times 9.8 = 3.29\\ \\text{N}$.\n- Net work done while the $14.0\\ \\text{N}$ force acts over $0.35\\ \\text{m}$: $W = (14.0 - 3.29) \\times 0.35 = 3.75\\ \\text{J}$.\n- This kinetic energy is dissipated by friction over distance $d$: $d = \\dfrac{3.75}{3.29} = 1.14\\ \\text{m}$ ($\\approx 1.1\\ \\text{m}$).\n\n**Alternative 2 (Kinematics):**\n- Acceleration during the $0.35\\ \\text{m}$ push: $a = \\dfrac{14.0 - 0.28 \\times 1.2 \\times 9.8}{1.2} = 8.92\\ \\text{m s}^{-2}$.\n- Speed after $0.35\\ \\text{m}$: $v = \\sqrt{2(8.92)(0.35)} = 2.50\\ \\text{m s}^{-1}$.\n- Distance to rest under deceleration $\\mu_{\\text{d}} g$: $d = \\dfrac{2.50^2}{2 \\times 0.28 \\times 9.8} = 1.14\\ \\text{m}$.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) Ratio of two forces, so units cancel; (b) $4.2\\ \\text{N}$; (c) $1.14\\ \\text{m}$",
-  "msNotes": "In (b), full substitution or an answer to 2 or more significant figures must be shown for MP2. In (c), ECF is allowed from MP1; marks are awarded from only one alternative method."
- },
- {
-  "id": "phys-sl-2025-May-P2-TZ3-Q2",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 2,
-  "pdfFile": "IB Physics SL Paper 2 TZ3 May 2025.pdf",
-  "pdfPage": 5,
-  "msFile": "IB Physics SL Paper 2 TZ3 May 2025 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2025 May P2 TZ3 (SL) · Q2",
-  "section": "B",
-  "calculator": true,
-  "questionType": "short",
-  "marks": 6,
-  "topic": 16,
-  "subtopic": "C.5",
-  "secondarySubtopics": [
-   "C.2"
-  ],
-  "archetype": "Doppler Effect",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q2_p5_fig1.png",
-   "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q2_p5_fig2.png",
-   "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q2_p6_fig1.png"
-  ],
-  "hasDiagram": true,
-  "statementLatex": "Graph 1 shows the variation of particle displacement $d$ with position $x$ for a travelling sound wave.\n\nGraph 2 shows the variation of particle displacement $d$ with time $t$ for the same travelling sound wave.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 2,
-    "promptLatex": "State the wavelength and the period of the sound wave."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 1,
-    "promptLatex": "Calculate the speed of the sound wave."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "The Doppler effect applies to both sound and light waves.\n\nA car is moving at constant velocity $v$ between two sources of sound as shown in the diagram. The sources emit sound at $440\\ \\text{Hz}$ and at $540\\ \\text{Hz}$. The driver hears both sounds at the same frequency.\n\nExplain which frequency is emitted by source A."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "The spectrum of light received from a galaxy shows a peak at a wavelength of $659.0\\ \\text{nm}$. The peak corresponds to an atomic transition in the hydrogen atom that emits a wavelength of $656.1\\ \\text{nm}$ when observed in a laboratory on Earth.\n\nCalculate the velocity of the galaxy with respect to Earth."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Reading wavelength and period from the graphs",
-    "marks": [
-     "MP1",
-     "MP2"
+    "archetype": "Binding Energy & Mass Defect",
+    "difficulty": "Medium",
+    "diagramImages": [],
+    "hasDiagram": false,
+    "statementLatex": "A stationary isotope of ${}_{88}\\text{Ra}$ (Radium) decays into $\\text{Rn}$ (Radon) and an alpha particle.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Identify the proton number of $\\text{Rn}$."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "The following data are available:\n- Atomic mass of $\\text{Ra} = 226.02540\\ \\text{u}$\n- Atomic mass of $\\text{Rn} = 222.01757\\ \\text{u}$\n- Mass of $\\alpha = 4.00260\\ \\text{u}$\n\nShow that the energy released in this decay is about $5\\ \\text{MeV}$."
+      },
+      {
+        "label": "(a)(iii)",
+        "marks": 2,
+        "promptLatex": "Show that about $98\\%$ of the energy released is carried by the alpha particle."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 2,
+        "promptLatex": "In an experiment performed by Geiger, Marsden and Rutherford to investigate the atomic structure, alpha particles were directed into a thin metal foil.\n\nDescribe two observations of this experiment."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Outline how the experiment was interpreted."
+      }
     ],
-    "contentLatex": "- From Graph 1, $5$ full wavelengths span $3.4\\ \\text{m}$ (or $1$ cycle is just under $0.7\\ \\text{m}$), giving $\\lambda = 0.68\\ \\text{m}$ (accepted range $0.67\\text{–}0.70\\ \\text{m}$).\n- From Graph 2, one complete cycle takes $T = 0.002\\ \\text{s}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Calculating wave speed",
-    "marks": [
-     "MP1"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Proton number of Radon",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "An alpha particle has $2$ protons, so by charge conservation $Z_{\\text{Rn}} = 88 - 2 = 86$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Energy released from mass defect",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1:**\n- Mass defect: $\\Delta m = 226.02540 - 222.01757 - 4.00260 = 0.00523\\ \\text{u}$.\n- Energy released: $E = 0.00523 \\times 931.5 = 4.87\\ \\text{MeV} \\approx 5\\ \\text{MeV}$.\n\n**Alternative 2:**\n- Initial rest energy $= 226.02540 \\times 931.5 = 210542.66\\ \\text{MeV}$; final rest energy $= (222.01757 + 4.00260) \\times 931.5 = 210537.79\\ \\text{MeV}$.\n- Difference: $E = 210542.66 - 210537.79 = 4.87\\ \\text{MeV}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(iii)",
+        "title": "Fraction of kinetic energy carried by the alpha particle",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Since the radium nucleus is initially stationary, conservation of momentum gives equal magnitudes of momentum: $p_{\\alpha} = p_{\\text{Rn}}$.\n- Using $E_{\\text{K}} = \\dfrac{p^2}{2m}$, the ratio of kinetic energies is $\\dfrac{E_{\\text{K},\\alpha}}{E_{\\text{K, Rn}}} = \\dfrac{m_{\\text{Rn}}}{m_{\\alpha}} \\approx \\dfrac{222}{4}$, so the fraction carried by the alpha particle is $\\dfrac{222}{226} = 0.982 \\approx 98\\%$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Observations of Geiger-Marsden-Rutherford experiment",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any **two** of:\n- Most alpha particles passed straight through the foil (undeflected).\n- Some alpha particles were scattered (deviated) from their original path.\n- A few alpha particles bounced back (scattered through angles greater than $90^{\\circ}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Interpretation of the scattering results",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The atom consists mostly of empty space with a small, dense nucleus (postulated at the centre).\n- The nucleus is positively charged (causing electrostatic repulsion of the alpha particles).",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "$$v = \\frac{\\lambda}{T} = \\frac{0.68}{0.002} = 340\\ \\text{m s}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Identifying the frequency of source A",
-    "marks": [
-     "MP1"
+    "finalAnswerLatex": "(a)(i) $86$; (a)(ii) $4.87\\ \\text{MeV}$; (a)(iii) $\\dfrac{222}{226} = 0.982$ ($98\\%$); (b)(i) most pass straight through, some deviate, a few bounce back; (b)(ii) small, dense, positively charged nucleus",
+    "msNotes": "In (a)(ii), full substitution or an answer to at least 2 significant figures must be shown.",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-May-P2-TZ3-Q4",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 4,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 9,
+    "msFile": "IB Physics SL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (SL) · Q4",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 5,
+    "topic": 17,
+    "subtopic": "D.1",
+    "archetype": "Gravitational Force, Field Strength & Orbits",
+    "difficulty": "Easy",
+    "diagramImages": [],
+    "hasDiagram": false,
+    "statementLatex": "Earth orbits the Sun at an average distance of $1.50 \\times 10^8\\ \\text{km}$.\n\nThe mass of the Sun is $2.0 \\times 10^{30}\\ \\text{kg}$.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "Calculate the gravitational field strength of the Sun at a distance of $1.50 \\times 10^8\\ \\text{km}$ from its centre."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "The orbital speed of Earth around the Sun is not constant.\n\nState Kepler's first law of orbital motion."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 2,
+        "promptLatex": "Explain why the kinetic energy of Earth changes as it orbits the Sun."
+      }
     ],
-    "contentLatex": "Source A emits **$440\\ \\text{Hz}$** because the car is moving towards source A, so the apparent wavelength decreases and the frequency heard by the driver from source A is higher (while the frequency heard from source B is lower).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Recessional speed of the galaxy",
-    "marks": [
-     "MP1",
-     "MP2"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Gravitational field strength of the Sun",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Convert distance to metres: $r = 1.50 \\times 10^8\\ \\text{km} = 1.50 \\times 10^{11}\\ \\text{m}$.\n\n$$g = \\frac{GM}{r^2} = \\frac{6.67 \\times 10^{-11} \\times 2.0 \\times 10^{30}}{(1.50 \\times 10^{11})^2} = 0.0059\\ \\text{N kg}^{-1}\\ \\text{(or m s}^{-2}\\text{)}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Kepler's first law",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "A planet orbits a star in an elliptical path with the Sun (star) at one of the foci.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Why Earth's kinetic energy varies",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1 (Force component):**\n- Because the orbit is elliptical, the gravitational force has a component parallel to Earth's velocity (creating tangential acceleration/deceleration).\n- When this component is in the direction of velocity, work is done on Earth and its kinetic energy increases (and vice versa).\n\n**Alternative 2 (Kepler's second law):**\n- By Kepler's second law, the line joining Earth and the Sun sweeps out equal areas in equal times.\n- Therefore Earth moves slower (has less kinetic energy) when further from the Sun and faster when closer.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "Using the Doppler shift formula for light:\n\n$$\\frac{v}{c} = \\frac{\\Delta\\lambda}{\\lambda} = \\frac{659.0 \\times 10^{-9} - 656.1 \\times 10^{-9}}{656.1 \\times 10^{-9}} = 0.00442$$\n\n$$v = 0.00442 \\times 3.00 \\times 10^8 = 1.33 \\times 10^6\\ \\text{m s}^{-1}$$ (or $0.00442c$, moving away from Earth).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) $\\lambda = 0.68\\ \\text{m}$, $T = 0.002\\ \\text{s}$; (a)(ii) $340\\ \\text{m s}^{-1}$; (b)(i) $440\\ \\text{Hz}$; (b)(ii) $1.33 \\times 10^6\\ \\text{m s}^{-1}$ (or $0.00442c$)",
-  "msNotes": "In (a)(i), accept 0.67-0.70 m for wavelength. In (a)(ii), allow ECF from (a)(i) and accept 335-350 m s^-1."
- },
- {
-  "id": "phys-sl-2025-May-P2-TZ3-Q3",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 3,
-  "pdfFile": "IB Physics SL Paper 2 TZ3 May 2025.pdf",
-  "pdfPage": 7,
-  "msFile": "IB Physics SL Paper 2 TZ3 May 2025 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2025 May P2 TZ3 (SL) · Q3",
-  "section": "B",
-  "calculator": true,
-  "questionType": "short",
-  "marks": 9,
-  "topic": 18,
-  "subtopic": "E.3",
-  "secondarySubtopics": [
-   "E.1",
-   "A.2"
-  ],
-  "archetype": "Binding Energy & Mass Defect",
-  "difficulty": "Medium",
-  "diagramImages": [],
-  "hasDiagram": false,
-  "statementLatex": "A stationary isotope of ${}_{88}\\text{Ra}$ (Radium) decays into $\\text{Rn}$ (Radon) and an alpha particle.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "Identify the proton number of $\\text{Rn}$."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "The following data are available:\n- Atomic mass of $\\text{Ra} = 226.02540\\ \\text{u}$\n- Atomic mass of $\\text{Rn} = 222.01757\\ \\text{u}$\n- Mass of $\\alpha = 4.00260\\ \\text{u}$\n\nShow that the energy released in this decay is about $5\\ \\text{MeV}$."
-   },
-   {
-    "label": "(a)(iii)",
-    "marks": 2,
-    "promptLatex": "Show that about $98\\%$ of the energy released is carried by the alpha particle."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 2,
-    "promptLatex": "In an experiment performed by Geiger, Marsden and Rutherford to investigate the atomic structure, alpha particles were directed into a thin metal foil.\n\nDescribe two observations of this experiment."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "Outline how the experiment was interpreted."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Proton number of Radon",
-    "marks": [
-     "MP1"
+    "finalAnswerLatex": "(a) $0.0059\\ \\text{N kg}^{-1}$ (or $5.9 \\times 10^{-3}\\ \\text{m s}^{-2}$); (b)(i) elliptical orbit with the Sun at one focus; (b)(ii) tangential component of gravitational force changes speed / equal areas in equal times",
+    "msNotes": "",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-May-P2-TZ3-Q5",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 5,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 10,
+    "msFile": "IB Physics SL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (SL) · Q5",
+    "section": "B",
+    "calculator": true,
+    "questionType": "short",
+    "marks": 4,
+    "topic": 17,
+    "subtopic": "D.2",
+    "archetype": "Charge, Coulomb's Law & Electric Fields",
+    "difficulty": "Medium",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q5_p10_fig1.png"
     ],
-    "contentLatex": "An alpha particle has $2$ protons, so by charge conservation $Z_{\\text{Rn}} = 88 - 2 = 86$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Energy released from mass defect",
-    "marks": [
-     "MP1",
-     "MP2"
+    "hasDiagram": true,
+    "statementLatex": "Two positive electric charges of magnitudes $q$ and $4q$ are a distance $d$ apart, along a line $\\text{L}$, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)",
+        "marks": 2,
+        "promptLatex": "$\\text{X}$ is a point along $\\text{L}$ where the electric field $E$ due to the charges is zero.\n\nShow that $\\text{X}$ is at a distance $\\dfrac{2}{3}d$ from the largest charge."
+      },
+      {
+        "label": "(b)(i)",
+        "marks": 1,
+        "promptLatex": "A negative charge $\\text{N}$ is placed stationary at $\\text{X}$.\n\n$\\text{N}$ is just displaced along $\\text{L}$, closer to $q$, and released.\n\nExplain the subsequent motion of $\\text{N}$."
+      },
+      {
+        "label": "(b)(ii)",
+        "marks": 1,
+        "promptLatex": "$\\text{N}$ is just displaced upwards, perpendicularly to $\\text{L}$, and released.\n\nExplain the subsequent motion of $\\text{N}$."
+      }
     ],
-    "contentLatex": "**Alternative 1:**\n- Mass defect: $\\Delta m = 226.02540 - 222.01757 - 4.00260 = 0.00523\\ \\text{u}$.\n- Energy released: $E = 0.00523 \\times 931.5 = 4.87\\ \\text{MeV} \\approx 5\\ \\text{MeV}$.\n\n**Alternative 2:**\n- Initial rest energy $= 226.02540 \\times 931.5 = 210542.66\\ \\text{MeV}$; final rest energy $= (222.01757 + 4.00260) \\times 931.5 = 210537.79\\ \\text{MeV}$.\n- Difference: $E = 210542.66 - 210537.79 = 4.87\\ \\text{MeV}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(iii)",
-    "title": "Fraction of kinetic energy carried by the alpha particle",
-    "marks": [
-     "MP1",
-     "MP2"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)",
+        "title": "Finding the null point $\\text{X}$",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "**Alternative 1:**\n- At $\\text{X}$, the field magnitudes are equal and opposite: $\\dfrac{k(4q)}{r_1^2} = \\dfrac{kq}{r_2^2}$, which gives $r_1 = 2r_2$.\n- Since $r_1 + r_2 = d$, substituting $r_2 = \\dfrac{1}{2}r_1$ gives $\\dfrac{3}{2}r_1 = d$, so $r_1 = \\dfrac{2}{3}d$.\n\n**Alternative 2:**\n- Let $x$ be the distance from $4q$ to $\\text{X}$, so the distance from $q$ is $d - x$.\n- Setting $\\dfrac{k(4q)}{x^2} = \\dfrac{kq}{(d-x)^2}$ gives $\\dfrac{2}{x} = \\dfrac{1}{d-x} \\Rightarrow 2d - 2x = x \\Rightarrow x = \\dfrac{2}{3}d$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(i)",
+        "title": "Motion after displacement along $\\text{L}$",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Closer to $q$, the attraction towards $q$ exceeds the attraction towards $4q$, so there is a net force towards $q$ and $\\text{N}$ accelerates to the right (towards $q$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)(ii)",
+        "title": "Motion after perpendicular displacement",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Both positive charges attract the negative charge $\\text{N}$, so the vertical components of force point downwards; the net force is downwards towards $\\text{L}$, so $\\text{N}$ returns towards the axis (and continues to oscillate around $\\text{X}$).",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "- Since the radium nucleus is initially stationary, conservation of momentum gives equal magnitudes of momentum: $p_{\\alpha} = p_{\\text{Rn}}$.\n- Using $E_{\\text{K}} = \\dfrac{p^2}{2m}$, the ratio of kinetic energies is $\\dfrac{E_{\\text{K},\\alpha}}{E_{\\text{K, Rn}}} = \\dfrac{m_{\\text{Rn}}}{m_{\\alpha}} \\approx \\dfrac{222}{4}$, so the fraction carried by the alpha particle is $\\dfrac{222}{226} = 0.982 \\approx 98\\%$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Observations of Geiger-Marsden-Rutherford experiment",
-    "marks": [
-     "MP1",
-     "MP2"
+    "finalAnswerLatex": "(a) $r_1 = \\dfrac{2}{3}d$; (b)(i) net force towards $q$, accelerates to the right; (b)(ii) net force downwards, returns towards axis (oscillates about $\\text{X}$)",
+    "msNotes": "",
+    "syllabus2025Fit": "native"
+  },
+  {
+    "id": "phys-sl-2025-May-P2-TZ3-Q6",
+    "level": "SL",
+    "syllabus": "2025",
+    "year": 2025,
+    "session": "May",
+    "paper": "P2",
+    "tz": "TZ3",
+    "qnum": 6,
+    "pdfFile": "IB Physics SL Paper 2 TZ3 May 2025.pdf",
+    "pdfPage": 11,
+    "msFile": "IB Physics SL Paper 2 TZ3 May 2025 markscheme.pdf",
+    "subject": "physics",
+    "sourceType": "past-paper",
+    "msAvailable": true,
+    "source": "2025 May P2 TZ3 (SL) · Q6",
+    "section": "B",
+    "calculator": true,
+    "questionType": "extended",
+    "marks": 20,
+    "topic": 15,
+    "subtopic": "B.1",
+    "secondarySubtopics": [
+      "A.2",
+      "C.1"
     ],
-    "contentLatex": "Any **two** of:\n- Most alpha particles passed straight through the foil (undeflected).\n- Some alpha particles were scattered (deviated) from their original path.\n- A few alpha particles bounced back (scattered through angles greater than $90^{\\circ}$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Interpretation of the scattering results",
-    "marks": [
-     "MP1",
-     "MP2"
+    "archetype": "Conduction & Black-Body Radiation",
+    "difficulty": "Hard",
+    "diagramImages": [
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q6_p11_fig1.png",
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q6_p13_fig1.png",
+      "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q6_p14_fig1.png"
     ],
-    "contentLatex": "- The atom consists mostly of empty space with a small, dense nucleus (postulated at the centre).\n- The nucleus is positively charged (causing electrostatic repulsion of the alpha particles).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) $86$; (a)(ii) $4.87\\ \\text{MeV}$; (a)(iii) $\\dfrac{222}{226} = 0.982$ ($98\\%$); (b)(i) most pass straight through, some deviate, a few bounce back; (b)(ii) small, dense, positively charged nucleus",
-  "msNotes": "In (a)(ii), full substitution or an answer to at least 2 significant figures must be shown."
- },
- {
-  "id": "phys-sl-2025-May-P2-TZ3-Q4",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 4,
-  "pdfFile": "IB Physics SL Paper 2 TZ3 May 2025.pdf",
-  "pdfPage": 9,
-  "msFile": "IB Physics SL Paper 2 TZ3 May 2025 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2025 May P2 TZ3 (SL) · Q4",
-  "section": "B",
-  "calculator": true,
-  "questionType": "short",
-  "marks": 5,
-  "topic": 17,
-  "subtopic": "D.1",
-  "archetype": "Gravitational Force, Field Strength & Orbits",
-  "difficulty": "Easy",
-  "diagramImages": [],
-  "hasDiagram": false,
-  "statementLatex": "Earth orbits the Sun at an average distance of $1.50 \\times 10^8\\ \\text{km}$.\n\nThe mass of the Sun is $2.0 \\times 10^{30}\\ \\text{kg}$.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "Calculate the gravitational field strength of the Sun at a distance of $1.50 \\times 10^8\\ \\text{km}$ from its centre."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "The orbital speed of Earth around the Sun is not constant.\n\nState Kepler's first law of orbital motion."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 2,
-    "promptLatex": "Explain why the kinetic energy of Earth changes as it orbits the Sun."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Gravitational field strength of the Sun",
-    "marks": [
-     "MP1",
-     "MP2"
+    "hasDiagram": true,
+    "statementLatex": "A cylindrical cork of height $H$ and cross-sectional area $A$ is floating stationary in water. Its depth below the water surface is $D$, as shown in the diagram.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "marks": 1,
+        "promptLatex": "Draw and label the forces acting on the cork."
+      },
+      {
+        "label": "(a)(ii)",
+        "marks": 2,
+        "promptLatex": "Show that\n\n$$\\frac{D}{H} = \\frac{\\rho_{\\text{c}}}{\\rho_{\\text{w}}}$$\n\nwhere $\\rho_{\\text{c}}$ is the density of the cork and $\\rho_{\\text{w}}$ is the density of water."
+      },
+      {
+        "label": "(b)",
+        "marks": 2,
+        "promptLatex": "The cork is displaced downward by a force. It is then released and it oscillates.\n\nOutline why the cork undergoes simple harmonic motion."
+      },
+      {
+        "label": "(c)(i)",
+        "marks": 2,
+        "promptLatex": "Explain why the density of most substances in a solid state is larger than its density in a liquid state."
+      },
+      {
+        "label": "(c)(ii)",
+        "marks": 1,
+        "promptLatex": "Water shows an anomaly with respect to what is stated in (c)(i).\n\nGraph 1 shows the variation with temperature of the density of water between $-100\\ {}^{\\circ}\\text{C}$ and $100\\ {}^{\\circ}\\text{C}$. Graph 2 shows the same graph enlarged for the range $0$ to $10\\ {}^{\\circ}\\text{C}$.\n\nIdentify the temperature at which water has its maximum density."
+      },
+      {
+        "label": "(d)(i)",
+        "marks": 2,
+        "promptLatex": "An icebreaking ship is designed to withstand a collision with an iceberg, a large partially submerged body of ice freely floating in water. The designers model the shape of the iceberg as a cylinder with an approximate cross-sectional area of $4200\\ \\text{m}^2$ and height above sea level of $32\\ \\text{m}$.\n\nThe following data are available:\n- $\\rho_{\\text{ice}} = 920\\ \\text{kg m}^{-3}$\n- $\\rho_{\\text{seawater}} = 1030\\ \\text{kg m}^{-3}$\n\nShow that the mass of the iceberg is about $1.2 \\times 10^9\\ \\text{kg}$."
+      },
+      {
+        "label": "(d)(ii)",
+        "marks": 2,
+        "promptLatex": "The designers assume that the mass of the ship is about $\\dfrac{1}{40}$ the mass of the iceberg and is moving at $12\\ \\text{m s}^{-1}$ when it collides with the iceberg. They stick together after the collision.\n\nCalculate the speed of the ship after the collision."
+      },
+      {
+        "label": "(e)(i)",
+        "marks": 2,
+        "promptLatex": "Ice in a still lake will usually form in a single layer on the surface.\n\nOn a winter day, the surface of a lake is frozen. The temperature of the air above the lake is $-6.0\\ {}^{\\circ}\\text{C}$. The layer of ice frozen on the surface of the lake has a thickness of $1.9\\ \\text{cm}$.\n\nThe thermal conductivity of ice is $2.3\\ \\text{W m}^{-1}\\text{ K}^{-1}$. Calculate the rate per unit area at which thermal energy leaves the lake by conduction through the ice layer."
+      },
+      {
+        "label": "(e)(ii)",
+        "marks": 3,
+        "promptLatex": "The depth of water below the ice is $22\\ \\text{m}$ and its average initial temperature is $2.0\\ {}^{\\circ}\\text{C}$. Estimate the minimum thermal energy per unit area that must be removed to freeze all the water in the lake.\n\nThe following data are available:\n- Specific heat capacity of water $= 4.2 \\times 10^3\\ \\text{J kg}^{-1}\\text{ K}^{-1}$\n- Latent heat of fusion of water $= 3.3 \\times 10^5\\ \\text{J kg}^{-1}$\n- $\\rho_{\\text{water}} = 1000\\ \\text{kg m}^{-3}$"
+      },
+      {
+        "label": "(e)(iii)",
+        "marks": 1,
+        "promptLatex": "Layers of ice on lakes do not grow thicker than a small percentage of the lake's depth even when the exterior temperature remains constant below the freezing point for some time.\n\nExplain how the rate calculated in (e)(i) changes as the layer of ice grows thicker."
+      },
+      {
+        "label": "(e)(iv)",
+        "marks": 2,
+        "promptLatex": "Discuss why the anomaly in the value of the density of water supports life in water on Earth."
+      }
     ],
-    "contentLatex": "Convert distance to metres: $r = 1.50 \\times 10^8\\ \\text{km} = 1.50 \\times 10^{11}\\ \\text{m}$.\n\n$$g = \\frac{GM}{r^2} = \\frac{6.67 \\times 10^{-11} \\times 2.0 \\times 10^{30}}{(1.50 \\times 10^{11})^2} = 0.0059\\ \\text{N kg}^{-1}\\ \\text{(or m s}^{-2}\\text{)}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Kepler's first law",
-    "marks": [
-     "MP1"
+    "options": [],
+    "steps": [
+      {
+        "part": "(a)(i)",
+        "title": "Free-body diagram of the floating cork",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "Draw a downward arrow labelled **weight** (or $mg$ or $F_{\\text{g}}$) and an equal-length upward arrow labelled **buoyancy** (or upthrust).",
+        "gdcTip": null
+      },
+      {
+        "part": "(a)(ii)",
+        "title": "Deriving the submerged fraction",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Weight of the cork: $W = \\rho_{\\text{c}} A H g$; buoyant force (weight of displaced water): $F_{\\text{b}} = \\rho_{\\text{w}} A D g$.\n- Since the cork is in equilibrium, $\\rho_{\\text{c}} A H g = \\rho_{\\text{w}} A D g$, which simplifies to $\\dfrac{D}{H} = \\dfrac{\\rho_{\\text{c}}}{\\rho_{\\text{w}}}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(b)",
+        "title": "Condition for simple harmonic motion",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any **two** of:\n- When displaced downwards and released, the buoyant force (upthrust) increases and exceeds the weight.\n- The net restoring force (and acceleration) is proportional to the displacement from equilibrium ($a \\propto -x$ or $a = -\\omega^2 x$).\n- The net force (and acceleration) is in the opposite direction to displacement / directed towards equilibrium.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(i)",
+        "title": "Density of solids versus liquids",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- In most substances, molecules/atoms/particles are packed closer together in the solid state, so the solid occupies a smaller volume than the liquid.\n- Having the same mass in a smaller volume (more mass per unit volume) gives a larger density.",
+        "gdcTip": null
+      },
+      {
+        "part": "(c)(ii)",
+        "title": "Temperature of maximum water density",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "From Graph 2, the peak density occurs at $4\\ {}^{\\circ}\\text{C}$ (accepted range $3.9\\text{–}4.1\\ {}^{\\circ}\\text{C}$, or $277\\ \\text{K}$).",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(i)",
+        "title": "Estimating the mass of the iceberg",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- Using the floating relation $\\dfrac{D}{H} = \\dfrac{\\rho_{\\text{ice}}}{\\rho_{\\text{seawater}}}$ with $D = H - 32$:\n\n$$\\frac{H - 32}{H} = \\frac{920}{1030} \\implies H = 300\\ \\text{m}\\ \\text{(or } D = 268\\ \\text{m)}$$\n\n- Mass: $m = \\rho_{\\text{ice}} A H = 920 \\times 4200 \\times 300 = 1.16 \\times 10^9\\ \\text{kg} \\approx 1.2 \\times 10^9\\ \\text{kg}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(d)(ii)",
+        "title": "Inelastic collision speed",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "By conservation of momentum, let $m$ be the mass of the iceberg so the ship's mass is $\\dfrac{1}{40}m$:\n\n$$\\frac{1}{40}m(12) = \\left(\\frac{1}{40}m + m\\right)v$$\n\n$$v = \\frac{12}{41} = 0.29\\ \\text{m s}^{-1}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(i)",
+        "title": "Rate of thermal conduction per unit area",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "- The water immediately beneath the ice is at $0\\ {}^{\\circ}\\text{C}$, so $\\Delta T = 0 - (-6.0) = 6.0\\ {}^{\\circ}\\text{C}$ ($6.0\\ \\text{K}$).\n- Using thermal conduction across thickness $\\Delta x = 0.019\\ \\text{m}$:\n\n$$\\frac{\\Delta Q}{\\Delta t\\,A} = \\frac{k\\,\\Delta T}{\\Delta x} = \\frac{2.3 \\times 6.0}{0.019} \\approx 730\\ \\text{W m}^{-2}$$",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(ii)",
+        "title": "Thermal energy per unit area to freeze the lake",
+        "marks": [
+          "MP1",
+          "MP2",
+          "MP3"
+        ],
+        "contentLatex": "- Mass of water per unit area: $\\dfrac{m}{A} = \\rho_{\\text{water}} h = 1000 \\times 22 = 22\\,000\\ \\text{kg m}^{-2}$, with $\\Delta T = 2.0\\ {}^{\\circ}\\text{C}$.\n- Cooling to $0\\ {}^{\\circ}\\text{C}$: $\\dfrac{Q_1}{A} = \\dfrac{mc\\Delta T}{A} = 22\\,000 \\times 4.2 \\times 10^3 \\times 2.0 = 1.85 \\times 10^8\\ \\text{J m}^{-2}$.\n- Freezing at $0\\ {}^{\\circ}\\text{C}$: $\\dfrac{Q_2}{A} = \\dfrac{mL}{A} = 22\\,000 \\times 3.3 \\times 10^5 = 7.26 \\times 10^9\\ \\text{J m}^{-2}$.\n- Total thermal energy per unit area: $\\dfrac{Q}{A} = 1.85 \\times 10^8 + 7.26 \\times 10^9 \\approx 7.4 \\times 10^9\\ \\text{J m}^{-2}$.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(iii)",
+        "title": "Effect of thicker ice on conduction rate",
+        "marks": [
+          "MP1"
+        ],
+        "contentLatex": "As the ice layer grows thicker ($\\Delta x$ increases), the rate of thermal energy transfer decreases.",
+        "gdcTip": null
+      },
+      {
+        "part": "(e)(iv)",
+        "title": "Biological significance of water's density anomaly",
+        "marks": [
+          "MP1",
+          "MP2"
+        ],
+        "contentLatex": "Any **two** of:\n- Ice is less dense than liquid water so it floats at the surface (if solid water were denser, ice would sink; also water at $4\\ {}^{\\circ}\\text{C}$ sinks to the bottom).\n- The surface ice layer isolates the water below it to maintain conditions above freezing.\n- This insulates the lake and prevents the lake from freezing completely from bottom to top, allowing aquatic life to survive.",
+        "gdcTip": null
+      }
     ],
-    "contentLatex": "A planet orbits a star in an elliptical path with the Sun (star) at one of the foci.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Why Earth's kinetic energy varies",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "**Alternative 1 (Force component):**\n- Because the orbit is elliptical, the gravitational force has a component parallel to Earth's velocity (creating tangential acceleration/deceleration).\n- When this component is in the direction of velocity, work is done on Earth and its kinetic energy increases (and vice versa).\n\n**Alternative 2 (Kepler's second law):**\n- By Kepler's second law, the line joining Earth and the Sun sweeps out equal areas in equal times.\n- Therefore Earth moves slower (has less kinetic energy) when further from the Sun and faster when closer.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $0.0059\\ \\text{N kg}^{-1}$ (or $5.9 \\times 10^{-3}\\ \\text{m s}^{-2}$); (b)(i) elliptical orbit with the Sun at one focus; (b)(ii) tangential component of gravitational force changes speed / equal areas in equal times",
-  "msNotes": ""
- },
- {
-  "id": "phys-sl-2025-May-P2-TZ3-Q5",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 5,
-  "pdfFile": "IB Physics SL Paper 2 TZ3 May 2025.pdf",
-  "pdfPage": 10,
-  "msFile": "IB Physics SL Paper 2 TZ3 May 2025 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2025 May P2 TZ3 (SL) · Q5",
-  "section": "B",
-  "calculator": true,
-  "questionType": "short",
-  "marks": 4,
-  "topic": 17,
-  "subtopic": "D.2",
-  "archetype": "Charge, Coulomb's Law & Electric Fields",
-  "difficulty": "Medium",
-  "diagramImages": [
-   "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q5_p10_fig1.png"
-  ],
-  "hasDiagram": true,
-  "statementLatex": "Two positive electric charges of magnitudes $q$ and $4q$ are a distance $d$ apart, along a line $\\text{L}$, as shown in the diagram.",
-  "parts": [
-   {
-    "label": "(a)",
-    "marks": 2,
-    "promptLatex": "$\\text{X}$ is a point along $\\text{L}$ where the electric field $E$ due to the charges is zero.\n\nShow that $\\text{X}$ is at a distance $\\dfrac{2}{3}d$ from the largest charge."
-   },
-   {
-    "label": "(b)(i)",
-    "marks": 1,
-    "promptLatex": "A negative charge $\\text{N}$ is placed stationary at $\\text{X}$.\n\n$\\text{N}$ is just displaced along $\\text{L}$, closer to $q$, and released.\n\nExplain the subsequent motion of $\\text{N}$."
-   },
-   {
-    "label": "(b)(ii)",
-    "marks": 1,
-    "promptLatex": "$\\text{N}$ is just displaced upwards, perpendicularly to $\\text{L}$, and released.\n\nExplain the subsequent motion of $\\text{N}$."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)",
-    "title": "Finding the null point $\\text{X}$",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "**Alternative 1:**\n- At $\\text{X}$, the field magnitudes are equal and opposite: $\\dfrac{k(4q)}{r_1^2} = \\dfrac{kq}{r_2^2}$, which gives $r_1 = 2r_2$.\n- Since $r_1 + r_2 = d$, substituting $r_2 = \\dfrac{1}{2}r_1$ gives $\\dfrac{3}{2}r_1 = d$, so $r_1 = \\dfrac{2}{3}d$.\n\n**Alternative 2:**\n- Let $x$ be the distance from $4q$ to $\\text{X}$, so the distance from $q$ is $d - x$.\n- Setting $\\dfrac{k(4q)}{x^2} = \\dfrac{kq}{(d-x)^2}$ gives $\\dfrac{2}{x} = \\dfrac{1}{d-x} \\Rightarrow 2d - 2x = x \\Rightarrow x = \\dfrac{2}{3}d$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(i)",
-    "title": "Motion after displacement along $\\text{L}$",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Closer to $q$, the attraction towards $q$ exceeds the attraction towards $4q$, so there is a net force towards $q$ and $\\text{N}$ accelerates to the right (towards $q$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)(ii)",
-    "title": "Motion after perpendicular displacement",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Both positive charges attract the negative charge $\\text{N}$, so the vertical components of force point downwards; the net force is downwards towards $\\text{L}$, so $\\text{N}$ returns towards the axis (and continues to oscillate around $\\text{X}$).",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a) $r_1 = \\dfrac{2}{3}d$; (b)(i) net force towards $q$, accelerates to the right; (b)(ii) net force downwards, returns towards axis (oscillates about $\\text{X}$)",
-  "msNotes": ""
- },
- {
-  "id": "phys-sl-2025-May-P2-TZ3-Q6",
-  "level": "SL",
-  "syllabus": "2025",
-  "year": 2025,
-  "session": "May",
-  "paper": "P2",
-  "tz": "TZ3",
-  "qnum": 6,
-  "pdfFile": "IB Physics SL Paper 2 TZ3 May 2025.pdf",
-  "pdfPage": 11,
-  "msFile": "IB Physics SL Paper 2 TZ3 May 2025 markscheme.pdf",
-  "subject": "physics",
-  "sourceType": "past-paper",
-  "msAvailable": true,
-  "source": "2025 May P2 TZ3 (SL) · Q6",
-  "section": "B",
-  "calculator": true,
-  "questionType": "extended",
-  "marks": 20,
-  "topic": 15,
-  "subtopic": "B.1",
-  "secondarySubtopics": [
-   "A.2",
-   "C.1"
-  ],
-  "archetype": "Conduction & Black-Body Radiation",
-  "difficulty": "Hard",
-  "diagramImages": [
-   "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q6_p11_fig1.png",
-   "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q6_p13_fig1.png",
-   "assets/pages/physics/phys-sl-2025-May-P2-TZ3_Q6_p14_fig1.png"
-  ],
-  "hasDiagram": true,
-  "statementLatex": "A cylindrical cork of height $H$ and cross-sectional area $A$ is floating stationary in water. Its depth below the water surface is $D$, as shown in the diagram.",
-  "parts": [
-   {
-    "label": "(a)(i)",
-    "marks": 1,
-    "promptLatex": "Draw and label the forces acting on the cork."
-   },
-   {
-    "label": "(a)(ii)",
-    "marks": 2,
-    "promptLatex": "Show that\n\n$$\\frac{D}{H} = \\frac{\\rho_{\\text{c}}}{\\rho_{\\text{w}}}$$\n\nwhere $\\rho_{\\text{c}}$ is the density of the cork and $\\rho_{\\text{w}}$ is the density of water."
-   },
-   {
-    "label": "(b)",
-    "marks": 2,
-    "promptLatex": "The cork is displaced downward by a force. It is then released and it oscillates.\n\nOutline why the cork undergoes simple harmonic motion."
-   },
-   {
-    "label": "(c)(i)",
-    "marks": 2,
-    "promptLatex": "Explain why the density of most substances in a solid state is larger than its density in a liquid state."
-   },
-   {
-    "label": "(c)(ii)",
-    "marks": 1,
-    "promptLatex": "Water shows an anomaly with respect to what is stated in (c)(i).\n\nGraph 1 shows the variation with temperature of the density of water between $-100\\ {}^{\\circ}\\text{C}$ and $100\\ {}^{\\circ}\\text{C}$. Graph 2 shows the same graph enlarged for the range $0$ to $10\\ {}^{\\circ}\\text{C}$.\n\nIdentify the temperature at which water has its maximum density."
-   },
-   {
-    "label": "(d)(i)",
-    "marks": 2,
-    "promptLatex": "An icebreaking ship is designed to withstand a collision with an iceberg, a large partially submerged body of ice freely floating in water. The designers model the shape of the iceberg as a cylinder with an approximate cross-sectional area of $4200\\ \\text{m}^2$ and height above sea level of $32\\ \\text{m}$.\n\nThe following data are available:\n- $\\rho_{\\text{ice}} = 920\\ \\text{kg m}^{-3}$\n- $\\rho_{\\text{seawater}} = 1030\\ \\text{kg m}^{-3}$\n\nShow that the mass of the iceberg is about $1.2 \\times 10^9\\ \\text{kg}$."
-   },
-   {
-    "label": "(d)(ii)",
-    "marks": 2,
-    "promptLatex": "The designers assume that the mass of the ship is about $\\dfrac{1}{40}$ the mass of the iceberg and is moving at $12\\ \\text{m s}^{-1}$ when it collides with the iceberg. They stick together after the collision.\n\nCalculate the speed of the ship after the collision."
-   },
-   {
-    "label": "(e)(i)",
-    "marks": 2,
-    "promptLatex": "Ice in a still lake will usually form in a single layer on the surface.\n\nOn a winter day, the surface of a lake is frozen. The temperature of the air above the lake is $-6.0\\ {}^{\\circ}\\text{C}$. The layer of ice frozen on the surface of the lake has a thickness of $1.9\\ \\text{cm}$.\n\nThe thermal conductivity of ice is $2.3\\ \\text{W m}^{-1}\\text{ K}^{-1}$. Calculate the rate per unit area at which thermal energy leaves the lake by conduction through the ice layer."
-   },
-   {
-    "label": "(e)(ii)",
-    "marks": 3,
-    "promptLatex": "The depth of water below the ice is $22\\ \\text{m}$ and its average initial temperature is $2.0\\ {}^{\\circ}\\text{C}$. Estimate the minimum thermal energy per unit area that must be removed to freeze all the water in the lake.\n\nThe following data are available:\n- Specific heat capacity of water $= 4.2 \\times 10^3\\ \\text{J kg}^{-1}\\text{ K}^{-1}$\n- Latent heat of fusion of water $= 3.3 \\times 10^5\\ \\text{J kg}^{-1}$\n- $\\rho_{\\text{water}} = 1000\\ \\text{kg m}^{-3}$"
-   },
-   {
-    "label": "(e)(iii)",
-    "marks": 1,
-    "promptLatex": "Layers of ice on lakes do not grow thicker than a small percentage of the lake's depth even when the exterior temperature remains constant below the freezing point for some time.\n\nExplain how the rate calculated in (e)(i) changes as the layer of ice grows thicker."
-   },
-   {
-    "label": "(e)(iv)",
-    "marks": 2,
-    "promptLatex": "Discuss why the anomaly in the value of the density of water supports life in water on Earth."
-   }
-  ],
-  "options": [],
-  "steps": [
-   {
-    "part": "(a)(i)",
-    "title": "Free-body diagram of the floating cork",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "Draw a downward arrow labelled **weight** (or $mg$ or $F_{\\text{g}}$) and an equal-length upward arrow labelled **buoyancy** (or upthrust).",
-    "gdcTip": null
-   },
-   {
-    "part": "(a)(ii)",
-    "title": "Deriving the submerged fraction",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- Weight of the cork: $W = \\rho_{\\text{c}} A H g$; buoyant force (weight of displaced water): $F_{\\text{b}} = \\rho_{\\text{w}} A D g$.\n- Since the cork is in equilibrium, $\\rho_{\\text{c}} A H g = \\rho_{\\text{w}} A D g$, which simplifies to $\\dfrac{D}{H} = \\dfrac{\\rho_{\\text{c}}}{\\rho_{\\text{w}}}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(b)",
-    "title": "Condition for simple harmonic motion",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "Any **two** of:\n- When displaced downwards and released, the buoyant force (upthrust) increases and exceeds the weight.\n- The net restoring force (and acceleration) is proportional to the displacement from equilibrium ($a \\propto -x$ or $a = -\\omega^2 x$).\n- The net force (and acceleration) is in the opposite direction to displacement / directed towards equilibrium.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(i)",
-    "title": "Density of solids versus liquids",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- In most substances, molecules/atoms/particles are packed closer together in the solid state, so the solid occupies a smaller volume than the liquid.\n- Having the same mass in a smaller volume (more mass per unit volume) gives a larger density.",
-    "gdcTip": null
-   },
-   {
-    "part": "(c)(ii)",
-    "title": "Temperature of maximum water density",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "From Graph 2, the peak density occurs at $4\\ {}^{\\circ}\\text{C}$ (accepted range $3.9\\text{–}4.1\\ {}^{\\circ}\\text{C}$, or $277\\ \\text{K}$).",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(i)",
-    "title": "Estimating the mass of the iceberg",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- Using the floating relation $\\dfrac{D}{H} = \\dfrac{\\rho_{\\text{ice}}}{\\rho_{\\text{seawater}}}$ with $D = H - 32$:\n\n$$\\frac{H - 32}{H} = \\frac{920}{1030} \\implies H = 300\\ \\text{m}\\ \\text{(or } D = 268\\ \\text{m)}$$\n\n- Mass: $m = \\rho_{\\text{ice}} A H = 920 \\times 4200 \\times 300 = 1.16 \\times 10^9\\ \\text{kg} \\approx 1.2 \\times 10^9\\ \\text{kg}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(d)(ii)",
-    "title": "Inelastic collision speed",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "By conservation of momentum, let $m$ be the mass of the iceberg so the ship's mass is $\\dfrac{1}{40}m$:\n\n$$\\frac{1}{40}m(12) = \\left(\\frac{1}{40}m + m\\right)v$$\n\n$$v = \\frac{12}{41} = 0.29\\ \\text{m s}^{-1}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(i)",
-    "title": "Rate of thermal conduction per unit area",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "- The water immediately beneath the ice is at $0\\ {}^{\\circ}\\text{C}$, so $\\Delta T = 0 - (-6.0) = 6.0\\ {}^{\\circ}\\text{C}$ ($6.0\\ \\text{K}$).\n- Using thermal conduction across thickness $\\Delta x = 0.019\\ \\text{m}$:\n\n$$\\frac{\\Delta Q}{\\Delta t\\,A} = \\frac{k\\,\\Delta T}{\\Delta x} = \\frac{2.3 \\times 6.0}{0.019} \\approx 730\\ \\text{W m}^{-2}$$",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(ii)",
-    "title": "Thermal energy per unit area to freeze the lake",
-    "marks": [
-     "MP1",
-     "MP2",
-     "MP3"
-    ],
-    "contentLatex": "- Mass of water per unit area: $\\dfrac{m}{A} = \\rho_{\\text{water}} h = 1000 \\times 22 = 22\\,000\\ \\text{kg m}^{-2}$, with $\\Delta T = 2.0\\ {}^{\\circ}\\text{C}$.\n- Cooling to $0\\ {}^{\\circ}\\text{C}$: $\\dfrac{Q_1}{A} = \\dfrac{mc\\Delta T}{A} = 22\\,000 \\times 4.2 \\times 10^3 \\times 2.0 = 1.85 \\times 10^8\\ \\text{J m}^{-2}$.\n- Freezing at $0\\ {}^{\\circ}\\text{C}$: $\\dfrac{Q_2}{A} = \\dfrac{mL}{A} = 22\\,000 \\times 3.3 \\times 10^5 = 7.26 \\times 10^9\\ \\text{J m}^{-2}$.\n- Total thermal energy per unit area: $\\dfrac{Q}{A} = 1.85 \\times 10^8 + 7.26 \\times 10^9 \\approx 7.4 \\times 10^9\\ \\text{J m}^{-2}$.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(iii)",
-    "title": "Effect of thicker ice on conduction rate",
-    "marks": [
-     "MP1"
-    ],
-    "contentLatex": "As the ice layer grows thicker ($\\Delta x$ increases), the rate of thermal energy transfer decreases.",
-    "gdcTip": null
-   },
-   {
-    "part": "(e)(iv)",
-    "title": "Biological significance of water's density anomaly",
-    "marks": [
-     "MP1",
-     "MP2"
-    ],
-    "contentLatex": "Any **two** of:\n- Ice is less dense than liquid water so it floats at the surface (if solid water were denser, ice would sink; also water at $4\\ {}^{\\circ}\\text{C}$ sinks to the bottom).\n- The surface ice layer isolates the water below it to maintain conditions above freezing.\n- This insulates the lake and prevents the lake from freezing completely from bottom to top, allowing aquatic life to survive.",
-    "gdcTip": null
-   }
-  ],
-  "finalAnswerLatex": "(a)(i) Weight downwards, buoyancy upwards; (a)(ii) $\\dfrac{D}{H} = \\dfrac{\\rho_{\\text{c}}}{\\rho_{\\text{w}}}$; (b) restoring force proportional and opposite to displacement; (c)(i) particles closer in solids so smaller volume for same mass; (c)(ii) $4\\ {}^{\\circ}\\text{C}$; (d)(i) $1.16 \\times 10^9\\ \\text{kg}$; (d)(ii) $0.29\\ \\text{m s}^{-1}$; (e)(i) $730\\ \\text{W m}^{-2}$; (e)(ii) $7.4 \\times 10^9\\ \\text{J m}^{-2}$; (e)(iii) rate decreases; (e)(iv) ice floats and insulates liquid water below so lakes do not freeze solid",
-  "msNotes": "In (a)(i), allow any sensible identification of the forces (e.g. mg or F_g), but do not allow 'gravity' for weight. In (c)(ii), allow 3.9 °C to 4.1 °C or Kelvin with unit (277 K). In (d)(i), full substitution or answer to 3 or more s.f. must be shown."
- }
+    "finalAnswerLatex": "(a)(i) Weight downwards, buoyancy upwards; (a)(ii) $\\dfrac{D}{H} = \\dfrac{\\rho_{\\text{c}}}{\\rho_{\\text{w}}}$; (b) restoring force proportional and opposite to displacement; (c)(i) particles closer in solids so smaller volume for same mass; (c)(ii) $4\\ {}^{\\circ}\\text{C}$; (d)(i) $1.16 \\times 10^9\\ \\text{kg}$; (d)(ii) $0.29\\ \\text{m s}^{-1}$; (e)(i) $730\\ \\text{W m}^{-2}$; (e)(ii) $7.4 \\times 10^9\\ \\text{J m}^{-2}$; (e)(iii) rate decreases; (e)(iv) ice floats and insulates liquid water below so lakes do not freeze solid",
+    "msNotes": "In (a)(i), allow any sensible identification of the forces (e.g. mg or F_g), but do not allow 'gravity' for weight. In (c)(ii), allow 3.9 °C to 4.1 °C or Kelvin with unit (277 K). In (d)(i), full substitution or answer to 3 or more s.f. must be shown.",
+    "syllabus2025Fit": "native"
+  }
 ]
