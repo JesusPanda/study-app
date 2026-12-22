@@ -4,7 +4,7 @@ An interactive multi-subject **IB Diploma Programme** study platform deployed on
 
 ## Links
 
-- **Live Website (IBfolio):** https://mathfolio-k7x4m9.pages.dev/
+- **Live Website (IBfolio):** https://ibfolio.pages.dev/
 - **Backup Branch (Original Mathfolio v1):** `backup/mathfolio-v1` (tag `v1-mathfolio-backup`)
 - **Rolling Backup Branch (Pre-Merge `main`):** `backup/previous-main` (automatically updated on every `main` push by GitHub Actions)
 - **IB Resource Archive (Google Drive):** https://drive.google.com/drive/folders/1gAtiXRnqy_wGXg-dBhtZ12BHP7S_x_4k?usp=sharing
@@ -127,7 +127,7 @@ Pushes to `main` (excluding docs, `.github/CODEOWNERS`, `raw_batches/**`, and `t
 
 1. Force-updates the rolling `backup/previous-main` branch to the exact commit `main` was on before the push (leaving `backup/mathfolio-v1` untouched).
 2. Rebuilds question bundles (`python build_bundle.py`) and `_worker.js` (`cd server && npm ci && npm run build`) in CI, then stages only production files into `dist/`.
-3. Deploys `dist/` to Cloudflare Pages (`mathfolio-k7x4m9`, branch `main`) and runs a live smoke check against `/` and `POST /api/session`.
+3. Deploys `dist/` to Cloudflare Pages (`ibfolio`, branch `main`) and runs a live smoke check against `/` and `POST /api/session`.
 
 **Required Repository Secrets** (`Settings → Secrets and variables → Actions`):
 - `CLOUDFLARE_API_TOKEN` — Cloudflare API token with **Cloudflare Pages: Edit** permission
