@@ -5,7 +5,7 @@
   },
   "scripts": {
     "build": "esbuild production.mjs --bundle --format=esm --platform=browser --target=es2022 --minify --outfile=../_worker.js",
-    "test": "node test.mjs && NODE_PATH=./node_modules node ../tests/progress.cjs"
+    "test": "node test.mjs && NODE_PATH=./node_modules node ../tests/progress.cjs && NODE_PATH=./node_modules node ../tests/mocks.cjs"
   },
   "devDependencies": {
     "playwright-core": "1.66.0"

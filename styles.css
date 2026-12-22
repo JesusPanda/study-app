@@ -736,12 +736,75 @@ body:not(.home) .contribute,.focusing #scope-banner {display:none}
 .options button:hover,.options button[aria-pressed=true] {border-color:var(--accent);background:var(--inset)}
 .options button.correct {color:var(--aqua);background:var(--aqua-bg);border-color:var(--teal)}
 .options button.wrong {color:var(--coral);background:var(--coral-bg);border-color:var(--coral)}
+/* Mocks 2027 */
+nav .mocks-tab {display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:550;color:var(--muted);text-decoration:none;white-space:nowrap}
+nav .mocks-tab:hover {color:var(--accent)}
+#syllabus .mocks-link {display:flex;align-items:center;gap:11px;margin:2px 0;padding:9px 10px;border-radius:9px;color:var(--body);font-size:14px;line-height:1.35;text-decoration:none}
+#syllabus .mocks-link:hover {background:var(--canvas)}
+.sr-only {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#mocks-card:not(:empty) {margin-top:22px}
+.mocks-card {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 28px;padding:clamp(18px,2.2vw,26px)}
+.mocks-card>div:first-child {flex:1 1 260px}
+.mocks-card .pill {margin-bottom:8px}
+.mocks-card p,.mocks-head p {margin-top:5px;color:var(--muted);line-height:1.55}
+.mock-links,.mock-title,.mock-actions,.mocks-foot {display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.mocks-head {margin:12px 0 22px}
+.mocks-head h1 {font-size:clamp(27px,3.4vw,38px);letter-spacing:-.045em;line-height:1.12}
+.mocks-head .btn {margin-top:16px}
+.mock-list fieldset {display:flex;align-items:center;gap:14px;padding:13px 16px;position:relative}
+.mock-list fieldset+fieldset {border-top:1px solid var(--line)}
+.mock-list fieldset>div:not(.segments) {flex:1;min-width:0;font-size:15px;line-height:1.35}
+.mock-list small,.mock-topics small {display:block;font-size:12.5px;font-weight:400;color:var(--muted);margin-top:3px}
+.mock-list .subject-icon {width:36px;height:36px;border-radius:10px;flex:none}
+.mock-list .subject-icon .icon {width:21px;height:21px}
+.segments {display:flex;flex:none;background:var(--inset);padding:4px;border-radius:10px;gap:3px}
+.segments label {position:relative;cursor:pointer}
+.segments input {position:absolute;inset:0;opacity:0;margin:0;width:100%;height:100%;cursor:pointer}
+.segments span {display:block;min-width:44px;text-align:center;padding:8px 10px;border-radius:7px;font-size:13px;font-weight:650;color:var(--muted)}
+.segments label:hover span {background:var(--surface)}
+.segments input:checked+span {background:var(--primary);color:var(--on-primary);box-shadow:var(--shadow)}
+.segments input[value=""]:checked+span {background:var(--surface);color:var(--ink)}
+.segments input:focus-visible+span {outline:3px solid var(--focus);outline-offset:2px}
+.mocks-foot {position:sticky;bottom:0;justify-content:flex-end;margin-top:22px;padding:14px 0;background:var(--canvas);border-top:1px solid var(--line);z-index:2}
+.mocks-foot [role=status] {margin-right:auto;font-size:13px;font-weight:600;color:var(--muted)}
+.mock-panels {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:18px;align-items:start}
+.mock-topics {padding:20px;scroll-margin-top:calc(var(--bar) + 14px);overflow-wrap:anywhere}
+.mock-topics:focus {outline:none}
+#landing .mock-title h2 {font-size:21px;margin-right:4px}
+.mock-topics>p,.mock-plan p {margin-top:10px;font-size:13.5px;line-height:1.5;color:var(--muted)}
+.mock-topics [role=radiogroup] {display:grid;gap:8px;margin-top:14px}
+.mock-mode {display:flex;gap:11px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:14px;cursor:pointer}
+.mock-mode:hover {background:var(--canvas)}
+.mock-mode:has(:checked) {border-color:var(--accent);background:var(--tint)}
+.mock-topics input {width:17px;height:17px;margin:1px 0 0;accent-color:var(--accent);flex:none;cursor:pointer}
+.mock-plan {margin-top:14px}
+.mock-plan summary {gap:5px;margin-top:10px;font-size:13px;font-weight:600;color:var(--accent)}
+.mock-plan summary .icon {width:15px;height:15px}
+.mock-plan [open] summary .icon {transform:rotate(90deg)}
+.mock-names,.mock-names ul {list-style:none;margin:0;padding:0}
+.mock-names {margin-top:12px;font-size:13.5px;line-height:1.5}
+.mock-names>li+li {margin-top:10px}
+.mock-names ul li {padding:3px 0;color:var(--muted)}
+.mock-topics>small {margin-top:16px}
+.mock-tree {margin-top:14px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.mock-error:not(:empty) {color:var(--coral)}
+.mock-actions {margin-top:16px}
+.mock-exams {padding:20px;margin-bottom:18px}
+.mock-exams>p {margin-top:6px;font-size:13.5px;color:var(--muted)}
+.mock-exams>div:last-child {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:18px 28px;margin-top:16px}
+.mock-exams h3 {font-size:14px;letter-spacing:0;margin-bottom:6px}
+.mock-exams ul {list-style:none;margin:0;padding:0}
+.mock-exams li {display:grid;grid-template-columns:auto 1fr;gap:1px 12px;padding:8px 12px;border-left:3px solid var(--accent);font-size:13.5px;line-height:1.45}
+.mock-exams li+li {margin-top:6px}
+.mock-exams time {grid-row:span 2;font-variant-numeric:tabular-nums;font-weight:600}
+.mock-exams li span {color:var(--muted)}
+.mock-guest {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:18px}
 @media(max-width:1100px) {
-  nav button {font-size:13px;gap:5px}
+  nav button,nav .mocks-tab {font-size:13px;gap:5px}
   .subject-grid:has(>:nth-child(3)) {gap:12px}
 }
 @media(min-width:931px) and (max-width:1030px) {
-  nav button span[data-icon] {display:none}
+  nav button span[data-icon],nav .mocks-tab span[data-icon] {display:none}
   header {padding-inline:18px}
 }
 @media(max-width:900px) {
@@ -752,6 +815,15 @@ body:not(.home) .contribute,.focusing #scope-banner {display:none}
   #sidebar {overflow:auto}
   #sidebar>* {flex-shrink:0}
   #syllabus {overflow:visible}
+}
+@media(max-width:740px) {
+  nav .mocks-tab {display:none}
+}
+@media(max-width:480px) {
+  .mock-list fieldset {flex-wrap:wrap;gap:10px 12px}
+  .mock-list .segments {width:100%}
+  .mock-list .segments label {flex:1}
+  .mocks-card>.btn {width:100%}
 }
 @media(max-width:680px) {
   .home header {padding-inline:14px;gap:8px}

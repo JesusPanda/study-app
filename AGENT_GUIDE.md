@@ -46,6 +46,7 @@ IBfolio renders **HL mode** as **SL Core + HL Extensions on top**:
 - Tag shared SL/Core questions with `"level": "SL"` — they automatically appear in **both** SL and HL modes.
 - Tag HL-only questions (AHL subtopics, HL-only Paper 3, or HL-only Paper 1/2 questions) with `"level": "HL"` — they appear only when HL mode is enabled.
 - Check exact valid `subtopic` codes for your subject in `data/subjects.json`.
+- Adding a whole new subject? Add its SL and HL plans to `data/mocks-2027.js` too, then run `node tests/mocks.cjs --plans`.
 
 ## 4. Subject-Specific Fields
 
