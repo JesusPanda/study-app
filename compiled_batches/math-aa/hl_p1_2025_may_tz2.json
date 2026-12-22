@@ -1,0 +1,699 @@
+[
+ {
+  "id": "math-aa-hl-2025-May-P1-TZ2-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P1 TZ2 · Q2",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 2,
+  "section": "A",
+  "marks": 5,
+  "calculator": false,
+  "topic": 3,
+  "subtopic": "AHL 3.15",
+  "archetype": "Coincident, Parallel, Intersecting & Skew Lines",
+  "difficulty": "Easy",
+  "pdfFile": "2025-May-P1-TZ2.pdf",
+  "pdfPage": 5,
+  "msFile": "2025-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The line $L_1$ is defined by the Cartesian equation $\\dfrac{x-1}2=\\dfrac{y+2}3=z$. A second line $L_2$ is defined by $\\boldsymbol r=\\begin{pmatrix}0\\\\4\\\\-8\\end{pmatrix}+t\\begin{pmatrix}1\\\\0\\\\2\\end{pmatrix}$, where $t\\in\\mathbb{R}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find a vector equation of $L_1$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find the coordinates of the point where $L_1$ and $L_2$ intersect."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Set equal to a parameter",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol r=\\begin{pmatrix}1\\\\-2\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\3\\\\1\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Equate components",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$-2+3\\lambda=4\\Rightarrow\\lambda=2$; then $t=1+2\\lambda=5$ (check: $z$: $2=-8+10$)",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Point",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$(5,4,2)$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $(5,4,2)$",
+  "msNotes": "",
+  "legacySubtopic": "AHL 3.14",
+  "legacyTopic": 3,
+  "remapNote": "Moved from AHL 3.14 (Vector Equation of a Line) to AHL 3.15 (Coincident, Parallel, Intersecting & Skew Lines): that is what most marks assess.",
+  "secondarySubtopics": [
+   "AHL 3.14"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P1-TZ2-Q4",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2025 May P1 TZ2 · Q4",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 4,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 4,
+  "subtopic": "SL 4.11",
+  "archetype": "Conditional Probability & Independence",
+  "difficulty": "Medium",
+  "pdfFile": "2025-May-P1-TZ2.pdf",
+  "pdfPage": 7,
+  "msFile": "2025-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Events $A$ and $B$ are such that $\\mathrm P(A\\cup B)=\\dfrac58$ and $\\mathrm P(A\\cap B')=\\dfrac7{24}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find $\\mathrm P(B)$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Given that events $A$ and $B$ are independent, find $\\mathrm P(A'\\mid B)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Venn diagram / addition",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\mathrm P(A\\cup B)=\\mathrm P(A\\cap B')+\\mathrm P(B)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(B)=\\frac58-\\frac7{24}=\\frac8{24}=\\frac13$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Find $\\mathrm P(A)$ using independence",
+    "marks": [
+     "M1",
+     "(A1)"
+    ],
+    "contentLatex": "$\\mathrm P(A)\\cdot\\frac23=\\frac7{24}\\Rightarrow\\mathrm P(A)=\\frac7{16}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Independence gives $\\mathrm P(A'\\mid B)=\\mathrm P(A')$",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(A'\\mid B)=1-\\frac7{16}=\\frac9{16}$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\frac13$ &nbsp; (b) $\\frac9{16}$",
+  "msNotes": "",
+  "legacySubtopic": "SL 4.6",
+  "legacyTopic": 4,
+  "remapNote": "Moved from SL 4.6 (Venn & Tree Diagrams) to SL 4.11 (Conditional Probability & Independence): that is what most marks assess. From an HL paper, but every part needs only SL content.",
+  "secondarySubtopics": [
+   "SL 4.6"
+  ],
+  "legacyLevel": "HL",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P1-TZ2-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P1 TZ2 · Q7",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 7,
+  "section": "A",
+  "marks": 5,
+  "calculator": false,
+  "topic": 2,
+  "subtopic": "AHL 2.12",
+  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
+  "difficulty": "Medium",
+  "pdfFile": "2025-May-P1-TZ2.pdf",
+  "pdfPage": 10,
+  "msFile": "2025-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "It is given that $x^4+px^3-2x^2+qx-3$ is exactly divisible by $(x+1)^2$. Find the value of $p$ and the value of $q$, where $p,q\\in\\mathbb{R}$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Write as a product of quadratics",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$x^4+px^3-2x^2+qx-3=(x^2+2x+1)(x^2+bx-3)$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Compare coefficients",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$x^2$: $-2=2b+1-3\\Rightarrow b=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Values",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$p=b+2=2$, $q=b-6=-6$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$p=2$, $q=-6$",
+  "msNotes": "Alternatively use $f(-1)=0$ and $f'(-1)=0$.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P1-TZ2-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P1 TZ2 · Q8",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 8,
+  "section": "A",
+  "marks": 8,
+  "calculator": false,
+  "topic": 3,
+  "subtopic": "AHL 3.9",
+  "archetype": "Reciprocal & Inverse Trigonometric Functions",
+  "difficulty": "Hard",
+  "pdfFile": "2025-May-P1-TZ2.pdf",
+  "pdfPage": 11,
+  "msFile": "2025-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the function $f(x)=\\arccos x$ for $-1\\le x\\le1$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Sketch the graph of $y=f(x)$. On your sketch clearly indicate the $y$-intercept and coordinates of the end points."
+   },
+   {
+    "label": "(b)",
+    "marks": 6,
+    "promptLatex": "Solve $\\arccos(x)+\\arccos\\left(x\\sqrt3\\right)=\\dfrac{3\\pi}2$, for $-\\dfrac1{\\sqrt3}\\le x\\le\\dfrac1{\\sqrt3}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Sketch",
+    "marks": [
+     "A2"
+    ],
+    "contentLatex": "Decreasing curve from $(-1,\\pi)$ to $(1,0)$ with $y$-intercept $\\frac\\pi2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Take cosine of both sides; compound angle",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$\\cos(\\arccos x)\\cos\\left(\\arccos x\\sqrt3\\right)-\\sin(\\arccos x)\\sin\\left(\\arccos x\\sqrt3\\right)=\\cos\\frac{3\\pi}2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Use $\\sin(\\arccos u)=\\sqrt{1-u^2}$",
+    "marks": [
+     "A1",
+     "(A1)"
+    ],
+    "contentLatex": "$\\sqrt3x^2-\\sqrt{1-x^2}\\sqrt{1-3x^2}=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Square",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$3x^4=1-4x^2+3x^4\\Rightarrow x=\\pm\\frac12$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Reject",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "For $x=\\frac12$ both arccos values are below $\\frac\\pi2$, so the sum is less than $\\pi$. Hence $x=-\\frac12$ (check: $\\frac{2\\pi}3+\\frac{5\\pi}6=\\frac{3\\pi}2$).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $x=-\\frac12$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.10"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P1-TZ2-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P1 TZ2 · Q9",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 9,
+  "section": "A",
+  "marks": 6,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.15",
+  "archetype": "Proof by Induction & Contradiction",
+  "difficulty": "Medium",
+  "pdfFile": "2025-May-P1-TZ2.pdf",
+  "pdfPage": 12,
+  "msFile": "2025-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Prove by contradiction that $\\dfrac1{x(1-x)}\\ge4$ for $x\\in\\mathbb{R}$, $0<x<1$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Assume the opposite",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Assume $\\dfrac1{x(1-x)}<4$ for some $0<x<1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Sign of the denominator",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$x>0$ and $1-x>0$, so $x(1-x)>0$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Form a quadratic inequality",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$1<4x(1-x)\\Rightarrow4x^2-4x+1<0$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Contradiction",
+    "marks": [
+     "A1",
+     "R1",
+     "AG"
+    ],
+    "contentLatex": "$(2x-1)^2<0$, which is impossible. Hence $\\dfrac1{x(1-x)}\\ge4$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "Proof by contradiction",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P1-TZ2-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P1 TZ2 · Q11",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 11,
+  "section": "B",
+  "marks": 17,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.10",
+  "archetype": "Counting Principles & Extended Binomial",
+  "difficulty": "Hard",
+  "pdfFile": "2025-May-P1-TZ2.pdf",
+  "pdfPage": 14,
+  "msFile": "2025-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the expression $(1+px)(1+qx)^{-1}$, where $p,q\\in\\mathbb{Q}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Find the first four terms in the binomial expansion of $\\sqrt{1+5x}$ in ascending powers of $x$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find the expansion of $(1+px)(1+qx)^{-1}$ in ascending powers of $x$, up to and including the term in $x^2$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "The expansions found in parts (a) and (b) are identical up to the first three terms, for a value of $p$ and a value of $q$. Show that $q=\\frac54$."
+   },
+   {
+    "label": "(d)",
+    "marks": 6,
+    "promptLatex": "The expression $\\dfrac{1+px}{1+qx}$, with $p=\\frac{15}4$ and $q=\\frac54$, can be used as an approximation for $\\sqrt{1+5x}$ where $|x|<\\frac15$. (i) Hence, by finding a suitable value for $x$, find the approximation for $\\sqrt{1.2}$ in the form $\\frac mn$, where $m,n\\in\\mathbb{Z}$. (ii) Now consider the approximation for $\\frac{\\sqrt5}2$. Explain why the approximation for $\\frac{\\sqrt5}2$ is not as accurate as the approximation for $\\sqrt{1.2}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Binomial with $n=\\frac12$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$1+\\frac12(5x)+\\dfrac{\\frac12\\left(-\\frac12\\right)}{2!}(5x)^2+\\dfrac{\\frac12\\left(-\\frac12\\right)\\left(-\\frac32\\right)}{3!}(5x)^3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Simplify",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$1+\\frac52x-\\frac{25}8x^2+\\frac{125}{16}x^3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Expand $(1+qx)^{-1}$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$1-qx+q^2x^2+\\dots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Multiply",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$1+(p-q)x+\\left(q^2-pq\\right)x^2+\\dots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Equate coefficients",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$p-q=\\frac52$ and $q^2-pq=-\\frac{25}8$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Solve",
+    "marks": [
+     "(M1)",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$q(q-p)=-\\frac52q=-\\frac{25}8\\Rightarrow q=\\frac54$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Choose $x$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$1+5x=1.2\\Rightarrow x=\\frac1{25}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Substitute",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{1+\\frac{15}4\\cdot\\frac1{25}}{1+\\frac54\\cdot\\frac1{25}}=\\dfrac{115}{105}=\\dfrac{23}{21}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Compare values of $x$",
+    "marks": [
+     "A1",
+     "R1",
+     "AG"
+    ],
+    "contentLatex": "$\\frac{\\sqrt5}2=\\sqrt{1.25}$ needs $x=\\frac1{20}$, and $\\frac1{20}>\\frac1{25}$ is further from $0$, so the approximation is less accurate.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $1+\\frac52x-\\frac{25}8x^2+\\frac{125}{16}x^3$ &nbsp; (b) $1+(p-q)x+(q^2-pq)x^2$ &nbsp; (d)(i) $\\frac{23}{21}$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P1-TZ2-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P1 TZ2 · Q12",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ2",
+  "qnum": 12,
+  "section": "B",
+  "marks": 19,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.14",
+  "archetype": "De Moivre's Theorem & Roots",
+  "difficulty": "Hard",
+  "pdfFile": "2025-May-P1-TZ2.pdf",
+  "pdfPage": 15,
+  "msFile": "2025-May-P1-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Let $z_1$ and $z_2$ be the square roots of $-1-\\sqrt3i$, where $\\mathrm{Re}(z_1)>0$. Let $z_3$ and $z_4$ be the square roots of $-1+\\sqrt3i$, where $\\mathrm{Re}(z_3)>0$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Solve $z^2=-1-\\sqrt3i$, giving your answers in the form $z=r(\\cos\\theta+i\\sin\\theta)$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Expressing your answers in the form $z=a+bi$, where $a,b\\in\\mathbb{R}$, (i) find $z_1$ and $z_2$; (ii) deduce $z_3$ and $z_4$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "The four roots $z_1,z_2,z_3$ and $z_4$ are represented by the points A, B, C and D respectively on an Argand diagram. (i) Plot the points A, B, C and D on an Argand diagram. (ii) Find the area of the polygon formed by these four points."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "The four roots $z_1,z_2,z_3$ and $z_4$ satisfy the equation $z^4+2z^2+4=0$. The four roots $\\frac1{z_1},\\frac1{z_2},\\frac1{z_3}$ and $\\frac1{z_4}$ satisfy the equation $pw^4+qw^2+r=0$ where $p,q,r\\in\\mathbb{Z}$. Find the value of $p$, $q$ and $r$."
+   },
+   {
+    "label": "(e)",
+    "marks": 4,
+    "promptLatex": "The four roots $\\frac1{z_1},\\frac1{z_2},\\frac1{z_3}$ and $\\frac1{z_4}$ are represented by the points E, F, G and H respectively on an Argand diagram. (i) Find $\\frac1{z_1}$ in the form $z=a+bi$, where $a,b\\in\\mathbb{R}$. (ii) Hence, deduce the area of the polygon formed by these four points."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Modulus-argument form",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$z^2=2\\operatorname{cis}\\left(-\\frac{2\\pi}3+2k\\pi\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "De Moivre",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$z=\\sqrt2\\operatorname{cis}\\left(-\\frac\\pi3\\right)$ or $z=\\sqrt2\\operatorname{cis}\\left(\\frac{2\\pi}3\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Cartesian form",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$z_1=\\frac{\\sqrt2}2-\\frac{\\sqrt6}2i$, $z_2=-\\frac{\\sqrt2}2+\\frac{\\sqrt6}2i$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Conjugates",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$z_3=z_1^*=\\frac{\\sqrt2}2+\\frac{\\sqrt6}2i$, $z_4=z_2^*=-\\frac{\\sqrt2}2-\\frac{\\sqrt6}2i$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Plot",
+    "marks": [
+     "A2"
+    ],
+    "contentLatex": "The four points form a rectangle centred at the origin.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Side lengths",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Width $2\\cdot\\frac{\\sqrt2}2=\\sqrt2$, length $2\\cdot\\frac{\\sqrt6}2=\\sqrt6$; area $\\sqrt{12}=2\\sqrt3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Substitute $z=\\frac1w$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\dfrac1{w^4}+\\dfrac2{w^2}+4=0\\Rightarrow4w^4+2w^2+1=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Values",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$p=4$, $q=2$, $r=1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(i)",
+    "title": "Reciprocal via conjugate",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac1{z_1}=\\dfrac{z_1^*}{|z_1|^2}=\\dfrac{\\frac{\\sqrt2}2+\\frac{\\sqrt6}2i}2=\\dfrac{\\sqrt2}4+\\dfrac{\\sqrt6}4i$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(ii)",
+    "title": "Enlargement by scale factor $\\frac12$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Area $=\\frac{2\\sqrt3}4=\\frac{\\sqrt3}2$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(c)(ii) $2\\sqrt3$ &nbsp; (d) $p=4,q=2,r=1$ &nbsp; (e) $\\frac{\\sqrt2}4+\\frac{\\sqrt6}4i$; $\\frac{\\sqrt3}2$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 1.12",
+   "AHL 1.13",
+   "AHL 2.12"
+  ],
+  "syllabus": "2021"
+ }
+]

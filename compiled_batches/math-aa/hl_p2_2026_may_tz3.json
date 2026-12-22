@@ -1,0 +1,805 @@
+[
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ3-Q1",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2026 May P2 TZ3 · Q1",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ3",
+  "qnum": 1,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.4",
+  "archetype": "Correlation & Regression (y on x)",
+  "difficulty": "Easy",
+  "pdfFile": "2026-May-P2-TZ3.pdf",
+  "pdfPage": 3,
+  "msFile": "2026-May-P2-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Eight students run a $400$-metre race. Their race time, $T$, and the length, $L$, of their legs are shown in the table.\n\n| Leg length ($L$ cm) | $85$ | $82$ | $78$ | $91$ | $76$ | $84$ | $80$ | $88$ |\n|---|---|---|---|---|---|---|---|---|\n| Race time ($T$ seconds) | $65.2$ | $67.3$ | $70.0$ | $60.8$ | $72.5$ | $66.1$ | $68.9$ | $62.4$ |\n\nThe equation of the regression line of $T$ on $L$ for this data can be written in the form $T=aL+b$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the value of $a$ and the value of $b$."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Write down the value of the Pearson's product-moment correlation coefficient, $r$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Use the equation of the regression line of $T$ on $L$ to predict the time of a student with a leg length of $79$ cm."
+   },
+   {
+    "label": "(d)",
+    "marks": 1,
+    "promptLatex": "The equation of the regression line of $L$ on $T$ for this data can be written in the form $L=pT+q$. Find the value of $p$ and the value of $q$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Regression of $T$ on $L$",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$a=-0.767415\\ldots\\approx-0.767$, $b=130.345\\ldots\\approx130$",
+    "gdcTip": "Enter $L$ as the $x$-list and $T$ as the $y$-list, then run linear regression."
+   },
+   {
+    "part": "(b)",
+    "title": "Correlation coefficient",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$r=-0.996248\\ldots\\approx-0.996$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Substitute $L=79$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$T=-0.767415\\ldots(79)+130.345\\ldots=69.7196\\ldots\\approx69.7$ seconds",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Regression of $L$ on $T$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "Swap the lists: $p=-1.29331\\ldots\\approx-1.29$, $q=169.199\\ldots\\approx169$",
+    "gdcTip": "Enter $T$ as the $x$-list and $L$ as the $y$-list."
+   }
+  ],
+  "finalAnswerLatex": "(a) $a=-0.767$, $b=130$; (b) $r=-0.996$; (c) $69.7$ s; (d) $p=-1.29$, $q=169$",
+  "msNotes": "",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ3-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ3 · Q6",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ3",
+  "qnum": 6,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.16",
+  "archetype": "Volumes of Revolution",
+  "difficulty": "Medium",
+  "pdfFile": "2026-May-P2-TZ3.pdf",
+  "pdfPage": 10,
+  "msFile": "2026-May-P2-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2026-May-P2-TZ3_p10.png"
+  ],
+  "statementLatex": "The following graph shows the curve $y=\\sqrt{9\\left(1-\\dfrac{x^2}{4}\\right)}$ for $0\\le x\\le2$. The curve intersects the $y$-axis at the point $(0,a)$.\n\nThe region $R$ is bounded by the curve, the $x$-axis and the $y$-axis. $R$ is rotated through $360^\\circ$ about the $y$-axis to form a solid.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Write down the value of $a$."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "Find the volume of this solid."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "At $x=0$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$a=\\sqrt9=3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Express $x^2$ in terms of $y$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$y^2=9\\left(1-\\dfrac{x^2}{4}\\right)\\Rightarrow x^2=4\\left(1-\\dfrac{y^2}{9}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Volume about the $y$-axis",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$V=\\pi\\displaystyle\\int_0^3 4\\left(1-\\frac{y^2}{9}\\right)\\mathrm dy=4\\pi\\left[y-\\frac{y^3}{27}\\right]_0^3=8\\pi=25.1327\\ldots\\approx25.1$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $a=3$; (b) $8\\pi\\approx25.1$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ3-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ3 · Q7",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ3",
+  "qnum": 7,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "AHL 4.14",
+  "archetype": "Continuous Random Variables (PDF, Mean & Variance)",
+  "difficulty": "Medium",
+  "pdfFile": "2026-May-P2-TZ3.pdf",
+  "pdfPage": 11,
+  "msFile": "2026-May-P2-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The continuous random variable $X$ has a probability density function $f$, given by\n\n$$f(x)=\\begin{cases}\\dfrac34x^2(2-x) & 0\\le x\\le2\\\\[4pt] 0 & \\text{otherwise.}\\end{cases}$$\n\nThe discrete random variable $Y$ is defined as the continuous random variable $X$ rounded to the nearest integer. Hence, $Y$ can only take the value $0$, $1$ or $2$. The probability distribution for $Y$ is given in the following table.\n\n| $y$ | $0$ | $1$ | $2$ |\n|---|---|---|---|\n| $\\mathrm P(Y=y)$ | $a$ | $b$ | $c$ |",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find $\\mathrm P(0.5\\le X<1.5)$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "(i) Write down the value of $b$. (ii) Find the value of $a$ and the value of $c$."
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "Find $\\mathrm E(Y)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Integrate the pdf",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_{0.5}^{1.5}\\frac34x^2(2-x)\\,\\mathrm dx=\\frac{11}{16}=0.6875$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Rounding intervals",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "(i) $Y=1$ when $0.5\\le X<1.5$, so $b=\\dfrac{11}{16}=0.6875$.\n\n(ii) $a=\\displaystyle\\int_0^{0.5}f\\,\\mathrm dx=\\frac{13}{256}\\approx0.0508$, $c=\\displaystyle\\int_{1.5}^2f\\,\\mathrm dx=\\frac{67}{256}\\approx0.262$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Expected value",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm E(Y)=0\\cdot a+1\\cdot\\dfrac{11}{16}+2\\cdot\\dfrac{67}{256}=\\dfrac{155}{128}\\approx1.21$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.6875$; (b) $b=0.6875$, $a=0.0508$, $c=0.262$; (c) $1.21$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ3-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ3 · Q8",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ3",
+  "qnum": 8,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.14",
+  "archetype": "Implicit Differentiation & Related Rates",
+  "difficulty": "Medium",
+  "pdfFile": "2026-May-P2-TZ3.pdf",
+  "pdfPage": 12,
+  "msFile": "2026-May-P2-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2026-May-P2-TZ3_p12.png"
+  ],
+  "statementLatex": "A bowl in the shape of a hemisphere with radius $15$ cm is being filled with water. The water in the bowl has depth $h$ cm and surface radius $r$ cm.\n\nWater is poured into the bowl at a constant rate of $20\\text{ cm}^3$ per minute. The volume of water in the bowl is given by $V=\\dfrac\\pi3\\left(45h^2-h^3\\right)$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $r=\\sqrt{30h-h^2}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "Find the rate of change of $r$ when $h=5$ cm."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Pythagoras in the cross-section",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "The centre of the sphere is $15-h$ above the water surface, so $15^2=r^2+(15-h)^2\\Rightarrow225=r^2+225-30h+h^2\\Rightarrow r^2=30h-h^2$. Since $r>0$, $r=\\sqrt{30h-h^2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Chain rule for $V$ and $r$",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dV}{\\mathrm dt}=\\dfrac\\pi3\\left(90h-3h^2\\right)\\dfrac{\\mathrm dh}{\\mathrm dt}$ and $\\dfrac{\\mathrm dr}{\\mathrm dt}=\\dfrac{30-2h}{2\\sqrt{30h-h^2}}\\dfrac{\\mathrm dh}{\\mathrm dt}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Substitute $h=5$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$20=\\dfrac\\pi3(375)\\dfrac{\\mathrm dh}{\\mathrm dt}\\Rightarrow\\dfrac{\\mathrm dh}{\\mathrm dt}=\\dfrac{4}{25\\pi}=0.050929\\ldots$\n\n$\\dfrac{\\mathrm dr}{\\mathrm dt}=\\dfrac{20}{2\\sqrt{125}}\\times0.050929\\ldots=\\dfrac{8}{25\\pi\\sqrt5}=0.0455528\\ldots\\approx0.0456$ cm per minute",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $\\dfrac{8}{25\\pi\\sqrt5}\\approx0.0456$ cm per minute",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ3-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ3 · Q9",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ3",
+  "qnum": 9,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.10",
+  "archetype": "Counting Principles & Extended Binomial",
+  "difficulty": "Medium",
+  "pdfFile": "2026-May-P2-TZ3.pdf",
+  "pdfPage": 13,
+  "msFile": "2026-May-P2-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Seven girls and three boys sit on a bench in a single row for a group photo.\n\nDetermine the number of possible arrangements of the children, given that",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "no boy sits next to any other boy;"
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "no boy sits next to any other boy **and** no girl sits at an end of the bench."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Place the boys in the gaps between girls",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Arrange the girls: $7!$ ways. This leaves $8$ gaps (including the ends); place the three boys in different gaps in order: ${}^8P_3=336$ ways.\n\nTotal $=336\\times5040=1\\,693\\,440$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Boys at both ends",
+    "marks": [
+     "(A1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "Both end seats are boys: $3\\times2$ ways. Each end boy must have a girl next to him: $7\\times6$ ways. The remaining $6$ children (one boy, five girls) fill the middle $6$ seats; the remaining boy can never be next to an end boy because seats $2$ and $9$ are girls, so they can be arranged in $6!$ ways.\n\nTotal $=3\\times2\\times7\\times6\\times6!=181\\,440$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $1\\,693\\,440$; (b) $181\\,440$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ3-Q10",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2026 May P2 TZ3 · Q10",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ3",
+  "qnum": 10,
+  "section": "B",
+  "marks": 18,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.9",
+  "archetype": "Normal & Inverse Normal",
+  "difficulty": "Medium",
+  "pdfFile": "2026-May-P2-TZ3.pdf",
+  "pdfPage": 14,
+  "msFile": "2026-May-P2-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The waiting time, $T$ minutes, of patients at a clinic can be modelled by a normal distribution with mean $\\mu$ and standard deviation $\\sigma$. The waiting times of all patients are independent of each other.\n\n$3.8\\%$ of the patients have a waiting time of less than $20$ minutes, while $7.3\\%$ of the patients have a waiting time of more than $30$ minutes.\n\nThe doctor at the clinic only sees patients with an appointment. Records show that $82.6\\%$ of patients attend their appointment. The probability of a patient attending their appointment is independent of any other patient.\n\nOn any day, the doctor can see a maximum of $40$ patients. Some patients do not attend their appointments. The clinic decides to allow more than $40$ appointments to be made each day. The clinic aims for a probability of at least $99\\%$ that the doctor sees all the patients who arrive for their appointment.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 7,
+    "promptLatex": "(i) Find the value of $\\mu$ and the value of $\\sigma$. (ii) Hence, find the probability that a patient chosen at random has a waiting time of between $15$ and $22$ minutes."
+   },
+   {
+    "label": "(b)",
+    "marks": 7,
+    "promptLatex": "On a particular day, $20$ patients each made an appointment to see the doctor. (i) Find the probability that at least $13$ of these patients attended their appointment. (ii) Given that at least $13$ of these patients attended their appointment, find the probability that more than $2$ patients did not attend their appointment."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Find the greatest number of appointments that can be made to achieve the clinic's aim."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Standardise both conditions",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$z_1=\\Phi^{-1}(0.038)=-1.77438\\ldots$, $z_2=\\Phi^{-1}(0.927)=1.45380\\ldots$\n\n$\\dfrac{20-\\mu}{\\sigma}=-1.77438\\ldots$, $\\dfrac{30-\\mu}{\\sigma}=1.45380\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Solve",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Subtracting: $\\sigma=\\dfrac{10}{3.22818\\ldots}=3.09771\\ldots\\approx3.10$ min, $\\mu=25.4965\\ldots\\approx25.5$ min",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Probability",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(15<T<22)=0.129152\\ldots\\approx0.129$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Binomial model",
+    "marks": [
+     "(M1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$Y\\sim\\mathrm B(20,0.826)$ is the number attending. $\\mathrm P(Y\\ge13)=1-\\mathrm P(Y\\le12)=0.985473\\ldots\\approx0.985$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Conditional probability",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "More than $2$ not attending means $Y\\le17$.\n\n$\\mathrm P(Y\\le17\\mid Y\\ge13)=\\dfrac{\\mathrm P(13\\le Y\\le17)}{\\mathrm P(Y\\ge13)}=\\dfrac{0.687241\\ldots}{0.985473\\ldots}=0.697372\\ldots\\approx0.697$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Search over $n$",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "With $n$ appointments, $Y\\sim\\mathrm B(n,0.826)$; we need $\\mathrm P(Y\\le40)\\ge0.99$.\n\n$n=41$: $0.999605$; $n=42$: $0.996790$; $n=43$: $0.986503$.\n\nGreatest number of appointments: $n=42$",
+    "gdcTip": "Tabulate $\\mathrm{binomcdf}(n,0.826,40)$ for $n=41,42,43$."
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\mu=25.5$, $\\sigma=3.10$; $0.129$; (b) $0.985$; $0.697$; (c) $42$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 4.8",
+   "SL 4.11"
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ3-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ3 · Q11",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ3",
+  "qnum": 11,
+  "section": "B",
+  "marks": 17,
+  "calculator": true,
+  "topic": 2,
+  "subtopic": "AHL 2.13",
+  "archetype": "Rational Functions (Higher Degree & Oblique Asymptotes)",
+  "difficulty": "Hard",
+  "pdfFile": "2026-May-P2-TZ3.pdf",
+  "pdfPage": 15,
+  "msFile": "2026-May-P2-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The function $f$ is defined by\n\n$$f(x)=\\frac{x^2+bx+c}{x+d},$$\n\nwhere $x\\in\\mathbb R$, $x\\ne-d$ and $b,c,d\\in\\mathbb Z$.\n\nThe graph of $y=f(x)$ has asymptotes $x=3$ and $y=x+7$. The graph of $y=f(x)$ has a local maximum at $x=-3$.\n\nThe equation $|f(x)|=k$ has four solutions.\n\nThe graph of $y=g(x)$ is obtained from the graph of $y=f(x)$ by a translation of $\\begin{pmatrix}2\\\\3\\end{pmatrix}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Write down the value of $d$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Show that $b=4$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Find the value of $c$."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "Sketch the graph of $y=f(x)$ for $-30\\le x\\le30$. Show the values of any axis intercepts and the coordinates of any local maxima and minima, and label the asymptotes."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "Find the range of possible values of $k$."
+   },
+   {
+    "label": "(f)",
+    "marks": 4,
+    "promptLatex": "Find the equations of the vertical asymptotes of $y=\\dfrac{1}{g(x)}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Vertical asymptote",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$x+d=0$ at $x=3$, so $d=-3$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Oblique asymptote",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{x^2+bx+c}{x-3}=x+7+\\dfrac{A}{x-3}$, so $x^2+bx+c=(x+7)(x-3)+A=x^2+4x-21+A$. Comparing coefficients, $b=4$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Derivative at $x=-3$",
+    "marks": [
+     "M1",
+     "A1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f'(x)=\\dfrac{(2x+4)(x-3)-(x^2+4x+c)}{(x-3)^2}$\n\n$f'(-3)=0\\Rightarrow(-2)(-6)-(9-12+c)=0\\Rightarrow12+3-c=0\\Rightarrow c=15$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Key features",
+    "marks": [
+     "A1",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$f(x)=\\dfrac{x^2+4x+15}{x-3}$: two branches approaching the asymptotes $x=3$ and $y=x+7$; local maximum $(-3,-2)$; local minimum $(9,22)$; $y$-intercept $(0,-5)$. There are no $x$-intercepts (the discriminant $16-60<0$).",
+    "gdcTip": "Graph $f$ on $-30\\le x\\le30$ and use the max/min tools."
+   },
+   {
+    "part": "(e)",
+    "title": "Count solutions of $|f(x)|=k$",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "The left branch of $|f|$ has minimum $2$ and the right branch has minimum $22$; each branch gives two solutions only when $k$ is above its minimum. So four solutions when $k>22$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Find $g$",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$g(x)=f(x-2)+3=\\dfrac{(x-2)^2+4(x-2)+15}{x-5}+3=\\dfrac{x^2+11}{x-5}+3=\\dfrac{x^2+3x-4}{x-5}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Zeros of $g$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac1{g(x)}=\\dfrac{x-5}{(x+4)(x-1)}$, so the vertical asymptotes are $x=-4$ and $x=1$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $d=-3$; (c) $c=15$; (d) max $(-3,-2)$, min $(9,22)$, $y$-int $-5$; (e) $k>22$; (f) $x=-4$, $x=1$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 5.6",
+   "SL 2.11"
+  ],
+  "legacySubtopic": "SL 2.8",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.8 (Rational Functions & Asymptotes) to AHL 2.13 (Rational Functions (Higher Degree & Oblique Asymptotes)): that is what most marks assess.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ3-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ3 · Q12",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ3",
+  "qnum": 12,
+  "section": "B",
+  "marks": 18,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.18",
+  "archetype": "Homogeneous & Integrating Factor DEs",
+  "difficulty": "Hard",
+  "pdfFile": "2026-May-P2-TZ3.pdf",
+  "pdfPage": 16,
+  "msFile": "2026-May-P2-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the differential equation $\\dfrac{\\mathrm dy}{\\mathrm dx}=y^3-\\dfrac yx$, for $x,y>0$. It is given that $y=2$ when $x=1$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Use Euler's method with a step length of $0.01$ to find an approximate value of $y$ when $x=1.05$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "By using the substitution $\\dfrac1{y^2}=-2z$, show that the differential equation can be expressed as $\\dfrac{\\mathrm dz}{\\mathrm dx}-\\dfrac{2z}{x}=1$."
+   },
+   {
+    "label": "(c)",
+    "marks": 7,
+    "promptLatex": "Hence, solve the differential equation, giving your answer in the form $y=f(x)$."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Find the domain and range of $f(x)$."
+   },
+   {
+    "label": "(e)",
+    "marks": 1,
+    "promptLatex": "By considering the shape of the graph of $f(x)$, explain whether Euler's method gives an overestimate or underestimate of the value of $y$ when $x=1.05$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Euler iteration",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$y_{n+1}=y_n+0.01\\left(y_n^3-\\dfrac{y_n}{x_n}\\right)$\n\n| $x$ | $1$ | $1.01$ | $1.02$ | $1.03$ | $1.04$ | $1.05$ |\n|---|---|---|---|---|---|---|\n| $y$ | $2$ | $2.06$ | $2.12702$ | $2.20240$ | $2.28784$ | $2.38559$ |\n\n$y(1.05)\\approx2.39$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Differentiate the substitution",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$y^{-2}=-2z\\Rightarrow-2y^{-3}\\dfrac{\\mathrm dy}{\\mathrm dx}=-2\\dfrac{\\mathrm dz}{\\mathrm dx}\\Rightarrow\\dfrac{\\mathrm dz}{\\mathrm dx}=\\dfrac1{y^3}\\dfrac{\\mathrm dy}{\\mathrm dx}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Substitute the DE",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dz}{\\mathrm dx}=\\dfrac1{y^3}\\left(y^3-\\dfrac yx\\right)=1-\\dfrac1{xy^2}$. Using $\\dfrac1{y^2}=-2z$, this is $1-\\dfrac{-2z}{x}=1+\\dfrac{2z}{x}$. Hence $\\dfrac{\\mathrm dz}{\\mathrm dx}-\\dfrac{2z}{x}=1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Integrating factor",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$I(x)=\\mathrm e^{\\int-\\frac2x\\mathrm dx}=\\mathrm e^{-2\\ln x}=\\dfrac1{x^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Integrate",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm d}{\\mathrm dx}\\left(\\dfrac{z}{x^2}\\right)=\\dfrac1{x^2}\\Rightarrow\\dfrac z{x^2}=-\\dfrac1x+c$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Initial condition",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "At $x=1$, $y=2$: $z=-\\dfrac1{2(2)^2}=-\\dfrac18$, so $-\\dfrac18=-1+c\\Rightarrow c=\\dfrac78$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Back-substitute",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$z=-\\dfrac1{2y^2}$: $-\\dfrac1{2y^2x^2}=-\\dfrac1x+\\dfrac78=\\dfrac{7x-8}{8x}\\Rightarrow y^2=\\dfrac4{x(8-7x)}\\Rightarrow y=\\dfrac{2}{\\sqrt{x(8-7x)}}$ (taking $y>0$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Domain and range",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Need $x(8-7x)>0$ with $x>0$: domain $0<x<\\dfrac87$.\n\n$x(8-7x)$ has maximum $\\dfrac{16}{7}$ at $x=\\dfrac47$, so $y\\ge\\dfrac{2}{\\sqrt{16/7}}=\\dfrac{\\sqrt7}{2}\\approx1.32$. Range: $f(x)\\ge\\dfrac{\\sqrt7}2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Concavity",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "The graph of $f$ is concave up on this interval, so each Euler step follows a tangent that lies below the curve: Euler's method gives an underestimate (exact value $f(1.05)=2.42$).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $2.39$; (c) $y=\\dfrac{2}{\\sqrt{x(8-7x)}}$; (d) domain $0<x<\\frac87$, range $y\\ge\\frac{\\sqrt7}2$; (e) underestimate (concave up)",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 5.17",
+   "SL 2.2"
+  ],
+  "syllabus": "2021"
+ }
+]

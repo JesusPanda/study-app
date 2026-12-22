@@ -1,0 +1,440 @@
+[
+ {
+  "id": "math-aa-hl-2023-May-P3-TZ2-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P3 TZ2 · Q1",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ2",
+  "qnum": 1,
+  "section": "B",
+  "marks": 24,
+  "calculator": true,
+  "topic": 2,
+  "subtopic": "SL 2.9",
+  "archetype": "Exponential & Logarithmic Functions",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P3-TZ2.pdf",
+  "pdfPage": 3,
+  "msFile": "2023-May-P3-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "**This question asks you to examine the number and nature of intersection points of the graph of $y=\\log_ax$ where $a\\in\\mathbb R^+$, $a\\ne1$ and the line $y=x$ for particular sets of values of $a$.**\n\nIn this question you may either use the change of logarithm base formula $\\log_ax=\\dfrac{\\ln x}{\\ln a}$ or a graphic display calculator \"logarithm to any base\" feature.\n\nThe function $f$ is defined by $f(x)=\\log_ax$ where $x\\in\\mathbb R^+$ and $a\\in\\mathbb R^+$, $a\\ne1$.\n\nIn parts (b) and (c), consider the case where $a=\\mathrm e$. Note that $\\ln x\\equiv\\log_{\\mathrm e}x$.\n\nIn parts (e) and (f), consider $a\\in\\mathbb R^+$, $a\\ne1$. For $1.4\\le a\\le1.5$, a value of $a$ exists such that the line $y=x$ is a tangent to the graph of $y=\\log_ax$ at a point P.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Consider the cases $a=2$ and $a=10$. On the same set of axes, sketch the graphs of $y=\\log_2x$, $y=\\log_{10}x$ and $y=x$. Clearly label each graph with its equation and state the value of any non-zero $x$-axis intercepts."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "Use calculus to find the minimum value of the expression $x-\\ln x$, justifying that this value is a minimum."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Hence deduce that $x>\\ln x$."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "There exist values of $a$ for which the graph of $y=\\log_ax$ and the line $y=x$ do have intersection points. The number of intersection points is $p$ for $0<a<1$, $q$ for $1<a<1.4$ and $r$ for $1.5<a<2$. By investigating the graph of $y=\\log_ax$ for different values of $a$, write down the values of $p$, $q$ and $r$."
+   },
+   {
+    "label": "(e)",
+    "marks": 8,
+    "promptLatex": "Find the exact coordinates of P and the exact value of $a$."
+   },
+   {
+    "label": "(f)(i)",
+    "marks": 1,
+    "promptLatex": "Write down the exact set of values for $a$ such that the graphs of $y=\\log_ax$ and $y=x$ have two intersection points."
+   },
+   {
+    "label": "(f)(ii)",
+    "marks": 1,
+    "promptLatex": "Write down the exact set of values for $a$ such that the graphs have no intersection points."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Both log graphs pass through $(1,0)$, are defined only for $x>0$, have the $y$-axis as an asymptote and are concave down. For $x>1$, $\\log_2x$ lies above $\\log_{10}x$; for $0<x<1$, $\\log_2x$ lies below $\\log_{10}x$. The line $y=x$ passes through the origin and lies above both curves.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Stationary point",
+    "marks": [
+     "A1",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm d}{\\mathrm dx}(x-\\ln x)=1-\\dfrac1x=0\\Rightarrow x=1$, where $x-\\ln x=1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Justify the minimum",
+    "marks": [
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm d^2}{\\mathrm dx^2}(x-\\ln x)=\\dfrac1{x^2}>0$ at $x=1$, so the minimum value of $x-\\ln x$ is $1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Deduce",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$x-\\ln x\\ge1>0$ for all $x\\in\\mathbb R^+$, so $x>\\ln x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Investigate graphs",
+    "marks": [
+     "A1",
+     "A2",
+     "A1"
+    ],
+    "contentLatex": "$p=1$ (a decreasing log graph crosses $y=x$ once), $q=2$, $r=0$.",
+    "gdcTip": "Graph $y=\\ln x/\\ln a$ and $y=x$ with a slider for $a$."
+   },
+   {
+    "part": "(e)",
+    "title": "Gradient condition",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac1{x\\ln a}=1\\Rightarrow x=\\dfrac1{\\ln a}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Point on both graphs",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "At $x=\\dfrac1{\\ln a}$ also $\\log_ax=x$: $\\dfrac{\\ln x}{\\ln a}=\\dfrac1{\\ln a}\\Rightarrow\\ln x=1\\Rightarrow x=\\mathrm e$. So P is $(\\mathrm e,\\mathrm e)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Value of $a$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac1{\\ln a}=\\mathrm e\\Rightarrow\\ln a=\\dfrac1{\\mathrm e}\\Rightarrow a=\\mathrm e^{1/\\mathrm e}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(i)",
+    "title": "Two intersections",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$1<a<\\mathrm e^{1/\\mathrm e}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(ii)",
+    "title": "No intersections",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$a>\\mathrm e^{1/\\mathrm e}$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) minimum $1$ at $x=1$; (d) $p=1$, $q=2$, $r=0$; (e) P$(\\mathrm e,\\mathrm e)$, $a=\\mathrm e^{1/\\mathrm e}$; (f) $1<a<\\mathrm e^{1/\\mathrm e}$; $a>\\mathrm e^{1/\\mathrm e}$",
+  "msNotes": "In (f)(i), $a<\\mathrm e^{1/\\mathrm e}$ without the lower bound $1$ earns A0.",
+  "secondarySubtopics": [
+   "SL 5.8",
+   "SL 5.4",
+   "SL 1.7"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P3-TZ2-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P3 TZ2 · Q2",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ2",
+  "qnum": 2,
+  "section": "B",
+  "marks": 31,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "SL 1.2",
+  "archetype": "Arithmetic Sequences & Series",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P3-TZ2.pdf",
+  "pdfPage": 5,
+  "msFile": "2023-May-P3-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "**This question asks you to examine linear and quadratic functions constructed in systematic ways using arithmetic sequences.**\n\nConsider the function $L(x)=mx+c$ for $x\\in\\mathbb R$ where $m,c\\in\\mathbb R$ and $m,c\\ne0$. Let $r\\in\\mathbb R$ be the root of $L(x)=0$. If $m$, $r$ and $c$, in that order, are in arithmetic sequence then $L(x)$ is said to be an AS-linear function.\n\nThere are only three integer sets of values of $m$, $r$ and $c$ that form an AS-linear function. One of these is $L(x)=-x-1$.\n\nConsider the function $Q(x)=ax^2+bx+c$ for $x\\in\\mathbb R$ where $a\\in\\mathbb R$, $a\\ne0$ and $b,c\\in\\mathbb R$. Let $r_1,r_2\\in\\mathbb R$ be the roots of $Q(x)=0$. If $a$, $r_1$, $b$, $r_2$ and $c$, in that order, are in arithmetic sequence, then $Q(x)$ is said to be an AS-quadratic function.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $L(x)=2x-1$ is an AS-linear function."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 1,
+    "promptLatex": "Consider $L(x)=mx+c$. Show that $r=-\\dfrac cm$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 4,
+    "promptLatex": "Given that $L(x)$ is an AS-linear function, show that $L(x)=mx-\\dfrac{m^2}{m+2}$."
+   },
+   {
+    "label": "(b)(iii)",
+    "marks": 1,
+    "promptLatex": "State any further restrictions on the value of $m$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Use part (b) to determine the other two AS-linear functions with integer values of $m$, $r$ and $c$."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 1,
+    "promptLatex": "Write down an expression for the sum of roots, $r_1+r_2$, in terms of $a$ and $b$."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 1,
+    "promptLatex": "Write down an expression for the product of roots, $r_1r_2$, in terms of $a$ and $c$."
+   },
+   {
+    "label": "(e)(i)",
+    "marks": 1,
+    "promptLatex": "Given that $Q(x)$ is an AS-quadratic function, write down an expression for $r_2-r_1$ in terms of $a$ and $b$."
+   },
+   {
+    "label": "(e)(ii)",
+    "marks": 2,
+    "promptLatex": "Use your answers to parts (d)(i) and (e)(i) to show that $r_1=\\dfrac{a^2-ab-b}{2a}$."
+   },
+   {
+    "label": "(e)(iii)",
+    "marks": 3,
+    "promptLatex": "Use the result from part (e)(ii) to show that $b=0$ or $a=-\\dfrac12$."
+   },
+   {
+    "label": "(f)",
+    "marks": 5,
+    "promptLatex": "Consider the case where $b=0$. Determine the two AS-quadratic functions that satisfy this condition."
+   },
+   {
+    "label": "(g)(i)",
+    "marks": 2,
+    "promptLatex": "Now consider the case where $a=-\\dfrac12$. Find an expression for $r_1$ in terms of $b$."
+   },
+   {
+    "label": "(g)(ii)",
+    "marks": 5,
+    "promptLatex": "Hence or otherwise, determine the exact values of $b$ and $c$ such that AS-quadratic functions are formed. Give your answers in the form $\\dfrac{-p\\pm q\\sqrt s}{2}$ where $p,q,s\\in\\mathbb Z^+$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Check the sequence",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$m=2$, $c=-1$, $r=\\dfrac12$. The sequence $2,\\dfrac12,-1$ has common difference $-\\dfrac32$, so $L(x)=2x-1$ is AS-linear.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Root",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$L(r)=0\\Rightarrow mr+c=0\\Rightarrow r=-\\dfrac cm$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Equal differences",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$r-m=c-r\\Rightarrow-\\dfrac cm-m=c+\\dfrac cm$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Solve for $c$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Multiply by $m$: $-c-m^2=cm+c\\Rightarrow m^2+cm+2c=0\\Rightarrow c(m+2)=-m^2\\Rightarrow c=-\\dfrac{m^2}{m+2}$, so $L(x)=mx-\\dfrac{m^2}{m+2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(iii)",
+    "title": "Restriction",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$m\\ne-2$ (and $m\\ne0$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Integer values",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$c=-\\dfrac{m^2}{m+2}$ is an integer when $m+2$ divides $4$; besides $m=-1$, this gives $m=-4$ ($c=8$, $r=2$: $-4,2,8$) and $m=-3$ ($c=9$, $r=3$: $-3,3,9$).\n\n$L(x)=-4x+8$ and $L(x)=-3x+9$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Sum of roots",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$r_1+r_2=-\\dfrac ba$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Product of roots",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$r_1r_2=\\dfrac ca$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(i)",
+    "title": "Two common differences",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$r_2-r_1=b-a$ (both equal twice the common difference).",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(ii)",
+    "title": "Eliminate $r_2$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "Subtract: $2r_1=-\\dfrac ba-(b-a)=\\dfrac{a^2-ab-b}{a}\\Rightarrow r_1=\\dfrac{a^2-ab-b}{2a}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(iii)",
+    "title": "Use $r_1$ as the mean of $a$ and $b$",
+    "marks": [
+     "(A1)",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$r_1=\\dfrac{a+b}2$, so $\\dfrac{a+b}2=\\dfrac{a^2-ab-b}{2a}\\Rightarrow a^2+ab=a^2-ab-b\\Rightarrow2ab+b=0\\Rightarrow b(2a+1)=0$.\n\nSo $b=0$ or $a=-\\dfrac12$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Terms when $b=0$",
+    "marks": [
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "The common difference is $-\\dfrac a2$: $r_1=\\dfrac a2$, $r_2=-\\dfrac a2$, $c=-a$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Find $a$",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$r_1r_2=\\dfrac ca\\Rightarrow-\\dfrac{a^2}4=-1\\Rightarrow a=\\pm2$.\n\n$Q(x)=2x^2-2$ and $Q(x)=-2x^2+2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(i)",
+    "title": "Mean of $a$ and $b$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$r_1=\\dfrac{a+b}2=\\dfrac{b-\\frac12}{2}=\\dfrac{2b-1}4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(ii)",
+    "title": "Express $c$ in terms of $b$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The common difference is $d=\\dfrac{2b+1}4$, so $c=b+2d=\\dfrac{4b+1}2$, and $r_2=\\dfrac{6b+1}4$. Substitute $r_1$ into $Q(x)=0$:\n\n$-\\dfrac12\\left(\\dfrac{2b-1}4\\right)^2+b\\left(\\dfrac{2b-1}4\\right)+\\dfrac{4b+1}2=0\\Rightarrow4b^2+20b+5=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(ii)",
+    "title": "Solve",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$b=\\dfrac{-20\\pm\\sqrt{400-80}}{8}=\\dfrac{-5\\pm2\\sqrt5}{2}$, and $c=\\dfrac{4b+1}2=\\dfrac{-9\\pm4\\sqrt5}{2}$ (matching signs).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(c) $-4x+8$, $-3x+9$; (f) $2x^2-2$, $-2x^2+2$; (g) $r_1=\\frac{2b-1}4$; $b=\\frac{-5\\pm2\\sqrt5}2$, $c=\\frac{-9\\pm4\\sqrt5}2$",
+  "msNotes": "In (b)(ii), working backwards from the given answer is not accepted.",
+  "secondarySubtopics": [
+   "AHL 2.12",
+   "SL 2.7",
+   "SL 2.1"
+  ],
+  "syllabus": "2021"
+ }
+]

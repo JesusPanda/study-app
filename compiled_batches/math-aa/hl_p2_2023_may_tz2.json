@@ -1,0 +1,864 @@
+[
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ2-Q1",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2023 May P2 TZ2 · Q1",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 1,
+  "section": "A",
+  "marks": 4,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.4",
+  "archetype": "Correlation & Regression (y on x)",
+  "difficulty": "Easy",
+  "pdfFile": "2023-May-P2-TZ2.pdf",
+  "pdfPage": 3,
+  "msFile": "2023-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A botanist is conducting an experiment which studies the growth of plants. The heights of the plants are measured on seven different days. The table shows the number of days, $d$, that the experiment has been running and the average height, $h$ cm, of the plants on each of those days.\n\n| Number of days ($d$) | $2$ | $5$ | $13$ | $24$ | $33$ | $37$ | $42$ |\n|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|\n| Average height ($h$) | $10$ | $16$ | $30$ | $59$ | $76$ | $79$ | $82$ |\n\nThe value of Pearson's product-moment correlation coefficient, $r$, for this data is $0.991$, correct to three significant figures.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "The regression line of $h$ on $d$ for this data can be written in the form $h=ad+b$. Find the value of $a$ and the value of $b$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Use your regression line to estimate the average height of the plants when the experiment has been running for $20$ days."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Linear regression",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$a=1.93258\\ldots\\approx1.93$ and $b=7.21662\\ldots\\approx7.22$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Substitute $d=20$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$h=1.93258\\ldots(20)+7.21662\\ldots=45.9$ cm",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $a=1.93,\\ b=7.22$; (b) $45.9$ cm",
+  "msNotes": "",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ2-Q2",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2023 May P2 TZ2 · Q2",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 2,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "SL 3.2",
+  "archetype": "Sine Rule, Cosine Rule & Area",
+  "difficulty": "Medium",
+  "pdfFile": "2023-May-P2-TZ2.pdf",
+  "pdfPage": 4,
+  "msFile": "2023-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2023-May-P2-TZ2_p4.png"
+  ],
+  "statementLatex": "The diagram shows two buildings situated on level ground. From point $\\mathrm P$ on the ground directly between the two buildings, the angle of elevation to the top of each building is $\\theta$.\n\nThe distance from $\\mathrm P$ to point $\\mathrm A$ at the top of the taller building is $150$ metres. The distance from $\\mathrm P$ to point $\\mathrm B$ at the top of the shorter building is $90$ metres. The distance between $\\mathrm A$ and $\\mathrm B$ is $154$ metres.\n\nFind the height, $h$, of the taller building.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 6,
+    "promptLatex": "Find the height, $h$, of the taller building."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Cosine rule for $\\mathrm A\\hat{\\mathrm P}\\mathrm B$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\cos\\mathrm A\\hat{\\mathrm P}\\mathrm B=\\dfrac{150^2+90^2-154^2}{2(150)(90)}$, so $\\mathrm A\\hat{\\mathrm P}\\mathrm B=75.2286\\ldots^\\circ$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Find $\\theta$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "The angles at $\\mathrm P$ on a straight line sum to $180^\\circ$: $2\\theta+75.2286\\ldots=180$, so $\\theta=52.3856\\ldots^\\circ$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Right-angled triangle",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$h=150\\sin\\theta=118.82\\ldots\\approx119$ m",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$h=119$ m",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 3.3"
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ2-Q4",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2023 May P2 TZ2 · Q4",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 4,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "SL 1.9",
+  "archetype": "Binomial Theorem",
+  "difficulty": "Medium",
+  "pdfFile": "2023-May-P2-TZ2.pdf",
+  "pdfPage": 6,
+  "msFile": "2023-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The expansion of $(x+h)^8$, where $h\\in\\mathbb Q^+$, can be written as $x^8+ax^7+bx^6+cx^5+dx^4+\\cdots+h^8$, where $a,b,c,d,\\ldots\\in\\mathbb R$.\n\nGiven that the coefficients $a$, $b$ and $d$ are the first three terms of a geometric sequence, find the value of $h$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 7,
+    "promptLatex": "Find the value of $h$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Coefficients",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$a=\\binom81h=8h$, $b=\\binom82h^2=28h^2$, $d=\\binom84h^4=70h^4$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Common ratio",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\dfrac{28h^2}{8h}=\\dfrac{70h^4}{28h^2}$, so $\\dfrac{7h}{2}=\\dfrac{5h^2}{2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$h=\\dfrac75=1.4$ (since $h>0$)",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$h=1.4$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 1.3"
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ2-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P2 TZ2 · Q6",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 6,
+  "section": "A",
+  "marks": 8,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.18",
+  "archetype": "Intersections of Lines & Planes",
+  "difficulty": "Medium",
+  "pdfFile": "2023-May-P2-TZ2.pdf",
+  "pdfPage": 8,
+  "msFile": "2023-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the two planes $\\Pi_1:\\ 2x-y+2z=6$ and $\\Pi_2:\\ 4x+3y-z=2$. Let $L$ be the line of intersection of $\\Pi_1$ and $\\Pi_2$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Verify that a vector equation of $L$ is $\\boldsymbol r=\\begin{pmatrix}0\\\\2\\\\4\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\-2\\\\-2\\end{pmatrix}$, where $\\lambda\\in\\mathbb R$."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "Find the coordinates of the point $\\mathrm P$ on $L$ that is nearest to the origin."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Substitute the general point",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "The general point is $(\\lambda,\\,2-2\\lambda,\\,4-2\\lambda)$. $\\Pi_1$: $2\\lambda-(2-2\\lambda)+2(4-2\\lambda)=6$ ✓. $\\Pi_2$: $4\\lambda+3(2-2\\lambda)-(4-2\\lambda)=2$ ✓. Both hold for all $\\lambda$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Perpendicular condition",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\overrightarrow{\\mathrm{OP}}\\cdot\\boldsymbol d=0$: $\\lambda-2(2-2\\lambda)-2(4-2\\lambda)=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$9\\lambda-12=0$, so $\\lambda=\\dfrac43$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Coordinates",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P\\left(\\dfrac43,\\,-\\dfrac23,\\,\\dfrac43\\right)$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $\\left(\\frac43,-\\frac23,\\frac43\\right)$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.14",
+   "AHL 3.13"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ2-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P2 TZ2 · Q7",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 7,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.16",
+  "archetype": "Volumes of Revolution",
+  "difficulty": "Medium",
+  "pdfFile": "2023-May-P2-TZ2.pdf",
+  "pdfPage": 9,
+  "msFile": "2023-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A function $f$ is defined as $f(x)=\\arctan(x-2)$, where $2\\le x\\le2+\\sqrt3$.\n\nThe region bounded by the curve, the $y$-axis, the $x$-axis and the line $y=\\dfrac\\pi3$ is rotated $360^\\circ$ about the $y$-axis to form a solid of revolution.\n\nFind the volume of the solid.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "promptLatex": "Find the volume of the solid."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Make $x$ the subject",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$y=\\arctan(x-2)$, so $x=\\tan y+2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Volume about the $y$-axis",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$V=\\pi\\displaystyle\\int_0^{\\pi/3}(\\tan y+2)^2\\,\\mathrm dy$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Evaluate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$V=24.0$ $\\left(=\\pi\\left(4\\ln2+\\pi+\\sqrt3\\right)\\right)$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$24.0$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.9"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ2-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P2 TZ2 · Q8",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 8,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 2,
+  "subtopic": "SL 2.8",
+  "archetype": "Rational Functions & Asymptotes",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P2-TZ2.pdf",
+  "pdfPage": 10,
+  "msFile": "2023-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A function $g$ is defined by $g(x)=\\dfrac{2x-5}{x^2-3}$, where $x\\in\\mathbb R$, $x\\neq\\pm\\sqrt3$.\n\nA function $h$ is defined by $h(x)=g(|x|)\\cos t$, where $x\\in\\mathbb R$, $x\\neq\\pm\\sqrt3$ and $t$ is a constant with $\\dfrac\\pi2<t\\le\\pi$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Determine the range of $g$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find the set of values of $x$ such that $h(x)\\le0$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Turning points",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "The local maximum is $y=0.232408\\ldots$ and the local minimum is $y=1.43425\\ldots$, that is $\\dfrac{5\\mp\\sqrt{13}}{6}$.",
+    "gdcTip": "Graph $g$ and use the maximum and minimum functions on the outer branches."
+   },
+   {
+    "part": "(a)",
+    "title": "Range",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$g(x)\\le\\dfrac{5-\\sqrt{13}}{6}\\ (0.232)$ or $g(x)\\ge\\dfrac{5+\\sqrt{13}}{6}\\ (1.43)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Sign of $\\cos t$",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$\\cos t<0$ for $\\frac\\pi2<t\\le\\pi$, so $h(x)\\le0\\iff g(|x|)\\ge0$, that is $\\dfrac{2|x|-5}{x^2-3}\\ge0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$x\\le-\\dfrac52$ or $-\\sqrt3<x<\\sqrt3$ or $x\\ge\\dfrac52$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $g\\le\\frac{5-\\sqrt{13}}{6}$ or $g\\ge\\frac{5+\\sqrt{13}}{6}$; (b) $x\\le-\\frac52,\\ -\\sqrt3<x<\\sqrt3,\\ x\\ge\\frac52$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 2.10",
+   "SL 3.5"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ2-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P2 TZ2 · Q9",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 9,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.10",
+  "archetype": "Counting Principles & Extended Binomial",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P2-TZ2.pdf",
+  "pdfPage": 12,
+  "msFile": "2023-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Let $S$ be the set of $30$ positive integers $\\{1,2,3,\\ldots,28,29,30\\}$. Raghu randomly selects three integers from $S$ without replacement. He then adds them together and determines whether the sum is divisible by $3$. Order is not important.\n\nDetermine the total number of selections Raghu can make to obtain a sum that is divisible by $3$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "promptLatex": "Determine the number of selections whose sum is divisible by $3$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Residue classes",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$10$ numbers are $\\equiv0$, $10$ are $\\equiv1$ and $10$ are $\\equiv2\\pmod3$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Case 1: all from one class",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$3\\times\\binom{10}{3}=3\\times120=360$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Case 2: one from each class",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$10\\times10\\times10=1000$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Total",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$360+1000=1360$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$1360$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ2-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P2 TZ2 · Q11",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 11,
+  "section": "B",
+  "marks": 20,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.6",
+  "archetype": "Venn & Tree Diagrams",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P2-TZ2.pdf",
+  "pdfPage": 15,
+  "msFile": "2023-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A game of chance involves drawing two balls at random out of a box without replacement. The box initially contains $r$ red balls and $y$ yellow balls. Let $\\mathrm P(YY)$ represent the probability of drawing two yellow balls from the box without replacement.\n\nConsider a version of this game where it is known that $\\mathrm P(YY)=\\dfrac13$.\n\nNow consider a similar game that involves drawing three balls out of a box without replacement. The box initially contains $10$ red balls and $y$ yellow balls. Let $\\mathrm P(YYY)$ represent the probability of drawing three yellow balls from the box without replacement.\n\nA yellow ball is added so that the box now contains $10$ red balls and $(y+1)$ yellow balls. The probability of drawing three yellow balls without replacement is now twice the probability found in part (d).",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Show that $2y^2-2(r+1)y+r-r^2=0$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "By solving the equation in part (a), show that $y=\\dfrac{(r+1)+\\sqrt{3r^2+1}}{2}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Find two pairs of values for $r$ and $y$ that satisfy the condition $\\mathrm P(YY)=\\dfrac13$."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Find an expression for $\\mathrm P(YYY)$ in terms of $y$."
+   },
+   {
+    "label": "(e)",
+    "marks": 5,
+    "promptLatex": "Find the initial number of yellow balls in the box."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Probability of two yellows",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{y(y-1)}{(r+y)(r+y-1)}=\\dfrac13$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Expand",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$3y^2-3y=y^2+2ry-y+r^2-r$, so $2y^2-2(r+1)y+r-r^2=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Quadratic formula",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$y=\\dfrac{2(r+1)\\pm\\sqrt{4(r+1)^2-8(r-r^2)}}{4}=\\dfrac{2(r+1)\\pm\\sqrt{12r^2+4}}{4}=\\dfrac{(r+1)\\pm\\sqrt{3r^2+1}}{2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Reject the negative root",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$\\sqrt{3r^2+1}>r+1$ for $r>1$, so the minus sign gives $y<0$. Hence $y=\\dfrac{(r+1)+\\sqrt{3r^2+1}}{2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Integer solutions",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "We need $3r^2+1$ to be a perfect square: $r=1\\Rightarrow y=2$, and $r=4\\Rightarrow y=\\frac{5+7}{2}=6$. (The next is $r=15$, $y=21$.)",
+    "gdcTip": "Use a table of $y$ against $r=1,2,3,\\ldots$ and look for integer values."
+   },
+   {
+    "part": "(d)",
+    "title": "Three yellows",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(YYY)=\\dfrac{y(y-1)(y-2)}{(y+10)(y+9)(y+8)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "New probability",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$\\dfrac{(y+1)y(y-1)}{(y+11)(y+10)(y+9)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Equate to twice (d)",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$\\dfrac{(y+1)y(y-1)}{(y+11)(y+10)(y+9)}=\\dfrac{2y(y-1)(y-2)}{(y+10)(y+9)(y+8)}$, which simplifies to $\\dfrac{y+1}{y+11}=\\dfrac{2(y-2)}{y+8}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Solve",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$(y+1)(y+8)=2(y-2)(y+11)$, so $y^2+9y+8=2y^2+18y-44$. Then $y^2+9y-52=0$, which gives $(y+13)(y-4)=0$ and $y=4$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(c) $(r,y)=(1,2),(4,6)$; (d) $\\frac{y(y-1)(y-2)}{(y+10)(y+9)(y+8)}$; (e) $4$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 2.7",
+   "SL 4.5"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ2-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P2 TZ2 · Q12",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 12,
+  "section": "B",
+  "marks": 21,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.18",
+  "archetype": "Homogeneous & Integrating Factor DEs",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P2-TZ2.pdf",
+  "pdfPage": 16,
+  "msFile": "2023-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the differential equation $\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{x^2+3y^2}{xy}$, where $x>0$, $y>0$. It is given that $y=2$ when $x=1$.\n\nThe graph of $y=x\\sqrt{\\dfrac{9x^4-1}{2}}$ for $\\dfrac{\\sqrt3}{3}<x<1$ has a point of inflexion at the point $\\mathrm P$.\n\nIt can be shown that $\\dfrac{\\mathrm d^2y}{\\mathrm dx^2}=\\dfrac{-x^4+x^2y^2+6y^4}{x^2y^3}$, where $x>0$, $y>0$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Use Euler's method with step length $0.1$ to find an approximate value of $y$ when $x=1.1$."
+   },
+   {
+    "label": "(b)",
+    "marks": 8,
+    "promptLatex": "By solving the differential equation, show that $y=x\\sqrt{\\dfrac{9x^4-1}{2}}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Find the value of $y$ when $x=1.1$."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "With reference to the concavity of the graph of $y=x\\sqrt{\\dfrac{9x^4-1}{2}}$ for $1\\le x\\le1.1$, explain why the value of $y$ found in part (c) is greater than the approximate value of $y$ found in part (a)."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "By sketching the graph of an appropriate derivative of $y$, determine the $x$-coordinate of $\\mathrm P$."
+   },
+   {
+    "label": "(f)",
+    "marks": 6,
+    "promptLatex": "Use the given expression for $\\dfrac{\\mathrm d^2y}{\\mathrm dx^2}$ to show that the point $\\mathrm P$ lies on the straight line $y=mx$, where the exact value of $m$ is to be determined."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "One Euler step",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$y_1=2+0.1\\times\\dfrac{1+3(4)}{2}=2.65$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Substitute $y=vx$",
+    "marks": [
+     "M1",
+     "(A1)",
+     "(M1)"
+    ],
+    "contentLatex": "$v+x\\dfrac{\\mathrm dv}{\\mathrm dx}=\\dfrac{x^2+3v^2x^2}{vx^2}=\\dfrac{1+3v^2}{v}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Simplify",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$x\\dfrac{\\mathrm dv}{\\mathrm dx}=\\dfrac{1+2v^2}{v}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Separate and integrate",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int\\frac{v}{2v^2+1}\\,\\mathrm dv=\\int\\frac1x\\,\\mathrm dx$, so $\\tfrac14\\ln(2v^2+1)=\\ln x+C$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Initial condition and rearrange",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "At $x=1$, $v=2$, so $C=\\tfrac14\\ln9$. Then $2v^2+1=9x^4$, so $\\dfrac{2y^2}{x^2}=9x^4-1$ and $y=x\\sqrt{\\dfrac{9x^4-1}{2}}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Evaluate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$y(1.1)=2.71$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Concavity",
+    "marks": [
+     "R1",
+     "R1"
+    ],
+    "contentLatex": "The curve is concave up for $1\\le x\\le1.1$, so the tangent used by Euler's method lies below the curve. Euler's method therefore underestimates, so $2.71>2.65$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Minimum of $\\frac{\\mathrm dy}{\\mathrm dx}$",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Graph $\\dfrac{\\mathrm dy}{\\mathrm dx}$ for $\\frac{\\sqrt3}{3}<x<1$. Its local minimum is at $x=0.656$.",
+    "gdcTip": "Graph the numerical derivative of $y$ and use the minimum function."
+   },
+   {
+    "part": "(f)",
+    "title": "Set $y''=0$",
+    "marks": [
+     "(A1)",
+     "(M1)"
+    ],
+    "contentLatex": "$-x^4+x^2y^2+6y^4=0$. Dividing by $y^4$ gives $-\\dfrac{x^4}{y^4}+\\dfrac{x^2}{y^2}+6=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Let $m=\\frac yx$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$-\\dfrac{1}{m^4}+\\dfrac{1}{m^2}+6=0$, so $6m^4+m^2-1=0$ and $(3m^2-1)(2m^2+1)=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Choose $m$",
+    "marks": [
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "$m^2=\\dfrac13$, and $m>0$ because $x,y>0$. So $m=\\dfrac{1}{\\sqrt3}$ and $\\mathrm P$ lies on $y=\\dfrac{1}{\\sqrt3}x$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $2.65$; (c) $2.71$; (e) $0.656$; (f) $m=\\frac{1}{\\sqrt3}$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 5.17",
+   "SL 5.7"
+  ],
+  "syllabus": "2021"
+ }
+]

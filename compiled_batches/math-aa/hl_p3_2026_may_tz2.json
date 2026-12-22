@@ -1,0 +1,471 @@
+[
+ {
+  "id": "math-aa-hl-2026-May-P3-TZ2-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P3 TZ2 · Q1",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ2",
+  "qnum": 1,
+  "section": "B",
+  "marks": 26,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.5",
+  "archetype": "Basic Probability",
+  "difficulty": "Hard",
+  "pdfFile": "2026-May-P3-TZ2.pdf",
+  "pdfPage": 3,
+  "msFile": "2026-May-P3-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2026-May-P3-TZ2_p4.png"
+  ],
+  "statementLatex": "**This question asks you to explore a game of chance.**\n\nA game of chance involves attempting to win sweets from a basket through a series of rounds. The rules of the game are:\n\n- The player starts the game with at least one sweet.\n- At the start of each round the player spins a spinner.\n- If the spinner shows \"win\", the player wins a sweet from the basket; otherwise, they must return one sweet to the basket.\n- The game is played until either all the sweets are won, or the player has no sweets remaining.\n\nInitially, consider the case where there is a total of three sweets in the game. Fiona starts the game with one sweet and there are two sweets in the basket to win. The probability of obtaining a \"win\" in any round is $\\dfrac14$, independent of any other spin.\n\nThe diagram shows the possible number of sweets that Fiona has at the start of each round, and the possible outcomes of the initial rounds. If Fiona wins round $1$ she will have exactly two sweets at the start of round $2$. If she loses round $1$, she will have no sweets remaining at the start of round $2$ and the game ends. The probability of Fiona having exactly one sweet at the start of round $3$ is $a$, and the probability of her having three sweets at the start of round $5$ is $b$.\n\nNow consider the case where there is a total of $w$ sweets in the game. Let $R_n$ denote the probability that Fiona will eventually have all $w$ sweets, when she starts a round with $n$ sweets. If Fiona finishes a round with no sweets, $R_0=0$ and the game ends. For $n>0$, if Fiona wins the next round, she will have $n+1$ sweets and the probability of her eventually having all $w$ sweets is now $R_{n+1}$; if she loses, it is $R_{n-1}$.\n\nThe probability that the spinner shows \"win\" is now $p$, where $0<p<1$, and the probability that it shows \"not win\" is $q=1-p$, where $p\\ne q$. At the start of each round, $R_n=qR_{n-1}+pR_{n+1}$, where $n>0$.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "Show that $a=\\dfrac3{16}$."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "Find the value of $b$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "At the start of round $5$, Fiona has exactly one sweet. Write down the probability that she will still have one sweet after two more rounds."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Consider the case where $w=4$ and $p=\\dfrac14$. Write down an expression for $R_2$ in terms of $R_1$ and $R_3$."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "It is known that $R_1=0.025$ and $R_3=0.325$. Find the value of $R_2$."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "For general $w$ and $p$, by expressing $R_n$ as $(p+q)R_n$, show that $R_{n+1}-R_n=\\dfrac qp\\left(R_n-R_{n-1}\\right)$."
+   },
+   {
+    "label": "(f)(i)",
+    "marks": 1,
+    "promptLatex": "Hence, find an expression for $R_2-R_1$ in terms of $p$, $q$ and $R_1$."
+   },
+   {
+    "label": "(f)(ii)",
+    "marks": 2,
+    "promptLatex": "Show that $R_3-R_2=\\left(\\dfrac qp\\right)^2R_1$."
+   },
+   {
+    "label": "(f)(iii)",
+    "marks": 1,
+    "promptLatex": "Deduce an expression for $R_n-R_{n-1}$ in terms of $n$, $p$, $q$ and $R_1$."
+   },
+   {
+    "label": "(g)(i)",
+    "marks": 4,
+    "promptLatex": "By considering $(R_2-R_1)+(R_3-R_2)+(R_4-R_3)+\\ldots+(R_n-R_{n-1})$, or otherwise, show that $R_n=R_1\\left(1+\\dfrac qp+\\left(\\dfrac qp\\right)^2+\\ldots+\\left(\\dfrac qp\\right)^{n-1}\\right)$."
+   },
+   {
+    "label": "(g)(ii)",
+    "marks": 4,
+    "promptLatex": "Hence, given that $R_1=\\dfrac{1-\\frac qp}{1-\\left(\\frac qp\\right)^w}$, show that $R_n=\\dfrac{1-\\left(\\frac qp\\right)^n}{1-\\left(\\frac qp\\right)^w}$."
+   },
+   {
+    "label": "(h)",
+    "marks": 4,
+    "promptLatex": "There is now a large number of sweets in the game. Fiona starts a game with $m$ sweets, where $p=0.495$. Once she has obtained $10$ additional sweets, she will have all the sweets and the game ends. Determine the minimum value of $m$ for Fiona to have at least an $80\\%$ chance of winning $10$ additional sweets."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Win then lose",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$a=\\dfrac14\\times\\dfrac34=\\dfrac3{16}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Path to three sweets",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "From one sweet at round $3$, win twice: $b=\\dfrac3{16}\\times\\dfrac14\\times\\dfrac14=\\dfrac3{256}\\approx0.0117$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Win then lose",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "She must win then lose: $\\dfrac14\\times\\dfrac34=\\dfrac3{16}=0.1875$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Recurrence",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$R_2=\\dfrac34R_1+\\dfrac14R_3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Substitute",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$R_2=\\dfrac34(0.025)+\\dfrac14(0.325)=0.1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Rearrange",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$(p+q)R_n=qR_{n-1}+pR_{n+1}\\Rightarrow p\\left(R_{n+1}-R_n\\right)=q\\left(R_n-R_{n-1}\\right)\\Rightarrow R_{n+1}-R_n=\\dfrac qp\\left(R_n-R_{n-1}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(i)",
+    "title": "$n=1$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$R_2-R_1=\\dfrac qp\\left(R_1-R_0\\right)=\\dfrac qpR_1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(ii)",
+    "title": "$n=2$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$R_3-R_2=\\dfrac qp\\left(R_2-R_1\\right)=\\dfrac qp\\cdot\\dfrac qpR_1=\\left(\\dfrac qp\\right)^2R_1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(iii)",
+    "title": "Pattern",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$R_n-R_{n-1}=\\left(\\dfrac qp\\right)^{n-1}R_1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(i)",
+    "title": "Telescoping sum",
+    "marks": [
+     "M1",
+     "A1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "The left side telescopes to $R_n-R_1$, and the right side is $\\dfrac qpR_1+\\left(\\dfrac qp\\right)^2R_1+\\ldots+\\left(\\dfrac qp\\right)^{n-1}R_1$. So $R_n=R_1\\left(1+\\dfrac qp+\\left(\\dfrac qp\\right)^2+\\ldots+\\left(\\dfrac qp\\right)^{n-1}\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(ii)",
+    "title": "Geometric sum",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "With first term $1$ and ratio $\\dfrac qp\\ne1$: $R_n=R_1\\dfrac{1-\\left(\\frac qp\\right)^n}{1-\\frac qp}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(ii)",
+    "title": "Substitute $R_1$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$R_n=\\dfrac{1-\\frac qp}{1-\\left(\\frac qp\\right)^w}\\times\\dfrac{1-\\left(\\frac qp\\right)^n}{1-\\frac qp}=\\dfrac{1-\\left(\\frac qp\\right)^n}{1-\\left(\\frac qp\\right)^w}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)",
+    "title": "Set up the inequality",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$q=0.505$, $w=m+10$, $n=m$: $\\dfrac{1-\\left(\\frac{0.505}{0.495}\\right)^m}{1-\\left(\\frac{0.505}{0.495}\\right)^{m+10}}\\ge0.8$",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)",
+    "title": "Solve",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$m=108$ gives $0.799826\\ldots$ and $m=109$ gives $0.800238\\ldots$, so the minimum is $m=109$.",
+    "gdcTip": "Tabulate the expression for integer $m$."
+   }
+  ],
+  "finalAnswerLatex": "(a) $b=\\frac3{256}$; (b) $\\frac3{16}$; (d) $R_2=0.1$; (f) $R_n-R_{n-1}=\\left(\\frac qp\\right)^{n-1}R_1$; (h) $m=109$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 1.3",
+   "SL 4.6",
+   "AHL 1.15"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P3-TZ2-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P3 TZ2 · Q2",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ2",
+  "qnum": 2,
+  "section": "B",
+  "marks": 29,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.12",
+  "archetype": "Complex Numbers (Cartesian Form)",
+  "difficulty": "Hard",
+  "pdfFile": "2026-May-P3-TZ2.pdf",
+  "pdfPage": 7,
+  "msFile": "2026-May-P3-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2026-May-P3-TZ2_p7.png"
+  ],
+  "statementLatex": "**This question asks you to explore the relationship between complex numbers and a cuboid whose dimensions and interior diagonal are all integer lengths. This cuboid is called a Pythagorean box.**\n\nA Pythagorean box, denoted as $\\mathrm{PB}(u,v,w,t)$, is a cuboid with dimensions $u\\times v\\times w$ and an interior diagonal of length $t$, where $u,v,w,t\\in\\mathbb Z^+$, as shown in the diagram.\n\nThe complex numbers $z_1$ and $z_2$ are used to generate a Pythagorean box, $\\mathrm{PB}(u,v,w,t)$, if $u=2\\,\\mathrm{Re}\\left(z_1z_2^*\\right)$, $v=2\\,\\mathrm{Im}\\left(z_1z_2^*\\right)$, $w=|z_1|^2-|z_2|^2$ and $t=|z_1|^2+|z_2|^2$, where $u,v,w,t\\in\\mathbb Z^+$. Conversely, for any Pythagorean box there exist two complex numbers $z_1$ and $z_2$ which satisfy these definitions.\n\nConsider the two complex numbers $z_1=a+b\\mathrm i$ and $z_2=c+d\\mathrm i$, where $a,b,c,d\\in\\mathbb Z^+$.\n\nThere are three Pythagorean boxes with an interior diagonal of length $23$.\n\nThe dimensions and interior diagonal of $\\mathrm{PB}(u,v,w,t)$ can be used to form a complex number $z=\\dfrac{u+v\\mathrm i}{t-w}$. Consider the Pythagorean box $\\mathrm{PB}(26,38,43,63)$. The complex number $z$ can also be written as $\\dfrac{z_1}{z_2}$, where $z_1$ and $z_2$ generate $\\mathrm{PB}(26,38,43,63)$. It is given that $\\dfrac{z_1}{z_2}$ can be expressed as $\\dfrac{z_1z_2^*}{|z_2|^2}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "For the case where $u=9$, $v=2$ and $w=6$, find the value of $t$."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 2,
+    "promptLatex": "Find an expression for $z_1z_2^*$ in terms of $a$, $b$, $c$ and $d$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Hence, find an expression for $v$ in terms of $a$, $b$, $c$ and $d$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 1,
+    "promptLatex": "Consider the case where $z_1=3+7\\mathrm i$ and $z_2=c+6\\mathrm i$ are used to generate a Pythagorean box. Show that $v=14c-36$."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 4,
+    "promptLatex": "Show that the only possible values of $c$ are $3$ and $4$."
+   },
+   {
+    "label": "(c)(iii)",
+    "marks": 5,
+    "promptLatex": "For $c=4$, find the values of $u$, $v$, $w$ and $t$."
+   },
+   {
+    "label": "(d)",
+    "marks": 6,
+    "promptLatex": "Given that $23=1^2+2^2+3^2+3^2$, determine the dimensions of one of the Pythagorean boxes with interior diagonal $23$."
+   },
+   {
+    "label": "(e)",
+    "marks": 1,
+    "promptLatex": "Show that, for $\\mathrm{PB}(26,38,43,63)$, $z=\\dfrac{13+19\\mathrm i}{10}$."
+   },
+   {
+    "label": "(f)(i)",
+    "marks": 2,
+    "promptLatex": "By considering $t-w$, show that $c^2+d^2=10$."
+   },
+   {
+    "label": "(f)(ii)",
+    "marks": 5,
+    "promptLatex": "Hence, given that $c>d$, find $z_1$ and $z_2$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "3D Pythagoras",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$t=\\sqrt{9^2+2^2+6^2}=\\sqrt{121}=11$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Multiply by the conjugate",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$z_1z_2^*=(a+b\\mathrm i)(c-d\\mathrm i)=(ac+bd)+(bc-ad)\\mathrm i$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Imaginary part",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$v=2(bc-ad)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Substitute",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$v=2(7c-3\\times6)=14c-36$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Lower bound from $v>0$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$14c-36>0\\Rightarrow c>\\dfrac{18}7\\approx2.57$, so $c\\ge3$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Upper bound from $w>0$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$w=(9+49)-(c^2+36)=22-c^2>0\\Rightarrow c<\\sqrt{22}\\approx4.69$, so $c\\le4$. Hence $c=3$ or $4$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(iii)",
+    "title": "Compute $u$ and $v$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$(3+7\\mathrm i)(4-6\\mathrm i)=54+10\\mathrm i$, so $u=108$, $v=20$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(iii)",
+    "title": "Compute $w$ and $t$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$|z_1|^2=58$, $|z_2|^2=52$: $w=6$, $t=110$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Assign $1,2,3,3$",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "(A1)",
+     "(M1)"
+    ],
+    "contentLatex": "$t=a^2+b^2+c^2+d^2=23$, so $\\{a,b,c,d\\}=\\{1,2,3,3\\}$. Need $v=2(bc-ad)>0$ and $w=a^2+b^2-c^2-d^2>0$. For example $a=2$, $b=3$, $c=3$, $d=1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Dimensions",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$u=2(ac+bd)=2(6+3)=18$, $v=2(9-2)=14$, $w=13-10=3$: $\\mathrm{PB}(18,14,3,23)$.\n\n(The other boxes are $\\mathrm{PB}(18,6,13,23)$ and $\\mathrm{PB}(22,6,3,23)$, up to order.)",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Substitute",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$z=\\dfrac{26+38\\mathrm i}{63-43}=\\dfrac{26+38\\mathrm i}{20}=\\dfrac{13+19\\mathrm i}{10}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(i)",
+    "title": "Difference",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$t-w=2|z_2|^2=2\\left(c^2+d^2\\right)=63-43=20$, so $c^2+d^2=10$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(ii)",
+    "title": "Find $z_2$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$c,d\\in\\mathbb Z^+$ with $c>d$: $c=3$, $d=1$, so $z_2=3+\\mathrm i$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(ii)",
+    "title": "Find $z_1$",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$z_1z_2^*=z|z_2|^2=13+19\\mathrm i$, and $z_1z_2^*=(a+b\\mathrm i)(3-\\mathrm i)=(3a+b)+(3b-a)\\mathrm i$.\n\n$3a+b=13$, $3b-a=19\\Rightarrow a=2$, $b=7$. So $z_1=2+7\\mathrm i$, $z_2=3+\\mathrm i$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $11$; (b) $(ac+bd)+(bc-ad)\\mathrm i$; $v=2(bc-ad)$; (c) $u=108,v=20,w=6,t=110$; (d) e.g. $\\mathrm{PB}(18,14,3,23)$; (f) $z_1=2+7\\mathrm i$, $z_2=3+\\mathrm i$",
+  "msNotes": "In (d), any one of $\\mathrm{PB}(18,6,13,23)$, $\\mathrm{PB}(18,14,3,23)$, $\\mathrm{PB}(22,6,3,23)$ is accepted.",
+  "secondarySubtopics": [
+   "SL 3.1",
+   "AHL 1.16",
+   "SL 1.2"
+  ],
+  "syllabus": "2021"
+ }
+]

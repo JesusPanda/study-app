@@ -1,0 +1,512 @@
+[
+ {
+  "id": "math-aa-hl-2026-May-P3-TZ1-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P3 TZ1 · Q1",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 1,
+  "section": "B",
+  "marks": 30,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "SL 1.2",
+  "archetype": "Arithmetic Sequences & Series",
+  "difficulty": "Hard",
+  "pdfFile": "2026-May-P3-TZ1.pdf",
+  "pdfPage": 4,
+  "msFile": "2026-May-P3-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2026-May-P3-TZ1_p5.png"
+  ],
+  "statementLatex": "**This question considers different methods of summing powers of integers.**\n\nThe sum of the first $n$ positive integers, each raised to the power zero, is given by $S_0(n)=1^0+2^0+\\ldots+n^0$ where $n\\in\\mathbb Z^+$.\n\nThe sum of the first $n$ positive integers, each raised to the power $1$, is given by $S_1(n)=1^1+2^1+\\ldots+n^1$ where $n\\in\\mathbb Z^+$.\n\nThe sum of the first $n$ square numbers is given by $S_2(n)=1^2+2^2+3^2+\\ldots+n^2$ where $n\\in\\mathbb Z^+$.\n\nThe graph shows three rectangles, where the heights of the rectangles are consecutive square numbers, and the width of each rectangle is $1$. The graph may be extended in a similar way to include any number of rectangles. The curve $y=f(x)$ passes through the top right corner of each rectangle.\n\nConsider the sequence $u_n=n^3-(n-1)^3$ for $n\\in\\mathbb Z^+$. Some values of $u_n$ and $\\sum_{r=1}^nu_r$ are:\n\n| $n$ | $u_n$ | $\\sum_{r=1}^nu_r$ |\n|---|---|---|\n| $1$ | $1$ | $1$ |\n| $2$ | $7$ | $8$ |\n| $3$ | $a$ | $b$ |\n| $4$ | $37$ | $64$ |",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "Find the value of $S_0(4)$."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Write down a simplified expression for $S_0(n)$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Use the fact that $S_1(n)$ is the sum of $n$ terms of an arithmetic sequence to show that $S_1(n)=\\dfrac{n^2}2+\\dfrac n2$."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Find $S_2(5)$."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 1,
+    "promptLatex": "Write down an expression for $f(x)$."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 4,
+    "promptLatex": "By considering the total area of the first $n$ rectangles and the area under the curve, show that $S_2(n)>\\dfrac{n^3}3$."
+   },
+   {
+    "label": "(d)(iii)",
+    "marks": 4,
+    "promptLatex": "Use a similar method to show that $S_2(n)<\\dfrac{n^3}3+n^2+n$."
+   },
+   {
+    "label": "(e)(i)",
+    "marks": 1,
+    "promptLatex": "Find the value of $a$."
+   },
+   {
+    "label": "(e)(ii)",
+    "marks": 1,
+    "promptLatex": "Find the value of $b$."
+   },
+   {
+    "label": "(f)(i)",
+    "marks": 1,
+    "promptLatex": "Suggest an expression for $\\sum_{r=1}^nu_r$ in terms of $n$."
+   },
+   {
+    "label": "(f)(ii)",
+    "marks": 3,
+    "promptLatex": "Use the definition of $u_n$ to prove that your suggestion is true."
+   },
+   {
+    "label": "(g)(i)",
+    "marks": 2,
+    "promptLatex": "Find a quadratic expression for $u_n$."
+   },
+   {
+    "label": "(g)(ii)",
+    "marks": 2,
+    "promptLatex": "Hence, write $\\sum_{r=1}^nu_r$ in terms of $S_2(n)$, $S_1(n)$ and $S_0(n)$."
+   },
+   {
+    "label": "(g)(iii)",
+    "marks": 3,
+    "promptLatex": "Hence, show that $S_2(n)=\\dfrac{n^3}3+\\dfrac{n^2}2+\\dfrac n6$."
+   },
+   {
+    "label": "(g)(iv)",
+    "marks": 2,
+    "promptLatex": "Show that the expression for $S_2(n)$ given in (g)(iii) is consistent with the inequalities in part (d)."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Count terms",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$S_0(4)=1+1+1+1=4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "General",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$S_0(n)=n$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Arithmetic series",
+    "marks": [
+     "A1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$u_1=1$, $d=1$: $S_1(n)=\\dfrac n2\\left(2+(n-1)\\right)=\\dfrac{n(n+1)}2=\\dfrac{n^2}2+\\dfrac n2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Add squares",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$1+4+9+16+25=55$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Curve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$f(x)=x^2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Compare areas",
+    "marks": [
+     "R1",
+     "A1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "The rectangles lie above the curve between $0$ and $n$, so their total area $S_2(n)$ exceeds the area under the curve:\n\n$S_2(n)>\\displaystyle\\int_0^nx^2\\,\\mathrm dx=\\frac{n^3}3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(iii)",
+    "title": "Curve through the top-left corners",
+    "marks": [
+     "R1",
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "The curve $y=(x+1)^2$ passes through the top-left corner of each rectangle, so it lies above the rectangles:\n\n$S_2(n)<\\displaystyle\\int_0^n(x+1)^2\\,\\mathrm dx=\\left[\\frac{x^3}3+x^2+x\\right]_0^n=\\frac{n^3}3+n^2+n$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(i)",
+    "title": "$u_3$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$a=27-8=19$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(ii)",
+    "title": "Running total",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$b=8+19=27$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(i)",
+    "title": "Pattern",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\sum_{r=1}^nu_r=n^3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(ii)",
+    "title": "Telescoping sum",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\sum_{r=1}^nu_r=\\left(1^3-0^3\\right)+\\left(2^3-1^3\\right)+\\cdots+\\left(n^3-(n-1)^3\\right)$; all intermediate terms cancel, leaving $n^3-0^3=n^3$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(i)",
+    "title": "Expand",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$u_n=n^3-\\left(n^3-3n^2+3n-1\\right)=3n^2-3n+1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(ii)",
+    "title": "Split the sum",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\sum_{r=1}^nu_r=3\\sum r^2-3\\sum r+\\sum1=3S_2(n)-3S_1(n)+S_0(n)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(iii)",
+    "title": "Solve for $S_2$",
+    "marks": [
+     "M1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$n^3=3S_2(n)-\\dfrac{3n(n+1)}2+n\\Rightarrow3S_2(n)=n^3+\\dfrac{3n^2}2+\\dfrac{3n}2-n\\Rightarrow S_2(n)=\\dfrac{n^3}3+\\dfrac{n^2}2+\\dfrac n6$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(iv)",
+    "title": "Check the bounds",
+    "marks": [
+     "R1",
+     "R1"
+    ],
+    "contentLatex": "$\\dfrac{n^2}2+\\dfrac n6>0$ for $n>0$, so $S_2(n)>\\dfrac{n^3}3$. Also $\\dfrac{n^2}2<n^2$ and $\\dfrac n6<n$, so $S_2(n)<\\dfrac{n^3}3+n^2+n$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $4$; $n$; (c) $55$; (d) $f(x)=x^2$; (e) $a=19$, $b=27$; (f) $n^3$; (g) $u_n=3n^2-3n+1$; $3S_2-3S_1+S_0$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 5.5",
+   "AHL 1.15",
+   "SL 5.11"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P3-TZ1-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P3 TZ1 · Q2",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ1",
+  "qnum": 2,
+  "section": "B",
+  "marks": 25,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.13",
+  "archetype": "Polar & Euler Forms of Complex Numbers",
+  "difficulty": "Hard",
+  "pdfFile": "2026-May-P3-TZ1.pdf",
+  "pdfPage": 7,
+  "msFile": "2026-May-P3-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2026-May-P3-TZ1_p9.png"
+  ],
+  "statementLatex": "**This question asks you to explore curves in the complex plane defined by $r=a+b\\sin\\theta$, where $a$ and $b$ are real constants.**\n\nA complex number $z$ can be represented by a point in the complex plane whose position is determined by the modulus, $r$, and the argument, $\\theta$, of $z$. The set of points which satisfy a given relationship between $r$ and $\\theta$ form a curve in the complex plane.\n\nFirst consider the case where $a=4$ and $b=0$ so that $r=4$. The curve defined by $r=4$ is the set of points in the complex plane which represent complex numbers with a modulus of $4$.\n\nNow consider the case where $a=0$ and $b=4$ so that $r=4\\sin\\theta$, where $0\\le\\theta\\le\\pi$.\n\nFinally, consider the case where $a=4$ and $b=4$. The curve defined by $r=4+4\\sin\\theta$, where $0\\le\\theta\\le2\\pi$, is shown on the Argand diagram. The curve has a horizontal tangent at point A, point B and point C. The real parts of the numbers represented by A, B and C are negative, positive and zero, respectively.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "Suppose that $z$ is a complex number such that $r=4$. Find all possible values of $z$ such that $z$ is purely real."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Find all possible values of $z$ such that $z$ is purely imaginary."
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 1,
+    "promptLatex": "Find all possible values of $z$ such that the argument of $z$ is $\\dfrac\\pi4$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Sketch the curve defined by $r=4$ on an Argand diagram, showing clearly the values of the intercepts with the real and imaginary axes."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 1,
+    "promptLatex": "Suppose that $z$ is a complex number such that $r=4\\sin\\theta$, where $0\\le\\theta\\le\\pi$. Write down the greatest possible value of $r$."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 2,
+    "promptLatex": "For this value of $r$, find $z$."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "Use the identities $x\\equiv r\\cos\\theta$ and $y\\equiv r\\sin\\theta$ to show that the points on the curve defined by $r=4\\sin\\theta$ lie on the curve $x^2+(y-2)^2=4$, where $x=\\mathrm{Re}(z)$ and $y=\\mathrm{Im}(z)$."
+   },
+   {
+    "label": "(e)(i)",
+    "marks": 3,
+    "promptLatex": "Consider the curve $x^2+(y-2)^2=4$. Find an expression for $\\dfrac{\\mathrm dy}{\\mathrm dx}$ in terms of $x$ and $y$."
+   },
+   {
+    "label": "(e)(ii)",
+    "marks": 2,
+    "promptLatex": "Hence or otherwise, find the values of $x$ for which the gradient of the curve is undefined."
+   },
+   {
+    "label": "(f)",
+    "marks": 1,
+    "promptLatex": "The curve defined by $r=4\\sin\\theta$, where $0\\le\\theta\\le\\pi$, is a circle. Sketch this curve on an Argand diagram, showing clearly the values of any intercepts with the real and imaginary axes."
+   },
+   {
+    "label": "(g)",
+    "marks": 5,
+    "promptLatex": "For $r=4+4\\sin\\theta$, use the identities $x\\equiv r\\cos\\theta$ and $y\\equiv r\\sin\\theta$ to show that the gradient of the curve at the point $(r\\cos\\theta,r\\sin\\theta)$ is given by $\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{\\cos\\theta(1+2\\sin\\theta)}{1-\\sin\\theta-2\\sin^2\\theta}$."
+   },
+   {
+    "label": "(h)",
+    "marks": 2,
+    "promptLatex": "Hence, find the value of $\\theta$ which corresponds to the point A."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Real",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$z=4$ or $z=-4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Imaginary",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$z=4\\mathrm i$ or $z=-4\\mathrm i$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Argument $\\frac\\pi4$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$z=4\\left(\\cos\\frac\\pi4+\\mathrm i\\sin\\frac\\pi4\\right)=2\\sqrt2+2\\sqrt2\\,\\mathrm i$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "A circle centred at $0$ with radius $4$, meeting the axes at $\\pm4$ and $\\pm4\\mathrm i$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Maximum",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$r_{\\max}=4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Corresponding $z$",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\theta=\\dfrac\\pi2$, so $z=4\\left(\\cos\\frac\\pi2+\\mathrm i\\sin\\frac\\pi2\\right)=4\\mathrm i$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Convert to Cartesian",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$r=4\\sin\\theta\\Rightarrow r^2=4r\\sin\\theta\\Rightarrow x^2+y^2=4y$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Complete the square",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$x^2+y^2-4y+4=4\\Rightarrow x^2+(y-2)^2=4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(i)",
+    "title": "Implicit differentiation",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$2x+2(y-2)\\dfrac{\\mathrm dy}{\\mathrm dx}=0\\Rightarrow\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{-x}{y-2}=\\dfrac{x}{2-y}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(ii)",
+    "title": "Vertical tangents",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "Undefined when $y=2$: $x^2=4\\Rightarrow x=\\pm2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Sketch",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "A circle centre $2\\mathrm i$, radius $2$, passing through the origin, with highest point at $4\\mathrm i$ (intercepts $0$ and $4\\mathrm i$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)",
+    "title": "Parametrise",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$x=(4+4\\sin\\theta)\\cos\\theta$, $y=(4+4\\sin\\theta)\\sin\\theta$\n\n$\\dfrac{\\mathrm dx}{\\mathrm d\\theta}=4\\cos^2\\theta-4\\sin\\theta-4\\sin^2\\theta=4-4\\sin\\theta-8\\sin^2\\theta$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)",
+    "title": "Derivative of $y$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm d\\theta}=4\\cos\\theta\\sin\\theta+(4+4\\sin\\theta)\\cos\\theta=4\\cos\\theta+8\\sin\\theta\\cos\\theta$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)",
+    "title": "Divide",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{\\mathrm dy/\\mathrm d\\theta}{\\mathrm dx/\\mathrm d\\theta}=\\dfrac{4\\cos\\theta(1+2\\sin\\theta)}{4\\left(1-\\sin\\theta-2\\sin^2\\theta\\right)}=\\dfrac{\\cos\\theta(1+2\\sin\\theta)}{1-\\sin\\theta-2\\sin^2\\theta}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)",
+    "title": "Horizontal tangent",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\cos\\theta(1+2\\sin\\theta)=0$. A is in the third quadrant (negative real and imaginary parts), so $\\sin\\theta=-\\dfrac12$ with $\\cos\\theta<0$: $\\theta=\\dfrac{7\\pi}6\\;(\\approx3.67)$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\pm4$; $\\pm4\\mathrm i$; $2\\sqrt2+2\\sqrt2\\mathrm i$; (c) $4$, $z=4\\mathrm i$; (e) $\\frac{x}{2-y}$; $x=\\pm2$; (h) $\\theta=\\frac{7\\pi}6$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 5.14",
+   "SL 3.5",
+   "SL 3.6"
+  ],
+  "syllabus": "2021"
+ }
+]

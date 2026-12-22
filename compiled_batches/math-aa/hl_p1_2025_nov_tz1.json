@@ -1,0 +1,648 @@
+[
+ {
+  "id": "math-aa-hl-2025-Nov-P1-TZ1-Q5",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P1 TZ1 · Q5",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 5,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "AHL 5.19",
+  "archetype": "Maclaurin Series",
+  "difficulty": "Medium",
+  "pdfFile": "2025-Nov-P1-TZ1.pdf",
+  "pdfPage": 8,
+  "msFile": "2025-Nov-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The first four terms of the Maclaurin series expansion of $(1-x)^{-4}$ are $1+ax+bx^2+20x^3$, $a,b\\in\\mathbb{Z}^+$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 5,
+    "promptLatex": "(i) Show that $a=4$. (ii) Find the value of $b$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "A car was purchased four years ago. The car depreciated in value by $10\\%$ each year. The value of the car today is $\\$1000$. Using the results of part (a), estimate the value of the car four years ago."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "First derivative at $0$",
+    "marks": [
+     "A1",
+     "M1",
+     "AG"
+    ],
+    "contentLatex": "$f'(x)=4(1-x)^{-5}$, $f'(0)=4$, so $a=4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Second derivative at $0$",
+    "marks": [
+     "(A1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$f''(x)=20(1-x)^{-6}$, $f''(0)=20$, so $b=\\dfrac{20}{2!}=10$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Original value $=1000(0.9)^{-4}=1000(1-0.1)^{-4}$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$1000\\left(1+0.4+0.1+0.02\\right)=1000(1.52)=\\$1520$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a)(ii) $b=10$ &nbsp; (b) $\\$1520$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 1.4"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-Nov-P1-TZ1-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P1 TZ1 · Q6",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 6,
+  "section": "A",
+  "marks": 6,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.16",
+  "archetype": "Systems of Linear Equations",
+  "difficulty": "Medium",
+  "pdfFile": "2025-Nov-P1-TZ1.pdf",
+  "pdfPage": 9,
+  "msFile": "2025-Nov-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A linear system of equations is given by $x-z=4$, $\\ 2x+2y+z=14$, $\\ x+2y+\\alpha z=\\beta$. Find the value of $\\alpha$ and the value of $\\beta$, where $\\alpha,\\beta\\in\\mathbb{Z}$, for which the system has an infinite number of solutions.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Eliminate $x$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$R_2-2R_1$: $2y+3z=6$; $\\ R_3-R_1$: $2y+(1+\\alpha)z=\\beta-4$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Eliminate $y$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$(\\alpha-2)z=\\beta-10$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Infinitely many solutions",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\alpha-2=0$ and $\\beta-10=0$: $\\alpha=2$, $\\beta=10$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$\\alpha=2$, $\\beta=10$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-Nov-P1-TZ1-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P1 TZ1 · Q7",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 7,
+  "section": "A",
+  "marks": 8,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "AHL 5.17",
+  "archetype": "First-Order Differential Equations & Euler's Method",
+  "difficulty": "Medium",
+  "pdfFile": "2025-Nov-P1-TZ1.pdf",
+  "pdfPage": 10,
+  "msFile": "2025-Nov-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the differential equation $\\dfrac{dy}{dx}=y^2\\cos^2x$, $y\\ne0$. The solutions to this differential equation can be expressed in the form $y=\\dfrac a{2x+\\sin2x+b}$, where $a$ and $b$ are constants such that $a\\in\\mathbb{Z}$ and $b\\in\\mathbb{R}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 6,
+    "promptLatex": "By solving the differential equation, find the value of $a$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Given that $y=1$ when $x=\\frac\\pi2$, find the value of $b$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Separate variables",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$\\displaystyle\\int\\frac{dy}{y^2}=\\int\\cos^2x\\,dx$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Double-angle identity",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$\\cos^2x=\\frac12(1+\\cos2x)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Integrate",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$-\\dfrac1y=\\dfrac12\\left(x+\\dfrac12\\sin2x\\right)+C$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Rearrange",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$-\\dfrac1y=\\dfrac{2x+\\sin2x}4+C\\Rightarrow y=\\dfrac{-4}{2x+\\sin2x+b}$, so $a=-4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Initial condition",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$1=\\dfrac{-4}{\\pi+0+b}\\Rightarrow b=-4-\\pi$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $a=-4$ &nbsp; (b) $b=-4-\\pi$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 3.6"
+  ],
+  "legacySubtopic": "AHL 5.18",
+  "legacyTopic": 5,
+  "remapNote": "Moved from AHL 5.18 (Homogeneous & Integrating Factor DEs) to AHL 5.17 (First-Order Differential Equations & Euler's Method): that is what most marks assess.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-Nov-P1-TZ1-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P1 TZ1 · Q8",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 8,
+  "section": "A",
+  "marks": 8,
+  "calculator": false,
+  "topic": 3,
+  "subtopic": "AHL 3.10",
+  "archetype": "Compound Angle Identities",
+  "difficulty": "Hard",
+  "pdfFile": "2025-Nov-P1-TZ1.pdf",
+  "pdfPage": 11,
+  "msFile": "2025-Nov-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Show that $\\sin3\\theta\\equiv3\\sin\\theta-4\\sin^3\\theta$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Hence, describe a sequence of transformations that maps the graph of $y=\\sin\\theta$ onto the graph of $y=6\\sin\\left(\\theta+\\frac\\pi6\\right)-8\\sin^3\\left(\\theta+\\frac\\pi6\\right)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Angle sum",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\sin3\\theta=\\sin2\\theta\\cos\\theta+\\cos2\\theta\\sin\\theta$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Double angle and Pythagorean identities",
+    "marks": [
+     "M1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$=2\\sin\\theta(1-\\sin^2\\theta)+(1-2\\sin^2\\theta)\\sin\\theta=3\\sin\\theta-4\\sin^3\\theta$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Rewrite using part (a)",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$y=2\\sin3\\left(\\theta+\\frac\\pi6\\right)=2\\sin\\left(3\\theta+\\frac\\pi2\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Transformations",
+    "marks": [
+     "A1",
+     "A2"
+    ],
+    "contentLatex": "Vertical stretch with scale factor $2$; horizontal stretch with scale factor $\\frac13$, followed by a horizontal translation of $\\frac\\pi6$ to the left.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) Vertical stretch $\\times2$; horizontal stretch $\\times\\frac13$ then translate $\\frac\\pi6$ left",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 2.11",
+   "SL 3.7"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-Nov-P1-TZ1-Q10",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P1 TZ1 · Q10",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 10,
+  "section": "B",
+  "marks": 18,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.10",
+  "archetype": "Counting Principles & Extended Binomial",
+  "difficulty": "Hard",
+  "pdfFile": "2025-Nov-P1-TZ1.pdf",
+  "pdfPage": 13,
+  "msFile": "2025-Nov-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the expression $\\dfrac1{1+x^2}$, where $|x|<1$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 5,
+    "promptLatex": "(i) Show that the first four terms in the binomial expansion of $\\dfrac1{1+x^2}$ are $1-x^2+x^4-x^6$. (ii) Hence, find an approximation for $\\displaystyle\\int\\frac1{1+x^2}\\,dx$ up to and including the term in $x^7$."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "Now consider the expression $\\dfrac1{\\sqrt{1-x^2}}$, where $|x|<1$. (i) Expand $\\dfrac1{\\sqrt{1-x^2}}$ up to and including the term in $x^4$. (ii) Hence, find a polynomial expression for $\\displaystyle\\int\\frac1{\\sqrt{1-x^2}}\\,dx$ up to and including the term in $x^5$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "The expression $\\dfrac{25}{48}+\\dfrac k{1280}$, where $k\\in\\mathbb{Z}^+$, can be used to approximate $\\arcsin\\frac12$. Use the result from part (b)(ii) to find the value of $k$."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "Hence, find an approximation for $\\pi$ in the form $\\dfrac p{640}$ where $p\\in\\mathbb{Z}^+$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Binomial with $n=-1$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$1+(-1)x^2+\\dfrac{(-1)(-2)}2(x^2)^2+\\dfrac{(-1)(-2)(-3)}6(x^2)^3=1-x^2+x^4-x^6$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Integrate term by term",
+    "marks": [
+     "A2"
+    ],
+    "contentLatex": "$x-\\frac13x^3+\\frac15x^5-\\frac17x^7+C$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Binomial with $n=-\\frac12$",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$1+\\left(-\\frac12\\right)(-x^2)+\\dfrac{\\left(-\\frac12\\right)\\left(-\\frac32\\right)}{2!}(-x^2)^2=1+\\frac12x^2+\\frac38x^4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Integrate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$x+\\frac16x^3+\\frac3{40}x^5+C$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "$\\arcsin x=\\int\\frac{dx}{\\sqrt{1-x^2}}$; substitute $x=\\frac12$",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\arcsin\\frac12\\approx\\frac12+\\frac16\\cdot\\frac18+\\frac3{40}\\cdot\\frac1{32}=\\frac{25}{48}+\\frac3{1280}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Value",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$k=3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "$\\arcsin\\frac12=\\frac\\pi6$",
+    "marks": [
+     "(A1)",
+     "(M1)"
+    ],
+    "contentLatex": "$\\pi\\approx6\\left(\\frac{25}{48}+\\frac3{1280}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Simplify",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$=\\frac{4000}{1280}+\\frac{18}{1280}=\\dfrac{2009}{640}$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a)(ii) $x-\\frac{x^3}3+\\frac{x^5}5-\\frac{x^7}7$ &nbsp; (b) $1+\\frac12x^2+\\frac38x^4$; $x+\\frac16x^3+\\frac3{40}x^5$ &nbsp; (c) $k=3$ &nbsp; (d) $\\frac{2009}{640}$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 1.9",
+   "AHL 5.16"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-Nov-P1-TZ1-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P1 TZ1 · Q11",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 11,
+  "section": "B",
+  "marks": 22,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.14",
+  "archetype": "De Moivre's Theorem & Roots",
+  "difficulty": "Hard",
+  "pdfFile": "2025-Nov-P1-TZ1.pdf",
+  "pdfPage": 14,
+  "msFile": "2025-Nov-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the complex number $w=\\dfrac{4i}{1+i\\sqrt3}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $w=\\sqrt3+i$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find (i) $|w|$; (ii) $\\arg w$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Use De Moivre's theorem to find the two square roots of $w$. Give your answers in the form $re^{i\\theta}$, where $r>0$ and $-\\pi<\\theta\\le\\pi$."
+   },
+   {
+    "label": "(d)",
+    "marks": 8,
+    "promptLatex": "The complex number $w$ can be expressed in the form $(a+bi)^2$, where $a,b\\in\\mathbb{R}^+$. (i) Show that $a^2=\\dfrac{\\sqrt3}2+1$. (ii) Find the value of $b^2$."
+   },
+   {
+    "label": "(e)",
+    "marks": 5,
+    "promptLatex": "Hence, express $\\tan\\dfrac\\pi{12}$ in the form $p+q\\sqrt3$, where $p,q\\in\\mathbb{Z}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Multiply by the conjugate",
+    "marks": [
+     "M1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$\\dfrac{4i}{1+i\\sqrt3}\\cdot\\dfrac{1-i\\sqrt3}{1-i\\sqrt3}=\\dfrac{4i+4\\sqrt3}4=\\sqrt3+i$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Modulus",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$|w|=\\sqrt{3+1}=2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Argument",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\arg w=\\frac\\pi6$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "De Moivre with $n=\\frac12$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\sqrt2e^{i\\frac\\pi{12}}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Second root",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\sqrt2e^{-i\\frac{11\\pi}{12}}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Expand and equate",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$a^2-b^2+2abi=\\sqrt3+i$: $a^2-b^2=\\sqrt3$, $2ab=1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Substitute $b=\\frac1{2a}$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$a^2-\\dfrac1{4a^2}=\\sqrt3\\Rightarrow4a^4-4\\sqrt3a^2-1=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Quadratic in $a^2$",
+    "marks": [
+     "M1",
+     "R1",
+     "AG"
+    ],
+    "contentLatex": "$a^2=\\dfrac{4\\sqrt3\\pm\\sqrt{48+16}}8=\\dfrac{\\sqrt3}2\\pm1$; since $a^2>0$, $a^2=\\dfrac{\\sqrt3}2+1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Use $a^2-b^2=\\sqrt3$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$b^2=\\dfrac{\\sqrt3}2+1-\\sqrt3=1-\\dfrac{\\sqrt3}2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "$\\arg(a+bi)=\\frac\\pi{12}$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\tan^2\\dfrac\\pi{12}=\\dfrac{b^2}{a^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Substitute",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{1-\\frac{\\sqrt3}2}{1+\\frac{\\sqrt3}2}=\\dfrac{2-\\sqrt3}{2+\\sqrt3}=(2-\\sqrt3)^2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Positive root",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\tan\\dfrac\\pi{12}=2-\\sqrt3$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $2$, $\\frac\\pi6$ &nbsp; (c) $\\sqrt2e^{i\\pi/12}$, $\\sqrt2e^{-11i\\pi/12}$ &nbsp; (d)(ii) $1-\\frac{\\sqrt3}2$ &nbsp; (e) $2-\\sqrt3$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 1.12",
+   "AHL 1.13",
+   "AHL 3.10"
+  ],
+  "syllabus": "2021"
+ }
+]

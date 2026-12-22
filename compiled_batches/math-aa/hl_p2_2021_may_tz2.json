@@ -1,0 +1,628 @@
+[
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ2-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ2 · Q6",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 6,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "AHL 4.14",
+  "archetype": "Continuous Random Variables (PDF, Mean & Variance)",
+  "difficulty": "Medium",
+  "pdfFile": "2021-May-P2-TZ2.pdf",
+  "pdfPage": 8,
+  "msFile": "2021-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A continuous random variable $X$ has the probability density function $f_n$ given by\n\n$$f_n(x)=\\begin{cases}(n+1)x^n, & 0\\le x\\le1\\\\ 0, & \\text{otherwise}\\end{cases}$$\n\nwhere $n\\in\\mathbb R$, $n\\ge0$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $\\mathrm E(X)=\\dfrac{n+1}{n+2}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Show that $\\mathrm{Var}(X)=\\dfrac{n+1}{(n+2)^2(n+3)}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Expected value",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm E(X)=\\displaystyle\\int_0^1 x(n+1)x^n\\,\\mathrm dx=(n+1)\\left[\\frac{x^{n+2}}{n+2}\\right]_0^1=\\frac{n+1}{n+2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "$\\mathrm E(X^2)$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm E(X^2)=(n+1)\\displaystyle\\int_0^1x^{n+2}\\mathrm dx=\\frac{n+1}{n+3}$, so $\\mathrm{Var}(X)=\\dfrac{n+1}{n+3}-\\left(\\dfrac{n+1}{n+2}\\right)^2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Common denominator",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$=\\dfrac{(n+1)(n+2)^2-(n+1)^2(n+3)}{(n+2)^2(n+3)}=\\dfrac{(n+1)\\big(n^2+4n+4-(n^2+4n+3)\\big)}{(n+2)^2(n+3)}=\\dfrac{n+1}{(n+2)^2(n+3)}$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "Shown",
+  "msNotes": "Factor out $(n+1)$ before you expand. This keeps the algebra short.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ2-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ2 · Q7",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 7,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.10",
+  "archetype": "Counting Principles & Extended Binomial",
+  "difficulty": "Medium",
+  "pdfFile": "2021-May-P2-TZ2.pdf",
+  "pdfPage": 9,
+  "msFile": "2021-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Eight runners compete in a race where there are no tied finishes. Andrea and Jack are two of the eight competitors in this race.\n\nFind the total number of possible ways in which the eight runners can finish if Jack finishes",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "in the position immediately after Andrea;"
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "in any position after Andrea."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Treat Andrea and Jack as one unit",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "\"Andrea then Jack\" is one block, so we arrange $7$ objects: $7!=5040$ ways.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Symmetry",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "In exactly half of the $8!$ finishing orders, Andrea finishes ahead of Jack: $\\dfrac{8!}{2}=20\\,160$ ways.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $5040$; (b) $20\\,160$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ2-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ2 · Q8",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 8,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.13",
+  "archetype": "Polar & Euler Forms of Complex Numbers",
+  "difficulty": "Medium",
+  "pdfFile": "2021-May-P2-TZ2.pdf",
+  "pdfPage": 10,
+  "msFile": "2021-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider $z=\\cos\\theta+\\mathrm i\\sin\\theta$, where $z\\in\\mathbb C$, $z\\neq1$.\n\nShow that $\\mathrm{Re}\\left(\\dfrac{1+z}{1-z}\\right)=0$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "promptLatex": "Show that $\\mathrm{Re}\\left(\\dfrac{1+z}{1-z}\\right)=0$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Multiply by the conjugate of the denominator",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{1+z}{1-z}=\\dfrac{(1+\\cos\\theta+\\mathrm i\\sin\\theta)(1-\\cos\\theta+\\mathrm i\\sin\\theta)}{(1-\\cos\\theta-\\mathrm i\\sin\\theta)(1-\\cos\\theta+\\mathrm i\\sin\\theta)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Real part",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm{Re}\\left(\\dfrac{1+z}{1-z}\\right)=\\dfrac{(1+\\cos\\theta)(1-\\cos\\theta)-\\sin^2\\theta}{(1-\\cos\\theta)^2+\\sin^2\\theta}=\\dfrac{1-\\cos^2\\theta-\\sin^2\\theta}{2-2\\cos\\theta}$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Pythagorean identity",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$\\cos^2\\theta+\\sin^2\\theta=1$, so the numerator is $0$. The denominator is non-zero because $z\\neq1$. Hence $\\mathrm{Re}\\left(\\dfrac{1+z}{1-z}\\right)=0$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "Shown",
+  "msNotes": "Alternative method: $\\dfrac{1+z}{1-z}$ is purely imaginary because its conjugate is $\\dfrac{1+\\bar z}{1-\\bar z}=\\dfrac{z+1}{z-1}$ (using $\\bar z=1/z$), which is the negative of the original.",
+  "secondarySubtopics": [
+   "AHL 1.12",
+   "SL 3.6"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ2-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ2 · Q9",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 9,
+  "section": "A",
+  "marks": 8,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.19",
+  "archetype": "Maclaurin Series",
+  "difficulty": "Hard",
+  "pdfFile": "2021-May-P2-TZ2.pdf",
+  "pdfPage": 11,
+  "msFile": "2021-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "This question uses Maclaurin series.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Write down the first three terms of the binomial expansion of $(1+t)^{-1}$ in ascending powers of $t$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "By using the Maclaurin series for $\\cos x$ and the result from part (a), show that the Maclaurin series for $\\sec x$ up to and including the term in $x^4$ is $1+\\dfrac{x^2}{2}+\\dfrac{5x^4}{24}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "By using the Maclaurin series for $\\arctan x$ and the result from part (b), find $\\displaystyle\\lim_{x\\to0}\\left(\\frac{x\\arctan2x}{\\sec x-1}\\right)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Binomial series",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$(1+t)^{-1}=1-t+t^2-\\cdots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Write $\\sec x$ in the form $(1+t)^{-1}$",
+    "marks": [
+     "M1",
+     "(A1)"
+    ],
+    "contentLatex": "$\\sec x=\\dfrac{1}{\\cos x}=\\left(1+t\\right)^{-1}$, where $t=\\cos x-1=-\\dfrac{x^2}{2}+\\dfrac{x^4}{24}-\\cdots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Substitute and expand",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\sec x=1-\\left(-\\dfrac{x^2}{2}+\\dfrac{x^4}{24}\\right)+\\left(-\\dfrac{x^2}{2}+\\cdots\\right)^2+\\cdots=1+\\dfrac{x^2}{2}-\\dfrac{x^4}{24}+\\dfrac{x^4}{4}=1+\\dfrac{x^2}{2}+\\dfrac{5x^4}{24}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Substitute the series",
+    "marks": [
+     "A1",
+     "M1"
+    ],
+    "contentLatex": "$\\arctan2x=2x-\\dfrac{(2x)^3}{3}+\\cdots$, so $\\dfrac{x\\arctan2x}{\\sec x-1}=\\dfrac{2x^2-\\frac{8x^4}{3}+\\cdots}{\\frac{x^2}{2}+\\frac{5x^4}{24}+\\cdots}=\\dfrac{2-\\frac{8x^2}{3}+\\cdots}{\\frac12+\\frac{5x^2}{24}+\\cdots}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Take the limit",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "As $x\\to0$, the expression tends to $\\dfrac{2}{1/2}=4$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $1-t+t^2$; (c) $4$",
+  "msNotes": "In (b), the $x^4$ term comes from two sources: $-t$ gives $-\\frac{x^4}{24}$ and $t^2$ gives $+\\frac{x^4}{4}$.",
+  "secondarySubtopics": [
+   "AHL 1.10",
+   "AHL 5.13"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ2-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ2 · Q11",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 11,
+  "section": "B",
+  "marks": 18,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.16",
+  "archetype": "Volumes of Revolution",
+  "difficulty": "Hard",
+  "pdfFile": "2021-May-P2-TZ2.pdf",
+  "pdfPage": 13,
+  "msFile": "2021-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2021-May-P2-TZ2_p13.png"
+  ],
+  "statementLatex": "A function $f$ is defined by $f(x)=\\dfrac{k\\mathrm e^{x/2}}{1+\\mathrm e^x}$, where $x\\in\\mathbb R$, $x\\ge0$ and $k\\in\\mathbb R^+$.\n\nThe region enclosed by the graph of $y=f(x)$, the $x$-axis, the $y$-axis and the line $x=\\ln16$ is rotated $360^\\circ$ about the $x$-axis to form a solid of revolution.\n\nPedro wants to make a small bowl with a volume of $300\\text{ cm}^3$ based on the result from part (a). In Pedro's design, the vertical height of the bowl, $\\mathrm{BO}$, is measured along the $x$-axis. The radius of the bowl's top is $\\mathrm{OA}$ and the radius of the bowl's base is $\\mathrm{BC}$. All lengths are measured in cm.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 6,
+    "promptLatex": "Show that the volume of the solid formed is $\\dfrac{15k^2\\pi}{34}$ cubic units."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the value of $k$ that satisfies the requirements of Pedro's design."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Find (i) $\\mathrm{OA}$; (ii) $\\mathrm{BC}$."
+   },
+   {
+    "label": "(d)",
+    "marks": 6,
+    "promptLatex": "For design purposes, Pedro investigates how the cross-sectional radius of the bowl changes. (i) By sketching the graph of a suitable derivative of $f$, find where the cross-sectional radius of the bowl is decreasing most rapidly. (ii) State the cross-sectional radius of the bowl at this point."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Volume formula",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$V=\\pi\\displaystyle\\int_0^{\\ln16}\\left(\\frac{k\\mathrm e^{x/2}}{1+\\mathrm e^x}\\right)^2\\mathrm dx=k^2\\pi\\int_0^{\\ln16}\\frac{\\mathrm e^x}{(1+\\mathrm e^x)^2}\\mathrm dx$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Integrate by recognition",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "With $u=1+\\mathrm e^x$: $\\displaystyle\\int\\frac{\\mathrm e^x}{(1+\\mathrm e^x)^2}\\mathrm dx=-\\frac{1}{1+\\mathrm e^x}$, so $V=k^2\\pi\\left[-\\dfrac{1}{1+\\mathrm e^x}\\right]_0^{\\ln16}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Apply the limits",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$V=k^2\\pi\\left(\\dfrac12-\\dfrac1{17}\\right)=\\dfrac{15k^2\\pi}{34}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve for $k$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{15k^2\\pi}{34}=300$, so $k^2=\\dfrac{680}{\\pi}$ and $k=14.7$ (taking $k>0$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(i) $\\mathrm{OA}=f(0)$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm{OA}=\\dfrac k2=7.36$ cm",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(ii) $\\mathrm{BC}=f(\\ln16)$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm{BC}=\\dfrac{4k}{17}=3.46$ cm",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Graph $f'$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f'(x)=\\dfrac{k\\mathrm e^{x/2}(1-\\mathrm e^x)}{2(1+\\mathrm e^x)^2}$. For $x>0$, the graph decreases to a local minimum and then increases towards the $x$-axis.",
+    "gdcTip": "Graph $f'$ for $0\\le x\\le\\ln16$ and use the minimum function."
+   },
+   {
+    "part": "(d)",
+    "title": "Locate the minimum of $f'$",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "The radius decreases most rapidly where $f'$ is most negative: $x=1.76$, which is $\\ln\\left(2\\sqrt2+3\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(ii) Radius there",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$f(1.76\\ldots)=5.20$ cm",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $k=14.7$; (c)(i) $7.36$ cm, (ii) $3.46$ cm; (d)(i) $x=1.76$, (ii) $5.20$ cm",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 5.10",
+   "SL 5.8"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2021-May-P2-TZ2-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P2 TZ2 · Q12",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 12,
+  "section": "B",
+  "marks": 21,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.9",
+  "archetype": "Reciprocal & Inverse Trigonometric Functions",
+  "difficulty": "Hard",
+  "pdfFile": "2021-May-P2-TZ2.pdf",
+  "pdfPage": 14,
+  "msFile": "2021-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A function $f$ is defined by $f(x)=\\arcsin\\left(\\dfrac{x^2-1}{x^2+1}\\right)$, $x\\in\\mathbb R$.\n\nA function $g$ is defined by $g(x)=\\arcsin\\left(\\dfrac{x^2-1}{x^2+1}\\right)$, $x\\in\\mathbb R$, $x\\ge0$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Show that $f$ is an even function."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "By considering limits, show that the graph of $y=f(x)$ has a horizontal asymptote and state its equation."
+   },
+   {
+    "label": "(c)",
+    "marks": 9,
+    "promptLatex": "(i) Show that $f'(x)=\\dfrac{2x}{\\sqrt{x^2}\\left(x^2+1\\right)}$ for $x\\in\\mathbb R$, $x\\neq0$. (ii) By using the expression for $f'(x)$ and the result $\\sqrt{x^2}=|x|$, show that $f$ is decreasing for $x<0$."
+   },
+   {
+    "label": "(d)",
+    "marks": 5,
+    "promptLatex": "Find an expression for $g^{-1}(x)$, justifying your answer."
+   },
+   {
+    "label": "(e)",
+    "marks": 1,
+    "promptLatex": "State the domain of $g^{-1}$."
+   },
+   {
+    "label": "(f)",
+    "marks": 3,
+    "promptLatex": "Sketch the graph of $y=g^{-1}(x)$, clearly indicating any asymptotes with their equations and stating the values of any axes intercepts."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Replace $x$ by $-x$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$f(-x)=\\arcsin\\left(\\dfrac{(-x)^2-1}{(-x)^2+1}\\right)=\\arcsin\\left(\\dfrac{x^2-1}{x^2+1}\\right)=f(x)$, so $f$ is even.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Limit as $x\\to\\pm\\infty$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{x^2-1}{x^2+1}\\to1$, so $f(x)\\to\\arcsin1=\\dfrac{\\pi}{2}$. The horizontal asymptote is $y=\\dfrac{\\pi}{2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(i) Quotient rule for the inner function",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm d}{\\mathrm dx}\\left(\\dfrac{x^2-1}{x^2+1}\\right)=\\dfrac{2x(x^2+1)-2x(x^2-1)}{(x^2+1)^2}=\\dfrac{4x}{(x^2+1)^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(i) Chain rule",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f'(x)=\\dfrac{1}{\\sqrt{1-\\left(\\frac{x^2-1}{x^2+1}\\right)^2}}\\cdot\\dfrac{4x}{(x^2+1)^2}=\\dfrac{x^2+1}{\\sqrt{(x^2+1)^2-(x^2-1)^2}}\\cdot\\dfrac{4x}{(x^2+1)^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(i) Simplify",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$(x^2+1)^2-(x^2-1)^2=4x^2$, so $f'(x)=\\dfrac{4x}{\\sqrt{4x^2}\\,(x^2+1)}=\\dfrac{2x}{\\sqrt{x^2}\\,(x^2+1)}=\\dfrac{2x}{|x|(x^2+1)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(ii) Sign for $x<0$",
+    "marks": [
+     "A1",
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "For $x<0$, $|x|=-x$, so $f'(x)=\\dfrac{2x}{-x(x^2+1)}=-\\dfrac{2}{x^2+1}<0$, because the denominator is positive. Hence $f$ is decreasing for $x<0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Swap $x$ and $y$ and rearrange",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$x=\\arcsin\\left(\\dfrac{y^2-1}{y^2+1}\\right)$, so $\\sin x=\\dfrac{y^2-1}{y^2+1}$. Then $y^2\\sin x+\\sin x=y^2-1$, which gives $y^2=\\dfrac{1+\\sin x}{1-\\sin x}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Choose the root",
+    "marks": [
+     "R1",
+     "A1"
+    ],
+    "contentLatex": "The domain of $g$ is $x\\ge0$, so the range of $g^{-1}$ is $y\\ge0$. Take the positive root: $g^{-1}(x)=\\sqrt{\\dfrac{1+\\sin x}{1-\\sin x}}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Domain of $g^{-1}$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The domain of $g^{-1}$ is the range of $g$: $-\\dfrac{\\pi}{2}\\le x<\\dfrac{\\pi}{2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "The graph starts at $\\left(-\\frac{\\pi}{2},\\,0\\right)$, passes through $(0,\\,1)$ and increases without bound, with vertical asymptote $x=\\dfrac{\\pi}{2}$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $y=\\frac{\\pi}{2}$; (d) $g^{-1}(x)=\\sqrt{\\frac{1+\\sin x}{1-\\sin x}}$; (e) $-\\frac{\\pi}{2}\\le x<\\frac{\\pi}{2}$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 2.5",
+   "SL 5.6",
+   "SL 5.2"
+  ],
+  "syllabus": "2021"
+ }
+]

@@ -1,0 +1,701 @@
+[
+ {
+  "id": "math-aa-hl-2025-Nov-P1-TZ3-Q5",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P1 TZ3 · Q5",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ3",
+  "qnum": 5,
+  "section": "A",
+  "marks": 8,
+  "calculator": false,
+  "topic": 2,
+  "subtopic": "AHL 2.16",
+  "archetype": "Modulus Functions & Reciprocal/Squared Graphs",
+  "difficulty": "Medium",
+  "pdfFile": "2025-Nov-P1-TZ3.pdf",
+  "pdfPage": 7,
+  "msFile": "2025-Nov-P1-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2025-Nov-P1-TZ3_p7.png"
+  ],
+  "statementLatex": "The graph of $y=f(x)$ for $-5\\le x\\le5$ is shown in the diagram. The curve passes through the points $(-4.93,1)$, $(-4.27,-1)$ and $(0.292,-1)$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "On a set of axes, (i) sketch the graph $y=f(|x|)$ showing the approximate intercepts with the axes; (ii) sketch the graph $y=|f(x)|$ showing the approximate intercepts with the axes."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Solve the inequality $|f(x)|\\ge\\left(f(x)\\right)^2$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Reflect the right half in the $y$-axis",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "Symmetric about the $y$-axis with a cusp on the $y$-axis at about $(0,-1.2)$ and $x$-intercepts near $\\pm2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Reflect negative parts in the $x$-axis",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "Cusps on the $x$-axis near $x=-4.6$ and $x=2$; maximum $(-2.7,3)$; $y$-intercept about $1.2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Need $|f(x)|\\le1$",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$|f|\\ge f^2\\iff|f|\\le1\\iff-1\\le f(x)\\le1$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Read from the graph",
+    "marks": [
+     "(A1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$-4.93\\le x\\le-4.27$ or $0.292\\le x\\le5$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $-4.93\\le x\\le-4.27$, $0.292\\le x\\le5$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-Nov-P1-TZ3-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P1 TZ3 · Q6",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ3",
+  "qnum": 6,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "AHL 5.18",
+  "archetype": "Homogeneous & Integrating Factor DEs",
+  "difficulty": "Hard",
+  "pdfFile": "2025-Nov-P1-TZ3.pdf",
+  "pdfPage": 9,
+  "msFile": "2025-Nov-P1-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "In this question you may assume the result $\\displaystyle\\int x\\,\\mathrm{cosec}^2x\\,dx=\\ln|\\sin x|-x\\cot x+c$. Consider the differential equation $x\\dfrac{dy}{dx}+3y=\\dfrac{\\mathrm{cosec}^2x}x$ for $0<x<\\pi$. Given that $y=\\dfrac8{\\pi^2}$ when $x=\\dfrac\\pi2$, find the particular solution for this differential equation. Express your answer in the form $y=f(x)$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Standard form",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$\\dfrac{dy}{dx}+\\dfrac3xy=\\dfrac{\\mathrm{cosec}^2x}{x^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Integrating factor",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$e^{\\int\\frac3x\\,dx}=x^3$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Multiply and recognise an exact derivative",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$\\dfrac{d}{dx}\\left(x^3y\\right)=x\\,\\mathrm{cosec}^2x$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Integrate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$x^3y=\\ln\\sin x-x\\cot x+c$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Initial condition",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\pi^3}8\\cdot\\dfrac8{\\pi^2}=0-0+c\\Rightarrow c=\\pi$, so $y=\\dfrac{\\pi-x\\cot x+\\ln\\sin x}{x^3}$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$y=\\dfrac{\\pi-x\\cot x+\\ln\\sin x}{x^3}$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-Nov-P1-TZ3-Q7",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2025 Nov P1 TZ3 · Q7",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ3",
+  "qnum": 7,
+  "section": "A",
+  "marks": 8,
+  "calculator": false,
+  "topic": 4,
+  "subtopic": "SL 4.7",
+  "archetype": "Discrete Random Variables",
+  "difficulty": "Medium",
+  "pdfFile": "2025-Nov-P1-TZ3.pdf",
+  "pdfPage": 10,
+  "msFile": "2025-Nov-P1-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The discrete random variable $X$ has the following probability distribution: $\\mathrm P(X=1)=0.6-2a$, $\\mathrm P(X=2)=3a$, $\\mathrm P(X=3)=0.4-a$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the range of possible values of $a$."
+   },
+   {
+    "label": "(b)",
+    "marks": 6,
+    "promptLatex": "In the case where $a=0.2$, determine $\\mathrm{Var}(2-X)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "All probabilities non-negative",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$0.6-2a\\ge0$, $3a\\ge0$, $0.4-a\\ge0\\Rightarrow0\\le a\\le0.3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Variance is unaffected by the shift; the sign squares away",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$\\mathrm{Var}(2-X)=\\mathrm{Var}(X)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Distribution $0.2,\\,0.6,\\,0.2$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm E(X)=2$ by symmetry",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "$\\mathrm E(X^2)$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$0.2+2.4+1.8=4.4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Variance",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm{Var}(X)=4.4-4=0.4$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0\\le a\\le0.3$ &nbsp; (b) $0.4$",
+  "msNotes": "",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-Nov-P1-TZ3-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P1 TZ3 · Q8",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ3",
+  "qnum": 8,
+  "section": "A",
+  "marks": 9,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "SL 5.8",
+  "archetype": "Extrema, Optimization & Inflection",
+  "difficulty": "Hard",
+  "pdfFile": "2025-Nov-P1-TZ3.pdf",
+  "pdfPage": 11,
+  "msFile": "2025-Nov-P1-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2025-Nov-P1-TZ3_p11.png"
+  ],
+  "statementLatex": "Astrid and Bronwyn are on vacation at the beach. Astrid is standing on the beach at point R and sees Bronwyn standing on the promenade at point Q. $\\mathrm{PR}=400$ m, $\\mathrm{PQ}=1000$ m, $\\mathrm{P\\hat RX}=\\theta$ where $0<\\tan\\theta\\le\\frac52$. Astrid walks in a straight line from R with speed $0.8\\ \\mathrm{m\\,s^{-1}}$ until reaching point X on the promenade. She then jogs along the promenade with speed $1.2\\ \\mathrm{m\\,s^{-1}}$. It is given that $\\mathrm{RX}=400\\sec\\theta$ and $\\mathrm{XQ}=1000-400\\tan\\theta$. The time, in seconds, for Astrid to reach Bronwyn is given by $T$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $T=500\\sec\\theta+\\dfrac{2500-1000\\tan\\theta}3$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find $\\dfrac{dT}{d\\theta}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Astrid chooses the angle $\\theta$ of her walk across the beach to point X in order to reach Bronwyn in the shortest time possible. You may assume that $T$ has exactly one minimum value. Show that in this case $\\mathrm{PX}=160\\sqrt5$ m."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Time = distance / speed",
+    "marks": [
+     "(M1)",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$T=\\dfrac{400\\sec\\theta}{0.8}+\\dfrac{1000-400\\tan\\theta}{1.2}=500\\sec\\theta+\\dfrac{2500-1000\\tan\\theta}3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Differentiate",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{dT}{d\\theta}=500\\sec\\theta\\tan\\theta-\\dfrac{1000}3\\sec^2\\theta$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Set to zero",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\sec\\theta\\left(500\\tan\\theta-\\frac{1000}3\\sec\\theta\\right)=0\\Rightarrow500\\sin\\theta=\\frac{1000}3\\Rightarrow\\sin\\theta=\\frac23$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Find $\\tan\\theta$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\cos\\theta=\\frac{\\sqrt5}3\\Rightarrow\\tan\\theta=\\dfrac2{\\sqrt5}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "PX",
+    "marks": [
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$\\mathrm{PX}=400\\tan\\theta=\\dfrac{800}{\\sqrt5}=160\\sqrt5$ m",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $500\\sec\\theta\\tan\\theta-\\frac{1000}3\\sec^2\\theta$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.9",
+   "AHL 5.12"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-Nov-P1-TZ3-Q10",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P1 TZ3 · Q10",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ3",
+  "qnum": 10,
+  "section": "B",
+  "marks": 19,
+  "calculator": false,
+  "topic": 3,
+  "subtopic": "AHL 3.14",
+  "archetype": "Vector Equation of a Line",
+  "difficulty": "Hard",
+  "pdfFile": "2025-Nov-P1-TZ3.pdf",
+  "pdfPage": 14,
+  "msFile": "2025-Nov-P1-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The point $\\mathrm P(-1,1,-13)$ lies on the line $L_1$. The line $L_1$ has a direction vector $\\begin{pmatrix}7\\\\1\\\\2\\end{pmatrix}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 1,
+    "promptLatex": "Write down a vector equation for $L_1$ in the form $\\boldsymbol r=\\boldsymbol a+\\lambda\\boldsymbol b$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find a vector equation for line $L_2$ in the form $\\boldsymbol s=\\boldsymbol c+\\mu\\boldsymbol d$, given that $L_2$ passes through the points $\\mathrm A(2,-4,2)$ and $\\mathrm B(7,-6,1)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 5,
+    "promptLatex": "Show that $L_1$ and $L_2$ are skew."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "The point N lies on $L_2$. Find $\\overrightarrow{\\mathrm{PN}}\\cdot\\overrightarrow{\\mathrm{AB}}$ in terms of $\\mu$."
+   },
+   {
+    "label": "(e)",
+    "marks": 3,
+    "promptLatex": "Given that N is the point on $L_2$ that lies closest to P, find the coordinates of N."
+   },
+   {
+    "label": "(f)",
+    "marks": 4,
+    "promptLatex": "Point O denotes the origin $(0,0,0)$. Find the equation of the plane containing points O, P and N, giving your answer in the form $\\alpha x+\\beta y+\\gamma z=\\delta$, where $\\alpha,\\beta,\\gamma,\\delta\\in\\mathbb{Z}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Vector equation",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol r=\\begin{pmatrix}-1\\\\1\\\\-13\\end{pmatrix}+\\lambda\\begin{pmatrix}7\\\\1\\\\2\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Direction $\\overrightarrow{\\mathrm{AB}}$",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol s=\\begin{pmatrix}2\\\\-4\\\\2\\end{pmatrix}+\\mu\\begin{pmatrix}5\\\\-2\\\\-1\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Not parallel",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$(5,-2,-1)\\ne k(7,1,2)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Equate two components and solve",
+    "marks": [
+     "M1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$7\\lambda-5\\mu=3$, $\\lambda+2\\mu=-5\\Rightarrow\\lambda=-1$, $\\mu=-2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Check the third component",
+    "marks": [
+     "R1",
+     "AG"
+    ],
+    "contentLatex": "$-13+2(-1)=-15\\ne2-(-2)=4$, so the lines do not intersect: skew",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "$\\overrightarrow{\\mathrm{PN}}$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\overrightarrow{\\mathrm{PN}}=(3+5\\mu,\\,-5-2\\mu,\\,15-\\mu)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Scalar product with $(5,-2,-1)$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$15+25\\mu+10+4\\mu-15+\\mu=10+30\\mu$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Perpendicular",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$10+30\\mu=0\\Rightarrow\\mu=-\\frac13$, so $\\mathrm N\\left(\\frac13,-\\frac{10}3,\\frac73\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Normal from a cross product",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$(-1,1,-13)\\times(1,-10,7)=(-123,-6,9)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Plane through O",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$-123x-6y+9z=0$ (equivalently $41x+2y-3z=0$)",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(d) $10+30\\mu$ &nbsp; (e) $\\left(\\frac13,-\\frac{10}3,\\frac73\\right)$ &nbsp; (f) $41x+2y-3z=0$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.13",
+   "AHL 3.16",
+   "AHL 3.17"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-Nov-P1-TZ3-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 Nov P1 TZ3 · Q11",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "Nov",
+  "paper": "P1",
+  "tz": "TZ3",
+  "qnum": 11,
+  "section": "B",
+  "marks": 20,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.14",
+  "archetype": "De Moivre's Theorem & Roots",
+  "difficulty": "Hard",
+  "pdfFile": "2025-Nov-P1-TZ3.pdf",
+  "pdfPage": 15,
+  "msFile": "2025-Nov-P1-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 6,
+    "promptLatex": "It is given that $w=1+i\\sqrt3$. (i) Express $w$ in the form $w=re^{i\\alpha}$, where $r>0$ and $-\\pi<\\alpha\\le\\pi$. (ii) Show that $\\left(1+i\\sqrt3\\right)^8+\\left(1-i\\sqrt3\\right)^8=-256$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "It is given that $(1+i\\tan\\theta)^n\\equiv\\dfrac{\\cos n\\theta+i\\sin n\\theta}{\\cos^n\\theta}$ for $\\cos\\theta\\ne0$, $n\\in\\mathbb{Z}^+$. Show that $(1+i\\tan\\theta)^4+(1-i\\tan\\theta)^4\\equiv\\dfrac{2\\cos4\\theta}{\\cos^4\\theta}$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Hence, determine the four roots of the equation $(1+z)^4+(1-z)^4=0$, giving your answers in the form $z=i\\tan\\left(\\frac{k\\pi}8\\right)$, where $k\\in\\mathbb{Z}^+$."
+   },
+   {
+    "label": "(d)",
+    "marks": 7,
+    "promptLatex": "By considering the binomial expansion of $(1+z)^4+(1-z)^4$, show that $\\tan\\dfrac\\pi8=\\sqrt{3-2\\sqrt2}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Modulus and argument",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$w=2e^{i\\frac\\pi3}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "De Moivre",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\left(1\\pm i\\sqrt3\\right)^8=2^8e^{\\pm i\\frac{8\\pi}3}=256\\left(-\\frac12\\pm\\frac{\\sqrt3}2i\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Add",
+    "marks": [
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$256\\left(-\\frac12\\right)\\cdot2=-256$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Use $1-i\\tan\\theta=1+i\\tan(-\\theta)$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\dfrac{\\cos4\\theta+i\\sin4\\theta}{\\cos^4\\theta}+\\dfrac{\\cos(-4\\theta)+i\\sin(-4\\theta)}{\\cos^4(-\\theta)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Simplify",
+    "marks": [
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$=\\dfrac{\\cos4\\theta+i\\sin4\\theta+\\cos4\\theta-i\\sin4\\theta}{\\cos^4\\theta}=\\dfrac{2\\cos4\\theta}{\\cos^4\\theta}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Let $z=i\\tan\\theta$; need $\\cos4\\theta=0$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$4\\theta=\\frac\\pi2,\\frac{3\\pi}2,\\frac{5\\pi}2,\\frac{7\\pi}2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Roots",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$z=i\\tan\\frac{k\\pi}8$, $k=1,3,5,7$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Binomial expansion",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$(1+z)^4+(1-z)^4=2+12z^2+2z^4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Solve for $z^2$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$z^4+6z^2+1=0\\Rightarrow z^2=-3\\pm2\\sqrt2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Substitute $z=i\\tan\\frac\\pi8$",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$-\\tan^2\\frac\\pi8=-3\\pm2\\sqrt2\\Rightarrow\\tan\\frac\\pi8=\\pm\\sqrt{3\\mp2\\sqrt2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Choose the root",
+    "marks": [
+     "R1",
+     "AG"
+    ],
+    "contentLatex": "$\\tan\\frac\\pi8$ is the smallest positive value, so $\\tan\\frac\\pi8=\\sqrt{3-2\\sqrt2}$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a)(i) $2e^{i\\pi/3}$ &nbsp; (c) $z=i\\tan\\frac{k\\pi}8$, $k=1,3,5,7$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 1.13",
+   "SL 1.9",
+   "AHL 3.10"
+  ],
+  "syllabus": "2021"
+ }
+]

@@ -1,0 +1,622 @@
+[
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q6",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2024 May P2 TZ1 · Q6",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 6,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.8",
+  "archetype": "Binomial Distribution",
+  "difficulty": "Easy",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 9,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "In Happyland, the weather on any given day is independent of the weather on any other day. On any day in May, the probability of rain is $0.2$. May has $31$ days.\n\nFind the probability that",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "it rains on exactly $10$ days in May;"
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "it rains on at least $10$ days in May;"
+   },
+   {
+    "label": "(c)",
+    "marks": 2,
+    "promptLatex": "the first day that it rains in May is the $10$th day."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Binomial",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$X\\sim\\mathrm B(31,0.2)$, so $\\mathrm P(X=10)=0.0419$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Upper tail",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(X\\ge10)=1-\\mathrm P(X\\le9)=0.0746$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Nine dry days then rain",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$0.8^9\\times0.2=0.0268$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.0419$; (b) $0.0746$; (c) $0.0268$",
+  "msNotes": "",
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q7",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 7,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.18",
+  "archetype": "Homogeneous & Integrating Factor DEs",
+  "difficulty": "Medium",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 10,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Solve the differential equation $\\dfrac{\\mathrm dy}{\\mathrm dx}=x+y$, given that $y=2$ when $x=0$. Give your answer in the form $y=f(x)$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 7,
+    "promptLatex": "Solve the differential equation."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Integrating factor",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}-y=x$, so the integrating factor is $\\mathrm e^{\\int-1\\,\\mathrm dx}=\\mathrm e^{-x}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Multiply through",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm d}{\\mathrm dx}\\left(\\mathrm e^{-x}y\\right)=x\\mathrm e^{-x}$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Integration by parts",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm e^{-x}y=\\displaystyle\\int x\\mathrm e^{-x}\\,\\mathrm dx=-x\\mathrm e^{-x}-\\mathrm e^{-x}+c$, so $y=-x-1+c\\mathrm e^x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Initial condition",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$2=-1+c$, so $c=3$ and $y=3\\mathrm e^x-x-1$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$y=3\\mathrm e^x-x-1$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 5.15"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q8",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 8,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "AHL 4.14",
+  "archetype": "Continuous Random Variables (PDF, Mean & Variance)",
+  "difficulty": "Medium",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 11,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A continuous random variable $X$ has a probability density function $f$ given by\n\n$$f(x)=\\begin{cases}kx, & 0\\le x\\le k\\\\ 2kx-x^2, & k<x\\le2k\\\\ 0, & \\text{otherwise}\\end{cases}$$\n\nwhere $k>0$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $k$ satisfies the equation $7k^3=6$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Find the median of $X$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Total probability",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_0^k kx\\,\\mathrm dx+\\int_k^{2k}(2kx-x^2)\\,\\mathrm dx=\\frac{k^3}{2}+\\left(3k^3-\\frac{7k^3}{3}\\right)=\\frac{7k^3}{6}=1$, so $7k^3=6$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Probability up to $k$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$k=\\sqrt[3]{6/7}=0.949914\\ldots$, and $\\displaystyle\\int_0^k kx\\,\\mathrm dx=\\frac{k^3}{2}=\\frac37<0.5$. So the median $m$ is greater than $k$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve for $m$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_k^m(2kx-x^2)\\,\\mathrm dx=\\frac1{14}$ gives $m=1.03$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $m=1.03$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q9",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 9,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.10",
+  "archetype": "Counting Principles & Extended Binomial",
+  "difficulty": "Hard",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 12,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2024-May-P2-TZ1_p12.png"
+  ],
+  "statementLatex": "A group of $10$ children includes one pair of brothers, Alvin and Bobby, and one pair of sisters, Catalina and Daniela. The children are to be seated at $10$ desks which are arranged in two rows of five, as shown in the diagram.\n\nAlvin and Bobby must be seated next to each other in the same row.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find the total number of ways the children can be seated."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "After an argument, Catalina and Daniela must not be seated next to each other. Alvin and Bobby must still be seated next to each other. Find the total number of ways the children can be seated."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Place Alvin and Bobby",
+    "marks": [
+     "(A1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "Each row has $4$ adjacent pairs, so there are $8$ pairs in total, and $2$ orders within a pair: $16$ ways. The remaining $8$ children: $8!$. Total $16\\times8!=645\\,120$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Complement: C and D also adjacent",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "Subtract the arrangements where Catalina and Daniela are also adjacent.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "A and B at the end of a row",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$8$ such placements. This leaves $6$ adjacent pairs for C and D ($\\times2$ orders), so $8\\times12\\times6!=69\\,120$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "A and B not at an end",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$8$ such placements, leaving $5$ adjacent pairs: $8\\times10\\times6!=57\\,600$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Answer",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$645\\,120-(69\\,120+57\\,600)=518\\,400$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $645\\,120$; (b) $518\\,400$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q11",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 11,
+  "section": "B",
+  "marks": 19,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.14",
+  "archetype": "Implicit Differentiation & Related Rates",
+  "difficulty": "Hard",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 15,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2024-May-P2-TZ1_p15.png"
+  ],
+  "statementLatex": "Consider the curve $C$ defined by the equation $\\mathrm e^{x+y}=x^2+y^2$, shown in the diagram. The curve has a line of symmetry $y=x$.\n\nThere are two points on the curve $C$ where the tangent is horizontal. These points are labelled $\\mathrm P$ and $\\mathrm Q$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 5,
+    "promptLatex": "Show that $\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{2x-\\mathrm e^{x+y}}{\\mathrm e^{x+y}-2y}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 9,
+    "promptLatex": "(i) Show that the $x$-coordinates of points $\\mathrm P$ and $\\mathrm Q$ satisfy the equation $2x^2+\\big(\\ln(2x)\\big)^2-2x\\ln(2x)-2x=0$. (ii) Hence, find the coordinates of $\\mathrm P$ and the coordinates of $\\mathrm Q$."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Using the line of symmetry, write down the coordinates of the points on the curve $C$ where the tangent is vertical."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "Find the coordinates of the point on the curve $C$ where the tangent has a gradient of $-1$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Implicit differentiation",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\left(1+\\dfrac{\\mathrm dy}{\\mathrm dx}\\right)\\mathrm e^{x+y}=2x+2y\\dfrac{\\mathrm dy}{\\mathrm dx}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Rearrange",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}\\left(\\mathrm e^{x+y}-2y\\right)=2x-\\mathrm e^{x+y}$, so $\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{2x-\\mathrm e^{x+y}}{\\mathrm e^{x+y}-2y}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(i) Horizontal tangent",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "The numerator is zero: $\\mathrm e^{x+y}=2x$, so $x+y=\\ln(2x)$ and $y=\\ln(2x)-x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(i) Substitute into the curve",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$2x=x^2+\\big(\\ln(2x)-x\\big)^2$, which expands to $2x^2+(\\ln2x)^2-2x\\ln(2x)-2x=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(ii) Solve",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$x=0.331$ or $x=1.84$",
+    "gdcTip": "Graph the equation in (b)(i) for $x>0$ and find the zeros."
+   },
+   {
+    "part": "(b)",
+    "title": "(ii) Coordinates",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$y=\\ln(2x)-x$ gives $\\mathrm P(0.331,\\,-0.743)$ and $\\mathrm Q(1.84,\\,-0.538)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Reflect in $y=x$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$(-0.743,\\,0.331)$ and $(-0.538,\\,1.84)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Gradient $-1$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{2x-\\mathrm e^{x+y}}{\\mathrm e^{x+y}-2y}=-1$ gives $2x=2y$, so $y=x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Substitute",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm e^{2x}=2x^2$, so $x=-0.451$. The point is $(-0.451,\\,-0.451)$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $\\mathrm P(0.331,-0.743)$, $\\mathrm Q(1.84,-0.538)$; (c) $(-0.743,0.331),(-0.538,1.84)$; (d) $(-0.451,-0.451)$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 5.4",
+   "SL 2.10"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2024-May-P2-TZ1-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 May P2 TZ1 · Q12",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 12,
+  "section": "B",
+  "marks": 20,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.16",
+  "archetype": "Vector (Cross) Product & Areas",
+  "difficulty": "Hard",
+  "pdfFile": "2024-May-P2-TZ1.pdf",
+  "pdfPage": 16,
+  "msFile": "2024-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the non-zero vectors $\\boldsymbol u$ and $\\boldsymbol v$. Let $\\theta$ be the angle between $\\boldsymbol u$ and $\\boldsymbol v$.\n\nA triangle $\\mathrm{ABC}$ has vertices $\\mathrm A(0,1,2)$, $\\mathrm B(p,q,3)$ and $\\mathrm C(3,2,1)$, where $p,q\\in\\mathbb Q$. The vectors $\\boldsymbol u$ and $\\boldsymbol v$ are defined as $\\boldsymbol u=\\overrightarrow{\\mathrm{AB}}$ and $\\boldsymbol v=\\overrightarrow{\\mathrm{AC}}$. It is given that $\\boldsymbol u\\cdot\\boldsymbol v=3$ and the area of triangle $\\mathrm{ABC}$ is $\\sqrt6$.\n\nConsider a new point $\\mathrm D$, and let $\\boldsymbol w=\\overrightarrow{\\mathrm{CD}}$. It is given that $\\boldsymbol u\\cdot\\boldsymbol w=\\boldsymbol v\\cdot\\boldsymbol w=0$ and the area of triangle $\\mathrm{ACD}$ is $5$ square units.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Using the definitions of $\\boldsymbol u\\cdot\\boldsymbol v$ and $\\boldsymbol u\\times\\boldsymbol v$ in terms of $|\\boldsymbol u|$, $|\\boldsymbol v|$ and $\\theta$, show that $(\\boldsymbol u\\cdot\\boldsymbol v)^2+|\\boldsymbol u\\times\\boldsymbol v|^2=|\\boldsymbol u|^2|\\boldsymbol v|^2$."
+   },
+   {
+    "label": "(b)",
+    "marks": 13,
+    "promptLatex": "(i) Find the value of $|\\boldsymbol u\\times\\boldsymbol v|$. (ii) Hence, or otherwise, find the value of $|\\boldsymbol u|$. (iii) Hence, or otherwise, find the possible values of $p$ and the corresponding values of $q$."
+   },
+   {
+    "label": "(c)",
+    "marks": 5,
+    "promptLatex": "Assuming that $p=1$, find the possible vectors for $\\boldsymbol w$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Pythagorean identity",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$(|\\boldsymbol u||\\boldsymbol v|\\cos\\theta)^2+(|\\boldsymbol u||\\boldsymbol v|\\sin\\theta)^2=|\\boldsymbol u|^2|\\boldsymbol v|^2(\\cos^2\\theta+\\sin^2\\theta)=|\\boldsymbol u|^2|\\boldsymbol v|^2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(i) Area formula",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\tfrac12|\\boldsymbol u\\times\\boldsymbol v|=\\sqrt6$, so $|\\boldsymbol u\\times\\boldsymbol v|=2\\sqrt6\\approx4.90$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(ii) Use (a)",
+    "marks": [
+     "A1",
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol v=\\begin{pmatrix}3\\\\1\\\\-1\\end{pmatrix}$, so $|\\boldsymbol v|=\\sqrt{11}$. Then $9+24=11|\\boldsymbol u|^2$, so $|\\boldsymbol u|=\\sqrt3$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(iii) Scalar product",
+    "marks": [
+     "A1",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol u=\\begin{pmatrix}p\\\\q-1\\\\1\\end{pmatrix}$, and $\\boldsymbol u\\cdot\\boldsymbol v=3p+q-1-1=3$, so $q=5-3p$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(iii) Magnitude",
+    "marks": [
+     "(M1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$p^2+(q-1)^2+1=3$, so $p^2+(4-3p)^2=2$. This gives $10p^2-24p+14=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(iii) Solve",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$p=1,\\ q=2$ or $p=\\dfrac75,\\ q=\\dfrac45$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Perpendicular conditions",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "With $p=1$, $\\boldsymbol u=(1,1,1)$. Let $\\boldsymbol w=(x,y,z)$: $x+y+z=0$ and $3x+y-z=0$, so $y=-2x$ and $z=x$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Area condition",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol w\\perp\\boldsymbol v$, so $\\tfrac12|\\boldsymbol w||\\boldsymbol v|=5$ and $|\\boldsymbol w|=\\dfrac{10}{\\sqrt{11}}$. Then $6x^2=\\dfrac{100}{11}$, giving $x=\\pm1.2309\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Vectors",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol w=\\pm\\dfrac{10}{\\sqrt{66}}\\begin{pmatrix}1\\\\-2\\\\1\\end{pmatrix}\\approx\\pm\\begin{pmatrix}1.23\\\\-2.46\\\\1.23\\end{pmatrix}$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $2\\sqrt6$; $\\sqrt3$; $(p,q)=(1,2)$ or $\\left(\\frac75,\\frac45\\right)$; (c) $\\pm\\frac{10}{\\sqrt{66}}(1,-2,1)$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.13",
+   "AHL 3.12"
+  ],
+  "syllabus": "2021"
+ }
+]

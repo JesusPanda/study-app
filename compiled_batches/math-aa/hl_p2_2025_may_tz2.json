@@ -1,0 +1,672 @@
+[
+ {
+  "id": "math-aa-hl-2025-May-P2-TZ2-Q4",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2025 May P2 TZ2 · Q4",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 4,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "SL 1.4",
+  "archetype": "Financial Applications",
+  "difficulty": "Easy",
+  "pdfFile": "2025-May-P2-TZ2.pdf",
+  "pdfPage": 6,
+  "msFile": "2025-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Alex purchases a car for €$30\\,000$. The value of the car depreciates at $15\\%$ per annum.\n\nAlex invests €$50\\,000$ in a bank account that pays a compound interest rate of $1.5\\%$ per month. Inflation over the same time period was $0.8\\%$ per month.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the value of the car after ten years. Give your answer to two decimal places."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Find the number of months required for the real value of the investment to first exceed €$55\\,000$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Depreciation",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$30\\,000(0.85)^{10}=5906.232\\ldots\\approx$ €$5906.23$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Real interest rate",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$r=1.5-0.8=0.7\\%$ per month",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Inequality",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$50\\,000(1.007)^n>55\\,000\\Rightarrow n>13.6633\\ldots$ (check: $n=13$ gives €$54\\,746.09$; $n=14$ gives €$55\\,129.31$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Answer",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$14$ months",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) €$5906.23$; (b) $14$ months",
+  "msNotes": "Using $\\frac{1.015}{1.008}$ as the real growth factor also gives $14$ months.",
+  "secondarySubtopics": [
+   "SL 1.5"
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P2-TZ2-Q7",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2025 May P2 TZ2 · Q7",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 7,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "SL 1.3",
+  "archetype": "Geometric Sequences & Series",
+  "difficulty": "Medium",
+  "pdfFile": "2025-May-P2-TZ2.pdf",
+  "pdfPage": 9,
+  "msFile": "2025-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A geometric sequence has first term $80$ and fourth term $0.74088$.\n\nThe first two terms of this geometric sequence are also the first term and eleventh term respectively, of an arithmetic sequence. Let $S_n$ denote the sum of the first $n$ terms of the arithmetic sequence.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find the second term."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Find the greatest value of $S_n$, giving your answer to two decimal places."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Common ratio",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$80r^3=0.74088\\Rightarrow r=0.21$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Second term",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$u_2=80(0.21)=16.8$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Common difference",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$80+10d=16.8\\Rightarrow d=-6.32$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Maximise $S_n$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The terms stay positive up to $n=13$ ($u_{13}=4.16$, $u_{14}=-2.16$), so the maximum is $S_{13}=\\dfrac{13}{2}\\left(160-6.32\\times12\\right)=547.04$.",
+    "gdcTip": "Use a table of values of $S_n$."
+   }
+  ],
+  "finalAnswerLatex": "(a) $16.8$; (b) $547.04$",
+  "msNotes": "$n$ must be an integer: the vertex of the continuous graph, $(13.16,\\,547.12)$, is not a valid answer.",
+  "secondarySubtopics": [
+   "SL 1.2"
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P2-TZ2-Q8",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2025 May P2 TZ2 · Q8",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 8,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.3",
+  "archetype": "Mean, Variance & Standard Deviation",
+  "difficulty": "Hard",
+  "pdfFile": "2025-May-P2-TZ2.pdf",
+  "pdfPage": 10,
+  "msFile": "2025-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The marks obtained by students in a class quiz are shown in the following table, where $p,q\\in\\mathbb Z^+$.\n\n| Marks | Frequency |\n|---|---|\n| $20$ | $12$ |\n| $35$ | $q$ |\n| $p$ | $8$ |\n\nThe mean and variance of the marks are $31$ and $124$ respectively.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 7,
+    "promptLatex": "Find the value of $p$ and the value of $q$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Mean equation",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{240+35q+8p}{20+q}=31\\Rightarrow4q+8p=380$, i.e. $q+2p=95$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Variance equation",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{12(20^2)+35^2q+8p^2}{20+q}-31^2=124$, i.e. $\\dfrac{4800+1225q+8p^2}{20+q}=1085$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Substitute $q=95-2p$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$4800+1225(95-2p)+8p^2=1085(115-2p)$, which simplifies to $8p^2-280p-3600=0$, i.e. $p^2-35p-450=0$, so $(p-45)(p+10)=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Positive integer solution",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$p=45$ and $q=95-90=5$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$p=45$, $q=5$",
+  "msNotes": "Check: with $q=5$ the total frequency is $25$, the mean is $\\frac{240+175+360}{25}=31$, and the variance is $\\frac{4800+6125+16200}{25}-961=124$.",
+  "secondarySubtopics": [
+   "SL 2.10"
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P2-TZ2-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P2 TZ2 · Q9",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 9,
+  "section": "A",
+  "marks": 8,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.18",
+  "archetype": "Intersections of Lines & Planes",
+  "difficulty": "Hard",
+  "pdfFile": "2025-May-P2-TZ2.pdf",
+  "pdfPage": 11,
+  "msFile": "2025-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A line $L_1$ has vector equation $\\boldsymbol r=\\begin{pmatrix}0\\\\0\\\\2\\end{pmatrix}+t\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}$, where $t\\in\\mathbb R$.\n\nThe plane $\\Pi_1$ contains the line $L_1$ and passes through the point $(2,\\,1,\\,5)$.\n\nConsider the three planes\n\n$$\\Pi_1:\\ x+y-z=-2,\\qquad\\Pi_2:\\ 2x+by-z=3,\\qquad\\Pi_3:\\ x-y+2z=d,$$\n\nwhere $b,d\\in\\mathbb Q^+$. The three planes intersect in a line.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Show that the Cartesian equation of the plane $\\Pi_1$ is $x+y-z=-2$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Find the value of $b$ and the value of $d$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Second direction in the plane",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "From $(0,0,2)$ to $(2,1,5)$: $\\begin{pmatrix}2\\\\1\\\\3\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Normal vector",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\begin{pmatrix}2\\\\1\\\\3\\end{pmatrix}\\times\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}=\\begin{pmatrix}1\\\\1\\\\-1\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Constant term",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\begin{pmatrix}0\\\\0\\\\2\\end{pmatrix}\\cdot\\begin{pmatrix}1\\\\1\\\\-1\\end{pmatrix}=-2$, so $\\Pi_1:\\ x+y-z=-2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Eliminate $x$",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\Pi_2-2\\Pi_1$: $(b-2)y+z=7$. $\\Pi_1-\\Pi_3$: $2y-3z=-2-d$. Eliminating $z$: $(3b-4)y=19-d$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Condition for a line of intersection",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "For infinitely many solutions both sides must be zero: $b=\\dfrac43$ and $d=19$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) shown; (b) $b=\\frac43$, $d=19$",
+  "msNotes": "If $3b-4=0$ but $19-d\\ne0$, the system has no solution.",
+  "secondarySubtopics": [
+   "AHL 3.17",
+   "AHL 3.16"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P2-TZ2-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P2 TZ2 · Q11",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 11,
+  "section": "B",
+  "marks": 14,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "AHL 4.14",
+  "archetype": "Continuous Random Variables (PDF, Mean & Variance)",
+  "difficulty": "Hard",
+  "pdfFile": "2025-May-P2-TZ2.pdf",
+  "pdfPage": 13,
+  "msFile": "2025-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A mathematics class of $15$ students plays a game which requires three equal size teams.\n\nThe game involves the spinning of a top. The time, $T$, in minutes that the spinning top is in motion can be modelled by the probability density function $f$ where\n\n$$f(t)=\\begin{cases}kt\\mathrm e^{-3t}, & t\\ge0\\\\ 0, & \\text{otherwise}\\end{cases}$$\n\nand $k\\in\\mathbb Z^+$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find the total number of ways that the three teams can be chosen."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Show that $\\displaystyle\\int_0^a f(t)\\,\\mathrm dt=\\frac{k}{9}\\left[1-(3a+1)\\mathrm e^{-3a}\\right]$, where $a\\in\\mathbb R^+$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 2,
+    "promptLatex": "Use l'Hôpital's rule to find $\\displaystyle\\lim_{x\\to\\infty}(3x+1)\\mathrm e^{-3x}$."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 3,
+    "promptLatex": "Hence, by considering $\\displaystyle\\lim_{a\\to\\infty}\\int_0^a f(t)\\,\\mathrm dt$, find the value of $k$."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "Find the median length of time that a spinning top is in motion."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Choose the teams",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\dfrac{{}^{15}C_5\\times{}^{10}C_5\\times{}^5C_5}{3!}=\\dfrac{3003\\times252}{6}$ (divide by $3!$ because the teams are not labelled).",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Count",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$126\\,126$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Integration by parts",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "With $u=t$, $v'=\\mathrm e^{-3t}$: $\\displaystyle\\int_0^a t\\mathrm e^{-3t}\\,\\mathrm dt=\\left[-\\tfrac13t\\mathrm e^{-3t}\\right]_0^a+\\tfrac13\\int_0^a\\mathrm e^{-3t}\\,\\mathrm dt$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Evaluate",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$=-\\tfrac13a\\mathrm e^{-3a}-\\tfrac19\\mathrm e^{-3a}+\\tfrac19=\\tfrac19\\left[1-(3a+1)\\mathrm e^{-3a}\\right]$, so $\\displaystyle\\int_0^a f(t)\\,\\mathrm dt=\\frac k9\\left[1-(3a+1)\\mathrm e^{-3a}\\right]$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "l'Hôpital's rule",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\lim_{x\\to\\infty}\\frac{3x+1}{\\mathrm e^{3x}}$ has the form $\\frac{\\infty}{\\infty}$, so it equals $\\displaystyle\\lim_{x\\to\\infty}\\frac{3}{3\\mathrm e^{3x}}=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Total probability",
+    "marks": [
+     "M1",
+     "R1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\lim_{a\\to\\infty}\\frac k9\\left[1-(3a+1)\\mathrm e^{-3a}\\right]=\\frac k9(1-0)=\\frac k9$. The total area under a pdf is $1$, so $k=9$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Median",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$1-(3m+1)\\mathrm e^{-3m}=0.5\\Rightarrow m=0.559448\\ldots\\approx0.559$ minutes ($33.6$ s)",
+    "gdcTip": "Solve the equation graphically."
+   }
+  ],
+  "finalAnswerLatex": "(a) $126\\,126$; (b) shown; (c)(i) $0$; (c)(ii) $k=9$; (d) $0.559$ min",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 1.10",
+   "AHL 5.13",
+   "AHL 5.15"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P2-TZ2-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P2 TZ2 · Q12",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 12,
+  "section": "B",
+  "marks": 22,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.14",
+  "archetype": "Implicit Differentiation & Related Rates",
+  "difficulty": "Hard",
+  "pdfFile": "2025-May-P2-TZ2.pdf",
+  "pdfPage": 14,
+  "msFile": "2025-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2025-May-P2-TZ2_p14.png"
+  ],
+  "statementLatex": "The curve $C$ has equation $4x^2+y^2-24x+4y+20=0$. The diagram shows $C$ with a maximum point at $\\mathrm A$.\n\nA line $y=mx$ is a tangent to $C$, where $m\\in\\mathbb Z$.\n\nThe line $y=-4x$ touches $C$ at point $\\mathrm B$.\n\nThe region bounded by the curve $C$, the $y$-axis and the lines $y=y_{\\mathrm A}$ and $y=y_{\\mathrm B}$ is rotated $360^\\circ$ about the $y$-axis to form a solid of revolution.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Use implicit differentiation to show that $\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{4(3-x)}{y+2}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Hence, determine the domain of $C$. Give your answer in the form $3-\\sqrt a\\le x\\le3+\\sqrt a$, where $a\\in\\mathbb Z^+$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Find $(x_{\\mathrm A},\\,y_{\\mathrm A})$, the coordinates of $\\mathrm A$."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "Find the possible values of $m$."
+   },
+   {
+    "label": "(e)",
+    "marks": 3,
+    "promptLatex": "Find $y_{\\mathrm B}$, the $y$-coordinate of $\\mathrm B$."
+   },
+   {
+    "label": "(f)",
+    "marks": 4,
+    "promptLatex": "Find the volume of the solid formed."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Differentiate implicitly",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$8x+2y\\dfrac{\\mathrm dy}{\\mathrm dx}-24+4\\dfrac{\\mathrm dy}{\\mathrm dx}=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Rearrange",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{24-8x}{2y+4}=\\dfrac{4(3-x)}{y+2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Vertical tangents",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "The extreme values of $x$ occur where $\\frac{\\mathrm dy}{\\mathrm dx}$ is undefined: $y+2=0$, i.e. $y=-2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve for $x$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$4x^2+4-24x-8+20=0\\Rightarrow x^2-6x+4=0\\Rightarrow x=3\\pm\\sqrt5$. Domain: $3-\\sqrt5\\le x\\le3+\\sqrt5$ ($a=5$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Horizontal tangent",
+    "marks": [
+     "A1",
+     "(M1)"
+    ],
+    "contentLatex": "$\\frac{\\mathrm dy}{\\mathrm dx}=0\\Rightarrow x_{\\mathrm A}=3$. Substituting: $y^2+4y-16=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Maximum point",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$y_{\\mathrm A}=-2+2\\sqrt5\\approx2.47$, so $\\mathrm A(3,\\,-2+2\\sqrt5)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Substitute $y=mx$",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$(4+m^2)x^2+(4m-24)x+20=0$, with discriminant $(4m-24)^2-80(4+m^2)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Tangency",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "Setting the discriminant to $0$: $16m^2-192m+576-320-80m^2=0\\Rightarrow m^2+3m-4=0$, so $m=-4$ or $m=1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Substitute $x=-\\frac y4$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$4\\left(\\frac{y^2}{16}\\right)+y^2+6y+4y+20=0\\Rightarrow\\frac54y^2+10y+20=0\\Rightarrow y^2+8y+16=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Double root",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$(y+4)^2=0$, so $y_{\\mathrm B}=-4$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Left branch in terms of $y$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "Completing the square, $4(x-3)^2=16-4y-y^2$; the left part of the curve is $x=3-\\dfrac{\\sqrt{16-4y-y^2}}{2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Volume integral",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$V=\\pi\\displaystyle\\int_{-4}^{-2+2\\sqrt5}\\left(3-\\frac{\\sqrt{16-4y-y^2}}{2}\\right)^2\\mathrm dy=29.708\\ldots\\approx29.7$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) shown; (b) $3-\\sqrt5\\le x\\le3+\\sqrt5$; (c) $\\mathrm A(3,\\,-2+2\\sqrt5)$; (d) $m=-4$ or $m=1$; (e) $y_{\\mathrm B}=-4$; (f) $29.7$",
+  "msNotes": "In (a), the implicit differentiation must be seen. In (f), use the left branch, because the region is bounded by the $y$-axis.",
+  "secondarySubtopics": [
+   "AHL 5.16",
+   "SL 2.7"
+  ],
+  "syllabus": "2021"
+ }
+]

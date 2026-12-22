@@ -1,0 +1,477 @@
+[
+ {
+  "id": "math-aa-hl-2026-May-P3-TZ3-Q1",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P3 TZ3 · Q1",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ3",
+  "qnum": 1,
+  "section": "B",
+  "marks": 30,
+  "calculator": true,
+  "topic": 2,
+  "subtopic": "AHL 2.12",
+  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
+  "difficulty": "Hard",
+  "pdfFile": "2026-May-P3-TZ3.pdf",
+  "pdfPage": 3,
+  "msFile": "2026-May-P3-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "**This question asks you to investigate some graphical and algebraic properties of a family of quartics of the form $f(x)=x^4+bx^2+d$.**\n\nThe function $f$ is defined by $f(x)=x^4+bx^2+d$, where $b\\in\\mathbb R$ and $d\\in\\mathbb R$, $d\\ne0$.\n\nA root $\\alpha$ is defined as a double root of an equation $f(x)=0$ if both $f(\\alpha)=0$ and $f'(\\alpha)=0$. In parts (e) to (g), consider the case where the equation $f(x)=0$ has a double root $\\alpha$.\n\nIn parts (h) and (i), consider $f(x)=x^4+bx^2+d$, where $b\\in\\mathbb R$, $b<0$ and $d\\in\\mathbb R$, $d\\ne0$. The curve $y=f(x)$ has a point of inflexion at $x=\\sqrt{-\\dfrac b6}$. The equation of the tangent to the curve $y=f(x)$ at $x=\\sqrt{-\\dfrac b6}$ has the form $y=-\\dfrac{2\\sqrt6}9(-b)^{\\frac32}x+c$.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 2,
+    "promptLatex": "Consider the case where $b=1$ and $d=1$. Sketch the curve $y=x^4+x^2+1$, labelling any axes intercepts."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Hence, state why the equation $x^4+x^2+1=0$ has no real roots."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Consider the case where $b=-2$ and $d=1$. Sketch the curve $y=x^4-2x^2+1$, labelling any axes intercepts."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 2,
+    "promptLatex": "Write down an expression for $f'(x)$."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 3,
+    "promptLatex": "Show that $f'$ is an odd function."
+   },
+   {
+    "label": "(d)",
+    "marks": 1,
+    "promptLatex": "State a feature of the graph of $y=f(x)$ that indicates whether the equation $f(x)=0$ has a double root $\\alpha$."
+   },
+   {
+    "label": "(e)",
+    "marks": 4,
+    "promptLatex": "Show that $-\\alpha$ is also a double root of the equation $f(x)=0$."
+   },
+   {
+    "label": "(f)(i)",
+    "marks": 3,
+    "promptLatex": "By considering $f'(\\alpha)=0$, or otherwise, show that $\\alpha^2=-\\dfrac b2$."
+   },
+   {
+    "label": "(f)(ii)",
+    "marks": 2,
+    "promptLatex": "Hence, show that $d=\\dfrac{b^2}4$."
+   },
+   {
+    "label": "(g)(i)",
+    "marks": 1,
+    "promptLatex": "Deduce the set of values of $b$ for which the equation $f(x)=0$ has real roots."
+   },
+   {
+    "label": "(g)(ii)",
+    "marks": 1,
+    "promptLatex": "Deduce the set of values of $b$ for which the equation $f(x)=0$ has purely imaginary roots."
+   },
+   {
+    "label": "(h)",
+    "marks": 3,
+    "promptLatex": "Show that the solutions to the equation $f''(x)=0$ are $x=\\pm\\sqrt{-\\dfrac b6}$."
+   },
+   {
+    "label": "(i)",
+    "marks": 5,
+    "promptLatex": "Show that $c=\\dfrac{b^2}{12}+d$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "A U-shaped curve symmetric about the $y$-axis with a minimum at $(0,1)$; $y$-intercept $1$, no $x$-intercepts.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Reason",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$x^4+x^2+1\\ge1>0$ for all real $x$: the graph is always above the $x$-axis.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$y=\\left(x^2-1\\right)^2$: symmetric about the $y$-axis, minima touching the $x$-axis at $x=\\pm1$ and a local maximum at the $y$-intercept $(0,1)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Differentiate",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$f'(x)=4x^3+2bx$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Odd function test",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Need $f'(-x)=-f'(x)$: $f'(-x)=4(-x)^3+2b(-x)=-4x^3-2bx=-\\left(4x^3+2bx\\right)=-f'(x)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Feature",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "At $x=\\alpha$ the curve touches (but does not cross) the $x$-axis: the $x$-axis is a tangent at a turning point.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "$-\\alpha$ is a root",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f(-\\alpha)=(-\\alpha)^4+b(-\\alpha)^2+d=\\alpha^4+b\\alpha^2+d=f(\\alpha)=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "$-\\alpha$ has zero gradient",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "Since $f'$ is odd, $f'(-\\alpha)=-f'(\\alpha)=0$. So $-\\alpha$ is also a double root.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(i)",
+    "title": "Factorise $f'(\\alpha)$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$f'(\\alpha)=2\\alpha\\left(2\\alpha^2+b\\right)=0$. Since $d\\ne0$, $\\alpha\\ne0$ (as $f(0)=d$), so $2\\alpha^2+b=0\\Rightarrow\\alpha^2=-\\dfrac b2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(ii)",
+    "title": "Substitute into $f(\\alpha)=0$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\left(-\\dfrac b2\\right)^2+b\\left(-\\dfrac b2\\right)+d=0\\Rightarrow\\dfrac{b^2}4-\\dfrac{b^2}2+d=0\\Rightarrow d=\\dfrac{b^2}4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(i)",
+    "title": "Real roots",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\alpha^2=-\\dfrac b2>0$ requires $b<0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(g)(ii)",
+    "title": "Imaginary roots",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\alpha^2<0$ requires $b>0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(h)",
+    "title": "Second derivative",
+    "marks": [
+     "A1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f''(x)=12x^2+2b=0\\Rightarrow x^2=-\\dfrac b6\\Rightarrow x=\\pm\\sqrt{-\\dfrac b6}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(i)",
+    "title": "Height at the inflexion point",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f\\left(\\sqrt{-\\tfrac b6}\\right)=\\dfrac{b^2}{36}+b\\left(-\\dfrac b6\\right)+d=d-\\dfrac5{36}b^2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(i)",
+    "title": "Substitute into the tangent",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$d-\\dfrac5{36}b^2=-\\dfrac{2\\sqrt6}9(-b)^{3/2}\\sqrt{-\\dfrac b6}+c=-\\dfrac29b^2+c$\n\n$c=d-\\dfrac5{36}b^2+\\dfrac8{36}b^2=\\dfrac{b^2}{12}+d$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(c) $f'(x)=4x^3+2bx$; (g) $b<0$; $b>0$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 2.14",
+   "SL 5.7",
+   "SL 5.4"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P3-TZ3-Q2",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P3 TZ3 · Q2",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P3",
+  "tz": "TZ3",
+  "qnum": 2,
+  "section": "B",
+  "marks": 25,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "SL 5.9",
+  "archetype": "Kinematics",
+  "difficulty": "Hard",
+  "pdfFile": "2026-May-P3-TZ3.pdf",
+  "pdfPage": 5,
+  "msFile": "2026-May-P3-TZ3-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "**This question asks you to investigate the motion of a particle moving back and forth in a horizontal line between two end points.**\n\nA particle moves back and forth in a horizontal line between two end points. A fixed origin O is the midpoint between these end points. The particle's displacement, $x$ metres, from O at time $t$ seconds is given by $x=4\\sin\\left(2t+\\dfrac\\pi3\\right)$, for $0\\le t\\le\\pi$.\n\nNow consider the general case of a particle moving back and forth in a horizontal line between two end points. The particle's acceleration is always directed towards a fixed origin O at the midpoint of these end points. The particle's acceleration, $a$, at a displacement, $s$, from O satisfies the differential equation $a=-n^2s$, where $n>0$. The particle's displacement, $s$, from O at time $t$ is given by $s=A\\sin(nt+b)$, where $t\\ge0$, $A,n>0$ and $-\\pi\\le b\\le\\pi$.\n\nThe continuous random variable $S$ denotes the particle's displacement, $s$, from O at time $t$. The probability density function $f$ of $S$ is defined by\n\n$$f(s)=\\begin{cases}\\dfrac1{\\pi\\sqrt{A^2-s^2}}, & -A<s<A\\\\[4pt] 0, & \\text{otherwise.}\\end{cases}$$\n\nFor $-A<s<A$, the function $f(s)$ can be expressed in the form $\\dfrac k{|v(s)|}$, where $k>0$ and $v(s)$ is the particle's velocity at a displacement, $s$, from O.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "Determine the amplitude of the particle's motion."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "Determine the particle's initial displacement from O."
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 2,
+    "promptLatex": "Determine the value of $t$ when the particle first passes through O."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "By finding expressions for $\\dfrac{\\mathrm ds}{\\mathrm dt}$ and $\\dfrac{\\mathrm d^2s}{\\mathrm dt^2}$, verify that $s=A\\sin(nt+b)$ satisfies the differential equation $a=-n^2s$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 1,
+    "promptLatex": "Use the chain rule to show that $a=v\\dfrac{\\mathrm dv}{\\mathrm ds}$, where $v$ is velocity."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 5,
+    "promptLatex": "By solving the differential equation $v\\dfrac{\\mathrm dv}{\\mathrm ds}=-n^2s$, show that $v^2=n^2\\left(A^2-s^2\\right)$."
+   },
+   {
+    "label": "(c)(iii)",
+    "marks": 2,
+    "promptLatex": "Hence, or otherwise, find the particle's maximum speed."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "Show that $\\mathrm P\\left(-\\dfrac A2\\le S\\le\\dfrac A2\\right)=\\dfrac13$."
+   },
+   {
+    "label": "(e)",
+    "marks": 3,
+    "promptLatex": "Find the value of $k$."
+   },
+   {
+    "label": "(f)(i)",
+    "marks": 2,
+    "promptLatex": "Determine $\\mathrm E(S)$, justifying your answer."
+   },
+   {
+    "label": "(f)(ii)",
+    "marks": 1,
+    "promptLatex": "Interpret the result found in part (f)(i) in the context of the particle's motion."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Amplitude",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$4$ m",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "At $t=0$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$x=4\\sin\\dfrac\\pi3=2\\sqrt3\\approx3.46$ m",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Solve $x=0$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$2t+\\dfrac\\pi3=\\pi\\Rightarrow t=\\dfrac\\pi3\\approx1.05$ s",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Differentiate twice",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm ds}{\\mathrm dt}=nA\\cos(nt+b)$, $\\dfrac{\\mathrm d^2s}{\\mathrm dt^2}=-n^2A\\sin(nt+b)=-n^2s$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Chain rule",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$a=\\dfrac{\\mathrm dv}{\\mathrm dt}=\\dfrac{\\mathrm ds}{\\mathrm dt}\\times\\dfrac{\\mathrm dv}{\\mathrm ds}=v\\dfrac{\\mathrm dv}{\\mathrm ds}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Separate variables",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int v\\,\\mathrm dv=\\int-n^2s\\,\\mathrm ds\\Rightarrow\\frac12v^2=-\\frac12n^2s^2+C$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Use $v=0$ at $s=\\pm A$",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "At the end points ($s=\\pm A$, where $\\sin(nt+b)=\\pm1$) the velocity $nA\\cos(nt+b)=0$, so $C=\\dfrac12n^2A^2$ and $v^2=n^2\\left(A^2-s^2\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(iii)",
+    "title": "Maximum speed",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "Greatest when $s=0$: $v^2=n^2A^2$, so the maximum speed is $nA$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Integrate the pdf",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_{-A/2}^{A/2}\\frac{1}{\\pi\\sqrt{A^2-s^2}}\\,\\mathrm ds=\\frac1\\pi\\left[\\arcsin\\frac sA\\right]_{-A/2}^{A/2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Substitute limits",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$=\\dfrac1\\pi\\left(\\arcsin\\dfrac12-\\arcsin\\left(-\\dfrac12\\right)\\right)=\\dfrac1\\pi\\left(\\dfrac\\pi6+\\dfrac\\pi6\\right)=\\dfrac13$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Compare with $v$",
+    "marks": [
+     "(A1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$|v(s)|=n\\sqrt{A^2-s^2}$, so $\\dfrac{1}{\\pi\\sqrt{A^2-s^2}}=\\dfrac{k}{n\\sqrt{A^2-s^2}}\\Rightarrow k=\\dfrac n\\pi$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(i)",
+    "title": "Symmetry",
+    "marks": [
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "$\\mathrm E(S)=0$, since $f$ is an even function (symmetric about $s=0$), so $sf(s)$ is odd and its integral over $[-A,A]$ is zero.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)(ii)",
+    "title": "Interpret",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "O is the centre of the motion: the particle's mean position is O.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $4$ m; $2\\sqrt3\\approx3.46$ m; $t=\\frac\\pi3$; (c) $nA$; (e) $k=\\frac n\\pi$; (f) $\\mathrm E(S)=0$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 5.17",
+   "AHL 4.14",
+   "AHL 3.9"
+  ],
+  "syllabus": "2021"
+ }
+]

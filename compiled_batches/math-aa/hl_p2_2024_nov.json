@@ -1,0 +1,686 @@
+[
+ {
+  "id": "math-aa-hl-2024-Nov-P2-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 Nov P2 · Q6",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 6,
+  "section": "A",
+  "marks": 8,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "AHL 4.14",
+  "archetype": "Continuous Random Variables (PDF, Mean & Variance)",
+  "difficulty": "Medium",
+  "pdfFile": "2024-Nov-P2.pdf",
+  "pdfPage": 10,
+  "msFile": "2024-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A continuous random variable $X$ has probability density function\n\n$$f(x)=\\begin{cases}\\dfrac15, & 0\\le x<2\\\\[4pt] -\\dfrac{x}{30}+\\dfrac{4}{15}, & 2\\le x\\le8\\\\[4pt] 0, & \\text{otherwise.}\\end{cases}$$",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find $\\mathrm E(X)$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Given that $\\mathrm E(c-2X)=0$, where $c$ is a constant, determine the value of $c$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Find the median of $X$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Split the integral",
+    "marks": [
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\mathrm E(X)=\\displaystyle\\int_0^2\\frac{x}{5}\\,\\mathrm dx+\\int_2^8x\\left(-\\frac{x}{30}+\\frac{4}{15}\\right)\\mathrm dx=\\frac25+\\frac{12}{5}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Value",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm E(X)=\\dfrac{14}{5}=2.8$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Linearity of expectation",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm E(c-2X)=c-2\\mathrm E(X)=0\\Rightarrow c=\\dfrac{28}{5}=5.6$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Median lies in $[2,8]$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\mathrm P(X<2)=0.4<0.5$, so $0.4+\\displaystyle\\int_2^m\\left(-\\frac{x}{30}+\\frac{4}{15}\\right)\\mathrm dx=0.5$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$m=2.52277\\ldots\\approx2.52$",
+    "gdcTip": "Solve the integral equation numerically."
+   }
+  ],
+  "finalAnswerLatex": "(a) $2.8$; (b) $c=5.6$; (c) $2.52$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 4.7"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2024-Nov-P2-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 Nov P2 · Q7",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 7,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.10",
+  "archetype": "Counting Principles & Extended Binomial",
+  "difficulty": "Medium",
+  "pdfFile": "2024-Nov-P2.pdf",
+  "pdfPage": 11,
+  "msFile": "2024-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2024-Nov-P2_p11.png"
+  ],
+  "statementLatex": "A self-service sushi restaurant has a row of $12$ available seats, as shown in the diagram.\n\nAnvi, Vanya and Parita decide to go to the restaurant for lunch.\n\nThe next day, Anvi, Vanya and Parita are joined by $3$ additional people in the same restaurant, and they sit in the same row of $12$ available seats. Anvi, Vanya and Parita now decide to sit next to each other as a group of $3$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find the number of possible ways that they can be seated in this row, if they decide **not** to sit together as a group of $3$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find the number of possible ways that these $6$ people can be seated."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Total and together",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "Total: ${}^{12}P_3=1320$. Together: $10$ blocks of $3$ adjacent seats, times $3!$ orders, $=60$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Subtract",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$1320-60=1260$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Seat the group, then the others",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "The group can sit in $3!\\times10=60$ ways; the other $3$ people then choose from $9$ seats in $9\\times8\\times7=504$ ways.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Multiply",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$60\\times504=30\\,240$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $1260$; (b) $30\\,240$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2024-Nov-P2-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 Nov P2 · Q8",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 8,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.12",
+  "archetype": "Complex Numbers (Cartesian Form)",
+  "difficulty": "Medium",
+  "pdfFile": "2024-Nov-P2.pdf",
+  "pdfPage": 12,
+  "msFile": "2024-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Two complex numbers $z$ and $w$ satisfy the following equations:\n\n$$5w^*=(1-2\\mathrm i)z^2,\\qquad zw=10+10\\mathrm i.$$",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Given that $w\\in\\mathbb C$, prove that $ww^*=|w|^2$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Given that $|w|=2\\sqrt5$, find $z$, expressing your answer in the form $a+b\\mathrm i$, where $a,b\\in\\mathbb Z$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Write $w=x+\\mathrm iy$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$ww^*=(x+\\mathrm iy)(x-\\mathrm iy)=x^2+y^2=|w|^2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Multiply the first equation by $w$",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$5w^*w=(1-2\\mathrm i)z^2w=(1-2\\mathrm i)z(zw)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Substitute",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$5(2\\sqrt5)^2=(1-2\\mathrm i)(10+10\\mathrm i)z\\Rightarrow100=(30-10\\mathrm i)z$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$z=\\dfrac{10}{3-\\mathrm i}=\\dfrac{10(3+\\mathrm i)}{10}=3+\\mathrm i$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) proof; (b) $z=3+\\mathrm i$",
+  "msNotes": "Check: $w=\\frac{10+10\\mathrm i}{3+\\mathrm i}=4+2\\mathrm i$, and $|w|=2\\sqrt5$.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2024-Nov-P2-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 Nov P2 · Q9",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 9,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "SL 1.8",
+  "archetype": "Infinite Geometric Series",
+  "difficulty": "Medium",
+  "pdfFile": "2024-Nov-P2.pdf",
+  "pdfPage": 14,
+  "msFile": "2024-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The sum of the first $n$ terms of a geometric sequence is given by $S_n=\\displaystyle\\sum_{r=0}^{n-1}5\\left(\\log_2c\\right)^r$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Given that $S_n$ converges, find the range of possible values of $c$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "In the case where $c=1.5$, find the least value of $n$ such that $|S_\\infty-S_n|<0.1$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Convergence condition",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "The common ratio is $\\log_2c$, so we need $|\\log_2c|<1$, i.e. $-1<\\log_2c<1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Range",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$0.5<c<2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Sum to infinity",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$S_\\infty=\\dfrac{5}{1-\\log_21.5}=12.0471\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Inequality",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{5}{1-\\log_21.5}-\\dfrac{5\\left(1-(\\log_21.5)^n\\right)}{1-\\log_21.5}<0.1$ gives $n>8.93574\\ldots$, so $n=9$.",
+    "gdcTip": "Use a table of values of $S_\\infty-S_n$."
+   }
+  ],
+  "finalAnswerLatex": "(a) $0.5<c<2$; (b) $n=9$",
+  "msNotes": "In (a), $c\\ne1$ may also be stated (the ratio $0$ case).",
+  "secondarySubtopics": [
+   "SL 1.5"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2024-Nov-P2-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 Nov P2 · Q11",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 11,
+  "section": "B",
+  "marks": 18,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.14",
+  "archetype": "Vector Equation of a Line",
+  "difficulty": "Hard",
+  "pdfFile": "2024-Nov-P2.pdf",
+  "pdfPage": 17,
+  "msFile": "2024-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A line $L$ is defined by $L:\\ -\\dfrac{x}{2}+1=y+4=\\dfrac{z}{3}$.\n\nA plane $\\Pi$ is defined by $\\Pi:\\ 6x-3y+5z=24$.\n\nA second line $M$ is parallel to $\\Pi$. The line $M$ passes through the point $(4,1,2)$ and intersects the $z$-axis.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find the equation of $L$, expressing your answer in the form $\\boldsymbol r=\\boldsymbol a+\\lambda\\boldsymbol b$, where $\\lambda\\in\\mathbb R$."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "Determine the minimum distance from the origin $\\mathrm O$ to the line $L$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Verify that $\\Pi$ contains $L$."
+   },
+   {
+    "label": "(d)",
+    "marks": 7,
+    "promptLatex": "Find the equation of $M$, expressing your answer in the form $\\boldsymbol s=\\boldsymbol c+\\mu\\boldsymbol d$, where $\\mu\\in\\mathbb R$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Set each part equal to $\\lambda$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$x=2-2\\lambda$, $y=-4+\\lambda$, $z=3\\lambda$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Vector form",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol r=\\begin{pmatrix}2\\\\-4\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}-2\\\\1\\\\3\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Distance to a general point",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "For $\\mathrm P(2-2\\lambda,-4+\\lambda,3\\lambda)$ on $L$: $\\mathrm{OP}^2=(2-2\\lambda)^2+(-4+\\lambda)^2+(3\\lambda)^2=14\\lambda^2-16\\lambda+20$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Minimise",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The minimum is at $\\lambda=\\frac47=0.571428\\ldots$, where $\\mathrm{OP}^2=15.4285\\ldots$, so the minimum distance is $\\dfrac{6\\sqrt{21}}{7}=3.92792\\ldots\\approx3.93$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Substitute the line into the plane",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$6(2-2\\lambda)-3(-4+\\lambda)+5(3\\lambda)=12-12\\lambda+12-3\\lambda+15\\lambda=24$ for all $\\lambda$, so every point of $L$ lies in $\\Pi$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Direction of $M$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$M$ meets the $z$-axis at $(0,0,z)$, so its direction is $\\begin{pmatrix}4\\\\1\\\\2-z\\end{pmatrix}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Perpendicular to the normal",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The normal to $\\Pi$ is $\\begin{pmatrix}6\\\\-3\\\\5\\end{pmatrix}$. Then $\\begin{pmatrix}4\\\\1\\\\2-z\\end{pmatrix}\\cdot\\begin{pmatrix}6\\\\-3\\\\5\\end{pmatrix}=24-3+10-5z=0$, so $z=\\dfrac{31}{5}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Equation",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "The direction is $\\begin{pmatrix}4\\\\1\\\\-21/5\\end{pmatrix}$, or $\\begin{pmatrix}20\\\\5\\\\-21\\end{pmatrix}$, so $\\boldsymbol s=\\begin{pmatrix}4\\\\1\\\\2\\end{pmatrix}+\\mu\\begin{pmatrix}20\\\\5\\\\-21\\end{pmatrix}$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\boldsymbol r=(2,-4,0)+\\lambda(-2,1,3)$; (b) $\\frac{6\\sqrt{21}}{7}\\approx3.93$; (c) verified; (d) $\\boldsymbol s=(4,1,2)+\\mu(20,5,-21)$",
+  "msNotes": "In (b), the foot of the perpendicular can also be found with the scalar product $\\overrightarrow{\\mathrm{OP}}\\cdot\\boldsymbol b=0$.",
+  "secondarySubtopics": [
+   "AHL 3.17",
+   "AHL 3.13"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2024-Nov-P2-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2024 Nov P2 · Q12",
+  "sourceType": "past-paper",
+  "year": 2024,
+  "session": "Nov",
+  "paper": "P2",
+  "tz": "TZ0",
+  "qnum": 12,
+  "section": "B",
+  "marks": 21,
+  "calculator": true,
+  "topic": 2,
+  "subtopic": "AHL 2.13",
+  "archetype": "Rational Functions (Higher Degree & Oblique Asymptotes)",
+  "difficulty": "Hard",
+  "pdfFile": "2024-Nov-P2.pdf",
+  "pdfPage": 18,
+  "msFile": "2024-Nov-P2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A curve $C$ has equation $y=\\dfrac{2x^2+6x-3}{x+k}$, $x\\in\\mathbb R$, $x\\ne-k$, where $k$ is a real positive constant.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Show that $\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{2x^2+4kx+6k+3}{(x+k)^2}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Find the range of values of $k$ for which a local minimum or maximum point exists."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Consider the curve $C$ when $k=2$. Write down the equation of the vertical asymptote."
+   },
+   {
+    "label": "(d)",
+    "marks": 4,
+    "promptLatex": "Find the equation of the oblique asymptote."
+   },
+   {
+    "label": "(e)",
+    "marks": 4,
+    "promptLatex": "Show that $\\dfrac{\\mathrm dy}{\\mathrm dx}>2$, for $x\\in\\mathbb R$, $x\\ne-2$."
+   },
+   {
+    "label": "(f)",
+    "marks": 4,
+    "promptLatex": "Sketch the curve $C$, showing clearly both asymptotes and the general behaviour of $C$ as it approaches each asymptote. [You are not required to find any axes intercepts.]"
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Quotient rule",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{(x+k)(4x+6)-(2x^2+6x-3)}{(x+k)^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Expand and simplify",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$=\\dfrac{4x^2+4kx+6x+6k-2x^2-6x+3}{(x+k)^2}=\\dfrac{2x^2+4kx+6k+3}{(x+k)^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Numerator must have real roots",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Stationary points need $2x^2+4kx+6k+3=0$ to have real solutions, so $\\Delta\\ge0$; turning points need $\\Delta>0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Discriminant",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$(4k)^2-8(6k+3)>0\\iff2k^2-6k-3>0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Critical values",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$k=\\dfrac{3\\pm\\sqrt{15}}{2}$, i.e. $3.43649\\ldots$ or $-0.436491\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Range",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "Since $k>0$: $k>\\dfrac{3+\\sqrt{15}}{2}\\approx3.44$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Vertical asymptote",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$x=-2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Polynomial division",
+    "marks": [
+     "(A1)",
+     "M1",
+     "(A1)"
+    ],
+    "contentLatex": "$\\dfrac{2x^2+6x-3}{x+2}=2x+2-\\dfrac{7}{x+2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Oblique asymptote",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$y=2x+2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Derivative for $k=2$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{2x^2+8x+15}{(x+2)^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Rewrite",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{2x^2+8x+15}{(x+2)^2}=\\dfrac{2(x+2)^2+7}{(x+2)^2}=2+\\dfrac{7}{(x+2)^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Conclude",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "Since $\\dfrac{7}{(x+2)^2}>0$ for $x\\ne-2$, $\\dfrac{\\mathrm dy}{\\mathrm dx}>2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Two increasing branches, with the vertical asymptote $x=-2$ and the oblique asymptote $y=2x+2$. Since $y=2x+2-\\frac{7}{x+2}$: for $x>-2$ the curve lies below the oblique asymptote and $y\\to-\\infty$ as $x\\to-2^+$ (the $y$-intercept is $-1.5$); for $x<-2$ the curve lies above the oblique asymptote and $y\\to+\\infty$ as $x\\to-2^-$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) shown; (b) $k>\\frac{3+\\sqrt{15}}{2}\\approx3.44$; (c) $x=-2$; (d) $y=2x+2$; (e) shown, since $\\frac{\\mathrm dy}{\\mathrm dx}=2+\\frac{7}{(x+2)^2}$; (f) sketch with two increasing branches",
+  "msNotes": "In (f), marks are for: the curve in approximately the correct place (negative $y$-intercept, part in the fourth quadrant), both branches, both asymptotes, and the correct asymptotic behaviour.",
+  "secondarySubtopics": [
+   "SL 5.7",
+   "SL 2.8",
+   "SL 2.7",
+   "SL 5.6"
+  ],
+  "legacySubtopic": "SL 5.6",
+  "legacyTopic": 5,
+  "remapNote": "Moved from SL 5.6 (Chain, Product & Quotient Rules) to AHL 2.13 (Rational Functions (Higher Degree & Oblique Asymptotes)): that is what most marks assess.",
+  "syllabus": "2021"
+ }
+]

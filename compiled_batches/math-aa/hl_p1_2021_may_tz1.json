@@ -1,0 +1,600 @@
+[
+ {
+  "id": "math-aa-hl-2021-May-P1-TZ1-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P1 TZ1 · Q6",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 6,
+  "section": "A",
+  "marks": 4,
+  "calculator": false,
+  "topic": 3,
+  "subtopic": "AHL 3.9",
+  "archetype": "Reciprocal & Inverse Trigonometric Functions",
+  "difficulty": "Medium",
+  "pdfFile": "2021-May-P1-TZ1.pdf",
+  "pdfPage": 8,
+  "msFile": "2021-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "It is given that $\\operatorname{cosec}\\theta=\\dfrac32$, where $\\dfrac\\pi2<\\theta<\\dfrac{3\\pi}2$. Find the exact value of $\\cot\\theta$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Use $1+\\cot^2\\theta=\\operatorname{cosec}^2\\theta$",
+    "marks": [
+     "M1",
+     "(A1)"
+    ],
+    "contentLatex": "$\\cot^2\\theta=\\dfrac94-1=\\dfrac54\\Rightarrow\\cot\\theta=\\pm\\dfrac{\\sqrt5}2$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Choose the sign",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$\\operatorname{cosec}\\theta>0$ puts $\\theta$ in the second quadrant, where $\\cot\\theta<0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Result",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$$\\cot\\theta=-\\frac{\\sqrt5}2$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$-\\dfrac{\\sqrt5}2$",
+  "msNotes": "A right-angled triangle (opposite $2$, hypotenuse $3$, adjacent $\\sqrt5$) or $\\sin^2\\theta+\\cos^2\\theta=1$ also earn the method marks.",
+  "secondarySubtopics": [
+   "SL 3.5"
+  ],
+  "legacySubtopic": "SL 3.6",
+  "legacyTopic": 3,
+  "remapNote": "Moved from SL 3.6 (Trig Identities & Double Angles) to AHL 3.9 (Reciprocal & Inverse Trigonometric Functions): that is what most marks assess.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2021-May-P1-TZ1-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P1 TZ1 · Q7",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 7,
+  "section": "A",
+  "marks": 8,
+  "calculator": false,
+  "topic": 2,
+  "subtopic": "AHL 2.12",
+  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
+  "difficulty": "Hard",
+  "pdfFile": "2021-May-P1-TZ1.pdf",
+  "pdfPage": 9,
+  "msFile": "2021-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the quartic equation $z^4+4z^3+8z^2+80z+400=0$, $z\\in\\mathbb{C}$. Two of the roots of this equation are $a+bi$ and $b+ai$, where $a,b\\in\\mathbb{Z}$. Find the possible values of $a$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Conjugate roots (real coefficients)",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The other two roots are $a-bi$ and $b-ai$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Sum and product of the four roots",
+    "marks": [
+     "A1",
+     "M1"
+    ],
+    "contentLatex": "Sum $=-4$ and product $=400$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Sum equation",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$2a+2b=-4\\Rightarrow a+b=-2$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Product equation",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$(a^2+b^2)^2=400\\Rightarrow a^2+b^2=20$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Solve simultaneously",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$a^2+(-2-a)^2=20\\Rightarrow a^2+2a-8=0\\Rightarrow a=2$ or $a=-4$ (with $b=-4$ or $2$ respectively).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$a=2$ or $a=-4$",
+  "msNotes": "Method 2: expand $(z^2-2az+a^2+b^2)(z^2-2bz+a^2+b^2)$ and equate coefficients of $z^3$ and the constant.",
+  "secondarySubtopics": [
+   "AHL 1.12"
+  ],
+  "legacySubtopic": "AHL 1.14",
+  "legacyTopic": 1,
+  "remapNote": "Moved from AHL 1.14 (De Moivre's Theorem & Roots) to AHL 2.12 (Polynomial Functions, Factor & Remainder Theorems): that is what most marks assess.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2021-May-P1-TZ1-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P1 TZ1 · Q8",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 8,
+  "section": "A",
+  "marks": 5,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "AHL 5.13",
+  "archetype": "L'Hôpital's Rule",
+  "difficulty": "Medium",
+  "pdfFile": "2021-May-P1-TZ1.pdf",
+  "pdfPage": 10,
+  "msFile": "2021-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Use l'Hôpital's rule to find $\\displaystyle\\lim_{x\\to0}\\left(\\frac{\\arctan2x}{\\tan3x}\\right)$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Differentiate numerator and denominator ($\\frac00$ form)",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$$\\lim_{x\\to0}\\frac{\\dfrac2{1+4x^2}}{3\\sec^23x}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Substitute $x=0$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$$\\frac{2}{3}$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$\\dfrac23$",
+  "msNotes": "Maximum M1A1A0M1A1 if the limit notation is omitted.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2021-May-P1-TZ1-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P1 TZ1 · Q9",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 9,
+  "section": "A",
+  "marks": 8,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.10",
+  "archetype": "Counting Principles & Extended Binomial",
+  "difficulty": "Medium",
+  "pdfFile": "2021-May-P1-TZ1.pdf",
+  "pdfPage": 11,
+  "msFile": "2021-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A farmer has six sheep pens, arranged in a grid with three rows and two columns. Five sheep called Amber, Brownie, Curly, Daisy and Eden are to be placed in the pens. Amber and Brownie are known to fight. Find the number of ways of placing the sheep in the pens in each of the following cases:",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Each pen is large enough to contain five sheep. Amber and Brownie must not be placed in the same pen."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Each pen may only contain one sheep. Amber and Brownie must not be placed in pens which share a boundary."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Choose pens",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "Amber has $6$ choices, Brownie has $5$ (a different pen), and each of Curly, Daisy, Eden has $6$ choices.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Total",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$6\\cdot5\\cdot6^3=5\\cdot6^4=6480$ *(Method 2: $6^5-6^4=6480$.)*",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Count by subtraction",
+    "marks": [
+     "(A1)",
+     "(A1)",
+     "(M1)"
+    ],
+    "contentLatex": "Treat the empty pen as a sixth object, so the total number of arrangements is $6!=720$. The number of adjacent pen pairs in the $3\\times2$ grid is $3+4=7$; Amber and Brownie can occupy such a pair in $2$ orders, and the remaining four objects fill the other four pens in $4!$ ways: $2\\cdot7\\cdot4!=336$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Result",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$720-336=384$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $6480$ &nbsp; (b) $384$",
+  "msNotes": "Markscheme uses the total $6!=720$ with the five sheep and one empty pen counted as a sixth object.",
+  "legacySubtopic": "SL 1.9",
+  "legacyTopic": 1,
+  "remapNote": "Moved from SL 1.9 (Binomial Theorem) to AHL 1.10 (Counting Principles & Extended Binomial): that is what most marks assess.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2021-May-P1-TZ1-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P1 TZ1 · Q11",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 11,
+  "section": "B",
+  "marks": 19,
+  "calculator": false,
+  "topic": 3,
+  "subtopic": "AHL 3.15",
+  "archetype": "Coincident, Parallel, Intersecting & Skew Lines",
+  "difficulty": "Hard",
+  "pdfFile": "2021-May-P1-TZ1.pdf",
+  "pdfPage": 13,
+  "msFile": "2021-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the line $L_1$ defined by the Cartesian equation $\\dfrac{x+1}2=y=3-z$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "(i) Show that the point $(-1,0,3)$ lies on $L_1$. (ii) Find a vector equation of $L_1$."
+   },
+   {
+    "label": "(b)",
+    "marks": 8,
+    "promptLatex": "Consider a second line $L_2$ defined by $\\boldsymbol r=\\begin{pmatrix}0\\\\1\\\\2\\end{pmatrix}+t\\begin{pmatrix}a\\\\1\\\\-1\\end{pmatrix}$, where $t\\in\\mathbb{R}$ and $a\\in\\mathbb{R}$. Find the possible values of $a$ when the acute angle between $L_1$ and $L_2$ is $45^\\circ$."
+   },
+   {
+    "label": "(c)",
+    "marks": 7,
+    "promptLatex": "It is given that the lines $L_1$ and $L_2$ have a unique point of intersection, A, when $a\\ne k$. Find the value of $k$, and find the coordinates of the point A in terms of $a$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Substitute",
+    "marks": [
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$\\frac{-1+1}2=0$ and $3-3=0$, so $y=0$ matches: the point lies on $L_1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Direction vector",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "Let $y=\\lambda$: $x=2\\lambda-1$, $z=3-\\lambda$, direction $\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Equation",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$$\\boldsymbol r=\\begin{pmatrix}-1\\\\0\\\\3\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Scalar product with directions $\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}$ and $\\begin{pmatrix}a\\\\1\\\\-1\\end{pmatrix}$",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$2a+2=\\sqrt6\\sqrt{a^2+2}\\cos45^\\circ=\\sqrt3\\sqrt{a^2+2}$ (taking $\\cos45^\\circ=\\frac1{\\sqrt2}$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Square both sides",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$4a^2+8a+4=3a^2+6\\Rightarrow a^2+8a-2=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Quadratic formula",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$$a=\\frac{-8\\pm\\sqrt{72}}{2}=-4\\pm3\\sqrt2$$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Parallel direction vectors give no unique intersection",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}\\parallel\\begin{pmatrix}a\\\\1\\\\-1\\end{pmatrix}$ exactly when $a=2$, so $k=2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Equate $L_1$ and $L_2$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "(M1)"
+    ],
+    "contentLatex": "$2\\lambda-1=ta$, $\\lambda=1+t$, $3-\\lambda=2-t$. The last two give $\\lambda=t+1$ (consistent); substituting: $2+2t-1=ta\\Rightarrow1=t(a-2)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Parameters",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$t=\\dfrac1{a-2}$, $\\lambda=\\dfrac{a-1}{a-2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Point of intersection",
+    "marks": [
+     "A2"
+    ],
+    "contentLatex": "$$\\mathrm A=\\left(\\frac a{a-2},\\ \\frac{a-1}{a-2},\\ \\frac{2a-5}{a-2}\\right)$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $a=-4\\pm3\\sqrt2$ &nbsp; (c) $k=2$, $\\mathrm A=\\left(\\frac a{a-2},\\frac{a-1}{a-2},\\frac{2a-5}{a-2}\\right)$",
+  "msNotes": "In (c), A1 for any two correct coordinates; the $k=2$ mark is independent of the later marks.",
+  "secondarySubtopics": [
+   "AHL 3.13",
+   "AHL 3.14"
+  ],
+  "legacySubtopic": "AHL 3.12",
+  "legacyTopic": 3,
+  "remapNote": "Moved from AHL 3.12 (Vectors in 2D & 3D Space) to AHL 3.15 (Coincident, Parallel, Intersecting & Skew Lines): that is what most marks assess.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2021-May-P1-TZ1-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2021 May P1 TZ1 · Q12",
+  "sourceType": "past-paper",
+  "year": 2021,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 12,
+  "section": "B",
+  "marks": 20,
+  "calculator": false,
+  "topic": 1,
+  "subtopic": "AHL 1.15",
+  "archetype": "Proof by Induction & Contradiction",
+  "difficulty": "Hard",
+  "pdfFile": "2021-May-P1-TZ1.pdf",
+  "pdfPage": 13,
+  "msFile": "2021-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Let $f(x)=\\sqrt{1+x}$ for $x>-1$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Show that $f''(x)=-\\dfrac1{4\\sqrt{(1+x)^3}}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 9,
+    "promptLatex": "Use mathematical induction to prove that $f^{(n)}(x)=\\left(-\\dfrac14\\right)^{n-1}\\dfrac{(2n-3)!}{(n-2)!}(1+x)^{\\frac12-n}$ for $n\\in\\mathbb{Z}$, $n\\ge2$."
+   },
+   {
+    "label": "(c)",
+    "marks": 8,
+    "promptLatex": "Let $g(x)=e^{mx}$, $m\\in\\mathbb{Q}$, and consider $h(x)=f(x)\\times g(x)$ for $x>-1$. It is given that the $x^2$ term in the Maclaurin series for $h(x)$ has a coefficient of $\\frac74$. Find the possible values of $m$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Chain rule twice",
+    "marks": [
+     "M1",
+     "A1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$f'(x)=\\frac12(1+x)^{-\\frac12}$, so $f''(x)=-\\frac14(1+x)^{-\\frac32}=-\\dfrac1{4\\sqrt{(1+x)^3}}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Base case $n=2$",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$\\left(-\\frac14\\right)^1\\frac{1!}{0!}(1+x)^{-\\frac32}=-\\frac14(1+x)^{-\\frac32}$, which agrees with (a).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Assume true for $n=k$",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$f^{(k)}(x)=\\left(-\\frac14\\right)^{k-1}\\frac{(2k-3)!}{(k-2)!}(1+x)^{\\frac12-k}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Differentiate",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f^{(k+1)}(x)=\\left(-\\frac14\\right)^{k-1}\\frac{(2k-3)!}{(k-2)!}\\left(\\frac12-k\\right)(1+x)^{-\\frac12-k}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Rewrite $\\frac12-k=-\\frac{2k-1}2$",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$=\\left(-\\frac14\\right)^{k-1}\\left(-\\frac12\\right)\\frac{(2k-1)(2k-3)!}{(k-2)!}(1+x)^{-\\frac12-k}$. Now $(2k-1)(2k-3)!=\\dfrac{(2k-1)!}{2k-2}$ and $(k-2)!\\,(2k-2)=2(k-1)!$, so $=\\left(-\\frac14\\right)^{k-1}\\left(-\\frac14\\right)\\frac{(2k-1)!}{(k-1)!}(1+x)^{-\\frac12-k}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Conclude",
+    "marks": [
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "$=\\left(-\\frac14\\right)^{k}\\dfrac{(2(k+1)-3)!}{((k+1)-2)!}(1+x)^{\\frac12-(k+1)}$, which is the formula for $n=k+1$. True for $n=2$, and true for $n=k\\Rightarrow$ true for $n=k+1$, so true for all $n\\ge2$ by induction.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Derivatives of $h=f\\,g$ at $0$",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$h'=f'g+fg'$, $h''=f''g+2f'g'+fg''$. At $x=0$: $f(0)=1$, $f'(0)=\\frac12$, $f''(0)=-\\frac14$; $g(0)=1$, $g'(0)=m$, $g''(0)=m^2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "$h''(0)$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$h''(0)=-\\frac14+m+m^2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Coefficient of $x^2$ is $\\frac{h''(0)}{2!}=\\frac74$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$m^2+m-\\frac14=\\frac72\\Rightarrow4m^2+4m-15=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$(2m+5)(2m-3)=0\\Rightarrow m=-\\dfrac52$ or $m=\\dfrac32$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(c) $m=-\\dfrac52$ or $m=\\dfrac32$",
+  "msNotes": "The final R1 in (b) requires at least four of the previous marks.",
+  "secondarySubtopics": [
+   "AHL 5.19",
+   "SL 5.6"
+  ],
+  "syllabus": "2021"
+ }
+]

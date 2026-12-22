@@ -1,0 +1,775 @@
+[
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ2-Q5",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ2 · Q5",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 5,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.16",
+  "archetype": "Volumes of Revolution",
+  "difficulty": "Medium",
+  "pdfFile": "2026-May-P2-TZ2.pdf",
+  "pdfPage": 8,
+  "msFile": "2026-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Part of the curve of $y=\\dfrac{20}{x+1}$ between point $\\mathrm A(1,\\,10)$ and point $\\mathrm B(4,\\,4)$ is rotated $360^\\circ$ about the $y$-axis to form a solid of revolution.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "promptLatex": "Find the volume of the solid formed."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Express $x$ in terms of $y$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$x=\\dfrac{20}{y}-1$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Volume integral",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$V=\\pi\\displaystyle\\int_4^{10}\\left(\\frac{20}{y}-1\\right)^2\\mathrm dy=\\pi\\int_4^{10}\\left(\\frac{400}{y^2}-\\frac{40}{y}+1\\right)\\mathrm dy$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Evaluate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$V=92.2006\\ldots\\approx92.2$ $\\left(=2\\pi\\left(33-20\\ln\\frac52\\right)\\right)$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$92.2$ cubic units",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ2-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ2 · Q6",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 6,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "AHL 4.14",
+  "archetype": "Continuous Random Variables (PDF, Mean & Variance)",
+  "difficulty": "Medium",
+  "pdfFile": "2026-May-P2-TZ2.pdf",
+  "pdfPage": 9,
+  "msFile": "2026-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A continuous random variable $X$ has a probability density function given by\n\n$$f(x)=\\begin{cases}\\dfrac{1-\\cos2x}{a}, & 0\\le x\\le\\pi\\\\ 0, & \\text{otherwise}\\end{cases}\\quad\\text{where }a>0.$$",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the exact value of $a$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find $\\mathrm{Var}(X)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Total probability",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_0^\\pi(1-\\cos2x)\\,\\mathrm dx=\\Big[x-\\tfrac12\\sin2x\\Big]_0^\\pi=\\pi=a$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Mean by symmetry",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$f$ is symmetric about $x=\\frac{\\pi}{2}$, so $\\mathrm E(X)=\\dfrac{\\pi}{2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Variance",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm{Var}(X)=\\displaystyle\\int_0^\\pi x^2\\cdot\\frac{1-\\cos2x}{\\pi}\\,\\mathrm dx-\\left(\\frac{\\pi}{2}\\right)^2=0.322467\\ldots\\approx0.322$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $a=\\pi$; (b) $0.322$",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ2-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ2 · Q7",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 7,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.16",
+  "archetype": "Systems of Linear Equations",
+  "difficulty": "Medium",
+  "pdfFile": "2026-May-P2-TZ2.pdf",
+  "pdfPage": 10,
+  "msFile": "2026-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the following system of linear equations\n\n$$2x-y+z=1,\\qquad2x-3y-z=3,\\qquad4x-3y+z=k.$$",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Find the value of $k$ for which the system of equations has an infinite number of solutions."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 1,
+    "promptLatex": "For the value of $k$ found in part (a), interpret this result geometrically."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 2,
+    "promptLatex": "For the value of $k$ found in part (a), express the solution to the system of equations in parametric form."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Eliminate $z$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "Adding the first two: $4x-4y=4\\Rightarrow x-y=1$. Adding the second and third: $6x-6y=3+k$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Consistency",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{3+k}{6}=1\\Rightarrow k=3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Geometry",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The three planes intersect in a line.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Parametric form",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$x=-\\lambda$, $y=-\\lambda-1$, $z=\\lambda$ (or equivalent)",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $k=3$; (b)(i) the planes meet in a line; (b)(ii) $x=-\\lambda$, $y=-1-\\lambda$, $z=\\lambda$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.18"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ2-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ2 · Q8",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 8,
+  "section": "A",
+  "marks": 8,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "SL 5.6",
+  "archetype": "Chain, Product & Quotient Rules",
+  "difficulty": "Medium",
+  "pdfFile": "2026-May-P2-TZ2.pdf",
+  "pdfPage": 11,
+  "msFile": "2026-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2026-May-P2-TZ2_p11.png"
+  ],
+  "statementLatex": "Consider the function defined by $f(x)=\\dfrac{ax}{bx^2+c}$ for $x\\in\\mathbb R$, where $a,b,c>0$.\n\nThe graph of $y=f(x)$ is shown. Point $(1,\\,2)$ is a local maximum and point $(-1,\\,-2)$ is a local minimum.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show algebraically that $f(x)$ is an odd function."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 5,
+    "promptLatex": "Show that $b=c$ and $a=4b$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Hence, deduce that $f(x)=\\dfrac{4x}{x^2+1}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Substitute $-x$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f(-x)=\\dfrac{a(-x)}{b(-x)^2+c}=-\\dfrac{ax}{bx^2+c}=-f(x)$, so $f$ is odd.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Derivative",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f'(x)=\\dfrac{a(bx^2+c)-2abx^2}{(bx^2+c)^2}=\\dfrac{a(c-bx^2)}{(bx^2+c)^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Stationary at $x=1$",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f'(1)=0\\Rightarrow a(c-b)=0$, and $a\\ne0$, so $c=b$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Point $(1,2)$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$2=\\dfrac{a}{b+b}\\Rightarrow a=4b$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Substitute",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$f(x)=\\dfrac{4bx}{bx^2+b}=\\dfrac{4x}{x^2+1}$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a), (b) shown",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 2.2",
+   "SL 5.7"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ2-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ2 · Q9",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 9,
+  "section": "A",
+  "marks": 8,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.15",
+  "archetype": "Integration by Parts & Partial Fractions",
+  "difficulty": "Hard",
+  "pdfFile": "2026-May-P2-TZ2.pdf",
+  "pdfPage": 12,
+  "msFile": "2026-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider $\\sec x$, where $x\\ne(2n+1)\\dfrac{\\pi}{2}$, $n\\in\\mathbb Z$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $\\dfrac{\\cos x}{(1-\\sin x)(1+\\sin x)}=\\sec x$, where $x\\ne(2n+1)\\dfrac{\\pi}{2}$, $n\\in\\mathbb Z$."
+   },
+   {
+    "label": "(b)",
+    "marks": 6,
+    "promptLatex": "Use the result from part (a) and the substitution $u=\\sin x$ to find $\\displaystyle\\int\\sec x\\,\\mathrm dx$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Difference of squares",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\cos x}{1-\\sin^2x}=\\dfrac{\\cos x}{\\cos^2x}=\\dfrac{1}{\\cos x}=\\sec x$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Substitute",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$u=\\sin x$, $\\mathrm du=\\cos x\\,\\mathrm dx$: $\\displaystyle\\int\\sec x\\,\\mathrm dx=\\int\\frac{\\mathrm du}{(1-u)(1+u)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Partial fractions",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{1}{(1-u)(1+u)}=\\dfrac{1}{2(1+u)}+\\dfrac{1}{2(1-u)}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Integrate",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\tfrac12\\ln|1+u|-\\tfrac12\\ln|1-u|+c=\\tfrac12\\ln\\left|\\dfrac{1+u}{1-u}\\right|+c$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Back-substitute",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int\\sec x\\,\\mathrm dx=\\frac12\\ln\\left|\\frac{1+\\sin x}{1-\\sin x}\\right|+c$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $\\frac12\\ln\\left|\\frac{1+\\sin x}{1-\\sin x}\\right|+c$",
+  "msNotes": "Equivalent forms such as $\\ln|\\sec x+\\tan x|+c$ are also correct.",
+  "secondarySubtopics": [
+   "AHL 3.9",
+   "AHL 1.11"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ2-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ2 · Q11",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 11,
+  "section": "B",
+  "marks": 21,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.17",
+  "archetype": "Vector, Parametric & Cartesian Equations of Planes",
+  "difficulty": "Hard",
+  "pdfFile": "2026-May-P2-TZ2.pdf",
+  "pdfPage": 15,
+  "msFile": "2026-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2026-May-P2-TZ2_p15.png"
+  ],
+  "statementLatex": "Consider the points $\\mathrm A(1,\\,2,\\,3)$, $\\mathrm B(2,\\,-1,\\,5)$ and $\\mathrm C(4,\\,1,\\,3)$.\n\nThe points $\\mathrm A$, $\\mathrm B$ and $\\mathrm C$ form the triangular base of a right pyramid with vertex $\\mathrm H$, as shown in the diagram (not to scale). $\\mathrm M$ is the midpoint of $[\\mathrm{BC}]$ and point $\\mathrm K$ lies on $[\\mathrm{AM}]$ such that $\\overrightarrow{\\mathrm{AK}}=\\frac23\\overrightarrow{\\mathrm{AM}}$.\n\nThe plane $\\Pi$ contains the points $\\mathrm A$, $\\mathrm B$ and $\\mathrm C$. The Cartesian equation of $\\Pi$ is $x+3y+4z=19$. The line $L_1$ is perpendicular to $\\Pi$ and passes through $\\mathrm K$.\n\nThe point $\\mathrm H\\left(2,\\,-\\frac13,\\,\\frac73\\right)$ lies on $L_1$.\n\nThe line $L_2$ has vector equation $\\boldsymbol r=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}+t\\begin{pmatrix}1\\\\-3\\\\-2\\end{pmatrix}$ where $t\\in\\mathbb R$. Let $\\alpha$ be the acute angle that $L_2$ makes with $\\Pi$.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 2,
+    "promptLatex": "Find $\\overrightarrow{\\mathrm{AB}}\\times\\overrightarrow{\\mathrm{AC}}$."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 3,
+    "promptLatex": "Hence, or otherwise, find the area of triangle $\\mathrm{ABC}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Show that $\\mathrm K$ has coordinates $\\left(\\frac73,\\,\\frac23,\\,\\frac{11}{3}\\right)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 1,
+    "promptLatex": "Write down a vector equation of $L_1$ in the form $\\boldsymbol r=\\boldsymbol p+s\\boldsymbol d$, where $s\\in\\mathbb R$."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Find the volume of the pyramid $\\mathrm{ABCH}$."
+   },
+   {
+    "label": "(e)",
+    "marks": 3,
+    "promptLatex": "Find $\\alpha$, correct to the nearest degree."
+   },
+   {
+    "label": "(f)",
+    "marks": 6,
+    "promptLatex": "Show that the lines $L_1$ and $L_2$ are skew."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Cross product",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\overrightarrow{\\mathrm{AB}}=(1,-3,2)$, $\\overrightarrow{\\mathrm{AC}}=(3,-1,0)$: $\\overrightarrow{\\mathrm{AB}}\\times\\overrightarrow{\\mathrm{AC}}=\\begin{pmatrix}2\\\\6\\\\8\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Area",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\tfrac12\\sqrt{4+36+64}=\\tfrac12\\sqrt{104}=\\sqrt{26}\\approx5.10$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Midpoint and ratio",
+    "marks": [
+     "(A1)",
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm M(3,0,4)$, $\\overrightarrow{\\mathrm{AM}}=(2,-2,1)$, so $\\mathrm K=(1,2,3)+\\tfrac23(2,-2,1)=\\left(\\tfrac73,\\tfrac23,\\tfrac{11}{3}\\right)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Normal line",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\boldsymbol r=\\begin{pmatrix}7/3\\\\2/3\\\\11/3\\end{pmatrix}+s\\begin{pmatrix}1\\\\3\\\\4\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Height",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$\\overrightarrow{\\mathrm{KH}}=\\left(-\\tfrac13,-1,-\\tfrac43\\right)$, so $|\\mathrm{KH}|=\\dfrac{\\sqrt{26}}{3}=1.69967\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Volume",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$V=\\tfrac13\\times\\sqrt{26}\\times\\dfrac{\\sqrt{26}}{3}=\\dfrac{26}{9}\\approx2.89$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Angle between line and plane",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\sin\\alpha=\\dfrac{|(1,3,4)\\cdot(1,-3,-2)|}{\\sqrt{26}\\sqrt{14}}=\\dfrac{16}{\\sqrt{364}}$, so $\\alpha=56.995\\ldots^\\circ\\approx57^\\circ$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Equate components",
+    "marks": [
+     "A1",
+     "(M1)"
+    ],
+    "contentLatex": "$\\tfrac73+s=1+t$, $\\tfrac23+3s=2-3t$, $\\tfrac{11}{3}+4s=3-2t$. The first two give $s=-\\tfrac49$, $t=\\tfrac89$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Contradiction",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "Third equation: $\\tfrac{11}{3}+4\\left(-\\tfrac49\\right)=\\tfrac{17}{9}$, but $3-2\\left(\\tfrac89\\right)=\\tfrac{11}{9}$, so the lines do not intersect.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Not parallel",
+    "marks": [
+     "R1",
+     "A1"
+    ],
+    "contentLatex": "$(1,3,4)$ is not a multiple of $(1,-3,-2)$, so the lines are not parallel. Hence they are skew.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $(2,6,8)$, area $\\sqrt{26}$; (c) $\\boldsymbol r=\\left(\\frac73,\\frac23,\\frac{11}{3}\\right)+s(1,3,4)$; (d) $\\frac{26}{9}$; (e) $57^\\circ$; (f) shown",
+  "msNotes": "In (f), both conditions are required: no intersection and not parallel.",
+  "secondarySubtopics": [
+   "AHL 3.14",
+   "AHL 3.16",
+   "AHL 3.15"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2026-May-P2-TZ2-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2026 May P2 TZ2 · Q12",
+  "sourceType": "past-paper",
+  "year": 2026,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ2",
+  "qnum": 12,
+  "section": "B",
+  "marks": 19,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.9",
+  "archetype": "Reciprocal & Inverse Trigonometric Functions",
+  "difficulty": "Hard",
+  "pdfFile": "2026-May-P2-TZ2.pdf",
+  "pdfPage": 17,
+  "msFile": "2026-May-P2-TZ2-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the function $f(x)=2\\arctan(x-1)+\\dfrac{\\pi}{2}$ where $x\\in\\mathbb R$.\n\nThe tangent to the graph of $y=f(x)$ at $x=3$ intersects the graph of $y=f(x)$ at the point $\\mathrm P$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Sketch the graph of $y=f(x)$, clearly indicating any asymptotes with their equations."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 3,
+    "promptLatex": "Describe a sequence of transformations that transform the graph of $y=\\arctan x$ to the graph of $y=2\\arctan(x-1)+\\dfrac{\\pi}{2}$ for $x\\in\\mathbb R$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Write down the coordinates of the point of inflexion on the graph of $y=f(x)$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 4,
+    "promptLatex": "Find $f^{-1}(x)$ and state its domain."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 2,
+    "promptLatex": "Find the coordinates of the point of intersection of the graphs $y=f(x)$ and $y=f^{-1}(x)$ for $x>0$."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "Find the equation of the tangent to the graph of $y=f(x)$ at $x=3$."
+   },
+   {
+    "label": "(e)(i)",
+    "marks": 1,
+    "promptLatex": "Find the coordinates of $\\mathrm P$."
+   },
+   {
+    "label": "(e)(ii)",
+    "marks": 3,
+    "promptLatex": "Find the area enclosed by the tangent and the graph of $y=f(x)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "An increasing S-shaped curve through $\\left(1,\\frac{\\pi}{2}\\right)$, with horizontal asymptotes $y=-\\dfrac{\\pi}{2}$ and $y=\\dfrac{3\\pi}{2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Transformations",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Vertical stretch (from the $x$-axis) by scale factor $2$; translation $1$ unit to the right; then translation $\\frac{\\pi}{2}$ units up (if done after the stretch).",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Inflexion",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\left(1,\\,\\dfrac{\\pi}{2}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Swap and rearrange",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$x=2\\arctan(y-1)+\\frac{\\pi}{2}\\Rightarrow y-1=\\tan\\left(\\dfrac{2x-\\pi}{4}\\right)$, so $f^{-1}(x)=\\tan\\left(\\dfrac{2x-\\pi}{4}\\right)+1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Domain",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "Domain of $f^{-1}$ = range of $f$: $-\\dfrac{\\pi}{2}<x<\\dfrac{3\\pi}{2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Intersection on $y=x$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$f(x)=x\\Rightarrow(4.08557\\ldots,\\,4.08557\\ldots)\\approx(4.09,\\,4.09)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Tangent",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$f'(x)=\\dfrac{2}{1+(x-1)^2}$, so $f'(3)=0.4$ and $f(3)=3.78509\\ldots$: $y=0.4x+2.59$ (i.e. $y-3.79=0.4(x-3)$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(i)",
+    "title": "Second intersection",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(-9.93,\\,-1.39)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)(ii)",
+    "title": "Area",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_{-9.93368\\ldots}^{3}\\left|f(x)-(0.4x+2.58509\\ldots)\\right|\\mathrm dx=19.9$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) asymptotes $y=-\\frac{\\pi}{2}$, $y=\\frac{3\\pi}{2}$; (b)(ii) $\\left(1,\\frac{\\pi}{2}\\right)$; (c)(i) $f^{-1}(x)=\\tan\\frac{2x-\\pi}{4}+1$, $-\\frac{\\pi}{2}<x<\\frac{3\\pi}{2}$; (c)(ii) $(4.09,4.09)$; (d) $y=0.4x+2.59$; (e)(i) $(-9.93,-1.39)$; (e)(ii) $19.9$",
+  "msNotes": "In (b)(i), the vertical translation is $\\frac{\\pi}{4}$ units if it is done before the stretch.",
+  "secondarySubtopics": [
+   "SL 2.5",
+   "SL 5.11",
+   "SL 2.11"
+  ],
+  "legacySubtopic": "SL 2.11",
+  "legacyTopic": 2,
+  "remapNote": "Moved from SL 2.11 (Transformations of Graphs) to AHL 3.9 (Reciprocal & Inverse Trigonometric Functions): that is what most marks assess.",
+  "syllabus": "2021"
+ }
+]

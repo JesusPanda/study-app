@@ -1,0 +1,665 @@
+[
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ1-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P2 TZ1 · Q6",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 6,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.14",
+  "archetype": "De Moivre's Theorem & Roots",
+  "difficulty": "Medium",
+  "pdfFile": "2023-May-P2-TZ1.pdf",
+  "pdfPage": 9,
+  "msFile": "2023-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider $z=\\cos\\dfrac{11\\pi}{18}+\\mathrm i\\sin\\dfrac{11\\pi}{18}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Find the smallest value of $n$ that satisfies $z^n=-\\mathrm i$, where $n\\in\\mathbb Z^+$."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Hence or otherwise, describe a single geometric transformation applied to $z$ on the Argand diagram that results in $z^{10}$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "De Moivre",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$z^n=\\cos\\dfrac{11\\pi n}{18}+\\mathrm i\\sin\\dfrac{11\\pi n}{18}$. For $z^n=-\\mathrm i$ we need $\\dfrac{11\\pi n}{18}=\\dfrac{3\\pi}{2}+2\\pi k$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Solve in integers",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$11n=27+36k$, which means $11n\\in\\{27,63,99,\\ldots\\}$. The first multiple of $11$ is $99$, so $n=9$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Argument of $z^{10}$",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$z^{10}=z^9\\cdot z=-\\mathrm i\\,z$. Multiplying by $-\\mathrm i$ rotates through $-\\dfrac{\\pi}{2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Describe",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "A rotation about the origin through $\\dfrac{\\pi}{2}$ clockwise (equivalently $\\dfrac{3\\pi}{2}$ anticlockwise).",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $n=9$; (b) rotation by $\\frac{\\pi}{2}$ clockwise about the origin",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 1.13"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ1-Q7",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2023 May P2 TZ1 · Q7",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 7,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "SL 4.13",
+  "archetype": "Bayes' Theorem",
+  "difficulty": "Medium",
+  "pdfFile": "2023-May-P2-TZ1.pdf",
+  "pdfPage": 10,
+  "msFile": "2023-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2023-May-P2-TZ1_p10.png"
+  ],
+  "statementLatex": "A new test has been developed to identify whether a particular gene, $G$, is present in a population of parrots. The test returns a correct positive result $95\\%$ of the time for parrots with the gene, and a false positive result $2\\%$ of the time for parrots without the gene. The proportion of the population with the gene is $p$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Complete the tree diagram."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "A random sample of the population was tested. It was found that $150$ tests returned a positive result. Out of the $150$ parrots with a positive test result, $18$ did not actually have the gene. Find an estimate for $p$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Branch probabilities",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(G')=1-p$. On the $G$ branches: positive $0.95$, negative $0.05$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Conditional probability",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\mathrm P(G'\\mid\\text{pos})=\\dfrac{0.02(1-p)}{0.95p+0.02(1-p)}=\\dfrac{18}{150}=0.12$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$0.02-0.02p=0.1116p+0.0024$, so $p=\\dfrac{0.0176}{0.1316}=0.134$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $p=0.134$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 4.6"
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ1-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P2 TZ1 · Q8",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 8,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.18",
+  "archetype": "Intersections of Lines & Planes",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P2-TZ1.pdf",
+  "pdfPage": 11,
+  "msFile": "2023-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The angle between a line and a plane is $\\alpha$, where $\\alpha\\in\\mathbb R$, $0<\\alpha<\\dfrac{\\pi}{2}$.\n\nThe equation of the line is $\\dfrac{x-1}{3}=\\dfrac{y+2}{2}=5-z$, and the equation of the plane is $4x+(\\cos\\alpha)y+(\\sin\\alpha)z=1$.\n\nFind the value of $\\alpha$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 7,
+    "promptLatex": "Find the value of $\\alpha$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Direction and normal",
+    "marks": [
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\boldsymbol d=\\begin{pmatrix}3\\\\2\\\\-1\\end{pmatrix}$ and $\\boldsymbol n=\\begin{pmatrix}4\\\\\\cos\\alpha\\\\\\sin\\alpha\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Scalar product and magnitudes",
+    "marks": [
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\boldsymbol d\\cdot\\boldsymbol n=12+2\\cos\\alpha-\\sin\\alpha$, $|\\boldsymbol d|=\\sqrt{14}$ and $|\\boldsymbol n|=\\sqrt{16+1}=\\sqrt{17}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Angle with the normal is $\\frac{\\pi}{2}-\\alpha$",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$12+2\\cos\\alpha-\\sin\\alpha=\\sqrt{14}\\sqrt{17}\\cos\\left(\\dfrac{\\pi}{2}-\\alpha\\right)=\\sqrt{238}\\sin\\alpha$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\alpha=0.932$ (about $54.4^\\circ$)",
+    "gdcTip": "Graph both sides for $0<\\alpha<\\frac{\\pi}{2}$ and find the intersection."
+   }
+  ],
+  "finalAnswerLatex": "$\\alpha=0.932$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.13",
+   "AHL 3.17"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ1-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P2 TZ1 · Q9",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 9,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.15",
+  "archetype": "Proof by Induction & Contradiction",
+  "difficulty": "Medium",
+  "pdfFile": "2023-May-P2-TZ1.pdf",
+  "pdfPage": 12,
+  "msFile": "2023-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Prove by contradiction that $p^2-8q-11\\neq0$, for any $p,q\\in\\mathbb Z$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 6,
+    "promptLatex": "Prove the result by contradiction."
+   }
+  ],
+  "steps": [
+   {
+    "part": "",
+    "title": "Assumption",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "Assume that $p^2-8q-11=0$ for some $p,q\\in\\mathbb Z$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "$p$ is odd",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$p^2=8q+11=2(4q+5)+1$ is odd, so $p$ is odd: $p=2k+1$ with $k\\in\\mathbb Z$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Substitute",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$(2k+1)^2=8q+11$, so $4k^2+4k=8q+10$ and $2k^2+2k=4q+5$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Contradiction",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "The left side is even and the right side is odd. This is a contradiction, so $p^2-8q-11\\neq0$ for all $p,q\\in\\mathbb Z$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "Proof by contradiction",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ1-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P2 TZ1 · Q11",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 11,
+  "section": "B",
+  "marks": 19,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "AHL 4.14",
+  "archetype": "Continuous Random Variables (PDF, Mean & Variance)",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P2-TZ1.pdf",
+  "pdfPage": 15,
+  "msFile": "2023-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "A continuous random variable, $X$, has a probability density function defined by\n\n$$f(x)=\\begin{cases}\\dfrac{6}{\\pi\\sqrt{16-x^2}}, & 0\\le x\\le2\\\\[2mm] 0, & \\text{otherwise}\\end{cases}$$\n\nA laboratory trial may require up to $2$ millilitres of reagent. The amount of reagent used can be modelled by $f(x)$, where $X$ is the amount of reagent in millilitres. Each laboratory trial is independent. A trial is considered a success when $X<0.5$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 5,
+    "promptLatex": "Find the exact value of $\\mathrm E(X)$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find $\\mathrm P(X<0.5)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Determine the least number of trials required to be $99\\%$ sure of at least one success."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "Ten trials were conducted. Find the probability that exactly three trials were successful."
+   },
+   {
+    "label": "(e)",
+    "marks": 1,
+    "promptLatex": "Write down the number of ways these three successful trials could have occurred consecutively."
+   },
+   {
+    "label": "(f)",
+    "marks": 6,
+    "promptLatex": "Now consider $n$ trials where it is given that exactly three successes have occurred. (i) Write down an expression for the number of ways these three successful trials could have occurred consecutively. (ii) Find the greatest value of $n$ such that the probability of three consecutive successful trials is more than $0.05$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Set up",
+    "marks": [
+     "M1"
+    ],
+    "contentLatex": "$\\mathrm E(X)=\\displaystyle\\int_0^2\\frac{6x}{\\pi\\sqrt{16-x^2}}\\,\\mathrm dx$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Integrate by inspection",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int\\frac{x}{\\sqrt{16-x^2}}\\,\\mathrm dx=-\\sqrt{16-x^2}$, so $\\mathrm E(X)=\\dfrac6\\pi\\left[-\\sqrt{16-x^2}\\right]_0^2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Evaluate",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$=\\dfrac6\\pi\\left(4-\\sqrt{12}\\right)=\\dfrac{12}{\\pi}\\left(2-\\sqrt3\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Integrate",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(X<0.5)=\\displaystyle\\int_0^{0.5}f(x)\\,\\mathrm dx=0.239$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "At least one success",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$1-(1-0.239358\\ldots)^n>0.99$ gives $n>16.83$, so $17$ trials.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Binomial",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$Y\\sim\\mathrm B(10,\\,0.239358\\ldots)$, so $\\mathrm P(Y=3)=0.242$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Consecutive blocks",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The block of $3$ can start at positions $1$ to $8$: $8$ ways.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "(i) General case",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$n-2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "(ii) Probability of consecutive",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(M1)"
+    ],
+    "contentLatex": "All $\\binom n3$ arrangements of the three successes are equally likely, so $\\mathrm P=\\dfrac{n-2}{\\binom n3}=\\dfrac{6}{n(n-1)}>0.05$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "(ii) Solve",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$n(n-1)<120$, so $n<11.47$. Check: $n=11$ gives $0.0545$; $n=12$ gives $0.0455$. The greatest value is $n=11$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $\\frac{12}{\\pi}(2-\\sqrt3)$; (b) $0.239$; (c) $17$; (d) $0.242$; (e) $8$; (f) $n-2$; $n=11$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 4.8",
+   "AHL 1.10",
+   "SL 5.10"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P2-TZ1-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P2 TZ1 · Q12",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 12,
+  "section": "B",
+  "marks": 21,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.17",
+  "archetype": "First-Order Differential Equations & Euler's Method",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P2-TZ1.pdf",
+  "pdfPage": 16,
+  "msFile": "2023-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the differential equation $\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{x^2y-y}{x^2+1}$, where $y>0$ and $y=3$ when $x=0$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Use Euler's method, with a step length of $0.03$, to find an approximate value for $y$ when $x=0.15$. Give your answer correct to six significant figures."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "(i) Write down the value of $\\dfrac{\\mathrm dy}{\\mathrm dx}$ when $x=0$. (ii) Show that $\\dfrac{\\mathrm d^2y}{\\mathrm dx^2}=3$ when $x=0$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "(i) Given that $\\dfrac{\\mathrm d^3y}{\\mathrm dx^3}=9$ when $x=0$, find the first four terms of the Maclaurin series for $y$. (ii) Use the Maclaurin series to find an approximate value for $y$ when $x=0.15$. Give your answer correct to six significant figures."
+   },
+   {
+    "label": "(d)",
+    "marks": 7,
+    "promptLatex": "(i) It is given that $\\dfrac{x^2-1}{x^2+1}\\equiv1-\\dfrac{2}{x^2+1}$. Solve the differential equation, giving your answer in the form $y=f(x)$. (ii) Hence, find the value of $y$ when $x=0.15$. Give your answer correct to six significant figures."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "For $0\\le x<1$, explain why the approximate value for $y$ obtained using Euler's method will always be less than the actual value for $y$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Euler iteration",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$y_{n+1}=y_n+0.03\\cdot\\dfrac{x_n^2y_n-y_n}{x_n^2+1}$. This gives $y_1=2.91$, $y_2=2.82285\\ldots$, $y_3=2.73877\\ldots$, $y_4=2.65793\\ldots$",
+    "gdcTip": "Use the sequence or recursion feature, or a spreadsheet, for five steps."
+   },
+   {
+    "part": "(a)",
+    "title": "Result",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$y(0.15)\\approx2.58046$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(i) First derivative",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{0-3}{1}=-3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(ii) Quotient rule with implicit differentiation",
+    "marks": [
+     "M1",
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\mathrm d^2y}{\\mathrm dx^2}=\\dfrac{(x^2+1)\\left(x^2\\frac{\\mathrm dy}{\\mathrm dx}+2xy-\\frac{\\mathrm dy}{\\mathrm dx}\\right)-(x^2y-y)(2x)}{(x^2+1)^2}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "(ii) Evaluate at $x=0$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{1\\cdot(0+0+3)-0}{1}=3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(i) Maclaurin series",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$y\\approx3-3x+\\dfrac{3}{2!}x^2+\\dfrac{9}{3!}x^3=3-3x+\\dfrac32x^2+\\dfrac32x^3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "(ii) Evaluate",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$y(0.15)\\approx2.58881$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(i) Separate variables",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int\\frac1y\\,\\mathrm dy=\\int\\left(1-\\frac{2}{x^2+1}\\right)\\mathrm dx$, so $\\ln y=x-2\\arctan x+c$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(i) Initial condition",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "At $x=0$, $y=3$, so $c=\\ln3$ and $y=3\\mathrm e^{x-2\\arctan x}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "(ii) Evaluate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$y(0.15)=2.58786$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Concavity",
+    "marks": [
+     "R1",
+     "R1"
+    ],
+    "contentLatex": "For $0\\le x<1$, the curve is concave up ($y''>0$). Tangent lines lie below the curve, so each Euler step underestimates $y$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $2.58046$; (c) $3-3x+\\frac32x^2+\\frac32x^3$, $2.58881$; (d) $y=3\\mathrm e^{x-2\\arctan x}$, $2.58786$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.9",
+   "AHL 5.19"
+  ],
+  "legacySubtopic": "AHL 5.19",
+  "legacyTopic": 5,
+  "remapNote": "Moved from AHL 5.19 (Maclaurin Series) to AHL 5.17 (First-Order Differential Equations & Euler's Method): that is what most marks assess.",
+  "syllabus": "2021"
+ }
+]

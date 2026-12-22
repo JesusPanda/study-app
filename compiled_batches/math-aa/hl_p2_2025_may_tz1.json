@@ -1,0 +1,744 @@
+[
+ {
+  "id": "math-aa-hl-2025-May-P2-TZ1-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P2 TZ1 · Q6",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 6,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.9",
+  "archetype": "Reciprocal & Inverse Trigonometric Functions",
+  "difficulty": "Medium",
+  "pdfFile": "2025-May-P2-TZ1.pdf",
+  "pdfPage": 9,
+  "msFile": "2025-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the function $f(x)=4\\cot x+\\sin x$, where $0<x<\\pi$.\n\nIt is given that $\\sec\\alpha=1.5$, where $0<\\alpha<\\pi$.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "Write $f(x)$ in terms of $\\sin x$ and $\\cos x$."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 2,
+    "promptLatex": "Hence or otherwise, sketch the graph of $y=f(x)$, showing the value of the $x$-intercept."
+   },
+   {
+    "label": "(b)",
+    "marks": 1,
+    "promptLatex": "Find the value of $f^{-1}(2)$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Find the value of $f(\\alpha)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Use $\\cot x=\\frac{\\cos x}{\\sin x}$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$f(x)=\\dfrac{4\\cos x}{\\sin x}+\\sin x$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Sketch",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "A decreasing curve on $0<x<\\pi$, with $f\\to+\\infty$ as $x\\to0^+$ and $f\\to-\\infty$ as $x\\to\\pi^-$, crossing the $x$-axis at $x=1.80911\\ldots\\approx1.81$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve $f(x)=2$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$f^{-1}(2)=1.31837\\ldots\\approx1.32$",
+    "gdcTip": "Intersect $y=f(x)$ with $y=2$."
+   },
+   {
+    "part": "(c)",
+    "title": "Find $\\alpha$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\cos\\alpha=\\dfrac{1}{1.5}=\\dfrac23$, so $\\alpha=\\arccos\\dfrac23=0.841068\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Evaluate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$f(\\alpha)=4.32306\\ldots\\approx4.32$ (exactly $\\frac{29\\sqrt5}{15}$, using $\\sin\\alpha=\\frac{\\sqrt5}{3}$ and $\\cot\\alpha=\\frac{2}{\\sqrt5}$)",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a)(i) $\\frac{4\\cos x}{\\sin x}+\\sin x$; (a)(ii) sketch, $x$-intercept $1.81$; (b) $1.32$; (c) $4.32$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 2.2",
+   "SL 3.6"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P2-TZ1-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P2 TZ1 · Q7",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 7,
+  "section": "A",
+  "marks": 5,
+  "calculator": true,
+  "topic": 3,
+  "subtopic": "AHL 3.14",
+  "archetype": "Vector Equation of a Line",
+  "difficulty": "Medium",
+  "pdfFile": "2025-May-P2-TZ1.pdf",
+  "pdfPage": 10,
+  "msFile": "2025-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "At 09:00 a helicopter is located at a point $(10,\\,3,\\,0.5)$ relative to a point $\\mathrm O$ on horizontal ground. The $x$-direction is due east, the $y$-direction is due north and the $z$-direction is vertically upwards. All distances are measured in kilometres.\n\nThe helicopter is flying at a constant height. The helicopter's position relative to the point $\\mathrm O$ is given by $\\boldsymbol r=\\begin{pmatrix}10\\\\3\\\\0.5\\end{pmatrix}+4t\\begin{pmatrix}10\\\\-25\\\\0\\end{pmatrix}$, where $t$ represents the time in hours since 09:00.\n\nAt 10:00 the helicopter begins to descend. During descent the helicopter's vertical height decreases at a constant rate of $16\\text{ km h}^{-1}$ and its horizontal velocity remains unchanged.\n\nThe angle of descent, $\\beta$, is defined as the angle between the helicopter's direction of travel and the horizontal.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Find the speed of the helicopter."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find $\\beta$, giving your answer in degrees."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Magnitude of the velocity",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "The velocity is $\\begin{pmatrix}40\\\\-100\\\\0\\end{pmatrix}$, so the speed is $4\\sqrt{10^2+25^2}=20\\sqrt{29}=107.703\\ldots\\approx108\\text{ km h}^{-1}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Right-angled triangle",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "Horizontal speed $20\\sqrt{29}$, vertical speed $16$: $\\tan\\beta=\\dfrac{16}{20\\sqrt{29}}=\\dfrac{4}{5\\sqrt{29}}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Angle",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\beta=8.44984\\ldots^\\circ\\approx8.45^\\circ$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $108\\text{ km h}^{-1}$; (b) $8.45^\\circ$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 3.2"
+  ],
+  "legacySubtopic": "AHL 3.13",
+  "legacyTopic": 3,
+  "remapNote": "Moved from AHL 3.13 (Scalar (Dot) Product & Angles) to AHL 3.14 (Vector Equation of a Line): that is what most marks assess.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P2-TZ1-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P2 TZ1 · Q8",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 8,
+  "section": "A",
+  "marks": 7,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "AHL 1.13",
+  "archetype": "Polar & Euler Forms of Complex Numbers",
+  "difficulty": "Hard",
+  "pdfFile": "2025-May-P2-TZ1.pdf",
+  "pdfPage": 11,
+  "msFile": "2025-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider the functions $f$, $g$ and $h$ defined as follows for $t\\in\\mathbb R$.\n\n$$f(t)=\\sin(2t+1),\\qquad g(t)=\\sin(2t+3),\\qquad h(t)=f(t)+g(t).$$",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $h(t)=\\operatorname{Im}\\left(\\mathrm e^{2t\\mathrm i}\\left(\\mathrm e^{\\mathrm i}+\\mathrm e^{3\\mathrm i}\\right)\\right)$."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Write $\\mathrm e^{\\mathrm i}+\\mathrm e^{3\\mathrm i}$ in the form $r\\mathrm e^{\\mathrm i\\theta}$, where $r>0$ and $-\\pi<\\theta\\le\\pi$."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Hence or otherwise, write $h(t)$ in the form $p\\sin(2t+q)$, where $p>0$ and $0<q<2\\pi$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Expand",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm e^{2t\\mathrm i}\\left(\\mathrm e^{\\mathrm i}+\\mathrm e^{3\\mathrm i}\\right)=\\mathrm e^{(2t+1)\\mathrm i}+\\mathrm e^{(2t+3)\\mathrm i}$, whose imaginary part is $\\sin(2t+1)+\\sin(2t+3)=h(t)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Modulus-argument form",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm e^{\\mathrm i}+\\mathrm e^{3\\mathrm i}=\\mathrm e^{2\\mathrm i}\\left(\\mathrm e^{-\\mathrm i}+\\mathrm e^{\\mathrm i}\\right)=2\\cos1\\,\\mathrm e^{2\\mathrm i}$, so $r=2\\cos1=1.08060\\ldots\\approx1.08$ and $\\theta=2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Combine",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$h(t)=\\operatorname{Im}\\left(\\mathrm e^{2t\\mathrm i}\\cdot1.08060\\ldots\\mathrm e^{2\\mathrm i}\\right)=\\operatorname{Im}\\left(1.08060\\ldots\\mathrm e^{(2t+2)\\mathrm i}\\right)$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Result",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$h(t)=1.08\\sin(2t+2)$ (that is, $2\\cos1\\,\\sin(2t+2)$)",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) shown; (b) $1.08\\mathrm e^{2\\mathrm i}$; (c) $h(t)=1.08\\sin(2t+2)$",
+  "msNotes": "In (b), $r=2\\cos1$ exactly.",
+  "secondarySubtopics": [
+   "SL 3.7"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P2-TZ1-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P2 TZ1 · Q9",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 9,
+  "section": "A",
+  "marks": 6,
+  "calculator": true,
+  "topic": 5,
+  "subtopic": "AHL 5.17",
+  "archetype": "First-Order Differential Equations & Euler's Method",
+  "difficulty": "Medium",
+  "pdfFile": "2025-May-P2-TZ1.pdf",
+  "pdfPage": 12,
+  "msFile": "2025-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2025-May-P2-TZ1_p12.png"
+  ],
+  "statementLatex": "Consider the differential equation $\\dfrac{\\mathrm dy}{\\mathrm dx}=\\dfrac{2x}{x^2+y}$.\n\nThe solution curve passes through the point $(1,\\,0)$. Part of the solution curve is shown in the diagram.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Use Euler's method with a step value of $0.25$ to estimate the value of $y$ when $x=2$."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 2,
+    "promptLatex": "Determine whether your answer to part (a) is an overestimate or an underestimate, justifying your answer."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Justify why the use of Euler's method starting at $(1,\\,0)$ does not lead to an estimate of the negative value of $y$ when $x=2$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Euler's method",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$x_{n+1}=x_n+0.25$, $y_{n+1}=y_n+0.25\\cdot\\dfrac{2x_n}{x_n^2+y_n}$, with $(x_0,y_0)=(1,0)$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Iterate four times",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$y_1=0.5$, $y_2=0.803030\\ldots$, $y_3=1.04868\\ldots$, $y_4=1.26152\\ldots$, so $y\\approx1.26$ at $x=2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Concavity",
+    "marks": [
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "It is an overestimate, because the upper branch is concave down, so the tangents lie above the curve.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Direction of the first step",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "At $(1,0)$ the gradient is positive ($2$), so the method follows the upper branch of the curve, not the lower one.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) $1.26$; (b)(i) overestimate (curve concave down); (b)(ii) the gradient at $(1,0)$ is positive, so it follows the upper branch",
+  "msNotes": "",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P2-TZ1-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P2 TZ1 · Q11",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 11,
+  "section": "B",
+  "marks": 19,
+  "calculator": true,
+  "topic": 4,
+  "subtopic": "AHL 4.14",
+  "archetype": "Continuous Random Variables (PDF, Mean & Variance)",
+  "difficulty": "Hard",
+  "pdfFile": "2025-May-P2-TZ1.pdf",
+  "pdfPage": 15,
+  "msFile": "2025-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2025-May-P2-TZ1_p15.png"
+  ],
+  "statementLatex": "In a marathon race, the random variable $T$ represents the time, in hours, taken for a runner to complete the race. No runner completes the race in less than $2.25$ hours, and no runner completes it in more than $7.5$ hours.\n\nThe probability density function for $T$ is modelled by $f$, defined by\n\n$$f(t)=\\begin{cases}\\dfrac{4}{21}\\left(1-\\cos\\left(\\dfrac{4\\pi}{9}(t-2.25)\\right)\\right), & 2.25\\le t<4.5\\\\[6pt]\\dfrac{4}{21}\\left(1+\\cos\\left(\\dfrac{\\pi}{3}(t-4.5)\\right)\\right), & 4.5\\le t\\le7.5\\\\[6pt]0, & \\text{otherwise.}\\end{cases}$$\n\nThe graph of $f$ has a maximum point at $t=4.5$, as shown in the diagram.\n\nThe runners who finish the race in $3.5$ hours or less are considered to be fast runners.\n\nEach runner's time is converted to a score which is calculated as $a-bt$, where $t$ represents their time in hours, and $a,b>0$. Consider the random variable $P$ which represents the score of a runner. It is given that $\\mathrm E(P)=100$ and the maximum possible score is $150$.",
+  "parts": [
+   {
+    "label": "(a)(i)",
+    "marks": 1,
+    "promptLatex": "Find the value of $\\displaystyle\\int_{2.25}^{4.5}f(t)\\,\\mathrm dt$."
+   },
+   {
+    "label": "(a)(ii)",
+    "marks": 1,
+    "promptLatex": "Write down the mode of $T$."
+   },
+   {
+    "label": "(a)(iii)",
+    "marks": 2,
+    "promptLatex": "Determine which is greater, the mode of $T$ or the median of $T$, justifying your answer."
+   },
+   {
+    "label": "(b)",
+    "marks": 2,
+    "promptLatex": "Find the probability that a runner chosen at random is a fast runner."
+   },
+   {
+    "label": "(c)",
+    "marks": 3,
+    "promptLatex": "Find the probability that a fast runner chosen at random finishes the race in $3$ hours or less."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "Find the lower quartile of $T$."
+   },
+   {
+    "label": "(e)",
+    "marks": 5,
+    "promptLatex": "Use $\\mathrm E(T)=4.723$ to determine the value of $a$ and the value of $b$, giving your answers to the nearest integer."
+   },
+   {
+    "label": "(f)",
+    "marks": 2,
+    "promptLatex": "Given also that $\\mathrm{Var}(T)=0.906$, find $\\mathrm{Var}(P)$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)(i)",
+    "title": "Integrate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_{2.25}^{4.5}f(t)\\,\\mathrm dt=\\frac37=0.428571\\ldots\\approx0.429$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(ii)",
+    "title": "Maximum of $f$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The mode is $4.5$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)(iii)",
+    "title": "Compare",
+    "marks": [
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "The median is greater, because $\\mathrm P(T<4.5)=\\frac37<0.5$, so half of the probability is not reached until after $t=4.5$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Integrate to $3.5$",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\displaystyle\\int_{2.25}^{3.5}f(t)\\,\\mathrm dt=0.103749\\ldots\\approx0.104$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Conditional probability",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm P(T\\le3\\mid T\\le3.5)=\\dfrac{\\mathrm P(T\\le3)}{\\mathrm P(T\\le3.5)}=\\dfrac{0.0247152\\ldots}{0.103749\\ldots}=0.238220\\ldots\\approx0.238$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Lower quartile",
+    "marks": [
+     "(M1)",
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "Since $0.25<\\frac37$, $q$ is in the first piece: $\\displaystyle\\int_{2.25}^{q}\\frac{4}{21}\\left(1-\\cos\\left(\\frac{4\\pi}{9}(t-2.25)\\right)\\right)\\mathrm dt=0.25$ gives $q=4.01290\\ldots\\approx4.01$.",
+    "gdcTip": "Solve the integral equation for $q$ numerically."
+   },
+   {
+    "part": "(e)",
+    "title": "Expectation",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\mathrm E(P)=a-b\\,\\mathrm E(T)$, so $a-4.723b=100$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Maximum score",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "The maximum score comes from the fastest time $t=2.25$: $a-2.25b=150$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$b=20.2183\\ldots\\approx20$, $a=195.491\\ldots\\approx195$",
+    "gdcTip": null
+   },
+   {
+    "part": "(f)",
+    "title": "Variance of a linear transformation",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\mathrm{Var}(P)=b^2\\,\\mathrm{Var}(T)=0.906(20.2183\\ldots)^2=370.356\\ldots\\approx370$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a)(i) $\\frac37$; (a)(ii) $4.5$; (a)(iii) median greater; (b) $0.104$; (c) $0.238$; (d) $4.01$; (e) $a=195$, $b=20$; (f) $370$",
+  "msNotes": "In (f), answers from less accurate values of $b$ (e.g. $b=20$ gives $362$) may be accepted.",
+  "secondarySubtopics": [
+   "SL 4.7",
+   "SL 4.11"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2025-May-P2-TZ1-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2025 May P2 TZ1 · Q12",
+  "sourceType": "past-paper",
+  "year": 2025,
+  "session": "May",
+  "paper": "P2",
+  "tz": "TZ1",
+  "qnum": 12,
+  "section": "B",
+  "marks": 20,
+  "calculator": true,
+  "topic": 1,
+  "subtopic": "SL 1.8",
+  "archetype": "Infinite Geometric Series",
+  "difficulty": "Hard",
+  "pdfFile": "2025-May-P2-TZ1.pdf",
+  "pdfPage": 17,
+  "msFile": "2025-May-P2-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2025-May-P2-TZ1_p17.png"
+  ],
+  "statementLatex": "Consider the family of functions $f_n$ defined by $f_n(x)=\\displaystyle\\sum_{r=0}^{n}\\left(-2x^2\\right)^r$, where $x\\in\\mathbb R$ and $n\\in\\mathbb N$.\n\nConsider the function $f(x)=\\displaystyle\\lim_{n\\to\\infty}f_n(x)$ defined over the domain $-k<x<k$ where $k>0$. The largest possible value of $k$ is $K$.\n\nThe function $g$ is defined as $g(x)=f(x)$ for $0\\le x<K$.\n\nThe region $R$ is completely enclosed by the curves $y=g(x)$, $y=g^{-1}(x)$ and the $x$- and $y$-axes, as shown in the diagram.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 3,
+    "promptLatex": "Show that $f_n$ is an even function for all values of $n$."
+   },
+   {
+    "label": "(b)(i)",
+    "marks": 1,
+    "promptLatex": "Show that $f_3(x)=1-2x^2+4x^4-8x^6$."
+   },
+   {
+    "label": "(b)(ii)",
+    "marks": 1,
+    "promptLatex": "Write down a similar expression for $f_4(x)$ in ascending powers of $x$."
+   },
+   {
+    "label": "(c)(i)",
+    "marks": 3,
+    "promptLatex": "Find the value of $K$, giving your answer in exact form."
+   },
+   {
+    "label": "(c)(ii)",
+    "marks": 2,
+    "promptLatex": "Express $f(x)$ as a rational function in the form $\\dfrac{1}{a+bx^2}$, where $a$ and $b$ are constants to be determined."
+   },
+   {
+    "label": "(d)(i)",
+    "marks": 2,
+    "promptLatex": "Justify that $g^{-1}$ exists."
+   },
+   {
+    "label": "(d)(ii)",
+    "marks": 4,
+    "promptLatex": "Find $g^{-1}(x)$, giving its domain."
+   },
+   {
+    "label": "(e)",
+    "marks": 4,
+    "promptLatex": "Find the area of $R$."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Replace $x$ with $-x$",
+    "marks": [
+     "M1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$f_n(-x)=\\displaystyle\\sum_{r=0}^{n}\\left(-2(-x)^2\\right)^r=\\sum_{r=0}^{n}\\left(-2x^2\\right)^r=f_n(x)$, so $f_n$ is even for all $n$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Expand",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$f_3(x)=1+(-2x^2)+(-2x^2)^2+(-2x^2)^3=1-2x^2+4x^4-8x^6$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Next term",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$f_4(x)=1-2x^2+4x^4-8x^6+16x^8$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Convergence of a geometric series",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "The common ratio is $-2x^2$, so we need $|-2x^2|<1$, i.e. $x^2<\\frac12$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Largest $k$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$-\\dfrac{1}{\\sqrt2}<x<\\dfrac{1}{\\sqrt2}$, so $K=\\dfrac{1}{\\sqrt2}=\\dfrac{\\sqrt2}{2}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Sum to infinity",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$f(x)=\\dfrac{1}{1-(-2x^2)}=\\dfrac{1}{1+2x^2}$, so $a=1$, $b=2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "One-to-one",
+    "marks": [
+     "A1",
+     "R1"
+    ],
+    "contentLatex": "$g$ is one-to-one on $0\\le x<K$, since it is strictly decreasing there ($g'(x)=\\frac{-4x}{(1+2x^2)^2}<0$ for $x>0$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Rearrange",
+    "marks": [
+     "M1",
+     "A1"
+    ],
+    "contentLatex": "$x=\\dfrac{1}{1+2y^2}\\Rightarrow y^2=\\dfrac{1-x}{2x}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Choose the positive root",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$g^{-1}(x)=\\sqrt{\\dfrac{1-x}{2x}}$ (positive because the range of $g^{-1}$ is $[0,K)$).",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Domain",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "The range of $g$ is $\\frac12<y\\le1$, so the domain of $g^{-1}$ is $\\dfrac12<x\\le1$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Intersection",
+    "marks": [
+     "(A1)"
+    ],
+    "contentLatex": "$g(x)=g^{-1}(x)$, equivalently $g(x)=x$, at $x=0.589754\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Split the area",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\text{Area}=\\displaystyle\\int_0^{0.5897\\ldots}\\frac{1}{1+2x^2}\\,\\mathrm dx+\\int_{0.5897\\ldots}^{1}\\sqrt{\\frac{1-x}{2x}}\\,\\mathrm dx=0.491548\\ldots+0.143738\\ldots$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Total",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\text{Area of }R=0.635286\\ldots\\approx0.635$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(a) shown; (b)(ii) $1-2x^2+4x^4-8x^6+16x^8$; (c)(i) $K=\\frac{\\sqrt2}{2}$; (c)(ii) $a=1$, $b=2$; (d)(ii) $g^{-1}(x)=\\sqrt{\\frac{1-x}{2x}}$, $\\frac12<x\\le1$; (e) $0.635$",
+  "msNotes": "In (e), the region is symmetric about $y=x$, so $2\\left(\\int_0^{0.5897\\ldots}g(x)\\,\\mathrm dx-\\tfrac12(0.5897\\ldots)^2\\right)$ gives the same area.",
+  "secondarySubtopics": [
+   "SL 2.5",
+   "SL 5.11",
+   "SL 2.2"
+  ],
+  "syllabus": "2021"
+ }
+]

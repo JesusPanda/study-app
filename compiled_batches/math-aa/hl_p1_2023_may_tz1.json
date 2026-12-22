@@ -1,0 +1,698 @@
+[
+ {
+  "id": "math-aa-hl-2023-May-P1-TZ1-Q3",
+  "subject": "math-aa",
+  "level": "SL",
+  "source": "2023 May P1 TZ1 · Q3",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 3,
+  "section": "A",
+  "marks": 6,
+  "calculator": false,
+  "topic": 3,
+  "subtopic": "SL 3.8",
+  "archetype": "Solving Trigonometric Equations",
+  "difficulty": "Medium",
+  "pdfFile": "2023-May-P1-TZ1.pdf",
+  "pdfPage": 6,
+  "msFile": "2023-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Solve $\\cos2x=\\sin x$, where $-\\pi\\le x\\le\\pi$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Double angle formula",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$1-2\\sin^2x=\\sin x\\Rightarrow2\\sin^2x+\\sin x-1=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Factorise",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "$(2\\sin x-1)(\\sin x+1)=0\\Rightarrow\\sin x=\\frac12$ or $\\sin x=-1$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Solutions",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$$x=-\\frac\\pi2,\\ \\frac\\pi6,\\ \\frac{5\\pi}6$$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$x=-\\dfrac\\pi2,\\ \\dfrac\\pi6,\\ \\dfrac{5\\pi}6$",
+  "msNotes": "A0 for the final mark if additional values are given.",
+  "secondarySubtopics": [
+   "SL 3.6"
+  ],
+  "legacyLevel": "HL",
+  "remapNote": "From an HL paper, but every part needs only SL content.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P1-TZ1-Q6",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P1 TZ1 · Q6",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 6,
+  "section": "A",
+  "marks": 5,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "AHL 5.14",
+  "archetype": "Implicit Differentiation & Related Rates",
+  "difficulty": "Medium",
+  "pdfFile": "2023-May-P1-TZ1.pdf",
+  "pdfPage": 9,
+  "msFile": "2023-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "The side lengths, $x$ cm, of an equilateral triangle are increasing at a rate of $4\\ \\text{cm s}^{-1}$. Find the rate at which the area of the triangle, $A\\ \\text{cm}^2$, is increasing when the side lengths are $5\\sqrt3$ cm.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Area formula",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$A=\\frac12x^2\\sin\\frac\\pi3=\\frac{\\sqrt3}4x^2$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Chain rule",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\dfrac{dA}{dt}=\\dfrac{\\sqrt3}2x\\dfrac{dx}{dt}$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Substitute",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\sqrt3}2(5\\sqrt3)(4)=30\\ \\text{cm}^2\\text{s}^{-1}$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$30\\ \\text{cm}^2\\text{s}^{-1}$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 3.1"
+  ],
+  "legacySubtopic": "AHL 5.12",
+  "legacyTopic": 5,
+  "remapNote": "Moved from AHL 5.12 (Continuity, Differentiability & First Principles) to AHL 5.14 (Implicit Differentiation & Related Rates): that is what most marks assess.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P1-TZ1-Q7",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P1 TZ1 · Q7",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 7,
+  "section": "A",
+  "marks": 6,
+  "calculator": false,
+  "topic": 2,
+  "subtopic": "AHL 2.12",
+  "archetype": "Polynomial Functions, Factor & Remainder Theorems",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P1-TZ1.pdf",
+  "pdfPage": 10,
+  "msFile": "2023-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": false,
+  "diagramImages": [],
+  "statementLatex": "Consider $P(z)=4m-mz+\\dfrac{36}mz^2-z^3$, where $z\\in\\mathbb{C}$ and $m\\in\\mathbb{R}^+$. Given that $z-3i$ is a factor of $P(z)$, find the roots of $P(z)=0$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Complex roots",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$3i$ is a root and, since the coefficients are real, so is $-3i$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Sum and product of roots",
+    "marks": [
+     "(M1)",
+     "(M1)"
+    ],
+    "contentLatex": "With third root $r$: sum $3i-3i+r=\\dfrac{36}m$ and product $(3i)(-3i)r=4m$, so $9\\cdot\\dfrac{36}m=4m$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Solve",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$m^2=81\\Rightarrow m=9$, so $r=\\dfrac{36}9=4$. The roots are $3i$, $-3i$ and $4$.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$z=3i,\\ -3i,\\ 4$",
+  "msNotes": "Alternatively substitute $P(3i)=0$ and equate real and imaginary parts.",
+  "legacySubtopic": "AHL 1.14",
+  "legacyTopic": 1,
+  "remapNote": "Moved from AHL 1.14 (De Moivre's Theorem & Roots) to AHL 2.12 (Polynomial Functions, Factor & Remainder Theorems): that is what most marks assess.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P1-TZ1-Q8",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P1 TZ1 · Q8",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 8,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 2,
+  "subtopic": "AHL 2.16",
+  "archetype": "Modulus Functions & Reciprocal/Squared Graphs",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P1-TZ1.pdf",
+  "pdfPage": 11,
+  "msFile": "2023-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2023-May-P1-TZ1_p11.png"
+  ],
+  "statementLatex": "Part of the graph of a function $f$ is shown in the diagram. The graph of $y=f(x)$ has a $y$-intercept at $(0,3)$, an $x$-intercept at $(a,0)$ and a horizontal asymptote $y=-2$. Consider the function $g(x)=\\big|f(|x|)\\big|$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Sketch the graph of $y=g(x)$, labelling any axis intercepts and giving the equation of the asymptote."
+   },
+   {
+    "label": "(b)",
+    "marks": 3,
+    "promptLatex": "Find the possible values of $k$ such that $(g(x))^2=k$ has exactly two solutions."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Reflect in the $y$-axis, then reflect negative parts in the $x$-axis",
+    "marks": [
+     "(M1)"
+    ],
+    "contentLatex": "$f(|x|)$ copies the right half of the graph into the left; taking the modulus reflects the part below the axis upwards.",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Features",
+    "marks": [
+     "A1",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "Smooth maximum at $(0,3)$; cusps on the $x$-axis at $(\\pm a,0)$; for $|x|>a$ the graph rises towards the horizontal asymptote $y=2$ from below.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Use $g(x)=\\sqrt k$",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\sqrt k=0$ gives exactly two solutions $x=\\pm a$, so $k=0$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Upper range",
+    "marks": [
+     "A2"
+    ],
+    "contentLatex": "For $2\\le\\sqrt k<3$, the line meets only the central hump, twice. So $4\\le k<9$. (For $0<\\sqrt k<2$ there are four solutions.)",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $k=0$ or $4\\le k<9$",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "SL 2.11"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P1-TZ1-Q9",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P1 TZ1 · Q9",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 9,
+  "section": "A",
+  "marks": 7,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "AHL 5.16",
+  "archetype": "Volumes of Revolution",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P1-TZ1.pdf",
+  "pdfPage": 13,
+  "msFile": "2023-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2023-May-P1-TZ1_p13.png"
+  ],
+  "statementLatex": "The function $f$ is defined by $f(y)=\\sqrt{r^2-y^2}$ for $-r\\le y\\le r$. The region enclosed by the graph of $x=f(y)$ and the $y$-axis is rotated by $360^\\circ$ about the $y$-axis to form a solid sphere. The sphere is drilled through along the $y$-axis, creating a cylindrical hole. The resulting spherical ring has height $h$. The spherical ring has a volume of $\\pi$ cubic units. Find the value of $h$.",
+  "parts": [],
+  "steps": [
+   {
+    "part": "",
+    "title": "Radius of the hole",
+    "marks": [
+     "(A1)",
+     "(A1)"
+    ],
+    "contentLatex": "$R^2=r^2-\\dfrac{h^2}4$; the ring lies between $y=-\\frac h2$ and $y=\\frac h2$.",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Volume of the ring",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$V=\\pi\\displaystyle\\int_{-h/2}^{h/2}\\left[(r^2-y^2)-\\left(r^2-\\frac{h^2}4\\right)\\right]dy=2\\pi\\int_0^{h/2}\\left(\\frac{h^2}4-y^2\\right)dy$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Integrate",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$=2\\pi\\left[\\dfrac{h^2}4y-\\dfrac{y^3}3\\right]_0^{h/2}=2\\pi\\left(\\dfrac{h^3}8-\\dfrac{h^3}{24}\\right)=\\dfrac{\\pi h^3}6$",
+    "gdcTip": null
+   },
+   {
+    "part": "",
+    "title": "Solve",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{\\pi h^3}6=\\pi\\Rightarrow h=\\sqrt[3]6$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "$h=\\sqrt[3]6$",
+  "msNotes": "Subtracting the cylinder from the part-sphere, or the shell method, are equivalent. The volume is independent of $r$.",
+  "secondarySubtopics": [
+   "AHL 5.17"
+  ],
+  "legacySubtopic": "SL 5.11",
+  "legacyTopic": 5,
+  "remapNote": "Moved from SL 5.11 (Areas Under & Between Curves) to AHL 5.16 (Volumes of Revolution): that is what most marks assess.",
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P1-TZ1-Q11",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P1 TZ1 · Q11",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 11,
+  "section": "B",
+  "marks": 19,
+  "calculator": false,
+  "topic": 5,
+  "subtopic": "SL 5.8",
+  "archetype": "Extrema, Optimization & Inflection",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P1-TZ1.pdf",
+  "pdfPage": 15,
+  "msFile": "2023-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2023-May-P1-TZ1_p15.png"
+  ],
+  "statementLatex": "The diagram shows the plan of part of a house. A narrow passageway with width $\\frac34$ m is perpendicular to a room of width $6$ m. There is a corner at point C. Points A and B are variable points on the base of the walls such that A, C and B lie on a straight line. Let $L$ denote the length AB in metres. Let $\\alpha$ be the angle that [AB] makes with the room wall, where $0<\\alpha<\\frac\\pi2$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "promptLatex": "Show that $L=\\frac34\\sec\\alpha+6\\operatorname{cosec}\\alpha$."
+   },
+   {
+    "label": "(b)",
+    "marks": 5,
+    "promptLatex": "(i) Find $\\dfrac{dL}{d\\alpha}$. (ii) When $\\dfrac{dL}{d\\alpha}=0$, show that $\\alpha=\\arctan2$."
+   },
+   {
+    "label": "(c)",
+    "marks": 7,
+    "promptLatex": "(i) Find $\\dfrac{d^2L}{d\\alpha^2}$. (ii) When $\\alpha=\\arctan2$, show that $\\dfrac{d^2L}{d\\alpha^2}=\\dfrac{45}4\\sqrt5$."
+   },
+   {
+    "label": "(d)",
+    "marks": 3,
+    "promptLatex": "(i) Hence, justify that $L$ is a minimum when $\\alpha=\\arctan2$. (ii) Determine this minimum value of $L$."
+   },
+   {
+    "label": "(e)",
+    "marks": 2,
+    "promptLatex": "Two people need to carry a pole of length $11.25$ m from the passageway into the room. It must be carried horizontally. Determine whether this is possible, giving a reason for your answer."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Right-angled triangles",
+    "marks": [
+     "A1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$\\cos\\alpha=\\dfrac{3/4}{\\mathrm{AC}}\\Rightarrow\\mathrm{AC}=\\frac34\\sec\\alpha$; $\\sin\\alpha=\\dfrac6{\\mathrm{CB}}\\Rightarrow\\mathrm{CB}=6\\operatorname{cosec}\\alpha$; $L=\\mathrm{AC}+\\mathrm{CB}$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(i)",
+    "title": "Differentiate",
+    "marks": [
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{dL}{d\\alpha}=\\frac34\\sec\\alpha\\tan\\alpha-6\\operatorname{cosec}\\alpha\\cot\\alpha$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Write in sine and cosine",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\dfrac{\\frac34\\sin\\alpha}{\\cos^2\\alpha}-\\dfrac{6\\cos\\alpha}{\\sin^2\\alpha}=0\\Rightarrow\\frac34\\sin^3\\alpha=6\\cos^3\\alpha$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)(ii)",
+    "title": "Solve",
+    "marks": [
+     "A1",
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$\\tan^3\\alpha=8\\Rightarrow\\tan\\alpha=2\\Rightarrow\\alpha=\\arctan2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(i)",
+    "title": "Product rule",
+    "marks": [
+     "(M1)",
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$\\dfrac{d^2L}{d\\alpha^2}=\\frac34\\sec\\alpha\\tan^2\\alpha+\\frac34\\sec^3\\alpha+6\\operatorname{cosec}\\alpha\\cot^2\\alpha+6\\operatorname{cosec}^3\\alpha$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Ratios for $\\tan\\alpha=2$",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "Triangle with sides $1$, $2$, $\\sqrt5$: $\\sec\\alpha=\\sqrt5$, $\\operatorname{cosec}\\alpha=\\frac{\\sqrt5}2$, $\\cot\\alpha=\\frac12$.",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)(ii)",
+    "title": "Substitute",
+    "marks": [
+     "A2",
+     "AG"
+    ],
+    "contentLatex": "$\\frac34\\sqrt5(4)+\\frac34(5\\sqrt5)+6\\cdot\\frac{\\sqrt5}2\\cdot\\frac14+6\\cdot\\frac{5\\sqrt5}8=\\frac{12\\sqrt5}4+\\frac{15\\sqrt5}4+\\frac{3\\sqrt5}4+\\frac{15\\sqrt5}4=\\frac{45}4\\sqrt5$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(i)",
+    "title": "Second derivative test",
+    "marks": [
+     "R1"
+    ],
+    "contentLatex": "$\\dfrac{d^2L}{d\\alpha^2}>0$ (and $\\dfrac{dL}{d\\alpha}=0$) at $\\alpha=\\arctan2$, so $L$ is a minimum.",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)(ii)",
+    "title": "Minimum length",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$L=\\frac34\\sqrt5+6\\cdot\\frac{\\sqrt5}2=\\dfrac{15\\sqrt5}4$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Compare",
+    "marks": [
+     "R1",
+     "A1"
+    ],
+    "contentLatex": "$11.25=\\dfrac{45}4=\\dfrac{15\\times3}4>\\dfrac{15\\sqrt5}4$ since $3>\\sqrt5$. The pole is longer than the shortest possible AB, so it cannot be carried horizontally into the room.",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(d)(ii) $\\dfrac{15\\sqrt5}4$ m &nbsp; (e) not possible",
+  "msNotes": "",
+  "secondarySubtopics": [
+   "AHL 3.9",
+   "SL 5.7"
+  ],
+  "syllabus": "2021"
+ },
+ {
+  "id": "math-aa-hl-2023-May-P1-TZ1-Q12",
+  "subject": "math-aa",
+  "level": "HL",
+  "source": "2023 May P1 TZ1 · Q12",
+  "sourceType": "past-paper",
+  "year": 2023,
+  "session": "May",
+  "paper": "P1",
+  "tz": "TZ1",
+  "qnum": 12,
+  "section": "B",
+  "marks": 21,
+  "calculator": false,
+  "topic": 3,
+  "subtopic": "AHL 3.14",
+  "archetype": "Vector Equation of a Line",
+  "difficulty": "Hard",
+  "pdfFile": "2023-May-P1-TZ1.pdf",
+  "pdfPage": 17,
+  "msFile": "2023-May-P1-TZ1-MS.pdf",
+  "msAvailable": true,
+  "hasDiagram": true,
+  "diagramImages": [
+   "assets/pages/math-aa/2023-May-P1-TZ1_p17.png"
+  ],
+  "statementLatex": "Two lines, $L_1$ and $L_2$, intersect at point P. Point $\\mathrm A(2t,8,3)$, where $t>0$, lies on $L_2$. The acute angle between the two lines is $\\frac\\pi3$. The direction vector of $L_1$ is $\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix}$, and $\\overrightarrow{\\mathrm{PA}}=\\begin{pmatrix}2t\\\\0\\\\3+t\\end{pmatrix}$.",
+  "parts": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "promptLatex": "Show that $4t=\\sqrt{10t^2+12t+18}$."
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "promptLatex": "Find the value of $t$."
+   },
+   {
+    "label": "(c)",
+    "marks": 4,
+    "promptLatex": "Hence or otherwise, find the shortest distance from A to $L_1$."
+   },
+   {
+    "label": "(d)",
+    "marks": 2,
+    "promptLatex": "A plane, $\\Pi$, contains $L_1$ and $L_2$. Find a normal vector to $\\Pi$."
+   },
+   {
+    "label": "(e)",
+    "marks": 7,
+    "promptLatex": "The base of a right cone lies in $\\Pi$, centred at A such that $L_1$ is a tangent to its base. The volume of the cone is $90\\pi\\sqrt3$ cubic units. Find the two possible positions of the vertex of the cone."
+   }
+  ],
+  "steps": [
+   {
+    "part": "(a)",
+    "title": "Scalar product",
+    "marks": [
+     "(A1)",
+     "(A1)",
+     "M1"
+    ],
+    "contentLatex": "$\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix}\\cdot\\overrightarrow{\\mathrm{PA}}=2t$; magnitudes $\\sqrt2$ and $\\sqrt{5t^2+6t+9}$; $2t=\\sqrt2\\sqrt{5t^2+6t+9}\\cos\\frac\\pi3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(a)",
+    "title": "Rearrange",
+    "marks": [
+     "A1",
+     "AG"
+    ],
+    "contentLatex": "$4t=\\sqrt{2(5t^2+6t+9)}=\\sqrt{10t^2+12t+18}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Square",
+    "marks": [
+     "A1",
+     "(M1)"
+    ],
+    "contentLatex": "$16t^2=10t^2+12t+18\\Rightarrow t^2-2t-3=0$",
+    "gdcTip": null
+   },
+   {
+    "part": "(b)",
+    "title": "Solve",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$(t-3)(t+1)=0$; $t>0$ so $t=3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Perpendicular distance",
+    "marks": [
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "$\\overrightarrow{\\mathrm{PA}}=\\begin{pmatrix}6\\\\0\\\\6\\end{pmatrix}$, $|\\overrightarrow{\\mathrm{PA}}|=6\\sqrt2$",
+    "gdcTip": null
+   },
+   {
+    "part": "(c)",
+    "title": "Use $\\sin\\frac\\pi3$",
+    "marks": [
+     "(A1)",
+     "A1"
+    ],
+    "contentLatex": "$d=6\\sqrt2\\sin\\frac\\pi3=6\\sqrt2\\cdot\\frac{\\sqrt3}2=3\\sqrt6$",
+    "gdcTip": null
+   },
+   {
+    "part": "(d)",
+    "title": "Cross product",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix}\\times\\begin{pmatrix}6\\\\0\\\\6\\end{pmatrix}=\\begin{pmatrix}6\\\\-6\\\\-6\\end{pmatrix}$, so $\\boldsymbol n=\\begin{pmatrix}1\\\\-1\\\\-1\\end{pmatrix}$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Height of the cone (radius $3\\sqrt6$)",
+    "marks": [
+     "(M1)",
+     "A1"
+    ],
+    "contentLatex": "$\\frac13\\pi(3\\sqrt6)^2h=90\\sqrt3\\pi\\Rightarrow18h=90\\sqrt3\\Rightarrow h=5\\sqrt3$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Vertex along the normal through $\\mathrm A(6,8,3)$",
+    "marks": [
+     "(M1)",
+     "(M1)",
+     "(A1)"
+    ],
+    "contentLatex": "Vertex $=\\begin{pmatrix}6\\\\8\\\\3\\end{pmatrix}+\\mu\\begin{pmatrix}1\\\\-1\\\\-1\\end{pmatrix}$ with $|\\mu|\\sqrt3=5\\sqrt3\\Rightarrow\\mu=\\pm5$",
+    "gdcTip": null
+   },
+   {
+    "part": "(e)",
+    "title": "Positions",
+    "marks": [
+     "A1",
+     "A1"
+    ],
+    "contentLatex": "$(11,3,-2)$ and $(1,13,8)$",
+    "gdcTip": null
+   }
+  ],
+  "finalAnswerLatex": "(b) $t=3$ &nbsp; (c) $3\\sqrt6$ &nbsp; (d) $(1,-1,-1)$ &nbsp; (e) $(11,3,-2)$, $(1,13,8)$",
+  "msNotes": "In (c), $\\frac{|\\boldsymbol v\\times\\overrightarrow{\\mathrm{PA}}|}{|\\boldsymbol v|}$ or minimising the distance are equivalent.",
+  "secondarySubtopics": [
+   "AHL 3.16",
+   "SL 3.1",
+   "AHL 3.12"
+  ],
+  "syllabus": "2021"
+ }
+]
