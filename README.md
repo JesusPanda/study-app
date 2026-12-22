@@ -11,7 +11,7 @@ An interactive multi-subject **IB Diploma Programme** study platform deployed on
 
 ## Subjects Supported (SL Core + HL Layer)
 
-1. **Mathematics: Analysis & Approaches** (`math-aa`) — **792 problems live** (509 SL + 283 HL-only, including 40 HL Paper 3 questions, 2020–2026)
+1. **Mathematics: Analysis & Approaches** (`math-aa`) — **807 problems live** (524 SL + 283 HL-only, including 40 HL Paper 3 questions, 2020–2026)
 2. **Mathematics: Applications & Interpretation** (`math-ai`) — SL & HL skeleton ready
 3. **Physics** (`physics`) — **1,486 SL & HL problems live** (2020–2026): 2016 syllabus Topics 1–12 + Options A–D (P1/P2/P3) and 2025 syllabus Themes A–E (P1A/P1B/P2), 1,096 cropped diagrams
 4. **Chemistry** (`chemistry`) — **1,589 SL & HL problems live** (2020–2026): 2016 syllabus Topics 1–21 + Options A–D (P1/P2/P3) and 2025 syllabus Structure 1–3 & Reactivity 1–3 (P1A/P1B/P2), 796 cropped diagrams
