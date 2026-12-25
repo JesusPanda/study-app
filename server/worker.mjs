@@ -17,6 +17,9 @@ function reply(data,status=200,cookies=[]) {
   return Response.json({...data,now:Date.now()},{status,headers});
 }
 const fail = status => reply({ok:false},status);
+// Optional private planner, configured only through OWNER_ACCOUNTS and OWNER_SCHEDULE_URL secrets.
+const isOwner = (account,env) => String(env.OWNER_ACCOUNTS || '').split(',').map(x => x.trim()).filter(Boolean).includes(account);
+const canSchedule = (session,env) => Boolean(env.OWNER_SCHEDULE_URL) && isOwner(session.account,env);
 const validFlagKey = key => typeof key === 'string' && /^(theme|(saved|done)\.[A-Za-z0-9._-]{1,128})$/.test(key);
 const validScopeKey = key => typeof key === 'string' && /^scope\.[A-Za-z0-9._-]{1,64}$/.test(key);
 function validEdit(edit) {
@@ -33,11 +36,12 @@ function validEdit(edit) {
 
 // Compare individual edits and retry concurrent updates without replacing other devices' changes.
 // A zero timestamp seeds guest marks/scopes only when the account has never touched that key.
-async function sync(db,session,edits,knownRevision) {
+async function sync(db,session,edits,knownRevision,env) {
   for (let attempt=0;attempt<5;attempt++) {
     const row = await db.prepare('SELECT revision, marks FROM progress WHERE account=?').bind(session.account).first();
     if (!row) return fail(503);
     const info = {account:session.account,label:session.label,revision:row.revision};
+    if (canSchedule(session,env)) info.hasSchedule = true;
     if (!edits.length && knownRevision===row.revision) return reply(info);
     const marks = JSON.parse(row.marks);
     // Keep old tabs' mixed batches working without syncing their theme.
@@ -57,6 +61,19 @@ async function sync(db,session,edits,knownRevision) {
     if (updated.meta.changes) return reply({...info,revision:row.revision+1,marks});
   }
   return fail(409);
+}
+
+// Hand the signed-in owner to their planner with a one-minute, single-use code. Only its hash is stored.
+async function scheduleHandoff(db,session,env) {
+  const code = random();
+  const now = Date.now();
+  await db.batch([
+    db.prepare('CREATE TABLE IF NOT EXISTS schedule_handoff (token_hash TEXT PRIMARY KEY, account TEXT NOT NULL, label TEXT NOT NULL, expires INTEGER NOT NULL)').bind(),
+    db.prepare('DELETE FROM schedule_handoff WHERE expires<=?').bind(now),
+    db.prepare('INSERT INTO schedule_handoff(token_hash,account,label,expires) VALUES(?,?,?,?)')
+      .bind(await hash(code),session.account,session.label,now+60000)
+  ]);
+  return reply({ok:true,url:env.OWNER_SCHEDULE_URL.replace(/\/+$/,'')+'/api/sso?code='+code});
 }
 
 async function api(request,env,keys) {
@@ -105,18 +122,19 @@ async function api(request,env,keys) {
     ]);
     return reply({account,label},200,[cookie(sessionName,sid,lifetime),cookie(nonceName,'',0)]);
   }
-  if (!['/api/session','/api/progress','/api/logout'].includes(route)) return fail(404);
+  if (!['/api/session','/api/progress','/api/logout','/api/schedule-handoff'].includes(route)) return fail(404);
   const session=digest && await db.prepare('SELECT account,label FROM sessions WHERE token_hash=? AND expires>?')
     .bind(digest,Date.now()).first();
   if (!session) return route==='/api/session' ? reply({account:null}) : fail(401);
-  if (route==='/api/session') return sync(db,session,[]);
+  if (route==='/api/session') return sync(db,session,[],undefined,env);
   if (body.account!==session.account) return fail(401);
   if (route==='/api/logout') {
     await db.prepare('DELETE FROM sessions WHERE token_hash=?').bind(digest).run();
     return reply({account:null},200,[cookie(sessionName,'',0)]);
   }
+  if (route==='/api/schedule-handoff') return canSchedule(session,env) ? scheduleHandoff(db,session,env) : fail(404);
   if (!Array.isArray(body.edits) || body.edits.length>250 || !body.edits.every(validEdit)) return fail(400);
-  return sync(db,session,body.edits,body.revision);
+  return sync(db,session,body.edits,body.revision,env);
 }
 
 // The production entry point always uses Google's public keys.
