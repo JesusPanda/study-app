@@ -9,6 +9,7 @@ window.setupMathfolioSync = function(guest,display) {
   accountButton.className = 'btn soft';
   accountButton.innerHTML = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg><span>Sign in</span>';
   $('#theme').after(accountButton);
+  const calendarIcon = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4m-8 7h3m2 0h3m-8 3h3"/></svg>';
   const dialog = document.createElement('dialog');
   dialog.id = 'account-dialog';
   dialog.setAttribute('aria-labelledby','account-title');
@@ -63,12 +64,45 @@ window.setupMathfolioSync = function(guest,display) {
     $('#signed-options').hidden=!active;
   }
   function message(text) { $('#account-message').textContent=text; }
+  // These buttons exist only while the server confirms this account has a planner.
+  function showSchedule(on) {
+    const existing=document.querySelectorAll('.schedule-link');
+    if (!on) { existing.forEach(b=>b.remove()); return; }
+    if (existing.length) return;
+    const make=(id,className)=>{
+      const button=document.createElement('button');
+      button.id=id;
+      button.className=className+' schedule-link';
+      button.title='My Schedule';
+      button.setAttribute('aria-label','My Schedule');
+      button.innerHTML=calendarIcon+'<span>My Schedule</span>';
+      button.onclick=openSchedule;
+      return button;
+    };
+    accountButton.before(make('schedule-button','btn soft'));
+    $('#sync-now').before(make('schedule-open','btn'));
+  }
+  async function openSchedule() {
+    const store=active, buttons=[...document.querySelectorAll('.schedule-link')];
+    if (!store) return;
+    buttons.forEach(b=>{b.disabled=true;});
+    try {
+      if (store.pending()) await store.flush();
+      const {url}=await post('schedule-handoff',{account:store.account});
+      if (active!==store) return;
+      location.assign(url);
+    } catch {
+      message('Could not open your schedule. Reconnect and try again.');
+      if (!dialog.open && active) dialog.showModal();
+    } finally { buttons.forEach(b=>{b.disabled=false;}); }
+  }
   function asGuest(note='') {
     generation++;
     active=null;
     guest.read();
     display(guest);
     status('');
+    showSchedule(false);
     message(note);
   }
 
@@ -130,6 +164,7 @@ window.setupMathfolioSync = function(guest,display) {
       try {
         const response=await post('progress',{account,revision,edits});
         if (active!==store || response.account!==account) return;
+        showSchedule(response.hasSchedule===true);
         for (const edit of edits) {
           queue.delete(edit.id);
           localOnly.delete(edit.id);
@@ -234,6 +269,7 @@ window.setupMathfolioSync = function(guest,display) {
       sessionUnknown=false;
       if (!data.account) { asGuest(); return; }
       active=createAccount(data);
+      showSchedule(data.hasSchedule===true);
       if (data.account===importFor) {
         active.restore(guest.backup(),true);
         write(importedKey,'1');

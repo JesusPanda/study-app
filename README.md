@@ -142,6 +142,15 @@ python build_bundle.py
 python build_bundle.py --subject physics
 ```
 
+### Optional: owner planner link
+
+A separate private planner can be linked for its owner. Set both values as Pages environment secrets, never in this repository:
+
+- `OWNER_ACCOUNTS`: comma-separated account hashes that own the planner.
+- `OWNER_SCHEDULE_URL`: the planner's address.
+
+Those accounts then see **My Schedule** when signed in. It calls `POST /api/schedule-handoff`, which stores the hash of a 60-second, single-use code in the D1 table `schedule_handoff` and returns the address to open. Everyone else gets a 404 and never sees the button. Leave the values unset to turn the feature off.
+
 ### Rebuild Cloudflare Worker & run tests
 ```bash
 cd server

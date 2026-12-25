@@ -83,6 +83,42 @@ for (const [i,course] of ['ess/sl','ess/hl'].entries()) {
 assert.deepEqual((await (await request('session',{},cookie(b))).json()).marks,{});
 await request('logout',{account},cookie(a));
 assert.equal((await write([])).status,401);
+// The optional planner link: owner only, and invisible unless both settings exist.
+const scheduleUrl='https://planner.test';
+const owner=await signIn('Owner'),visitor=await signIn('Visitor');
+const ownerId=(await owner.json()).account,visitorId=(await visitor.json()).account;
+const handoff=(who,id,site)=>request('schedule-handoff',{account:id},who && cookie(who),site);
+const session=async who=>(await request('session',{},cookie(who))).json();
+assert.equal((await session(owner)).hasSchedule,undefined);
+assert.equal((await handoff(owner,ownerId)).status,404);
+env.OWNER_ACCOUNTS=` ,${ownerId}, `;
+assert.equal((await session(owner)).hasSchedule,undefined);
+assert.equal((await handoff(owner,ownerId)).status,404);
+env.OWNER_SCHEDULE_URL=scheduleUrl+'/';
+assert.equal((await session(owner)).hasSchedule,true);
+const ownerSync=await (await request('progress',{account:ownerId,edits:[],revision:0},cookie(owner))).json();
+assert.equal(ownerSync.hasSchedule,true);
+assert.ok(!('hasSchedule' in await session(visitor)));
+assert.equal((await handoff(visitor,visitorId)).status,404);
+assert.equal((await handoff(visitor,ownerId)).status,401);
+assert.equal((await handoff('',ownerId)).status,401);
+assert.equal((await handoff(owner,ownerId,'https://other.test')).status,403);
+sql.prepare('INSERT INTO schedule_handoff VALUES(?,?,?,?)').run('stale',ownerId,'x',Date.now()-1);
+const issued=await (await handoff(owner,ownerId)).json();
+assert.match(issued.url,/^https:\/\/planner\.test\/api\/sso\?code=[a-f0-9]{64}$/);
+const again=await (await handoff(owner,ownerId)).json();
+assert.notEqual(again.url,issued.url);
+const code=issued.url.split('code=')[1];
+const digest=Buffer.from(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(code))).toString('hex');
+const stored=sql.prepare('SELECT * FROM schedule_handoff ORDER BY expires').all();
+assert.equal(stored.length,2);
+assert.ok(stored.some(r=>r.token_hash===digest && r.account===ownerId && r.expires>Date.now()+50000 && r.expires<=Date.now()+60000));
+assert.ok(!JSON.stringify(stored).includes(code));
+env.OWNER_ACCOUNTS=visitorId.slice(0,20);
+assert.ok(!('hasSchedule' in await session(visitor)));
+delete env.OWNER_ACCOUNTS;
+assert.ok(!('hasSchedule' in await session(owner)));
+console.log('PASS planner link is owner only, hashed, short lived and absent by default');
 console.log('PASS token signature, expiry, audience, nonce, origin, session revocation, CAS, stale edits and account isolation');
 
 const browser=await chromium.launch({channel:'chrome',headless:true});
@@ -105,6 +141,7 @@ async function device(useClock=false) {
         disableAutoSelect(){}
       }}}`});
     }
+    if (u.origin===scheduleUrl) { state.handoff=u; return route.fulfill({contentType:'text/html',body:'planner'}); }
     if (u.origin!==origin || u.pathname.endsWith('.png')) return route.abort();
     if (!u.pathname.startsWith('/api/')) return route.fulfill({path:root+(u.pathname==='/'?'index.html':u.pathname.slice(1))});
     const data=req.postDataJSON();
@@ -238,6 +275,30 @@ try {
   assert.equal(idle.calls.length,afterFailure+1);
   assert.deepEqual(idle.calls.at(-1).keys,idle.calls[afterFailure-1].keys);
   console.log('PASS no idle or theme requests in 305 simulated seconds, no timer retries, one reconnect upload');
+  const own=await device();
+  own.sub='Owner';
+  const o=own.page;
+  assert.equal(await o.locator('.schedule-link').count(),0);
+  env.OWNER_ACCOUNTS=ownerId;
+  await login(o);
+  await o.waitForSelector('#schedule-button');
+  for (const width of [320,375,430,700,932,1024,1200,1260,1440]) {
+    await o.setViewportSize({width,height:800});
+    assert.ok(await o.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'owner overflow '+width);
+    assert.ok(await o.isVisible('#schedule-button'));
+  }
+  await o.click('#account-button');
+  assert.ok(await o.isVisible('#signed-options #schedule-open'));
+  await o.click('#sign-out');
+  await o.waitForSelector('.schedule-link',{state:'detached'});
+  const other=await device();
+  await login(other.page);
+  assert.equal(await other.page.locator('.schedule-link').count(),0);
+  await login(o);
+  await o.click('#schedule-button');
+  await o.waitForURL(scheduleUrl+'/**');
+  assert.match(own.handoff.search,/^\?code=[a-f0-9]{64}$/);
+  console.log('PASS planner button appears for the owner only, leaves on sign-out and opens a one-time link');
   assert.deepEqual(errors,[]);
   console.log('PASS optional guest, merge, two devices, theme, offline retry, reload, logout, another account and mobile widths');
 } finally { await browser.close(); }
