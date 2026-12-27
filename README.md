@@ -142,14 +142,17 @@ python build_bundle.py
 python build_bundle.py --subject physics
 ```
 
-### Optional: owner planner link
+### Optional: planner link
 
-A separate private planner can be linked for its owner. Set both values as Pages environment secrets, never in this repository:
+A separate private planner can be linked for its owner and for people they invite. Set the values as Pages environment secrets, never in this repository:
 
 - `OWNER_ACCOUNTS`: comma-separated account hashes that own the planner.
-- `OWNER_SCHEDULE_URL`: the planner's address.
+- `OWNER_SCHEDULE_URL`: the planner's address. Without it the feature is off for everyone.
+- `PLANNER_EMAILS` (optional): comma-separated Google addresses to invite. When one of them signs in and Google reports the address as verified, the Worker stores that account's hash in the D1 table `planner_members`. The address itself is never stored.
 
-Those accounts then see **My Schedule** when signed in. It calls `POST /api/schedule-handoff`, which stores the hash of a 60-second, single-use code in the D1 table `schedule_handoff` and returns the address to open. Everyone else gets a 404 and never sees the button. Leave the values unset to turn the feature off.
+Those accounts then see **My Schedule** when signed in. An invited person who was already signed in has to sign out and in once. It calls `POST /api/schedule-handoff`, which stores the hash of a 60-second, single-use code in the D1 table `schedule_handoff` and returns the address to open. Everyone else gets a 404 and never sees the button. Leave the values unset to turn the feature off.
+
+Unsetting `PLANNER_EMAILS` hides the planner from every invited account. To remove one person, take their address out of the list and delete their row from `planner_members`.
 
 ### Rebuild Cloudflare Worker & run tests
 ```bash

@@ -19,7 +19,7 @@ const env={GOOGLE_CLIENT_ID:'test-client',DB:{
 const {privateKey,publicKey}=await generateKeyPair('RS256');
 const handle=makeHandler(publicKey);
 const origin='https://mathfolio.test';
-const token=(sub,nonce,aud='test-client',expires='5m')=>new SignJWT({nonce,given_name:sub})
+const token=(sub,nonce,aud='test-client',expires='5m',claims={})=>new SignJWT({nonce,given_name:sub,...claims})
   .setIssuedAt().setExpirationTime(expires).setProtectedHeader({alg:'RS256'})
   .setSubject(sub).setIssuer('https://accounts.google.com').setAudience(aud).sign(privateKey);
 async function request(path,data,cookie='',site=origin) {
@@ -27,10 +27,10 @@ async function request(path,data,cookie='',site=origin) {
     'Content-Type':'application/json'},body:JSON.stringify(data)}),env);
 }
 const cookie=r=>r.headers.getSetCookie()[0].split(';')[0];
-async function signIn(sub) {
+async function signIn(sub,claims) {
   const challenge=await request('google',{});
   const {nonce}=await challenge.json();
-  return request('login',{credential:await token(sub,nonce)},cookie(challenge));
+  return request('login',{credential:await token(sub,nonce,undefined,undefined,claims)},cookie(challenge));
 }
 const challenge=await request('google',{});
 const {nonce}=await challenge.json();
@@ -119,6 +119,50 @@ assert.ok(!('hasSchedule' in await session(visitor)));
 delete env.OWNER_ACCOUNTS;
 assert.ok(!('hasSchedule' in await session(owner)));
 console.log('PASS planner link is owner only, hashed, short lived and absent by default');
+// People can be invited by verified address. Only the hash of their account is ever stored.
+const friend={email:'Friend@Example.test',email_verified:true};
+const members=()=>sql.prepare('SELECT account,role FROM planner_members').all().map(r=>({...r}));
+sql.exec('DROP TABLE planner_members');
+const early=await signIn('Early',friend),earlyId=(await early.json()).account;
+assert.ok(!sql.prepare("SELECT 1 FROM sqlite_master WHERE name='planner_members'").get(),'no table without invitations');
+env.PLANNER_EMAILS=' other@example.test , friend@example.test,';
+assert.ok(!('hasSchedule' in await session(early)),'a missing table is not an error');
+assert.equal((await handoff(early,earlyId)).status,404);
+for (const claims of [{email:'stranger@example.test',email_verified:true},{...friend,email_verified:false},{...friend,email_verified:'true'},
+  {email:friend.email},{email_verified:true},{email:'friend@example.test.evil.test',email_verified:true},{email:'',email_verified:true}]) {
+  const who=await signIn('Uninvited',claims),id=(await who.json()).account;
+  assert.ok(!('hasSchedule' in await session(who)),JSON.stringify(claims));
+  assert.equal((await handoff(who,id)).status,404);
+}
+const invited=await signIn('Friend',friend),friendId=(await invited.json()).account;
+assert.deepEqual(members(),[{account:friendId,role:'member'}]);
+assert.ok(!JSON.stringify(sql.prepare('SELECT * FROM planner_members').all()).toLowerCase().includes('example'));
+assert.equal((await session(invited)).hasSchedule,true);
+const friendUrl=(await (await handoff(invited,friendId)).json()).url;
+assert.match(friendUrl,/^https:\/\/planner\.test\/api\/sso\?code=[a-f0-9]{64}$/);
+assert.equal(sql.prepare('SELECT account FROM schedule_handoff ORDER BY expires DESC').get().account,friendId);
+assert.equal((await handoff(invited,ownerId)).status,401);
+assert.ok(!('hasSchedule' in await session(visitor)));
+// Signing in again neither duplicates nor overwrites the row.
+sql.prepare('UPDATE planner_members SET added_at=5').run();
+await signIn('Friend',friend);
+assert.equal(sql.prepare('SELECT added_at FROM planner_members').get().added_at,5);
+// Taking the setting away, or the row, revokes access at once.
+const invitations=env.PLANNER_EMAILS;
+for (const off of [undefined,'',' , ']) {
+  env.PLANNER_EMAILS=off;
+  assert.ok(!('hasSchedule' in await session(invited)));
+  assert.equal((await handoff(invited,friendId)).status,404);
+}
+env.PLANNER_EMAILS=invitations;
+assert.equal((await session(invited)).hasSchedule,true);
+delete env.OWNER_SCHEDULE_URL;
+assert.ok(!('hasSchedule' in await session(invited)));
+env.OWNER_SCHEDULE_URL=scheduleUrl+'/';
+sql.exec('DELETE FROM planner_members');
+assert.equal((await handoff(invited,friendId)).status,404);
+delete env.PLANNER_EMAILS;
+console.log('PASS invited accounts need a verified address, store no address and lose access when the invitation goes');
 console.log('PASS token signature, expiry, audience, nonce, origin, session revocation, CAS, stale edits and account isolation');
 
 const browser=await chromium.launch({channel:'chrome',headless:true});
