@@ -17,9 +17,27 @@ function reply(data,status=200,cookies=[]) {
   return Response.json({...data,now:Date.now()},{status,headers});
 }
 const fail = status => reply({ok:false},status);
-// Optional private planner, configured only through OWNER_ACCOUNTS and OWNER_SCHEDULE_URL secrets.
-const isOwner = (account,env) => String(env.OWNER_ACCOUNTS || '').split(',').map(x => x.trim()).filter(Boolean).includes(account);
-const canSchedule = (session,env) => Boolean(env.OWNER_SCHEDULE_URL) && isOwner(session.account,env);
+// Optional private planner, configured only through OWNER_SCHEDULE_URL, OWNER_ACCOUNTS and PLANNER_EMAILS secrets.
+const list = value => String(value || '').split(',').map(x => x.trim()).filter(Boolean);
+const isOwner = (account,env) => list(env.OWNER_ACCOUNTS).includes(account);
+// Only an address that Google itself has verified can match an invitation.
+const isInvited = (payload,env) => payload.email_verified===true && typeof payload.email==='string' &&
+  list(env.PLANNER_EMAILS).some(x => x.toLowerCase()===payload.email.toLowerCase());
+// Remember an invited account by its hash, never by its address. A failure here must not block signing in.
+async function enroll(db,account,now) {
+  try {
+    await db.prepare("CREATE TABLE IF NOT EXISTS planner_members (account TEXT PRIMARY KEY, role TEXT NOT NULL DEFAULT 'member', added_at INTEGER NOT NULL DEFAULT 0)").bind().run();
+    await db.prepare("INSERT OR IGNORE INTO planner_members(account,role,added_at) VALUES(?,'member',?)").bind(account,now).run();
+  } catch {}
+}
+async function canSchedule(db,session,env) {
+  if (!env.OWNER_SCHEDULE_URL) return false;
+  if (isOwner(session.account,env)) return true;
+  if (!list(env.PLANNER_EMAILS).length) return false;
+  // The table exists only once somebody has been invited, and a planner problem must never stop progress sync.
+  try { return Boolean(await db.prepare('SELECT 1 FROM planner_members WHERE account=?').bind(session.account).first()); }
+  catch { return false; }
+}
 const validFlagKey = key => typeof key === 'string' && /^(theme|(saved|done)\.[A-Za-z0-9._-]{1,128})$/.test(key);
 const validScopeKey = key => typeof key === 'string' && /^scope\.[A-Za-z0-9._-]{1,64}$/.test(key);
 function validEdit(edit) {
@@ -41,7 +59,7 @@ async function sync(db,session,edits,knownRevision,env) {
     const row = await db.prepare('SELECT revision, marks FROM progress WHERE account=?').bind(session.account).first();
     if (!row) return fail(503);
     const info = {account:session.account,label:session.label,revision:row.revision};
-    if (canSchedule(session,env)) info.hasSchedule = true;
+    if (await canSchedule(db,session,env)) info.hasSchedule = true;
     if (!edits.length && knownRevision===row.revision) return reply(info);
     const marks = JSON.parse(row.marks);
     // Keep old tabs' mixed batches working without syncing their theme.
@@ -63,7 +81,7 @@ async function sync(db,session,edits,knownRevision,env) {
   return fail(409);
 }
 
-// Hand the signed-in owner to their planner with a one-minute, single-use code. Only its hash is stored.
+// Hand a signed-in owner or invited member to the planner with a one-minute, single-use code. Only its hash is stored.
 async function scheduleHandoff(db,session,env) {
   const code = random();
   const now = Date.now();
@@ -120,6 +138,7 @@ async function api(request,env,keys) {
       db.prepare('INSERT INTO sessions(token_hash,account,label,expires) VALUES(?,?,?,?)')
         .bind(await hash(sid),account,label,now+lifetime*1000)
     ]);
+    if (isInvited(payload,env)) await enroll(db,account,now);
     return reply({account,label},200,[cookie(sessionName,sid,lifetime),cookie(nonceName,'',0)]);
   }
   if (!['/api/session','/api/progress','/api/logout','/api/schedule-handoff'].includes(route)) return fail(404);
@@ -132,7 +151,7 @@ async function api(request,env,keys) {
     await db.prepare('DELETE FROM sessions WHERE token_hash=?').bind(digest).run();
     return reply({account:null},200,[cookie(sessionName,'',0)]);
   }
-  if (route==='/api/schedule-handoff') return canSchedule(session,env) ? scheduleHandoff(db,session,env) : fail(404);
+  if (route==='/api/schedule-handoff') return await canSchedule(db,session,env) ? scheduleHandoff(db,session,env) : fail(404);
   if (!Array.isArray(body.edits) || body.edits.length>250 || !body.edits.every(validEdit)) return fail(400);
   return sync(db,session,body.edits,body.revision,env);
 }
