@@ -1,9 +1,10 @@
 // Guest mode works independently of this module, Google and Cloudflare.
-// Syncs bookmarks, completed questions, compact scope links and the last course.
+// Syncs bookmarks, completed questions, flash question schedules, compact scope links and the last course.
 window.setupMathfolioSync = function(guest,display) {
   'use strict';
   if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
   const $ = sel => document.querySelector(sel);
+  const flash = window.IBfolioFlash;
   const accountButton = document.createElement('button');
   accountButton.id = 'account-button';
   accountButton.className = 'btn soft';
@@ -17,7 +18,7 @@ window.setupMathfolioSync = function(guest,display) {
     <form method="dialog"><h2 id="account-title">Sync your progress</h2>
       <button class="icon-btn" aria-label="Close account window">×</button></form>
     <div id="guest-options">
-      <p>Use Google to sync bookmarks, completed questions, custom study scopes and your last subject and level across devices. Your theme stays in this browser.</p>
+      <p>Use Google to sync bookmarks, completed questions, flash question progress, custom study scopes and your last subject and level across devices. Your theme stays in this browser.</p>
       <label id="merge-label"><input type="checkbox" id="merge-guest">Include this browser’s guest progress &amp; custom scopes</label>
       <div id="google-button"></div>
       <button class="btn" id="login-retry" hidden>Try again</button>
@@ -110,9 +111,13 @@ window.setupMathfolioSync = function(guest,display) {
     const {account,label}=data;
     const prefix='mathfolio.outbox.v1.'+account+'.';
     let revision=data.revision, base=data.marks, visible={}, busy=false, timer, lastTime=0;
-    let scopesSupported=true, courseSupported=true;
+    let scopesSupported=true, courseSupported=true, flashSupported=true;
     const canSend = edit => (courseSupported || edit.key!=='lastCourse') &&
-      (scopesSupported || !edit.key.startsWith('scope.'));
+      (scopesSupported || !edit.key.startsWith('scope.')) && (flashSupported || !isFlash(edit.key));
+    // A flash schedule is merged question by question, so an older copy never hides a newer answer.
+    const isFlash = key => key.startsWith('flash.');
+    const combine = (old,edit) => isFlash(edit.key) && old ?
+      {...(edit.time>old.time ? edit : old),value:flash.merge(old.value,edit.value)} : edit;
     const queue=new Map();
     const localOnly=new Set();
     function loadQueue() {
@@ -135,7 +140,8 @@ window.setupMathfolioSync = function(guest,display) {
       visible={...base};
       for (const edit of queue.values()) {
         const old=visible[edit.key];
-        if (!old || edit.time>old.time || (edit.time && edit.time===old.time && edit.id>old.id)) visible[edit.key]=edit;
+        if (isFlash(edit.key)) visible[edit.key]=combine(old,edit);
+        else if (!old || edit.time>old.time || (edit.time && edit.time===old.time && edit.id>old.id)) visible[edit.key]=edit;
       }
     }
     function show() {
@@ -144,22 +150,39 @@ window.setupMathfolioSync = function(guest,display) {
       display(store);
     }
     function schedule(ms=300) { clearTimeout(timer); timer=setTimeout(flush,ms); }
+    // Stay below the server's request limit. Anything left over goes in the next request.
+    function batch() {
+      let size=0;
+      return [...queue.values()].filter(canSend).slice(0,250).filter(edit=>(size+=String(edit.value).length+200)<200000);
+    }
     function enqueue(key,value,seed=false) {
       const time=seed ? 0 : Math.max(Date.now()+offset,lastTime+1,(visible[key]?.time||0)+1);
       lastTime=Math.max(lastTime,time);
       const item={key,value,time,id:crypto.randomUUID()};
+      if (isFlash(key)) {
+        // The new text already holds everything still waiting for this subtopic, so send just this one.
+        item.value=flash.merge(visible[key]?.value,value);
+        for (const old of [...queue.values()]) if (old.key===key) {
+          queue.delete(old.id);
+          localOnly.delete(old.id);
+          try { localStorage.removeItem(prefix+old.id); } catch {}
+        }
+      }
       queue.set(item.id,item);
       if (!write(prefix+item.id,JSON.stringify(item))) localOnly.add(item.id);
-      if (!seed || !visible[key]) visible[key]=item;
+      if (!seed || !visible[key] || isFlash(key)) visible[key]=item;
       status('Waiting to sync');
-      schedule();
+      // Flash answers come every few seconds. They are already safe in this browser, so send them in groups.
+      if (!isFlash(key)) schedule();
+      else if (!timer) schedule(8000);
     }
     async function flush() {
-      if (active!==store || busy) return;
       clearTimeout(timer);
+      timer=0;
+      if (active!==store || busy) return;
       busy=true;
       loadQueue();
-      const edits=[...queue.values()].filter(canSend).slice(0,250);
+      const edits=batch();
       if (edits.length) status('Syncing…');
       try {
         const response=await post('progress',{account,revision,edits});
@@ -191,6 +214,11 @@ window.setupMathfolioSync = function(guest,display) {
           busy=false;
           return flush();
         }
+        if (error.status===400 && flashSupported && edits.some(e=>isFlash(e.key))) {
+          flashSupported=false;
+          busy=false;
+          return flush();
+        }
         if (error.status===401) {
           asGuest('Session ended. Sign in again to sync pending changes.');
           await checkSession();
@@ -210,6 +238,8 @@ window.setupMathfolioSync = function(guest,display) {
       }
       return out;
     };
+    const flashEntries=()=>Object.fromEntries(Object.entries(visible)
+      .filter(([k,entry])=>isFlash(k) && flash.isPacked(entry?.value)).map(([k,entry])=>[k.slice(6),entry.value]));
     const store={
       account,label,flush,show,pending:()=>queue.size,
       read(){ loadQueue(); project(); },
@@ -224,6 +254,8 @@ window.setupMathfolioSync = function(guest,display) {
       getScopes:scopeEntries,
       setScope:(id,token)=>enqueue('scope.'+id,typeof token==='string' && token ? token : false),
       deleteScope:id=>enqueue('scope.'+id,false),
+      getFlash:flashEntries,
+      setFlash:(id,value)=>enqueue('flash.'+id,value),
       notice:()=>localOnly.size ? 'Some changes are only in this tab until sync succeeds.' : '',
       unavailable:()=>localOnly.size>0,
       backup(){
@@ -231,6 +263,8 @@ window.setupMathfolioSync = function(guest,display) {
         const scopes=scopeEntries();
         const out={format:'mathfolio-progress',version:1,saved:ids('saved'),done:ids('done')};
         if (Object.keys(scopes).length) out.scopes=scopes;
+        const cards=flashEntries();
+        if (Object.keys(cards).length) out.flash=cards;
         return out;
       },
       restore(file,seed=false) {
@@ -252,6 +286,13 @@ window.setupMathfolioSync = function(guest,display) {
             enqueue(key,token,seed);
             added++;
           }
+        }
+        for (const [id,value] of Object.entries(file.flash || {})) {
+          if (!flash.isKey(id) || !flash.isPacked(value)) continue;
+          const old=visible['flash.'+id]?.value;
+          if (flash.merge(old,value)===flash.merge(old)) continue;
+          enqueue('flash.'+id,value,seed);
+          added++;
         }
         return added;
       }
@@ -334,7 +375,7 @@ window.setupMathfolioSync = function(guest,display) {
     dialog.showModal();
     if (!active) {
       const guestScopes = Object.keys(guest.getScopes?.() || {}).length;
-      $('#merge-label').hidden=!(guest.size('saved')+guest.size('done')+guestScopes);
+      $('#merge-label').hidden=!(guest.size('saved')+guest.size('done')+guestScopes+Object.keys(guest.getFlash?.() || {}).length);
       $('#merge-guest').checked=!read(importedKey);
       startLogin();
     }
@@ -368,7 +409,7 @@ window.setupMathfolioSync = function(guest,display) {
   }
   window.addEventListener('online',resume);
   window.addEventListener('pageshow',e=>{if(e.persisted) resume();});
-  document.addEventListener('visibilitychange',()=>{ if (!document.hidden) resume(); });
+  document.addEventListener('visibilitychange',()=>{ if (!document.hidden) resume(); else if (active?.pending()) active.flush(); });
   status('');
   return checkSession();
 };

@@ -22,10 +22,27 @@ const isOwner = (account,env) => String(env.OWNER_ACCOUNTS || '').split(',').map
 const canSchedule = (session,env) => Boolean(env.OWNER_SCHEDULE_URL) && isOwner(session.account,env);
 const validFlagKey = key => typeof key === 'string' && /^(theme|(saved|done)\.[A-Za-z0-9._-]{1,128})$/.test(key);
 const validScopeKey = key => typeof key === 'string' && /^scope\.[A-Za-z0-9._-]{1,64}$/.test(key);
+// Flash question schedules: one text per subtopic. flash.js describes the format.
+const validFlashKey = key => typeof key === 'string' && /^flash\.[a-z-]{1,32}\.[A-Za-z0-9._-]{1,32}$/.test(key);
+const validFlash = value => typeof value === 'string' && value.length <= 16000 &&
+  /^[1-9a-z][0-9a-z]?(\.[0-9a-z]{1,7}){4}(;[1-9a-z][0-9a-z]?(\.[0-9a-z]{1,7}){4})*$/.test(value);
+// Keep the latest answer to each question, whichever device it came from.
+export function mergeFlash(a,b) {
+  const rows = value => value ? value.split(';').map(row => [row.slice(0,row.indexOf('.')),row]) : [];
+  const at = row => parseInt(row.split('.')[3],36);
+  const all = new Map(rows(a));
+  for (const [n,row] of rows(b)) {
+    const old = all.get(n);
+    if (!old || at(row)>at(old) || (at(row)===at(old) && row>old)) all.set(n,row);
+  }
+  return [...all].sort(([x],[y]) => parseInt(x,36)-parseInt(y,36)).map(([,row]) => row).join(';');
+}
 function validEdit(edit) {
   if (!edit || typeof edit.key !== 'string') return false;
   const validVal = edit.key==='lastCourse'
     ? typeof edit.value==='string' && /^(math-aa|math-ai|physics|chemistry|biology|ess|economics|business-management)\/(sl|hl)$/.test(edit.value)
+    : validFlashKey(edit.key)
+    ? validFlash(edit.value)
     : validScopeKey(edit.key)
     ? (edit.value === false || (typeof edit.value === 'string' && edit.value.length > 0 && edit.value.length <= 512))
     : (validFlagKey(edit.key) && typeof edit.value === 'boolean');
@@ -50,6 +67,13 @@ async function sync(db,session,edits,knownRevision,env) {
     for (const {key,value,time,id} of edits) {
       if (key==='theme') continue;
       const old = marks[key];
+      if (validFlashKey(key)) {
+        const merged = mergeFlash(old?.value,value);
+        if (merged===old?.value) continue;
+        marks[key] = {value:merged,time:Math.max(time,old?.time || 0),id};
+        dirty = true;
+        continue;
+      }
       if (old && (time===0 || time<old.time || (time===old.time && id<=old.id))) continue;
       marks[key] = {value,time,id};
       dirty = true;

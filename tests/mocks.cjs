@@ -101,7 +101,7 @@ async function setup(browser) {
   await p.locator('#scope-banner strong').waitFor();
   assert.ok(await p.locator('article').count()>0);
   assert.equal(await p.locator('#syllabus .custom-scope').count(),1);
-  await p.locator('.mocks-tab').click();
+  await p.locator('.mocks-tab[href="#/mocks-2027"]').click();
   await p.locator('[data-subject=physics] progress').waitFor();
   await p.goto(url+'#/');
   await p.locator('#mocks-card .mock-links a').first().waitFor();

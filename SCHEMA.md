@@ -37,8 +37,36 @@ For ESS, the compiler uses 9 as an internal key for the unnumbered HL lenses gro
 ## Cloudflare Pages & Worker Deployment
 
 - Source Worker: `server/worker.mjs` (compiled to `../_worker.js` via `cd server && npm ci && npm run build`).
-- Supports `saved.*`, `done.*` (boolean) and `scope.*` (compact token string ≤ 512 chars or `false` deletion tombstone), up to 25,000 keys per account.
-- Deploy all static frontend files (`index.html`, `privacy.html`, `app.js`, `styles.css`, `sync.js`, `subjects.js`, `scopes.js`, `data/**`, `assets/pages/**`) plus `_worker.js`, `_routes.json`, and `_headers`.
+- Supports `saved.*`, `done.*` (boolean), `scope.*` (compact token string ≤ 512 chars or `false` deletion tombstone) and `flash.*` (packed flash question progress, merged per question), up to 25,000 keys per account.
+- Deploy all static frontend files (`index.html`, `privacy.html`, `app.js`, `styles.css`, `sync.js`, `subjects.js`, `scopes.js`, `flash.js`, `data/**`, `assets/pages/**`) plus `_worker.js`, `_routes.json`, and `_headers`.
+
+## Flash Questions
+
+Flash questions (`#/flash`) are short theory questions answered on a phone without pen, paper or calculator. They are original, not taken from past papers. Each subject has one file, `data/flash/<subject-id>.json`, with one question per line:
+
+```json
+{"subject":"physics","topics":{
+"A.4":[
+{"n":1,"l":"HL","d":1,"t":"recall","k":"torque-definition","q":"...","a":"...","e":"..."},
+{"n":2,"l":"HL","d":2,"t":"choice","k":"moment-of-inertia","q":"...","o":["right","wrong","wrong","wrong"],"e":"..."}
+]
+}}
+```
+
+| Field | Meaning |
+| :--- | :--- |
+| `n` | Permanent number inside the subtopic. Progress is stored against it, so **never renumber or reuse one**, even after deleting a question. |
+| `l` | `SL` (shown to SL and HL) or `HL` (HL only). |
+| `d` | 1 easy (recall), 2 medium (understanding), 3 hard (deeper knowledge and reasoning, never longer working). |
+| `t` | `choice` (tap an option) or `recall` (think, reveal, mark yourself). |
+| `k` | Short name of the idea tested. |
+| `q`, `e` | Question and explanation, with `$...$` for math. |
+| `o` | For `choice`: the options, **with the right one first**. The app shuffles them. True or false questions use exactly two and keep a fixed order. |
+| `a` | For `recall`: the model answer. |
+
+- To add a subject, create its file, then add its id to `subjects` in `flash.js`. The server accepts the key without changes if the subject and codes follow the existing pattern.
+- Run `node tools/check_flash.cjs` and `node tests/flash.cjs` afterwards. The validator checks the format, not whether an answer is right. Have someone (or another model) answer every question without seeing the key and look at each disagreement.
+- Progress is packed per subtopic under `flash.<subject-id>.<code>` (spaces become `_`). The format and the merge rule live in `flash.js` and are repeated in `server/worker.mjs`, so change both together.
 
 ## Problem Object Schema
 
