@@ -116,7 +116,8 @@
     shuffle:'M3 6h3c6 0 6 12 12 12h3m-3-3 3 3-3 3M3 18h3q2 0 4-3m4-6q2-3 4-3h3m-3-3 3 3-3 3',
     diagram:'M3 4h18v16H3zM3 17l6-6 4 4 3-3 5 5M16 8h.1',
     flag:'M5 22V4q4-3 7 0t8 0v10q-4 3-8 0t-7 0',
-    bars:'M5 20v-5m7 5V9m7 11V4'
+    bars:'M5 20v-5m7 5V9m7 11V4',
+    bolt:'M13 2 4 14h7l-1 8 9-12h-7z', sliders:'M4 7h9m5 0h2M4 17h2m5 0h9M18 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M11 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0'
   };
   const icon = key => `<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[key]}"/></svg>`;
   const button = (action, label, symbol, cls = 'btn', value = '') =>
@@ -147,6 +148,7 @@
 
   const subjects = window.IBfolioSubjects, codec = window.IBfolioScopes;
   const catalog = window.IBFOLIO_CATALOG.subjects;
+  const flash = window.IBfolioFlash;
   const defaults = () => ({paper:[], section:[], year:[], difficulty:[], questionType:[], levelFilter:[],
     sort:'new', query:'', topic:0, sub:'', archetype:''});
   const eraConfig = () => subject?.syllabusEras || {current:'2025',legacy:'2016',currentLabel:'2025+',legacyLabel:'Pre-2025',title:'2025 Syllabus'};
@@ -178,15 +180,20 @@
     const kinds = ['saved','done'];
     const validId = id => typeof id === 'string' && /^[A-Za-z0-9._-]{1,128}$/.test(id);
     const pending = new Map();
-    const blank = () => ({saved:new Set(), done:new Set(), scope:new Map(), lastCourse:''});
+    const blank = () => ({saved:new Set(), done:new Set(), scope:new Map(), flash:new Map(), lastCourse:''});
     let marks = blank();
     let warning = '';
 
     function apply(target, key, value) {
       if (key===prefix+'lastCourse') {target.lastCourse=value;return;}
-      const match = /^(saved|done|scope)\.(.+)$/.exec(key.slice(prefix.length));
+      const match = /^(saved|done|scope|flash)\.(.+)$/.exec(key.slice(prefix.length));
       if (!match || !validId(match[2])) return;
       const [,kind,id] = match;
+      if (kind === 'flash') {
+        if (flash.isKey(id) && flash.isPacked(value)) target.flash.set(id,flash.merge(target.flash.get(id),value));
+        else warning = 'Some flash question progress could not be read.';
+        return;
+      }
       if (kind === 'scope') {
         if (value === '0') target.scope.delete(id);
         else if (codec.isValidId(id) && codec.decode(value)) target.scope.set(id,value);
@@ -246,10 +253,19 @@
       persist(prefix + kind + '.' + id,kind === 'scope' ? (active || '0') : active ? '1' : '0');
     }
 
+    // Another tab may have answered questions in the same subtopic since this one last read them.
+    function setFlash(id,value) {
+      const name = prefix+'flash.'+id;
+      let stored = '';
+      try { stored = localStorage.getItem(name); } catch {}
+      persist(name,flash.merge(flash.merge(marks.flash.get(id),stored),value));
+    }
+
     function backup() {
       read();
       const file = {format:'mathfolio-progress',version:1,saved:[...marks.saved],done:[...marks.done]};
       if (marks.scope.size) file.scopes = Object.fromEntries(marks.scope);
+      if (marks.flash.size) file.flash = Object.fromEntries(marks.flash);
       return file;
     }
 
@@ -268,6 +284,13 @@
         set('scope',id,token);
         added++;
       }
+      for (const [id,value] of Object.entries(file.flash || {})) {
+        if (!flash.isKey(id) || !flash.isPacked(value)) continue;
+        const old = marks.flash.get(id);
+        if (flash.merge(old,value) === flash.merge(old)) continue;
+        setFlash(id,value);
+        added++;
+      }
       return added;
     }
 
@@ -280,6 +303,8 @@
       getScopes: () => Object.fromEntries(marks.scope),
       setScope: (id,token) => set('scope',id,token),
       deleteScope: id => set('scope',id,false),
+      getFlash: () => Object.fromEntries(marks.flash),
+      setFlash,
       has: (kind,id) => marks[kind].has(id),
       size: kind => marks[kind].size,
       relevant: key => key === null || key.startsWith(prefix) || kinds.some(k => key === 'mathfolio.' + k),
@@ -399,6 +424,7 @@
     const e = eraConfig();
     el.innerHTML = `<section><h2>Study scope</h2>${scopeRow('full','layers','Full '+course())}
       <a class="scope mocks-link" href="#/mocks-2027">${icon('cap')}<span>${mockEntries().some(x=>x.spec.subject===subject.id) ? 'All my mocks' : escape(mocks.name)+'<small>Get your topics for the mocks</small>'}</span></a>
+      ${flash.subjects.includes(subject.id) ? `<a class="scope mocks-link" href="${flashLink(subject.id,level)}">${icon('bolt')}<span>Flash questions<small>Quick ones, no pen or paper</small></span></a>` : ''}
       ${join(subjectScopes(),savedRow)}
       ${button('create-scope','Create study scope','plus','scope create')}
       ${scopeRow('saved','save','Bookmarked / Review')}${scopeRow('done','done','Completed')}
@@ -1029,6 +1055,7 @@
       renderCatalog();
       renderMocksCard();
       mocksProgressChanged();
+      flashProgressChanged();
       return;
     }
     if (!ready) return;
@@ -1070,7 +1097,7 @@
       <dialog id="backups" aria-labelledby="backup-title">
         <form method="dialog"><h2 id="backup-title">Back up &amp; restore</h2>
           <button class="icon-btn" aria-label="Close backup window">${icon('x')}</button></form>
-        <p>Bookmarks, completed questions and study scopes are saved in this browser on this device. Download a copy before clearing site data or switching browsers.</p>
+        <p>Bookmarks, completed questions, flash question progress and study scopes are saved in this browser on this device. Download a copy before clearing site data or switching browsers.</p>
         <p id="backup-hidden"></p>
         <button class="btn primary" data-action="download">Download backup</button>
         <hr>
@@ -1116,8 +1143,8 @@
       progress = store;
       if (signedIn && ready && subject && !checkingSession) rememberCourse();
       $('#backups p').textContent = store === guestProgress ?
-        'Guest bookmarks, completed questions and study scopes are saved in this browser on this device.' :
-        'This file includes your signed-in bookmarks, completed questions and study scopes, including changes waiting to sync.';
+        'Guest bookmarks, completed questions, flash question progress and study scopes are saved in this browser on this device.' :
+        'This file includes your signed-in bookmarks, completed questions, flash question progress and study scopes, including changes waiting to sync.';
       updateProgress();
     });
     Promise.resolve(initialSession).then(()=>{
@@ -1338,6 +1365,9 @@
       case 'mocks-cancel': mockDraft=null; renderMocks(); top(); break;
       case 'mocks-save': saveMocks(); break;
       case 'mocks-sign-in': $('#account-button').click(); break;
+      case 'flash-answer': case 'flash-show': case 'flash-rate': case 'flash-guess': case 'flash-next': case 'flash-more':
+      case 'flash-options': case 'flash-all': case 'flash-mocks': case 'flash-none': case 'flash-retry':
+        flashAction(action,v); break;
       case 'retry': route(); break;
       case 'focus': {
         const list = filtered();
@@ -1456,6 +1486,7 @@
   });
   document.addEventListener('keydown',e=>{
     if ($('dialog[open]')) return;
+    if (flashRun) {flashKey(e);return;}
     if (focusRun && !$('#viewer').open && !e.metaKey && !e.altKey && !e.ctrlKey) {
       if (e.key==='Escape') exitFocus();
       if (e.key==='ArrowRight') moveFocus(1);
@@ -1472,6 +1503,8 @@
   document.addEventListener('change',({target:el})=>{
     if (el.id==='subject-switcher') {location.hash='#/'+el.value+'/'+level;return;}
     if (el.closest('#mocks')) {mocksChange(el);return;}
+    if (el.closest('#flash')) {setFlashLevel(el.dataset.flashLevel,el.value);return;}
+    if (el.closest('#flash-form')) {flashFormChange(el);return;}
     if (editor.contains(el)) {
       if (el.dataset.filter==='scopeLevel') drawPicker(pickerSpec());
       else {
@@ -1675,7 +1708,7 @@
     const signedIn = progress!==guestProgress;
     return `<div class="mocks-head"><h1>${escape(mocks.name)}</h1>
       <p>Your topics for the ${escape(mocks.when)} mocks, ready to practise with real past-paper questions.</p>
-      ${button('mocks-subjects','Change subjects','edit')}</div>
+      ${button('mocks-subjects','Change subjects','edit')} <a class="btn" href="#/flash">${icon('bolt')}Flash questions</a></div>
       ${signedIn || checkingSession ? '' : `<div class="notice mock-guest">You are not signed in, so your mocks are saved only in this browser.
         ${$('#account-button') ? button('mocks-sign-in','Sign in to sync','','btn soft') : ''}</div>`}
       ${mockTimetable()}
@@ -1779,6 +1812,297 @@
         <a class="btn primary" href="#/mocks-2027">Choose my subjects ${icon('right')}</a></div>` : '';
   }
 
+  // Flash questions: one short question at a time, scheduled by flash.js.
+  // Topic, difficulty and level choices stay in this browser. Answers sync with the account.
+  const flashBanks = new Map(), flashLevels = {1:'Easy',2:'Medium',3:'Hard'};
+  let flashRun = null;
+  const flashLink = (subjectId,l) => `#/flash/${subjectId}/${l}`;
+  function flashSettings() {
+    try {
+      const saved = JSON.parse(localStorage.getItem('mathfolio.flash'));
+      if (saved && typeof saved==='object' && !Array.isArray(saved)) return {levels:{},courses:{},...saved};
+    } catch {}
+    return {levels:{},courses:{}};
+  }
+  function saveFlashSettings(change) {
+    const settings = flashSettings();
+    change(settings);
+    try { localStorage.setItem('mathfolio.flash',JSON.stringify(settings)); } catch {}
+  }
+  function flashChoice(subjectId,l) {
+    const {topics,difficulty} = flashSettings().courses[subjectId+'/'+l] || {};
+    const levels = Array.isArray(difficulty) ? difficulty.filter(d=>flashLevels[d]) : [];
+    // No list means every subtopic, including ones added later.
+    return {topics:Array.isArray(topics) && topics.length ? topics : null,difficulty:levels.length ? levels : [1,2,3]};
+  }
+  function flashLevel(subjectId) {
+    const chosen = flashSettings().levels[subjectId] || mockEntries().find(e=>e.spec.subject===subjectId)?.spec.level;
+    if (chosen) return chosen==='hl' ? 'hl' : 'sl';
+    const [id,l] = (progress.lastCourse() || '').split('/');
+    return id===subjectId && l==='hl' ? 'hl' : 'sl';
+  }
+  function setFlashLevel(subjectId,l) {
+    saveFlashSettings(s=>{s.levels[subjectId]=l;});
+    renderFlashHome();
+    $(`#flash [data-flash-level="${subjectId}"][value="${l}"]`)?.focus({preventScroll:true});
+  }
+  async function loadFlash(subjectId) {
+    if (!flashBanks.has(subjectId)) {
+      const response = await fetch(`data/flash/${subjectId}.json`);
+      if (!response.ok) throw Error('Missing flash questions');
+      const {topics} = await response.json();
+      flashBanks.set(subjectId,Object.entries(topics).flatMap(([code,cards])=>cards.map(c=>({...c,code,id:code+'#'+c.n}))));
+    }
+    return flashBanks.get(subjectId);
+  }
+  // Every question for this course, before the student's own topic and difficulty choices.
+  function flashCourse(subjectId,l) {
+    const codes = new Set(mockCodes(subjectId,l));
+    return (flashBanks.get(subjectId) || []).filter(c=>codes.has(c.code) && (l==='hl' || c.l==='SL'));
+  }
+  function flashCards(subjectId,l) {
+    const {topics,difficulty} = flashChoice(subjectId,l);
+    const course = flashCourse(subjectId,l), codes = topics && new Set(topics);
+    return course.filter(c=>(!codes || codes.has(c.code)) && difficulty.includes(c.d));
+  }
+  function flashStates(subjectId) {
+    const states = new Map(), saved = progress.getFlash();
+    for (const code of new Set((flashBanks.get(subjectId) || []).map(c=>c.code)))
+      for (const [n,state] of flash.unpack(saved[flash.key(subjectId,code)])) states.set(code+'#'+n,state);
+    return states;
+  }
+  function mockTopics(subjectId,l) {
+    const own = mockEntries().find(e=>e.spec.subject===subjectId && e.spec.level===l);
+    return own ? (own.spec.subtopics.length ? own.spec.subtopics : mockCodes(subjectId,l)) : mockPlan(subjectId,l)?.topics || [];
+  }
+  function flashExam(subjectId,l,code) {
+    if (!mockTopics(subjectId,l).includes(code)) return 0;
+    const row = mocks.exams.rows.find(([,,id,,hl,sl])=>id===subjectId && (l==='hl' ? hl : sl));
+    return row ? new Date(row[0]+'T'+row[1]).getTime() : 0;
+  }
+  function flashSummary(subjectId,l) {
+    const {topics,difficulty} = flashChoice(subjectId,l);
+    return [topics ? count(topics.length,'topic') : 'All topics',
+      difficulty.length===3 ? 'all difficulties' : difficulty.map(d=>flashLevels[d].toLowerCase()).join(' and ')].join(', ');
+  }
+  function flashWhen(time) {
+    const days = flash.daysBetween(Date.now(),time);
+    if (days<=0) return 'in a few minutes';
+    return days===1 ? 'tomorrow' : `in ${days} days`;
+  }
+
+  async function flashPage(subjectId,l,version) {
+    document.body.classList.add('home');
+    const s = flash.subjects.includes(subjectId) && subjects.get(subjectId);
+    if (!s) {
+      document.title = 'Flash questions · IBfolio';
+      if (location.hash!=='#/flash') history.replaceState(null,'','#/flash');
+      renderFlashHome();
+      await Promise.allSettled(flash.subjects.map(loadFlash));
+      if (version===routeVersion) renderFlashHome();
+      return;
+    }
+    l = l==='hl' ? 'hl' : 'sl';
+    if (location.hash!==flashLink(s.id,l)) history.replaceState(null,'',flashLink(s.id,l));
+    document.title = `${s.shortName} flash questions · IBfolio`;
+    document.documentElement.dataset.accent = s.accent;
+    document.body.classList.add('flashing');
+    $('#landing').innerHTML = `<p role="status">Loading ${escape(s.shortName)}…</p>`;
+    try { await loadFlash(s.id); }
+    catch {
+      if (version===routeVersion) $('#landing').innerHTML = `<div class="notice">Could not load the questions. Check your connection. ${button('flash-retry','Try again','reset')} <a href="#/flash">All subjects</a></div>`;
+      return;
+    }
+    if (version!==routeVersion) return;
+    flashRun = {subject:s,level:l,recent:[],sinceNew:0,extra:false,card:null,phase:''};
+    nextFlash();
+  }
+  function renderFlashHome() {
+    if (!$('#landing')) return;
+    $('#landing').innerHTML = `<div id="flash"><div class="mocks-head"><h1>Flash questions</h1>
+      <p>Short questions for a spare minute, with no pen, paper or calculator. The ones you miss come back soon. The ones you know come back days later.</p></div>
+      <div class="flash-subjects">${join(flash.subjects,id=>{
+        const s = subjects.get(id), l = flashLevel(id), ready = flashBanks.has(id);
+        const cards = flashCards(id,l), n = flash.counts(cards,flashStates(id),Date.now());
+        return `<section class="panel" data-accent="${s.accent}" data-subject="${id}">
+          <div class="flash-subject"><span class="subject-icon">${icon(s.icon)}</span><h2>${escape(s.shortName)}</h2>
+            <div class="segments" role="radiogroup" aria-label="${escape(s.shortName)} level">${join(['sl','hl'],v=>
+              `<label><input type="radio" name="flash-${id}" data-flash-level="${id}" value="${v}" ${l===v?'checked':''}><span>${v.toUpperCase()}</span></label>`)}</div></div>
+          <p>${ready ? `<strong>${n.due} to review</strong>, ${n.fresh} new` : 'Loading…'}</p>
+          <progress value="${n.seen}" max="${cards.length||1}" aria-label="Questions seen"></progress>
+          <small>${ready ? `${n.seen} of ${count(cards.length)} seen. ${flashSummary(id,l)}.` : '&nbsp;'}</small>
+          <div class="mock-actions"><a class="btn primary" href="${flashLink(id,l)}">${n.seen ? 'Continue' : 'Start'}</a>
+            ${ready ? button('flash-options','Topics and difficulty','sliders','btn',id) : ''}</div></section>`;
+      })}</div>
+      <p class="flash-note">These cover the topics in the ${escape(mocks.name)} lists for these subjects. More subjects and topics will be added later.</p></div>`;
+  }
+  function renderFlashCard() {
+    const el = $('#flash-card');
+    if (el) el.innerHTML = `<div class="panel mocks-card"><div><span class="pill t1">New</span><h2>Flash questions</h2>
+      <p>Quick questions for your phone when you have a spare minute. No pen or paper.</p></div>
+      <a class="btn primary" href="#/flash">Start ${icon('right')}</a></div>`;
+  }
+
+  function nextFlash() {
+    const run = flashRun, now = Date.now();
+    run.cards = flashCards(run.subject.id,run.level);
+    const states = flashStates(run.subject.id);
+    run.card = flash.pick(run.cards,states,{now,...run});
+    run.phase = run.card ? 'ask' : 'finished';
+    run.picked = run.rated = null;
+    if (run.card) {
+      run.before = states.get(run.card.id);
+      run.sinceNew = run.before ? run.sinceNew+1 : 0;
+      run.recent = [...run.recent,run.card].slice(-5);
+      const options = run.card.o || [];
+      run.options = options.length===2 ? ['True','False'] : options.map(text=>({text,at:Math.random()})).sort((a,b)=>a.at-b.at).map(x=>x.text);
+    }
+    renderFlash();
+    top();
+    $('#flash-question')?.focus({preventScroll:true});
+  }
+  // now is a minute later when a rating is corrected, so the correction wins when devices are merged.
+  function rateFlash(rating,now=Date.now()) {
+    const {subject:s,level:l,card,before} = flashRun;
+    flashRun.rated = {rating,now,...flash.review(before,rating,card.n,now,flashExam(s.id,l,card.code))};
+    progress.setFlash(flash.key(s.id,card.code),flash.pack(card.n,flashRun.rated));
+    $('#progress-warning').textContent = progress.notice();
+  }
+  function flashAction(action,v) {
+    const run = flashRun;
+    if (action==='flash-retry') {route();return;}
+    if (action==='flash-options') {openFlashOptions(v);return;}
+    if (['flash-all','flash-mocks','flash-none'].includes(action)) {
+      const {id,l} = $('#flash-form').dataset;
+      const codes = new Set(action==='flash-mocks' ? mockTopics(id,l) : []);
+      $$('#flash-form .picker-subs input').forEach(box=>{box.checked = action==='flash-all' || codes.has(box.value);});
+      updateFlashForm();
+      return;
+    }
+    if (!run) return;
+    if (action==='flash-more') {run.extra=true;nextFlash();return;}
+    if (action==='flash-answer' && run.phase==='ask') {
+      run.picked = v;
+      run.phase = 'done';
+      rateFlash(v===run.card.o[0] ? 3 : 1);
+    } else if (action==='flash-show' && run.phase==='ask') run.phase = 'shown';
+    else if (action==='flash-rate' && run.phase==='shown') {rateFlash(+v);nextFlash();return;}
+    else if (action==='flash-guess' && run.phase==='done') {rateFlash(2,run.rated.now+60000);nextFlash();return;}
+    else if (action==='flash-next' && run.phase==='done') {nextFlash();return;}
+    else return;
+    renderFlash();
+    $('.flash-actions .primary')?.focus({preventScroll:true});
+    $('.flash-answer')?.scrollIntoView({block:'nearest'});
+  }
+  function flashKey(e) {
+    if (e.metaKey || e.altKey || e.ctrlKey || e.repeat) return;
+    const number = /^[1-4]$/.test(e.key) && $$('#flash-card-view [data-key]')[e.key-1];
+    // Enter and Space already press a focused button.
+    const go = ['Enter',' '].includes(e.key) && !e.target.closest('button,a') && $('.flash-actions .primary');
+    if (!number && !go) return;
+    e.preventDefault();
+    (number || go).click();
+  }
+  // Keep a full stop or comma on the same line as the short formula before it.
+  const flashText = text => inline(text).replace(/(\$(?:\\.|[^$\\]){1,24}\$)([.,;:?!)]+)/g,'<span class="flash-keep">$1$2</span>');
+  function renderFlash() {
+    const {subject:s,level:l,card,phase,options,picked,rated,cards} = flashRun;
+    const states = flashStates(s.id), n = flash.counts(cards,states,Date.now());
+    const head = `<div class="flash-head"><a class="icon-btn" href="#/flash" aria-label="Stop and see all subjects" title="Stop">${icon('x')}</a>
+      <div><strong>${escape(s.shortName)} ${l.toUpperCase()}</strong><small>${n.due} to review, ${n.fresh} new, ${n.today} done today</small></div>
+      <button type="button" class="icon-btn" data-action="flash-options" data-value="${s.id}" aria-label="Topics and difficulty" title="Topics and difficulty">${icon('sliders')}</button></div>`;
+    let body;
+    if (phase==='finished') {
+      body = `<div class="flash-body flash-finished"><h1 id="flash-question" tabindex="-1">${cards.length ? 'You’re up to date' : 'No questions here yet'}</h1>
+        <p>${cards.length ? `You have answered all ${count(cards.length)} you chose. The next one is due ${flashWhen(n.next)}.` : 'Choose more topics or another difficulty.'}</p></div>
+        <div class="flash-actions">${cards.length ? button('flash-more','Keep practising','','btn primary') : ''}
+          ${button('flash-options','Topics and difficulty','','btn'+(cards.length ? '' : ' primary'),s.id)}</div>`;
+    } else {
+      const name = subjects.topicsFor(s,l).flatMap(t=>t.subtopics).find(x=>x.code===card.code)?.name || card.code;
+      const right = phase==='done' && picked===card.o[0];
+      const known = phase!=='ask';
+      body = `<div class="flash-body"><div class="tags"><span class="pill t1">${escape(name)}</span><span class="pill pattern">${flashLevels[card.d]}</span>${card.l==='HL' ? '<span class="pill hl-badge">HL</span>' : ''}</div>
+        <h1 id="flash-question" tabindex="-1">${flashText(card.q)}</h1>
+        ${known ? `<div class="flash-answer" role="status">${phase==='done' ? `<strong class="${right?'right':'missed'}">${right ? 'Correct' : 'Not quite'}</strong>` : `<div class="flash-model">${flashText(card.a)}</div>`}
+          <p>${flashText(card.e)}</p>${phase==='done' ? `<small>${rated.rating===1 ? 'You will see this again in a few minutes.' : `Back ${flashWhen(rated.due)}.`}</small>` : ''}</div>` : ''}</div>
+        ${card.t==='choice' ? `<div class="options flash-options">${join(options,o=>{
+            const cls = !known ? '' : o===card.o[0] ? 'correct' : o===picked ? 'wrong' : 'other';
+            return `<button type="button" data-key data-action="flash-answer" data-value="${escape(o)}" class="${cls}" ${known?'disabled':''}><span>${inline(o)}</span>${cls==='correct'?icon('done'):cls==='wrong'?icon('x'):''}</button>`;
+          })}</div>` : ''}
+        <div class="flash-actions">${phase==='ask' && card.t==='recall' ? `<p>Think of the answer, then check it.</p>${button('flash-show','Show answer','','btn primary')}` : ''}
+          ${phase==='shown' ? `<div class="flash-rate">${join([[1,'Missed it'],[2,'Nearly'],[3,'Knew it']],([v,text])=>
+            `<button type="button" class="btn${v===3?' primary':''}" data-key data-action="flash-rate" data-value="${v}">${text}</button>`)}</div>` : ''}
+          ${phase==='done' ? `<div class="flash-rate">${right ? button('flash-guess','I guessed','','btn') : ''}${button('flash-next','Next','','btn primary')}</div>` : ''}</div>`;
+    }
+    $('#landing').innerHTML = `<div id="flash-card-view">${head}${body}</div>`;
+    renderMath($('#landing'));
+  }
+  // Signing in or another device can change the schedule. Never swap the question being answered.
+  function flashProgressChanged() {
+    if ($('#flash')) renderFlashHome();
+    else if (flashRun?.phase==='finished' && !$('#flash-dialog').open) nextFlash();
+  }
+
+  const flashDialog = $('#flash-dialog');
+  function openFlashOptions(subjectId) {
+    const s = subjects.get(subjectId), l = flashRun?.level || flashLevel(subjectId);
+    const course = flashCourse(subjectId,l), {topics,difficulty} = flashChoice(subjectId,l);
+    const numbers = new Map();
+    for (const c of course) numbers.set(c.code,(numbers.get(c.code)||0)+1);
+    const exam = mockTopics(subjectId,l);
+    const partOfMocks = [...numbers.keys()].filter(code=>exam.includes(code)).length;
+    const about = {1:'Core facts',2:'Connecting ideas',3:'Deeper theory and tougher reasoning'};
+    flashDialog.innerHTML = `<form id="flash-form" method="dialog" data-id="${subjectId}" data-l="${l}">
+      <div class="scope-head"><h2 id="flash-title">${escape(s.shortName)} ${l.toUpperCase()}</h2>
+        <button type="submit" class="icon-btn" value="cancel" formnovalidate aria-label="Close dialog">${icon('x')}</button></div>
+      <div class="scope-fields"><fieldset class="flash-difficulty"><legend>Difficulty</legend>${join([1,2,3],d=>
+        `<label class="mock-mode"><input type="checkbox" name="difficulty" value="${d}" ${difficulty.includes(d)?'checked':''}><span><strong>${flashLevels[d]}</strong><small>${about[d]}</small></span></label>`)}</fieldset>
+        <div class="picker-heading"><strong>Topics</strong>${button('flash-all','Select all','','btn link')}
+          ${partOfMocks && partOfMocks<numbers.size ? button('flash-mocks','Only my mocks','','btn link') : ''}${button('flash-none','Clear all','','btn link')}</div>
+        <div class="mock-tree">${join(subjects.topicsFor(s,l).map(t=>({...t,subtopics:t.subtopics.filter(x=>numbers.has(x.code))})).filter(t=>t.subtopics.length),topic=>
+          `<div class="picker-topic"><div><input type="checkbox" class="parent-check" aria-label="All of ${escape(topic.name)}">
+            <button type="button" data-action="expand-scope" aria-expanded="true">${topicLabel(topic)}${icon('down')}</button></div>
+            <div class="picker-subs">${join(topic.subtopics,x=>`<label><input type="checkbox" value="${escape(x.code)}" ${!topics || topics.includes(x.code)?'checked':''}>
+              <span>${escape(x.code)} ${escape(x.name)} ${hlBadge(x)}</span></label>`)}</div></div>`)}</div></div>
+      <div class="scope-foot"><output id="flash-count" aria-live="polite"></output><button type="submit" class="btn primary" value="save">Save</button></div></form>`;
+    updateFlashForm();
+    flashDialog.showModal();
+  }
+  function flashFormPicks() {
+    const boxes = $$('#flash-form .picker-subs input'), chosen = boxes.filter(box=>box.checked).map(box=>box.value);
+    return {topics:chosen.length===boxes.length ? null : chosen,difficulty:$$('#flash-form [name=difficulty]:checked').map(box=>+box.value)};
+  }
+  function flashFormChange(el) {
+    if (el.matches('.parent-check')) el.closest('.picker-topic').querySelectorAll('.picker-subs input').forEach(box=>{box.checked=el.checked;});
+    updateFlashForm();
+  }
+  function updateFlashForm() {
+    for (const el of $$('#flash-form .picker-topic')) {
+      const boxes = [...el.querySelectorAll('.picker-subs input')], n = boxes.filter(box=>box.checked).length;
+      const parent = el.querySelector('.parent-check');
+      parent.checked = n===boxes.length;
+      parent.indeterminate = n>0 && !parent.checked;
+    }
+    const {id,l} = $('#flash-form').dataset, {topics,difficulty} = flashFormPicks();
+    const n = flashCourse(id,l).filter(c=>(!topics || topics.includes(c.code)) && difficulty.includes(c.d)).length;
+    $('#flash-count').textContent = n ? count(n) : 'Choose a topic and a difficulty';
+    $('#flash-form [value=save]').disabled = !n;
+  }
+  // Focus would return to the options button, where Enter reopens the dialog instead of showing the answer.
+  flashDialog.addEventListener('close',()=>$('#flash-card-view #flash-question')?.focus({preventScroll:true}));
+  flashDialog.addEventListener('submit',event=>{
+    if (event.submitter?.value!=='save') return;
+    const {id,l} = $('#flash-form').dataset, picks = flashFormPicks();
+    saveFlashSettings(s=>{s.courses[id+'/'+l]=picks;});
+    if ($('#flash')) renderFlashHome();
+    else if (flashRun) {
+      const allowed = flashCards(id,l);
+      // Stay on the current question if it still belongs to the new choice.
+      if (flashRun.phase==='finished' || !allowed.some(c=>c.id===flashRun.card.id)) {flashRun.extra=false;nextFlash();}
+      else {flashRun.cards=allowed;renderFlash();}
+    }
+  });
+
   // A ruled surface between two turning pages, drawn without an image request.
   function folioArt() {
     const lines = Array.from({length:51},(_,i)=>{
@@ -1821,12 +2145,14 @@
     document.title = 'IBfolio · IB Diploma practice';
     $('#landing').innerHTML = `<section class="home-hero"></section>
       <section id="mocks-card"></section>
+      <section id="flash-card"></section>
       <section id="my-scopes"></section>
       <div class="catalog-title"><h2>Subjects</h2><label class="search">${icon('search')}<input type="search" id="subject-search" placeholder="Find a subject…" aria-label="Find a subject"></label></div>
       <div id="catalog"></div>`;
     $('#subject-search').oninput = renderCatalog;
     updateFeatured();
     renderMocksCard();
+    renderFlashCard();
     renderCatalog();
   }
   function renderCatalog() {
@@ -1973,12 +2299,12 @@
     subject = subjects.get(spec?.subject || id);
     level = spec?.level || (l==='hl'?'hl':'sl');
     ready=false;
-    document.body.classList.remove('open','focusing','collapsed');
+    document.body.classList.remove('open','focusing','collapsed','flashing');
     document.body.classList.toggle('home',!subject);
     if (subject) document.documentElement.dataset.accent=subject.accent;
     else delete document.documentElement.dataset.accent;
     document.documentElement.dataset.level=subject?level:'sl';
-    for (const dialog of $$('#viewer[open],#scope-dialog[open]')) dialog.close();
+    for (const dialog of $$('#viewer[open],#scope-dialog[open],#flash-dialog[open]')) dialog.close();
     practice=mock=focusRun=activeScope=null;
     problems=[];data=null;
     for (const id of ['landing','heading','switcher','syllabus','progress','scope-banner','filters','results']) $('#'+id).replaceChildren();
@@ -1986,6 +2312,8 @@
     $('#syllabus').scrollTop = 0;
     top();
     mocksOpen=false;
+    flashRun=null;
+    if (id==='flash') {flashPage(l,path.split('/')[3],version);return;}
     if (!subject) {
       if (id==='mocks-2027') mocksPage();
       else landing();

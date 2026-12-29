@@ -99,6 +99,7 @@ See [`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md) for the com
 ├── subjects.js                     # Canonical 8-subject registry (synced from data/subjects.json)
 ├── scopes.js                       # Compact custom study scope link codec & matcher
 ├── app.js                          # Routing, Landing Page, Subject Workspace, Custom Scopes, Mock Builder
+├── flash.js                        # Flash question schedule (spaced repetition), storage format & merging
 ├── sync.js                         # Optional Google Sign-In & Cloudflare D1 progress + scope link sync
 ├── styles.css                      # Light/dark + per-subject SL/HL theme tokens, responsive & print styles
 ├── _worker.js                      # Bundled Cloudflare Pages Worker (built from server/)
@@ -108,6 +109,7 @@ See [`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md) for the com
 │   ├── subjects.json               # Single source of truth for all 8 IB subjects
 │   ├── catalog.js/.json            # Lightweight landing-page problem counts
 │   ├── mocks-2027.js               # Hand-written topic lists for the Mocks 2027 page
+│   ├── flash/<subject-id>.json     # Hand-checked flash questions, by subtopic (see SCHEMA.md)
 │   ├── <subject-id>/               # Per-subject lazy-loaded bundle.js & all_problems.json
 │   └── bundle.js/.json             # Backwards-compatible Math AA bundle
 ├── compiled_batches/               # Per-subject validated JSON batches (plus legacy Math AA SL batches)
@@ -117,6 +119,7 @@ See [`IB_STUDY_PLATFORM_PLAYBOOK.md`](IB_STUDY_PLATFORM_PLAYBOOK.md) for the com
 ├── IB_STUDY_PLATFORM_PLAYBOOK.md   # Full 4-stage PDF → IBfolio conversion playbook & lessons learned
 ├── AGENT_GUIDE.md                  # Quick-start contributor & sub-agent ingestion guide
 ├── SCHEMA.md                       # Multi-subject Problem JSON schema & deployment contract
+├── tools/check_flash.cjs           # Validator for data/flash
 ├── server/                         # Cloudflare Worker source (worker.mjs), D1 schema & tests
 └── tests/                          # Client-side progress storage & upgrade tests
 ```
@@ -140,6 +143,12 @@ Pushes to `main` (excluding docs, `.github/CODEOWNERS`, `raw_batches/**`, and `t
 python build_bundle.py
 # Or for a single subject:
 python build_bundle.py --subject physics
+```
+
+### Check flash questions after editing them
+```bash
+node tools/check_flash.cjs        # format, codes, levels and ids
+node tests/flash.cjs --data       # the same, plus mock topic coverage and the schedule
 ```
 
 ### Optional: owner planner link

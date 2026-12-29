@@ -804,6 +804,65 @@ nav .mocks-tab:hover {color:var(--accent)}
 .mock-exams time {grid-row:span 2;font-variant-numeric:tabular-nums;font-weight:600}
 .mock-exams li span {color:var(--muted)}
 .mock-guest {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+/* Flash questions */
+#flash-card {margin-top:16px}
+.flash-subjects {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:16px}
+.flash-subjects>section {padding:20px}
+.flash-subject {display:flex;align-items:center;gap:12px;margin-bottom:14px}
+#landing .flash-subject h2 {flex:1;font-size:19px;margin:0}
+.flash-subject .subject-icon {width:38px;height:38px;border-radius:10px;flex:none}
+.flash-subject .subject-icon .icon {width:22px;height:22px}
+.flash-subjects p strong {color:var(--ink)}
+.flash-subjects small {color:var(--muted);font-size:12.5px}
+.flash-subjects .mock-actions .primary {flex:1}
+.flash-note {margin-top:20px;font-size:13px}
+/* The question sits at the top and the answers stay within reach of a thumb. */
+.flashing header,.flashing footer {display:none}
+.flashing main {padding:0 max(16px,env(safe-area-inset-left)) 0 max(16px,env(safe-area-inset-right));max-width:680px}
+#flash-card-view {display:flex;flex-direction:column;min-height:100dvh}
+.flash-head {position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:8px;margin:0 -8px;padding:calc(10px + env(safe-area-inset-top)) 0 10px;background:var(--canvas)}
+.flash-head>div {flex:1;min-width:0;text-align:center;font-size:14px;line-height:1.35}
+.flash-head small {display:block;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.flash-head .icon-btn {width:44px;height:44px;display:grid;place-items:center;color:var(--body)}
+.flash-body {flex:1;padding:14px 0 22px}
+.flash-body h1 {font-size:clamp(21px,5.6vw,27px);line-height:1.4;letter-spacing:-.4px;font-weight:650;margin-top:18px;overflow-wrap:anywhere}
+.flash-body h1:focus {outline:none}
+.flash-finished {display:flex;flex-direction:column;justify-content:center;text-align:center}
+.flash-finished p {font-size:16px;margin-top:10px}
+.flash-answer {margin-top:20px;padding:16px 18px;border-radius:12px;background:var(--surface);border:1px solid var(--line);overflow-wrap:anywhere}
+.flash-answer p {font-size:15.5px;line-height:1.55;color:var(--body)}
+.flash-answer small {display:block;margin-top:10px;font-size:13px;color:var(--muted)}
+.flash-answer .right {color:var(--teal-ink)}
+.flash-answer .missed {color:var(--coral)}
+.flash-model {font-size:18px;line-height:1.5;font-weight:600}
+.flash-actions {position:sticky;bottom:0;padding:12px 0 calc(16px + env(safe-area-inset-bottom));background:var(--canvas);display:grid;gap:10px}
+.flash-actions>p {text-align:center;margin:0}
+.flash-actions:empty {display:none}
+.flash-options {margin:0 0 16px}
+.flash-options:has(+.flash-actions:not(:empty)) {margin-bottom:0}
+.flash-keep {white-space:nowrap}
+.flash-options button {min-height:54px;padding:12px 16px;font-size:16px;line-height:1.4;background:var(--surface);touch-action:manipulation}
+.flash-options button:disabled {opacity:1}
+.flash-options span {min-width:0;overflow-wrap:anywhere}
+.flash-options .correct {color:var(--teal-ink);background:var(--teal-bg);border-color:var(--teal-ink)}
+.flash-options .wrong {color:var(--coral);background:var(--coral-bg);border-color:var(--coral)}
+.flash-options .other,.flash-options .other:hover {color:var(--subtle);border-color:var(--line);background:var(--surface)}
+/* A phone keeps the hover style on whatever was tapped last, which would mark an option on the next question. */
+@media(hover:none) {
+  .flash-options button:not(:disabled):hover {border-color:var(--line);background:var(--surface)}
+  .flash-options button:not(:disabled):active {border-color:var(--accent);background:var(--inset)}
+}
+.flash-actions .btn {min-height:52px;font-size:16px;touch-action:manipulation}
+.flash-rate {display:flex;gap:10px}
+.flash-rate .btn {flex:1;padding-inline:8px}
+#flash-dialog {width:min(94vw,560px);background:var(--surface);color:var(--ink);border:1px solid var(--line);padding:0;box-shadow:0 22px 80px #0003}
+#flash-form {display:flex;flex-direction:column;max-height:88dvh}
+.flash-difficulty {display:grid;gap:8px}
+.flash-difficulty legend {font-size:14px;font-weight:650;margin-bottom:8px}
+.flash-difficulty small {display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+#flash-form input {width:19px;height:19px;margin:0;accent-color:var(--accent);flex:none;cursor:pointer}
+#flash-form .picker-subs label {padding:9px 0;font-size:14px}
+#flash-count {margin-right:auto;font-size:13px;font-weight:600;color:var(--muted)}
 @media(max-width:1100px) {
   nav button,nav .mocks-tab {font-size:13px;gap:5px}
   .subject-grid:has(>:nth-child(3)) {gap:12px}

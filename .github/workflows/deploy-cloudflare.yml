@@ -92,7 +92,7 @@ jobs:
           mkdir -p dist/data dist/assets/pages
 
           # Copy root production files per SCHEMA.md
-          cp index.html privacy.html app.js styles.css sync.js subjects.js scopes.js \
+          cp index.html privacy.html app.js styles.css sync.js subjects.js scopes.js flash.js \
              _worker.js _routes.json _headers dist/
 
           # Copy compiled data/ excluding any .gitkeep

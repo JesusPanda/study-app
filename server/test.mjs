@@ -67,6 +67,13 @@ assert.equal(scopeState.marks['scope.sc_1'].value,scopeToken);
 assert.equal(scopeState.marks['scope.sc_2'].value,scopeToken);
 const scopeDeleted=await (await write([edit('scope.sc_1',false,Date.now()+200)])).json();
 assert.equal(scopeDeleted.marks['scope.sc_1'].value,false);
+// Flash schedules merge question by question, whatever order the devices send them in.
+const flashKey='flash.math-aa.SL_1.1';
+await write([edit(flashKey,'1.6e.5w.a0.2s;2.6e.5w.a0.2s')]);
+const flashState=await (await write([edit(flashKey,'2.zz.5w.b0.2s;3.6e.5w.b0.2s',5),edit(flashKey,'1.1.1.9.1')])).json();
+assert.equal(flashState.marks[flashKey].value,'1.6e.5w.a0.2s;2.zz.5w.b0.2s;3.6e.5w.b0.2s');
+for (const value of [true,false,'','x','1.1.1.1','1.1.1.1.1;'.repeat(3),'1.1.1.1.1;'.repeat(2000)+'1.1.1.1.1']) assert.equal((await write([edit(flashKey,value)])).status,400);
+assert.equal((await write([edit('flash.nodot','1.1.1.1.1')])).status,400);
 for (const value of ['unknown/sl','physics/x','ess/x','math-aa/sl?scope=test',true,['biology/sl']]) {
   assert.equal((await write([edit('lastCourse',value)])).status,400);
 }
