@@ -26,6 +26,9 @@ const validScopeKey = key => typeof key === 'string' && /^scope\.[A-Za-z0-9._-]{
 const validFlashKey = key => typeof key === 'string' && /^flash\.[a-z-]{1,32}\.[A-Za-z0-9._-]{1,32}$/.test(key);
 const validFlash = value => typeof value === 'string' && value.length <= 16000 &&
   /^[1-9a-z][0-9a-z]?(\.[0-9a-z]{1,7}){4}(;[1-9a-z][0-9a-z]?(\.[0-9a-z]{1,7}){4})*$/.test(value);
+// Exam question results: one short text per question. study/review.js describes the format.
+const validReviewKey = key => typeof key === 'string' && /^review\.[A-Za-z0-9._-]{1,128}$/.test(key);
+const validReview = value => typeof value === 'string' && /^[2-7](\.[0-9a-z]{1,7}){4}$/.test(value);
 // Keep the latest answer to each question, whichever device it came from.
 export function mergeFlash(a,b) {
   const rows = value => value ? value.split(';').map(row => [row.slice(0,row.indexOf('.')),row]) : [];
@@ -43,6 +46,8 @@ function validEdit(edit) {
     ? typeof edit.value==='string' && /^(math-aa|math-ai|physics|chemistry|biology|ess|economics|business-management)\/(sl|hl)$/.test(edit.value)
     : validFlashKey(edit.key)
     ? validFlash(edit.value)
+    : validReviewKey(edit.key)
+    ? validReview(edit.value)
     : validScopeKey(edit.key)
     ? (edit.value === false || (typeof edit.value === 'string' && edit.value.length > 0 && edit.value.length <= 512))
     : (validFlagKey(edit.key) && typeof edit.value === 'boolean');

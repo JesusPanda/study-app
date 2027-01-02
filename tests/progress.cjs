@@ -76,7 +76,8 @@ async function checkFilters(browser) {
   assert.equal(await resultCount(),activePhysics.filter(q=>q.level==='HL').length+' questions');
   await choice(p,'levelFilter','sl').check();
   assert.equal(await resultCount(),activePhysics.length+' questions');
-  // Era toggle: 2025+ only vs Pre-2025 vs All years
+  // Era toggle: 2025+ only vs Pre-2025 vs All years. It sits in the sidebar, which narrow screens hide.
+  await p.setViewportSize({width:1280,height:900});
   await p.locator('[data-action=era][data-value=current]').click();
   assert.equal(await resultCount(),activePhysics.filter(q=>q.syllabus==='2025').length+' questions');
   await p.locator('[data-action=era][data-value=legacy]').click();

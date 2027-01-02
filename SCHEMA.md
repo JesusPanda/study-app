@@ -37,8 +37,8 @@ For ESS, the compiler uses 9 as an internal key for the unnumbered HL lenses gro
 ## Cloudflare Pages & Worker Deployment
 
 - Source Worker: `server/worker.mjs` (compiled to `../_worker.js` via `cd server && npm ci && npm run build`).
-- Supports `saved.*`, `done.*` (boolean), `scope.*` (compact token string ≤ 512 chars or `false` deletion tombstone) and `flash.*` (packed flash question progress, merged per question), up to 25,000 keys per account.
-- Deploy all static frontend files (`index.html`, `privacy.html`, `app.js`, `styles.css`, `sync.js`, `subjects.js`, `scopes.js`, `flash.js`, `data/**`, `assets/pages/**`) plus `_worker.js`, `_routes.json`, and `_headers`.
+- Supports `saved.*`, `done.*` (boolean), `scope.*` (compact token string ≤ 512 chars or `false` deletion tombstone) `flash.*` (packed flash question and drill progress, merged per question) and `review.*` (one packed exam question result), up to 25,000 keys per account.
+- Deploy all static frontend files (`index.html`, `privacy.html`, `app.js`, `styles.css`, `sync.js`, `subjects.js`, `scopes.js`, `flash.js`, `study/**`, `data/**`, `assets/pages/**`) plus `_worker.js`, `_routes.json`, and `_headers`.
 
 ## Flash Questions
 
@@ -67,6 +67,46 @@ Flash questions (`#/flash`) are short theory questions answered on a phone witho
 - To add a subject, create its file, then add its id to `subjects` in `flash.js`. The server accepts the key without changes if the subject and codes follow the existing pattern.
 - Run `node tools/check_flash.cjs` and `node tests/flash.cjs` afterwards. The validator checks the format, not whether an answer is right. Have someone (or another model) answer every question without seeing the key and look at each disagreement.
 - Progress is packed per subtopic under `flash.<subject-id>.<code>` (spaces become `_`). The format and the merge rule live in `flash.js` and are repeated in `server/worker.mjs`, so change both together.
+
+## Question Results
+
+Every exam question can record how it went. Results live under `review.<progressId>` as one packed row, described in `study/review.js`, and sync like bookmarks (the newest one wins). `server/worker.mjs` checks the same format, so change both together.
+
+## Study Pages
+
+`study/` holds pages that plug into `app.js` without touching it. Each file registers `window.IBfolioPages.<route>` and answers to `#/<route>/...`:
+
+| Member | Meaning |
+| :--- | :--- |
+| `title` | Used for the browser tab. |
+| `init(kit)` | Called once. `kit` (end of `app.js`) holds everything the page may use. |
+| `open(args,query,current)` | Draw the page. `args` are the path pieces after the route. After every `await`, stop if `current()` is false. |
+| `action(name,value,button)` | A click on `data-action="<route>-<name>"`. |
+| `change(el)`, `input(el)`, `key(event)` | Form changes, typing and key presses on the page. |
+| `progressChanged()` | Another device, tab or sign-in changed saved progress. Never swap a question being answered. |
+| `close()` | The student left. Stop timers. |
+
+## Drills
+
+Drills (`#/drills`) practise one exam skill at a time. Each subject has `data/drills/<subject-id>.json`, shaped like a flash file: `{"subject":"biology","topics":{"B2.1":[ ...one drill per line... ]}}`. They are original, never copied from past papers or markschemes.
+
+Every drill has `n`, `l`, `d` and `k` exactly as flash questions do (**`n` is permanent**), plus `t` (type), `g` (skill), `q` (question) and `e` (explanation).
+
+| `t` | Extra fields | What the student does |
+| :--- | :--- | :--- |
+| `pick` | `o`: 3 or 4 options, **right one first** | Taps one. The app shuffles them. |
+| `mistake` | `lines`: 3 to 8 lines of working, `bad`: position of the first wrong line (from 0), `fix`: that line corrected | Taps the wrong line. |
+| `order` | `steps`: 3 to 7, in the right order | Puts shuffled steps in order. Only one order may be right. |
+| `label` | `fig`, `labels`: label 1 first, optional `x`: 1 to 4 wrong labels | Matches names to the numbers on the figure. |
+| `check` | `points`: 2 to 10 things a good answer has; optional `fig` (model diagram), `minutes`, `marks` | Answers on paper, then ticks the points they had. |
+| `number` | `gen`: a generator in `study/numbers.js`; no `q` or `e` | Types a number. New values every time. |
+
+`g` is one of `method`, `mistake`, `equation`, `predict`, `facts`, `order`, `label`, `answer`, `diagram`, `chain`, `essay`, `numbers`.
+
+Figures are original SVG files in `data/drills/fig/<fig>.svg`, drawn for a white background, with a `viewBox`, plain text and no scripts or links. For `label`, number each part with a visible marker that carries `data-mark="1"`, `data-mark="2"` and so on.
+
+- Progress is packed like flash progress, under `flash.drill-<subject-id>.<code>`, so the server needs no change for a new subject.
+- Run `node tools/check_drills.cjs` and `node tests/drills.cjs` afterwards, and have every new drill answered blind by a second model or person.
 
 ## Problem Object Schema
 

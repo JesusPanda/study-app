@@ -51,17 +51,17 @@ window.IBfolioFlash = (() => {
   }
   // A steady spread per question stops everything learned together from coming back on one day.
   const spread = n => (n*0.6180339887)%1;
-  function interval(s,n,now,exam) {
-    let days = clamp(Math.round(s/factor*(retention**(-1/w[20])-1)),1,365);
+  function interval(s,n,now,exam,target=retention) {
+    let days = clamp(Math.round(s/factor*(target**(-1/w[20])-1)),1,365);
     if (days>2) days = Math.round(days*(0.9+0.2*spread(n)));
     // Bring a question back at least once more before the exam, over the second half of the time left.
     const left = exam ? daysBetween(now,exam)-1 : 0;
     if (left>0 && days>left) days = Math.max(1,Math.round(left*(0.5+0.5*spread(n))));
     return days;
   }
-  function review(state,rating,n,now,exam) {
+  function review(state,rating,n,now,exam,target) {
     const next = memory(state,rating,now);
-    return {...next,last:now,due:rating===1 ? now+retry : addDays(now,interval(next.s,n,now,exam))};
+    return {...next,last:now,due:rating===1 ? now+retry : addDays(now,interval(next.s,n,now,exam,target))};
   }
 
   // Saved form: one text per subtopic, "number.stability.difficulty.last.wait" in base 36 joined by ";".
@@ -153,5 +153,5 @@ window.IBfolioFlash = (() => {
     }
     return out;
   }
-  return {subjects,review,interval,recallChance,daysBetween,dayStart,pack,unpack,merge,isPacked,key,isKey,pick,counts};
+  return {subjects,review,interval,recallChance,daysBetween,dayStart,addDays,pack,unpack,merge,isPacked,key,isKey,pick,counts};
 })();

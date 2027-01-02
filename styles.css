@@ -863,11 +863,15 @@ nav .mocks-tab:hover {color:var(--accent)}
 #flash-form input {width:19px;height:19px;margin:0;accent-color:var(--accent);flex:none;cursor:pointer}
 #flash-form .picker-subs label {padding:9px 0;font-size:14px}
 #flash-count {margin-right:auto;font-size:13px;font-weight:600;color:var(--muted)}
+/* Flash questions stay one tap away in the sidebar and on the Practice page. */
+@media(max-width:1400px) {
+  nav .mocks-tab.extra {display:none}
+}
 @media(max-width:1100px) {
   nav button,nav .mocks-tab {font-size:13px;gap:5px}
   .subject-grid:has(>:nth-child(3)) {gap:12px}
 }
-@media(min-width:931px) and (max-width:1030px) {
+@media(min-width:741px) and (max-width:1250px) {
   nav button span[data-icon],nav .mocks-tab span[data-icon] {display:none}
   header {padding-inline:18px}
 }
@@ -942,3 +946,10 @@ nav .mocks-tab:hover {color:var(--accent)}
   .home-hero span {display:block;margin-left:0}
 }
 @media(prefers-reduced-motion:reduce) {button {transition:none}}
+/* How an exam question went */
+.result-row {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.result-row>span {font-size:13.5px;font-weight:600;margin-right:4px}
+.result-row small {flex-basis:100%;color:var(--muted);font-size:12.5px}
+.result-row .btn[aria-pressed=true] {border-color:var(--accent);background:var(--tint)}
+.result-note {margin-top:12px;font-size:13px;color:var(--muted)}
+#today-card:not(:empty) {margin-top:22px}

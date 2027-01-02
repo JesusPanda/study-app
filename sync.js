@@ -1,10 +1,10 @@
 // Guest mode works independently of this module, Google and Cloudflare.
-// Syncs bookmarks, completed questions, flash question schedules, compact scope links and the last course.
+// Syncs bookmarks, completed questions, flash question schedules, exam question results, compact scope links and the last course.
 window.setupMathfolioSync = function(guest,display) {
   'use strict';
   if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
   const $ = sel => document.querySelector(sel);
-  const flash = window.IBfolioFlash;
+  const flash = window.IBfolioFlash, review = window.IBfolioReview;
   const accountButton = document.createElement('button');
   accountButton.id = 'account-button';
   accountButton.className = 'btn soft';
@@ -18,7 +18,7 @@ window.setupMathfolioSync = function(guest,display) {
     <form method="dialog"><h2 id="account-title">Sync your progress</h2>
       <button class="icon-btn" aria-label="Close account window">×</button></form>
     <div id="guest-options">
-      <p>Use Google to sync bookmarks, completed questions, flash question progress, custom study scopes and your last subject and level across devices. Your theme stays in this browser.</p>
+      <p>Use Google to sync bookmarks, completed questions, question results, flash question progress, custom study scopes and your last subject and level across devices. Your theme stays in this browser.</p>
       <label id="merge-label"><input type="checkbox" id="merge-guest">Include this browser’s guest progress &amp; custom scopes</label>
       <div id="google-button"></div>
       <button class="btn" id="login-retry" hidden>Try again</button>
@@ -111,9 +111,10 @@ window.setupMathfolioSync = function(guest,display) {
     const {account,label}=data;
     const prefix='mathfolio.outbox.v1.'+account+'.';
     let revision=data.revision, base=data.marks, visible={}, busy=false, timer, lastTime=0;
-    let scopesSupported=true, courseSupported=true, flashSupported=true;
+    let scopesSupported=true, courseSupported=true, flashSupported=true, reviewSupported=true;
     const canSend = edit => (courseSupported || edit.key!=='lastCourse') &&
-      (scopesSupported || !edit.key.startsWith('scope.')) && (flashSupported || !isFlash(edit.key));
+      (scopesSupported || !edit.key.startsWith('scope.')) && (flashSupported || !isFlash(edit.key)) &&
+      (reviewSupported || !edit.key.startsWith('review.'));
     // A flash schedule is merged question by question, so an older copy never hides a newer answer.
     const isFlash = key => key.startsWith('flash.');
     const combine = (old,edit) => isFlash(edit.key) && old ?
@@ -219,6 +220,11 @@ window.setupMathfolioSync = function(guest,display) {
           busy=false;
           return flush();
         }
+        if (error.status===400 && reviewSupported && edits.some(e=>e.key.startsWith('review.'))) {
+          reviewSupported=false;
+          busy=false;
+          return flush();
+        }
         if (error.status===401) {
           asGuest('Session ended. Sign in again to sync pending changes.');
           await checkSession();
@@ -240,6 +246,8 @@ window.setupMathfolioSync = function(guest,display) {
     };
     const flashEntries=()=>Object.fromEntries(Object.entries(visible)
       .filter(([k,entry])=>isFlash(k) && flash.isPacked(entry?.value)).map(([k,entry])=>[k.slice(6),entry.value]));
+    const reviewEntries=()=>Object.fromEntries(Object.entries(visible)
+      .filter(([k,entry])=>k.startsWith('review.') && review.isPacked(entry?.value)).map(([k,entry])=>[k.slice(7),entry.value]));
     const store={
       account,label,flush,show,pending:()=>queue.size,
       read(){ loadQueue(); project(); },
@@ -256,6 +264,9 @@ window.setupMathfolioSync = function(guest,display) {
       deleteScope:id=>enqueue('scope.'+id,false),
       getFlash:flashEntries,
       setFlash:(id,value)=>enqueue('flash.'+id,value),
+      getReview:id=>visible['review.'+id]?.value,
+      getReviews:reviewEntries,
+      setReview:(id,value)=>enqueue('review.'+id,value),
       notice:()=>localOnly.size ? 'Some changes are only in this tab until sync succeeds.' : '',
       unavailable:()=>localOnly.size>0,
       backup(){
@@ -265,6 +276,8 @@ window.setupMathfolioSync = function(guest,display) {
         if (Object.keys(scopes).length) out.scopes=scopes;
         const cards=flashEntries();
         if (Object.keys(cards).length) out.flash=cards;
+        const results=reviewEntries();
+        if (Object.keys(results).length) out.review=results;
         return out;
       },
       restore(file,seed=false) {
@@ -292,6 +305,12 @@ window.setupMathfolioSync = function(guest,display) {
           const old=visible['flash.'+id]?.value;
           if (flash.merge(old,value)===flash.merge(old)) continue;
           enqueue('flash.'+id,value,seed);
+          added++;
+        }
+        for (const [id,value] of Object.entries(file.review || {})) {
+          const key='review.'+id, old=visible[key]?.value;
+          if (!/^[A-Za-z0-9._-]{1,128}$/.test(id) || !review.isPacked(value) || (old && review.unpack(old).last>=review.unpack(value).last)) continue;
+          enqueue(key,value,seed);
           added++;
         }
         return added;
@@ -375,7 +394,8 @@ window.setupMathfolioSync = function(guest,display) {
     dialog.showModal();
     if (!active) {
       const guestScopes = Object.keys(guest.getScopes?.() || {}).length;
-      $('#merge-label').hidden=!(guest.size('saved')+guest.size('done')+guestScopes+Object.keys(guest.getFlash?.() || {}).length);
+      $('#merge-label').hidden=!(guest.size('saved')+guest.size('done')+guestScopes+Object.keys(guest.getFlash?.() || {}).length+
+        Object.keys(guest.getReviews?.() || {}).length);
       $('#merge-guest').checked=!read(importedKey);
       startLogin();
     }
