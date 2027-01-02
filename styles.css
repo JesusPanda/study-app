@@ -306,6 +306,12 @@ p {color:var(--muted);font-size:14px;margin-top:5px}
 .saved[aria-pressed=true] {color:var(--accent)}
 .saved[aria-pressed=true] .icon {fill:var(--accent)}
 .done[aria-pressed=true] {color:var(--green);background:var(--tint)}
+.ticks {display:flex;align-items:center}
+.ticks .done[aria-pressed=true] {width:auto;min-width:34px;padding-inline:7px;display:flex;align-items:center;justify-content:center;gap:4px}
+.times {font-size:13px;font-variant-numeric:tabular-nums}
+.times:empty,.ticks [hidden] {display:none}
+.icon-btn.small {width:28px}
+.icon-btn.small .icon {width:15px;height:15px}
 .tags {margin-top:14px;gap:8px;flex-wrap:wrap}
 .pill,.mark {display:inline-block;font-size:12px;line-height:1.5;padding:4px 9px;font-weight:550;border-radius:6px;overflow-wrap:anywhere}
 .pattern {color:var(--muted);background:var(--inset)}

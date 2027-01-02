@@ -29,6 +29,9 @@ const validFlash = value => typeof value === 'string' && value.length <= 16000 &
 // Exam question results: one short text per question. study/review.js describes the format.
 const validReviewKey = key => typeof key === 'string' && /^review\.[A-Za-z0-9._-]{1,128}$/.test(key);
 const validReview = value => typeof value === 'string' && /^[2-7](\.[0-9a-z]{1,7}){4}$/.test(value);
+// How many times a question was ticked.
+const validTimesKey = key => typeof key === 'string' && /^times\.[A-Za-z0-9._-]{1,128}$/.test(key);
+const validTimes = value => Number.isInteger(value) && value>=0 && value<=999;
 // Keep the latest answer to each question, whichever device it came from.
 export function mergeFlash(a,b) {
   const rows = value => value ? value.split(';').map(row => [row.slice(0,row.indexOf('.')),row]) : [];
@@ -46,6 +49,8 @@ function validEdit(edit) {
     ? typeof edit.value==='string' && /^(math-aa|math-ai|physics|chemistry|biology|ess|economics|business-management)\/(sl|hl)$/.test(edit.value)
     : validFlashKey(edit.key)
     ? validFlash(edit.value)
+    : validTimesKey(edit.key)
+    ? validTimes(edit.value)
     : validReviewKey(edit.key)
     ? validReview(edit.value)
     : validScopeKey(edit.key)

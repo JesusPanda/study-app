@@ -72,6 +72,10 @@ Flash questions (`#/flash`) are short theory questions answered on a phone witho
 
 Every exam question can record how it went. Results live under `review.<progressId>` as one packed row, described in `study/review.js`, and sync like bookmarks (the newest one wins). `server/worker.mjs` checks the same format, so change both together.
 
+## Times Done
+
+The tick on a question counts how many times it was done. `done.<progressId>` says whether it is ticked at all, and `times.<progressId>` holds the number (0 to 999). The number is only saved once it passes 1, so a tick without a number means once. Both sync like bookmarks, and `server/worker.mjs` checks the number. Recording a result adds one tick, unless that attempt was already ticked by hand.
+
 ## Study Pages
 
 `study/` holds pages that plug into `app.js` without touching it. Each file registers `window.IBfolioPages.<route>` and answers to `#/<route>/...`:

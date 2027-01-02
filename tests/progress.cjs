@@ -201,7 +201,7 @@ async function restore(p,buffer,expected) {
     assert.equal(await a.locator('[data-id=renamed] .done').getAttribute('aria-pressed'),'true');
     problems = bank.problems;
     await a.reload();
-    await act(a,'saved'); await act(a,'done');
+    await act(a,'saved'); await act(a,'done-less');
     await a.reload();
     await totals(a,1,1);
     assert.equal(await btn(a,'done').getAttribute('aria-pressed'),'false');

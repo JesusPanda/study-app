@@ -112,6 +112,7 @@
     down:'M6 9l6 6 6-6', right:'M9 6l6 6-6 6', back:'M19 12H5m7-7-7 7 7 7',
     search:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5',
     sort:'M8 20V4m-4 4 4-4 4 4M16 4v16m-4-4 4 4 4-4',
+    minus:'M5 12h14',
     reset:'M3 11a9 9 0 1 1 2 7M3 5v6h6',
     print:'M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1',
     calc:'M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2zM8 6h8v3H8zM8 13h.2M12 13h.2M16 13h.2M8 17h.2M12 17h.2M16 17h.2',
@@ -190,18 +191,23 @@
     const kinds = ['saved','done'];
     const validId = id => typeof id === 'string' && /^[A-Za-z0-9._-]{1,128}$/.test(id);
     const pending = new Map();
-    const blank = () => ({saved:new Set(), done:new Set(), scope:new Map(), flash:new Map(), review:new Map(), lastCourse:''});
+    const blank = () => ({saved:new Set(), done:new Set(), times:new Map(), scope:new Map(), flash:new Map(), review:new Map(), lastCourse:''});
     let marks = blank();
     let warning = '';
 
     function apply(target, key, value) {
       if (key===prefix+'lastCourse') {target.lastCourse=value;return;}
-      const match = /^(saved|done|scope|flash|review)\.(.+)$/.exec(key.slice(prefix.length));
+      const match = /^(saved|done|times|scope|flash|review)\.(.+)$/.exec(key.slice(prefix.length));
       if (!match || !validId(match[2])) return;
       const [,kind,id] = match;
       if (kind === 'flash') {
         if (flash.isKey(id) && flash.isPacked(value)) target.flash.set(id,flash.merge(target.flash.get(id),value));
         else warning = 'Some flash question progress could not be read.';
+        return;
+      }
+      if (kind === 'times') {
+        if (/^\d{1,3}$/.test(value)) target.times.set(id,+value);
+        else warning = 'Some saved progress could not be read.';
         return;
       }
       if (kind === 'review') {
@@ -278,9 +284,19 @@
 
     const setReview = (id,value) => persist(prefix+'review.'+id,value);
 
+    // A ticked question without a number was done once.
+    const times = id => marks.done.has(id) ? Math.max(1,marks.times.get(id) || 1) : 0;
+    function setTimes(id,n) {
+      n = Math.min(999,Math.max(0,n));
+      if (n>1 || marks.times.has(id)) persist(prefix+'times.'+id,String(n));
+      if (marks.done.has(id)!==n>0) set('done',id,n>0);
+    }
+
     function backup() {
       read();
       const file = {format:'mathfolio-progress',version:1,saved:[...marks.saved],done:[...marks.done]};
+      const counts = file.done.filter(id=>times(id)>1).map(id=>[id,times(id)]);
+      if (counts.length) file.times = Object.fromEntries(counts);
       if (marks.scope.size) file.scopes = Object.fromEntries(marks.scope);
       if (marks.flash.size) file.flash = Object.fromEntries(marks.flash);
       if (marks.review.size) file.review = Object.fromEntries(marks.review);
@@ -292,6 +308,13 @@
           !kinds.every(k => Array.isArray(file[k]) && file[k].every(validId))) throw Error();
       read();
       let added = 0;
+      // Keep the larger number. A question that is new here is counted with its tick below.
+      const ticked = new Set(file.done);
+      for (const [id,n] of Object.entries(file.times || {})) {
+        if (!ticked.has(id) || !Number.isInteger(n) || n>999 || n<=Math.max(1,times(id))) continue;
+        if (marks.done.has(id)) added++;
+        persist(prefix+'times.'+id,String(n));
+      }
       for (const kind of kinds) for (const id of file[kind]) {
         if (marks[kind].has(id)) continue;
         set(kind,id,true);
@@ -331,7 +354,7 @@
       setFlash,
       getReview: id => marks.review.get(id),
       getReviews: () => Object.fromEntries(marks.review),
-      setReview,
+      setReview, times, setTimes,
       has: (kind,id) => marks[kind].has(id),
       size: kind => marks[kind].size,
       relevant: key => key === null || key.startsWith(prefix) || kinds.some(k => key === 'mathfolio.' + k),
@@ -706,6 +729,31 @@
     const active = flags[key].has(p.id);
     return `<button class="icon-btn ${key}" data-action="${key}" aria-label="${label}" title="${label}" aria-pressed="${active}">${icon(symbol)}</button>`;
   }
+  // The tick counts how many times a question was done. The small buttons take one off or clear it.
+  function ticks(p) {
+    const n = progress.times(progressId(p)), label = tickLabel(n);
+    return `<span class="ticks"><button class="icon-btn done" data-action="done" aria-label="${label}" title="${label}" aria-pressed="${n>0}">${icon('done')}<span class="times" aria-hidden="true">${n || ''}</span></button>
+      <button class="icon-btn small" data-action="done-less" aria-label="Take one off" title="Take one off" ${n ? '' : 'hidden'}>${icon('minus')}</button>
+      <button class="icon-btn small" data-action="done-reset" aria-label="Reset to zero" title="Reset to zero" ${n>1 ? '' : 'hidden'}>${icon('reset')}</button></span>`;
+  }
+  const tickLabel = n => n ? `Done ${n===1 ? 'once' : n+' times'}. Add one more` : 'Mark done';
+  function refreshTools() {
+    for (const article of $$('article[data-id]')) {
+      const p = byId.get(article.dataset.id), saved = article.querySelector('.tools .saved'), done = article.querySelector('.tools .done');
+      if (!p || !saved || !done) continue;
+      saved.setAttribute('aria-pressed',flags.saved.has(p.id));
+      const n = progress.times(progressId(p));
+      done.setAttribute('aria-pressed',n>0);
+      done.title = tickLabel(n);
+      done.setAttribute('aria-label',done.title);
+      done.querySelector('.times').textContent = n || '';
+      const less = article.querySelector('[data-action=done-less]'), reset = article.querySelector('[data-action=done-reset]');
+      const focused = document.activeElement;
+      less.hidden = !n;
+      reset.hidden = n<2;
+      if (focused===less && !n || focused===reset && n<2) done.focus({preventScroll:true});
+    }
+  }
   function figures(p, printing) {
     if (!p.diagramImages?.length) return '';
     const images = join(p.diagramImages, (src,i) => {
@@ -758,7 +806,9 @@
     drawer.rated = review.rate(drawer.before,{rating,sure},id,Date.now(),flashExam(subject.id,level,p.subtopic));
     drawers.set(p.id,drawer);
     progress.setReview(id,review.pack(drawer.rated));
-    if (!progress.has('done',id)) progress.set('done',id,true);
+    // One attempt is one tick, unless it was already ticked by hand.
+    if (!drawer.ticked) progress.setTimes(id,progress.times(id)+1);
+    drawer.ticked = true;
     updateProgress();
     return drawer.rated;
   }
@@ -811,7 +861,7 @@
         <h3>${escape(p.source)}</h3>
         <div class="metadata"><span class="calculator">${icon(subject.hasCalculatorToggle?'calc':'file')}${escape(subjects.badgeFor(subject,p))}</span>
           <b>[${count(p.marks,'mark')}]</b></div>
-        <div class="tools">${toggle(p,'saved','save','Bookmark')}${toggle(p,'done','done','Mark done')}</div>
+        <div class="tools">${toggle(p,'saved','save','Bookmark')}${ticks(p)}</div>
       </div>
       <div class="tags">${hlBadge(p)}${tag(p)}<span class="pill pattern">${math(p.archetype)}</span>${eraBadge(p)}</div>
       ${prompt(p)}<div class="solution">${solution(p)}</div></article>`;
@@ -1115,8 +1165,7 @@
     $('#progress-warning').textContent = progress.notice();
     if (openPage) {
       readFlags();
-      for (const btn of $$('#landing article .tools [data-action]'))
-        btn.setAttribute('aria-pressed',flags[btn.dataset.action]?.has(btn.closest('article').dataset.id) || false);
+      refreshTools();
       openPage.progressChanged?.();
       return;
     }
@@ -1139,19 +1188,14 @@
     const changed = readFlags();
     const hidden = progress.size('saved') + progress.size('done') - flags.saved.size - flags.done.size;
     $('#backup-hidden').textContent = hidden ? `Backups also include ${count(hidden,'mark')} for questions outside this edition.` : '';
+    refreshTools();
     if (!changed.size && !scopesChanged) return;
     if (scopesChanged) {
       scopeBanner();
       if (mode==='mock' && building) {results();return;}
     }
     if (changed.has(scope) && mode !== 'mock' && !practice && !focusRun) results();
-    else {
-      sidebar();
-      for (const btn of $$('#results article .tools [data-action]')) {
-        const kind = btn.dataset.action;
-        if (changed.has(kind)) btn.setAttribute('aria-pressed',flags[kind].has(btn.closest('article').dataset.id));
-      }
-    }
+    else sidebar();
   }
 
   function setupProgress() {
@@ -1160,7 +1204,7 @@
       <dialog id="backups" aria-labelledby="backup-title">
         <form method="dialog"><h2 id="backup-title">Back up &amp; restore</h2>
           <button class="icon-btn" aria-label="Close backup window">${icon('x')}</button></form>
-        <p>Bookmarks, completed questions, question results, flash question progress and study scopes are saved in this browser on this device. Download a copy before clearing site data or switching browsers.</p>
+        <p>Bookmarks, completed questions and how many times you did them, question results, flash question progress and study scopes are saved in this browser on this device. Download a copy before clearing site data or switching browsers.</p>
         <p id="backup-hidden"></p>
         <button class="btn primary" data-action="download">Download backup</button>
         <hr>
@@ -1496,9 +1540,19 @@
         filters.archetype = '';
         refresh(); closeSidebar(); break;
       case 'page': page = +v; results(); top(); break;
-      case 'saved': case 'done':
-        progress.set(action,progressId(p),!flags[action].has(p.id));
+      case 'saved':
+        progress.set('saved',progressId(p),!flags.saved.has(p.id));
         updateProgress(); break;
+      case 'done': case 'done-less': case 'done-reset': {
+        const id = progressId(p), n = progress.times(id);
+        if (action==='done-reset' && !confirm(`Reset this question from ${n} times done to zero?`)) break;
+        const drawer = drawers.get(p.id) || {shown:0,answer:false};
+        // After a tick by hand, rating the same attempt does not count it again.
+        if (!drawer.rated) drawer.ticked = action==='done';
+        drawers.set(p.id,drawer);
+        progress.setTimes(id,action==='done' ? n+1 : action==='done-less' ? n-1 : 0);
+        updateProgress(); break;
+      }
       case 'backups':
         $('#backups [role=status]').textContent = progress.notice();
         $('#backups').showModal(); break;

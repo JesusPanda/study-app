@@ -74,6 +74,8 @@ const flashState=await (await write([edit(flashKey,'2.zz.5w.b0.2s;3.6e.5w.b0.2s'
 assert.equal(flashState.marks[flashKey].value,'1.6e.5w.a0.2s;2.zz.5w.b0.2s;3.6e.5w.b0.2s');
 for (const value of [true,false,'','x','1.1.1.1','1.1.1.1.1;'.repeat(3),'1.1.1.1.1;'.repeat(2000)+'1.1.1.1.1']) assert.equal((await write([edit(flashKey,value)])).status,400);
 assert.equal((await write([edit('flash.nodot','1.1.1.1.1')])).status,400);
+for (const value of [true,'3',-1,1.5,1000,null]) assert.equal((await write([edit('times.valid-q',value)])).status,400);
+for (const value of [0,3,999]) assert.equal((await write([edit('times.valid-q',value)])).status,200);
 for (const value of ['unknown/sl','physics/x','ess/x','math-aa/sl?scope=test',true,['biology/sl']]) {
   assert.equal((await write([edit('lastCourse',value)])).status,400);
 }
@@ -237,6 +239,27 @@ try {
   await totals(shared.page,0,0);
   assert.equal(await shared.page.evaluate(()=>localStorage.getItem('mathfolio.guest.imported')),null);
   console.log('PASS no guest import when the session switches mid-login');
+  const counted=await device(), paired=await device();
+  counted.sub=paired.sub='TickStudent';
+  const times=page=>page.locator('article .times').first().textContent();
+  for (let i=0;i<3;i++) await mark(counted.page,'done');
+  await counted.page.click('#account-button');
+  await counted.page.check('#merge-guest');
+  await counted.page.click('#test-login');
+  await counted.page.waitForSelector('#account-dialog',{state:'hidden'});
+  await synced(counted.page);
+  assert.equal(await times(counted.page),'3');
+  await login(paired.page);
+  assert.equal(await times(paired.page),'3');
+  await paired.page.locator('article [data-action=done-less]').first().click();
+  await synced(paired.page);await refresh(counted.page);
+  assert.equal(await times(counted.page),'2');
+  counted.page.once('dialog',d=>d.accept());
+  await counted.page.locator('article [data-action=done-reset]').first().click();
+  await synced(counted.page);await refresh(paired.page);
+  assert.equal(await times(paired.page),'');
+  await totals(paired.page,0,0);
+  console.log('PASS tick counts from guest to account and between devices');
   const first=await device(), second=await device();
   first.sub=second.sub='CourseStudent';
   const home=async page=>{
