@@ -11,7 +11,9 @@
 
   // Choosing questions. Nothing here touches the page, so tests/practice.cjs can run it directly.
   const text = p => [p.statementLatex,...(p.parts || []).map(x=>x.promptLatex)].join(' ');
-  const usable = p => p.msAvailable!==false && Boolean(p.options?.length ? p.correctOption : p.steps.length || p.finalAnswerLatex);
+  // A few Biology questions were withheld from the published paper, so only their number is known.
+  const withheld = p => /^This question was omitted from the published/.test(p.statementLatex || '');
+  const usable = p => p.msAvailable!==false && !window.IBfolioReview.isDisputed(p.id) && !withheld(p) && Boolean(p.options?.length ? p.correctOption : p.steps.length || p.finalAnswerLatex);
   const teachable = p => p.msAvailable!==false && !p.options?.length && p.steps.length>=3;
   const shuffled = list => list.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
   const group = (list,key) => {

@@ -13,6 +13,10 @@ window.IBfolioReview = (() => {
   const prefixes = {phys:'physics',chem:'chemistry',bio:'biology',econ:'economics',bm:'business-management',ess:'ess'};
   // The oldest Math AA questions have no prefix.
   const subjectOf = id => id.startsWith('math-ai-') ? 'math-ai' : prefixes[id.split('-')[0]] || 'math-aa';
+  // The official key of these contradicts the worked solution, so a right answer would count as wrong.
+  // Practice leaves them out, and the question bank shows them without saving a result by itself.
+  const disputed = new Set(['phys-sl-2022-May-P1-TZ1-Q6','phys-sl-2022-November-P1-TZ0-Q28',
+    'phys-sl-2023-May-P1-TZ2-Q7','phys-sl-2024-May-P1-TZ1-Q29']);
   // A steady number per question, used only to spread due dates.
   const seed = id => [...id].reduce((n,c)=>(n*31+c.charCodeAt(0))%997,7);
 
@@ -35,5 +39,5 @@ window.IBfolioReview = (() => {
     const [[code,state]] = flash.unpack(value);
     return {...state,rating:code>>1,sure:Boolean(code&1)};
   }
-  return {rate,pack,unpack,isPacked,subjectOf};
+  return {rate,pack,unpack,isPacked,subjectOf,isDisputed:id=>disputed.has(id)};
 })();

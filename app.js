@@ -1407,7 +1407,7 @@
         drawers.set(p.id,drawer);
         refreshChoices(article,p);
         // Only the first try counts, before any of the solution is open.
-        if (first && p.correctOption) {
+        if (first && p.correctOption && !review.isDisputed(p.id)) {
           recordResult(p,{rating:v===p.correctOption ? 3 : 1});
           const area = article.querySelector('.solution');
           if (area) {area.innerHTML = solution(p);renderMath(area);}

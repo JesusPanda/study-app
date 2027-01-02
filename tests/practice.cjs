@@ -24,6 +24,11 @@ function choosing() {
     assert.equal(repeats(two),0,'Two subtopics alternate');
   }
   assert.deepEqual(logic.spaced(['A','A','A','B','B'].map((c,i)=>fake(i,c))).map(p=>p.subtopic).join(''),'ABABA');
+  for (const [id,name] of [['physics','phys-sl-2022-May-P1-TZ1-Q6'],['physics','phys-sl-2022-November-P1-TZ0-Q28'],['physics','phys-sl-2023-May-P1-TZ2-Q7'],
+    ['physics','phys-sl-2024-May-P1-TZ1-Q29'],['biology','bio-sl-2023-May-P1-TZ1-Q23'],['biology','bio-hl-2023-May-P1-TZ1-Q15']]) {
+    const p = banks[id].find(x=>x.id===name);
+    assert.ok(p && !logic.usable(p) && !logic.pick([p],5).length && !logic.dueList([p],()=>({due:0})).length,name+' stays out of practice');
+  }
   const list = ['A','B','C','D'].flatMap(c=>[1,2,3].map(n=>fake(c+n,c))), now = Date.now();
   // One question per subtopic was answered today, and subtopic A went badly.
   const result = p => p.id.endsWith('1') ? {rating:p.subtopic==='A' ? 1 : 3,last:now-3600000,due:now+day} : undefined;
