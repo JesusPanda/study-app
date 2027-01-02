@@ -64,11 +64,18 @@
         blocks.push(`<ul class="md-list">${items.join('')}</ul>`);
         continue;
       }
+      const heading = /^\s*#{1,6}\s+(.+)$/.exec(lines[i]);
+      if (heading) {
+        blocks.push(`<p><strong>${formatInline(heading[1],tokens)}</strong></p>`);
+        i++;
+        continue;
+      }
       const para = [];
       while (
         i < lines.length &&
         lines[i].trim() &&
         !/^\s*[-•*]\s+/.test(lines[i]) &&
+        !/^\s*#{1,6}\s+\S/.test(lines[i]) &&
         !(i + 1 < lines.length && lines[i].includes('|') && isTableSep(lines[i + 1]))
       ) {
         para.push(formatInline(lines[i++], tokens));
