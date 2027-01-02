@@ -445,7 +445,7 @@
     el.innerHTML = `<section><h2>Study scope</h2>${scopeRow('full','layers','Full '+course())}
       <a class="scope mocks-link" href="#/mocks-2027">${icon('cap')}<span>${mockEntries().some(x=>x.spec.subject===subject.id) ? 'All my mocks' : escape(mocks.name)+'<small>Get your topics for the mocks</small>'}</span></a>
       ${flash.subjects.includes(subject.id) ? `<a class="scope mocks-link" href="${flashLink(subject.id,level)}">${icon('bolt')}<span>Flash questions<small>Quick ones, no pen or paper</small></span></a>` : ''}
-      ${problems.length ? `<a class="scope mocks-link" href="#/practice/${subject.id}/${level}">${icon('shuffle')}<span>Smart practice<small>Mixed sets, reviews and drills</small></span></a>` : ''}
+      ${problems.length ? `<a class="scope mocks-link" href="#/practice/${subject.id}/${level}">${icon('shuffle')}<span>Smart practice<small>Mixed sets and past mistakes</small></span></a>` : ''}
       ${join(subjectScopes(),savedRow)}
       ${button('create-scope','Create study scope','plus','scope create')}
       ${scopeRow('saved','save','Bookmarked / Review')}${scopeRow('done','done','Completed')}
