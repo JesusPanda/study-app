@@ -864,14 +864,14 @@ nav .mocks-tab:hover {color:var(--accent)}
 #flash-form .picker-subs label {padding:9px 0;font-size:14px}
 #flash-count {margin-right:auto;font-size:13px;font-weight:600;color:var(--muted)}
 /* Flash questions stay one tap away in the sidebar and on the Practice page. */
-@media(max-width:1400px) {
+@media(max-width:1540px) {
   nav .mocks-tab.extra {display:none}
 }
 @media(max-width:1100px) {
   nav button,nav .mocks-tab {font-size:13px;gap:5px}
   .subject-grid:has(>:nth-child(3)) {gap:12px}
 }
-@media(min-width:741px) and (max-width:1250px) {
+@media(min-width:741px) and (max-width:1450px) {
   nav button span[data-icon],nav .mocks-tab span[data-icon] {display:none}
   header {padding-inline:18px}
 }
@@ -953,3 +953,11 @@ nav .mocks-tab:hover {color:var(--accent)}
 .result-row .btn[aria-pressed=true] {border-color:var(--accent);background:var(--tint)}
 .result-note {margin-top:12px;font-size:13px;color:var(--muted)}
 #today-card:not(:empty) {margin-top:22px}
+/* The header is fullest here: five tabs beside an open sidebar. */
+@media(min-width:741px) {#theme {flex-shrink:0}}
+@media(min-width:931px) and (max-width:1030px) {
+  header {padding-inline:12px;gap:7px}
+  nav {gap:9px}
+  nav button,nav .mocks-tab {font-size:12px}
+  #account-button {padding-inline:9px}
+}
