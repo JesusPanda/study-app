@@ -1,0 +1,89 @@
+/* Practice: hub, subject home and the one-question layout, built on the flash question styles. */
+#practice small {font-size:12.5px;color:var(--muted)}
+#practice .subject-icon {flex:none}
+.practice-more {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:12px;margin-top:24px}
+.home .practice-more {display:grid}
+.practice-more a,.practice-mode,.practice-methods a {display:flex;align-items:center;gap:14px;color:var(--ink);text-decoration:none}
+.practice-more a {padding:15px 17px}
+.practice-more span,.practice-mode>span:not(.subject-icon),.practice-methods a>span {flex:1;min-width:0}
+.practice-more b,.practice-more small,.practice-mode b,.practice-mode small,.practice-mode span span,.practice-methods b,.practice-methods span small {display:block}
+.practice-more .icon,.practice-mode>.icon,.practice-methods .icon {flex:none;color:var(--accent)}
+.practice-more b {font-size:15px;font-weight:650}
+.practice-more a:hover,.practice-mode:hover {border-color:var(--focus)}
+.practice-back {margin-left:-10px}
+.practice-title {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 20px;margin:8px 0 18px}
+.practice-options {display:flex;flex-wrap:wrap;gap:14px 28px;margin-bottom:18px}
+.practice-options>div {display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;font-size:13.5px;font-weight:600;color:var(--body)}
+.practice-modes {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.practice-mode {padding:20px;gap:16px}
+.practice-mode.strong {border-color:var(--accent);background:var(--tint)}
+.practice-mode b {font-size:18px;font-weight:680;letter-spacing:-.3px}
+.practice-mode span span {margin-top:3px;font-size:14px;line-height:1.5;color:var(--muted)}
+#practice .practice-mode small {margin-top:8px;font-size:13px;font-weight:600;color:var(--body)}
+.practice-search {max-width:420px}
+.practice-search input {font-size:16px;height:46px}
+.practice-methods {margin-top:24px}
+#landing .practice-methods h2,#landing .practice-sub {font-size:16px;letter-spacing:-.2px;margin-bottom:10px}
+#landing .practice-sub {margin-top:20px}
+.practice-methods .panel {overflow:hidden}
+.practice-methods a {padding:13px 16px}
+.practice-methods a[hidden] {display:none}
+.practice-methods a+a {border-top:1px solid var(--line)}
+.practice-methods a:hover {background:var(--inset)}
+.practice-methods a:focus-visible {outline-offset:-3px}
+.practice-methods b {font-size:15px;font-weight:600;line-height:1.4}
+.practice-methods a>small {flex:none}
+.practice-loading {padding:24px 0}
+
+.practice-session {display:flex;flex-direction:column;min-height:100dvh}
+.practice-session .flash-head {flex-wrap:wrap}
+.practice-session .flash-head strong {display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.practice-session .flash-head>span {width:44px}
+.practice-session .flash-head>.practice-bar {flex:0 0 100%;height:3px;margin-top:2px;border-radius:3px;background:var(--line);overflow:hidden}
+.practice-bar i {display:block;height:100%;background:var(--accent)}
+.practice-session .flash-body:not(.flash-finished) h1 {font-size:21px;margin-top:4px}
+.practice-stage {font-size:15px;color:var(--body)}
+.practice-meta {display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin-top:8px;font-size:13px;color:var(--muted)}
+.practice-meta b {font-weight:600;color:var(--body)}
+.practice-session .statement {padding:16px 0 20px;line-height:1.75}
+.practice-plain {margin:0 0 22px;font-size:14px;color:var(--muted)}
+#practice .practice-plain {gap:5px}
+.practice-plain span {min-width:0;overflow-wrap:anywhere}
+/* The touch rules for flash options would otherwise hide which answer is chosen. */
+#practice .options button[aria-pressed=true]:not(:disabled) {border-color:var(--accent);background:var(--tint);box-shadow:inset 0 0 0 1px var(--accent)}
+#practice-feedback,#practice-solution .step {scroll-margin-top:84px}
+/* Keep the marked options in view above the feedback. */
+#practice-choices:not(:empty)+#practice-feedback {scroll-margin-top:38vh}
+#practice-feedback .flash-answer {margin:4px 0 16px}
+.practice-reveal {display:grid;gap:4px;margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:14px;line-height:1.5}
+.practice-reveal div {display:grid;grid-template-columns:62px 1fr}
+.practice-reveal dt {color:var(--muted)}
+.practice-reveal dd {margin:0;font-weight:600;min-width:0}
+.practice-session .step {background:var(--surface)}
+.practice-learn {display:inline-block;margin-top:8px;font-size:14px;font-weight:600;color:var(--accent);text-underline-offset:3px}
+.practice-session .flash-actions {border-top:1px solid var(--line);margin:0 -16px;padding-inline:16px;gap:8px}
+#practice-note {text-wrap:balance;font-size:14px;line-height:1.45;color:var(--body)}
+#practice-note:empty {display:none}
+#practice-buttons {display:grid;gap:10px}
+#practice-buttons .btn[aria-pressed=true] {border-color:var(--accent);background:var(--tint);color:var(--strong);box-shadow:inset 0 0 0 1px var(--accent)}
+.practice-end>p {font-size:15px}
+.practice-results {list-style:none;margin:16px 0 26px;padding:0}
+.practice-results li {display:flex;gap:12px;padding:13px 16px}
+.practice-results li+li {border-top:1px solid var(--line)}
+.practice-results li>span:last-child {flex:1;min-width:0;overflow-wrap:anywhere}
+.practice-results b {font-size:14.5px;font-weight:600;line-height:1.4}
+.practice-results small {display:block;margin-top:2px}
+.practice-dot {display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--coral-bg);color:var(--coral)}
+.practice-dot .icon {width:16px;height:16px}
+.practice-dot.r2 {background:var(--orange-bg);color:var(--orange)}
+.practice-dot.r3 {background:var(--teal-bg);color:var(--teal-ink)}
+@media(max-width:760px) {
+  .practice-modes {grid-template-columns:1fr;gap:12px}
+}
+@media(max-width:480px) {
+  .practice-mode {padding:16px;gap:13px}
+  .practice-options>div,.practice-options .segments {width:100%}
+  .practice-options .segments label {flex:1}
+}
+/* Naming a method has no button until it is answered. */
+.practice-session .flash-actions:has(#practice-buttons:empty) {display:none}

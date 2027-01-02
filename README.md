@@ -22,6 +22,18 @@ An interactive multi-subject **IB Diploma Programme** study platform deployed on
 
 ---
 
+## Study Modes
+
+All of these reuse the past-paper questions, methods and solution steps already in the bank.
+
+- **Today** (`#/today`): a daily plan from saved results, exam dates and the time available.
+- **Practice** (`#/practice`): mixed sets, mistakes that come back on a schedule, learning a method with fewer steps shown each time, and naming the method.
+- **Flash questions** (`#/flash`): short theory questions with spaced repetition.
+
+Exam questions can be marked anywhere with **No idea**, **Lost marks** or **Got it**. The code lives in `study/`, and `SCHEMA.md` describes how pages plug in.
+
+---
+
 ## Adding Past Papers or New Subjects (Start Here for Contributors & AI Agents)
 
 > **Instructions for AI Coding Agents (Claude, Codex, Gemini, Cursor, etc.):**

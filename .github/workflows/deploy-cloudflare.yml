@@ -94,6 +94,7 @@ jobs:
           # Copy root production files per SCHEMA.md
           cp index.html privacy.html app.js styles.css sync.js subjects.js scopes.js flash.js \
              _worker.js _routes.json _headers dist/
+          cp -R study dist/study
 
           # Copy compiled data/ excluding any .gitkeep
           cp -R data/. dist/data/

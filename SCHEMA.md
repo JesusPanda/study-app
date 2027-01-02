@@ -37,8 +37,8 @@ For ESS, the compiler uses 9 as an internal key for the unnumbered HL lenses gro
 ## Cloudflare Pages & Worker Deployment
 
 - Source Worker: `server/worker.mjs` (compiled to `../_worker.js` via `cd server && npm ci && npm run build`).
-- Supports `saved.*`, `done.*` (boolean), `scope.*` (compact token string ≤ 512 chars or `false` deletion tombstone) and `flash.*` (packed flash question progress, merged per question), up to 25,000 keys per account.
-- Deploy all static frontend files (`index.html`, `privacy.html`, `app.js`, `styles.css`, `sync.js`, `subjects.js`, `scopes.js`, `flash.js`, `data/**`, `assets/pages/**`) plus `_worker.js`, `_routes.json`, and `_headers`.
+- Supports `saved.*`, `done.*` (boolean), `scope.*` (compact token string ≤ 512 chars or `false` deletion tombstone) `flash.*` (packed flash question progress, merged per question) and `review.*` (one packed exam question result), up to 25,000 keys per account.
+- Deploy all static frontend files (`index.html`, `privacy.html`, `app.js`, `styles.css`, `sync.js`, `subjects.js`, `scopes.js`, `flash.js`, `study/**`, `data/**`, `assets/pages/**`) plus `_worker.js`, `_routes.json`, and `_headers`.
 
 ## Flash Questions
 
@@ -67,6 +67,28 @@ Flash questions (`#/flash`) are short theory questions answered on a phone witho
 - To add a subject, create its file, then add its id to `subjects` in `flash.js`. The server accepts the key without changes if the subject and codes follow the existing pattern.
 - Run `node tools/check_flash.cjs` and `node tests/flash.cjs` afterwards. The validator checks the format, not whether an answer is right. Have someone (or another model) answer every question without seeing the key and look at each disagreement.
 - Progress is packed per subtopic under `flash.<subject-id>.<code>` (spaces become `_`). The format and the merge rule live in `flash.js` and are repeated in `server/worker.mjs`, so change both together.
+
+## Question Results
+
+Every exam question can record how it went. Results live under `review.<progressId>` as one packed row, described in `study/review.js`, and sync like bookmarks (the newest one wins). `server/worker.mjs` checks the same format, so change both together.
+
+## Times Done
+
+The tick on a question counts how many times it was done. `done.<progressId>` says whether it is ticked at all, and `times.<progressId>` holds the number (0 to 999). The number is only saved once it passes 1, so a tick without a number means once. Both sync like bookmarks, and `server/worker.mjs` checks the number. Recording a result adds one tick, unless that attempt was already ticked by hand.
+
+## Study Pages
+
+`study/` holds pages that plug into `app.js` without touching it. Each file registers `window.IBfolioPages.<route>` and answers to `#/<route>/...`:
+
+| Member | Meaning |
+| :--- | :--- |
+| `title` | Used for the browser tab. |
+| `init(kit)` | Called once. `kit` (end of `app.js`) holds everything the page may use. |
+| `open(args,query,current)` | Draw the page. `args` are the path pieces after the route. After every `await`, stop if `current()` is false. |
+| `action(name,value,button)` | A click on `data-action="<route>-<name>"`. |
+| `change(el)`, `input(el)`, `key(event)` | Form changes, typing and key presses on the page. |
+| `progressChanged()` | Another device, tab or sign-in changed saved progress. Never swap a question being answered. |
+| `close()` | The student left. Stop timers. |
 
 ## Problem Object Schema
 

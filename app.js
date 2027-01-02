@@ -64,11 +64,18 @@
         blocks.push(`<ul class="md-list">${items.join('')}</ul>`);
         continue;
       }
+      const heading = /^\s*#{1,6}\s+(.+)$/.exec(lines[i]);
+      if (heading) {
+        blocks.push(`<p><strong>${formatInline(heading[1],tokens)}</strong></p>`);
+        i++;
+        continue;
+      }
       const para = [];
       while (
         i < lines.length &&
         lines[i].trim() &&
         !/^\s*[-•*]\s+/.test(lines[i]) &&
+        !/^\s*#{1,6}\s+\S/.test(lines[i]) &&
         !(i + 1 < lines.length && lines[i].includes('|') && isTableSep(lines[i + 1]))
       ) {
         para.push(formatInline(lines[i++], tokens));
@@ -105,6 +112,7 @@
     down:'M6 9l6 6 6-6', right:'M9 6l6 6-6 6', back:'M19 12H5m7-7-7 7 7 7',
     search:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5',
     sort:'M8 20V4m-4 4 4-4 4 4M16 4v16m-4-4 4 4 4-4',
+    minus:'M5 12h14',
     reset:'M3 11a9 9 0 1 1 2 7M3 5v6h6',
     print:'M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1',
     calc:'M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2zM8 6h8v3H8zM8 13h.2M12 13h.2M16 13h.2M8 17h.2M12 17h.2M16 17h.2',
@@ -148,7 +156,10 @@
 
   const subjects = window.IBfolioSubjects, codec = window.IBfolioScopes;
   const catalog = window.IBFOLIO_CATALOG.subjects;
-  const flash = window.IBfolioFlash;
+  const flash = window.IBfolioFlash, review = window.IBfolioReview;
+  // Study pages kept in their own files. Each one registers itself under its route name.
+  const pages = window.IBfolioPages || {};
+  let openPage = null;
   const defaults = () => ({paper:[], section:[], year:[], difficulty:[], questionType:[], levelFilter:[],
     sort:'new', query:'', topic:0, sub:'', archetype:''});
   const eraConfig = () => subject?.syllabusEras || {current:'2025',legacy:'2016',currentLabel:'2025+',legacyLabel:'Pre-2025',title:'2025 Syllabus'};
@@ -180,18 +191,28 @@
     const kinds = ['saved','done'];
     const validId = id => typeof id === 'string' && /^[A-Za-z0-9._-]{1,128}$/.test(id);
     const pending = new Map();
-    const blank = () => ({saved:new Set(), done:new Set(), scope:new Map(), flash:new Map(), lastCourse:''});
+    const blank = () => ({saved:new Set(), done:new Set(), times:new Map(), scope:new Map(), flash:new Map(), review:new Map(), lastCourse:''});
     let marks = blank();
     let warning = '';
 
     function apply(target, key, value) {
       if (key===prefix+'lastCourse') {target.lastCourse=value;return;}
-      const match = /^(saved|done|scope|flash)\.(.+)$/.exec(key.slice(prefix.length));
+      const match = /^(saved|done|times|scope|flash|review)\.(.+)$/.exec(key.slice(prefix.length));
       if (!match || !validId(match[2])) return;
       const [,kind,id] = match;
       if (kind === 'flash') {
         if (flash.isKey(id) && flash.isPacked(value)) target.flash.set(id,flash.merge(target.flash.get(id),value));
         else warning = 'Some flash question progress could not be read.';
+        return;
+      }
+      if (kind === 'times') {
+        if (/^\d{1,3}$/.test(value)) target.times.set(id,+value);
+        else warning = 'Some saved progress could not be read.';
+        return;
+      }
+      if (kind === 'review') {
+        if (review.isPacked(value)) target.review.set(id,value);
+        else warning = 'Some question results could not be read.';
         return;
       }
       if (kind === 'scope') {
@@ -261,11 +282,24 @@
       persist(name,flash.merge(flash.merge(marks.flash.get(id),stored),value));
     }
 
+    const setReview = (id,value) => persist(prefix+'review.'+id,value);
+
+    // A ticked question without a number was done once.
+    const times = id => marks.done.has(id) ? Math.max(1,marks.times.get(id) || 1) : 0;
+    function setTimes(id,n) {
+      n = Math.min(999,Math.max(0,n));
+      if (n>1 || marks.times.has(id)) persist(prefix+'times.'+id,String(n));
+      if (marks.done.has(id)!==n>0) set('done',id,n>0);
+    }
+
     function backup() {
       read();
       const file = {format:'mathfolio-progress',version:1,saved:[...marks.saved],done:[...marks.done]};
+      const counts = file.done.filter(id=>times(id)>1).map(id=>[id,times(id)]);
+      if (counts.length) file.times = Object.fromEntries(counts);
       if (marks.scope.size) file.scopes = Object.fromEntries(marks.scope);
       if (marks.flash.size) file.flash = Object.fromEntries(marks.flash);
+      if (marks.review.size) file.review = Object.fromEntries(marks.review);
       return file;
     }
 
@@ -274,6 +308,13 @@
           !kinds.every(k => Array.isArray(file[k]) && file[k].every(validId))) throw Error();
       read();
       let added = 0;
+      // Keep the larger number. A question that is new here is counted with its tick below.
+      const ticked = new Set(file.done);
+      for (const [id,n] of Object.entries(file.times || {})) {
+        if (!ticked.has(id) || !Number.isInteger(n) || n>999 || n<=Math.max(1,times(id))) continue;
+        if (marks.done.has(id)) added++;
+        persist(prefix+'times.'+id,String(n));
+      }
       for (const kind of kinds) for (const id of file[kind]) {
         if (marks[kind].has(id)) continue;
         set(kind,id,true);
@@ -291,6 +332,12 @@
         setFlash(id,value);
         added++;
       }
+      for (const [id,value] of Object.entries(file.review || {})) {
+        const old = marks.review.get(id);
+        if (!validId(id) || !review.isPacked(value) || (old && review.unpack(old).last>=review.unpack(value).last)) continue;
+        setReview(id,value);
+        added++;
+      }
       return added;
     }
 
@@ -305,6 +352,9 @@
       deleteScope: id => set('scope',id,false),
       getFlash: () => Object.fromEntries(marks.flash),
       setFlash,
+      getReview: id => marks.review.get(id),
+      getReviews: () => Object.fromEntries(marks.review),
+      setReview, times, setTimes,
       has: (kind,id) => marks[kind].has(id),
       size: kind => marks[kind].size,
       relevant: key => key === null || key.startsWith(prefix) || kinds.some(k => key === 'mathfolio.' + k),
@@ -425,6 +475,7 @@
     el.innerHTML = `<section><h2>Study scope</h2>${scopeRow('full','layers','Full '+course())}
       <a class="scope mocks-link" href="#/mocks-2027">${icon('cap')}<span>${mockEntries().some(x=>x.spec.subject===subject.id) ? 'All my mocks' : escape(mocks.name)+'<small>Get your topics for the mocks</small>'}</span></a>
       ${flash.subjects.includes(subject.id) ? `<a class="scope mocks-link" href="${flashLink(subject.id,level)}">${icon('bolt')}<span>Flash questions<small>Quick ones, no pen or paper</small></span></a>` : ''}
+      ${problems.length ? `<a class="scope mocks-link" href="#/practice/${subject.id}/${level}">${icon('shuffle')}<span>Smart practice<small>Mixed sets and past mistakes</small></span></a>` : ''}
       ${join(subjectScopes(),savedRow)}
       ${button('create-scope','Create study scope','plus','scope create')}
       ${scopeRow('saved','save','Bookmarked / Review')}${scopeRow('done','done','Completed')}
@@ -678,6 +729,31 @@
     const active = flags[key].has(p.id);
     return `<button class="icon-btn ${key}" data-action="${key}" aria-label="${label}" title="${label}" aria-pressed="${active}">${icon(symbol)}</button>`;
   }
+  // The tick counts how many times a question was done. The small buttons take one off or clear it.
+  function ticks(p) {
+    const n = progress.times(progressId(p)), label = tickLabel(n);
+    return `<span class="ticks"><button class="icon-btn done" data-action="done" aria-label="${label}" title="${label}" aria-pressed="${n>0}">${icon('done')}<span class="times" aria-hidden="true">${n || ''}</span></button>
+      <button class="icon-btn small" data-action="done-less" aria-label="Take one off" title="Take one off" ${n ? '' : 'hidden'}>${icon('minus')}</button>
+      <button class="icon-btn small" data-action="done-reset" aria-label="Reset to zero" title="Reset to zero" ${n>1 ? '' : 'hidden'}>${icon('reset')}</button></span>`;
+  }
+  const tickLabel = n => n ? `Done ${n===1 ? 'once' : n+' times'}. Add one more` : 'Mark done';
+  function refreshTools() {
+    for (const article of $$('article[data-id]')) {
+      const p = byId.get(article.dataset.id), saved = article.querySelector('.tools .saved'), done = article.querySelector('.tools .done');
+      if (!p || !saved || !done) continue;
+      saved.setAttribute('aria-pressed',flags.saved.has(p.id));
+      const n = progress.times(progressId(p));
+      done.setAttribute('aria-pressed',n>0);
+      done.title = tickLabel(n);
+      done.setAttribute('aria-label',done.title);
+      done.querySelector('.times').textContent = n || '';
+      const less = article.querySelector('[data-action=done-less]'), reset = article.querySelector('[data-action=done-reset]');
+      const focused = document.activeElement;
+      less.hidden = !n;
+      reset.hidden = n<2;
+      if (focused===less && !n || focused===reset && n<2) done.focus({preventScroll:true});
+    }
+  }
   function figures(p, printing) {
     if (!p.diagramImages?.length) return '';
     const images = join(p.diagramImages, (src,i) => {
@@ -721,6 +797,31 @@
       })}</div></div><div class="prose">${prose(st.contentLatex)}</div>
       ${st.gdcTip ? `<div class="tip"><strong>${icon('calc')}GDC Tip</strong> ${inline(st.gdcTip)}</div>` : ''}</section>`;
   }
+  const ratingNames = {1:'No idea',2:'Lost marks',3:'Got it'};
+  // Save how a question went. Changing the answer straight away replaces it instead of counting twice.
+  function recordResult(p,{rating,sure=null}) {
+    const drawer = drawers.get(p.id) || {shown:0,answer:false};
+    const id = progressId(p);
+    if (!drawer.rated) drawer.before = review.unpack(progress.getReview(id));
+    drawer.rated = review.rate(drawer.before,{rating,sure},id,Date.now(),flashExam(subject.id,level,p.subtopic));
+    drawers.set(p.id,drawer);
+    progress.setReview(id,review.pack(drawer.rated));
+    // One attempt is one tick, unless it was already ticked by hand.
+    if (!drawer.ticked) progress.setTimes(id,progress.times(id)+1);
+    drawer.ticked = true;
+    updateProgress();
+    return drawer.rated;
+  }
+  function resultRow(p) {
+    const drawer = drawers.get(p.id), last = drawer?.rated || review.unpack(progress.getReview(progressId(p)));
+    const back = last && (last.due<=Date.now() ? 'Ready to try again now.' : `Comes back ${flashWhen(last.due)}.`);
+    if (!drawer || !(drawer.shown || drawer.answer || drawer.choice || drawer.rated))
+      return last ? `<p class="result-note">Last time: ${ratingNames[last.rating]}. ${back}</p>` : '';
+    if (drawer.choice && p.correctOption) return last ? `<p class="result-note" role="status">${back}</p>` : '';
+    return `<div class="result-row" role="group" aria-label="How did it go?"><span>How did it go?</span>${join([1,2,3],v=>
+      `<button type="button" class="btn" data-action="result" data-value="${v}" aria-pressed="${drawer.rated?.rating===v}">${ratingNames[v]}</button>`)}
+      ${drawer.rated ? `<small role="status">${back}</small>` : ''}</div>`;
+  }
   const unavailable = '<div class="notice">Official markscheme not included for this paper.</div>';
   function solution(p, printing = false) {
     if (p.msAvailable === false) return unavailable;
@@ -739,7 +840,7 @@
         ${join(steps.slice(0,shown),step)}
         ${answer && final ? `<div class="final"><strong>Final Answer</strong><div class="prose">${prose(final)}</div></div>` : ''}
         ${shown === n && p.msNotes ? `<div class="notes"><b>${data.meta?.sample ? 'Sample' : 'Official'} Markscheme Notes</b><div class="prose">${prose(p.msNotes)}</div></div>` : ''}
-      </div>` : ''}`;
+      </div>` : ''}${printing ? '' : resultRow(p)}`;
   }
   function eraBadge(p) {
     if (!subject?.hasSyllabusToggle) return '';
@@ -760,7 +861,7 @@
         <h3>${escape(p.source)}</h3>
         <div class="metadata"><span class="calculator">${icon(subject.hasCalculatorToggle?'calc':'file')}${escape(subjects.badgeFor(subject,p))}</span>
           <b>[${count(p.marks,'mark')}]</b></div>
-        <div class="tools">${toggle(p,'saved','save','Bookmark')}${toggle(p,'done','done','Mark done')}</div>
+        <div class="tools">${toggle(p,'saved','save','Bookmark')}${ticks(p)}</div>
       </div>
       <div class="tags">${hlBadge(p)}${tag(p)}<span class="pill pattern">${math(p.archetype)}</span>${eraBadge(p)}</div>
       ${prompt(p)}<div class="solution">${solution(p)}</div></article>`;
@@ -1041,29 +1142,7 @@
     }
   },true);
   function closeSidebar() { document.body.classList.remove('open'); }
-  function updateProgress() {
-    refreshMockPlans();
-    const entries = Object.entries(progress.getScopes());
-    const scopesChanged = entries.length!==savedScopes.length ||
-      entries.some(([id,token],i)=>savedScopes[i]?.id!==id || savedScopes[i]?.token!==token);
-    if (scopesChanged) savedScopes = entries.map(([id,token])=>({id,token,spec:codec.decode(token)}))
-      .filter(x=>codec.isValidId(x.id)&&x.spec);
-    $('#progress-warning').textContent = progress.notice();
-    if (!subject) {
-      $('#backup-hidden').textContent = '';
-      updateFeatured();
-      renderCatalog();
-      renderMocksCard();
-      mocksProgressChanged();
-      flashProgressChanged();
-      return;
-    }
-    if (!ready) return;
-    if (activeScope) {
-      const match = savedScopes.find(x=>x.token===activeScope.token);
-      scope = match ? 'custom:'+match.id : 'shared';
-    }
-    // Counts and filtered lists only include questions in this edition.
+  function readFlags() {
     const changed = new Set();
     for (const [kind,set] of Object.entries(flags)) {
       for (const p of problems) {
@@ -1074,21 +1153,49 @@
         else set.delete(p.id);
       }
     }
+    return changed;
+  }
+  function updateProgress() {
+    refreshMockPlans();
+    const entries = Object.entries(progress.getScopes());
+    const scopesChanged = entries.length!==savedScopes.length ||
+      entries.some(([id,token],i)=>savedScopes[i]?.id!==id || savedScopes[i]?.token!==token);
+    if (scopesChanged) savedScopes = entries.map(([id,token])=>({id,token,spec:codec.decode(token)}))
+      .filter(x=>codec.isValidId(x.id)&&x.spec);
+    $('#progress-warning').textContent = progress.notice();
+    if (openPage) {
+      readFlags();
+      refreshTools();
+      openPage.progressChanged?.();
+      return;
+    }
+    if (!subject) {
+      $('#backup-hidden').textContent = '';
+      updateFeatured();
+      renderCatalog();
+      renderMocksCard();
+      renderTodayCard();
+      mocksProgressChanged();
+      flashProgressChanged();
+      return;
+    }
+    if (!ready) return;
+    if (activeScope) {
+      const match = savedScopes.find(x=>x.token===activeScope.token);
+      scope = match ? 'custom:'+match.id : 'shared';
+    }
+    // Counts and filtered lists only include questions in this edition.
+    const changed = readFlags();
     const hidden = progress.size('saved') + progress.size('done') - flags.saved.size - flags.done.size;
     $('#backup-hidden').textContent = hidden ? `Backups also include ${count(hidden,'mark')} for questions outside this edition.` : '';
+    refreshTools();
     if (!changed.size && !scopesChanged) return;
     if (scopesChanged) {
       scopeBanner();
       if (mode==='mock' && building) {results();return;}
     }
     if (changed.has(scope) && mode !== 'mock' && !practice && !focusRun) results();
-    else {
-      sidebar();
-      for (const btn of $$('#results article .tools [data-action]')) {
-        const kind = btn.dataset.action;
-        if (changed.has(kind)) btn.setAttribute('aria-pressed',flags[kind].has(btn.closest('article').dataset.id));
-      }
-    }
+    else sidebar();
   }
 
   function setupProgress() {
@@ -1097,7 +1204,7 @@
       <dialog id="backups" aria-labelledby="backup-title">
         <form method="dialog"><h2 id="backup-title">Back up &amp; restore</h2>
           <button class="icon-btn" aria-label="Close backup window">${icon('x')}</button></form>
-        <p>Bookmarks, completed questions, flash question progress and study scopes are saved in this browser on this device. Download a copy before clearing site data or switching browsers.</p>
+        <p>Bookmarks, completed questions and how many times you did them, question results, flash question progress and study scopes are saved in this browser on this device. Download a copy before clearing site data or switching browsers.</p>
         <p id="backup-hidden"></p>
         <button class="btn primary" data-action="download">Download backup</button>
         <hr>
@@ -1143,8 +1250,8 @@
       progress = store;
       if (signedIn && ready && subject && !checkingSession) rememberCourse();
       $('#backups p').textContent = store === guestProgress ?
-        'Guest bookmarks, completed questions, flash question progress and study scopes are saved in this browser on this device.' :
-        'This file includes your signed-in bookmarks, completed questions, flash question progress and study scopes, including changes waiting to sync.';
+        'Guest bookmarks, completed questions, question results, flash question progress and study scopes are saved in this browser on this device.' :
+        'This file includes your signed-in bookmarks, completed questions, question results, flash question progress and study scopes, including changes waiting to sync.';
       updateProgress();
     });
     Promise.resolve(initialSession).then(()=>{
@@ -1318,6 +1425,7 @@
     const article = btn.closest('article');
     const p = article && byId.get(article.dataset.id);
     const entry = v && savedScopes.find(x=>x.id===v);
+    if (openPage && action.startsWith(openPage.name+'-')) {openPage.action?.(action.slice(openPage.name.length+1),v,btn);return;}
     switch(action) {
       case 'create-scope': openEditor(); break;
       case 'edit-scope': if (entry) openEditor(entry); break;
@@ -1338,10 +1446,24 @@
         updatePicker();break;
       case 'option': {
         const drawer = drawers.get(p.id) || {shown:0,answer:false};
+        const first = !drawer.choice && !drawer.shown && !drawer.answer;
         drawer.choice = v;
         drawers.set(p.id,drawer);
         refreshChoices(article,p);
+        // Only the first try counts, before any of the solution is open.
+        if (first && p.correctOption && !review.isDisputed(p.id)) {
+          recordResult(p,{rating:v===p.correctOption ? 3 : 1});
+          const area = article.querySelector('.solution');
+          if (area) {area.innerHTML = solution(p);renderMath(area);}
+        }
         [...article.querySelectorAll('.options button')].find(el=>el.dataset.value===v)?.focus({preventScroll:true});
+        break;
+      }
+      case 'result': {
+        recordResult(p,{rating:+v});
+        const row = article.querySelector('.result-row');
+        if (row) row.outerHTML = resultRow(p);
+        article.querySelector(`[data-action=result][data-value="${v}"]`)?.focus({preventScroll:true});
         break;
       }
       case 'mocks-subjects':
@@ -1418,9 +1540,19 @@
         filters.archetype = '';
         refresh(); closeSidebar(); break;
       case 'page': page = +v; results(); top(); break;
-      case 'saved': case 'done':
-        progress.set(action,progressId(p),!flags[action].has(p.id));
+      case 'saved':
+        progress.set('saved',progressId(p),!flags.saved.has(p.id));
         updateProgress(); break;
+      case 'done': case 'done-less': case 'done-reset': {
+        const id = progressId(p), n = progress.times(id);
+        if (action==='done-reset' && !confirm(`Reset this question from ${n} times done to zero?`)) break;
+        const drawer = drawers.get(p.id) || {shown:0,answer:false};
+        // After a tick by hand, rating the same attempt does not count it again.
+        if (!drawer.rated) drawer.ticked = action==='done';
+        drawers.set(p.id,drawer);
+        progress.setTimes(id,action==='done' ? n+1 : action==='done-less' ? n-1 : 0);
+        updateProgress(); break;
+      }
       case 'backups':
         $('#backups [role=status]').textContent = progress.notice();
         $('#backups').showModal(); break;
@@ -1487,6 +1619,7 @@
   document.addEventListener('keydown',e=>{
     if ($('dialog[open]')) return;
     if (flashRun) {flashKey(e);return;}
+    if (openPage && !$('#viewer').open) {openPage.key?.(e);return;}
     if (focusRun && !$('#viewer').open && !e.metaKey && !e.altKey && !e.ctrlKey) {
       if (e.key==='Escape') exitFocus();
       if (e.key==='ArrowRight') moveFocus(1);
@@ -1502,6 +1635,7 @@
   });
   document.addEventListener('change',({target:el})=>{
     if (el.id==='subject-switcher') {location.hash='#/'+el.value+'/'+level;return;}
+    if (openPage && el.closest('#landing')) {openPage.change?.(el);return;}
     if (el.closest('#mocks')) {mocksChange(el);return;}
     if (el.closest('#flash')) {setFlashLevel(el.dataset.flashLevel,el.value);return;}
     if (el.closest('#flash-form')) {flashFormChange(el);return;}
@@ -1539,6 +1673,7 @@
     }
   });
   document.addEventListener('input',({target:el})=>{
+    if (openPage && el.closest('#landing')) {openPage.input?.(el);return;}
     if (el.id==='query') {
       filters.query = el.value;
       page = 1; results();
@@ -2141,9 +2276,14 @@
       <a class="btn" href="#/${key}">Open ${escape(s.shortName)} ${courseLevel.toUpperCase()} ${icon('right')}</a>
       <span>${live ? count(live)+' live' : 'Syllabus ready'}</span></div>`;
   }
+  function renderTodayCard() {
+    const el = $('#today-card');
+    if (el) pages.today?.card?.(el);
+  }
   function landing() {
     document.title = 'IBfolio · IB Diploma practice';
     $('#landing').innerHTML = `<section class="home-hero"></section>
+      <section id="today-card"></section>
       <section id="mocks-card"></section>
       <section id="flash-card"></section>
       <section id="my-scopes"></section>
@@ -2151,6 +2291,7 @@
       <div id="catalog"></div>`;
     $('#subject-search').oninput = renderCatalog;
     updateFeatured();
+    renderTodayCard();
     renderMocksCard();
     renderFlashCard();
     renderCatalog();
@@ -2240,6 +2381,10 @@
     banks.set(s.id,bank);
     return bank;
   }
+  async function bankFor(s) {
+    if (!banks.has(s.id) && !pendingBanks.has(s.id)) pendingBanks.set(s.id,loadBank(s).finally(()=>pendingBanks.delete(s.id)));
+    return banks.get(s.id) || pendingBanks.get(s.id);
+  }
   function configure(bank,l,entry,initialMode='bank') {
     data=bank;
     level=l;
@@ -2313,6 +2458,15 @@
     top();
     mocksOpen=false;
     flashRun=null;
+    openPage?.close?.();
+    openPage=null;
+    if (Object.hasOwn(pages,id)) {
+      openPage=pages[id];
+      document.body.classList.add('home');
+      document.title = openPage.title+' · IBfolio';
+      openPage.open(path.split('/').slice(2),new URLSearchParams(query),()=>version===routeVersion);
+      return;
+    }
     if (id==='flash') {flashPage(l,path.split('/')[3],version);return;}
     if (!subject) {
       if (id==='mocks-2027') mocksPage();
@@ -2325,11 +2479,7 @@
     $('#results').setAttribute('aria-busy','true');
     $('#results').textContent='Loading '+course()+'…';
     try {
-      if (!banks.has(subject.id) && !pendingBanks.has(subject.id)) {
-        const s=subject;
-        pendingBanks.set(s.id,loadBank(s).finally(()=>pendingBanks.delete(s.id)));
-      }
-      const bank=banks.get(subject.id) || await pendingBanks.get(subject.id);
+      const bank=await bankFor(subject);
       if (version!==routeVersion) return;
       configure(bank,level,entry);
       if (token && !spec) $('#status').textContent='This scope link is invalid. Showing the full syllabus. '+$('#status').textContent;
@@ -2341,6 +2491,52 @@
       console.error(error);
     }
   }
+  // Everything a page in study/ may use. SCHEMA.md lists what each page must provide.
+  const kit = {
+    $,$$,escape,inline,prose,math,join,count,icon,button,topicLabel,hlBadge,renderMath,top,notify,
+    subjects,catalog,flash,review,mocks,levelPill,ratingNames,
+    progress:()=>progress, progressId, signedIn:()=>progress!==guestProgress, checkingSession:()=>checkingSession,
+    // Draw the whole page. focus hides the site header, as the flash questions do.
+    show(html,{focus=false,accent=''}={}) {
+      document.body.classList.toggle('flashing',focus);
+      if (accent) document.documentElement.dataset.accent = accent;
+      else delete document.documentElement.dataset.accent;
+      $('#landing').innerHTML = html;
+      renderMath($('#landing'));
+    },
+    // The level the student takes a subject at: 'sl' or 'hl'.
+    levelFor:flashLevel,
+    setLevel:(subjectId,l)=>saveFlashSettings(s=>{s.levels[subjectId]=l;}),
+    mockEntries,mockTopics,codesFor:mockCodes,
+    topicName:(subjectId,l,code)=>subjects.topicsFor(subjects.get(subjectId),l).flatMap(t=>t.subtopics).find(x=>x.code===code)?.name || code,
+    // First exam that could use this subtopic, in milliseconds, or 0.
+    examFor:flashExam,
+    examsFor:(subjectId,l)=>mocks.exams.rows.filter(([,,id,,hl,sl])=>id===subjectId && (l==='hl' ? hl : sl))
+      .map(([date,start,,paper,hl,sl])=>({date,start,paper,minutes:l==='hl' ? hl : sl,time:new Date(date+'T'+start).getTime()})),
+    when:flashWhen,loadFlash,flashCards,flashStates,flashLink,
+    // Load real exam questions. Returned questions work with card, prompt, choices, solution and record.
+    async openBank(subjectId,l,current=()=>true) {
+      const s = subjects.get(subjectId), bank = await bankFor(s);
+      if (!current()) return [];
+      subject=s; level=l; data=bank;
+      problems=bank.problems.filter(p=>eligible(p,l) && p.syllabus2025Fit!=='retired');
+      byId=new Map(problems.map(p=>[p.id,p]));
+      syllabus=subjects.topicsFor(s,l,false);
+      legacySyllabus=subjects.topicsFor(s,l,true).filter(t=>t.legacy);
+      activeScope=null; era='all';
+      drawers.clear(); flags.saved.clear(); flags.done.clear();
+      readFlags();
+      return problems;
+    },
+    card,prompt,choices,solution,step,figures,
+    drawer(p) {
+      if (!drawers.has(p.id)) drawers.set(p.id,{shown:0,answer:false});
+      return drawers.get(p.id);
+    },
+    record:recordResult,
+    resultFor:p=>review.unpack(progress.getReview(progressId(p)))
+  };
+  for (const [name,item] of Object.entries(pages)) {item.name = name;item.init?.(kit);}
   themeButton();
   $$('[data-icon]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.icon)));
   if (location.protocol==='file:') $('footer a[href="/privacy"]').href='privacy.html';
